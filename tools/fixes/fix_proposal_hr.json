@@ -1,0 +1,1260 @@
+{
+ "objecttypen": {
+  "Werknemer": {
+   "status": "G",
+   "model": "Model HR",
+   "definitie": "Een persoon die op grond van een aanstellingscontract werkzaamheden verricht voor de organisatie.",
+   "toelichting": "Omvat eigen personeel (arbeidsovereenkomst) en externen (inhuurovereenkomst). Specialisatie van Medewerker uit het RGBZ; de identificatie, de geslachtsaanduiding en de data van in- en uitdiensttreding worden daarvan geërfd. De huidige definitie luidt: de contractuele wederpartij van de werkgever bij de arbeidsovereenkomst.",
+   "kenmerken": [
+    [
+     "naam",
+     "CharacterString(80)",
+     "1",
+     "O",
+     "De achternaam van de werknemer.",
+     ""
+    ],
+    [
+     "voornaam",
+     "CharacterString(40)",
+     "1",
+     "O",
+     "De voornaam of roepnaam van de werknemer.",
+     ""
+    ],
+    [
+     "geboortedatum",
+     "Date",
+     "1",
+     "O",
+     "De datum waarop de werknemer is geboren.",
+     "Grondslag voor de leeftijdsopbouw. In een uitwisseling volstaat het geboortejaar."
+    ],
+    [
+     "woonplaats",
+     "CharacterString(50)",
+     "1",
+     "O",
+     "De plaats waar de werknemer woont.",
+     ""
+    ]
+   ]
+  },
+  "Aanstellingscontract": {
+   "status": "N",
+   "model": "Model HR",
+   "abstract": true,
+   "definitie": "Een overeenkomst op grond waarvan een werknemer werkzaamheden verricht voor de organisatie.",
+   "toelichting": "Abstract objecttype met de subtypen Arbeidsovereenkomst, Inhuurovereenkomst en OverigeAanstelling. Draagt de kenmerken en associaties die voor alle drie gelden. De aanstellingssoort geeft binnen elk subtype de precieze vorm. Een verlenging of een nieuwe overeenkomst is een nieuw voorkomen; de in- en uitdiensttreding van de werknemer zelf staat op Medewerker.",
+   "kenmerken": [
+    [
+     "aanstellingssoort",
+     "Aanstellingssoort",
+     "1",
+     "N",
+     "De soort aanstelling.",
+     "Elke waarde hoort bij precies een subtype. Bepaalt samen met de cao of de aanstelling tot de bezetting telt, en onderscheidt de vormen van inhuur."
+    ],
+    [
+     "datumStart",
+     "Date",
+     "1",
+     "O",
+     "De eerste dag waarop het contract geldt.",
+     "Verhuisd van Dienstverband."
+    ],
+    [
+     "datumEinde",
+     "Date",
+     "0..1",
+     "G",
+     "De laatste dag waarop het contract geldt.",
+     "Verhuisd van Dienstverband en optioneel gemaakt: leeg zolang het contract loopt en geen einddatum is overeengekomen."
+    ],
+    [
+     "urenPerWeek",
+     "Decimal(5,2)",
+     "1",
+     "G",
+     "Het aantal uren per week dat volgens het contract wordt gewerkt.",
+     "Verhuisd van Dienstverband; decimaal in plaats van geheel getal (W7). Grondslag voor de bezetting in fte en voor de weging van verzuim naar deeltijd."
+    ]
+   ]
+  },
+  "Arbeidsovereenkomst": {
+   "status": "G",
+   "model": "Model HR",
+   "was": "Dienstverband",
+   "supertype": "Aanstellingscontract",
+   "definitie": "De overeenkomst waarbij de werknemer zich verbindt om in dienst van de organisatie, tegen loon, gedurende zekere tijd arbeid te verrichten.",
+   "toelichting": "Het huidige objecttype Dienstverband, hernoemd en subtype van Aanstellingscontract. De definitie volgt artikel 7:610 van het Burgerlijk Wetboek. Alleen arbeidsovereenkomsten tellen voor de bezetting; welke precies, volgt uit de cao en de aanstellingssoort.",
+   "kenmerken": [
+    [
+     "salaris",
+     "Decimal(10,2)",
+     "1",
+     "O",
+     "Het bruto salaris per maand dat volgt uit schaal en periodiek, naar rato van de overeengekomen arbeidsduur.",
+     "Bestanddelen van de loonsom buiten het salaris staan in Looncomponent."
+    ],
+    [
+     "schaal",
+     "Integer",
+     "1",
+     "O",
+     "De salarisschaal waarin de werknemer is ingedeeld.",
+     "Het waardebereik volgt uit de cao; voor gemeenten 1 tot en met 20."
+    ],
+    [
+     "periodiek",
+     "Integer",
+     "1",
+     "O",
+     "Het volgnummer van de trede binnen de salarisschaal.",
+     ""
+    ],
+    [
+     "contractsoort",
+     "Contractsoort",
+     "1",
+     "N",
+     "Aanduiding of de overeenkomst voor bepaalde of voor onbepaalde tijd is aangegaan.",
+     "Grondslag voor tijdelijke dienst en voor vaste en flexibele bezetting (W1)."
+    ],
+    [
+     "cao",
+     "Cao",
+     "1",
+     "N",
+     "De collectieve arbeidsovereenkomst die op de overeenkomst van toepassing is.",
+     ""
+    ],
+    [
+     "banenafspraak",
+     "Boolean",
+     "0..1",
+     "N",
+     "Aanduiding dat de overeenkomst meetelt voor de banenafspraak voor mensen met een arbeidsbeperking.",
+     "Grondslag voor medewerkers met afstand tot de arbeidsmarkt (W2)."
+    ],
+    [
+     "redenEinde",
+     "RedenEindeArbeidsovereenkomst",
+     "0..1",
+     "N",
+     "De reden waarom de overeenkomst is geëindigd.",
+     "Leeg zolang de overeenkomst loopt. Grondslag voor vrijwillige en onvrijwillige uitstroom."
+    ]
+   ]
+  },
+  "Inhuurovereenkomst": {
+   "status": "N",
+   "model": "Model HR",
+   "definitie": "Een overeenkomst op grond waarvan een externe kracht werkzaamheden verricht voor de organisatie, zonder bij haar in dienst te zijn.",
+   "supertype": "Aanstellingscontract",
+   "toelichting": "Subtype van Aanstellingscontract. Omvat uitzendwerk, detachering vanuit een andere organisatie, payrolling en opdrachten aan zelfstandigen; de aanstellingssoort zegt welke vorm het is. Telt niet voor de bezetting, wel voor de externe inhuur en de flexibele bezetting.",
+   "kenmerken": [
+    [
+     "kosten",
+     "Decimal(10,2)",
+     "0..1",
+     "N",
+     "De kosten van de inhuur over de looptijd van de overeenkomst, in euro's.",
+     "De financiële administratie blijft de bron; het kenmerk is bedoeld voor situaties waarin het HR-systeem de kosten kent."
+    ]
+   ]
+  },
+  "OverigeAanstelling": {
+   "status": "N",
+   "model": "Model HR",
+   "supertype": "Aanstellingscontract",
+   "definitie": "Een aanstellingscontract dat geen arbeidsovereenkomst en geen inhuurovereenkomst is.",
+   "toelichting": "Subtype van Aanstellingscontract voor wie in de organisatie werkt zonder arbeidsovereenkomst en zonder te zijn ingehuurd: stagiairs, mensen op een werkervaringsplaats en overige vormen, zoals vrijwilligers. Telt niet voor de bezetting en niet voor de externe inhuur. Heeft geen eigen kenmerken; de aanstellingssoort zegt welke vorm het is.",
+   "kenmerken": []
+  },
+  "Inzet": {
+   "status": "G",
+   "model": "Model HR",
+   "definitie": "De inzet van een werknemer voor een functie bij een organisatorische eenheid in een bepaalde periode, op grond van een aanstellingscontract.",
+   "toelichting": "Een contract kan meer inzetten hebben, gelijktijdig of na elkaar. Opeenvolgende inzetten vormen de functie- en afdelingshistorie waaruit doorstroom en verblijfsduur in een functie volgen. De huidige definitie spreekt van uren inzet in een periode op een organisatorische eenheid.",
+   "kenmerken": [
+    [
+     "datumBegin",
+     "Date",
+     "1",
+     "O",
+     "De eerste dag van de inzet.",
+     ""
+    ],
+    [
+     "datumEinde",
+     "Date",
+     "0..1",
+     "G",
+     "De laatste dag van de inzet.",
+     "Optioneel gemaakt: leeg zolang de inzet loopt."
+    ],
+    [
+     "uren",
+     "Decimal(5,2)",
+     "1",
+     "G",
+     "Het aantal uren per week van de inzet.",
+     "Decimaal in plaats van tekst (W9)."
+    ],
+    [
+     "percentage",
+     "Decimal(5,2)",
+     "0..1",
+     "G",
+     "Het deel van de uren van de inzet dat daadwerkelijk wordt uitgevoerd, als percentage.",
+     "Decimaal in plaats van tekst (W10)."
+    ],
+    [
+     "bestemming",
+     "BestemmingInzet",
+     "1",
+     "N",
+     "Aanduiding of de inzet voor de eigen organisatie is of voor derden.",
+     "Grondslag voor de inzet voor derden (W5)."
+    ],
+    [
+     "schaal",
+     "Integer",
+     "0..1",
+     "N",
+     "De salarisschaal waarin de werknemer voor deze inzet is ingedeeld.",
+     "Alleen gevuld als de schaal afwijkt van die van de functie, bijvoorbeeld bij een aanloopschaal."
+    ]
+   ]
+  },
+  "Rol": {
+   "status": "G",
+   "model": "Model HR",
+   "definitie": "Een taak of bevoegdheid die een werknemer in een bepaalde periode vervult binnen een organisatorische eenheid, naast of als onderdeel van zijn functie.",
+   "toelichting": "De rol legt vast wie in welke periode leiding geeft aan welke eenheid. De huidige definitie luidt: de rol van de medewerker, zoals afdelingshoofd of manager.",
+   "kenmerken": [
+    [
+     "datumBegin",
+     "Date",
+     "1",
+     "O",
+     "De eerste dag waarop de werknemer de rol vervult.",
+     ""
+    ],
+    [
+     "datumEinde",
+     "Date",
+     "0..1",
+     "G",
+     "De laatste dag waarop de werknemer de rol vervult.",
+     "Optioneel gemaakt: leeg zolang de rol wordt vervuld."
+    ],
+    [
+     "omschrijving",
+     "CharacterString(50)",
+     "0..1",
+     "G",
+     "Een vrije omschrijving van de rol.",
+     "Optioneel gemaakt."
+    ],
+    [
+     "rolsoort",
+     "Rolsoort",
+     "1",
+     "N",
+     "De soort rol.",
+     "Maakt leidinggevenden eenduidig herkenbaar."
+    ]
+   ]
+  },
+  "Functie": {
+   "status": "G",
+   "model": "Model HR",
+   "definitie": "Het samenstel van taken en werkzaamheden dat aan een werknemer kan worden opgedragen.",
+   "toelichting": "De kenmerken zijn in het GGM met een hoofdletter geschreven; voorgesteld wordt de schrijfwijze met een kleine letter, zoals elders in het model.",
+   "kenmerken": [
+    [
+     "code",
+     "CharacterString(50)",
+     "1",
+     "O",
+     "De code waarmee de functie in de organisatie wordt aangeduid.",
+     "Sleutel voor de vertaaltabel naar een landelijke indeling."
+    ],
+    [
+     "naam",
+     "CharacterString(80)",
+     "1",
+     "O",
+     "De naam van de functie.",
+     ""
+    ],
+    [
+     "omschrijving",
+     "CharacterString",
+     "0..1",
+     "G",
+     "Een beschrijving van de functie.",
+     "Optioneel gemaakt."
+    ],
+    [
+     "taken",
+     "CharacterString",
+     "0..1",
+     "G",
+     "De taken die bij de functie horen.",
+     "Optioneel gemaakt."
+    ],
+    [
+     "schaal",
+     "Integer",
+     "1",
+     "G",
+     "De salarisschaal waarin de functie is gewaardeerd.",
+     "Geheel getal in plaats van tekst, gelijk aan de schaal in Arbeidsovereenkomst."
+    ],
+    [
+     "leidinggevend",
+     "Boolean",
+     "1",
+     "N",
+     "Aanduiding dat aan de functie leidinggevende taken en personele verantwoordelijkheid zijn verbonden.",
+     "Projectleiders, meewerkend voorlieden en coördinatoren tellen niet als leidinggevend."
+    ],
+    [
+     "werkomgeving",
+     "Werkomgeving",
+     "0..1",
+     "N",
+     "De omgeving waarin het werk van de functie zich hoofdzakelijk afspeelt.",
+     ""
+    ]
+   ]
+  },
+  "NormProfiel": {
+   "status": "G",
+   "model": "Model HR",
+   "definitie": "Een generieke functie uit een landelijk functiewaarderingssysteem, waarop functies van de organisatie zijn gebaseerd.",
+   "toelichting": "Voor gemeenten het systeem HR21.",
+   "kenmerken": [
+    [
+     "code",
+     "CharacterString(10)",
+     "1",
+     "O",
+     "De code van het normprofiel in het functiewaarderingssysteem.",
+     ""
+    ],
+    [
+     "omschrijving",
+     "CharacterString(100)",
+     "1",
+     "O",
+     "De naam of omschrijving van het normprofiel.",
+     ""
+    ],
+    [
+     "schaal",
+     "Integer",
+     "1",
+     "G",
+     "De salarisschaal die bij het normprofiel hoort.",
+     "Geheel getal in plaats van tekst."
+    ]
+   ]
+  },
+  "Formatieplaats": {
+   "status": "G",
+   "model": "Model HR",
+   "definitie": "Een in het formatieplan vastgestelde arbeidsplaats bij een organisatorische eenheid.",
+   "toelichting": "De formatie is de toegestane omvang, niet de werkelijke bezetting. Een formatieplaats bestaat ook als zij onbezet is.",
+   "kenmerken": [
+    [
+     "urenPerWeek",
+     "Decimal(5,2)",
+     "1",
+     "G",
+     "De omvang van de formatieplaats in uren per week.",
+     "Was 'uren per week' als tekst; decimaal, met dezelfde naam als in Aanstellingscontract (W8)."
+    ],
+    [
+     "datumBegin",
+     "Date",
+     "1",
+     "N",
+     "De eerste dag waarop de formatieplaats geldig is.",
+     "Grondslag voor de formatie op een peildatum (W3)."
+    ],
+    [
+     "datumEinde",
+     "Date",
+     "0..1",
+     "N",
+     "De laatste dag waarop de formatieplaats geldig is.",
+     "Leeg zolang de formatieplaats bestaat (W4)."
+    ]
+   ]
+  },
+  "OrganisatorischeEenheidHR": {
+   "status": "G",
+   "model": "Model HR",
+   "definitie": "Een organisatorische eenheid zoals vastgelegd in de personeelsadministratie.",
+   "toelichting": "Specialisatie van Organisatorische eenheid uit het RGBZ; de plaats in de organisatie volgt uit de associatie 'is deel van' van dat objecttype.",
+   "kenmerken": [
+    [
+     "naam",
+     "CharacterString(80)",
+     "1",
+     "G",
+     "De naam van de eenheid in de personeelsadministratie.",
+     "Tekst in plaats van geheel getal (W11)."
+    ],
+    [
+     "type",
+     "OrganisatorischeEenheidsoort",
+     "1",
+     "G",
+     "Het niveau van de eenheid in de indeling van de organisatie.",
+     "Waardelijst in plaats van geheel getal (W12)."
+    ]
+   ]
+  },
+  "Verzuim": {
+   "status": "G",
+   "model": "Model HR",
+   "definitie": "Een aaneengesloten periode waarin een werknemer de overeengekomen arbeid geheel of gedeeltelijk niet verricht, anders dan door verlof.",
+   "toelichting": "Een verzuimgeval loopt van de eerste verzuimdag tot het herstel. Zwangerschaps- en bevallingsverlof is verlof en geen verzuim; ziekte als gevolg van zwangerschap is wel verzuim. De medische oorzaak wordt niet vastgelegd. De soort verzuim is een kenmerk met een vaste waardelijst geworden; het objecttype Verzuimsoort vervalt.",
+   "kenmerken": [
+    [
+     "datumtijdStart",
+     "DateTime",
+     "1",
+     "O",
+     "Het moment waarop het verzuim begint.",
+     ""
+    ],
+    [
+     "datumtijdEinde",
+     "DateTime",
+     "0..1",
+     "G",
+     "Het moment waarop het verzuim eindigt.",
+     "Optioneel gemaakt: leeg zolang het verzuim loopt."
+    ],
+    [
+     "percentageArbeidsongeschiktheid",
+     "Decimal(5,2)",
+     "1",
+     "N",
+     "Het deel van de overeengekomen arbeidsduur waarvoor de werknemer verzuimt, als percentage.",
+     "100 bij volledig verzuim. Een wijziging is historie van dit kenmerk en geen nieuw verzuimgeval (W6)."
+    ],
+    [
+     "verzuimsoort",
+     "Verzuimsoort",
+     "1",
+     "N",
+     "De soort verzuim.",
+     "Vervangt de associatie 'soort verzuim' naar het objecttype Verzuimsoort."
+    ],
+    [
+     "redenEinde",
+     "RedenEindeVerzuim",
+     "0..1",
+     "N",
+     "De reden waarom het verzuim is geëindigd.",
+     "Leeg zolang het verzuim loopt. Grondslag voor het aandeel hersteld."
+    ]
+   ]
+  },
+  "Verlof": {
+   "status": "G",
+   "model": "Model HR",
+   "definitie": "Een periode waarin een werknemer met toestemming van de werkgever, of op grond van de wet of de cao, de overeengekomen arbeid niet verricht.",
+   "toelichting": "De soort verlof is een kenmerk met een vaste waardelijst geworden; het objecttype Verlofsoort vervalt.",
+   "kenmerken": [
+    [
+     "datumtijdStart",
+     "DateTime",
+     "1",
+     "O",
+     "Het moment waarop het verlof begint.",
+     ""
+    ],
+    [
+     "datumtijdEinde",
+     "DateTime",
+     "1",
+     "O",
+     "Het moment waarop het verlof eindigt.",
+     ""
+    ],
+    [
+     "datumAanvraag",
+     "Date",
+     "0..1",
+     "G",
+     "De datum waarop het verlof is aangevraagd.",
+     "Optioneel gemaakt."
+    ],
+    [
+     "datumToekenning",
+     "Date",
+     "0..1",
+     "G",
+     "De datum waarop het verlof is toegekend.",
+     "Optioneel gemaakt."
+    ],
+    [
+     "goedgekeurd",
+     "Boolean",
+     "1",
+     "O",
+     "Aanduiding dat het verlof is goedgekeurd.",
+     ""
+    ],
+    [
+     "verlofsoort",
+     "Verlofsoort",
+     "1",
+     "N",
+     "De soort verlof.",
+     "Vervangt de associatie 'soort verlof' naar het objecttype Verlofsoort."
+    ]
+   ]
+  },
+  "Geweldsincident": {
+   "status": "G",
+   "model": "Model HR",
+   "definitie": "Een gebeurtenis waarbij een werknemer tijdens of door het werk te maken krijgt met agressie, geweld of ander ongewenst gedrag.",
+   "toelichting": "De indeling volgt de psychosociale arbeidsbelasting uit de Arbowet.",
+   "kenmerken": [
+    [
+     "datum",
+     "Date",
+     "1",
+     "O",
+     "De datum waarop het incident plaatsvond.",
+     ""
+    ],
+    [
+     "omschrijving",
+     "CharacterString",
+     "0..1",
+     "G",
+     "Een beschrijving van het incident.",
+     "Optioneel gemaakt."
+    ],
+    [
+     "agressiesoort",
+     "Agressiesoort",
+     "1",
+     "N",
+     "De vorm van agressie of ongewenst gedrag.",
+     "Vervangt het vrije tekstveld type."
+    ],
+    [
+     "veroorzaker",
+     "AgressieVeroorzaker",
+     "0..1",
+     "N",
+     "De hoedanigheid van degene van wie de agressie uitging.",
+     ""
+    ]
+   ]
+  },
+  "Looncomponent": {
+   "status": "N",
+   "model": "Model HR",
+   "definitie": "Een bestanddeel van de loonsom van een arbeidsovereenkomst in een kalenderjaar.",
+   "toelichting": "De loonsom omvat meer dan het salaris: ook het individueel keuzebudget, toeslagen, sociale lasten en pensioenpremie.",
+   "kenmerken": [
+    [
+     "jaar",
+     "Integer",
+     "1",
+     "N",
+     "Het kalenderjaar waarop het bedrag betrekking heeft.",
+     ""
+    ],
+    [
+     "looncomponentsoort",
+     "Looncomponentsoort",
+     "1",
+     "N",
+     "Het bestanddeel van de loonsom.",
+     ""
+    ],
+    [
+     "bedrag",
+     "Decimal(10,2)",
+     "1",
+     "N",
+     "Het bedrag over het jaar, in euro's.",
+     ""
+    ]
+   ]
+  },
+  "Opleidingsbudget": {
+   "status": "N",
+   "model": "Model HR",
+   "definitie": "Het bedrag dat voor een kalenderjaar is begroot voor opleiding en ontwikkeling bij een organisatorische eenheid.",
+   "toelichting": "Tegenhanger van de bestede kosten in GenotenOpleiding.",
+   "kenmerken": [
+    [
+     "jaar",
+     "Integer",
+     "1",
+     "N",
+     "Het kalenderjaar waarvoor het budget is begroot.",
+     ""
+    ],
+    [
+     "bedrag",
+     "Decimal(10,2)",
+     "1",
+     "N",
+     "Het begrote bedrag, in euro's.",
+     ""
+    ]
+   ]
+  }
+ },
+ "waardelijsten": {
+  "Aanstellingssoort": {
+   "definitie": "De soort aanstelling op grond waarvan een werknemer voor de organisatie werkt.",
+   "toelichting": "De eerste drie waarden horen bij Arbeidsovereenkomst, de volgende vier bij Inhuurovereenkomst en de laatste drie bij OverigeAanstelling.",
+   "waarden": [
+    [
+     "Reguliere arbeidsovereenkomst",
+     "Arbeidsovereenkomst met een vaste arbeidsomvang. Telt voor de bezetting."
+    ],
+    [
+     "Oproepovereenkomst",
+     "Arbeidsovereenkomst met een flexibel aantal uren. Telt voor de bezetting en voor de flexibele bezetting."
+    ],
+    [
+     "Leerarbeidsovereenkomst",
+     "Arbeidsovereenkomst met een student in de beroepsbegeleidende leerweg (bbl). Telt voor de bezetting."
+    ],
+    [
+     "Uitzendovereenkomst",
+     "Inhuur via een uitzendbureau."
+    ],
+    [
+     "Detachering",
+     "Inhuur van iemand die in dienst is bij een andere organisatie."
+    ],
+    [
+     "Payrollovereenkomst",
+     "Inhuur waarbij de organisatie zelf werft en het juridisch werkgeverschap bij een payrollbedrijf ligt."
+    ],
+    [
+     "Opdracht aan zelfstandige",
+     "Opdracht aan een zelfstandige zonder personeel (zzp)."
+    ],
+    [
+     "Stageovereenkomst",
+     "Overeenkomst met een stagiair in het kader van een opleiding. Telt niet voor de bezetting."
+    ],
+    [
+     "Werkervaringsplaats",
+     "Overeenkomst voor het opdoen van werkervaring. Telt niet voor de bezetting."
+    ],
+    [
+     "Overig",
+     "Een andere vorm, zoals vrijwilligerswerk."
+    ]
+   ]
+  },
+  "Contractsoort": {
+   "definitie": "De duur waarvoor een arbeidsovereenkomst is aangegaan.",
+   "waarden": [
+    [
+     "Bepaalde tijd",
+     "De overeenkomst eindigt op een vooraf bepaald moment of bij een vooraf bepaalde gebeurtenis."
+    ],
+    [
+     "Onbepaalde tijd",
+     "De overeenkomst heeft geen vooraf bepaald einde."
+    ]
+   ]
+  },
+  "Cao": {
+   "definitie": "De collectieve arbeidsovereenkomst die op een arbeidsovereenkomst van toepassing is.",
+   "waarden": [
+    [
+     "Cao Gemeenten",
+     "De cao voor gemeenten. Telt voor de bezetting."
+    ],
+    [
+     "Cao SGO",
+     "De cao Samenwerkende Gemeentelijke Organisaties. Telt voor de bezetting."
+    ],
+    [
+     "Cao Aan de Slag",
+     "De cao voor mensen met een arbeidsbeperking in dienst van gemeenten. Telt niet voor de bezetting."
+    ],
+    [
+     "Cao Sociale Werkvoorziening",
+     "De cao voor de sociale werkvoorziening. Telt niet voor de bezetting."
+    ],
+    [
+     "Overig",
+     "Een andere cao."
+    ]
+   ]
+  },
+  "RedenEindeArbeidsovereenkomst": {
+   "definitie": "De reden waarom een arbeidsovereenkomst is geëindigd.",
+   "waarden": [
+    [
+     "Vrijwillig vertrek",
+     "De werknemer heeft zelf ontslag genomen."
+    ],
+    [
+     "Pensioen",
+     "Pensionering, ook bij vervroegd uittreden."
+    ],
+    [
+     "Arbeidsongeschiktheid",
+     "Beëindiging wegens langdurige arbeidsongeschiktheid."
+    ],
+    [
+     "Reorganisatie",
+     "Boventalligheid of opheffing van de functie."
+    ],
+    [
+     "Einde tijdelijk contract",
+     "Het aflopen van een overeenkomst voor bepaalde tijd."
+    ],
+    [
+     "Ontslag door werkgever",
+     "Ontslag op initiatief van de werkgever, anders dan door reorganisatie."
+    ],
+    [
+     "Overlijden",
+     "Het overlijden van de werknemer."
+    ],
+    [
+     "Overig",
+     "Een andere of onbekende reden."
+    ]
+   ]
+  },
+  "BestemmingInzet": {
+   "definitie": "De organisatie waarvoor een inzet wordt verricht.",
+   "waarden": [
+    [
+     "Eigen organisatie",
+     "De inzet is voor de eigen organisatie."
+    ],
+    [
+     "Derden",
+     "De inzet is voor een andere organisatie, bijvoorbeeld bij detachering of dienstverlening aan een andere gemeente."
+    ]
+   ]
+  },
+  "Rolsoort": {
+   "definitie": "De soort rol die een werknemer vervult.",
+   "waarden": [
+    [
+     "Leidinggevende",
+     "Geeft leiding aan de eenheid en draagt personele verantwoordelijkheid."
+    ],
+    [
+     "Coördinerend",
+     "Stuurt werk aan zonder personele verantwoordelijkheid, zoals een coördinator, projectleider of meewerkend voorman."
+    ],
+    [
+     "Overig",
+     "Een andere rol."
+    ]
+   ]
+  },
+  "Werkomgeving": {
+   "definitie": "De omgeving waarin het werk van een functie zich hoofdzakelijk afspeelt.",
+   "waarden": [
+    [
+     "Binnendienst",
+     "Overwegend kantoor- of beeldschermwerk."
+    ],
+    [
+     "Buitendienst",
+     "Overwegend fysiek werk op locatie of in de buitenruimte, zoals groen, afval, reiniging, beheer en handhaving."
+    ],
+    [
+     "Gemengd",
+     "Een wezenlijk deel van beide."
+    ]
+   ]
+  },
+  "OrganisatorischeEenheidsoort": {
+   "definitie": "Het niveau van een organisatorische eenheid in de indeling van de organisatie.",
+   "waarden": [
+    [
+     "Concern",
+     "De organisatie als geheel."
+    ],
+    [
+     "Directie",
+     "Een directie of domein."
+    ],
+    [
+     "Afdeling",
+     "Een afdeling."
+    ],
+    [
+     "Team",
+     "Een team."
+    ],
+    [
+     "Griffie",
+     "De griffie; hoort bij de organisatie, maar staat buiten de ambtelijke lijn."
+    ],
+    [
+     "Overig",
+     "Een ander niveau."
+    ]
+   ]
+  },
+  "RedenEindeVerzuim": {
+   "definitie": "De reden waarom een verzuim is geëindigd.",
+   "waarden": [
+    [
+     "Hersteld",
+     "De werknemer heeft het werk volledig hervat."
+    ],
+    [
+     "Einde aanstelling",
+     "Het contract van de werknemer is geëindigd terwijl het verzuim liep."
+    ],
+    [
+     "Einde wachttijd",
+     "De wettelijke periode van loondoorbetaling bij ziekte is verstreken."
+    ],
+    [
+     "Overlijden",
+     "Het overlijden van de werknemer."
+    ],
+    [
+     "Overig",
+     "Een andere of onbekende reden."
+    ]
+   ]
+  },
+  "Verzuimsoort": {
+   "definitie": "De soort verzuim, voor zover een werkgever die mag vastleggen.",
+   "toelichting": "De waarden volgen wat een werkgever volgens de beleidsregels van de Autoriteit Persoonsgegevens over een ziekmelding mag vastleggen. Daarom is er geen waarde voor de medische oorzaak en geen onderscheid naar de afzonderlijke vangnetbepalingen. Alle waarden tellen als verzuim. Bij samenloop geldt de meest specifieke waarde.",
+   "waarden": [
+    [
+     "Ziekte",
+     "Verzuim door ziekte, niet vallend onder een van de andere waarden."
+    ],
+    [
+     "Ziekte onder vangnet Ziektewet",
+     "Verzuim waarvoor de werknemer onder een vangnetbepaling van de Ziektewet valt, zoals ziekte als gevolg van zwangerschap. Welke bepaling het is, wordt niet vastgelegd."
+    ],
+    [
+     "Arbeidsongeval",
+     "Verzuim dat verband houdt met een ongeval tijdens het werk."
+    ],
+    [
+     "Ongeval met aansprakelijke derde",
+     "Verzuim door een ongeval waarvoor een derde aansprakelijk kan zijn, bijvoorbeeld een verkeersongeval. Van belang voor het verhalen van loonkosten."
+    ],
+    [
+     "Overig",
+     "Een andere of onbekende soort."
+    ]
+   ]
+  },
+  "Verlofsoort": {
+   "definitie": "De soort verlof, naar de Wet arbeid en zorg en de cao.",
+   "waarden": [
+    [
+     "Vakantie",
+     "Vakantieverlof."
+    ],
+    [
+     "Zwangerschaps- en bevallingsverlof",
+     "Verlof rond zwangerschap en bevalling. Telt niet als verzuim."
+    ],
+    [
+     "Geboorteverlof",
+     "Verlof voor de partner na de geboorte, ook het aanvullend geboorteverlof."
+    ],
+    [
+     "Adoptie- en pleegzorgverlof",
+     "Verlof bij adoptie of opname van een pleegkind."
+    ],
+    [
+     "Ouderschapsverlof betaald",
+     "Het deel van het ouderschapsverlof waarvoor een uitkering geldt."
+    ],
+    [
+     "Ouderschapsverlof onbetaald",
+     "Het overige ouderschapsverlof."
+    ],
+    [
+     "Kortdurend zorgverlof",
+     "Verlof voor de noodzakelijke verzorging van een naaste."
+    ],
+    [
+     "Langdurend zorgverlof",
+     "Verlof bij een levensbedreigende ziekte of langdurige zorgbehoefte van een naaste."
+    ],
+    [
+     "Calamiteitenverlof",
+     "Kort verlof bij onvoorziene persoonlijke omstandigheden."
+    ],
+    [
+     "Onbetaald verlof",
+     "Onbetaald verlof op eigen verzoek."
+    ],
+    [
+     "Overig",
+     "Een andere soort verlof."
+    ]
+   ]
+  },
+  "Agressiesoort": {
+   "definitie": "De vorm van agressie of ongewenst gedrag bij een geweldsincident.",
+   "waarden": [
+    [
+     "Intimidatie",
+     "Intimidatie of bedreiging."
+    ],
+    [
+     "Pesten",
+     "Pesten."
+    ],
+    [
+     "Lichamelijk geweld",
+     "Lichamelijk geweld."
+    ],
+    [
+     "Ongewenste seksuele aandacht",
+     "Ongewenste seksuele aandacht."
+    ],
+    [
+     "Discriminatie",
+     "Discriminatie."
+    ]
+   ]
+  },
+  "AgressieVeroorzaker": {
+   "definitie": "De hoedanigheid van degene van wie de agressie bij een geweldsincident uitging.",
+   "waarden": [
+    [
+     "Klant",
+     "Een inwoner, klant of andere externe."
+    ],
+    [
+     "Collega",
+     "Een collega."
+    ],
+    [
+     "Leidinggevende",
+     "Een leidinggevende."
+    ],
+    [
+     "Anders",
+     "Iemand anders, of onbekend."
+    ]
+   ]
+  },
+  "Looncomponentsoort": {
+   "definitie": "Een bestanddeel van de loonsom.",
+   "waarden": [
+    [
+     "Salaris",
+     "Het salaris volgens schaal en periodiek."
+    ],
+    [
+     "Individueel keuzebudget",
+     "Het individueel keuzebudget."
+    ],
+    [
+     "Toeslag",
+     "Toeslagen en vergoedingen."
+    ],
+    [
+     "Sociale lasten",
+     "Wettelijke en andere sociale lasten voor rekening van de werkgever."
+    ],
+    [
+     "Pensioenpremie",
+     "Het werkgeversdeel van de pensioenpremie."
+    ],
+    [
+     "Overig",
+     "Een ander bestanddeel."
+    ]
+   ]
+  }
+ },
+ "associaties": [
+  [
+   "heeft aanstellingscontract",
+   "Werknemer",
+   "1",
+   "Aanstellingscontract",
+   "1..*",
+   "G",
+   "Het contract op grond waarvan de werknemer voor de organisatie werkt.",
+   "Was 'medewerker heeft dienstverband' naar Dienstverband."
+  ],
+  [
+   "is een",
+   "Arbeidsovereenkomst",
+   "",
+   "Aanstellingscontract",
+   "",
+   "N",
+   "Een arbeidsovereenkomst is een aanstellingscontract.",
+   "Generalisatie."
+  ],
+  [
+   "is een",
+   "Inhuurovereenkomst",
+   "",
+   "Aanstellingscontract",
+   "",
+   "N",
+   "Een inhuurovereenkomst is een aanstellingscontract.",
+   "Generalisatie."
+  ],
+  [
+   "is een",
+   "OverigeAanstelling",
+   "",
+   "Aanstellingscontract",
+   "",
+   "N",
+   "Een overige aanstelling is een aanstellingscontract.",
+   "Generalisatie."
+  ],
+  [
+   "conform functie",
+   "Aanstellingscontract",
+   "0..*",
+   "Functie",
+   "0..1",
+   "G",
+   "De functie die in het contract is overeengekomen.",
+   "Was 'dienstverband conform functie'; optioneel gemaakt, omdat een inhuurovereenkomst niet altijd een functie noemt."
+  ],
+  [
+   "heeft inzet",
+   "Aanstellingscontract",
+   "1",
+   "Inzet",
+   "0..*",
+   "G",
+   "De inzet die op grond van het contract wordt verricht.",
+   "Was 'aantal volgens inzet', waarbij een dienstverband naar precies een inzet verwees. Omgekeerd, zodat een contract meer inzetten kan hebben."
+  ],
+  [
+   "onderdeel van",
+   "Aanstellingscontract",
+   "0..*",
+   "OrganisatorischeEenheidHR",
+   "1..*",
+   "G",
+   "De eenheid of eenheden waartoe het contract organisatorisch behoort.",
+   "Verhuisd van Dienstverband."
+  ],
+  [
+   "toegewezen aan",
+   "Formatieplaats",
+   "0..*",
+   "Aanstellingscontract",
+   "0..*",
+   "G",
+   "Het contract waarmee de formatieplaats is bezet.",
+   "Verhuisd van Dienstverband."
+  ],
+  [
+   "is op vestiging",
+   "Aanstellingscontract",
+   "0..*",
+   "VestigingVanZaakbehandelendeOrganisatie",
+   "0..*",
+   "G",
+   "De vestiging waar de werknemer op grond van het contract werkt.",
+   "Verhuisd van Dienstverband."
+  ],
+  [
+   "geleverd via",
+   "Inhuurovereenkomst",
+   "0..*",
+   "Leverancier",
+   "0..1",
+   "N",
+   "De leverancier via wie de externe kracht wordt ingehuurd.",
+   "Verwijst naar Leverancier in Model Inkoop: het uitzendbureau, detacherings- of payrollbedrijf. Leeg bij een rechtstreekse opdracht aan een zelfstandige."
+  ],
+  [
+   "vastgelegd in",
+   "Inhuurovereenkomst",
+   "0..*",
+   "Contract",
+   "0..1",
+   "N",
+   "Het inkoopcontract waarin de inhuur is vastgelegd.",
+   "Verwijst naar Contract in Model Inkoop."
+  ],
+  [
+   "inzet bij",
+   "Inzet",
+   "0..*",
+   "OrganisatorischeEenheidHR",
+   "1",
+   "O",
+   "De organisatorische eenheid waar de inzet wordt verricht.",
+   ""
+  ],
+  [
+   "inzet voor functie",
+   "Inzet",
+   "0..*",
+   "Functie",
+   "1",
+   "G",
+   "De functie waarvoor de inzet wordt verricht.",
+   "Was een-op-een; een functie kent meer inzetten."
+  ],
+  [
+   "heeft",
+   "Werknemer",
+   "1..*",
+   "Rol",
+   "0..*",
+   "O",
+   "De rol die de werknemer vervult.",
+   ""
+  ],
+  [
+   "hoort bij",
+   "Rol",
+   "0..*",
+   "OrganisatorischeEenheidHR",
+   "0..1",
+   "O",
+   "De organisatorische eenheid waarbinnen de rol wordt vervuld.",
+   ""
+  ],
+  [
+   "functie van formatieplaats",
+   "Formatieplaats",
+   "0..*",
+   "Functie",
+   "1..*",
+   "O",
+   "De functie waarvoor de formatieplaats is vastgesteld.",
+   ""
+  ],
+  [
+   "onderdeel van",
+   "Formatieplaats",
+   "0..*",
+   "OrganisatorischeEenheidHR",
+   "1",
+   "G",
+   "De organisatorische eenheid waartoe de formatieplaats behoort.",
+   "De multipliciteit is hersteld: een eenheid heeft nul of meer formatieplaatsen."
+  ],
+  [
+   "gebaseerd op",
+   "Functie",
+   "0..*",
+   "NormProfiel",
+   "0..1",
+   "G",
+   "Het normprofiel waarop de functie is gebaseerd.",
+   "Was een-op-een; meer functies kunnen op hetzelfde normprofiel zijn gebaseerd."
+  ],
+  [
+   "onderdeel van",
+   "NormProfiel",
+   "1..*",
+   "Functiehuis",
+   "1",
+   "O",
+   "Het functiehuis waarvan het normprofiel deel uitmaakt.",
+   ""
+  ],
+  [
+   "heeft verzuim",
+   "Werknemer",
+   "1",
+   "Verzuim",
+   "0..*",
+   "O",
+   "Het verzuim van de werknemer.",
+   ""
+  ],
+  [
+   "soort verzuim",
+   "Verzuim",
+   "0..*",
+   "Verzuimsoort",
+   "1",
+   "V",
+   "De soort verzuim.",
+   "Vervalt: de soort verzuim is een kenmerk van Verzuim met een vaste waardelijst."
+  ],
+  [
+   "heeft verlof",
+   "Werknemer",
+   "1",
+   "Verlof",
+   "0..*",
+   "O",
+   "Het verlof van de werknemer.",
+   ""
+  ],
+  [
+   "soort verlof",
+   "Verlof",
+   "0..*",
+   "Verlofsoort",
+   "1",
+   "V",
+   "De soort verlof.",
+   "Vervalt: de soort verlof is een kenmerk van Verlof met een vaste waardelijst."
+  ],
+  [
+   "heeft ondergaan",
+   "Werknemer",
+   "0..*",
+   "Geweldsincident",
+   "0..*",
+   "G",
+   "Het geweldsincident waarbij de werknemer betrokken was.",
+   "Was naar precies een incident; een werknemer kan bij meer incidenten betrokken zijn."
+  ],
+  [
+   "hoort bij",
+   "Looncomponent",
+   "0..*",
+   "Arbeidsovereenkomst",
+   "1",
+   "N",
+   "De arbeidsovereenkomst waarvan de looncomponent deel van de loonsom is.",
+   ""
+  ],
+  [
+   "begroot voor",
+   "Opleidingsbudget",
+   "0..*",
+   "OrganisatorischeEenheidHR",
+   "1",
+   "N",
+   "De organisatorische eenheid waarvoor het opleidingsbudget is begroot.",
+   ""
+  ]
+ ]
+}
