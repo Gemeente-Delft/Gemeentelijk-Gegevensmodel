@@ -1,0 +1,670 @@
+GGM-klasse,GGM-attribuut,GGM-datatype,uitkomst,matchniveau,IMBOR 2025-klasse,IMBOR 2025-attribuut,IMBOR-datatype,gelijkenis omschrijving,GUID blijft,migratie,herkomst
+Aansluitput,aansluitpunt,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Aansluitpunt` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Aansluitput,risicogebied,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Risicogebied`,IMBOR (naam komt voor in IMBOR 2025)
+Aansluitput,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Afvalbak,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Afvalbak,typePlus,enum_TypePlus,vervalt,geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Bak,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bak,breedte,integer,0.403,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bak,diameter,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Afsluitpaal`; zelfde naam in IMBOR 2025 op `Bolder`; zelfde naam in IMBOR 2025 op `Boomrooster`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Deksel`; zelfde naam in IMBOR 2025 op `Dispenser hondenpoepzakjes`,IMBOR (naam komt voor in IMBOR 2025)
+Bak,gewichtLeeg,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bak,gewicht leeg,integer,0.85,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bak,gewichtVol,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bak,gewicht vol,integer,0.909,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bak,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bak,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bak,inhoud,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bak,inhoud,integer,0.612,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bak,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Bak,kwaliteitsniveauActueel,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Bak,kwaliteitsniveauGewenst,enum_KwaliteitsniveauGewenst,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Bak,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bak,lengte,integer,0.538,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bak,materiaal,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Bak,verplaatsbaar,Boolean,blijft (tegenhanger in IMBOR 2025),guid,Bak,verplaatsbaar,boolean,1.0,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bak,vorm,enum_Vorm,blijft (tegenhanger in IMBOR 2025),guid,Bak,vorm,enum_BakVorm,0.568,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bank,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Bank,typePlus,enum_TypePlus,vervalt,geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Bemalingsgebied,rioleringsgebied,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Rioleringsgebied`,IMBOR (naam komt voor in IMBOR 2025)
+Bergingsbassin,bergendVermogen,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bergingsbassin,bergend vermogen,integer,0.919,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bergingsbassin,pompLedigingsVoorziening,GUID,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: LedigingsVoorziening)
+Bergingsbassin,pompSpoelVoorziening,GUID,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: SpoelVoorziening)
+Bergingsbassin,spoelleiding,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Spoelleiding`,IMBOR (naam komt voor in IMBOR 2025)
+Bergingsbassin,vorm,enum_Vorm,blijft (tegenhanger in IMBOR 2025),guid,Bouwwerk,vorm,enum_BouwwerkVorm,0.568,ja,wordt `vorm` op `Bouwwerk` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Boom,beleidsstatus,enum_Beleidsstatus,vervalt,geen,,,,,,"Opvolger lijkt `boombeleidsstatus`, maar de waardenlijst is geheel anders (Beleidsklasse I-IV); waarden handmatig omzetten.",IMBOR (naam komt voor in IMBOR 2022)
+Boom,beoogdeOmlooptijd,enum_BeoogdeOmlooptijd,vervalt,geen,,,,,,Gesplitst in `beoogde omloop boom (regulier)` en `beoogde omloop boom (snelgroeiend)`.,IMBOR (naam komt voor in IMBOR 2022)
+Boom,boombeeld,enum_Boombeeld,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,boombeschermer,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Boombeschermer`,IMBOR (naam komt voor in IMBOR 2025)
+Boom,boomgroep,enum_Boomgroep,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,boomhoogteActueel,Integer,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,boomhoogteklasseActueel,enum_BoomhoogteklasseActueel,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,boomhoogteklasseEindebeeld,enum_BoomhoogteklasseActueel,blijft (tegenhanger in IMBOR 2025),beoordeeld,Boom,boomhoogteklasse eindbeeld,enum_BoomBoomhoogteklasseEindbeeld,0.463,ja,wordt `boomhoogteklasse eindbeeld`,IMBOR (tegenhanger in IMBOR 2025)
+Boom,boomspiegel,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Boomspiegel`,IMBOR (naam komt voor in IMBOR 2025)
+Boom,boomTypeBeschermingsstatusPlus,TypeBeschermingsstatusPlus,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Boom,boomvoorziening,enum_Boomvoorziening,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Boomvoorziening-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Boom,controlefrequentie,enum_Controlefrequentie,vervalt,geen,,,,,,Mogelijk `controlefrequentie veiligheid` (boomveiligheidscontrole); waardenlijst is korter.; zelfde naam in IMBOR 2025 op `Groenobject`,IMBOR (naam komt voor in IMBOR 2025)
+Boom,feestverlichting,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Feestverlichting`,IMBOR (naam komt voor in IMBOR 2025)
+Boom,groeifase,enum_Groeifase,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,groeiplaatsinrichting,GUID,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Groeiplaats`,IMBOR (naam komt voor in IMBOR 2025)
+Boom,herplantplicht,Boolean,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,kiemjaar,Integer,blijft (tegenhanger in IMBOR 2025),beoordeeld,Boom,kiemjaar (boom),N4,0.411,ja,wordt `kiemjaar (boom)`,IMBOR (tegenhanger in IMBOR 2025)
+Boom,kroondiameterklasseActueel,enum_KroondiameterklasseActueel,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,kroondiameterklasseEindebeeld,enum_KroondiameterklasseActueel,blijft (tegenhanger in IMBOR 2025),beoordeeld,Boom,boomkroondiameterklasse eindbeeld,enum_BoomBoomkroondiameterklasseEindbeeld,0.392,ja,wordt `boomkroondiameterklasse eindbeeld`,IMBOR (tegenhanger in IMBOR 2025)
+Boom,kroonvolume,Integer,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,leeftijd,Integer,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,meerstammig,Boolean,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,monetaireBoomwaarde,Bedrag,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,snoeifase,enum_Snoeifase,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,stamdiameter,Integer,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,stamdiameterklasse,enum_Stamdiameterklasse,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,takvrijeRuimteTotGebouw,Integer,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,takvrijeStam,enum_TakvrijeStam,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,takvrijeZonePrimair,Integer,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,takvrijeZoneSecundair,Integer,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,transponder,CharacterString,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Straatmeubilair`,IMBOR (naam komt voor in IMBOR 2025)
+Boom,type,enum_Type,vervalt,geen,,,,,,"Zie ook `boomtype` (Niet vrij uitgroeiend, Vrij uitgroeiend, Vormboom ...).; In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.",IMBOR (naam komt voor in IMBOR 2022)
+Boom,typeBeschermingsstatus,enum_TypeBeschermingsstatus,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: Beschermingsstatus)
+Boom,typeOmgevingsrisicoklasse,enum_TypeOmgevingsrisicoklasse,blijft (tegenhanger in IMBOR 2025),beoordeeld,Boom,omgevingsrisicoklasse veiligheid,enum_BoomOmgevingsrisicoklasseVeiligheid,0.28,ja,wordt `omgevingsrisicoklasse veiligheid`,IMBOR (tegenhanger in IMBOR 2025)
+Boom,typePlus,enum_TypePlus,vervalt,geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Boom,typeVermeerderingsvorm,enum_TypeVermeerderingsvorm,blijft (tegenhanger in IMBOR 2025),beoordeeld,Boom,vermeerderingsvorm (boom),enum_BoomVermeerderingsvorm(boom),1.0,ja,wordt `vermeerderingsvorm (boom)`,IMBOR (tegenhanger in IMBOR 2025)
+Boom,veiligheidsklasseBoom,enum_Boomveiligheidsklasse,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Boom,verplant,Boolean,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Boom,verplantbaar,Boolean,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Boom,vrijeDoorrijhoogte,enum_VrijeDoorrijhoogte,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Boom,vrijeDoorrijhoogtePrimair,enum_VrijeDoorrijhoogte,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Boom,vrijeDoorrijhoogteSecundair,enum_VrijeDoorrijhoogte,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Boom,vrijeTakval,enum_VrijeTakval,blijft (tegenhanger in IMBOR 2025),beoordeeld,Boom,vrije takval (RAW),enum_BoomVrijeTakval(RAW),0.508,ja,wordt `vrije takval (RAW)`,IMBOR (tegenhanger in IMBOR 2025)
+Bord,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bord,breedte,integer,0.403,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bord,diameter,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bord,diameter,integer,0.602,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bord,drager,GUID,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Bord,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bord,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bord,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Bord,lengte,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Compartiment`; zelfde naam in IMBOR 2025 op `Constructielaag`; zelfde naam in IMBOR 2025 op `Constructieonderdeel`,IMBOR (naam komt voor in IMBOR 2025)
+Bord,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Bord,materiaal,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Bord,vorm,enum_Vorm,blijft (tegenhanger in IMBOR 2025),guid,Bord,vorm,enum_BordVorm,0.568,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bouwwerk,aanleghoogte,Integer,blijft (tegenhanger in IMBOR 2025),naam,Constructie,aanleghoogte,integer,0.899,"nee, zelfde attribuut als Kunstwerk.aanleghoogte",wordt `aanleghoogte` op `Constructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Bouwwerk,bouwwerkMateriaal,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Bouwwerk,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bouwwerk,breedte,integer,0.403,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bouwwerk,fabrikant,enum_Fabrikant,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Fabrikant` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Bouwwerk,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bouwwerk,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bouwwerk,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Bouwwerk,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bouwwerk,lengte,integer,0.538,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bouwwerk,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Bouwwerk,oppervlakte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Bouwwerk,oppervlakte,integer,0.654,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Bouwwerk,typeFundering,enum_TypeFundering,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: FunderingType)
+Drainageput,risicogebied,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Risicogebied`,IMBOR (naam komt voor in IMBOR 2025)
+Drainageput,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Ecoduct,aantalOverspanningen,Integer,blijft (tegenhanger in IMBOR 2025),naam,Overbrugging,aantal overspanningen,integer,0.271,"nee, zelfde attribuut als Viaduct.aantalOverspanningen",wordt `aantal overspanningen` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Ecoduct,draagvermogen,Integer,blijft (tegenhanger in IMBOR 2025),naam,Overbrugging,draagvermogen,integer,0.615,"nee, zelfde attribuut als Flyover.draagvermogen",wordt `draagvermogen` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Ecoduct,maximaalToelaatbaarVoertuiggewicht,Integer,blijft (tegenhanger in IMBOR 2025),guid,Overbrugging,maximaal toelaatbaar voertuiggewicht,integer,0.462,ja,wordt `maximaal toelaatbaar voertuiggewicht` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Ecoduct,maximaleAsbelasting,Integer,blijft (tegenhanger in IMBOR 2025),naam,Overbrugging,maximale asbelasting,integer,0.507,"nee, zelfde attribuut als Flyover.maximaleAsbelasting",wordt `maximale asbelasting` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Ecoduct,maximaleOverspanning,Integer,blijft (tegenhanger in IMBOR 2025),naam,Overbrugging,maximale overspanning,integer,0.553,"nee, zelfde attribuut als Flyover.maximaleOverspanning",wordt `maximale overspanning` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Ecoduct,overbruggingsobjectDoorrijopening,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Ecoduct,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Ecoduct,zwaarsteVoertuig,Integer,blijft (tegenhanger in IMBOR 2025),beoordeeld,Overbrugging,referentie zwaarste voertuig,integer,0.947,ja,wordt `referentie zwaarste voertuig` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Fietsparkeervoorziening,aantalParkeerplaatsen,Integer,blijft (tegenhanger in IMBOR 2025),guid,Fietsparkeervoorziening,aantal parkeerplaatsen,integer,0.486,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Fietsparkeervoorziening,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Fietsparkeervoorziening,typePlus,enum_TypePlus,vervalt,geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Filterput,drain,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Drain`,IMBOR (naam komt voor in IMBOR 2025)
+Filterput,risicogebied,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Risicogebied`,IMBOR (naam komt voor in IMBOR 2025)
+Flyover,aantalOverspanningen,Integer,blijft (tegenhanger in IMBOR 2025),naam,Overbrugging,aantal overspanningen,integer,0.271,"nee, zelfde attribuut als Viaduct.aantalOverspanningen",wordt `aantal overspanningen` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Flyover,belastingklasseNieuw,enum_BelastingklasseNieuw,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,IMBOR 2025 kent `originele belastingklasse` en `herbeoordeelde belastingklasse` met één waardenlijst; per object bepalen welke van toepassing is.,niet gevonden in IMBOR 2022 of 2025
+Flyover,belastingklasseOud,enum_BelastingklasseOud,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,IMBOR 2025 kent `originele belastingklasse` en `herbeoordeelde belastingklasse` met één waardenlijst; per object bepalen welke van toepassing is.,niet gevonden in IMBOR 2022 of 2025
+Flyover,draagvermogen,Integer,blijft (tegenhanger in IMBOR 2025),guid,Overbrugging,draagvermogen,integer,0.615,ja,wordt `draagvermogen` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Flyover,maximaalToelaatbaarVoertuiggewicht,Integer,blijft (tegenhanger in IMBOR 2025),naam,Overbrugging,maximaal toelaatbaar voertuiggewicht,integer,0.462,"nee, zelfde attribuut als Ecoduct.maximaalToelaatbaarVoertuiggewicht",wordt `maximaal toelaatbaar voertuiggewicht` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Flyover,maximaleAsbelasting,Integer,blijft (tegenhanger in IMBOR 2025),guid,Overbrugging,maximale asbelasting,integer,0.507,ja,wordt `maximale asbelasting` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Flyover,maximaleOverspanning,Integer,blijft (tegenhanger in IMBOR 2025),guid,Overbrugging,maximale overspanning,integer,0.553,ja,wordt `maximale overspanning` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Flyover,overbruggingsobjectDoorrijopening,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Flyover,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Flyover,zwaarsteVoertuig,Integer,blijft (tegenhanger in IMBOR 2025),beoordeeld,Overbrugging,referentie zwaarste voertuig,integer,0.947,"nee, zelfde attribuut als Ecoduct.zwaarsteVoertuig",wordt `referentie zwaarste voertuig` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Geluidsscherm,aantalDeuren,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Geluidsscherm,aantalPanelen,Integer,blijft (tegenhanger in IMBOR 2025),guid,Geluidsscherm,aantal panelen,integer,0.456,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Geluidsscherm,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Gemaal,aantalBedrijfsaansluitingen,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Gemaal,aantalHuisaansluitingen,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Gemaal,aantalPompen,Integer,blijft (tegenhanger in IMBOR 2025),guid,Gemaal,aantal pompen,integer,0.446,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Gemaal,bedienaar,enum_Bedienaar,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Bedienaar` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Gemaal,effectieveGemaalcapaciteit,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,Dichtstbijzijnde opvolger is `gemaalcapaciteit`; daarnaast bestaat `ontwerpcapaciteit`.,niet gevonden in IMBOR 2022 of 2025
+Gemaal,hijsinrichting,Boolean,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Hijsinrichting`,IMBOR (naam komt voor in IMBOR 2025)
+Gemaal,lanceerinrichting,Boolean,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Gemaal,pompenInSamenloop,Boolean,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Gemaal,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Gemaal,veiligheidsrooster,Boolean,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Veiligheidsrooster`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,aantalObstakels,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Gras- en kruidachtigen`; zelfde naam in IMBOR 2025 op `Planten`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,aantalZijden,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Gevelgroen`; zelfde naam in IMBOR 2025 op `Haag`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,afvoeren,Boolean,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Groenbeheer-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,bereikbaarheid,enum_Bereikbaarheid,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Bereikbaarheid-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,bergendVermogen,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Bergbezinkbassin`; zelfde naam in IMBOR 2025 op `Bergingsbassin`; zelfde naam in IMBOR 2025 op `Constructielaag`; zelfde naam in IMBOR 2025 op `Greppel`; zelfde naam in IMBOR 2025 op `Infiltratiereservoir`; zelfde naam in IMBOR 2025 op `Vegetatiedak`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,bewerkingspercentage,Integer,blijft (tegenhanger in IMBOR 2025),guid,Groenobject,bewerkingspercentage,integer,0.935,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Groenobject,BGTFysiekVoorkomen,CharacterString,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Groenobject,bollen,Boolean,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Groenobject,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Groenobject,breedte,integer,0.403,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Groenobject,breedteklasseHaag,enum_BreedteklasseHaag,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Haag`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,BVC,Boolean,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Groenobject,cultuurhistorischWaardevol,enum_CultuurhistorischWaardevol,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,draagkrachtig,Boolean,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Agrarisch grasland`; zelfde naam in IMBOR 2025 op `Gras- en kruidachtigen`; zelfde naam in IMBOR 2025 op `Natuurlijk grasland`; zelfde naam in IMBOR 2025 op `Onverhard`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,ecologischBeheer,Boolean,blijft (tegenhanger in IMBOR 2025),guid,Groenobject,ecologisch beheer,boolean,0.268,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Groenobject,fysiekVoorkomenIMGeo,CharacterString,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: IMGeoFysiekVoorkomen)
+Groenobject,gewenstSluitingspercentage,Sluitingspercentage,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Gras- en kruidachtigen`; zelfde naam in IMBOR 2025 op `Planten`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,groenobjectBereikbaarheidPlus,BereikbaarheidPlus,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Groenobject,groenobjectConstructielaag,CharacterString,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: Constructielaag groenobject)
+Groenobject,groenobjectRand,CharacterString,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: Rand groenobject)
+Groenobject,groenobjectSoortnaam,enum_Soortnaam,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: Soortnaam groenobject)
+Groenobject,haagvoetLengte,Integer,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: lengte haagvoet)
+Groenobject,haagvoetOppervlakte,Integer,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: oppervlakte haagvoet)
+Groenobject,herplantplicht,Boolean,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Groenobject,hoogte,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Bordopschrift` (buiten de afbakening); zelfde naam in IMBOR 2025 op `Bos`; zelfde naam in IMBOR 2025 op `Bosplantsoen`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,hoogteklasseHaag,enum_HoogteklasseHaag,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Haag`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,knipfrequentie,Frequentie,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Groenobject,knipoppervlakte,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Gevelgroen`; zelfde naam in IMBOR 2025 op `Haag`; zelfde naam in IMBOR 2025 op `Klimplant`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,kwaliteitsniveauActueel,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Groenobject,kwaliteitsniveauGewenst,enum_KwaliteitsniveauGewenst,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Groenobject,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Groenobject,lengte,integer,0.538,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Groenobject,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,maaifrequentie,Frequentie,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Groenobject,maximaleValhoogte,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Gras- en kruidachtigen`; zelfde naam in IMBOR 2025 op `Verharding`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,objectnummer,CharacterString,blijft (tegenhanger in IMBOR 2025),beoordeeld,ReëelObject,nummer,Varchar,1.0,ja,wordt `nummer` op `ReëelObject` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Groenobject,obstakels,Boolean,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Gras- en kruidachtigen`; zelfde naam in IMBOR 2025 op `Planten`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,omtrek,Integer,blijft (tegenhanger in IMBOR 2025),guid,Groenobject,omtrek,integer,0.5,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Groenobject,ondergroei,enum_Ondergroei,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Bosplantsoen`; zelfde naam in IMBOR 2025 op `Haag`; zelfde naam in IMBOR 2025 op `Struiken`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,oppervlakte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Groenobject,oppervlakte,integer,0.654,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Groenobject,opTalud,Boolean,blijft (tegenhanger in IMBOR 2025),guid,Groenobject,op talud,boolean,1.0,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Groenobject,taludsteilte,enum_Taludsteilte,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Agrarisch grasland`; zelfde naam in IMBOR 2025 op `Gras- en kruidachtigen`; zelfde naam in IMBOR 2025 op `Natuurlijk grasland`; zelfde naam in IMBOR 2025 op `Planten`; zelfde naam in IMBOR 2025 op `Struiken`; zelfde naam in IMBOR 2025 op `Verharding`,IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Groenobject,typeBewerking,enum_TypeBewerking,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Groenbeheer-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Groenobject,typeOmgevingsrisicoklasse,enum_TypeOmgevingsrisicoklasse,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: Omgevingsrisicoklasse)
+Groenobject,typePlus,enum_TypePlus,vervalt,geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Groenobject,typePlus2,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Groenobject,veiligheidsklasseBoom,enum_Boomveiligheidsklasse,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Infiltratieput,porositeit,Integer,blijft (tegenhanger in IMBOR 2025),guid,Infiltratieput,porositeit,integer,0.841,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Infiltratieput,risicogebied,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Risicogebied`,IMBOR (naam komt voor in IMBOR 2025)
+Installatie,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Installatie,breedte,integer,0.403,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Installatie,EANCode,CharacterString,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Communicatie-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Installatie,fabrikant,enum_Fabrikant,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Fabrikant` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Installatie,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Installatie,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Installatie,inbelgegevens,CharacterString,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Communicatie-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Installatie,installateur,CharacterString,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Installateur` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Installatie,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Installatie,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Installatie,lengte,integer,0.538,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Installatie,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Installatie,typeCommunicatie,enum_TypeCommunicatie,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Communicatiemodule`,IMBOR (naam komt voor in IMBOR 2025)
+Kademuur,belastingklasseNieuw,enum_BelastingklasseNieuw,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,IMBOR 2025 kent `originele belastingklasse` en `herbeoordeelde belastingklasse` met één waardenlijst; per object bepalen welke van toepassing is.,niet gevonden in IMBOR 2022 of 2025
+Kademuur,belastingklasseOud,enum_BelastingklasseOud,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,IMBOR 2025 kent `originele belastingklasse` en `herbeoordeelde belastingklasse` met één waardenlijst; per object bepalen welke van toepassing is.,niet gevonden in IMBOR 2022 of 2025
+Kademuur,grijpstenen,Boolean,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kademuur,hoogteBovenkantKademuur,Integer,blijft (tegenhanger in IMBOR 2025),guid,Kademuur,hoogte bovenkant kademuur,integer,0.897,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Kademuur,materiaalBovenkantKademuur,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kademuur,oppervlakteBovenkantKademuur,Integer,blijft (tegenhanger in IMBOR 2025),guid,Kademuur,oppervlakte bovenkant kademuur,integer,0.986,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Kademuur,reddingslijn,Boolean,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Reddingslijn`,IMBOR (naam komt voor in IMBOR 2025)
+Kademuur,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Kademuur,typeBovenkantKademuur,enum_TypeBovenkantKademuur,blijft (tegenhanger in IMBOR 2025),guid,Kademuur,type bovenkant kademuur,enum_KademuurTypeBovenkantKademuur,1.0,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Kademuur,typeFundering,enum_TypeFundering,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: FunderingType)
+Kademuur,typeVerankering,CharacterString,blijft (tegenhanger in IMBOR 2025),guid,Kademuur,type verankering,enum_InfrastructureelKunstwerkTypeVerankering,1.0,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Kast,aantalDeuren,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kast,adresTelecom,GUID,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kast,BAGCode,GUID,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kast,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Kast,breedte,integer,0.403,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Kast,EANCode,CharacterString,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Communicatie-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kast,fabrikant,enum_Fabrikant,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Fabrikant` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kast,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Kast,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Kast,inbelgegevens,CharacterString,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Communicatie-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kast,installateur,enum_Installateur,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Installateur` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kast,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kast,kleur,Kleuren,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Kleur-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kast,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Kast,lengte,integer,0.538,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Kast,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kast,typeCommunicatie,enum_TypeCommunicatie,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Communicatiemodule`,IMBOR (naam komt voor in IMBOR 2025)
+Kast,typeFundering,enum_TypeFundering,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: FunderingType)
+Kast,typeSlot,enum_TypeSlot,blijft (tegenhanger in IMBOR 2025),guid,Kast,type slot,enum_KastTypeSlot,0.547,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Kast,vermogen,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Aansluitvoorziening`; zelfde naam in IMBOR 2025 op `Lichtbron`; zelfde naam in IMBOR 2025 op `Voorschakelapparaat`,IMBOR (naam komt voor in IMBOR 2025)
+Keermuur,belastingklasseNieuw,enum_BelastingklasseNieuw,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,IMBOR 2025 kent `originele belastingklasse` en `herbeoordeelde belastingklasse` met één waardenlijst; per object bepalen welke van toepassing is.,niet gevonden in IMBOR 2022 of 2025
+Keermuur,belastingklasseOud,enum_BelastingklasseOud,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,IMBOR 2025 kent `originele belastingklasse` en `herbeoordeelde belastingklasse` met één waardenlijst; per object bepalen welke van toepassing is.,niet gevonden in IMBOR 2022 of 2025
+Keermuur,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Klimplant,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Klimplant,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Klimplant,knipfrequentie,Frequentie,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Klimplant,knipoppervlakte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Klimplant,knipoppervlakte,integer,0.969,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Klimplant,ondersteuningsvorm,enum_Ondersteuningsvorm,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Klimplant,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Kolk,bereikbaarheidKolk,enum_BereikbaarheidKolk,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kolk,risicogebied,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Risicogebied`,IMBOR (naam komt voor in IMBOR 2025)
+Kolk,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Kunstwerk,aanleghoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Constructie,aanleghoogte,integer,0.899,ja,wordt `aanleghoogte` op `Constructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,antiGraffitiVoorziening,Boolean,blijft (tegenhanger in IMBOR 2025),naam,Kunstwerk,anti-graffiti voorziening,boolean,0.371,"nee, zelfde attribuut als Overbruggingsobject.antiGraffitiVoorziening",,IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,bereikbaarheid,enum_Bereikbaarheid,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Bereikbaarheid-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kunstwerk,breedte,Integer,blijft (tegenhanger in IMBOR 2025),naam,Kunstwerk,breedte,integer,0.403,"nee, zelfde attribuut als Overbruggingsobject.breedte",,IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,constructietype,enum_Constructietype,blijft (tegenhanger in IMBOR 2025),guid,Kunstwerk,constructietype,enum_FysiekObjectConstructietype,0.653,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,gewicht,Integer,blijft (tegenhanger in IMBOR 2025),guid,Kunstwerk,gewicht,integer,0.523,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),naam,Kunstwerk,hoogte,integer,0.521,"nee, zelfde attribuut als Overbruggingsobject.hoogte",,IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,installateur,enum_Installateur,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Installateur` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kunstwerk,jaarConserveren,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kunstwerk,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kunstwerk,jaarRenovatie,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Onderhoud-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kunstwerk,jaarVervanging,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kunstwerk,kilometreringBegin,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Beweegbare brug`; zelfde naam in IMBOR 2025 op `Duiker`; zelfde naam in IMBOR 2025 op `Ecoduct`; zelfde naam in IMBOR 2025 op `Flyover`; zelfde naam in IMBOR 2025 op `Ondertunneling`; zelfde naam in IMBOR 2025 op `Sifon`,IMBOR (naam komt voor in IMBOR 2025)
+Kunstwerk,kilometreringEinde,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kunstwerk,kleur,Kleuren,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Kleur-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kunstwerk,kunstwerkBereikbaarheidPlus,BereikbaarheidPlus,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kunstwerk,kunstwerkMateriaal,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kunstwerk,kwaliteitsniveauActueel,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kunstwerk,kwaliteitsniveauGewenst,enum_KwaliteitsniveauGewenst,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kunstwerk,lengte,Integer,blijft (tegenhanger in IMBOR 2025),naam,Kunstwerk,lengte,integer,0.538,"nee, zelfde attribuut als Overbruggingsobject.lengte",,IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kunstwerk,looprichel,Boolean,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Kunstwerk,minimumConditiescore,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Kunstwerk,monument,Boolean,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Kunstwerk,monumentnummer,CharacterString,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Monument-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kunstwerk,objectnaam,CharacterString,blijft (tegenhanger in IMBOR 2025),beoordeeld,ReëelObject,naam,Varchar,1.0,"nee, zelfde attribuut als Zwembadgebouw.naam",wordt `naam` op `ReëelObject` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,objectnummer,CharacterString,blijft (tegenhanger in IMBOR 2025),beoordeeld,ReëelObject,nummer,Varchar,1.0,"nee, zelfde attribuut als Groenobject.objectnummer",wordt `nummer` op `ReëelObject` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,onderhoudsregime,enum_Onderhoudsregime,blijft (tegenhanger in IMBOR 2025),naam,Kunstwerk,onderhoudsregime,enum_KunstwerkOnderhoudsregime,0.521,"nee, zelfde attribuut als Overbruggingsobject.onderhoudsregime",,IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,oppervlakte,Integer,blijft (tegenhanger in IMBOR 2025),naam,Kunstwerk,oppervlakte,integer,0.654,"nee, zelfde attribuut als Overbruggingsobject.oppervlakte",,IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,orientatie,enum_Oriëntatie,blijft (tegenhanger in IMBOR 2025),guid,Kunstwerk,oriëntatie,enum_KunstwerkOriëntatie,0.77,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Kunstwerk,technischeLevensduur,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Onderhoud-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kunstwerk,typeFundering,enum_TypeFundering,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: FunderingType)
+Kunstwerk,typeMonument,enum_TypeMonument,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Monument-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kunstwerk,vervangingswaarde,Bedrag,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Aanschaf-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Kunstwerk,wegnummer,CharacterString,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Leiding,afwijkendeDieptelegging,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `IMKL-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Leiding,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Leiding,breedte,integer,0.403,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Leiding,diameter,Integer,blijft (tegenhanger in IMBOR 2025),guid,Leiding,diameter,integer,0.602,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Leiding,diepte,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Aardingskabel`; zelfde naam in IMBOR 2025 op `Bliksemafleidingskabel`; zelfde naam in IMBOR 2025 op `Combikabel`; zelfde naam in IMBOR 2025 op `Constructieonderdeel`; zelfde naam in IMBOR 2025 op `Datakabel`; zelfde naam in IMBOR 2025 op `Groeiplaats`,IMBOR (naam komt voor in IMBOR 2025)
+Leiding,eisVoorzorgsmaatregel,CharacterString,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `IMKL-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Leiding,geoNauwkeurigheidXY,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Leiding,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Leiding,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Leiding,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Leiding,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Leiding,lengte,integer,0.538,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Leiding,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Leiding,materiaal,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Leiding,themaIMKL,enum_IMKLThema,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Leiding,verhoogdRisico,Boolean,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `IMKL-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Overbruggingsobject,aanleghoogte,Integer,blijft (tegenhanger in IMBOR 2025),naam,Constructie,aanleghoogte,integer,0.899,"nee, zelfde attribuut als Kunstwerk.aanleghoogte",wordt `aanleghoogte` op `Constructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Overbruggingsobject,antiGraffitiVoorziening,Boolean,blijft (tegenhanger in IMBOR 2025),guid,Kunstwerk,anti-graffiti voorziening,boolean,0.371,ja,wordt `anti-graffiti voorziening` op `Kunstwerk` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Overbruggingsobject,bereikbaarheid,enum_Bereikbaarheid,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Bereikbaarheid-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Overbruggingsobject,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Kunstwerk,breedte,integer,0.403,ja,wordt `breedte` op `Kunstwerk` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Overbruggingsobject,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Kunstwerk,hoogte,integer,0.521,ja,wordt `hoogte` op `Kunstwerk` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Overbruggingsobject,installateur,enum_Installateur,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Installateur` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Overbruggingsobject,jaarConserveren,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Overbruggingsobject,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Overbruggingsobject,jaarRenovatie,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Onderhoud-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Overbruggingsobject,jaarVervanging,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Overbruggingsobject,kleur,Kleuren,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Kleur-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Overbruggingsobject,kwaliteitsniveauActueel,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Overbruggingsobject,kwaliteitsniveauGewenst,enum_KwaliteitsniveauGewenst,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Overbruggingsobject,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Kunstwerk,lengte,integer,0.538,ja,wordt `lengte` op `Kunstwerk` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Overbruggingsobject,looprichel,Boolean,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Overbruggingsobject,minimumConditiescore,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Overbruggingsobject,onderhoudsregime,enum_Onderhoudsregime,blijft (tegenhanger in IMBOR 2025),guid,Kunstwerk,onderhoudsregime,enum_KunstwerkOnderhoudsregime,0.521,ja,wordt `onderhoudsregime` op `Kunstwerk` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Overbruggingsobject,oppervlakte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Kunstwerk,oppervlakte,integer,0.654,ja,wordt `oppervlakte` op `Kunstwerk` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Overbruggingsobject,overbruggingsobjectMateriaal,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Overbruggingsobject,overbruggingsobjectModaliteit,Modaliteit,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: Modaliteit)
+Overbruggingsobject,technischeLevensduur,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Onderhoud-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Overbruggingsobject,typeFundering,enum_TypeFundering,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: FunderingType)
+Overbruggingsobject,vervangingswaarde,Bedrag,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Aanschaf-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Overstortconstructie,bassin,GUID,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Overstortconstructie,drempelbreedte,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Overstortdrempel`; zelfde naam in IMBOR 2025 op `Stuwmuur`,IMBOR (naam komt voor in IMBOR 2025)
+Overstortconstructie,drempelniveau,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Overstortdrempel`; zelfde naam in IMBOR 2025 op `Stuwmuur`,IMBOR (naam komt voor in IMBOR 2025)
+Overstortconstructie,klep,Boolean,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Overstortconstructie,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Overstortconstructie,vormDrempel,enum_Vorm,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: DrempelVorm)
+Overstortconstructie,waking,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Paal,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Paalconstructie,breedte,integer,0.403,ja,wordt `breedte` op `Paalconstructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Paal,diameter,Integer,blijft (tegenhanger in IMBOR 2025),guid,Paalconstructie,diameter,integer,0.602,ja,wordt `diameter` op `Paalconstructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Paal,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Paalconstructie,hoogte,integer,0.521,ja,wordt `hoogte` op `Paalconstructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Paal,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Paal,kwaliteitsniveauActueel,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Paal,kwaliteitsniveauGewenst,enum_KwaliteitsniveauGewenst,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Paal,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Paalconstructie,lengte,integer,0.538,ja,wordt `lengte` op `Paalconstructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Paal,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Paal,materiaal,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Paal,vorm,enum_Vorm,blijft (tegenhanger in IMBOR 2025),guid,Paalconstructie,vorm,enum_PaalconstructieVorm,0.568,ja,wordt `vorm` op `Paalconstructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Pomp,aanslagniveau,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,Gesplitst in `aanslagniveau bovenstrooms` en `aanslagniveau benedenstrooms`.,niet gevonden in IMBOR 2022 of 2025
+Pomp,beginstandDraaiurenteller,Integer,blijft (tegenhanger in IMBOR 2025),guid,Pomp,beginstand draaiurenteller,integer,0.457,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Pomp,besturingskast,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Besturingskast`,IMBOR (naam komt voor in IMBOR 2025)
+Pomp,laatsteStandDraaiurenteller,Integer,blijft (tegenhanger in IMBOR 2025),guid,Pomp,laatste stand draaiurenteller,integer,0.603,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Pomp,laatsteStandkWhTeller,Integer,blijft (tegenhanger in IMBOR 2025),guid,Pomp,laatste stand kwh-teller,integer,0.536,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Pomp,levensduur,Integer,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Levensduur` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Pomp,model,CharacterString,blijft (tegenhanger in IMBOR 2025),beoordeeld,Installatie,modelnaam,enum_FysiekObjectModelnaam,0.729,ja,wordt `modelnaam` op `Installatie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Pomp,motorvermogen,Integer,blijft (tegenhanger in IMBOR 2025),guid,Pomp,motorvermogen,integer,0.589,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Pomp,onderdeelMetPomp,GUID,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Pomp,ontwerpcapaciteit,Integer,blijft (tegenhanger in IMBOR 2025),guid,Pomp,ontwerpcapaciteit,integer,0.936,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Pomp,pompcapaciteit,Integer,blijft (tegenhanger in IMBOR 2025),guid,Pomp,pompcapaciteit,integer,0.919,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Pomp,serienummer,CharacterString,blijft (tegenhanger in IMBOR 2025),guid,Installatie,serienummer,Varchar,0.324,ja,wordt `serienummer` op `Installatie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Pomp,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Pomp,typeOnderdeelMetPomp,enum_TypeOnderdeelMetPomp,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Pomp,typePlus,enum_TypePlus,vervalt,geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Pomp,typeWaaier,enum_TypeWaaier,blijft (tegenhanger in IMBOR 2025),guid,Pomp,type waaier,enum_PompTypeWaaier,0.667,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Pomp,uitslagpeil,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Put,bovengrondsZichtbaar,Boolean,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Put,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Put,breedte,integer,0.403,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Put,diameter,Integer,blijft (tegenhanger in IMBOR 2025),guid,Put,diameter,integer,0.602,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Put,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Put,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Put,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Put,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Put,lengte,integer,0.538,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Put,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Put,maaiveldhoogte,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Gebouw`; zelfde naam in IMBOR 2025 op `Gebouwcomponent`; zelfde naam in IMBOR 2025 op `Groeiplaats`; zelfde naam in IMBOR 2025 op `Maaiveldoriëntatie` (buiten de afbakening); zelfde naam in IMBOR 2025 op `Mast`,IMBOR (naam komt voor in IMBOR 2025)
+Put,materiaal,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Put,toegankelijk,Boolean,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Holle leiding`,IMBOR (naam komt voor in IMBOR 2025)
+Put,typeAfdekking,enum_TypeAfdekking,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: Afdekking)
+Put,vorm,enum_Vorm,blijft (tegenhanger in IMBOR 2025),guid,Put,vorm,enum_PutVorm,0.568,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Put,wanddikte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Put,wanddikte,integer,0.641,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Putdeksel,diameter,Integer,blijft (tegenhanger in IMBOR 2025),guid,Deksel,diameter,integer,0.602,ja,wordt `diameter` op `Deksel` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Putdeksel,put,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Put`,IMBOR (naam komt voor in IMBOR 2025)
+Putdeksel,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Putdeksel,vorm,enum_Vorm,blijft (tegenhanger in IMBOR 2025),guid,Deksel,vorm,enum_DekselVorm,0.568,ja,wordt `vorm` op `Deksel` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Rioleringsgebied,rioleringsgebied,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Rioleringsgebied`,IMBOR (naam komt voor in IMBOR 2025)
+Rioleringsgebied,zuiveringsgebied,GUID,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Rioolput,aantalBedrijven,Integer,blijft (tegenhanger in IMBOR 2025),beoordeeld,Rioolput,aantal i.e. bedrijven,integer,0.405,ja,wordt `aantal i.e. bedrijven`,IMBOR (tegenhanger in IMBOR 2025)
+Rioolput,aantalRecreatie,Integer,blijft (tegenhanger in IMBOR 2025),beoordeeld,Rioolput,aantal i.e. recreatie,integer,0.362,ja,wordt `aantal i.e. recreatie`,IMBOR (tegenhanger in IMBOR 2025)
+Rioolput,aantalWoningen,Integer,blijft (tegenhanger in IMBOR 2025),guid,Rioolput,aantal woningen,integer,0.283,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Rioolput,afvoerendOppervlak,Integer,vervalt,geen,,,,,,In IMBOR 2025 een eigen objecttype `Afvoerend oppervlak` (buiten de afbakening tot beheerobjecten); daarnaast `lateraal afvoerend oppervlak` en `bergend oppervlak` op Rioolput.; in IMBOR 2025 een objecttype `Afvoerend oppervlak` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Rioolput,bergendOppervlak,Integer,blijft (tegenhanger in IMBOR 2025),guid,Rioolput,bergend oppervlak,integer,0.405,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Rioolput,rioolputConstructieonderdeel,Constructieonderdeel,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: Constructieonderdeel)
+Rioolput,rioolputRioolleiding,CharacterString,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: Rioolleiding)
+Rioolput,risicogebied,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Risicogebied`,IMBOR (naam komt voor in IMBOR 2025)
+Rioolput,toegangBreedte,Integer,blijft (tegenhanger in IMBOR 2025),beoordeeld,Rioolput,breedte toegang,integer,0.343,ja,wordt `breedte toegang`,IMBOR (tegenhanger in IMBOR 2025)
+Rioolput,toegangLengte,Integer,blijft (tegenhanger in IMBOR 2025),beoordeeld,Rioolput,lengte toegang,integer,0.171,ja,wordt `lengte toegang`,IMBOR (tegenhanger in IMBOR 2025)
+Rioolput,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Rioolput,typePlus,enum_TypePlus,vervalt,geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Scheiding,aanleghoogte,Integer,blijft (tegenhanger in IMBOR 2025),naam,Constructie,aanleghoogte,integer,0.899,"nee, zelfde attribuut als Kunstwerk.aanleghoogte",wordt `aanleghoogte` op `Constructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Scheiding,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Scheiding,breedte,integer,0.403,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Scheiding,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Scheiding,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Scheiding,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Scheiding,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Scheiding,lengte,integer,0.538,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Scheiding,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Scheiding,objectnaam,CharacterString,blijft (tegenhanger in IMBOR 2025),beoordeeld,ReëelObject,naam,Varchar,1.0,"nee, zelfde attribuut als Zwembadgebouw.naam",wordt `naam` op `ReëelObject` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Scheiding,objectnummer,CharacterString,blijft (tegenhanger in IMBOR 2025),beoordeeld,ReëelObject,nummer,Varchar,1.0,"nee, zelfde attribuut als Groenobject.objectnummer",wordt `nummer` op `ReëelObject` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Scheiding,oppervlakte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Scheiding,oppervlakte,integer,0.654,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Scheiding,scheidingMateriaal,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Scheiding,verplaatsbaar,Boolean,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Afsluitpaal`; zelfde naam in IMBOR 2025 op `Asbak`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Boomstam`; zelfde naam in IMBOR 2025 op `Faunameubilair`; zelfde naam in IMBOR 2025 op `Faunaverblijfplaats`,IMBOR (naam komt voor in IMBOR 2025)
+Sensor,aanleghoogte,Integer,blijft (tegenhanger in IMBOR 2025),naam,Constructie,aanleghoogte,integer,0.899,"nee, zelfde attribuut als Kunstwerk.aanleghoogte",wordt `aanleghoogte` op `Constructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Sensor,elektrakast,GUID,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Sensor,frequentieOmvormer,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Frequentie-omvormer`,IMBOR (naam komt voor in IMBOR 2025)
+Sensor,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Sensor,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Sensor,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Sensor,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Sensor,meetpunt,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Meetpunt` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Sensor,PLC,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `PLC`,IMBOR (naam komt voor in IMBOR 2025)
+SolitairePlant,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Solitaire plant,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+SolitairePlant,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Speelterrein,jaarHerinrichting,Integer,blijft (tegenhanger in IMBOR 2025),guid,Speelterrein,jaar herinrichting,N4,0.182,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Speelterrein,speelterreinLeeftijdDoelgroep,LeeftijdDoelgroep,blijft (tegenhanger in IMBOR 2025),beoordeeld,Speelterrein,leeftijd doelgroep,enum_FysiekObjectLeeftijdDoelgroep,1.0,ja,wordt `leeftijd doelgroep`,IMBOR (tegenhanger in IMBOR 2025)
+Speelterrein,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Speelterrein,typePlus,enum_TypePlus,vervalt,geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Speeltoestel,catalogusprijs,Bedrag,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Aanschaf-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Speeltoestel,certificaat,Boolean,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Speeltoestel,certificaatnummer,CharacterString,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Speeltoestel,certificeringsinstantie,enum_Certificeringsinstantie,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Speeltoestel,controlefrequentie,Frequentie,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Groenobject`,IMBOR (naam komt voor in IMBOR 2025)
+Speeltoestel,datumCertificaat,Date,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Speeltoestel,gemakkelijkToegankelijk,Boolean,blijft (tegenhanger in IMBOR 2025),guid,Speeltoestel,gemakkelijk toegankelijk,boolean,,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Speeltoestel,inspectievolgorde,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Speelterrein`,IMBOR (naam komt voor in IMBOR 2025)
+Speeltoestel,installatiekosten,Bedrag,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Installatie-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Speeltoestel,speelterrein,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Speelterrein`,IMBOR (naam komt voor in IMBOR 2025)
+Speeltoestel,speeltoestelToestelonderdeel,Toestelonderdeel,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Speeltoestel,technischeLevensduur,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Onderhoud-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Speeltoestel,toestelcode,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Speeltoestel,toestelgroep,enum_Toestelgroep,blijft (tegenhanger in IMBOR 2025),guid,Speeltoestel,toestelgroep,enum_SpeeltoestelToestelgroep,,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Speeltoestel,toestelnaam,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Speeltoestel,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Speeltoestel,typenummer,CharacterString,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Paal`; zelfde naam in IMBOR 2025 op `Uithouder`,IMBOR (naam komt voor in IMBOR 2025)
+Speeltoestel,typePlus,enum_TypePlus,vervalt,geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Speeltoestel,typePlus2,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Speeltoestel,valruimteHoogte,Integer,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: hoogte valruimte)
+Speeltoestel,valruimteOmvang,Integer,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: omvang valruimte)
+Speeltoestel,vrijeValhoogte,Integer,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Valruimte-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Sportterrein,drainage,Boolean,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Sportterrein,gebruiksvorm,CharacterString,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Sportveld`,IMBOR (naam komt voor in IMBOR 2025)
+Sportterrein,sportcomplex,GUID,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Sportterrein,sportterreinTypeSport,TypeSport,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: type sport)
+Sportterrein,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Sportterrein,typePlus,enum_TypePlus,vervalt,geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Sportterrein,veldnummer,CharacterString,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Sportterrein,verlicht,Boolean,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Stuwgebied,bemalingsgebied,GUID,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Bemalingsgebied`,IMBOR (naam komt voor in IMBOR 2025)
+Uitlaatconstructie,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Uitlaatconstructie,waterobject,GUID,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Vegetatieobject,afvoeren,Boolean,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Groenbeheer-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Vegetatieobject,bereikbaarheid,enum_Bereikbaarheid,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Bereikbaarheid-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Vegetatieobject,ecologischBeheer,Boolean,vervalt,geen,,,,,,zelfde naam in IMBOR 2025 op `Dobbe`; zelfde naam in IMBOR 2025 op `Duinmeer`; zelfde naam in IMBOR 2025 op `Elementenverharding`; zelfde naam in IMBOR 2025 op `Groenobject`; zelfde naam in IMBOR 2025 op `Onbegroeid terreindeel`; zelfde naam in IMBOR 2025 op `Plas`,IMBOR (naam komt voor in IMBOR 2025)
+Vegetatieobject,kwaliteitsniveauActueel,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Vegetatieobject,kwaliteitsniveauGewenst,enum_KwaliteitsniveauGewenst,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Vegetatieobject,kweker,enum_Kweker,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Kweker` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Vegetatieobject,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Vegetatieobject,objectnummer,CharacterString,blijft (tegenhanger in IMBOR 2025),beoordeeld,ReëelObject,nummer,Varchar,1.0,"nee, zelfde attribuut als Groenobject.objectnummer",wordt `nummer` op `ReëelObject` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Vegetatieobject,soortnaam,enum_Soortnaam,blijft (tegenhanger in IMBOR 2025),guid,Vegetatieobject,soortnaam,enum_ObjectSoortnaam,0.213,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Vegetatieobject,typeStandplaats,enum_TypeStandplaats,vervalt,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: Standplaats)
+Vegetatieobject,typeStandplaatsPlus,enum_TypeStandplaatsPlus,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Vegetatieobject,vegetatieobjectBereikbaarheidPlus,BereikbaarheidPlus,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verkeersdrempel,ontwerpsnelheid,CharacterString,blijft (tegenhanger in IMBOR 2025),beoordeeld,Verkeersdrempel,ontwerpsnelheidsklasse,enum_VerkeersdrempelOntwerpsnelheidsklasse,0.774,ja,wordt `ontwerpsnelheidsklasse`,IMBOR (tegenhanger in IMBOR 2025)
+Verkeersdrempel,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Verkeersdrempel,typePlus,enum_TypePlus,vervalt,geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Viaduct,aantalOverspanningen,Integer,blijft (tegenhanger in IMBOR 2025),guid,Overbrugging,aantal overspanningen,integer,0.271,ja,wordt `aantal overspanningen` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Viaduct,belastingklasseNieuw,enum_BelastingklasseNieuw,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,IMBOR 2025 kent `originele belastingklasse` en `herbeoordeelde belastingklasse` met één waardenlijst; per object bepalen welke van toepassing is.,niet gevonden in IMBOR 2022 of 2025
+Viaduct,belastingklasseOud,enum_BelastingklasseOud,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,IMBOR 2025 kent `originele belastingklasse` en `herbeoordeelde belastingklasse` met één waardenlijst; per object bepalen welke van toepassing is.,niet gevonden in IMBOR 2022 of 2025
+Viaduct,draagvermogen,Integer,blijft (tegenhanger in IMBOR 2025),naam,Overbrugging,draagvermogen,integer,0.615,"nee, zelfde attribuut als Flyover.draagvermogen",wordt `draagvermogen` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Viaduct,maximaalToelaatbaarVoertuiggewicht,Integer,blijft (tegenhanger in IMBOR 2025),naam,Overbrugging,maximaal toelaatbaar voertuiggewicht,integer,0.462,"nee, zelfde attribuut als Ecoduct.maximaalToelaatbaarVoertuiggewicht",wordt `maximaal toelaatbaar voertuiggewicht` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Viaduct,maximaleAsbelasting,Integer,blijft (tegenhanger in IMBOR 2025),naam,Overbrugging,maximale asbelasting,integer,0.507,"nee, zelfde attribuut als Flyover.maximaleAsbelasting",wordt `maximale asbelasting` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Viaduct,maximaleOverspanning,Integer,blijft (tegenhanger in IMBOR 2025),naam,Overbrugging,maximale overspanning,integer,0.553,"nee, zelfde attribuut als Flyover.maximaleOverspanning",wordt `maximale overspanning` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Viaduct,overbruggingsobjectDoorrijopening,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Viaduct,type,enum_Type,vervalt,geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Viaduct,waterobject,GUID,vervalt,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Viaduct,zwaarsteVoertuig,Integer,blijft (tegenhanger in IMBOR 2025),beoordeeld,Overbrugging,referentie zwaarste voertuig,integer,0.947,"nee, zelfde attribuut als Ecoduct.zwaarsteVoertuig",wordt `referentie zwaarste voertuig` op `Overbrugging` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Waterinrichtingsobject,aanleghoogte,Integer,blijft (tegenhanger in IMBOR 2025),naam,Constructie,aanleghoogte,integer,0.899,"nee, zelfde attribuut als Kunstwerk.aanleghoogte",wordt `aanleghoogte` op `Constructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Waterinrichtingsobject,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Waterinrichtingsobject,breedte,integer,0.403,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Waterinrichtingsobject,jaarConserveren,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Waterinrichtingsobject,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Waterinrichtingsobject,kwaliteitsniveauActueel,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Waterinrichtingsobject,kwaliteitsniveauGewenst,enum_KwaliteitsniveauGewenst,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Waterinrichtingsobject,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Waterinrichtingsobject,lengte,integer,0.538,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Waterinrichtingsobject,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Waterinrichtingsobject,materiaal,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Waterinrichtingsobject,oppervlakte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Waterinrichtingsobject,oppervlakte,integer,0.654,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Weginrichtingsobject,aanleghoogte,Integer,blijft (tegenhanger in IMBOR 2025),naam,Constructie,aanleghoogte,integer,0.899,"nee, zelfde attribuut als Kunstwerk.aanleghoogte",wordt `aanleghoogte` op `Constructie` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Weginrichtingsobject,breedte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Weginrichtingsobject,breedte,integer,0.403,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Weginrichtingsobject,hoogte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Weginrichtingsobject,hoogte,integer,0.521,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Weginrichtingsobject,jaarConserveren,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Weginrichtingsobject,jaarOnderhoudUitgevoerd,Integer,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Weginrichtingsobject,kwaliteitsniveauActueel,CharacterString,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Weginrichtingsobject,kwaliteitsniveauGewenst,enum_KwaliteitsniveauGewenst,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Weginrichtingsobject,lengte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Weginrichtingsobject,lengte,integer,0.538,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Weginrichtingsobject,leverancier,enum_Leverancier,vervalt,geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Weginrichtingsobject,materiaal,enum_Materiaal,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Weginrichtingsobject,oppervlakte,Integer,blijft (tegenhanger in IMBOR 2025),guid,Weginrichtingsobject,oppervlakte,integer,0.654,ja,,IMBOR (tegenhanger in IMBOR 2025)
+Weginrichtingsobject,weginrichtingsobjectWegfunctie,Wegfunctie,blijft als GGM-attribuut (herkomst niet gevonden),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Zwembadgebouw,naam,CharacterString,blijft (tegenhanger in IMBOR 2025),naam,ReëelObject,naam,Varchar,0.642,ja,wordt `naam` op `ReëelObject` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Beheerobject,aangemaaktDoor,CharacterString,blijft op Beheerobject,geen,,,,,,zelfde naam in IMBOR 2025 op `TijdlijnRegistratie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,beginGarantieperiode,Date,blijft op Beheerobject,geen,,,,,,zelfde naam in IMBOR 2025 op `Oplever-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,beheergebied,enum_Beheergebied,blijft op Beheerobject,geen,,,,,,in IMBOR 2025 een objecttype `Beheergebied`,IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,beheerobjectBeheervak,GUID,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: Beheervak)
+Beheerobject,beheerobjectGebruiksfunctie,Gebruiksfunctie,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: Gebruiksfunctie)
+Beheerobject,beheerobjectMemo,CharacterString,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Beheerobject,beschermdeFloraEnFauna,Boolean,blijft op Beheerobject,geen,,,,,,zelfde naam in IMBOR 2025 op `Flora en fauna-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,buurt,CharacterString,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,conversieID,CharacterString,"vervalt op Beheerobject, dubbel met IMBOR-basis",naam,FysiekObject,conversie-id,Varchar,1.0,ja,wordt `conversie-id` op `FysiekObject` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Beheerobject,datumMutatie,Date,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Beheerobject,datumOplevering,Date,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Beheerobject,datumPublicatieLV,Date,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Beheerobject,datumVerwijdering,Date,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Beheerobject,eindeGarantieperiode,Date,blijft op Beheerobject,geen,,,,,,zelfde naam in IMBOR 2025 op `Oplever-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,gebiedstype,enum_Gebiedstype,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Beheerobject,gemeente,CharacterString,blijft op Beheerobject,geen,,,,,,in IMBOR 2025 een objecttype `Gemeente` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,geometrie,GM_Point,"vervalt op Beheerobject, dubbel met IMBOR-basis",naam,Geo-object,geometrie,geo:wktLiteral,0.442,ja,wordt `geometrie` op `Geo-object` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Beheerobject,gewijzigdDoor,CharacterString,blijft op Beheerobject,geen,,,,,,zelfde naam in IMBOR 2025 op `TijdlijnRegistratie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,grondsoort,enum_Grondsoort,blijft op Beheerobject,geen,,,,,,in IMBOR 2025 een objecttype `Grondsoort`,IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,grondsoortPlus,enum_GrondsoortPlus,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: grondsoort)
+Beheerobject,identificatieIMBOR,GUID,"vervalt op Beheerobject, dubbel met IMBOR-basis",beoordeeld,Object,identificatie,Varchar,0.115,ja,wordt `identificatie` op `Object` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Beheerobject,identificatieIMGeo,GUID,"vervalt op Beheerobject, dubbel met IMBOR-basis",beoordeeld,Geo-object,identificatie geovoorziening,Varchar,0.359,ja,wordt `identificatie geovoorziening` op `Geo-object` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Beheerobject,jaarVanAanleg,Integer,"vervalt op Beheerobject, dubbel met IMBOR-basis",beoordeeld,FysiekObject,aanlegjaar,N4,0.17,ja,wordt `aanlegjaar` op `FysiekObject` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Beheerobject,objectBeginTijd,DateTime,blijft op Beheerobject,geen,,,,,,zelfde naam in IMBOR 2025 op `Levensduur` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,objectEindtijd,DateTime,blijft op Beheerobject,geen,,,,,,zelfde naam in IMBOR 2025 op `Levensduur` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,onderhoudsplichtige,enum_Onderhoudsplichtige,blijft op Beheerobject,geen,,,,,,in IMBOR 2025 een objecttype `Onderhoudsplichtige` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,openbareRuimte,CharacterString,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,postcode,CharacterString,blijft op Beheerobject,geen,,,,,,zelfde naam in IMBOR 2025 op `Adres-informatie` (buiten de afbakening); zelfde naam in IMBOR 2025 op `Nummeraanduiding`,IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,relatieveHoogteligging,Integer,"vervalt op Beheerobject, dubbel met IMBOR-basis",naam,Geo-object,relatieve hoogteligging,integer,0.884,ja,wordt `relatieve hoogteligging` op `Geo-object` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Beheerobject,stadsdeel,CharacterString,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,status,enum_Status,"vervalt op Beheerobject, dubbel met IMBOR-basis",naam,Geo-object,status,enum_Geo-ObjectStatus,0.931,ja,wordt `status` op `Geo-object` (geërfd),IMBOR (tegenhanger in IMBOR 2025)
+Beheerobject,theoretischEindejaar,Integer,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Beheerobject,tijdstipRegistratie,DateTime,blijft op Beheerobject,geen,,,,,,zelfde naam in IMBOR 2025 op `TijdlijnRegistratie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,typeBeheerder,enum_TypeBeheerder,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: Beheerder)
+Beheerobject,typeBeheerderPlus,enum_TypeBeheerderPlus,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Beheerobject,typeEigenaar,enum_TypeEigenaar,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: Eigenaar)
+Beheerobject,typeEigenaarPlus,enum_TypeEigenaarPlus,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Beheerobject,typeLigging,enum_TypeLigging,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Beheerobject,waterschap,CharacterString,blijft op Beheerobject,geen,,,,,,in IMBOR 2025 een objecttype `Waterschap` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,wijk,CharacterString,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,woonplaats,CharacterString,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,zettingsgevoeligheid,enum_Zettingsgevoeligheid,blijft op Beheerobject,geen,,,,,,zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Gebouw`; zelfde naam in IMBOR 2025 op `Holle leiding`; zelfde naam in IMBOR 2025 op `Kunstwerk`; zelfde naam in IMBOR 2025 op `Put`; zelfde naam in IMBOR 2025 op `Verharding`,IMBOR (naam komt voor in IMBOR 2025)
+Beheerobject,zettingsgevoeligheidPlus,enum_ZettingsgevoeligheidPlus,blijft op Beheerobject,geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: zettingsgevoeligheid)
+Brug,aantalOverspanningen,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Overbrugging`,IMBOR (naam komt voor in IMBOR 2025)
+Brug,bedienaar,enum_Bedienaar,blijft (klasse blijft als GGM-klasse),geen,,,,,,in IMBOR 2025 een objecttype `Bedienaar` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Brug,bedieningstijden,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Beweegbare brug`; zelfde naam in IMBOR 2025 op `Sluis`,IMBOR (naam komt voor in IMBOR 2025)
+Brug,belastingklasseNieuw,enum_BelastingklasseNieuw,blijft (klasse blijft als GGM-klasse),geen,,,,,,IMBOR 2025 kent `originele belastingklasse` en `herbeoordeelde belastingklasse` met één waardenlijst; per object bepalen welke van toepassing is.,niet gevonden in IMBOR 2022 of 2025
+Brug,belastingklasseOud,enum_BelastingklasseOud,blijft (klasse blijft als GGM-klasse),geen,,,,,,IMBOR 2025 kent `originele belastingklasse` en `herbeoordeelde belastingklasse` met één waardenlijst; per object bepalen welke van toepassing is.,niet gevonden in IMBOR 2022 of 2025
+Brug,beweegbaar,Boolean,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Brug,doorrijbreedte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Aquaduct`; zelfde naam in IMBOR 2025 op `Beweegbare brug`; zelfde naam in IMBOR 2025 op `Ecoduct`; zelfde naam in IMBOR 2025 op `Flyover`; zelfde naam in IMBOR 2025 op `Onderdoorgang`; zelfde naam in IMBOR 2025 op `Portaal`,IMBOR (naam komt voor in IMBOR 2025)
+Brug,draagvermogen,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Overbrugging`,IMBOR (naam komt voor in IMBOR 2025)
+Brug,hoofdroute,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Brug,hoofdvaarroute,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Brug,maximaalToelaatbaarVoertuiggewicht,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Overbrugging`,IMBOR (naam komt voor in IMBOR 2025)
+Brug,maximaleAsbelasting,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Duiker`; zelfde naam in IMBOR 2025 op `Overbrugging`,IMBOR (naam komt voor in IMBOR 2025)
+Brug,maximaleOverspanning,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Overbrugging`,IMBOR (naam komt voor in IMBOR 2025)
+Brug,statischMoment,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Beweegbare brug`,IMBOR (naam komt voor in IMBOR 2025)
+Brug,type,enum_Type,blijft (klasse blijft als GGM-klasse),geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Brug,typePlus,enum_TypePlus,blijft (klasse blijft als GGM-klasse),geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Brug,zwaarsteVoertuig,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+FunctioneelGebied,functioneelGebiedCode,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+FunctioneelGebied,functioneelGebiedNaam,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+FunctioneelGebied,omtrek,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Groenobject`; zelfde naam in IMBOR 2025 op `Leuning`; zelfde naam in IMBOR 2025 op `Onbegroeid terreindeel`; zelfde naam in IMBOR 2025 op `Oppervlaktewater`; zelfde naam in IMBOR 2025 op `Verharding`; zelfde naam in IMBOR 2025 op `Virtuele ruimte`,IMBOR (naam komt voor in IMBOR 2025)
+FunctioneelGebied,oppervlakte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Duiker`; zelfde naam in IMBOR 2025 op `Fundering`; zelfde naam in IMBOR 2025 op `Gebouw`; zelfde naam in IMBOR 2025 op `Gebouwcomponent`,IMBOR (naam komt voor in IMBOR 2025)
+Leidingelement,afwijkendeDieptelegging,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `IMKL-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Leidingelement,diepte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Aardingskabel`; zelfde naam in IMBOR 2025 op `Bliksemafleidingskabel`; zelfde naam in IMBOR 2025 op `Combikabel`; zelfde naam in IMBOR 2025 op `Constructieonderdeel`; zelfde naam in IMBOR 2025 op `Datakabel`; zelfde naam in IMBOR 2025 op `Groeiplaats`,IMBOR (naam komt voor in IMBOR 2025)
+Leidingelement,geoNauwkeurigheidXY,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Leidingelement,jaarOnderhoudUitgevoerd,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Leidingelement,leverancier,enum_Leverancier,blijft (klasse blijft als GGM-klasse),geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Leidingelement,themaIMKL,enum_IMKLThema,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Meubilair,aanleghoogte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Constructie`,IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,bouwjaar,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Gebouw`; zelfde naam in IMBOR 2025 op `Gebouwcomponent`; zelfde naam in IMBOR 2025 op `Gebouwzone`; zelfde naam in IMBOR 2025 op `Groeiplaats`; zelfde naam in IMBOR 2025 op `Kunstwerk`,IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,breedte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Compartiment`; zelfde naam in IMBOR 2025 op `Constructielaag`,IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,datumAanschaf,Date,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Meubilair,diameter,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Afsluitpaal`; zelfde naam in IMBOR 2025 op `Bolder`; zelfde naam in IMBOR 2025 op `Boomrooster`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Deksel`; zelfde naam in IMBOR 2025 op `Dispenser hondenpoepzakjes`,IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,fabrikant,enum_Fabrikant,blijft (klasse blijft als GGM-klasse),geen,,,,,,in IMBOR 2025 een objecttype `Fabrikant` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,gewicht,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Armatuur`; zelfde naam in IMBOR 2025 op `Duiker`; zelfde naam in IMBOR 2025 op `Hevel`; zelfde naam in IMBOR 2025 op `Kunstwerk`; zelfde naam in IMBOR 2025 op `Kunstwerkdeel`; zelfde naam in IMBOR 2025 op `Materie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,hoogte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Bordopschrift` (buiten de afbakening); zelfde naam in IMBOR 2025 op `Bos`; zelfde naam in IMBOR 2025 op `Bosplantsoen`,IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,installateur,enum_Installateur,blijft (klasse blijft als GGM-klasse),geen,,,,,,in IMBOR 2025 een objecttype `Installateur` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,jaarOnderhoudUitgevoerd,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Meubilair,jaarPraktischEinde,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Meubilair,kleur,Kleuren,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Kleur-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,kwaliteitsniveauActueel,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Meubilair,kwaliteitsniveauGewenst,enum_KwaliteitsniveauGewenst,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Meubilair,lengte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Compartiment`; zelfde naam in IMBOR 2025 op `Constructielaag`; zelfde naam in IMBOR 2025 op `Constructieonderdeel`,IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,leverancier,enum_Leverancier,blijft (klasse blijft als GGM-klasse),geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,meubilairMateriaal,enum_Materiaal,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Meubilair,model,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Meubilair,ondergrond,GUID,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Meubilair,oppervlakte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Duiker`; zelfde naam in IMBOR 2025 op `Fundering`; zelfde naam in IMBOR 2025 op `Gebouw`; zelfde naam in IMBOR 2025 op `Gebouwcomponent`,IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,prijsAanschaf,Bedrag,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Meubilair,serienummer,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Constructieonderdeel`; zelfde naam in IMBOR 2025 op `Installatie`; zelfde naam in IMBOR 2025 op `Kast`; zelfde naam in IMBOR 2025 op `Sensor`,IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,transponder,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Straatmeubilair`,IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,transponderlocatie,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Straatmeubilair`,IMBOR (naam komt voor in IMBOR 2025)
+Meubilair,typeFundering,enum_TypeFundering,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: FunderingType)
+Meubilair,typePlaat,Boolean,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Terreindeel,breedte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Compartiment`; zelfde naam in IMBOR 2025 op `Constructielaag`,IMBOR (naam komt voor in IMBOR 2025)
+Terreindeel,cultuurhistorischWaardevol,enum_CultuurhistorischWaardevol,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Terreindeel,herplantplicht,Boolean,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Terreindeel,oppervlakte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Duiker`; zelfde naam in IMBOR 2025 op `Fundering`; zelfde naam in IMBOR 2025 op `Gebouw`; zelfde naam in IMBOR 2025 op `Gebouwcomponent`,IMBOR (naam komt voor in IMBOR 2025)
+Terreindeel,opTalud,Boolean,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Groenobject`; zelfde naam in IMBOR 2025 op `Verharding`,IMBOR (naam komt voor in IMBOR 2025)
+Terreindeel,percentageLoofbos,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bos`,IMBOR (naam komt voor in IMBOR 2025)
+Terreindeel,terreindeelSoortnaam,enum_Soortnaam,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: Soortnaam)
+Terreindeel,type,enum_Type,blijft (klasse blijft als GGM-klasse),geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Terreindeel,typeBewerking,enum_TypeBewerking,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Groenbeheer-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Terreindeel,typePlus,enum_TypePlus,blijft (klasse blijft als GGM-klasse),geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Terreindeel,typePlus2,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Tunnelobject,aanleghoogte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Constructie`,IMBOR (naam komt voor in IMBOR 2025)
+Tunnelobject,aantalTunnelbuizen,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Tunnel`,IMBOR (naam komt voor in IMBOR 2025)
+Tunnelobject,breedte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Compartiment`; zelfde naam in IMBOR 2025 op `Constructielaag`,IMBOR (naam komt voor in IMBOR 2025)
+Tunnelobject,doorrijbreedte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Aquaduct`; zelfde naam in IMBOR 2025 op `Beweegbare brug`; zelfde naam in IMBOR 2025 op `Ecoduct`; zelfde naam in IMBOR 2025 op `Flyover`; zelfde naam in IMBOR 2025 op `Onderdoorgang`; zelfde naam in IMBOR 2025 op `Portaal`,IMBOR (naam komt voor in IMBOR 2025)
+Tunnelobject,doorrijhoogte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Achtergrondschild`; zelfde naam in IMBOR 2025 op `Aquaduct`; zelfde naam in IMBOR 2025 op `Beweegbare brug`; zelfde naam in IMBOR 2025 op `Ecoduct`; zelfde naam in IMBOR 2025 op `Flyover`; zelfde naam in IMBOR 2025 op `Kabelarmatuur`,IMBOR (naam komt voor in IMBOR 2025)
+Tunnelobject,hoogte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Bordopschrift` (buiten de afbakening); zelfde naam in IMBOR 2025 op `Bos`; zelfde naam in IMBOR 2025 op `Bosplantsoen`,IMBOR (naam komt voor in IMBOR 2025)
+Tunnelobject,jaarConserveren,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Tunnelobject,jaarOnderhoudUitgevoerd,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Tunnelobject,lengte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Compartiment`; zelfde naam in IMBOR 2025 op `Constructielaag`; zelfde naam in IMBOR 2025 op `Constructieonderdeel`,IMBOR (naam komt voor in IMBOR 2025)
+Tunnelobject,leverancier,enum_Leverancier,blijft (klasse blijft als GGM-klasse),geen,,,,,,in IMBOR 2025 een objecttype `Leverancier` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Tunnelobject,objectnaam,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Tunnelobject,objectnummer,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Tunnelobject,oppervlakte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Duiker`; zelfde naam in IMBOR 2025 op `Fundering`; zelfde naam in IMBOR 2025 op `Gebouw`; zelfde naam in IMBOR 2025 op `Gebouwcomponent`,IMBOR (naam komt voor in IMBOR 2025)
+Tunnelobject,tunnelobjectMateriaal,enum_Materiaal,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,aanleghoogte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Constructie`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,aanOfVrijliggend,enum_AanOfVrijliggend,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Fietspad`; zelfde naam in IMBOR 2025 op `Voetpad`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,aantalDeklagen,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Asfaltverharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,aantalOnderlagen,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Asfaltverharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,aantalTussenlagen,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Asfaltverharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,afmeting,enum_Afmeting,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Verhardingsobject,belasting,enum_Belasting,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Verharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,bergendVermogen,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bergbezinkbassin`; zelfde naam in IMBOR 2025 op `Bergingsbassin`; zelfde naam in IMBOR 2025 op `Constructielaag`; zelfde naam in IMBOR 2025 op `Greppel`; zelfde naam in IMBOR 2025 op `Infiltratiereservoir`; zelfde naam in IMBOR 2025 op `Vegetatiedak`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,BGTFysiekVoorkomen,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Verhardingsobject,breedte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Compartiment`; zelfde naam in IMBOR 2025 op `Constructielaag`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,dikteConstructie,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Asfaltverharding`; zelfde naam in IMBOR 2025 op `Betonverharding`; zelfde naam in IMBOR 2025 op `Elementenverharding`; zelfde naam in IMBOR 2025 op `Kunststofverharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,draagkrachtig,Boolean,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Agrarisch grasland`; zelfde naam in IMBOR 2025 op `Gras- en kruidachtigen`; zelfde naam in IMBOR 2025 op `Natuurlijk grasland`; zelfde naam in IMBOR 2025 op `Onverhard`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,formaat,enum_Formaat,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Elementenverharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,fysiekVoorkomenIMGeo,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: IMGeoFysiekVoorkomen)
+Verhardingsobject,geluidsreducerend,Boolean,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Verhardingsobject,jaarConserveren,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,jaarOnderhoudUitgevoerd,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,jaarPraktischEinde,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,kleur,Kleuren,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Kleur-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,kwaliteitsniveauActueel,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,kwaliteitsniveauGewenst,enum_KwaliteitsniveauGewenst,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,lengte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Compartiment`; zelfde naam in IMBOR 2025 op `Constructielaag`; zelfde naam in IMBOR 2025 op `Constructieonderdeel`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,lengteKunstgras,enum_LengteKunstgras,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,lengteVoegen,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: lengte van voegen)
+Verhardingsobject,levensduur,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,in IMBOR 2025 een objecttype `Levensduur` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,materiaal,enum_Materiaal,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,maximaleValhoogte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Gras- en kruidachtigen`; zelfde naam in IMBOR 2025 op `Verharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,omtrek,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Groenobject`; zelfde naam in IMBOR 2025 op `Leuning`; zelfde naam in IMBOR 2025 op `Onbegroeid terreindeel`; zelfde naam in IMBOR 2025 op `Oppervlaktewater`; zelfde naam in IMBOR 2025 op `Verharding`; zelfde naam in IMBOR 2025 op `Virtuele ruimte`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,ondergrondcode,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,oppervlakte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Duiker`; zelfde naam in IMBOR 2025 op `Fundering`; zelfde naam in IMBOR 2025 op `Gebouw`; zelfde naam in IMBOR 2025 op `Gebouwcomponent`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,opTalud,Boolean,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Groenobject`; zelfde naam in IMBOR 2025 op `Verharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,plaatsorientatie,enum_Plaatsoriëntatie,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Asfaltverharding`; zelfde naam in IMBOR 2025 op `Betonverharding`; zelfde naam in IMBOR 2025 op `Elementenverharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,prijsAanschaf,Bedrag,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,rijstrook,GUID,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,soortVoeg,enum_SoortVoeg,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Asfaltverharding`; zelfde naam in IMBOR 2025 op `Betonverharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,toelichtingGemengdeBestrating,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Elementenverharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,type,enum_Type,blijft (klasse blijft als GGM-klasse),geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Verhardingsobject,typeConstructie,enum_TypeConstructie,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Verharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,typeFundering,enum_TypeFundering,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: FunderingType)
+Verhardingsobject,typePlus,enum_TypePlus,blijft (klasse blijft als GGM-klasse),geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Verhardingsobject,typePlus2,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,typeRijstrook,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Verharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,typeVoeg,enum_TypeVoeg,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,typeVoegvulling,enum_TypeVoegvulling,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: Voegvulling)
+Verhardingsobject,vegen,enum_Vegen,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Asfaltverharding`; zelfde naam in IMBOR 2025 op `Betonverharding`; zelfde naam in IMBOR 2025 op `Elementenverharding`; zelfde naam in IMBOR 2025 op `Molgoot`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,verhardingsobjectConstructielaag,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: Constructielaag verhardingsobject)
+Verhardingsobject,verhardingsobjectModaliteit,Modaliteit,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2025: Modaliteit)
+Verhardingsobject,verhardingsobjectRand,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,waarschijnlijk IMBOR (verwant label in IMBOR 2022: Rand verhardingsobject)
+Verhardingsobject,verhardingsobjectWegfunctie,Wegfunctie,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,verhoogdeLigging,Boolean,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Verharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,vulmateriaalKunstgras,enum_VulmateriaalKunstgras,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Kunststofverharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,waterdoorlatendheid,enum_Waterdoorlatendheid,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Elementenverharding`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,wegas,GUID,blijft (klasse blijft als GGM-klasse),geen,,,,,,in IMBOR 2025 een objecttype `Wegas` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,wegcategorieDV,enum_WegcategorieDV,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,wegcategorieDVPlus,enum_WegcategorieDV,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Verhardingsobject,wegnummer,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Verhardingsobject,wegtypeBestaand,enum_WegtypeBestaand,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Verhardingsobject,wegvak,GUID,blijft (klasse blijft als GGM-klasse),geen,,,,,,in IMBOR 2025 een objecttype `Wegvak`,IMBOR (naam komt voor in IMBOR 2025)
+Verhardingsobject,wegvaknummer,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Waterobject,breedte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Compartiment`; zelfde naam in IMBOR 2025 op `Constructielaag`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,folie,Boolean,blijft (klasse blijft als GGM-klasse),geen,,,,,,in IMBOR 2025 een objecttype `Folie`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,hoogte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Bordopschrift` (buiten de afbakening); zelfde naam in IMBOR 2025 op `Bos`; zelfde naam in IMBOR 2025 op `Bosplantsoen`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,infiltrerendOppervlak,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Infiltratiegreppel`; zelfde naam in IMBOR 2025 op `Infiltratiereservoir`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,infiltrerendVermogen,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Grindkoffer`; zelfde naam in IMBOR 2025 op `Infiltratiebassin`; zelfde naam in IMBOR 2025 op `Lavakoffer`; zelfde naam in IMBOR 2025 op `Steenwolkoffer`; zelfde naam in IMBOR 2025 op `Wadi`; zelfde naam in IMBOR 2025 op `Zandkoffer`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,lengte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Apparaat`; zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Compartiment`; zelfde naam in IMBOR 2025 op `Constructielaag`; zelfde naam in IMBOR 2025 op `Constructieonderdeel`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,lozingspunt,GUID,blijft (klasse blijft als GGM-klasse),geen,,,,,,in IMBOR 2025 een objecttype `Lozingspunt` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,oppervlakte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Duiker`; zelfde naam in IMBOR 2025 op `Fundering`; zelfde naam in IMBOR 2025 op `Gebouw`; zelfde naam in IMBOR 2025 op `Gebouwcomponent`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,porositeit,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Drain`; zelfde naam in IMBOR 2025 op `Infiltratiegreppel`; zelfde naam in IMBOR 2025 op `Infiltratiekolk`; zelfde naam in IMBOR 2025 op `Infiltratieput`; zelfde naam in IMBOR 2025 op `Infiltratiereservoir`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,streefdiepte,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Waterpeil-informatie` (buiten de afbakening),IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,type,enum_Type,blijft (klasse blijft als GGM-klasse),geen,,,,,,In IMBOR 2025 is de typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,IMBOR (naam komt voor in IMBOR 2022)
+Waterobject,typePlus,enum_TypePlus,blijft (klasse blijft als GGM-klasse),geen,,,,,,In IMBOR 2025 is de nadere typering het objecttype zelf; in het gesnoeide model de waarde van `soort <klasse>` op de drager.,waarschijnlijk IMBOR (verwant label in IMBOR 2022: plus-type)
+Waterobject,typePlus2,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Waterobject,typeVaarwater,enum_TypeVaarwater,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Permanent water`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,typeWaterplant,enum_TypeWaterplant,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Waterobject,uitstroomniveau,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Greppel`; zelfde naam in IMBOR 2025 op `Infiltratiereservoir`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,vaarwegtraject,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Waterobject,vorm,enum_Vorm,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Bak`; zelfde naam in IMBOR 2025 op `Bolder`; zelfde naam in IMBOR 2025 op `Bord`; zelfde naam in IMBOR 2025 op `Bouwwerk`; zelfde naam in IMBOR 2025 op `Compartiment`; zelfde naam in IMBOR 2025 op `Deksel`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,waternaam,CharacterString,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)
+Waterobject,waterpeil,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,niet gevonden in IMBOR 2022 of 2025
+Waterobject,waterpeilWinter,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Permanent water`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,waterpeilZomer,Integer,blijft (klasse blijft als GGM-klasse),geen,,,,,,zelfde naam in IMBOR 2025 op `Permanent water`,IMBOR (naam komt voor in IMBOR 2025)
+Waterobject,waterplanten,Boolean,blijft (klasse blijft als GGM-klasse),geen,,,,,,geen opvolger gevonden,IMBOR (naam komt voor in IMBOR 2022)

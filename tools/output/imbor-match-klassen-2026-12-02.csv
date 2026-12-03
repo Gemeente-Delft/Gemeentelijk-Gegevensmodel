@@ -1,0 +1,60 @@
+GGM-klasse,matchniveau,IMBOR 2025-objecttype,naam gelijk,gelijkenis omschrijving,GGM EA_GUID
+Aansluitput,guid-5nov,Aansluitput,ja,1.0,{401EC4C0-809B-48F0-9646-0F646A8F1AE0}
+Afvalbak,guid-5nov,Afvalbak,ja,1.0,{58EF1415-6ACB-412B-9C3E-E390BB2AE3B0}
+Bak,guid-5nov,Bak,ja,0.756,{6B54FE2F-9897-47DA-863C-5A931E89B2D0}
+Bank,guid-5nov,Bank,ja,0.234,{83F95133-4D59-4B1F-B5DD-6055DA2C0070}
+Beheerobject,blijft GGM-klasse,,,,{E060DC30-E4F2-4794-A16E-7207032E2500}
+Bemalingsgebied,guid-5nov,Bemalingsgebied,ja,1.0,{A1EE11DF-4EEA-409A-8E43-F108DC0BF960}
+Bergingsbassin,guid-5nov,Bergingsbassin,ja,0.772,{55C683B9-3F66-4E21-B0C1-66E664837CA0}
+Boom,guid-5nov,Boom,ja,0.24,{83A942F7-5291-42F0-AFB1-9A57D0FB2F10}
+Bord,guid-5nov,Bord,ja,0.603,{40BD01ED-180A-4644-AB10-4C94C891A450}
+Bouwwerk,guid-5nov,Bouwwerk,ja,0.693,{FFA16BB2-FA5A-49F1-B3E8-794499B02780}
+Brug,blijft GGM-klasse,,,,{B56B8C37-AA54-4266-B96B-C466946D1C30}
+Drainageput,guid-5nov,Drainageput,ja,1.0,{01343EF1-EF8E-4FB1-9A58-8E885304D550}
+Ecoduct,guid-5nov,Ecoduct,ja,0.472,{812B8374-F08E-47F6-881D-309B7D23FD40}
+Fietsparkeervoorziening,guid-5nov,Fietsparkeervoorziening,ja,0.737,{CA558CCA-4DF7-458A-B8BF-AEA0E4284890}
+Filterput,guid-5nov,Filterput,ja,1.0,{6E949D6F-0A40-4BB7-B655-5EF4B8BBA4D0}
+Flyover,guid-5nov,Flyover,ja,0.051,{12F592F4-8E38-49B7-8DEF-F9B84A874BB0}
+FunctioneelGebied,blijft GGM-klasse,,,,{43DD67FD-75F0-4FE0-90F0-DB49048F14C0}
+Geluidsscherm,guid-5nov,Geluidsscherm,ja,0.947,{DD64F32C-3273-4E23-9A61-FCC8EC939770}
+Gemaal,guid-5nov,Gemaal,ja,1.0,{5D70E69A-2A35-4088-886E-32C0B07275C0}
+Groenobject,guid-5nov,Groenobject,ja,0.951,{B4935E75-46CA-414D-949D-30A8B801FD50}
+Infiltratieput,guid-5nov,Infiltratieput,ja,1.0,{D9ACE9BA-F13C-4EEB-8DD8-73A7E0043DB0}
+Installatie,guid-5nov,Installatie,ja,0.716,{A143A97F-28C5-4B56-90F8-4773481A0340}
+Kademuur,guid-5nov,Kademuur,ja,0.856,{22C76A86-D969-464E-87CD-53466BD75FC0}
+Kast,guid-5nov,Kast,ja,0.935,{E89ECEBE-796F-4CB7-9E9F-860EBC21B4B0}
+Keermuur,guid-5nov,Keermuur,ja,0.882,{D629609F-088E-4504-99BB-C45F0EA633F0}
+Klimplant,guid-5nov,Klimplant,ja,0.923,{ABB1E33A-C934-4123-98B0-2D52349E4560}
+Kolk,guid-5nov,Kolk,ja,0.931,{E6AFE8F7-95A7-4A0C-A6E8-F6D2091FB8B0}
+Kunstwerk,guid-5nov,Kunstwerk,ja,0.66,{71BCDE9D-88C2-4519-8105-028E40898AB0}
+Leiding,guid-5nov,Leiding,ja,0.822,{4223240C-8786-4D44-889E-9F54BA39A830}
+Leidingelement,blijft GGM-klasse,,,,{4C52CC53-82F2-4B54-AA5F-B75FA00E9FF0}
+Mast,guid-5nov,Mast,ja,0.483,{CDF116D4-B5B9-4D01-8A5B-4FFB08CEE000}
+Meubilair,blijft GGM-klasse,,,,{61526934-9D0C-4A07-8C5D-17F60E1A4670}
+Overbruggingsobject,guid-5nov,Overbrugging,nee,0.497,{6B907CEB-2CBE-4886-9D3E-215F5D7E00A0}
+Overstortconstructie,guid-5nov,Overstortconstructie,ja,0.963,{845EC5C5-7B96-4999-9659-5617436D2690}
+Paal,guid-5nov,Paal,ja,1.0,{6B8DBBFB-03D7-4FD7-BBAB-3E7FBE60D970}
+Pomp,guid-5nov,Pomp,ja,1.0,{01E06F2E-E561-4D6E-8625-2D0F284BE880}
+Put,guid-5nov,Put,ja,0.173,{B7168388-9EB9-4C95-B35E-1BA2660849E0}
+Putdeksel,guid-5nov,Putdeksel,ja,0.332,{F111E740-26A6-477B-935D-CA5570D4FC80}
+Rioleringsgebied,guid-5nov,Rioleringsgebied,ja,0.962,{3252585C-4FAB-4EC1-9BA6-F51EAFF271D0}
+Rioolput,guid-5nov,Rioolput,ja,1.0,{095ECF95-3717-43EC-BC36-8E23E692DEF0}
+Scheiding,guid-5nov,Scheiding,ja,0.838,{C538C222-0FA4-43EE-BF06-9512A484A570}
+Sensor,guid-5nov,Sensor,ja,1.0,{4B32C511-77E9-4ABD-8C02-6F9F336A7A90}
+SolitairePlant,guid-5nov,Solitaire plant,ja,1.0,{F349D291-F25B-4258-A008-00082F932BE0}
+Speelterrein,guid-5nov,Speelterrein,ja,0.826,{941A17C1-A2B2-4CD1-8991-08B0EBCF0C20}
+Speeltoestel,guid-5nov,Speeltoestel,ja,0.941,{4EFB3A19-E491-469F-AA96-DEBED9C1BE40}
+Sportterrein,guid-5nov,Sportterrein,ja,0.39,{A5A43927-9633-4584-865B-78AE4486E5B0}
+Stuwgebied,guid-5nov,Stuwgebied,ja,1.0,{CEF4E497-01A1-4B4F-A509-D18945A33110}
+Terreindeel,blijft GGM-klasse,,,,{E9091F41-09F6-42D6-9295-8FE1CA541980}
+Tunnelobject,blijft GGM-klasse,,,,{906C9BA6-762D-4B15-94A3-6D8F2D8B9220}
+Uitlaatconstructie,guid-5nov,Uitlaatconstructie,ja,1.0,{A5EEDFA7-48FF-4E7F-B5BF-4A809130A3D0}
+Vegetatieobject,guid-5nov,Vegetatieobject,ja,0.32,{761406D1-87BC-4DC1-B1B7-BD3BB7AB54A0}
+Verhardingsobject,blijft GGM-klasse,,,,{47F12418-C5F8-44E0-8EC6-3D0C59933720}
+Verkeersdrempel,guid-5nov,Verkeersdrempel,ja,1.0,{D20F86EE-C4B5-497D-BED0-34B7509121E0}
+Verlichtingsobject,blijft GGM-klasse,,,,{8CD4C799-C403-41B6-B409-06D37398E310}
+Viaduct,guid-5nov,Viaduct,ja,0.043,{4824C467-3BF6-45C2-BD8B-03F04CEBCA90}
+Waterinrichtingsobject,guid-5nov,Waterinrichtingsobject,ja,1.0,{0DCEE6C7-87BC-498C-A02A-25271DB1BC90}
+Waterobject,blijft GGM-klasse,,,,{81CBE022-0D94-4377-82CA-3AA12937FE80}
+Weginrichtingsobject,guid-5nov,Weginrichtingsobject,ja,0.916,{7F3202B1-9A3B-4E02-B4F4-31EBCE6B8DE0}
+Zwembadgebouw,naam,Zwembadgebouw,ja,1.0,{42A61A85-526A-4813-96CA-7922FD6DD049}

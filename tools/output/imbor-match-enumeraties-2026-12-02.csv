@@ -1,0 +1,116 @@
+GGM-enumeratie,waarden,uitkomst,matchniveau,IMBOR 2025-enumeratie,waarden IMBOR,gelijke waarden,binnen afbakening,gebruikt door GGM-attributen,migratie
+enum_AanOfVrijliggend,2,blijft (gebruikt door klasse die blijft),geen,,,,,1,geen opvolger gevonden
+enum_Afmeting,16,blijft (gebruikt door klasse die blijft),geen,,,,,1,geen opvolger gevonden
+enum_Bedienaar,1,blijft (gebruikt door klasse die blijft),geen,,,,,2,geen opvolger gevonden
+enum_Beheergebied,1,blijft (gebruikt door Beheerobject),geen,,,,,1,geen opvolger gevonden
+enum_BeheerobjectGebruiksfunctie,85,vervalt,geen,,,,,0,27 waarden zijn in IMBOR 2025 een objecttype; 18 waarden komen elders in IMBOR 2025 als waarde voor; door geen enkel attribuut gebruikt
+enum_Belasting,4,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_FysiekObjectBelasting,7,4,ja,1,wordt `enum_FysiekObjectBelasting`
+enum_BelastingklasseNieuw,1,blijft (gebruikt door klasse die blijft),geen,,,,,5,geen opvolger gevonden
+enum_BelastingklasseOud,13,blijft (gebruikt door klasse die blijft),geen,,,,,5,5 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Beleidsstatus,4,vervalt,geen,,,,,1,geen opvolger gevonden
+enum_BeoogdeOmlooptijd,10,vervalt,geen,,,,,1,2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Bereikbaarheid,4,vervalt (tegenhanger buiten de afbakening),guid,enum_Bereikbaarheid-InformatieBereikbaarheid,4,4,nee,4,wordt `enum_Bereikbaarheid-InformatieBereikbaarheid`; in IMBOR 2025 gebruikt door Bereikbaarheid-informatie.bereikbaarheid (buiten afbakening)
+enum_BereikbaarheidKolk,4,blijft (gebruikt door behouden GGM-attribuut),geen,,,,,1,2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Boombeeld,6,vervalt,geen,,,,,1,2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Boomgroep,3,vervalt,geen,,,,,1,2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_BoomhoogteklasseActueel,8,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_BoomBoomhoogteklasseEindbeeld,7,3,ja,2,wordt `enum_BoomBoomhoogteklasseEindbeeld`
+enum_BoomTypeBeschermingsstatusPlus,18,vervalt,geen,,,,,0,7 waarden komen elders in IMBOR 2025 als waarde voor; door geen enkel attribuut gebruikt
+enum_Boomveiligheidsklasse,5,blijft (gebruikt door behouden GGM-attribuut),geen,,,,,2,2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Boomvoorziening,11,vervalt,geen,,,,,1,4 waarden komen elders in IMBOR 2025 als waarde voor
+enum_BreedteklasseHaag,7,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_HaagBreedteklasseHaag,7,6,ja,1,wordt `enum_HaagBreedteklasseHaag`
+enum_Certificeringsinstantie,1,vervalt,geen,,,,,1,geen opvolger gevonden
+enum_Constructielaagsoort,17,vervalt,geen,,,,,0,7 waarden zijn in IMBOR 2025 een objecttype; 9 waarden komen elders in IMBOR 2025 als waarde voor; door geen enkel attribuut gebruikt
+enum_Constructietype,2,blijft (tegenhanger in IMBOR 2025),guid,enum_FysiekObjectConstructietype,2,2,ja,1,wordt `enum_FysiekObjectConstructietype`
+enum_Controlefrequentie,16,blijft (tegenhanger in IMBOR 2025),guid,enum_GroenobjectControlefrequentie,16,16,ja,1,wordt `enum_GroenobjectControlefrequentie`
+enum_CultuurhistorischWaardevol,4,blijft (gebruikt door klasse die blijft),geen,,,,,2,1 waarden zijn in IMBOR 2025 een objecttype; 3 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Doelsoort,4,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_WatervlakteDoelsoort,8,4,ja,0,wordt `enum_WatervlakteDoelsoort`
+enum_Fabrikant,1,blijft (gebruikt door klasse die blijft),geen,,,,,4,geen opvolger gevonden
+enum_Formaat,14,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_ElementenverhardingFormaat,20,14,ja,1,wordt `enum_ElementenverhardingFormaat`
+enum_FunderingLeiding,7,vervalt,geen,,,,,0,3 waarden zijn in IMBOR 2025 een objecttype; 1 waarden komen elders in IMBOR 2025 als waarde voor; door geen enkel attribuut gebruikt
+enum_Gebiedstype,10,blijft (gebruikt door Beheerobject),geen,,,,,1,7 waarden zijn in IMBOR 2025 een objecttype
+enum_GewenstSluitingspercentage,4,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_BegroeiingGewenstSluitingspercentage,4,3,ja,0,wordt `enum_BegroeiingGewenstSluitingspercentage`
+enum_Groeifase,6,vervalt,geen,,,,,1,2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_GroenobjectBereikbaarheidPlus,17,vervalt,geen,,,,,0,17 waarden komen elders in IMBOR 2025 als waarde voor; door geen enkel attribuut gebruikt
+enum_Grondsoort,7,blijft (gebruikt door Beheerobject),geen,,,,,1,7 waarden komen elders in IMBOR 2025 als waarde voor
+enum_GrondsoortPlus,2,blijft (gebruikt door Beheerobject),geen,,,,,1,2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_HoogteklasseHaag,6,blijft (tegenhanger in IMBOR 2025),guid,enum_HaagHoogteklasseHaag,6,6,ja,1,wordt `enum_HaagHoogteklasseHaag`
+enum_IMKLThema,14,vervalt (tegenhanger buiten de afbakening),waardenlijst,enum_IMKLObjectWIBON-thema,15,13,nee,2,wordt `enum_IMKLObjectWIBON-thema`; in IMBOR 2025 gebruikt door IMKL-informatie.WIBON-thema (buiten afbakening)
+enum_Installateur,1,blijft (gebruikt door klasse die blijft),geen,,,,,4,geen opvolger gevonden
+enum_Kleur,19,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_ConstructieKleur,22,18,ja,0,wordt `enum_ConstructieKleur`
+enum_KroondiameterklasseActueel,9,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_BoomBoomkroondiameterklasseEindbeeld,9,4,ja,2,wordt `enum_BoomBoomkroondiameterklasseEindbeeld`
+enum_KwaliteitsniveauGewenst,5,blijft (tegenhanger in IMBOR 2025),waardenlijst,enum_KwaliteitsniveauVerschijningsvorm,4,4,ja,10,wordt `enum_KwaliteitsniveauVerschijningsvorm`
+enum_Kweker,1,vervalt,geen,,,,,1,geen opvolger gevonden
+enum_LengteKunstgras,2,blijft (tegenhanger in IMBOR 2025),waardenlijst,enum_KunststofverhardingLengteklasseKunstgras,2,2,ja,1,wordt `enum_KunststofverhardingLengteklasseKunstgras`
+enum_Leverancier,1,blijft (gebruikt door klasse die blijft),geen,,,,,17,geen opvolger gevonden
+enum_LiningType,10,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_LiningTypeLining,10,8,ja,0,wordt `enum_LiningTypeLining`
+enum_Markeringsbreedte,7,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_LijnmarkeringMarkeringsbreedte,11,7,ja,0,wordt `enum_LijnmarkeringMarkeringsbreedte`
+enum_Markeringsoort,3,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_LijnmarkeringDwars-OfLengtemarkering,2,2,ja,0,wordt `enum_LijnmarkeringDwars-OfLengtemarkering`
+enum_Markeringspatroon,8,blijft (tegenhanger in IMBOR 2025),guid,enum_LijnmarkeringMarkeringspatroon,10,8,ja,0,wordt `enum_LijnmarkeringMarkeringspatroon`
+enum_Materiaal,163,blijft (gebruikt door klasse die blijft),geen,,,,,15,147 waarden zijn in IMBOR 2025 een objecttype; 10 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Ondergroei,4,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_BegroeiingOndergroei,5,3,ja,1,wordt `enum_BegroeiingOndergroei`
+enum_Onderhoudsplichtige,1,blijft (gebruikt door Beheerobject),geen,,,,,1,geen opvolger gevonden
+enum_Onderhoudsregime,1,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_KunstwerkOnderhoudsregime,0,0,ja,2,wordt `enum_KunstwerkOnderhoudsregime`
+enum_Ondersteuningsvorm,3,blijft (gebruikt door behouden GGM-attribuut),geen,,,,,1,2 waarden zijn in IMBOR 2025 een objecttype
+enum_Oriëntatie,6,blijft (tegenhanger in IMBOR 2025),guid,enum_KunstwerkOriëntatie,6,6,ja,1,wordt `enum_KunstwerkOriëntatie`
+enum_OverbruggingsobjectModaliteit,17,vervalt (tegenhanger buiten de afbakening),beoordeeld,enum_ModaliteitInformatieModaliteit,23,15,nee,0,wordt `enum_ModaliteitInformatieModaliteit`; in IMBOR 2025 gebruikt door Modaliteit-informatie.modaliteit (buiten afbakening)
+enum_Plaatsoriëntatie,10,blijft (tegenhanger in IMBOR 2025),guid,enum_VerhardingPlaatsoriëntatie,12,10,ja,1,wordt `enum_VerhardingPlaatsoriëntatie`
+enum_RioolputConstructieonderdeel,22,vervalt,geen,,,,,0,18 waarden zijn in IMBOR 2025 een objecttype; door geen enkel attribuut gebruikt
+enum_Snoeifase,4,vervalt,geen,,,,,1,2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Soortnaam,1,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_ObjectSoortnaam,2,0,ja,3,wordt `enum_ObjectSoortnaam`
+enum_SoortPlantenbak,5,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_PlantenbakSoortPlantenbak,5,4,ja,0,wordt `enum_PlantenbakSoortPlantenbak`
+enum_SoortVoeg,2,blijft (tegenhanger in IMBOR 2025),guid,enum_VerhardingSoortVoeg,2,2,ja,1,wordt `enum_VerhardingSoortVoeg`
+enum_SpeelterreinLeeftijdDoelgroep,5,blijft (tegenhanger in IMBOR 2025),waardenlijst,enum_FysiekObjectLeeftijdDoelgroep,6,5,ja,0,wordt `enum_FysiekObjectLeeftijdDoelgroep`
+enum_SpeeltoestelToestelonderdeel,21,vervalt,geen,,,,,0,9 waarden zijn in IMBOR 2025 een objecttype; 10 waarden komen elders in IMBOR 2025 als waarde voor; door geen enkel attribuut gebruikt
+enum_SportterreinTypeSport,18,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_FysiekObjectTypeSport,28,18,ja,0,wordt `enum_FysiekObjectTypeSport`
+enum_Stamdiameterklasse,7,vervalt,geen,,,,,1,3 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Status,4,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_Geo-ObjectStatus,23,2,ja,1,wordt `enum_Geo-ObjectStatus`
+enum_TakvrijeStam,8,vervalt,geen,,,,,1,4 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Taludsteilte,5,blijft (tegenhanger in IMBOR 2025),guid,enum_ReëelObjectTaludsteilte,6,5,ja,1,wordt `enum_ReëelObjectTaludsteilte`
+enum_Toestelgroep,4,blijft (tegenhanger in IMBOR 2025),guid,enum_SpeeltoestelToestelgroep,4,4,ja,1,wordt `enum_SpeeltoestelToestelgroep`
+enum_Type,407,blijft (gebruikt door klasse die blijft),geen,,,,,30,196 waarden zijn in IMBOR 2025 een objecttype; 114 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeAfdekking,6,vervalt,geen,,,,,1,2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeAsbesthoudend,4,blijft (tegenhanger in IMBOR 2025),waardenlijst,enum_ConstructieAsbesthoudend,4,4,ja,0,wordt `enum_ConstructieAsbesthoudend`
+enum_TypeBediening,6,blijft (tegenhanger in IMBOR 2025),guid,enum_FysiekObjectTypeBediening,7,6,ja,0,wordt `enum_FysiekObjectTypeBediening`
+enum_TypeBeheerder,9,blijft (gebruikt door Beheerobject),geen,,,,,1,3 waarden zijn in IMBOR 2025 een objecttype; 1 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeBeheerderPlus,11,blijft (gebruikt door Beheerobject),geen,,,,,1,4 waarden zijn in IMBOR 2025 een objecttype; 1 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeBeschermingsstatus,3,vervalt,geen,,,,,1,geen opvolger gevonden
+enum_TypeBewerking,3,vervalt (tegenhanger buiten de afbakening),beoordeeld,enum_GroenbeheerInformatieTypeBewerking,5,3,nee,2,wordt `enum_GroenbeheerInformatieTypeBewerking`; in IMBOR 2025 gebruikt door Groenbeheer-informatie.type bewerking (buiten afbakening)
+enum_TypeBouwdeel,1,vervalt,geen,,,,,0,door geen enkel attribuut gebruikt
+enum_TypeBovenkantKademuur,2,blijft (tegenhanger in IMBOR 2025),guid,enum_KademuurTypeBovenkantKademuur,2,2,ja,1,wordt `enum_KademuurTypeBovenkantKademuur`
+enum_TypeCommunicatie,4,vervalt,geen,,,,,2,4 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeConstructie,4,blijft (tegenhanger in IMBOR 2025),guid,enum_VerhardingTypeConstructie,4,4,ja,1,wordt `enum_VerhardingTypeConstructie`
+enum_TypeDeurbediening,10,vervalt,geen,,,,,0,5 waarden komen elders in IMBOR 2025 als waarde voor; door geen enkel attribuut gebruikt
+enum_TypeEigenaar,9,blijft (gebruikt door Beheerobject),geen,,,,,1,3 waarden zijn in IMBOR 2025 een objecttype; 1 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeEigenaarPlus,9,blijft (gebruikt door Beheerobject),geen,,,,,1,3 waarden zijn in IMBOR 2025 een objecttype; 1 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeElement,1,vervalt,geen,,,,,0,door geen enkel attribuut gebruikt
+enum_TypeFundering,14,blijft (gebruikt door klasse die blijft),geen,,,,,7,1 waarden zijn in IMBOR 2025 een objecttype; 3 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeLigging,3,blijft (gebruikt door Beheerobject),geen,,,,,1,2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeMantel,10,vervalt,geen,,,,,0,2 waarden komen elders in IMBOR 2025 als waarde voor; door geen enkel attribuut gebruikt
+enum_TypeMonument,5,vervalt (tegenhanger buiten de afbakening),guid,enum_Monument-InformatieTypeMonument,5,5,nee,1,wordt `enum_Monument-InformatieTypeMonument`; in IMBOR 2025 gebruikt door Monument-informatie.type monument (buiten afbakening)
+enum_TypeNivelleerschijf,3,vervalt,geen,,,,,0,1 waarden komen elders in IMBOR 2025 als waarde voor; door geen enkel attribuut gebruikt
+enum_TypeOmgevingsrisicoklasse,5,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_BoomOmgevingsrisicoklasseVeiligheid,6,1,ja,2,wordt `enum_BoomOmgevingsrisicoklasseVeiligheid`
+enum_TypeOnderdeelMetPomp,6,blijft (gebruikt door behouden GGM-attribuut),geen,,,,,1,6 waarden zijn in IMBOR 2025 een objecttype
+enum_TypePlus,527,blijft (gebruikt door klasse die blijft),geen,,,,,15,70 waarden zijn in IMBOR 2025 een objecttype; 278 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeSlot,1,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_KastTypeSlot,3,0,ja,1,wordt `enum_KastTypeSlot`
+enum_TypeStandplaats,19,vervalt,geen,,,,,1,14 waarden zijn in IMBOR 2025 een objecttype; 2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeStandplaatsPlus,57,blijft (gebruikt door behouden GGM-attribuut),geen,,,,,1,13 waarden zijn in IMBOR 2025 een objecttype; 34 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeTeerhoudend,4,blijft (tegenhanger in IMBOR 2025),waardenlijst,enum_ConstructielaagTeerhoudend,4,4,ja,0,wordt `enum_ConstructielaagTeerhoudend`
+enum_TypeVaarwater,4,blijft (tegenhanger in IMBOR 2025),guid,enum_OppervlaktewaterTypeVaarwater,4,4,ja,1,wordt `enum_OppervlaktewaterTypeVaarwater`
+enum_TypeVermeerderingsvorm,5,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_BoomVermeerderingsvorm(boom),8,0,ja,1,wordt `enum_BoomVermeerderingsvorm(boom)`
+enum_TypeVoeg,5,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_VerhardingVoeg,5,5,ja,1,wordt `enum_VerhardingVoeg`
+enum_TypeVoegvulling,4,blijft (gebruikt door klasse die blijft),geen,,,,,1,4 waarden komen elders in IMBOR 2025 als waarde voor
+enum_TypeWaaier,1,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_PompTypeWaaier,10,0,ja,1,wordt `enum_PompTypeWaaier`
+enum_TypeWaterplant,2,blijft (gebruikt door klasse die blijft),geen,,,,,1,geen opvolger gevonden
+enum_Vegen,3,blijft (gebruikt door klasse die blijft),geen,,,,,1,1 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Verbindingstype,5,vervalt,geen,,,,,0,3 waarden komen elders in IMBOR 2025 als waarde voor; door geen enkel attribuut gebruikt
+enum_VerhardingsobjectWegfunctie,52,vervalt,geen,,,,,0,22 waarden zijn in IMBOR 2025 een objecttype; 25 waarden komen elders in IMBOR 2025 als waarde voor; door geen enkel attribuut gebruikt
+enum_Vorm,11,blijft (gebruikt door klasse die blijft),geen,,,,,8,10 waarden komen elders in IMBOR 2025 als waarde voor
+enum_VrijeDoorrijhoogte,5,blijft (gebruikt door behouden GGM-attribuut),geen,,,,,3,2 waarden komen elders in IMBOR 2025 als waarde voor
+enum_VrijeTakval,3,blijft (tegenhanger in IMBOR 2025),attribuut+waarden,enum_BoomVrijeTakval(RAW),3,3,ja,1,wordt `enum_BoomVrijeTakval(RAW)`
+enum_VulmateriaalKunstgras,10,blijft (gebruikt door klasse die blijft),geen,,,,,1,6 waarden zijn in IMBOR 2025 een objecttype; 3 waarden komen elders in IMBOR 2025 als waarde voor
+enum_Waterdoorlatendheid,3,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_ElementenverhardingWaterdoorlatendheid,4,3,ja,1,wordt `enum_ElementenverhardingWaterdoorlatendheid`
+enum_WegasTypeRoute,37,vervalt (tegenhanger buiten de afbakening),waardenlijst,enum_Route-informatieTypeRoute,38,34,nee,0,wordt `enum_Route-informatieTypeRoute`; in IMBOR 2025 gebruikt door Route-informatie.type route (buiten afbakening)
+enum_WegcategorieDV,4,blijft (tegenhanger in IMBOR 2025),waardenlijst,enum_Geo-objectWegcategorieDuurzaamVeilig,5,4,ja,2,wordt `enum_Geo-objectWegcategorieDuurzaamVeilig`
+enum_WegtypeBestaand,8,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_ConstructieWegtype,8,8,ja,1,wordt `enum_ConstructieWegtype`
+enum_Zettingsgevoeligheid,3,blijft (tegenhanger in IMBOR 2025),beoordeeld,enum_ObjectZettingsgevoeligheid,5,3,ja,1,wordt `enum_ObjectZettingsgevoeligheid`
+enum_ZettingsgevoeligheidPlus,3,blijft (gebruikt door Beheerobject),geen,,,,,1,2 waarden komen elders in IMBOR 2025 als waarde voor
