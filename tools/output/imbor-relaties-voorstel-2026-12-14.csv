@@ -1,0 +1,428 @@
+bron (GGM);relatie;doel (GGM);kardinaliteit doel;IMBOR 2025-relaties (bron);aantal;via soortwaarde;reflexief
+APV-bord;heeft deel;Armatuur;0..*;APV-bord heeft deel Armatuur [0..*];1;nee;nee
+Aansluiting;heeft deel;Constructieonderdeel;0..*;Aansluiting heeft deel Flexibel zettingsstuk [0..*] | Aansluiting heeft deel Ontstoppingsstuk [0..*] | Aansluiting heeft deel Slangsifon [0..*] | Aansluiting heeft deel Verbindingsstuk [0..*];4;ja;nee
+Aansluiting;heeft deel;Inlaat;1..1;Aansluiting heeft deel Inlaat [1..1];1;nee;nee
+Aansluiting;heeft deel;Kolk;0..*;Kolkaansluiting heeft deel Kolk [1..*];1;ja;nee
+Aansluiting;heeft deel;Open leiding;0..*;Aansluiting heeft deel Goot [0..*];1;ja;nee
+Aansluiting;heeft deel;Put;0..*;Aansluiting heeft deel Ontlastput [0..*];1;ja;nee
+Aansluiting;heeft deel;Stedelijk waterleiding;0..*;Aansluiting heeft deel Standpijp [0..*] | Kolkaansluiting heeft deel Kolkaansluitleiding [1..*] | Perceelaansluiting heeft deel Perceelaansluitleiding [1..*];3;ja;nee
+Afsluiter;is verbonden met;Afsluiter;0..1;Afsluiter is verbonden met Afsluiter [0..1];1;nee;ja
+Afsluiter;is verbonden met;Rioolleiding;0..1;Afsluiter is verbonden met Rioolleiding [0..1] | Rioolleiding is verbonden met Afsluiter [0..1];2;nee;nee
+Afsluiteraandrijving;is verbonden met;Elektriciteitskast;0..1;Afsluiteraandrijving is verbonden met Elektriciteitskast [0..1] | Elektriciteitskast is verbonden met Afsluiteraandrijving [0..1];2;nee;nee
+Afvalwatersysteem;heeft deel;Gescheiden systeem;0..*;Afvalwatersysteem heeft deel Gescheiden systeem [0..*];1;nee;nee
+Afvalwatersysteem;heeft deel;Rioolstelsel;1..*;Afvalwatersysteem heeft deel Rioolstelsel [1..*];1;nee;nee
+Afvalwatersysteem;heeft deel;Transportstelsel;0..*;Afvalwatersysteem heeft deel Transportstelsel [0..*];1;nee;nee
+Afvalwatersysteem;is verbonden met;RTC-sturing;0..1;Afvalwatersysteem is verbonden met RTC-sturing [0..1];1;nee;nee
+Apparaat;is verbonden met;Installatie;0..1;Luidspreker is verbonden met Hoofdpost [0..1] | Sirene is verbonden met Hoofdpost [0..1] | Weerstation is verbonden met Hoofdpost [0..1] | Wifi-antenne is verbonden met Hoofdpost [0..1];4;ja;nee
+Aquaduct;heeft deel;Kunstwerkdeel;0..*;Aquaduct heeft deel Dek [1..*] | Aquaduct heeft deel Landhoofd [0..*] | Aquaduct heeft deel Pijler [0..*] | Aquaduct heeft deel Pyloon [0..*] | Aquaduct heeft deel Sloof [0..*];5;ja;nee
+Armatuur;heeft deel;Lichtbron;1..*;Armatuur heeft deel Lichtbron [1..*];1;nee;nee
+Armatuur;is verbonden met;Kabel;0..1;Armatuur is verbonden met Spandraad [0..1];1;ja;nee
+Asfaltverharding;heeft deel;Actieve wegmarkering;0..*;Asfaltverharding heeft deel Actieve wegmarkering [0..*];1;nee;nee
+Asfaltverharding;heeft deel;Constructielaag;0..*;Asfaltverharding heeft deel Constructielaag [0..*];1;nee;nee
+Asfaltverharding;heeft deel;Markering;0..*;Asfaltverharding heeft deel Markering [0..*];1;nee;nee
+Asfaltverharding;is verbonden met;Rooster;0..1;Asfaltverharding is verbonden met Rooster [0..1];1;nee;nee
+Band;heeft deel;Markering;0..1;Band heeft deel Markering [0..1];1;nee;nee
+Bergbezinkbassin;heeft deel;Constructieonderdeel;0..*;Bergbezinkbassin heeft deel Diffusiescherm [0..1] | Bergbezinkbassin heeft deel Drijflaagschot [0..1] | Bergbezinkbassin heeft deel Ledigingsvoorziening [0..1] | Bergbezinkbassin heeft deel Spoelvoorziening [0..1] | Bergbezinkbassin heeft deel Stuwconstructie [0..*];5;ja;nee
+Bergbezinkbassin;heeft deel;Overstortconstructie;0..*;Bergbezinkbassin heeft deel Overstortconstructie [0..*];1;nee;nee
+Bergingsbassin;heeft deel;Constructieonderdeel;0..*;Bergingsbassin heeft deel Ledigingsvoorziening [0..1] | Bergingsbassin heeft deel Spoelvoorziening [0..1] | Bergingsbassin heeft deel Stuwconstructie [0..*];3;ja;nee
+Bergingsbassin;heeft deel;Overstortconstructie;0..1;Bergingsbassin heeft deel Overstortconstructie [0..1];1;nee;nee
+Betonverharding;heeft deel;Constructielaag;0..*;Betonverharding heeft deel Constructielaag [0..*];1;nee;nee
+Betonverharding;heeft deel;Markering;0..1;Betonverharding heeft deel Markering [0..1];1;nee;nee
+Betonverharding;is verbonden met;Rooster;0..1;Betonverharding is verbonden met Rooster [0..1];1;nee;nee
+Beweegbare brug;heeft deel;Kunstwerkdeel;0..*;Beweegbare brug heeft deel Dek [0..1] | Beweegbare brug heeft deel Landhoofd [0..*] | Beweegbare brug heeft deel Pijler [0..*] | Beweegbare brug heeft deel Pyloon [0..*] | Beweegbare brug heeft deel Sloof [0..*];5;ja;nee
+Boom;is verbonden met;Armatuur;0..1;Boom is verbonden met Feestverlichting [0..1];1;ja;nee
+Boom;is verbonden met;Boombeschermer;0..1;Boom is verbonden met Boombeschermer [0..1];1;nee;nee
+Boom;is verbonden met;Boomrooster;0..1;Boom is verbonden met Boomrooster [0..1];1;nee;nee
+Boom;is verbonden met;Groeiplaats;0..1;Boom is verbonden met Groeiplaats [0..1];1;nee;nee
+Boom;is verbonden met;Groenobject;0..1;Boom is verbonden met Groenobject [0..1];1;nee;nee
+Boom;is verbonden met;Oppervlaktewater;0..1;Boom is verbonden met Oppervlaktewater [0..1];1;nee;nee
+Boom;is verbonden met;Verharding;0..1;Boom is verbonden met Verharding [0..1];1;nee;nee
+Boom;is verbonden met;Weginrichtingsobject;0..1;Boom is verbonden met Boomspiegel [0..1];1;ja;nee
+Bord;heeft deel;Straatmeubilair;0..1;Bord heeft deel Antivandalismevoorziening [0..1];1;ja;nee
+Bouwlaag;heeft deel;Ruimte;0..1;Bouwlaag heeft deel Ruimte [0..1];1;nee;nee
+Bouwwerk;heeft deel;Armatuur;0..*;Openluchtzwembad heeft deel Armatuur [0..*] | Voedersilo heeft deel Armatuur [0..*];2;ja;nee
+Bouwwerk;heeft deel;Fundering;0..1;Bouwwerk heeft deel Fundering [0..1] | Leidingbrug heeft deel Fundering [0..1];2;ja;nee
+Bouwwerk;heeft deel;Gebouwcomponent;0..1;Bouwwerk heeft deel Videconstructie [0..1];1;ja;nee
+Bouwwerk;heeft deel;Kunstwerkdeel;0..1;Bouwwerk heeft deel Paneel [0..1];1;ja;nee
+Compartiment;bevat;Debietmeter;0..1;Compartiment bevat Debietmeter [0..1];1;nee;nee
+Compartiment;bevat;Drukmeter;0..1;Compartiment bevat Drukmeter [0..1];1;nee;nee
+Compartiment;bevat;Kwaliteitssensor;0..1;Compartiment bevat Kwaliteitssensor [0..1];1;nee;nee
+Compartiment;bevat;Peilbuis;0..1;Compartiment bevat Peilbuis [0..1];1;nee;nee
+Compartiment;bevat;Sensor;0..1;Compartiment bevat Overstortmeter [0..1] | Compartiment bevat Regenmeter [0..1];2;ja;nee
+Compartiment;bevat;Waterniveaumeter;0..1;Compartiment bevat Waterniveaumeter [0..1];1;nee;nee
+Compartiment;heeft deel;Pomp;0..*;Compartiment heeft deel Pomp [0..*];1;nee;nee
+Constructieonderdeel;heeft deel;Constructieonderdeel;0..1;Luik heeft deel Veiligheidsrooster [0..1];1;ja;ja
+Constructieonderdeel;heeft deel;Deksel;0..1;Ontstoppingsstuk heeft deel Deksel [1..1];1;ja;nee
+Constructieonderdeel;heeft deel;Doorlaat;0..*;Rioolafsluiter heeft deel Opening in wand [0..1] | Stuwconstructie heeft deel Opening in wand [0..*] | Stuwconstructie heeft deel Wervelventiel [0..1];3;ja;nee
+Constructieonderdeel;heeft deel;Mechanische afsluiter;0..*;Ledigingsvoorziening heeft deel Schuif [0..*] | Spoelvoorziening heeft deel Schuif [0..*] | Spoelvoorziening heeft deel Spoelklep [0..*] | Stuwconstructie heeft deel Stuwklep [0..1];4;ja;nee
+Constructieonderdeel;heeft deel;Pomp;0..*;Ledigingsvoorziening heeft deel Pomp [1..*] | Overstortbemaling heeft deel Pomp [1..*] | Spoelvoorziening heeft deel Pomp [0..*];3;ja;nee
+Constructieonderdeel;heeft deel;Slot;0..*;Afdekking heeft deel Slot [0..*];1;ja;nee
+Constructieonderdeel;heeft deel;Stuwmuur;0..1;Stuwconstructie heeft deel Stuwmuur [1..1];1;ja;nee
+Constructieonderdeel;heeft deel;Transportleiding;0..*;Spoelvoorziening heeft deel Spoelleiding [0..*];1;ja;nee
+Datakabel;is verbonden met;Elektriciteitskast;0..1;Datakabel is verbonden met Elektriciteitskast [0..1];1;nee;nee
+Debietmeter;is onderdeel van;Transportleiding;0..1;Debietmeter is onderdeel van Persleiding [0..1];1;ja;nee
+Detector;is verbonden met;Installatie;0..1;Detector is verbonden met Hoofdpost [0..1];1;ja;nee
+Drain;heeft deel;Constructieonderdeel;0..1;Drain heeft deel Leidingomhulling [0..1];1;ja;nee
+Drainage transportstelsel;heeft deel;Hemelwaterriool;0..*;Drainage transportstelsel heeft deel Hemelwaterriool [0..*];1;nee;nee
+Drainage transportstelsel;heeft deel;Vrijverval rioolleiding;0..*;Drainage transportstelsel heeft deel DIT-riool [0..*];1;ja;nee
+Drainage/infiltratie transportstelsel;heeft deel;Drain;0..*;Drainage/infiltratie transportstelsel heeft deel Drain [0..*];1;nee;nee
+Drainage/infiltratie transportstelsel;heeft deel;Hemelwaterriool;0..*;Drainage/infiltratie transportstelsel heeft deel Hemelwaterriool [0..*];1;nee;nee
+Drainage/infiltratie transportstelsel;heeft deel;Vrijverval rioolleiding;0..*;Drainage/infiltratie transportstelsel heeft deel DT-riool [0..*];1;ja;nee
+Drainagestelsel;heeft deel;Constructielaag;0..1;Drainagestelsel heeft deel Constructielaag [0..1];1;nee;nee
+Drainagestelsel;heeft deel;Drain;1..*;Drainagestelsel heeft deel Drain [1..*];1;nee;nee
+Drainagestelsel;heeft deel;Gemaal;0..1;Drainagestelsel heeft deel Drainagegemaal [0..1];1;ja;nee
+Drainagestelsel;heeft deel;Infiltratiereservoir;0..*;Drainagestelsel heeft deel Infiltratiereservoir [0..*];1;nee;nee
+Drijvend groen;heeft deel;Boom;0..*;Drijvend groen heeft deel Boom [0..*];1;nee;nee
+Drukmeter;is onderdeel van;Put;0..1;Drukmeter is onderdeel van Put [0..1];1;nee;nee
+Drukriolering;heeft deel;Aansluiting;0..*;Drukriolering heeft deel Perceelaansluiting [1..*];1;ja;nee
+Drukriolering;heeft deel;Kast;0..*;Drukriolering heeft deel Centrale verdeelkast [0..*];1;ja;nee
+Drukriolering;heeft deel;Rioolleiding;0..*;Drukriolering heeft deel Drukleiding [1..*];1;ja;nee
+Drukriolering;heeft deel;Rioolput;0..*;Drukriolering heeft deel Pompunit [1..*];1;ja;nee
+Duikerstelsel;heeft deel;Duiker;1..*;Duikerstelsel heeft deel Duiker [1..*];1;nee;nee
+Ecoduct;heeft deel;Kunstwerkdeel;0..*;Ecoduct heeft deel Dek [1..*] | Ecoduct heeft deel Landhoofd [0..*] | Ecoduct heeft deel Pijler [0..*] | Ecoduct heeft deel Pyloon [0..*] | Ecoduct heeft deel Sloof [0..*];5;ja;nee
+Elektriciteitskast;heeft deel;Weginrichtingsobject;0..1;Elektriciteitskast heeft deel Sokkel [1..1];1;ja;nee
+Elektriciteitskast;is verbonden met;Kabel;0..1;Elektriciteitskast is verbonden met Kabel [0..1] | Kabel is verbonden met Elektriciteitskast [0..1];2;nee;nee
+Elektriciteitskast;is verbonden met;Sensor;0..1;Elektriciteitskast is verbonden met Meetinstrument [0..1] | Meetinstrument is verbonden met Elektriciteitskast [0..1];2;ja;nee
+Elektriciteitskast;is verbonden met;Voedingskabel;0..1;Elektriciteitskast is verbonden met Voedingskabel [0..1] | Voedingskabel is verbonden met Elektriciteitskast [0..1];2;nee;nee
+Elementenverharding;heeft deel;Constructielaag;0..*;Elementenverharding heeft deel Constructielaag [0..*];1;nee;nee
+Elementenverharding;heeft deel;Markering;0..1;Elementenverharding heeft deel Markering [0..1];1;nee;nee
+Elementenverharding;is verbonden met;Rooster;0..1;Elementenverharding is verbonden met Rooster [0..1];1;nee;nee
+Filterput;heeft deel;Constructieonderdeel;0..1;Filterput heeft deel Lamellenafscheider [0..1];1;ja;nee
+Flyover;heeft deel;Kunstwerkdeel;0..*;Flyover heeft deel Dek [1..*] | Flyover heeft deel Landhoofd [0..*] | Flyover heeft deel Pijler [0..*] | Flyover heeft deel Pyloon [0..*] | Flyover heeft deel Sloof [0..*];5;ja;nee
+Functionele zonering;heeft deel;Holle leiding;0..1;Stadsverwarming heeft deel Stadsverwarmingsleiding [0..1];1;ja;nee
+Functionele zonering;heeft deel;Rijbaan;0..*;Wegment heeft deel Rijbaan [1..*];1;ja;nee
+Functionele zonering;is verbonden met;Speeltoestel;0..1;Opvangzone is verbonden met Speeltoestel [0..1];1;ja;nee
+GMS-sensor;is verbonden met;Installatie;0..1;GMS-sensor is verbonden met Hoofdpost [0..1];1;ja;nee
+Gebouw;heeft deel;Armatuur;0..*;Gebouw heeft deel Armatuur [0..*];1;nee;nee
+Gebouw;heeft deel;Bouwlaag;1..*;Gebouw heeft deel Bouwlaag [1..*];1;nee;nee
+Gebouw;heeft deel;Deur;0..*;Gebouw heeft deel Deur [0..*];1;nee;nee
+Gebouw;heeft deel;Fundering;0..1;Gebouw heeft deel Fundering [0..1];1;nee;nee
+Gebouw;heeft deel;Gebouwcomponent;0..1;Gebouw heeft deel Videconstructie [0..1];1;ja;nee
+Gebouw;heeft deel;Kunstwerkdeel;0..1;Gebouw heeft deel Paneel [0..1];1;ja;nee
+Gebouwcomponent;heeft deel;Armatuur;0..*;Bordes heeft deel Armatuur [0..*] | Loopdek heeft deel Armatuur [0..*] | Luifel heeft deel Armatuur [0..*] | Parkeerdek heeft deel Armatuur [0..*] | Perron heeft deel Armatuur [0..*] | Toegangstrap heeft deel Armatuur [0..*];6;ja;nee
+Geluidsscherm;heeft deel;Deur;0..*;Geluidsscherm heeft deel Deur [0..*];1;nee;nee
+Gemaal;heeft deel;Compartiment;0..*;Gemaal heeft deel Compartiment [0..*] | Gemaal natte opstelling heeft deel Natte pompkelder [1..1];2;ja;nee
+Gemaal;heeft deel;Constructieonderdeel;0..*;Gemaal heeft deel Hijsinrichting [0..*] | Gemaal heeft deel Veiligheidsrooster [0..*] | Rioolgemaal heeft deel Overstortbemaling [0..*];3;ja;nee
+Gemaal;heeft deel;Pomp;0..*;Gemaal heeft deel Pomp [1..*] | Vijzelgemaal heeft deel Vijzelpomp [1..1];2;ja;nee
+Gemaal;heeft deel;Waterslagvoorziening;0..1;Gemaal heeft deel Waterslagvoorziening [0..1];1;nee;nee
+Gemaal;is onderdeel van;Transportstelsel;0..1;Rioolgemaal is onderdeel van Transportstelsel [0..1];1;ja;nee
+Gemaal;is verbonden met;Transportleiding;0..*;Persleiding is verbonden met Rioolgemaal [0..1] | Rioolgemaal is verbonden met Persleiding [0..*];2;ja;nee
+Gemeentegrens;heeft deel;Rioleringsgebied;0..*;Gemeentegrens heeft deel Rioleringsgebied [0..*];1;nee;nee
+Gemengd rioolstelsel;heeft deel;Aansluiting;0..*;Gemengd rioolstelsel heeft deel Kolkaansluiting [0..*];1;ja;nee
+Gemengd rioolstelsel;heeft deel;Bergbezinkbassin;0..*;Gemengd rioolstelsel heeft deel Bergbezinkbassin [0..*];1;nee;nee
+Gemengd rioolstelsel;heeft deel;Bergingsbassin;0..*;Gemengd rioolstelsel heeft deel Bergingsbassin [0..*];1;nee;nee
+Gemengd rioolstelsel;heeft deel;Externe overstortput;0..*;Gemengd rioolstelsel heeft deel Externe overstortput [0..*];1;nee;nee
+Gemengd rioolstelsel;heeft deel;Gemaal;0..*;Gemengd rioolstelsel heeft deel Rioolgemaal [0..*];1;ja;nee
+Gemengd rioolstelsel;heeft deel;Gemengd riool;0..*;Gemengd rioolstelsel heeft deel Gemengd riool [0..*];1;nee;nee
+Gemengd rioolstelsel;heeft deel;Gestuwd rioolstelsel;0..*;Gemengd rioolstelsel heeft deel Gestuwd rioolstelsel [0..*];1;nee;nee
+Gemengd rioolstelsel;heeft deel;Hemelwaterriool;0..*;Gemengd rioolstelsel heeft deel Hemelwaterriool [0..*];1;nee;nee
+Gemengd rioolstelsel;heeft deel;Onderbemaling;0..*;Gemengd rioolstelsel heeft deel Onderbemaling [0..*];1;nee;nee
+Gemengd rioolstelsel;heeft deel;Open leiding;0..*;Gemengd rioolstelsel heeft deel Goot [0..*];1;ja;nee
+Gemengd rioolstelsel;heeft deel;Reservoir;0..*;Gemengd rioolstelsel heeft deel Bezinkbassin [0..*] | Gemengd rioolstelsel heeft deel Septictank [0..*];2;ja;nee
+Gemengd rioolstelsel;heeft deel;Vijver;0..*;Gemengd rioolstelsel heeft deel Vijver [0..*];1;nee;nee
+Gemengd rioolstelsel;heeft deel;Vrijverval rioolleiding;1..*;Gemengd rioolstelsel heeft deel Vrijverval rioolleiding [1..*];1;nee;nee
+Gemengd rioolstelsel;heeft deel;Vuilwaterriool;0..*;Gemengd rioolstelsel heeft deel Vuilwaterriool [0..*];1;nee;nee
+Gescheiden systeem;heeft deel;Hemelwaterstelsel;1..*;Gescheiden systeem heeft deel Hemelwaterstelsel [1..*];1;nee;nee
+Gescheiden systeem;heeft deel;Vuilwaterstelsel;1..*;Gescheiden systeem heeft deel Vuilwaterstelsel [1..*];1;nee;nee
+Gestuwd rioolstelsel;heeft deel;Vrijverval rioolleiding;1..*;Gestuwd rioolstelsel heeft deel Vrijverval rioolleiding [1..*];1;nee;nee
+Gestuwd rioolstelsel;is onderdeel van;Vrijverval rioolstelsel;0..1;Gestuwd rioolstelsel is onderdeel van Vrijverval rioolstelsel [0..1];1;nee;nee
+Gras- en kruidachtigen;heeft deel;Compartiment;0..*;Gras- en kruidachtigen heeft deel Compartiment [0..*];1;nee;nee
+Gras- en kruidachtigen;heeft deel;Constructielaag;0..*;Gras- en kruidachtigen heeft deel Constructielaag [0..*];1;nee;nee
+Gras- en kruidachtigen;heeft deel;Constructieonderdeel;0..*;Gras- en kruidachtigen heeft deel Infiltratiekrat [0..*];1;ja;nee
+Gras- en kruidachtigen;heeft deel;Fundering;0..1;Gras- en kruidachtigen heeft deel Fundering [0..1];1;nee;nee
+Grindkoffer;heeft deel;Drain;0..*;Grindkoffer heeft deel Drain [0..*];1;nee;nee
+Groeiplaats;is verbonden met;Boomrooster;0..1;Groeiplaats is verbonden met Boomrooster [0..1];1;nee;nee
+Groeiplaats;is verbonden met;Weginrichtingsobject;0..1;Groeiplaats is verbonden met Boomspiegel [0..1];1;ja;nee
+Grondwatersysteem;heeft deel;Drainagestelsel;0..*;Grondwatersysteem heeft deel Drainagestelsel [0..*];1;nee;nee
+Halfverharding;is verbonden met;Rooster;0..1;Halfverharding is verbonden met Rooster [0..1];1;nee;nee
+Hemelwaterstelsel;heeft deel;Aansluiting;0..*;Hemelwaterstelsel heeft deel Kolkaansluiting [0..*];1;ja;nee
+Hemelwaterstelsel;heeft deel;Gestuwd rioolstelsel;0..*;Hemelwaterstelsel heeft deel Gestuwd rioolstelsel [0..*];1;nee;nee
+Hemelwaterstelsel;heeft deel;Hemelwaterriool;0..*;Hemelwaterstelsel heeft deel Hemelwaterriool [0..*];1;nee;nee
+Hemelwaterstelsel;heeft deel;Infiltratieriool;0..*;Hemelwaterstelsel heeft deel Infiltratieriool [0..*];1;nee;nee
+Hemelwaterstelsel;heeft deel;Onderbemaling;0..*;Hemelwaterstelsel heeft deel Onderbemaling [0..*];1;nee;nee
+Hemelwaterstelsel;heeft deel;Open leiding;0..*;Hemelwaterstelsel heeft deel Goot [0..*];1;ja;nee
+Hemelwaterstelsel;heeft deel;Vijver;0..*;Hemelwaterstelsel heeft deel Vijver [0..*];1;nee;nee
+Hemelwaterstelsel;heeft deel;Vrijverval rioolleiding;0..*;Hemelwaterstelsel heeft deel DIT-riool [0..*] | Hemelwaterstelsel heeft deel DT-riool [0..*];2;ja;nee
+Hybride drukriolering;heeft deel;Aansluiting;0..1;Hybride drukriolering heeft deel Perceelaansluiting [1..1];1;ja;nee
+Hybride drukriolering;heeft deel;Apparaat;0..*;Hybride drukriolering heeft deel Luchtinjectie-unit [1..*];1;ja;nee
+Hybride drukriolering;heeft deel;Kast;0..1;Hybride drukriolering heeft deel Centrale verdeelkast [0..1];1;ja;nee
+Hybride drukriolering;heeft deel;Rioolleiding;0..*;Hybride drukriolering heeft deel Drukleiding [1..*];1;ja;nee
+Hybride drukriolering;heeft deel;Rioolput;0..1;Hybride drukriolering heeft deel Pompunit [1..1];1;ja;nee
+Infiltratiebassin;heeft deel;Constructieonderdeel;0..*;Infiltratiebassin heeft deel Infiltratiekrat [0..*];1;ja;nee
+Infiltratiestelsel;heeft deel;Infiltratiereservoir;0..1;Infiltratiestelsel heeft deel Infiltratiereservoir [0..1];1;nee;nee
+Infiltratiestelsel;heeft deel;Infiltratieriool;1..*;Infiltratiestelsel heeft deel Infiltratieriool [1..*];1;nee;nee
+Infiltratiestelsel;heeft deel;Open leiding;0..*;Infiltratiestelsel heeft deel Goot [0..*];1;ja;nee
+Informatiebord;heeft deel;Armatuur;0..*;Informatiebord heeft deel Armatuur [0..*];1;nee;nee
+Informatiepaneel;heeft deel;Armatuur;0..*;Informatiepaneel heeft deel Armatuur [0..*];1;nee;nee
+Inlaat;heeft deel;Constructieonderdeel;0..1;Inlaat heeft deel Zadel [0..1];1;ja;nee
+Installatie;heeft deel;Armatuur;0..*;Lift heeft deel Armatuur [0..*] | Roltrap heeft deel Armatuur [0..*] | Toegangshekinstallatie heeft deel Armatuur [0..*] | Toeritdoseerinstallatie heeft deel Armatuur [0..*];4;ja;nee
+Installatie;heeft deel;Lanceerpunt;0..1;Pigging-installatie heeft deel Lanceerpunt [1..1];1;ja;nee
+Installatie;is verbonden met;Installatie;0..1;Toegangshekinstallatie is verbonden met Hoofdpost [0..1] | Toeritdoseerinstallatie is verbonden met Hoofdpost [0..1];2;ja;ja
+Installatie;is verbonden met;Sensor;0..1;Drukknop is verbonden met Hoofdpost [0..1] | Hoofdpost is verbonden met Meetinstrument [0..1] | Meetinstrument is verbonden met Hoofdpost [0..1] | Weegpunt is verbonden met Hoofdpost [0..1] | Windmeter is verbonden met Hoofdpost [0..1];5;ja;nee
+Kaartlezer;is verbonden met;Betaalautomaat;0..1;Kaartlezer is verbonden met Betaalautomaat [0..1];1;nee;nee
+Kaartlezer;is verbonden met;Container;0..1;Kaartlezer is verbonden met Container [0..1];1;nee;nee
+Kaartlezer;is verbonden met;Installatie;0..1;Kaartlezer is verbonden met Toegangshekinstallatie [0..1];1;ja;nee
+Kaartlezer;is verbonden met;Meldpaal;0..1;Kaartlezer is verbonden met Meldpaal [0..1];1;nee;nee
+Kaartlezer;is verbonden met;Parkeerautomaat;0..1;Kaartlezer is verbonden met Parkeerautomaat [0..1];1;nee;nee
+Kaartlezer;is verbonden met;Poller;0..1;Kaartlezer is verbonden met Poller [0..1];1;nee;nee
+Kaartlezer;is verbonden met;Slagboominstallatie;0..1;Kaartlezer is verbonden met Slagboominstallatie [0..1];1;nee;nee
+Kabel;is verbonden met;Kabelarmatuur;0..*;Spandraad is verbonden met Kabelarmatuur [0..*];1;ja;nee
+Kast;heeft deel;Deur;0..*;Kast heeft deel Deur [0..*];1;nee;nee
+Kast;heeft deel;Slot;0..1;Beregeningskast heeft deel Slot [0..1] | Buitenopstellingskast heeft deel Slot [0..1] | CAI-kast heeft deel Slot [0..1] | Evenementenkast heeft deel Slot [0..1] | GMS-kast heeft deel Slot [0..1] | Gaskast heeft deel Slot [0..1] | Geluidskast heeft deel Slot [0..1] | Hulppost heeft deel Slot [0..1] | OVL-kast heeft deel Slot [0..1] | PLC-kast heeft deel Slot [0..1] | Telecomkast heeft deel Slot [0..1] | Telkast heeft deel Slot [0..1] | VRI-kast heeft deel Slot [0..1] | Waterkast heeft deel Slot [0..1];14;ja;nee
+Kast;is verbonden met;Kabel;0..1;PLC-kast is verbonden met Kabel [0..1];1;ja;nee
+Kast;is verbonden met;Mechanische afsluiter;0..1;Besturingskast is verbonden met Mechanische afsluiter [0..1] | Mechanische afsluiter is verbonden met Besturingskast [0..1] | PLC-kast is verbonden met Mechanische afsluiter [0..1];3;ja;nee
+Kast;is verbonden met;Ontluchter;0..*;Besturingskast is verbonden met Ontluchter [0..*] | Ontluchter is verbonden met Besturingskast [0..1] | PLC-kast is verbonden met Ontluchter [0..1];3;ja;nee
+Kast;is verbonden met;Ontspanningsventiel;0..*;Beluchtingsventiel is verbonden met Besturingskast [0..1] | Besturingskast is verbonden met Beluchtingsventiel [0..*] | PLC-kast is verbonden met Ontspanningsventiel [0..1];3;ja;nee
+Kast;is verbonden met;Pomp;0..*;Besturingskast is verbonden met Pomp [0..*] | PLC-kast is verbonden met Pomp [0..1] | Pomp is verbonden met Besturingskast [0..1];3;ja;nee
+Kastombouw;heeft deel;Kast;0..1;Kastombouw heeft deel Kast [0..1];1;nee;nee
+Klimplant;is verbonden met;Geluidsscherm;0..1;Klimplant is verbonden met Geluidsscherm [0..1];1;nee;nee
+Klimplant;is verbonden met;Hek;0..1;Klimplant is verbonden met Hek [0..1];1;nee;nee
+Klimplant;is verbonden met;Muur;0..1;Klimplant is verbonden met Muur [0..1];1;nee;nee
+Klimplant;is verbonden met;Straatmeubilair;0..1;Klimplant is verbonden met Plantaarn [0..1] | Plantaarn is verbonden met Klimplant [0..1];2;ja;nee
+Klok;heeft deel;Armatuur;0..*;Klok heeft deel Armatuur [0..*];1;nee;nee
+Kolk;heeft deel;Constructieonderdeel;0..1;Kolk heeft deel Stankscherm [0..1];1;ja;nee
+Kolk;heeft deel;Deksel;1..1;Kolk heeft deel Deksel [1..1];1;nee;nee
+Kolk;heeft deel;Uitklimvoorziening;0..1;Kolk heeft deel Uitklimvoorziening [0..1];1;nee;nee
+Kunststofverharding;heeft deel;Constructielaag;0..*;Kunststofverharding heeft deel Constructielaag [0..*];1;nee;nee
+Kunststofverharding;is verbonden met;Rooster;0..1;Kunststofverharding is verbonden met Rooster [0..1];1;nee;nee
+Kunstwerk;heeft deel;Armatuur;0..*;Dam heeft deel Armatuur [0..*] | Ponton heeft deel Armatuur [0..*] | Watertrap heeft deel Armatuur [0..*];3;ja;nee
+Kunstwerk;heeft deel;Deur;0..*;Kunstwerk heeft deel Deur [0..*];1;nee;nee
+Kunstwerk;heeft deel;Fundering;0..1;Dijklichaam heeft deel Fundering [0..1] | Kunstwerk heeft deel Fundering [0..1] | Spoorlijn heeft deel Fundering [0..1];3;ja;nee
+Kunstwerk;heeft deel;Mechanische afsluiter;0..1;Oppervlaktewaterinlaat heeft deel Spoelklep [0..1];1;ja;nee
+Kwaliteitssensor;is onderdeel van;Put;0..1;Kwaliteitssensor is onderdeel van Put [0..1];1;nee;nee
+Laadportaal;heeft deel;Laadpunt;0..1;Laadportaal heeft deel Laadpunt [0..1];1;nee;nee
+Leiding;heeft deel;Fundering;0..1;Leiding heeft deel Fundering [0..1];1;nee;nee
+Lichtbron;is verbonden met;Lichtbron;0..1;Lichtbron is verbonden met Lichtbron [0..1];1;nee;ja
+Lichtsensor;is verbonden met;Installatie;0..1;Lichtsensor is verbonden met Hoofdpost [0..1];1;ja;nee
+Luchtkwaliteitssensor;is verbonden met;Installatie;0..1;Luchtkwaliteitssensor is verbonden met Hoofdpost [0..1];1;ja;nee
+Luchtpersriolering;heeft deel;Aansluiting;0..*;Luchtpersriolering heeft deel Perceelaansluiting [1..*];1;ja;nee
+Luchtpersriolering;heeft deel;Gemaal;0..1;Luchtpersriolering heeft deel Luchtpersgemaal [1..1];1;ja;nee
+Luchtpersriolering;heeft deel;Kast;0..*;Luchtpersriolering heeft deel Centrale verdeelkast [0..*];1;ja;nee
+Luchtpersriolering;heeft deel;Rioolleiding;0..1;Luchtpersriolering heeft deel Luchtpersleiding [1..1];1;ja;nee
+Mast;heeft deel;Armatuur;0..*;Radarmast heeft deel Armatuur [0..*] | Straalzender heeft deel Armatuur [0..*] | TV-toren heeft deel Armatuur [0..*] | Zendmast heeft deel Armatuur [0..*];4;ja;nee
+Mast;is verbonden met;Armatuur;0..*;Veldverlichtingmast is verbonden met Armatuur [0..*];1;ja;nee
+Mast;is verbonden met;Uithouder;0..*;Veldverlichtingmast is verbonden met Uithouder [0..*];1;ja;nee
+Mechanisch drainagestelsel;heeft deel;Filterput;0..*;Mechanisch drainagestelsel heeft deel Filterput [0..*];1;nee;nee
+Mechanisch drainagestelsel;heeft deel;Rioolput;0..*;Mechanisch drainagestelsel heeft deel Doorspuitput [0..*];1;ja;nee
+Mechanisch rioolstelsel;heeft deel;Rioolput;0..*;Mechanisch rioolstelsel heeft deel Doorspuitput [0..*];1;ja;nee
+Mechanisch rioolstelsel;is onderdeel van;Afvalwatersysteem;1..1;Mechanisch rioolstelsel is onderdeel van Afvalwatersysteem [1..1];1;nee;nee
+Mechanische afsluiter;heeft deel;Afsluiteraandrijving;0..1;Dubbelkerende spindelschuif heeft deel Spindel [1..1] | Enkelkerende spindelschuif heeft deel Spindel [1..1] | Mechanische afsluiter heeft deel Afsluiteraandrijving [0..1] | Schuif heeft deel Spindel [0..1];4;ja;nee
+Mechanische afsluiter;heeft deel;Constructieonderdeel;0..1;Mechanische afsluiter heeft deel Standmeter [0..1];1;ja;nee
+Mechanische afsluiter;is onderdeel van;Bergbezinkbassin;0..1;Schuif is onderdeel van Bergbezinkbassin [0..1];1;ja;nee
+Mechanische afsluiter;is verbonden met;Transportleiding;0..1;Mechanische afsluiter is verbonden met Transportleiding [0..1] | Transportleiding is verbonden met Mechanische afsluiter [0..1];2;nee;nee
+Meetinrichting;heeft deel;Elektriciteitskast;0..*;Meetinrichting heeft deel Elektriciteitskast [0..*];1;nee;nee
+Meetinrichting;heeft deel;Kabel;0..*;Meetinrichting heeft deel Kabel [0..*];1;nee;nee
+Meetinrichting;heeft deel;Sensor;0..*;Meetinrichting heeft deel Meetinstrument [0..*];1;ja;nee
+Onderbemaling;heeft deel;Gemaal;0..1;Onderbemaling heeft deel Rioolgemaal [1..1];1;ja;nee
+Onderbemaling;heeft deel;Vrijverval rioolleiding;1..*;Onderbemaling heeft deel Vrijverval rioolleiding [1..*];1;nee;nee
+Onderbemaling;is onderdeel van;Vrijverval rioolstelsel;0..1;Onderbemaling is onderdeel van Vrijverval rioolstelsel [0..1];1;nee;nee
+Onverhard;is verbonden met;Rooster;0..1;Onverhard is verbonden met Rooster [0..1];1;nee;nee
+Open leiding;heeft deel;Constructieonderdeel;0..1;Lijngoot heeft deel Afdekking [1..1];1;ja;nee
+Open leiding;heeft deel;Rooster;0..1;Roostergoot heeft deel Rooster [1..1];1;ja;nee
+Oppervlaktewatersysteem;heeft deel;Duiker;0..*;Oppervlaktewatersysteem heeft deel Duiker [0..*];1;nee;nee
+Oppervlaktewatersysteem;heeft deel;Open leiding;0..*;Oppervlaktewatersysteem heeft deel Goot [0..*];1;ja;nee
+Oppervlaktewatersysteem;heeft deel;Vijver;0..*;Oppervlaktewatersysteem heeft deel Vijver [0..*];1;nee;nee
+Overkluizing;heeft deel;Kunstwerkdeel;0..*;Overkluizing heeft deel Dek [1..*] | Overkluizing heeft deel Landhoofd [0..*] | Overkluizing heeft deel Pijler [0..*] | Overkluizing heeft deel Pyloon [0..*] | Overkluizing heeft deel Sloof [0..*];5;ja;nee
+Overstortconstructie;heeft deel;Constructieonderdeel;0..1;Overstortconstructie heeft deel Duikschot [0..1];1;ja;nee
+Overstortconstructie;heeft deel;Mechanische afsluiter;0..1;Overstortconstructie heeft deel Terugslagklep [0..1];1;ja;nee
+Overstortconstructie;heeft deel;Overstortdrempel;1..*;Overstortconstructie heeft deel Overstortdrempel [1..*];1;nee;nee
+Paal;is verbonden met;Straatmeubilair;0..1;Paal is verbonden met Plantaarn [0..1] | Plantaarn is verbonden met Paal [0..1];2;ja;nee
+Paalconstructie;heeft deel;Deur;0..1;Paalconstructie heeft deel Deur [0..1];1;nee;nee
+Paalconstructie;is verbonden met;Apparaat;0..*;Paalconstructie is verbonden met Apparaat [0..*];1;nee;nee
+Paalconstructie;is verbonden met;Bord;0..*;Paalconstructie is verbonden met Bord [0..*];1;nee;nee
+Paalconstructie;is verbonden met;Sensor;0..*;Paalconstructie is verbonden met Sensor [0..*];1;nee;nee
+Paalconstructie;is verbonden met;Uithouder;0..*;Paalconstructie is verbonden met Uithouder [0..*];1;nee;nee
+Peilbuis;heeft deel;Deksel;0..1;Peilbuis heeft deel Peilbuisdeksel [0..1];1;ja;nee
+Permanent water;heeft deel;Compartiment;0..*;Watervlakte heeft deel Compartiment [0..*];1;ja;nee
+Permanent water;heeft deel;Constructieonderdeel;0..1;Watervlakte heeft deel Folie [0..1];1;ja;nee
+Permanent water;heeft deel;Fundering;0..1;Watervlakte heeft deel Fundering [0..1];1;ja;nee
+Permanent water;heeft deel;Oppervlaktewater;0..1;Watervlakte heeft deel Bron [0..1];1;ja;nee
+Persleidingstelsel;heeft deel;Gemaal;0..*;Persleidingstelsel heeft deel Rioolgemaal [1..*];1;ja;nee
+Persleidingstelsel;heeft deel;Installatie;0..1;Persleidingstelsel heeft deel Pigging-installatie [0..1];1;ja;nee
+Persleidingstelsel;heeft deel;Stedelijk waterleiding;0..*;Persleidingstelsel heeft deel Ontluchtingsleiding [0..*];1;ja;nee
+Persleidingstelsel;heeft deel;Transportleiding;0..*;Persleidingstelsel heeft deel Persleiding [1..*];1;ja;nee
+Persleidingstelsel;heeft deel;Waterslagvoorziening;0..*;Persleidingstelsel heeft deel Waterslagvoorziening [0..*];1;nee;nee
+Persleidingstelsel;is onderdeel van;Afvalwatersysteem;1..1;Persleidingstelsel is onderdeel van Afvalwatersysteem [1..1];1;nee;nee
+Put;bevat;Container;0..1;Containerput bevat Container [0..1];1;ja;nee
+Put;heeft deel;Constructieonderdeel;0..*;Put heeft deel Bekabeling [0..*];1;ja;nee
+Put;heeft deel;Olie-/benzineafscheider;0..1;Olie-/benzineafvangput heeft deel Olie-/benzineafscheider [1..1];1;ja;nee
+Put;heeft deel;Overstortdrempel;0..1;Slokop heeft deel Overstortdrempel [1..1];1;ja;nee
+Put;heeft deel;Rooster;0..1;Opvangput heeft deel Rooster [1..1];1;ja;nee
+Put;heeft deel;Stellaag;0..1;Put heeft deel Stellaag [0..1];1;nee;nee
+Put;is onderdeel van;Duikerstelsel;0..1;Duikerput is onderdeel van Duikerstelsel [1..1];1;ja;nee
+Put;is verbonden met;Beregeningsinstallatie;0..1;Beregeningsbron is verbonden met Beregeningsinstallatie [0..1];1;ja;nee
+Put;is verbonden met;Put;0..1;Beregeningsbron is verbonden met Beregeningsput [0..1];1;ja;ja
+Putdeksel;heeft deel;Constructieonderdeel;0..1;Putdeksel heeft deel Knevelvoorziening [0..1] | Putdeksel heeft deel Ontluchtingsunit [0..1];2;ja;nee
+Reclamebord;heeft deel;Armatuur;0..*;Reclamebord heeft deel Armatuur [0..*];1;nee;nee
+Regelinrichting;heeft deel;Kabel;0..*;Regelinrichting heeft deel Kabel [0..*];1;nee;nee
+Regelinrichting;heeft deel;Kast;0..*;Regelinrichting heeft deel Besturingskast [0..*];1;ja;nee
+Regelinrichting;heeft deel;Sensor;0..*;Regelinrichting heeft deel Meetinstrument [0..*];1;ja;nee
+Reservoir;heeft deel;Compartiment;0..*;Reservoir heeft deel Compartiment [0..*] | Septictank heeft deel Compartiment [2..*];2;ja;nee
+Reservoir;heeft deel;Constructieonderdeel;0..1;Bezinkbassin heeft deel Ledigingsvoorziening [0..1] | Bezinkbassin heeft deel Spoelvoorziening [0..1];2;ja;nee
+Reservoir;heeft deel;Putdeksel;0..*;Zuiveringsreservoir heeft deel Putdeksel [0..*];1;ja;nee
+Rijbaan;heeft deel;Strook;0..1;Rijbaan heeft deel Strook [0..1];1;nee;nee
+Rijbaan;heeft deel;Wegvak;1..*;Rijbaan heeft deel Wegvak [1..*];1;nee;nee
+Rioleringsgebied;heeft deel;Systeem;0..*;Rioleringsgebied heeft deel Systeem [0..*];1;nee;nee
+Rioolleiding;heeft deel;Buisdeel;0..*;Rioolleiding heeft deel Buisdeel [0..*];1;nee;nee
+Rioolleiding;heeft deel;Constructieonderdeel;0..*;Mechanische rioolleiding heeft deel Mangat [0..*] | Rioolleiding heeft deel Bekabeling [0..*] | Rioolleiding heeft deel Deelliner [0..*] | Rioolleiding heeft deel Ledigingsvoorziening [0..1] | Rioolleiding heeft deel Leidingomhulling [0..1] | Rioolleiding heeft deel Mangat [0..1] | Rioolleiding heeft deel Rioolafsluiter [0..1] | Rioolleiding heeft deel Spoelvoorziening [0..1] | Rioolleiding heeft deel Stankfilter [0..1] | Rioolleiding heeft deel Verbindingsstuk [0..1];10;ja;nee
+Rioolleiding;heeft deel;Inlaat;0..1;Rioolleiding heeft deel Inlaat [0..1];1;nee;nee
+Rioolleiding;heeft deel;Lining;0..1;Rioolleiding heeft deel Lining [0..1];1;nee;nee
+Rioolleiding;heeft deel;Ontluchter;0..*;Mechanische rioolleiding heeft deel Ontluchter [0..*] | Rioolleiding heeft deel Ontluchter [0..1];2;ja;nee
+Rioolleiding;heeft deel;Ontspanningsventiel;0..*;Mechanische rioolleiding heeft deel Ontspanningsventiel [0..*] | Rioolleiding heeft deel Ontspanningsventiel [0..1];2;ja;nee
+Rioolleiding;heeft deel;Overstortconstructie;0..1;Rioolleiding heeft deel Overstortconstructie [0..1];1;nee;nee
+Rioolleiding;is verbonden met;Bodem;0..1;Rioolleiding is verbonden met Bodem [0..1];1;nee;nee
+Rioolleiding;is verbonden met;Elektriciteitskast;0..1;Rioolleiding is verbonden met Elektriciteitskast [0..1];1;nee;nee
+Rioolleiding;is verbonden met;Put;0..1;Rioolleiding is verbonden met Vacuümopslagtank [0..1];1;ja;nee
+Rioolleiding;is verbonden met;Rioolleiding;0..1;Rioolleiding is verbonden met Rioolleiding [0..1];1;nee;ja
+Rioolleiding;is verbonden met;Waterbeheergebied;0..1;Rioolleiding is verbonden met Waterbeheergebied [0..1];1;nee;nee
+Rioolput;heeft deel;Compartiment;0..*;Bijzondere putconstructie heeft deel Compartiment [0..*] | Interne overstortput heeft deel Compartiment [2..*] | Overstortput heeft deel Compartiment [1..*] | Pompunit heeft deel Compartiment [0..*] | Rioolput heeft deel Putschacht [0..1] | Stuwput heeft deel Compartiment [2..*];6;ja;nee
+Rioolput;heeft deel;Constructieonderdeel;0..*;Inspectieput heeft deel Zonk [0..1] | Overstortput heeft deel Duikschot [0..1] | Overstortput heeft deel Overstortbemaling [0..*] | Pompunit heeft deel Hijsinrichting [0..*] | Pompunit heeft deel Stankfilter [0..1] | Pompunit heeft deel Veiligheidsrooster [0..1] | Rioolput heeft deel Coating [0..1] | Rioolput heeft deel Klimijzer [0..*] | Rioolput heeft deel Rioolafsluiter [0..*];9;ja;nee
+Rioolput;heeft deel;Doorlaat;0..1;Stuwput heeft deel Opening in wand [0..1] | Stuwput heeft deel Wervelventiel [0..1];2;ja;nee
+Rioolput;heeft deel;Fundering;0..1;Rioolput heeft deel Fundering [0..1];1;nee;nee
+Rioolput;heeft deel;Mechanische afsluiter;0..*;Bijzondere putconstructie heeft deel Mechanische afsluiter [0..*] | Overstortput heeft deel Mechanische afsluiter [0..*] | Stuwput heeft deel Stuwklep [0..1];3;ja;nee
+Rioolput;heeft deel;Pomp;0..*;Bijzondere putconstructie heeft deel Pomp [0..*] | Pompunit heeft deel Drukrioleringspomp [1..*];2;ja;nee
+Rioolput;heeft deel;Putdeksel;0..*;Rioolput heeft deel Putdeksel [0..*];1;nee;nee
+Rioolput;heeft deel;Rioolputinlaat;0..*;Inspectieput heeft deel Rioolputinlaat [0..*];1;ja;nee
+Rioolput;heeft deel;Stuwmuur;0..1;Stuwput heeft deel Stuwmuur [1..1];1;ja;nee
+Rioolput;heeft deel;Wand;0..*;Bijzondere putconstructie heeft deel Wand [0..*];1;ja;nee
+Rioolput;is verbonden met;Vrijverval rioolleiding;1..*;Rioolput is verbonden met Vrijverval rioolleiding [1..*] | Vrijverval rioolleiding is verbonden met Rioolput [1..*];2;nee;nee
+Rioolstelsel;is onderdeel van;Rioleringsgebied;0..1;Rioolstelsel is onderdeel van Rioleringsgebied [0..1];1;nee;nee
+Rooster;heeft deel;Put;0..*;Rooster heeft deel Slokop [0..*];1;ja;nee
+RuimtelijkGebied;heeft deel;RuimtelijkGebied;0..*;RuimtelijkGebied heeft deel RuimtelijkGebied [0..*];1;nee;ja
+Scheepvaartbord;heeft deel;Armatuur;0..*;Scheepvaartbord heeft deel Armatuur [0..*];1;nee;nee
+Sensor;heeft deel;Sensor;0..*;Fietssnelheidsindicator heeft deel Bewegingssensor [0..1] | Meetinstrument heeft deel Sensor [0..*];2;ja;ja
+Sensor;is onderdeel van;Bouwwerk;0..1;Overstortmeter is onderdeel van Bouwwerk [0..1] | Regenmeter is onderdeel van Bouwwerk [0..1];2;ja;nee
+Sensor;is onderdeel van;Compartiment;0..1;Overstortmeter is onderdeel van Compartiment [0..1];1;ja;nee
+Sensor;is onderdeel van;Rioolput;0..1;Overstortmeter is onderdeel van Overstortput [0..1];1;ja;nee
+Sluis;heeft deel;Schutkolk;0..1;Sluis heeft deel Schutkolk [0..1];1;nee;nee
+Sluis;heeft deel;Sluisdeur;1..*;Sluis heeft deel Sluisdeur [1..*];1;nee;nee
+Sluis;heeft deel;Waterinrichtingsobject;0..1;Sluis heeft deel Bellenscherm [0..1];1;ja;nee
+Sportveld;bevat;Drain;0..1;Sportveld bevat Drain [0..1];1;nee;nee
+Sportveld;bevat;Mast;0..*;Sportveld bevat Veldverlichtingmast [0..*];1;ja;nee
+Steenwolkoffer;heeft deel;Constructieonderdeel;0..*;Steenwolkoffer heeft deel Steenwolblok [1..*];1;ja;nee
+Stelsel;heeft deel;Sensor;0..*;Stelsel heeft deel Meetinstrument [0..*];1;ja;nee
+Straatmeubilair;bevat;Vlaggenmast;0..1;Vlaggenmastput bevat Vlaggenmast [0..1];1;ja;nee
+Straatmeubilair;heeft deel;Armatuur;0..*;Herdenkingsmonument heeft deel Armatuur [0..*] | Telefooncel heeft deel Armatuur [0..*];2;ja;nee
+Straatmeubilair;heeft deel;Straatmeubilair;0..1;Straatmeubilair heeft deel Antivandalismevoorziening [0..1];1;ja;ja
+Strook;heeft deel;Functionele zonering;0..*;Strook heeft deel Strookvak [1..*];1;ja;nee
+Transportleiding;heeft deel;Beluchter;0..*;Transportleiding heeft deel Beluchter [0..*];1;nee;nee
+Transportleiding;heeft deel;Buisdeel;0..*;Transportleiding heeft deel Buisdeel [0..*];1;nee;nee
+Transportleiding;heeft deel;Constructieonderdeel;0..*;Mechanische transportleiding heeft deel Zakbaak [0..*] | Persleiding heeft deel Zakbaak [0..*] | Transportleiding heeft deel Coating [0..1] | Transportleiding heeft deel Compensator [0..*] | Transportleiding heeft deel Deelliner [0..*] | Transportleiding heeft deel Leidingomhulling [0..1] | Transportleiding heeft deel Mangat [0..*] | Transportleiding heeft deel Rioolafsluiter [0..1] | Transportleiding heeft deel Verbindingsstuk [0..*] | Transportleiding heeft deel Zakbaak [0..1];10;ja;nee
+Transportleiding;heeft deel;Lining;0..1;Transportleiding heeft deel Lining [0..1] | Vrijverval transportleiding heeft deel Lining [0..1];2;ja;nee
+Transportleiding;heeft deel;Ontluchter;0..*;Mechanische transportleiding heeft deel Ontluchter [0..*] | Transportleiding heeft deel Ontluchter [0..1];2;ja;nee
+Transportleiding;heeft deel;Ontspanningsventiel;0..*;Mechanische transportleiding heeft deel Ontspanningsventiel [0..*] | Transportleiding heeft deel Ontspanningsventiel [0..1];2;ja;nee
+Transportleiding;heeft deel;Transportleiding;0..*;Mechanische transportleiding heeft deel Mechanische transportleiding [0..*] | Persleiding heeft deel Leidingsegment [0..*] | Transportleiding heeft deel Transportleiding [0..1] | Transportrioolleiding heeft deel Vrijverval leidingsegment [0..*] | Vrijverval transportleiding heeft deel Vrijverval transportleiding [0..*];5;ja;ja
+Transportsysteem;heeft deel;Transportstelsel;1..*;Transportsysteem heeft deel Transportstelsel [1..*];1;nee;nee
+Transportsysteem;is verbonden met;RTC-sturing;0..1;Transportsysteem is verbonden met RTC-sturing [0..1];1;nee;nee
+Uithouder;is verbonden met;Apparaat;0..*;Uithouder is verbonden met Apparaat [0..*];1;nee;nee
+Uithouder;is verbonden met;Bord;0..*;Uithouder is verbonden met Bord [0..*];1;nee;nee
+Uithouder;is verbonden met;Paal;0..1;Uithouder is verbonden met Paal [0..1];1;nee;nee
+Uithouder;is verbonden met;Sensor;0..*;Uithouder is verbonden met Sensor [0..*];1;nee;nee
+Vacuümriolering;heeft deel;Aansluiting;0..*;Vacuümriolering heeft deel Perceelaansluiting [1..*];1;ja;nee
+Vacuümriolering;heeft deel;Gemaal;0..*;Vacuümriolering heeft deel Vacuümpompstation [1..*];1;ja;nee
+Vacuümriolering;heeft deel;Kast;0..*;Vacuümriolering heeft deel Centrale verdeelkast [0..*];1;ja;nee
+Vacuümriolering;heeft deel;Put;0..*;Vacuümriolering heeft deel Vacuümopslagtank [0..*];1;ja;nee
+Vacuümriolering;heeft deel;Rioolleiding;0..*;Vacuümriolering heeft deel Vacuümleiding [1..*];1;ja;nee
+Vaste brug;heeft deel;Kunstwerkdeel;0..*;Vaste brug heeft deel Dek [1..*] | Vaste brug heeft deel Landhoofd [0..*] | Vaste brug heeft deel Pijler [0..*] | Vaste brug heeft deel Pyloon [0..*] | Vaste brug heeft deel Sloof [0..*];5;ja;nee
+Verbeterd gescheiden systeem;heeft deel;Verbeterd hemelwaterstelsel;1..*;Verbeterd gescheiden systeem heeft deel Verbeterd hemelwaterstelsel [1..*];1;nee;nee
+Verbeterd hemelwaterstelsel;heeft deel;Bergbezinkbassin;0..*;Verbeterd hemelwaterstelsel heeft deel Bergbezinkbassin [0..*];1;nee;nee
+Verbeterd hemelwaterstelsel;heeft deel;Bergingsbassin;0..*;Verbeterd hemelwaterstelsel heeft deel Bergingsbassin [0..*];1;nee;nee
+Verbeterd hemelwaterstelsel;heeft deel;Gemaal;0..*;Verbeterd hemelwaterstelsel heeft deel Rioolgemaal [0..*];1;ja;nee
+Verbeterd hemelwaterstelsel;heeft deel;Reservoir;0..*;Verbeterd hemelwaterstelsel heeft deel Bezinkbassin [0..*];1;ja;nee
+Verbeterd hemelwaterstelsel;heeft deel;Vijver;0..*;Verbeterd hemelwaterstelsel heeft deel Vijver [0..*];1;nee;nee
+Verkeersbord;heeft deel;Armatuur;0..*;Verkeersbord heeft deel Armatuur [0..*];1;nee;nee
+Verkeersbord;heeft deel;Lichtbron;0..*;Verkeersbord heeft deel Lichtbron [0..*];1;nee;nee
+Viaduct;heeft deel;Kunstwerkdeel;0..*;Viaduct heeft deel Dek [1..*] | Viaduct heeft deel Landhoofd [0..*] | Viaduct heeft deel Pijler [0..*] | Viaduct heeft deel Pyloon [0..*] | Viaduct heeft deel Sloof [0..*];5;ja;nee
+Virtuele ruimte;bevat;FysiekObject;0..*;Functionele ruimte bevat FysiekObject [0..*] | Geografische ruimte bevat FysiekObject [0..*] | Registratieve ruimte bevat FysiekObject [0..*];3;ja;nee
+Virtuele ruimte;bevat;Reëel object;0..*;Virtuele ruimte bevat Reëel object [0..*];1;nee;nee
+Virtuele ruimte;heeft deel;Aansluiting;0..*;Registratieve ruimte heeft deel Aansluiting [0..*];1;ja;nee
+Virtuele ruimte;heeft deel;Bouwwerk;0..*;Registratieve ruimte heeft deel Bouwwerk [0..*];1;ja;nee
+Virtuele ruimte;heeft deel;Leiding;0..*;Registratieve ruimte heeft deel Leiding [0..*];1;ja;nee
+Virtuele ruimte;heeft deel;Put;0..*;Registratieve ruimte heeft deel Put [0..*];1;ja;nee
+Virtuele ruimte;heeft deel;Stelsel;0..*;Registratieve ruimte heeft deel Stelsel [0..*];1;ja;nee
+Virtuele ruimte;heeft deel;Verkeersaansluiting;0..*;Buurtgrens heeft deel Verkeersaansluiting [0..*];1;ja;nee
+Virtuele ruimte;heeft deel;Virtuele ruimte;0..*;Registratieve ruimte heeft deel Registratieve ruimte [0..*] | Virtuele ruimte heeft deel Virtuele ruimte [0..*];2;ja;ja
+Vrijverval drainagestelsel;heeft deel;Drainageput;0..*;Vrijverval drainagestelsel heeft deel Drainageput [0..*];1;nee;nee
+Vrijverval drainagestelsel;heeft deel;Filterput;0..*;Vrijverval drainagestelsel heeft deel Filterput [0..*];1;nee;nee
+Vrijverval drainagestelsel;heeft deel;Rioolput;0..*;Vrijverval drainagestelsel heeft deel Doorspoelput [0..*];1;ja;nee
+Vrijverval rioolleiding;heeft deel;Constructieonderdeel;0..1;Bergbezinkleiding heeft deel Ledigingsvoorziening [0..1] | Bergbezinkleiding heeft deel Spoelvoorziening [0..1] | Bergingsleiding heeft deel Spoelvoorziening [0..1] | DIT-riool heeft deel Leidingomhulling [0..1] | DT-riool heeft deel Leidingomhulling [0..1] | Vrijverval rioolleiding heeft deel Ketting [0..1] | Vrijverval rioolleiding heeft deel Ledigingsvoorziening [0..1] | Vrijverval rioolleiding heeft deel Leidingomhulling [0..1] | Vrijverval rioolleiding heeft deel Spoelvoorziening [0..1];9;ja;nee
+Vrijverval rioolleiding;heeft deel;Gemaal;0..*;Vrijverval rioolleiding heeft deel Gemaal [0..*];1;nee;nee
+Vrijverval rioolleiding;heeft deel;Inlaat;0..*;Vrijverval rioolleiding heeft deel Inlaat [0..*] | Vrijverval rioolleiding heeft deel Leidinginlaat [0..*];2;ja;nee
+Vrijverval rioolleiding;heeft deel;Vrijverval rioolleiding;0..1;Vrijverval rioolleiding heeft deel Vrijverval rioolleiding [0..1];1;nee;ja
+Vrijverval rioolleiding;is onderdeel van;Vrijverval rioolstelsel;1..1;Vrijverval rioolleiding is onderdeel van Vrijverval rioolstelsel [1..1];1;nee;nee
+Vrijverval rioolstelsel;heeft deel;Aansluiting;1..*;Vrijverval rioolstelsel heeft deel Aansluiting [1..*];1;nee;nee
+Vrijverval rioolstelsel;heeft deel;Rioolput;0..*;Vrijverval rioolstelsel heeft deel Doorspoelput [0..*] | Vrijverval rioolstelsel heeft deel Rioolput [1..*];2;ja;nee
+Vrijverval rioolstelsel;is onderdeel van;Afvalwatersysteem;1..1;Vrijverval rioolstelsel is onderdeel van Afvalwatersysteem [1..1];1;nee;nee
+Vrijverval transportstelsel;heeft deel;Rioolput;0..*;Vrijverval transportstelsel heeft deel Inspectieput [1..*];1;ja;nee
+Vrijverval transportstelsel;heeft deel;Transportleiding;0..*;Vrijverval transportstelsel heeft deel Vrijverval transportleiding [1..*];1;ja;nee
+Vrijverval transportstelsel;is onderdeel van;Afvalwatersysteem;1..1;Vrijverval transportstelsel is onderdeel van Afvalwatersysteem [1..1];1;nee;nee
+Vrijverval transportstelsel;is onderdeel van;Transportsysteem;0..1;Vrijverval transportstelsel is onderdeel van Transportsysteem [0..1];1;nee;nee
+Vuilwaterstelsel;heeft deel;Gemaal;0..*;Vuilwaterstelsel heeft deel Rioolgemaal [0..*];1;ja;nee
+Vuilwaterstelsel;heeft deel;Gestuwd rioolstelsel;0..*;Vuilwaterstelsel heeft deel Gestuwd rioolstelsel [0..*];1;nee;nee
+Vuilwaterstelsel;heeft deel;Onderbemaling;0..*;Vuilwaterstelsel heeft deel Onderbemaling [0..*];1;nee;nee
+Vuilwaterstelsel;heeft deel;Vrijverval rioolleiding;1..*;Vuilwaterstelsel heeft deel Vrijverval rioolleiding [1..*];1;nee;nee
+Vuilwaterstelsel;heeft deel;Vuilwaterriool;1..*;Vuilwaterstelsel heeft deel Vuilwaterriool [1..*];1;nee;nee
+Wadi;heeft deel;Constructieonderdeel;0..*;Wadi heeft deel Infiltratiekrat [0..*];1;ja;nee
+Wadi;heeft deel;Drain;0..*;Wadi heeft deel Drain [0..*];1;nee;nee
+Wadi;heeft deel;Put;0..*;Wadi heeft deel Slokop [0..*];1;ja;nee
+Wandarm;is verbonden met;Apparaat;0..1;Wandarm is verbonden met Apparaat [0..1];1;nee;nee
+Wandarm;is verbonden met;Bord;0..1;Wandarm is verbonden met Bord [0..1];1;nee;nee
+Wandarm;is verbonden met;Gebouw;0..1;Wandarm is verbonden met Gebouw [0..1];1;nee;nee
+Wandarm;is verbonden met;Sensor;0..1;Wandarm is verbonden met Sensor [0..1];1;nee;nee
+Warmtewinningsnet;heeft deel;Rioolleiding;1..*;Warmtewinningsnet heeft deel Rioolleiding [1..*];1;nee;nee
+Waterbeheergebied;bevat;Aansluitput;0..*;Waterbeheergebied bevat Aansluitput [0..*];1;nee;nee
+Waterbeheergebied;bevat;Afsluiter;0..*;Waterbeheergebied bevat Afsluiter [0..*];1;nee;nee
+Waterbeheergebied;bevat;Bergbezinkbassin;0..*;Waterbeheergebied bevat Bergbezinkbassin [0..*];1;nee;nee
+Waterbeheergebied;bevat;Bergingsbassin;0..*;Waterbeheergebied bevat Bergingsbassin [0..*];1;nee;nee
+Waterbeheergebied;bevat;Bouwwerk;0..*;Waterbeheergebied bevat Bouwwerk [0..*];1;nee;nee
+Waterbeheergebied;bevat;Drain;0..*;Waterbeheergebied bevat Drain [0..*];1;nee;nee
+Waterbeheergebied;bevat;Drainageput;0..*;Waterbeheergebied bevat Drainageput [0..*];1;nee;nee
+Waterbeheergebied;bevat;Duiker;0..*;Waterbeheergebied bevat Duiker [0..*];1;nee;nee
+Waterbeheergebied;bevat;Filterput;0..*;Waterbeheergebied bevat Filterput [0..*];1;nee;nee
+Waterbeheergebied;bevat;Gebouw;0..*;Waterbeheergebied bevat Gebouw [0..*];1;nee;nee
+Waterbeheergebied;bevat;Gemaal;0..*;Waterbeheergebied bevat Gemaal [0..*];1;nee;nee
+Waterbeheergebied;bevat;Gras- en kruidachtigen;0..*;Waterbeheergebied bevat Gras- en kruidachtigen [0..*];1;nee;nee
+Waterbeheergebied;bevat;Grindkoffer;0..*;Waterbeheergebied bevat Grindkoffer [0..*];1;nee;nee
+Waterbeheergebied;bevat;Holle leiding;0..*;Waterbeheergebied bevat Loze leiding [0..*] | Waterbeheergebied bevat Mantelbuis [0..*] | Waterbeheergebied bevat Weesleiding [0..*];3;ja;nee
+Waterbeheergebied;bevat;Infiltratiebassin;0..*;Waterbeheergebied bevat Infiltratiebassin [0..*];1;nee;nee
+Waterbeheergebied;bevat;Infiltratieput;0..*;Waterbeheergebied bevat Infiltratieput [0..*];1;nee;nee
+Waterbeheergebied;bevat;Kolk;0..*;Waterbeheergebied bevat Kolk [0..*];1;nee;nee
+Waterbeheergebied;bevat;Kunstwerk;0..*;Waterbeheergebied bevat Dijklichaam [0..*] | Waterbeheergebied bevat Spoorlijn [0..*];2;ja;nee
+Waterbeheergebied;bevat;Leiding;0..*;Waterbeheergebied bevat Leiding [0..*];1;nee;nee
+Waterbeheergebied;bevat;Overkluizing;0..*;Waterbeheergebied bevat Overkluizing [0..*];1;nee;nee
+Waterbeheergebied;bevat;Permanent water;0..*;Waterbeheergebied bevat Watervlakte [0..*];1;ja;nee
+Waterbeheergebied;bevat;Put;0..*;Waterbeheergebied bevat Beerput [0..*] | Waterbeheergebied bevat Brandput [0..*] | Waterbeheergebied bevat Loze put [0..*] | Waterbeheergebied bevat Put [0..*] | Waterbeheergebied bevat Slokop [0..*] | Waterbeheergebied bevat Vacuümopslagtank [0..*];6;ja;nee
+Waterbeheergebied;bevat;Reservoir;0..*;Waterbeheergebied bevat Bezinkbassin [0..*] | Waterbeheergebied bevat Zuiveringsreservoir [0..*];2;ja;nee
+Waterbeheergebied;bevat;Rioolleiding;0..*;Waterbeheergebied bevat Rioolleiding [0..*];1;nee;nee
+Waterbeheergebied;bevat;Rioolput;0..*;Waterbeheergebied bevat Rioolput [0..*];1;nee;nee
+Waterbeheergebied;bevat;Stedelijk waterleiding;0..*;Waterbeheergebied bevat Aansluitleiding [0..*] | Waterbeheergebied bevat Ontluchtingsleiding [0..*] | Waterbeheergebied bevat Pendelstuk [0..*];3;ja;nee
+Waterbeheergebied;bevat;Steenwolkoffer;0..*;Waterbeheergebied bevat Steenwolkoffer [0..*];1;nee;nee
+Waterbeheergebied;bevat;Transportleiding;0..*;Waterbeheergebied bevat Transportleiding [0..*];1;nee;nee
+Waterbeheergebied;bevat;Uitlaatconstructie;0..*;Waterbeheergebied bevat Uitlaatconstructie [0..*];1;nee;nee
+Waterbeheergebied;bevat;Watergang;0..*;Waterbeheergebied bevat Watergang [0..*];1;nee;nee
+Waterbeheergebied;bevat;Zandkoffer;0..*;Waterbeheergebied bevat Zandkoffer [0..*];1;nee;nee
+Waterbeheergebied;heeft deel;Afvalwatersysteem;0..*;Stedelijk gebied heeft deel Afvalwatersysteem [0..*];1;ja;nee
+Waterbeheergebied;heeft deel;Grondwatersysteem;0..*;Stedelijk gebied heeft deel Grondwatersysteem [0..*];1;ja;nee
+Waterbeheergebied;heeft deel;Kunstwerk;0..*;Risicogebied heeft deel Dijklichaam [0..*] | Risicogebied heeft deel Spoorlijn [0..*];2;ja;nee
+Waterbeheergebied;heeft deel;Oppervlaktewatersysteem;0..*;Stedelijk gebied heeft deel Oppervlaktewatersysteem [0..*] | Waterbeheergebied heeft deel Oppervlaktewatersysteem [0..*];2;ja;nee
+Waterbeheergebied;heeft deel;RWZI;0..*;Waterbeheergebied heeft deel RWZI [0..*] | Zuiveringseenheid heeft deel RWZI [1..1];2;ja;nee
+Waterbeheergebied;heeft deel;Reservoir;0..*;Kwetsbaar gebied heeft deel Zuiveringsreservoir [0..*];1;ja;nee
+Waterbeheergebied;heeft deel;Rioleringsgebied;0..*;Zuiveringseenheid heeft deel Rioleringsgebied [1..*];1;ja;nee
+Waterbeheergebied;heeft deel;Rioolstelsel;0..*;Waterbeheergebied heeft deel Rioolstelsel [0..*];1;nee;nee
+Waterbeheergebied;heeft deel;Transportstelsel;0..*;Waterbeheergebied heeft deel Transportstelsel [0..*] | Zuiveringseenheid heeft deel Transportstelsel [0..*];2;ja;nee
+Waterbeheergebied;heeft deel;Transportsysteem;0..*;Zuiveringseenheid heeft deel Transportsysteem [0..*];1;ja;nee
+Waterbeheergebied;heeft deel;Waterbeheergebied;0..*;Waterbeheergebied heeft deel Waterbeheergebied [0..*];1;nee;ja
+Waterkering;heeft deel;Fundering;0..1;Waterkering heeft deel Fundering [0..1];1;nee;nee
+Waterniveaumeter;is onderdeel van;Put;0..1;Waterniveaumeter is onderdeel van Put [0..1];1;nee;nee
+Weg;heeft deel;Fietspad;0..*;Weg heeft deel Fietspad [0..*];1;nee;nee
+Weg;heeft deel;Functionele zonering;0..*;Weg heeft deel Wegment [1..*];1;ja;nee
+Weg;heeft deel;OV-voorziening;0..*;Weg heeft deel OV-voorziening [0..*];1;nee;nee
+Weg;heeft deel;Parkeervak;0..*;Weg heeft deel Parkeervak [0..*];1;nee;nee
+Weg;heeft deel;Strook;0..*;Weg heeft deel Strook [0..*];1;nee;nee
+Weg;heeft deel;Verkeerseiland;0..*;Weg heeft deel Verkeerseiland [0..*];1;nee;nee
+Weg;heeft deel;Voetpad;0..*;Weg heeft deel Voetpad [0..*];1;nee;nee
+Wegconstructie;heeft deel;Constructielaag;1..*;Wegconstructie heeft deel Constructielaag [1..*];1;nee;nee
+Wegennet;heeft deel;Weg;1..*;Wegennet heeft deel Weg [1..*];1;nee;nee
+Wegvak;heeft deel;Strook;1..*;Wegvak heeft deel Strook [1..*];1;nee;nee
+Zandkoffer;heeft deel;Drain;0..*;Zandkoffer heeft deel Drain [0..*];1;nee;nee
+Zichtmeter;is verbonden met;Installatie;0..1;Zichtmeter is verbonden met Hoofdpost [0..1];1;ja;nee
