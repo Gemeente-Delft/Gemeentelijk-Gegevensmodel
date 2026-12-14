@@ -57,7 +57,7 @@ Het model 'Model Griffie' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 15:22:56 |
-    | modified | 2026-10-28 19:09:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F1E55DC7\_0F33\_40ea\_8713\_2E1AC3D7EE8D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -75,8 +75,8 @@ Attributen van objecttype Aanwezige Deelnemer
 | aanvangAanwezigheid | DateTime |  |
 | eindeAanwezigheid | DateTime |  |
 | rol | Deelnemersrol |  |
-| vertegenwoordigtOrganisatie | AN250 |  |
-| naam | AN250 |  |
+| vertegenwoordigtOrganisatie | CharacterString |  |
+| naam | CharacterString |  |
 
 
 
@@ -97,7 +97,7 @@ Attributen van objecttype Aanwezige Deelnemer
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:55:17 |
-    | modified | 2025-12-22 15:26:46 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_73FB5212\_40ED\_40dc\_B837\_36588840445A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -112,9 +112,9 @@ Attributen van objecttype Agendapunt
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| nummer | int |  |
-| titel | AN250 |  |
-| omschrijving | Text |  |
+| nummer | Integer |  |
+| titel | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -135,7 +135,7 @@ Attributen van objecttype Agendapunt
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:44:01 |
-    | modified | 2025-12-22 15:26:46 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B9B82B25\_5D7F\_4d2b\_84F9\_4DF74525EEAD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -150,7 +150,7 @@ Attributen van objecttype Categorie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
+| naam | CharacterString |  |
 
 
 
@@ -171,7 +171,7 @@ Attributen van objecttype Categorie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:26:04 |
-    | modified | 2025-12-22 15:26:46 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7B9EDDFD\_57F7\_4ff2\_938F\_FDFA3B503DA8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -186,11 +186,11 @@ Attributen van objecttype Collegelid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| voornaam | AN250 |  |
-| achternaam | AN250 |  |
-| titel | AN80 |  |
-| fractie | AN250 |  |
-| portefeuille | AN200 |  |
+| voornaam | CharacterString |  |
+| achternaam | CharacterString |  |
+| titel | CharacterString |  |
+| fractie | CharacterString |  |
+| portefeuille | CharacterString |  |
 | datumAanstelling | Date |  |
 | datumUittreding | Date |  |
 
@@ -213,7 +213,7 @@ Attributen van objecttype Collegelid
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:44:26 |
-    | modified | 2025-12-22 15:26:46 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_475E24C9\_CC9A\_49cc\_AB80\_8CA0221441E5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -228,7 +228,7 @@ Attributen van objecttype Dossier
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
+| naam | CharacterString |  |
 
 
 
@@ -249,7 +249,7 @@ Attributen van objecttype Dossier
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:10:22 |
-    | modified | 2025-12-22 15:26:46 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_98CB3C6F\_588B\_479f\_9A2B\_F5D5362DD17C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -264,8 +264,8 @@ Attributen van objecttype Indiener
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -286,7 +286,7 @@ Attributen van objecttype Indiener
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:44:13 |
-    | modified | 2025-12-22 15:26:46 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CA56A59A\_F855\_4c19\_89BE\_578B12481EA0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -301,7 +301,7 @@ Attributen van objecttype Programma
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
+| naam | CharacterString |  |
 
 
 
@@ -322,7 +322,7 @@ Attributen van objecttype Programma
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2019-05-16 11:10:04 |
-    | modified | 2025-12-22 15:26:46 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CB27D699\_F82B\_45ad\_823A\_B2B51BCAECBA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -337,7 +337,7 @@ Attributen van objecttype Raadscommissie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
+| naam | CharacterString |  |
 
 
 
@@ -358,7 +358,7 @@ Attributen van objecttype Raadscommissie
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2019-05-16 11:09:46 |
-    | modified | 2025-12-22 15:26:46 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5772BEBB\_97FA\_42a9\_B70D\_DB55EAD6D1EE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -373,10 +373,10 @@ Attributen van objecttype Raadslid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| voornaam | AN250 |  |
-| achternaam | AN250 |  |
-| titel | AN80 |  |
-| fractie | AN250 |  |
+| voornaam | CharacterString |  |
+| achternaam | CharacterString |  |
+| titel | CharacterString |  |
+| fractie | CharacterString |  |
 | datumAanstelling | Date |  |
 | datumUittreding | Date |  |
 
@@ -399,7 +399,7 @@ Attributen van objecttype Raadslid
     | author | Arjen Brienen |
     | version | 1.15.0 |
     | created | 2019-05-16 11:06:43 |
-    | modified | 2025-12-22 15:44:34 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_440219A4\_C64B\_4eac\_ADE5\_E79ED6AA9BFE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -418,7 +418,7 @@ Attributen van objecttype Raadsstuk
 | datumPublicatie | DateTime |  |
 | datumExpiratie | DateTime |  |
 | besloten | Boolean |  |
-| typeRaadsstuk | AN80 |  |
+| typeRaadsstuk | CharacterString |  |
 
 
 
@@ -476,7 +476,7 @@ Attributen van objecttype Stemming
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:44:21 |
-    | modified | 2025-12-22 15:26:46 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_01E83CEC\_D69D\_47eb\_9BAB\_252AABADDD18 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -491,7 +491,7 @@ Attributen van objecttype Taakveld
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
+| naam | CharacterString |  |
 
 
 
@@ -512,7 +512,7 @@ Attributen van objecttype Taakveld
     | author | Arjen Brienen |
     | version | 1.16.0 |
     | created | 2019-05-16 11:09:27 |
-    | modified | 2025-12-22 15:44:34 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_257F4ABF\_7CCD\_453f\_B2E8\_5A6434383A9B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -529,8 +529,8 @@ Attributen van objecttype Vergadering
 | :--- | :--- | :--- |
 | eindtijd | DateTime |  |
 | starttijd | DateTime |  |
-| titel | AN250 |  |
-| locatie | AN250 |  |
+| titel | CharacterString |  |
+| locatie | CharacterString |  |
 
 
 

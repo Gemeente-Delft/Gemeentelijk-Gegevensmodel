@@ -580,25 +580,6 @@
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
     rdfs:range xsd:string .
 
-<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/attribuutsoort/id> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "id"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/attribuutsoort/id"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "id"@nl ;
-    mim:type mim:Integer ;
-    dcterms:identifier "EAID_ACF103BB_0C28_44ff_B7CF_C4F738D3CA27" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/attribuutsoort> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
-    rdfs:range xsd:integer .
-
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/attribuutsoort/identificerend> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "identificerend"@nl ;
@@ -991,25 +972,6 @@ De verzameling van waarden die gegevens van deze attribuutsoort kunnen hebben, d
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
     rdfs:range xsd:string .
 
-<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/id> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "id"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/id"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "id"@nl ;
-    mim:type mim:Integer ;
-    dcterms:identifier "EAID_D96573A1_0FB1_4cb0_B9EB_67136F4D9CE7" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
-    rdfs:range xsd:integer .
-
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/kardinaliteit> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "kardinaliteit"@nl ;
@@ -1217,25 +1179,6 @@ De verzameling van waarden die gegevens van deze attribuutsoort kunnen hebben, d
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
     rdfs:range xsd:string .
 
-<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/gegeven/id> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "id"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/gegeven/id"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "id"@nl ;
-    mim:type mim:Integer ;
-    dcterms:identifier "EAID_6B3544C9_70EE_46fe_B559_C5BAE8D87275" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/gegeven> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
-    rdfs:range xsd:integer .
-
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/gegeven/naam> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "naam"@nl ;
@@ -1399,25 +1342,6 @@ De verzameling van waarden die gegevens van deze attribuutsoort kunnen hebben, d
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
     rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie/id> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "id"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie/id"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "id"@nl ;
-    mim:type mim:Integer ;
-    dcterms:identifier "EAID_6B65B7E4_A323_463b_995B_C0DE6F26C086" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
-    rdfs:range xsd:integer .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie/indicatiematerielehistorie> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1583,25 +1507,6 @@ De verzameling van waarden die gegevens van deze attribuutsoort kunnen hebben, d
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
     rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype/id> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "id"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype/id"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "id"@nl ;
-    mim:type mim:Integer ;
-    dcterms:identifier "EAID_3C2D5CD8_59AC_409a_AB6B_7D4246117009" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
-    rdfs:range xsd:integer .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype/indicatieabstract> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1876,25 +1781,6 @@ Logisch model: Indicatie dat er geen instanties (objecten) voor het betreffende 
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
     rdfs:range xsd:string .
 
-<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/relatiesoort/id> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "id"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/relatiesoort/id"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "id"@nl ;
-    mim:type mim:Integer ;
-    dcterms:identifier "EAID_1C6CDF87_9C52_4d40_8AD6_5ECF98D165C4" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/relatiesoort> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> ;
-    rdfs:range xsd:integer .
-
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/relatiesoort/indicatieafleidbaar> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "indicatieAfleidbaar"@nl ;
@@ -2106,7 +1992,6 @@ Alle relaties zijn altijd gericht van het objecttype (source) naar het gerelatee
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie/ea-guid>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie/herkomst>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie/herkomstdefinitie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie/id>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie/indicatiematerielehistorie>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie/naam>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/generalisatie/toelichting> ;
@@ -2133,7 +2018,6 @@ Voorbeeld: PERCEEL is specialisatie van KADASTRAAL ONROERENDE ZAAK, APPARTEMENTS
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/domein>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/ea-guid>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/herkomst>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/id>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/kardinaliteit>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/lengte>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/naam>,
@@ -2156,7 +2040,6 @@ Een attribuutsoort is een type van gelijksoortige attributen of gegevens. Daarto
     rdfs:label "Gegeven"@nl ;
     mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/gegeven/alias>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/gegeven/ea-guid>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/gegeven/id>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/gegeven/naam>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/gegeven/stereotype>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/gegeven/toelichting> ;
@@ -2177,7 +2060,6 @@ Een attribuutsoort is een type van gelijksoortige attributen of gegevens. Daarto
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/relatiesoort/ea-guid>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/relatiesoort/herkomst>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/relatiesoort/herkomstdefinitie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/relatiesoort/id>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/relatiesoort/indicatieafleidbaar>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/relatiesoort/indicatiematerielehistorie>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/relatiesoort/kardinaliteit>,
@@ -2228,7 +2110,6 @@ Wanneer een relatie (UML-assocation) gebruikt wordt om objecten aan elkaar te ve
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/attribuutsoort/ea-guid>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/attribuutsoort/herkomst>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/attribuutsoort/herkomstdefinitie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/attribuutsoort/id>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/attribuutsoort/identificerend>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/attribuutsoort/indicatieafleidbaar>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/attribuutsoort/indicatiematerielehistorie>,
@@ -2260,7 +2141,6 @@ Een attribuutsoort is een type van gelijksoortige attributen of gegevens. Daarto
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype/ea-guid>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype/herkomst>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype/herkomstdefinitie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype/id>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype/indicatieabstract>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype/kwaliteit>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/objecttype/naam>,

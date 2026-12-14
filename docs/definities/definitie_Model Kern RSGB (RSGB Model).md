@@ -104,7 +104,7 @@ Het model 'Model Kern RSGB' kent de volgende objecttypen:
     | author | Ashkan Ashkpour |
     | version | 1.13.0 |
     | created | 2022-03-23 15:03:34 |
-    | modified | 2025-12-22 15:27:02 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_755B80B2\_6522\_4c58\_A998\_D3F00859FE78 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -119,13 +119,13 @@ Attributen van objecttype Aantekening
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aard | AN100 |  |
-| begrenzing | Surface | Begrenzing beschrijft de omtrek van het gebied waarop de aantekening betrekking heeft. |
-| betreftGedeelteVanPerceel | boolean | BetreftGedeelteVanPerceel is een aanduiding of de aantekening het gehele perceel (nee of niet gevuld) betreft of slechts een gedeelte (ja). |
-| datumEinde | DATUM | Einddatum is de datum waarop de geldigheid van de aantekening eindigt. |
-| datumEindeRecht | DATUM | EinddatumRecht is de datum waarop een recht eindigt. |
-| identificatie | AN100 |  |
-| omschrijving | AN200 |  |
+| aard | CharacterString |  |
+| begrenzing | GM_Surface | Begrenzing beschrijft de omtrek van het gebied waarop de aantekening betrekking heeft. |
+| betreftGedeelteVanPerceel | Boolean | BetreftGedeelteVanPerceel is een aanduiding of de aantekening het gehele perceel (nee of niet gevuld) betreft of slechts een gedeelte (ja). |
+| datumEinde | Date | Einddatum is de datum waarop de geldigheid van de aantekening eindigt. |
+| datumEindeRecht | Date | EinddatumRecht is de datum waarop een recht eindigt. |
+| identificatie | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -146,7 +146,7 @@ Attributen van objecttype Aantekening
     | author | Ashkan Ashkpour |
     | version | 1.14.0 |
     | created | 2022-03-23 15:17:23 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3E5B2877\_D6CC\_487e\_BD79\_042E32D17550 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -161,16 +161,16 @@ Attributen van objecttype AdresBuitenland
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumAanvangAdresBuitenland | DATUM |  |
-| datumInschrijvingGemeente | DATUM | De datum waarop de ingeschrevene als niet-ingezetene is ingeschreven. |
-| datumVestigingNederland | DATUM | De datum waarop de ingeschrevene zich in Nederland heeft gevestigd |
-| gemeenteVanInschrijving | AN100 | Een code, opgenomen in de Gemeententabel, die aangeeft dat de Persoonslijst (PL) met de gegevens van de persoon zich in het register niet-ingezetenen bevindt. |
-| landAdresBuitenland | AN50 |  |
-| landWaarvandaanIngeschreven | AN50 |  |
-| omschrijvingVanDeAangifteAdreshouding | AN100 | Een aanduiding van degene door wie de aangifte van het vertrek naar het buitenland dan wel door wie de aangifte voor de inschrijving als niet-ingezetene is gedaan. |
-| adresregelBuitenland1 | AN50 |  |
-| adresregelBuitenland2 | AN50 | Het eerste deel van het adres in het buitenland, met uitzondering van het land, dat de ingeschrevene bij vertrek naar het buitenland dan wel bij inschrijving opgeeft. |
-| adresregelBuitenland3 | AN50 |  |
+| datumAanvangAdresBuitenland | Date |  |
+| datumInschrijvingGemeente | Date | De datum waarop de ingeschrevene als niet-ingezetene is ingeschreven. |
+| datumVestigingNederland | Date | De datum waarop de ingeschrevene zich in Nederland heeft gevestigd |
+| gemeenteVanInschrijving | CharacterString | Een code, opgenomen in de Gemeententabel, die aangeeft dat de Persoonslijst (PL) met de gegevens van de persoon zich in het register niet-ingezetenen bevindt. |
+| landAdresBuitenland | CharacterString |  |
+| landWaarvandaanIngeschreven | CharacterString |  |
+| omschrijvingVanDeAangifteAdreshouding | CharacterString | Een aanduiding van degene door wie de aangifte van het vertrek naar het buitenland dan wel door wie de aangifte voor de inschrijving als niet-ingezetene is gedaan. |
+| adresregelBuitenland1 | CharacterString |  |
+| adresregelBuitenland2 | CharacterString | Het eerste deel van het adres in het buitenland, met uitzondering van het land, dat de ingeschrevene bij vertrek naar het buitenland dan wel bij inschrijving opgeeft. |
+| adresregelBuitenland3 | CharacterString |  |
 
 
 
@@ -191,7 +191,7 @@ Attributen van objecttype AdresBuitenland
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2022-03-23 15:46:29 |
-    | modified | 2025-12-22 15:27:02 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3015DCE3\_7C05\_4160\_A717\_533553258C15 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -206,10 +206,10 @@ Attributen van objecttype Briefadres
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumAanvang | Datum |  |
-| datumEinde | Datum |  |
-| omschrijvingAangifte | AN255 |  |
-| adresFunctie | An200 |  |
+| datumAanvang | Date |  |
+| datumEinde | Date |  |
+| omschrijvingAangifte | CharacterString |  |
+| adresFunctie | CharacterString |  |
 
 
 
@@ -234,7 +234,7 @@ Attributen van objecttype Briefadres
     | author | Ashkan Ashkpour |
     | version | 1.14.0 |
     | created | 2023-02-28 11:51:48 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_69B41CDD\_C3F1\_449b\_92B4\_8F7657840646 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -249,15 +249,15 @@ Attributen van objecttype Nationaliteit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| omschrijving | AN80 | officiele omschrijving nationaliteit |
-| Nationaliteitcode | AN5 |  |
+| omschrijving | CharacterString | officiele omschrijving nationaliteit |
+| Nationaliteitcode | CharacterString |  |
 | Datum ingang geldigheid | Date |  |
 | Datum einde geldigheid | Date |  |
-| Datum opnamen | int |  |
+| Datum opnamen | Date |  |
 | Datum verlies nationaliteit | Date |  |
-| redenVerliesNLNationaliteit | AN100 |  |
-| redenVerkrijgingNLNationaliteit | AN100 |  |
-| Buitenlandse nationaliteit | boolean |  |
+| redenVerliesNLNationaliteit | CharacterString |  |
+| redenVerkrijgingNLNationaliteit | CharacterString |  |
+| Buitenlandse nationaliteit | Boolean |  |
 
 
 
@@ -278,7 +278,7 @@ Attributen van objecttype Nationaliteit
     | author | Ashkan Ashkpour |
     | version | 1.12.0 |
     | created | 2020-09-09 16:43:33 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_75E93FC5\_3EF8\_40b6\_B170\_ED5A2C36B354 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -293,11 +293,11 @@ Attributen van objecttype Onbestemd Adres
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| huisletter | AN1 |  |
-| huisnummer | AN5 |  |
-| huisnummertoevoeging | AN4 |  |
-| postcode | AN6 |  |
-| straatnaam | AN200 |  |
+| huisletter | CharacterString |  |
+| huisnummer | CharacterString |  |
+| huisnummertoevoeging | CharacterString |  |
+| postcode | CharacterString |  |
+| straatnaam | CharacterString |  |
 
 
 
@@ -356,7 +356,7 @@ Attributen van objecttype Appartementsrecht
     | author | debat\_e |
     | version | 1.14.0 |
     | created | 2013-10-14 14:33:29 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C1542AC8\_2F3C\_4e62\_ADFA\_A9FB3358DAB1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -371,7 +371,7 @@ Attributen van objecttype Appartementsrechtsplitsing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| ddentificatieAppartementsrechtsplitsing | AN250 | Een unieke identificatie voor een APPARTEMENTSRECHTSPLITSING. |
+| ddentificatieAppartementsrechtsplitsing | CharacterString | Een unieke identificatie voor een APPARTEMENTSRECHTSPLITSING. |
 | typeSplitsing | typeringAppartementsrechtsplitsing | Nadere classificatie van appartementrechtsplitsing. |
 
 
@@ -393,7 +393,7 @@ Attributen van objecttype Appartementsrechtsplitsing
     | author | Ellen Debats |
     | version | 1.14.0 |
     | created | 2010-07-06 13:50:53 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D872C213\_09D7\_4dca\_A020\_EA363480FC7D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -410,15 +410,15 @@ Attributen van objecttype BegroeidTerreindeel
 | :--- | :--- | :--- |
 | identificatie | NEN3610ID | Een unieke identificatie voor een begroeid terreindeel |
 | status | statusGeoObject | De status gekoppeld aan de levenscyclus van het begroeid terreindeel. |
-| relatieveHoogteligging | N2 | Aanduiding voor de relatieve hoogte van het begroeid terreindeel |
+| relatieveHoogteligging | Integer | Aanduiding voor de relatieve hoogte van het begroeid terreindeel |
 | fysiekVoorkomen | fysiekVoorkomenBegroeidTerrein | Classificatie van het vegetatiedek, ingedeeld naar soort vegetatie. |
 | plusFysiekVoorkomen | fysiekVoorkomenBegroeidTerreinPlus | Nadere classificatie van het vegetatiedek, ingedeeld naar soort vegetatie. |
-| kruinlijngeometrie | Curve | Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling. |
-| geometrie | Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een begroeid terreindeel. |
-| LOD0Geometrie | MultiSurface | De geometrische representatie van een begroeid terreindeel als multivlak in 2.5D op level of detail 0. |
-| opTalud | boolean | Indicatie of het object wel of niet op een hellend vlak ligt. |
-| datumBeginGeldigheid | DATUM | De datum waarop het begroeid terreindeel is ontstaan. |
-| datumEindeGeldigheid | DATUM | De datum waarop het begroeid terreindeel ongeldig is geworden. |
+| kruinlijngeometrie | GM_Curve | Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling. |
+| geometrie | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een begroeid terreindeel. |
+| LOD0Geometrie | GM_MultiSurface | De geometrische representatie van een begroeid terreindeel als multivlak in 2.5D op level of detail 0. |
+| opTalud | Boolean | Indicatie of het object wel of niet op een hellend vlak ligt. |
+| datumBeginGeldigheid | Date | De datum waarop het begroeid terreindeel is ontstaan. |
+| datumEindeGeldigheid | Date | De datum waarop het begroeid terreindeel ongeldig is geworden. |
 
 
 
@@ -439,7 +439,7 @@ Attributen van objecttype BegroeidTerreindeel
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-12-18 14:57:13 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5835F691\_4452\_44de\_A1E9\_07088AC16D69 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -454,13 +454,13 @@ Attributen van objecttype Gebied
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| gebiedcode | AN2 | De code behorende bij de naam van de gebied. |
+| gebiedcode | CharacterString | De code behorende bij de naam van de gebied. |
 | identificatieIMGeoBRT | NEN3610ID | De unieke identificatie van de buurt zoals is toegekend in de IMGeo administratie |
-| naam | AN40 | De naam van de buurt, zoals die door het CBS wordt gebruikt. |
-| geometrie | MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van het gebied. |
-| datumBeginGeldigheidBuurt | DATUM | De datum waarop de gebied is gecreëerd. |
-| datumEindeGeldigheidGebied | DATUM | De datum waarop een gebied is komen te vervallen. |
-| gebiedsoort | AN80 |  |
+| naam | CharacterString | De naam van de buurt, zoals die door het CBS wordt gebruikt. |
+| geometrie | GM_MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van het gebied. |
+| datumBeginGeldigheidBuurt | Date | De datum waarop de gebied is gecreëerd. |
+| datumEindeGeldigheidGebied | Date | De datum waarop een gebied is komen te vervallen. |
+| gebiedsoort | CharacterString |  |
 
 
 
@@ -481,7 +481,7 @@ Attributen van objecttype Gebied
     | author | Ellen Debats |
     | version | 1.14.0 |
     | created | 2011-12-15 12:04:13 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B8F44180\_1F2A\_4bbc\_8E17\_6C472111A92B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -498,10 +498,10 @@ Attributen van objecttype FunctioneelGebied
 | :--- | :--- | :--- |
 | identificatieFunctioneelGebied | NEN3610ID | Een unieke identificatie voor een functioneel gebied. |
 | statusFunctioneelGebied | statusGeoObject | De status gekoppeld aan de levenscyclus van het functioneel gebied. |
-| naamFunctioneelGebied | AN40 | De benaming van het functioneel gebied. |
-| geometrieFunctioneelGebied | Surface | De tweedimensionale geometrische representatie van de omtrekken van het functioneel gebied. |
-| datumBeginGeldigheidFunctioneelGebied | DATUM | De datum waarop het functioneel gebied is ontstaan. |
-| datumEindeGeldigheidFunctioneelGebied | DATUM | De datum waarop het functioneel gebied ongeldig is geworden. |
+| naamFunctioneelGebied | CharacterString | De benaming van het functioneel gebied. |
+| geometrieFunctioneelGebied | GM_Surface | De tweedimensionale geometrische representatie van de omtrekken van het functioneel gebied. |
+| datumBeginGeldigheidFunctioneelGebied | Date | De datum waarop het functioneel gebied is ontstaan. |
+| datumEindeGeldigheidFunctioneelGebied | Date | De datum waarop het functioneel gebied ongeldig is geworden. |
 
 
 
@@ -522,7 +522,7 @@ Attributen van objecttype FunctioneelGebied
     | author | debat\_e |
     | version | 1.14.0 |
     | created | 2011-09-05 08:47:51 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6FDC646C\_F9E2\_4610\_8FFE\_1ECFA99FFBD7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -539,12 +539,12 @@ Attributen van objecttype Gebouwinstallatie
 | :--- | :--- | :--- |
 | identificatieGebouwinstallatie | NEN3610ID | Een unieke identificatie voor een gebouwinstallatie. |
 | statusGebouwinstallatie | statusGeoObject | De status gekoppeld aan de levenscyclus van de gebouwinstallatie. |
-| geometrieGebouwinstallatie | Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een gebouwinstallatie. |
+| geometrieGebouwinstallatie | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een gebouwinstallatie. |
 | typeGebouwinstallatie | typeringGebouwinstallatie | Specificatie van het soort gebouwinstallatie. |
-| LOD0GeometrieGebouwinstallatie | Surface | De geometrische representatie van een gebouwinstallatie als vlak in 2.5D op level of detail 0. |
-| relatieveHoogteliggingGebouwinstallatie | N2 | Aanduiding voor de relatieve hoogte van de gebouwinstallatie. |
-| datumBeginGeldigheidGebouwinstallatie | DATUM | De datum waarop de gebouwinstallatie is ontstaan. |
-| datumEindeGeldigheidGebouwinstallatie | DATUM | De datum waarop de gebouwinstallatie ongeldig is geworden. |
+| LOD0GeometrieGebouwinstallatie | GM_Surface | De geometrische representatie van een gebouwinstallatie als vlak in 2.5D op level of detail 0. |
+| relatieveHoogteliggingGebouwinstallatie | Integer | Aanduiding voor de relatieve hoogte van de gebouwinstallatie. |
+| datumBeginGeldigheidGebouwinstallatie | Date | De datum waarop de gebouwinstallatie is ontstaan. |
+| datumEindeGeldigheidGebouwinstallatie | Date | De datum waarop de gebouwinstallatie ongeldig is geworden. |
 
 
 
@@ -565,7 +565,7 @@ Attributen van objecttype Gebouwinstallatie
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2018-03-21 15:46:54 |
-    | modified | 2025-12-22 15:27:02 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6FB0A5B7\_7B5F\_437f\_A462\_4B1EADB964E4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -580,9 +580,9 @@ Attributen van objecttype Huishouden
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| huishoudensoort | N2 | Typering van het huishouden naar grootte en verbondenheid. |
-| huishoudennummer | N12 | Uniek identificerend administratienummer van een huishouden zoals toegekend door de gemeente waarin het huishouden woonachtig is. |
-| huishoudengrootte | N2 | Het aantal personen waaruit het huishouden bestaat. |
+| huishoudensoort | Integer | Typering van het huishouden naar grootte en verbondenheid. |
+| huishoudennummer | Integer | Uniek identificerend administratienummer van een huishouden zoals toegekend door de gemeente waarin het huishouden woonachtig is. |
+| huishoudengrootte | Integer | Het aantal personen waaruit het huishouden bestaat. |
 | datumBeginGeldigheidHuishouden | OnvolledigeDatum | De datum waarop het HUISHOUDEN is ontstaan. |
 | datumEindeGeldigheidHuishouden | OnvolledigeDatum | De datum waarop het HUISHOUDEN is komen te vervallen. |
 
@@ -607,7 +607,7 @@ Attributen van objecttype Huishouden
     | author | Ellen Debats |
     | version | 1.14.0 |
     | created | 2012-05-15 08:29:10 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_4DA0EB59\_963C\_4558\_B763\_44F542BC8D89 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -624,13 +624,13 @@ Attributen van objecttype Inrichtingselement
 | :--- | :--- | :--- |
 | identificatieInrichtingselement | NEN3610ID | Een unieke identificatie voor een inrichtingselement. |
 | statusInrichtingselement | statusGeoObject | De status gekoppeld aan de levenscyclus van een inrichtingselement. |
-| geometrieInrichtingselement | Surface | De geometrische representatie van een inrichtingselement. |
+| geometrieInrichtingselement | GM_Surface | De geometrische representatie van een inrichtingselement. |
 | typeInrichtingselement | typeringInrichtingselement | Specificatie van de aard van het inrichtingselement. |
 | plusTypeInrichtingselement | typeringInrichtingselementPlus | Specificatie van het soort inrichtingselement. |
-| relatieveHoogteliggingInrichtingselement | N2 | Aanduiding voor de relatieve hoogte van het inrichtingselement. |
-| LOD0GeometrieInrichtingselement | Surface | De geometrische representatie van een inrichtingselement als punt, lijn of vlak in 2.5D op level of detail 0. |
-| datumBeginGeldigheidInrichtingselement | DATUM | De datum waarop het inrichtingselement is ontstaan. |
-| datumEindeGeldigheidInrichtingselement | DATUM | De datum waarop het inrichtingselement ongeldig is geworden. |
+| relatieveHoogteliggingInrichtingselement | Integer | Aanduiding voor de relatieve hoogte van het inrichtingselement. |
+| LOD0GeometrieInrichtingselement | GM_Surface | De geometrische representatie van een inrichtingselement als punt, lijn of vlak in 2.5D op level of detail 0. |
+| datumBeginGeldigheidInrichtingselement | Date | De datum waarop het inrichtingselement is ontstaan. |
+| datumEindeGeldigheidInrichtingselement | Date | De datum waarop het inrichtingselement ongeldig is geworden. |
 
 
 
@@ -651,7 +651,7 @@ Attributen van objecttype Inrichtingselement
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 15:08:37 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_172AFD36\_B400\_4660\_BFAC\_4BBC1077D666 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -666,12 +666,12 @@ Attributen van objecttype KadastraalPerceel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| begrenzingPerceel | Surface | Het geheel van lijnketens waarmee de vlakomtrek van een perceel wordt gevormd. |
-| indicatieDeelperceel | boolean | Geeft aan of het een deelperceel betreft. |
-| omschrijvingDeelperceel | AN20 | Het in een ter inschrijving aangeboden stuk beschreven tekst, dat een nadere omschrijving geeft van het gekochte deel van een perceel. |
-| groottePerceel | N10.2 | Een door de Dienst op grond van de kadastrale grenzen van een perceel berekende indicatieve grootte van een perceel ten tijde van vorming van dat perceel. |
+| begrenzingPerceel | GM_Surface | Het geheel van lijnketens waarmee de vlakomtrek van een perceel wordt gevormd. |
+| indicatieDeelperceel | Boolean | Geeft aan of het een deelperceel betreft. |
+| omschrijvingDeelperceel | CharacterString | Het in een ter inschrijving aangeboden stuk beschreven tekst, dat een nadere omschrijving geeft van het gekochte deel van een perceel. |
+| groottePerceel | Decimal | Een door de Dienst op grond van de kadastrale grenzen van een perceel berekende indicatieve grootte van een perceel ten tijde van vorming van dat perceel. |
 | aanduidingSoortGrootte | SoortGrootte | Een aanduiding die voorafgaand aan de meting middels een melding in de aktetekst wordt bepaald en aangeeft of er bij de afsplitsing van een deel van een perceel sprake zal zijn van een vastgestelde grootte, dan wel een indicatieve grootte. |
-| plaatscoordinatenPerceel | Point | De aanduiding van een kaartpunt voor de weergave van de identificatie van een perceel (centroïde). |
+| plaatscoordinatenPerceel | GM_Point | De aanduiding van een kaartpunt voor de weergave van de identificatie van een perceel (centroïde). |
 
 
 
@@ -692,7 +692,7 @@ Attributen van objecttype KadastraalPerceel
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 15:03:38 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_9775E778\_DBF8\_4122\_94CE\_551466B62F46 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -707,24 +707,24 @@ Attributen van objecttype KadastraleOnroerendeZaak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| kadastraleGemeentecode | AN20 | AKR code voor de kadastrale gemeente. |
+| kadastraleGemeentecode | CharacterString | AKR code voor de kadastrale gemeente. |
 | landInrichtingRenteBedrag | Bedrag | Het bedrag waarmee de Onroerende zaak is belast in het kader van de landinrichtingswet. |
-| landInrichtingRenteEindejaar | int |  |
-| perceelnummer | N5 | Het perceelnummer dat een geheel perceel of een complex uniek identificeert binnen de sectie. |
-| kadastraleGemeente | AN20 | De KADASTRALE GEMEENTE waarin de KADASTRALE<br>ONROERENDE ZAAK gelegen is. |
-| sectie | AN2 | De sectie die de sectie binnen de kadastrale gemeente uniek identificeert. |
-| appartementsrechtvolgnummer | N4 | Nummer dat het kadastraal object uniek identificeert als een appartementsrecht binnen het complex. |
-| datumBeginGeldigheid | DATUM | De datum waarop de gegevens van de kadastrale onroerende zaak voor het eerst geldig zijn geworden. |
-| datumEindeGeldigheid | DATUM | De datum waarop de gegevens van de kadastrale onroerende zaak voor het laatst geldig zijn geweest. |
-| oppervlakte | int |  |
-| identificatie | AN250 |  |
-| locatieOmschrijving | AN1000 |  |
+| landInrichtingRenteEindejaar | Integer |  |
+| perceelnummer | Integer | Het perceelnummer dat een geheel perceel of een complex uniek identificeert binnen de sectie. |
+| kadastraleGemeente | CharacterString | De KADASTRALE GEMEENTE waarin de KADASTRALE<br>ONROERENDE ZAAK gelegen is. |
+| sectie | CharacterString | De sectie die de sectie binnen de kadastrale gemeente uniek identificeert. |
+| appartementsrechtvolgnummer | Integer | Nummer dat het kadastraal object uniek identificeert als een appartementsrecht binnen het complex. |
+| datumBeginGeldigheid | Date | De datum waarop de gegevens van de kadastrale onroerende zaak voor het eerst geldig zijn geworden. |
+| datumEindeGeldigheid | Date | De datum waarop de gegevens van de kadastrale onroerende zaak voor het laatst geldig zijn geweest. |
+| oppervlakte | Integer |  |
+| identificatie | CharacterString |  |
+| locatieOmschrijving | CharacterString |  |
 | koopsom | Bedrag |  |
-| koopjaar | int |  |
+| koopjaar | Integer |  |
 | cultuurcodeOnbebouwd | CultuurcodeOnbebouwd |  |
-| ligging | Point |  |
+| ligging | GM_Point |  |
 | valutacode | Valuta |  |
-| begrenzing | Surface |  |
+| begrenzing | GM_Surface |  |
 
 
 
@@ -745,7 +745,7 @@ Attributen van objecttype KadastraleOnroerendeZaak
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2010-07-05 15:40:20 |
-    | modified | 2025-12-22 15:27:02 |
+    | modified | 2026-11-04 20:50:07 |
     | id | EAID\_AF9534B0\_7CBD\_4061\_9276\_A7B6698B383A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -760,30 +760,30 @@ Attributen van objecttype IngeschrevenPersoon
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| adresHerkomst | AN1 | Aanduiding welk adres van de INGESCHREVEN PERSOON ontleend is aan de GBA: het woonadres of het correspondentie-adres |
-| anummer | an20 | Het administratienummer, bedoeld in artikel 50 van de Wet GBA. |
-| beschrijvingLocatie | AN200 | Een geheel of gedeeltelijke omschrijving van de ligging van een object. |
-| burgerlijkeStaat | N1 | Aanduiding van de burgerlijke staat van de INGESCHREVEN PERSOON |
+| adresHerkomst | CharacterString | Aanduiding welk adres van de INGESCHREVEN PERSOON ontleend is aan de GBA: het woonadres of het correspondentie-adres |
+| anummer | CharacterString | Het administratienummer, bedoeld in artikel 50 van de Wet GBA. |
+| beschrijvingLocatie | CharacterString | Een geheel of gedeeltelijke omschrijving van de ligging van een object. |
+| burgerlijkeStaat | Integer | Aanduiding van de burgerlijke staat van de INGESCHREVEN PERSOON |
 | indicatieGeheim | Boolean | Een aanduiding die aangeeft dat gegevens wel of niet verstrekt mogen worden. |
-| gemeenteVanInschrijving | AN80 | Een code die aangeeft in welke gemeente de PL zich bevindt of de gemeente waarnaar de PL is uitgeschreven of de gemeente waar de PL voor de eerste keer is opgenomen. |
-| landWaarvandaanIngeschreven | LAND | Het LAND waar de INGESCHREVEN PERSOON verblijf hield voor (her)vestiging in Nederland. |
-| landWaarnaarVertrokken | LAND | Het LAND dat de INGESCHREVEN PERSOON opgeeft bij vertrek naar het buitenland |
-| datumInschrijvingGemeente | datum | Bij inschrijving op grond van een aangifte door de burger van zijn vestiging in een (volgende) gemeente is dit de aangiftedatum. Bij inschrijving op grond van een geboorte-akte is dit de geboortedatum. Bij ambtshalve inschrijving is dit de datum waarop de betrokkene schriftelijk van het voornemen van ambtshalve opneming mededeling is gedaan. |
-| datumBeginGeldigheidVerblijfplaats | datum | De datum waarop de INGESCHREVEN PERSOON is ingeschreven op zijn of haar laatst bekende verblijfsplaats |
+| gemeenteVanInschrijving | CharacterString | Een code die aangeeft in welke gemeente de PL zich bevindt of de gemeente waarnaar de PL is uitgeschreven of de gemeente waar de PL voor de eerste keer is opgenomen. |
+| landWaarvandaanIngeschreven | Land | Het LAND waar de INGESCHREVEN PERSOON verblijf hield voor (her)vestiging in Nederland. |
+| landWaarnaarVertrokken | Land | Het LAND dat de INGESCHREVEN PERSOON opgeeft bij vertrek naar het buitenland |
+| datumInschrijvingGemeente | Date | Bij inschrijving op grond van een aangifte door de burger van zijn vestiging in een (volgende) gemeente is dit de aangiftedatum. Bij inschrijving op grond van een geboorte-akte is dit de geboortedatum. Bij ambtshalve inschrijving is dit de datum waarop de betrokkene schriftelijk van het voornemen van ambtshalve opneming mededeling is gedaan. |
+| datumBeginGeldigheidVerblijfplaats | Date | De datum waarop de INGESCHREVEN PERSOON is ingeschreven op zijn of haar laatst bekende verblijfsplaats |
 | signaleringReisdocument | Boolean | Een aanduiding dat aan de ingeschrevene geen reisdocument mag worden verstrekt. |
-| buitenlandsReisdocument | an80 | Een aanduiding dat de ingeschrevene beschikt over één of meer buitenlandse reisdocumenten of is bijgeschreven in een buitenlands reisdocument. |
+| buitenlandsReisdocument | CharacterString | Een aanduiding dat de ingeschrevene beschikt over één of meer buitenlandse reisdocumenten of is bijgeschreven in een buitenlands reisdocument. |
 | datumVestigingNederland | OnvolledigeDatum | Zogenaamd afleidbaar gegeven (zie regels attribuutsoort). Bij ambtshalve inschrijving is dit de datum waarop de betrokkene schriftelijk van het voornemen tot ambtshalve inschrijving mededeling is gedaan. In andere gevallen is dit de datum waarop de aangifte is ontvangen. |
 | datumVertrekUitNederland | OnvolledigeDatum | De datum van het vertrek naar het buitenland. |
-| redenOpschortingBijhouding | AN200 | Een aanduiding van de reden waarom de bijhouding van de PL is opgeschort. |
-| datumOpschortingBijhouding | datum | De datum waarop de bijhouding van de persoonslijst is gestaakt. |
+| redenOpschortingBijhouding | CharacterString | Een aanduiding van de reden waarom de bijhouding van de PL is opgeschort. |
+| datumOpschortingBijhouding | Date | De datum waarop de bijhouding van de persoonslijst is gestaakt. |
 | ingezetene | Boolean |  |
 | datumEindeGeldigheidVerblijfsplaats | Date |  |
-| redenEindeBewoning | AN200 |  |
+| redenEindeBewoning | CharacterString |  |
 | verblijfstitel | Verblijfstitel |  |
-| ouder1 | AN40 |  |
+| ouder1 | CharacterString |  |
 | gezinsrelatie | Gezinsrelatie |  |
-| ouder2 | AN40 |  |
-| partnerID | AN40 |  |
+| ouder2 | CharacterString |  |
+| partnerID | CharacterString |  |
 
 
 
@@ -804,7 +804,7 @@ Attributen van objecttype IngeschrevenPersoon
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-06 10:26:17 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0BC18F79\_3560\_4e43\_8154\_7CCDC7D67A03 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -819,11 +819,11 @@ Attributen van objecttype KadastraleOnroerendeZaakAantekening
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| kadasterIdentificatieAantekening | CompositeID | Een door het Kadaster toegekend landelijk uniek nummer aan een aantekening. |
+| kadasterIdentificatieAantekening | NEN3610ID | Een door het Kadaster toegekend landelijk uniek nummer aan een aantekening. |
 | aardAantekeningKadastraalObject | AardAantekening | Aanduiding welk feit er bestaat, genoemd in een Stuk, dat betrekking heeft op een onroerende zaak en dat gevolgen kan hebben voor de uitoefening van rechten op de onroerende zaak. |
-| beschrijvingAantekeningKadastraalObject | AN24 | Een tekstuele toelichting inzake de aantekening bij het kadastraal object. |
-| datumBeginAantekeningKadastraalObject | DATUM | Deze begindatum geeft aan wanneer een bepaalde aantekening rechtsgeldig geworden is. |
-| datumEindeAantekeningKadastraalObject | Datum | Deze einddatum geeft aan wanneer een bepaalde aantekening niet langer meer rechtsgeldig is. |
+| beschrijvingAantekeningKadastraalObject | CharacterString | Een tekstuele toelichting inzake de aantekening bij het kadastraal object. |
+| datumBeginAantekeningKadastraalObject | Date | Deze begindatum geeft aan wanneer een bepaalde aantekening rechtsgeldig geworden is. |
+| datumEindeAantekeningKadastraalObject | Date | Deze einddatum geeft aan wanneer een bepaalde aantekening niet langer meer rechtsgeldig is. |
 
 
 
@@ -844,7 +844,7 @@ Attributen van objecttype KadastraleOnroerendeZaakAantekening
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2010-07-05 15:45:44 |
-    | modified | 2025-12-22 15:27:02 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CA19D17F\_3EB7\_459d\_9883\_16F0C0B5D35E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -859,13 +859,13 @@ Attributen van objecttype Ingezetene
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aanduidingUitgeslotenKiesrecht | boolean | Een aanduiding ter uitvoering van de Kieswet. |
-| aanduidingEuropeesKiesrecht | boolean | Een aanduiding die aangeeft of de persoon een oproep moet ontvangen voor verkiezingen voor het Europees parlement. |
-| indicatieCurateleregister | AN1 | Een aanduiding dat de ingezetene onder curatele is gesteld. |
-| indicatieGezagMinderjarige | AN1 | Een aanduiding die aangeeft wie belast is met het gezag over de minderjarige ingezetene. |
-| datumVerkrijgingVerblijfstitel | datum | De datum waarop de verblijfstitel van een natuurlijke persoon zijn geldigheid heeft verkregen. |
-| datumVerliesVerblijfstitel | datum | De datum waarop de verblijfstitel van een natuurlijke persoon zijn geldigheid zal verliezen. |
-| indicatieBlokkering | AN1 | De indicatie dat de PL is geblokkeerd wegens een intergemeentelijke verhuizing. |
+| aanduidingUitgeslotenKiesrecht | Boolean | Een aanduiding ter uitvoering van de Kieswet. |
+| aanduidingEuropeesKiesrecht | Boolean | Een aanduiding die aangeeft of de persoon een oproep moet ontvangen voor verkiezingen voor het Europees parlement. |
+| indicatieCurateleregister | CharacterString | Een aanduiding dat de ingezetene onder curatele is gesteld. |
+| indicatieGezagMinderjarige | CharacterString | Een aanduiding die aangeeft wie belast is met het gezag over de minderjarige ingezetene. |
+| datumVerkrijgingVerblijfstitel | Date | De datum waarop de verblijfstitel van een natuurlijke persoon zijn geldigheid heeft verkregen. |
+| datumVerliesVerblijfstitel | Date | De datum waarop de verblijfstitel van een natuurlijke persoon zijn geldigheid zal verliezen. |
+| indicatieBlokkering | CharacterString | De indicatie dat de PL is geblokkeerd wegens een intergemeentelijke verhuizing. |
 
 
 
@@ -886,7 +886,7 @@ Attributen van objecttype Ingezetene
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-06 13:21:25 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2EC96974\_F21E\_4bdb\_AF4D\_30D7091F5645 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -903,14 +903,14 @@ Attributen van objecttype Kunstwerkdeel
 | :--- | :--- | :--- |
 | identificatieKunstwerkdeel | NEN3610ID | Een unieke identificatie voor een kunstwerkdeel |
 | statusKunstwerkdeel | statusGeoObject | De status gekoppeld aan de levenscyclus van het kunstwerkdeel. |
-| relatieveHoogteliggingKunstwerkdeel | N2 | Aanduiding voor de relatieve hoogte van het kunstwerkdeel |
+| relatieveHoogteliggingKunstwerkdeel | Integer | Aanduiding voor de relatieve hoogte van het kunstwerkdeel |
 | geometrieKunstwerkdeel | MultiPuntLijn(Multi)Vlak | De minimaal tweedimensionale geometrische representatie van de omtrekken van een kunstwerkdeel |
-| LOD0GeometrieKunstwerkdeel | Surface | De geometrische representatie van een kunstwerkdeel als punt, lijn of vlak in 2.5D op level of detail 0. |
-| LOD1GeometrieKunstwerkdeel | Object | De geometrische representatie van een kunstwerkdeel in 3D op level of detail 1. |
-| LOD2GeometrieKunstwerkdeel | Object | De geometrische representatie van een kunstwerkdeel in 3D op level of detail 2. |
-| lod3GeometrieKunstwerkdeel | Object | De geometrische representatie van een kunstwerkdeel in 3D op level of detail 3. |
-| datumBeginGeldigheidKunstwerkdeel | DATUM | De datum waarop het kunstwerkdeel is ontstaan. |
-| datumEindeGeldigheidKunstwerkdeel | DATUM | De datum waarop het kunstwerkdeel ongeldig is geworden. |
+| LOD0GeometrieKunstwerkdeel | GM_Surface | De geometrische representatie van een kunstwerkdeel als punt, lijn of vlak in 2.5D op level of detail 0. |
+| LOD1GeometrieKunstwerkdeel | GM_Object | De geometrische representatie van een kunstwerkdeel in 3D op level of detail 1. |
+| LOD2GeometrieKunstwerkdeel | GM_Object | De geometrische representatie van een kunstwerkdeel in 3D op level of detail 2. |
+| lod3GeometrieKunstwerkdeel | GM_Object | De geometrische representatie van een kunstwerkdeel in 3D op level of detail 3. |
+| datumBeginGeldigheidKunstwerkdeel | Date | De datum waarop het kunstwerkdeel is ontstaan. |
+| datumEindeGeldigheidKunstwerkdeel | Date | De datum waarop het kunstwerkdeel ongeldig is geworden. |
 
 
 
@@ -931,7 +931,7 @@ Attributen van objecttype Kunstwerkdeel
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-06 11:43:52 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3DC85114\_5C3F\_4930\_B98B\_6EB6ED71FC2E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -946,18 +946,18 @@ Attributen van objecttype MaatschappelijkeActiviteit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| KVKnummer | AN8 | Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT zoals toegewezen door de Kamer van Koophandel (KvK). |
+| KVKnummer | CharacterString | Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT zoals toegewezen door de Kamer van Koophandel (KvK). |
 | datumAanvang | Date | De datum van aanvang van de MAATSCHAPPELIJKE ACTIVITEIT |
 | datumEindeGeldig | Date | De datum van beëindiging van de MAATSCHAPPELIJKE ACTIVITEIT |
-| indicatieEconomischActief | boolean | Aanduiding of de maatschappelijke activiteit zich als onderneming manifesteert. |
-| statutaireNaam | AN100 |  |
-| rechtsvorm | AN100 |  |
-| URL | AN100 |  |
-| RSIN | AN10 |  |
+| indicatieEconomischActief | Boolean | Aanduiding of de maatschappelijke activiteit zich als onderneming manifesteert. |
+| statutaireNaam | CharacterString |  |
+| rechtsvorm | CharacterString |  |
+| URL | CharacterString |  |
+| RSIN | CharacterString |  |
 | adresBinnenland | BinnenlandsAdres |  |
-| adresCorrespondentie | AN100 |  |
-| telefoonnummer | AN20 |  |
-| datumFaillisement | DATE |  |
+| adresCorrespondentie | CharacterString |  |
+| telefoonnummer | CharacterString |  |
+| datumFaillisement | Date |  |
 
 
 
@@ -978,7 +978,7 @@ Attributen van objecttype MaatschappelijkeActiviteit
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2011-08-30 15:04:02 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C32F1546\_F793\_4f13\_91A4\_2047E6DE6E91 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -995,14 +995,14 @@ Attributen van objecttype OnbegroeidTerreindeel
 | :--- | :--- | :--- |
 | identificatie | NEN3610ID | Een unieke identificatie voor een onbegroeid terreindeel |
 | status | statusGeoObject | De status gekoppeld aan de levenscyclus van het onbegroeid terreindeel. |
-| relatieveHoogteligging | N2 | Aanduiding voor de relatieve hoogte van het onbegroeid terreindeel |
+| relatieveHoogteligging | Integer | Aanduiding voor de relatieve hoogte van het onbegroeid terreindeel |
 | fysiekVoorkomen | fysiekVoorkomenOnbegroeidTerrein | Classificatie van het soort terrein, ingedeeld naar de uiterlijke<br>verschijningsvorm. |
 | plusFysiekVoorkomen | fysiekVoorkomenOnbegroeidTerreinPlus | Nadere classificatie van het soort terrein, ingedeeld naar de uiterlijke<br>verschijningsvorm. |
-| geometrie | Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een onbegroeid terreindeel. |
-| kruinlijngeometrie | Curve | Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling. |
-| onbegroeidTerreindeelOpTalud | boolean | Indicatie of het object wel of niet op een hellend vlak ligt. |
-| datumBeginGeldigheid | DATUM | De datum waarop het onbegroeid terreindeel is ontstaan. |
-| datumEindeGeldigheid | DATUM | De datum waarop het onbegroeid terreindeel ongeldig is geworden. |
+| geometrie | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een onbegroeid terreindeel. |
+| kruinlijngeometrie | GM_Curve | Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling. |
+| onbegroeidTerreindeelOpTalud | Boolean | Indicatie of het object wel of niet op een hellend vlak ligt. |
+| datumBeginGeldigheid | Date | De datum waarop het onbegroeid terreindeel is ontstaan. |
+| datumEindeGeldigheid | Date | De datum waarop het onbegroeid terreindeel ongeldig is geworden. |
 
 
 
@@ -1023,7 +1023,7 @@ Attributen van objecttype OnbegroeidTerreindeel
     | author | Debat\_E |
     | version | 1.14.0 |
     | created | 2012-02-23 11:34:38 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7B92809F\_CFAE\_4be8\_BE3A\_4E4B94E83F52 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1040,12 +1040,12 @@ Attributen van objecttype OndersteunendWaterdeel
 | :--- | :--- | :--- |
 | identificatie | NEN3610ID | Een unieke identificatie voor een ondersteunend waterdeel |
 | status | statusGeoObject | De status gekoppeld aan de levenscyclus van het ondersteunend waterdeel. |
-| geometrie | Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een ondersteunend waterdeel. |
-| relatieveHoogteligging | N2 | Aanduiding voor de relatieve hoogte van het ondersteunend waterdeel |
+| geometrie | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een ondersteunend waterdeel. |
+| relatieveHoogteligging | Integer | Aanduiding voor de relatieve hoogte van het ondersteunend waterdeel |
 | type | typeringOndersteunendWater | Specificatie van het soort water. |
 | plusType | typeringOndersteunendWaterPlus | Specificatie van het soort water, nadere classificatie. |
-| datumBeginGeldigheid | DATUM | De datum waarop het ondersteunend waterdeel is ontstaan. |
-| datumEindeGeldigheid | DATUM | De datum waarop het ondersteunend waterdeel ongeldig is geworden. |
+| datumBeginGeldigheid | Date | De datum waarop het ondersteunend waterdeel is ontstaan. |
+| datumEindeGeldigheid | Date | De datum waarop het ondersteunend waterdeel ongeldig is geworden. |
 
 
 
@@ -1066,7 +1066,7 @@ Attributen van objecttype OndersteunendWaterdeel
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2011-09-01 09:13:19 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F55A5977\_7E3B\_4cf4\_B8D1\_CFCEECA0DEA1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1083,17 +1083,17 @@ Attributen van objecttype OndersteunendWegdeel
 | :--- | :--- | :--- |
 | identificatie | NEN3610ID | Een unieke identificatie voor een ondersteunend wegdeel |
 | status | statusGeoObject | De status gekoppeld aan de levenscyclus van het ondersteunend wegdeel. |
-| geometrie | Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een ondersteunend wegdeel |
-| relatieveHoogteligging | N2 | Aanduiding voor de relatieve hoogte van het ondersteunend wegdeel |
-| kruinlijngeometrie | Curve | Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling. |
-| LOD0Geometrie | Surface | De geometrische representatie van een ondersteunend wegdeel als vlak in 2.5D op level of detail 0. |
+| geometrie | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een ondersteunend wegdeel |
+| relatieveHoogteligging | Integer | Aanduiding voor de relatieve hoogte van het ondersteunend wegdeel |
+| kruinlijngeometrie | GM_Curve | Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling. |
+| LOD0Geometrie | GM_Surface | De geometrische representatie van een ondersteunend wegdeel als vlak in 2.5D op level of detail 0. |
 | functie | functieOndersteunendWegdeel | Specificatie van het soort ondersteunend wegdeel. |
 | plusFunctie | functieOndersteunendWegdeelPlus | Specificatie van het soort ondersteunend wegdeel, nadere classificatie. |
 | fysiekVoorkomen | fysiekVoorkomenOndersteunendWegdeel | Mate waarin het ondersteunend wegdeel al of niet verhard is. |
 | plusFysiekVoorkomen | fysiekVoorkomenOndersteunendWegdeelPlus | , nadere classificatie. |
-| opTalud | boolean | Indicatie of het object wel of niet op een hellend vlak ligt. |
-| datumBeginGeldigheid | DATUM | De datum waarop het ondersteunend wegdeel is ontstaan. |
-| datumEindeGeldigheid | DATUM | De datum waarop het ondersteunend wegdeel ongeldig is geworden. |
+| opTalud | Boolean | Indicatie of het object wel of niet op een hellend vlak ligt. |
+| datumBeginGeldigheid | Date | De datum waarop het ondersteunend wegdeel is ontstaan. |
+| datumEindeGeldigheid | Date | De datum waarop het ondersteunend wegdeel ongeldig is geworden. |
 
 
 
@@ -1114,7 +1114,7 @@ Attributen van objecttype OndersteunendWegdeel
     | author | Debat\_E |
     | version | 1.14.0 |
     | created | 2012-02-23 13:02:34 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2E45A5F3\_A685\_48c5\_98D4\_794BE382891E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1131,14 +1131,14 @@ Attributen van objecttype Overbruggingsdeel
 | :--- | :--- | :--- |
 | identificatieOverbruggingsdeel | NEN3610ID | Een unieke identificatie voor een overbruggingsdeel. |
 | statusOverbruggingsdeel | statusGeoObject | De status gekoppeld aan de levenscyclus van het overbruggingsdeel. |
-| relatieveHoogteliggingOverbruggingsdeel | N2 | Aanduiding voor de relatieve hoogte van de overbruggingsdeel. |
+| relatieveHoogteliggingOverbruggingsdeel | Integer | Aanduiding voor de relatieve hoogte van de overbruggingsdeel. |
 | typeOverbruggingsdeel | typeringOverbruggingsdeel | Het soort onderdeel van de brugconstructie. |
 | hoortBijTypeOverbrugging | typeOverbrugging | Nadere classificatie van de overbrugging waar het overbruggingsdeel een onderdeel van is. |
 | overbruggingIsBeweegbaar | CharacterString | Aanduiding of de brug waar het overbruggingsdeel bij hoort al dan niet beweegbaar is. |
-| geometrieOverbruggingsdeel | Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een overbruggingsdeel. |
-| LOD0GeometrieOverbruggingsdeel | Surface | De geometrische representatie van een overbruggingsdeel als vlak in 2.5D op level of detail 0. |
-| datumBeginGeldigheidOverbruggingsdeel | DATUM | De datum waarop de overbruggingsdeel is ontstaan. |
-| datumEindeGeldigheidOverbruggingsdeel | DATUM | De datum waarop het overbruggingsdeel ongeldig is geworden. |
+| geometrieOverbruggingsdeel | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een overbruggingsdeel. |
+| LOD0GeometrieOverbruggingsdeel | GM_Surface | De geometrische representatie van een overbruggingsdeel als vlak in 2.5D op level of detail 0. |
+| datumBeginGeldigheidOverbruggingsdeel | Date | De datum waarop de overbruggingsdeel is ontstaan. |
+| datumEindeGeldigheidOverbruggingsdeel | Date | De datum waarop het overbruggingsdeel ongeldig is geworden. |
 
 
 
@@ -1159,7 +1159,7 @@ Attributen van objecttype Overbruggingsdeel
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 00:26:43 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CFA3D54E\_C8E0\_4559\_9475\_29D31AF2DECD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1175,7 +1175,7 @@ Attributen van objecttype OverigBenoemdTerrein
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | overigBenoemdTerreinIdentificatie | BAGObjectnummering | De unieke aanduiding van een OVERIG BENOEMD TERREIN. |
-| gebruiksdoelOverigBenoemdTerrein | <Orphan Class> | Een categorisering van de gebruiksdoelen van het betreffende OVERIG BENOEMD TERREIN, zoals dit formeel door de overheid als zodanig is toegestaan. |
+| gebruiksdoelOverigBenoemdTerrein | gebruiksdoel | Een categorisering van de gebruiksdoelen van het betreffende OVERIG BENOEMD TERREIN, zoals dit formeel door de overheid als zodanig is toegestaan. |
 
 
 
@@ -1196,7 +1196,7 @@ Attributen van objecttype OverigBenoemdTerrein
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2010-07-05 15:31:55 |
-    | modified | 2025-12-22 15:27:02 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_9F4E12E4\_B228\_4931\_AC83\_1B1F60958A89 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1211,31 +1211,31 @@ Attributen van objecttype NatuurlijkPersoon
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aanduidingNaamgebruik | AN50 | Een aanduiding voor de wijze van aanschrijving van de ingeschrevene. |
-| geslachtsnaamAanschrijving | AN200 | De geslachtsnaam waarmee de persoon aangeschreven wil worden. |
-| voornamen | AN200 | De verzameling namen die, gescheiden door spaties, aan de<br>geslachtsnaam voorafgaat.. |
-| academischeTitel | AN80 | De ACADEMISCHE TITELs van een NATUURLIJK PERSOON. |
-| datumGeboorte | AN22 | De datum waarop de ander natuurljjk persoon is geboren. |
-| geboorteplaats | AN200 | De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de ingeschreven persoon is geboren. |
-| geslachtsnaam | AN200 | De (geslachts)naam waarvan de eventueel aanwezige voorvoegsels en adellijke titel/predikaat zijn afgesplitst. |
-| overlijdensplaats | AN200 | De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de persoon is overleden |
-| voorlettersAanschrijving | AN20 | De voorletters waarmee een persoon aangeschreven wil worden. |
-| datumOverlijden | AN22 | De datum van overlijden van een ANDER NATUURLIJK PERSOON |
+| aanduidingNaamgebruik | CharacterString | Een aanduiding voor de wijze van aanschrijving van de ingeschrevene. |
+| geslachtsnaamAanschrijving | CharacterString | De geslachtsnaam waarmee de persoon aangeschreven wil worden. |
+| voornamen | CharacterString | De verzameling namen die, gescheiden door spaties, aan de<br>geslachtsnaam voorafgaat.. |
+| academischeTitel | CharacterString | De ACADEMISCHE TITELs van een NATUURLIJK PERSOON. |
+| datumGeboorte | OnvolledigeDatum | De datum waarop de ander natuurljjk persoon is geboren. |
+| geboorteplaats | CharacterString | De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de ingeschreven persoon is geboren. |
+| geslachtsnaam | CharacterString | De (geslachts)naam waarvan de eventueel aanwezige voorvoegsels en adellijke titel/predikaat zijn afgesplitst. |
+| overlijdensplaats | CharacterString | De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de persoon is overleden |
+| voorlettersAanschrijving | CharacterString | De voorletters waarmee een persoon aangeschreven wil worden. |
+| datumOverlijden | OnvolledigeDatum | De datum van overlijden van een ANDER NATUURLIJK PERSOON |
 | geboorteland | Land | Het LAND waar de INGESCHREVEN PERSOON is geboren. |
-| geslachtsaanduiding | A1 | Een aanduiding die aangeeft dat de ingeschrevene een man of een vrouw is, of dat het geslacht (nog) onbekend is. |
+| geslachtsaanduiding | CharacterString | Een aanduiding die aangeeft dat de ingeschrevene een man of een vrouw is, of dat het geslacht (nog) onbekend is. |
 | landOverlijden | Land | Het LAND waar de INGESCHREVEN PERSOON is overleden. |
-| voornamenAanschrijving | AN200 | De voornamen waarmee een persoon aangeschreven wil worden. |
-| voorvoegselGeslachtsnaam | AN80 | Dat deel van de geslachtsnaam dat voorkomt in GBA Tabel 36, Voorvoegseltabel en, gescheiden door een spatie, vooraf gaat aan de rest van de geslachtsnaam. |
-| aanhefAanschrijving | AN50 | De aanhef waarmee de persoon aangeschreven wil worden. |
+| voornamenAanschrijving | CharacterString | De voornamen waarmee een persoon aangeschreven wil worden. |
+| voorvoegselGeslachtsnaam | CharacterString | Dat deel van de geslachtsnaam dat voorkomt in GBA Tabel 36, Voorvoegseltabel en, gescheiden door een spatie, vooraf gaat aan de rest van de geslachtsnaam. |
+| aanhefAanschrijving | CharacterString | De aanhef waarmee de persoon aangeschreven wil worden. |
 | adellijkeTitelOfPredikaat | adelijkeTitel | Een omschrijving die aangeeft welke titel of welk predikaat behoort tot de naam (bij adellijke titel geslachtsnaam, bij predikaat voornaam). |
-| burgerservicenummer | AN9 |  |
-| handlichting | AN50 | Geeft aan of de rechter handlichting heeft verleend aan: - De Natuurlijk Persoon als eigenaar van een MaatschappelijkeActiviteit - De Natuurlijk Persoon als aansprakelijke |
-| achternaam | AN100 |  |
-| nationaliteit | AN100 |  |
-| bijzonderNederlanderschap | AN50 |  |
-| anummer | AN20 | Het administratienummer van het kind, bedoeld in de Wet BRP. |
-| indicatieOverleden | boolean | Indicatie Overleden is een indicatie of de persoon al dan niet overleden is.<br>Deze indicatie is enkel van belang als de gegevens uit de BRP niet beschikbaar zijn De datum van overlijden is soms niet bekend, maar wel dat iemand overleden is. |
-| IndicatieAfschermingPersoonsgegevens | boolean | Indicatie Afscherming Persoonsgegevens is een indicatie om aan te geven dat de gegevens van een persoon zijn afgeschermd. |
+| burgerservicenummer | CharacterString |  |
+| handlichting | CharacterString | Geeft aan of de rechter handlichting heeft verleend aan: - De Natuurlijk Persoon als eigenaar van een MaatschappelijkeActiviteit - De Natuurlijk Persoon als aansprakelijke |
+| achternaam | CharacterString |  |
+| nationaliteit | CharacterString |  |
+| bijzonderNederlanderschap | CharacterString |  |
+| anummer | CharacterString | Het administratienummer van het kind, bedoeld in de Wet BRP. |
+| indicatieOverleden | Boolean | Indicatie Overleden is een indicatie of de persoon al dan niet overleden is.<br>Deze indicatie is enkel van belang als de gegevens uit de BRP niet beschikbaar zijn De datum van overlijden is soms niet bekend, maar wel dat iemand overleden is. |
+| IndicatieAfschermingPersoonsgegevens | Boolean | Indicatie Afscherming Persoonsgegevens is een indicatie om aan te geven dat de gegevens van een persoon zijn afgeschermd. |
 
 
 
@@ -1256,7 +1256,7 @@ Attributen van objecttype NatuurlijkPersoon
     | author | Ellen Debats |
     | version | 1.14.0 |
     | created | 2013-08-13 15:08:48 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1DA7BC25\_CF02\_4161\_B9A2\_DE0BE27C5254 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1273,14 +1273,14 @@ Attributen van objecttype OverigBouwwerk
 | :--- | :--- | :--- |
 | identificatieOverigBouwwerk | NEN3610ID | De unieke identificatie van het overig bouwwerk zoals is toegekend in de IMGeo administratie. |
 | statusOverigBouwwerk | statusGeoObject | De status gekoppeld aan de levenscyclus van het overig bouwwerk object |
-| relatieveHoogteliggingOverigBouwwerk | N2 | Aanduiding voor de relatieve hoogte van het overig bouwwerk. |
-| geometrieOverigBouwwerk | Vlak | De minimaal tweedimensionale geometrische representatie van de omtrekken van een overig bouwwerk. |
-| LOD0GeometrieOverigBouwwerk | Surface | De geometrische representatie van een overig bouwwerk als punt, lijn of vlak 2.5D op level of detail 0. |
-| LOD1GeometrieOverigBouwwerk | Object | De geometrische representatie van een overig bouwwerk in 3D op level of detail 1. |
-| LOD2GeometrieOverigBouwwerk | Object | De geometrische representatie van een overig bouwwerk in 3D op level of detail 2. |
-| lod3GeometrieOverigBouwwerk | Object | De geometrische representatie van een overig bouwwerk in 3D op level of detail 3. |
-| datumBeginGeldigheidOverigBouwwerk | DATUM | De datum waarop het overig bouwwerk is ontstaan. |
-| datumEindeGeldigheidOverigBouwwerk | DATUM | De datum waarop het overig bouwwerk ongeldig is geworden. |
+| relatieveHoogteliggingOverigBouwwerk | Integer | Aanduiding voor de relatieve hoogte van het overig bouwwerk. |
+| geometrieOverigBouwwerk | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een overig bouwwerk. |
+| LOD0GeometrieOverigBouwwerk | GM_Surface | De geometrische representatie van een overig bouwwerk als punt, lijn of vlak 2.5D op level of detail 0. |
+| LOD1GeometrieOverigBouwwerk | GM_Object | De geometrische representatie van een overig bouwwerk in 3D op level of detail 1. |
+| LOD2GeometrieOverigBouwwerk | GM_Object | De geometrische representatie van een overig bouwwerk in 3D op level of detail 2. |
+| lod3GeometrieOverigBouwwerk | GM_Object | De geometrische representatie van een overig bouwwerk in 3D op level of detail 3. |
+| datumBeginGeldigheidOverigBouwwerk | Date | De datum waarop het overig bouwwerk is ontstaan. |
+| datumEindeGeldigheidOverigBouwwerk | Date | De datum waarop het overig bouwwerk ongeldig is geworden. |
 
 
 
@@ -1301,7 +1301,7 @@ Attributen van objecttype OverigBouwwerk
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 00:41:41 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7CDF37D9\_26D7\_46a5\_9CF3\_392601BDCECA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1317,8 +1317,8 @@ Attributen van objecttype OverigGebouwdObject
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | overigGebouwdObjectIdentificatie | BAGObjectnummering | De unieke identificatie van een OVERIG GEBOUWD OBJECT |
-| bouwjaar | N4 | De aanduiding van het jaar waarin het OVERIG GEBOUWD OBJECT oorspronkelijk als bouwkundig gereed is opgeleverd. |
-| indicatiePlanobject | boolean | Een aanduiding dat de verwijzing naar het overig bouwwerk in de BGT een geplande geometriewijziging van een bestaand overig bouwwerk betreft. |
+| bouwjaar | Integer | De aanduiding van het jaar waarin het OVERIG GEBOUWD OBJECT oorspronkelijk als bouwkundig gereed is opgeleverd. |
+| indicatiePlanobject | Boolean | Een aanduiding dat de verwijzing naar het overig bouwwerk in de BGT een geplande geometriewijziging van een bestaand overig bouwwerk betreft. |
 
 
 
@@ -1339,7 +1339,7 @@ Attributen van objecttype OverigGebouwdObject
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2010-07-05 15:34:36 |
-    | modified | 2025-12-22 15:27:02 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3D5CCB29\_91E4\_458e\_8BCD\_6741198E45B8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1354,20 +1354,20 @@ Attributen van objecttype NietNatuurlijkPersoon
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| NNPID | N9 | Een in het handelsregister over een NIET-NATUURLIJK PERSOON opgenomen, door de Kamer van Koophandel toegekend, uniek nummer. De attribuutsoort kent onder meer historie omdat het mogelijk is dat de NNP-ID van een ingeschreven niet-natuurlijk persoon wijzigt, met name vanwege ‘ambtelijke’ correcties. |
-| statutaireNaam | AN500 | Naam van de niet-natuurlijke persoon zoals deze is vastgelegd in de statuten (rechtspersoon) of in de vennootschapsovereenkomst is overeengekomen (Vennootschap onder firma of Commanditaire vennootschap). |
-| datumAanvang | DATUM | {nog niet in NHR uitgewerkt |
+| NNPID | Integer | Een in het handelsregister over een NIET-NATUURLIJK PERSOON opgenomen, door de Kamer van Koophandel toegekend, uniek nummer. De attribuutsoort kent onder meer historie omdat het mogelijk is dat de NNP-ID van een ingeschreven niet-natuurlijk persoon wijzigt, met name vanwege ‘ambtelijke’ correcties. |
+| statutaireNaam | CharacterString | Naam van de niet-natuurlijke persoon zoals deze is vastgelegd in de statuten (rechtspersoon) of in de vennootschapsovereenkomst is overeengekomen (Vennootschap onder firma of Commanditaire vennootschap). |
+| datumAanvang | Date | {nog niet in NHR uitgewerkt |
 | rechtsvorm | soortRechtsvorm | Aanduiding van de vorm die in rechte bekend is van de INGESCHREVEN NIET-NATUURLIJKE PERSOON |
-| datumEinde | DATUM | {nog niet in NHR uitgewerkt |
-| statutaireZetel | AN40 | De plaats waar de INGESCHREVEN NIET-NATUURLIJKE PERSOON volgens haar statuten gevestigd is. |
-| datumVoortzetting | DATUM | {nog niet in NHR uitgewerkt |
-| faxnummer | AN20 | Faxnummer waaronder het subject in de regel bereikbaar is. |
-| KVKnummer | AN8 | Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT behorend bij een SUBJECT zoals toegewezen door de Kamer van Koophandel (KvK). |
-| ingeschreven | boolean |  |
-| RSINNummer | AN8 |  |
-| datumUitschrijving | DATUM | De datum dat de de Niet-Natuurlijk persoon is uitgeschreven. |
-| websiteURL | AN200 | Het label of etiket dat aan de specifieke informatiebron, zoals een webpagina, een bestand of een plaatje op internet is toegewezen waar het SUBJECT in de regel op het internet vindbaar is. |
-| inOprichting | boolean |  |
+| datumEinde | Date | {nog niet in NHR uitgewerkt |
+| statutaireZetel | CharacterString | De plaats waar de INGESCHREVEN NIET-NATUURLIJKE PERSOON volgens haar statuten gevestigd is. |
+| datumVoortzetting | Date | {nog niet in NHR uitgewerkt |
+| faxnummer | CharacterString | Faxnummer waaronder het subject in de regel bereikbaar is. |
+| KVKnummer | CharacterString | Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT behorend bij een SUBJECT zoals toegewezen door de Kamer van Koophandel (KvK). |
+| ingeschreven | Boolean |  |
+| RSINNummer | CharacterString |  |
+| datumUitschrijving | Date | De datum dat de de Niet-Natuurlijk persoon is uitgeschreven. |
+| websiteURL | CharacterString | Het label of etiket dat aan de specifieke informatiebron, zoals een webpagina, een bestand of een plaatje op internet is toegewezen waar het SUBJECT in de regel op het internet vindbaar is. |
+| inOprichting | Boolean |  |
 
 
 
@@ -1424,7 +1424,7 @@ Attributen van objecttype OverigeAdresseerbaarObjectAanduiding
     | author | debat\_e |
     | version | 1.14.0 |
     | created | 2011-09-01 08:41:26 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_EC57B722\_D4B4\_42d2\_AF3C\_31E085C63EBB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1441,15 +1441,15 @@ Attributen van objecttype OverigeScheiding
 | :--- | :--- | :--- |
 | identificatieOverigeScheiding | NEN3610ID | Een unieke identificatie voor een overige scheiding. |
 | statusOverigeScheiding | statusGeoObject | De status gekoppeld aan de levenscyclus van de overige scheiding. |
-| relatieveHoogteliggingOverigeScheiding | N2 | Aanduiding voor de relatieve hoogte van de overige scheiding. |
-| geometrieOverigeScheiding | Vlak | De minimaal tweedimensionale geometrische representatie van de omtrekken van een overige scheiding |
+| relatieveHoogteliggingOverigeScheiding | Integer | Aanduiding voor de relatieve hoogte van de overige scheiding. |
+| geometrieOverigeScheiding | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een overige scheiding |
 | typeOverigeScheiding | typeringOverigeScheiding | Specificatie van het soort overige scheiding. |
-| LOD0GeometrieOverigeScheiding | Surface | De geometrische representatie van een overige scheiding als punt, lijn of vlak in 2.5D op level of detail 0. |
-| LOD1GeometrieOverigeScheiding | Object | De geometrische representatie van een overige scheiding in 3D op level of detail 1. |
-| LOD2GeometrieOverigeScheiding | Object | De geometrische representatie van een overige scheiding in 3D op level of detail 2. |
-| lod3GeometrieOverigeScheiding | Object | De geometrische representatie van een overige scheiding in 3D op level of detail 3. |
-| datumBeginGeldigheidOverigeScheiding | DATUM | De datum waarop de overige scheiding is ontstaan. |
-| datumEindeGeldigheidOverigeScheiding | DATUM | De datum waarop de overige scheiding ongeldig is geworden. |
+| LOD0GeometrieOverigeScheiding | GM_Surface | De geometrische representatie van een overige scheiding als punt, lijn of vlak in 2.5D op level of detail 0. |
+| LOD1GeometrieOverigeScheiding | GM_Object | De geometrische representatie van een overige scheiding in 3D op level of detail 1. |
+| LOD2GeometrieOverigeScheiding | GM_Object | De geometrische representatie van een overige scheiding in 3D op level of detail 2. |
+| lod3GeometrieOverigeScheiding | GM_Object | De geometrische representatie van een overige scheiding in 3D op level of detail 3. |
+| datumBeginGeldigheidOverigeScheiding | Date | De datum waarop de overige scheiding is ontstaan. |
+| datumEindeGeldigheidOverigeScheiding | Date | De datum waarop de overige scheiding ongeldig is geworden. |
 
 
 
@@ -1470,7 +1470,7 @@ Attributen van objecttype OverigeScheiding
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-06 11:37:30 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CA9BC1BB\_D572\_4e47\_BECF\_17CFD379BD6A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1486,12 +1486,12 @@ Attributen van objecttype Reisdocument
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | soort | Reisdocumentsoort | Het soort reisdocument dat verstrekt is aan de INGEZETENE. |
-| reisdocumentnummer | AN9 | Het nummer van het verstrekte Nederlandse reisdocument. |
-| datumUitgifte | Datum | De datum die hieromtrent in het reisdocument staat. |
+| reisdocumentnummer | CharacterString | Het nummer van het verstrekte Nederlandse reisdocument. |
+| datumUitgifte | Date | De datum die hieromtrent in het reisdocument staat. |
 | autoriteitVanAfgifte | AutoriteitAfgifteNederlandsReisdocument | De in het reisdocument vermelde autoriteit van verstrekking. |
-| datumIngangDocument | Datum | De datum waarop het reisdocument is verstrekt, is ingehouden of de verklaring van vermissing is afgelegd. |
-| datumEindeGeldigheidDocument | Datum | Datum waarop een reisdocument, dat aan de INGEZETENE is verstrekt, zijn geldigheid verliest. |
-| datumInhoudingOfVermissing | Datum | Datum waarop een reisdocument definitief is ingehouden dan wel als vermist is geregistreerd door de paspoortautoriteit. |
+| datumIngangDocument | Date | De datum waarop het reisdocument is verstrekt, is ingehouden of de verklaring van vermissing is afgelegd. |
+| datumEindeGeldigheidDocument | Date | Datum waarop een reisdocument, dat aan de INGEZETENE is verstrekt, zijn geldigheid verliest. |
+| datumInhoudingOfVermissing | Date | Datum waarop een reisdocument definitief is ingehouden dan wel als vermist is geregistreerd door de paspoortautoriteit. |
 | aanduidingInhoudingVermissing | aanduidingInhoudingVermissingReisdocument | Reden van het definitief aan het verkeer onttrokken zijn van het reisdocument. |
 
 
@@ -1513,7 +1513,7 @@ Attributen van objecttype Reisdocument
     | author | debat\_e |
     | version | 1.14.0 |
     | created | 2011-08-31 13:28:27 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A637379F\_6E1D\_47aa\_AE75\_3E22FE0DC814 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1530,14 +1530,14 @@ Attributen van objecttype Scheiding
 | :--- | :--- | :--- |
 | identificatieScheiding | NEN3610ID | Een unieke identificatie voor een scheiding. |
 | statusScheiding | statusGeoObject | De status gekoppeld aan de levenscyclus van de scheiding. |
-| relatieveHoogteliggingScheiding | N2 | Aanduiding voor de relatieve hoogte van de scheiding. |
-| geometrieScheiding | Vlak | De minimaal tweedimensionale geometrische representatie van de omtrekken van een scheiding |
-| LOD0GeometrieScheiding | Surface | De geometrische representatie van een scheiding als punt, lijn of vlak in 2.5D op level of detail 0. |
-| LOD1GeometrieScheiding | Object | De geometrische representatie van een scheiding in 3D op level of detail 1. |
-| LOD2GeometrieScheiding | Object | De geometrische representatie van een scheiding in 3D op level of detail 2. |
-| lod3GeometrieScheiding | Object | De geometrische representatie van een scheiding in 3D op level of detail 3. |
-| datumBeginGeldigheidScheiding | DATUM | De datum waarop de scheiding is ontstaan. |
-| datumEindeGeldigheidScheiding | DATUM | De datum waarop het scheiding ongeldig is geworden. |
+| relatieveHoogteliggingScheiding | Integer | Aanduiding voor de relatieve hoogte van de scheiding. |
+| geometrieScheiding | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een scheiding |
+| LOD0GeometrieScheiding | GM_Surface | De geometrische representatie van een scheiding als punt, lijn of vlak in 2.5D op level of detail 0. |
+| LOD1GeometrieScheiding | GM_Object | De geometrische representatie van een scheiding in 3D op level of detail 1. |
+| LOD2GeometrieScheiding | GM_Object | De geometrische representatie van een scheiding in 3D op level of detail 2. |
+| lod3GeometrieScheiding | GM_Object | De geometrische representatie van een scheiding in 3D op level of detail 3. |
+| datumBeginGeldigheidScheiding | Date | De datum waarop de scheiding is ontstaan. |
+| datumEindeGeldigheidScheiding | Date | De datum waarop het scheiding ongeldig is geworden. |
 
 
 
@@ -1558,7 +1558,7 @@ Attributen van objecttype Scheiding
     | author | Ellen Debats |
     | version | 1.14.0 |
     | created | 2010-07-06 13:45:46 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B0EA89D8\_EE32\_410b\_B683\_8CA937E5009D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1575,11 +1575,11 @@ Attributen van objecttype Spoor
 | :--- | :--- | :--- |
 | identificatieSpoor | NEN3610ID | Een unieke identificatie voor een spoor |
 | statusSpoor | statusGeoObject | De status gekoppeld aan de levenscyclus van het spoor. |
-| relatieveHoogteliggingSpoor | N2 | Aanduiding voor de relatieve hoogte van het spoor |
-| geometrieSpoor | Curve | De geometrische representatie van een spoor als lijn. |
-| LOD0GeometrieSpoor | Curve | De geometrische representatie van een spoor als lijn in 2.5D op level of detail 0. |
-| datumBeginGeldigheidSpoor | DATUM | De datum waarop het spoor is ontstaan. |
-| datumEindeGeldigheidSpoor | DATUM | De datum waarop het spoor ongeldig is geworden. |
+| relatieveHoogteliggingSpoor | Integer | Aanduiding voor de relatieve hoogte van het spoor |
+| geometrieSpoor | GM_Curve | De geometrische representatie van een spoor als lijn. |
+| LOD0GeometrieSpoor | GM_Curve | De geometrische representatie van een spoor als lijn in 2.5D op level of detail 0. |
+| datumBeginGeldigheidSpoor | Date | De datum waarop het spoor is ontstaan. |
+| datumEindeGeldigheidSpoor | Date | De datum waarop het spoor ongeldig is geworden. |
 
 
 
@@ -1600,7 +1600,7 @@ Attributen van objecttype Spoor
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2010-07-05 15:26:28 |
-    | modified | 2025-12-22 15:27:03 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_9DF5AC43\_3673\_4b9a\_BB5E\_6DCA7BE28835 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1616,16 +1616,16 @@ Attributen van objecttype Rechtspersoon
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | adresBinnenland | BinnenlandsAdres | De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is. |
-| adresBuitenland | AN149 | De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is in het buitenland. |
+| adresBuitenland | CharacterString | De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is in het buitenland. |
 | rekeningnummer | IBAN | Het nummer van een Nederlandse bank/girorekening, zoals dat door een bankinstelling als identificator aan een overeenkomst tussen de bank en een of meer subjecten wordt toegekend, op basis waarvan het SUBJECT in de regel financieel communiceert. |
-| emailadres | AN80 | Elektronisch postadres waaronder het subject in de regel bereikbaar is. |
-| faxnummer | AN20 | Faxnummer waaronder het subject in de regel bereikbaar is. |
-| identificatie | AN17 | De unieke identificatie van het SUBJECT |
-| naam | AN200 | De benaming van het SUBJECT |
-| KVKnummer | AN20 |  |
-| rechtsvorm | AN100 | Bron: Handelsregister |
-| telefoonnummer | AN20 | Telefoonnummer waaronder het subject in de regel bereikbaar is. |
-| adresCorrespondentie | AN100 | postbus of antwoordnummer |
+| emailadres | CharacterString | Elektronisch postadres waaronder het subject in de regel bereikbaar is. |
+| faxnummer | CharacterString | Faxnummer waaronder het subject in de regel bereikbaar is. |
+| identificatie | CharacterString | De unieke identificatie van het SUBJECT |
+| naam | CharacterString | De benaming van het SUBJECT |
+| KVKnummer | CharacterString |  |
+| rechtsvorm | CharacterString | Bron: Handelsregister |
+| telefoonnummer | CharacterString | Telefoonnummer waaronder het subject in de regel bereikbaar is. |
+| adresCorrespondentie | CharacterString | postbus of antwoordnummer |
 
 
 
@@ -1646,7 +1646,7 @@ Attributen van objecttype Rechtspersoon
     | author | debat\_e |
     | version | 1.14.0 |
     | created | 2013-10-10 14:33:12 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2651D6E0\_6AC8\_43a8\_A4F6\_4706209BAC8E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1661,14 +1661,14 @@ Attributen van objecttype Tenaamstelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatieTenaamstelling | CompositeID | Een door het Kadaster toegekende landelijk uniek nummer aan een tenaamstelling |
+| identificatieTenaamstelling | NEN3610ID | Een door het Kadaster toegekende landelijk uniek nummer aan een tenaamstelling |
 | aandeelInRecht | TypeBreuk | Het aandeel waarvoor de gerechtigde deelneemt in het recht. |
 | verkregenNamensSamenwerkingsverband | soortRechtsvorm | De aard van het samenwerkingsverband (zoals Maatschap, VOF of CV) namens welke een natuurlijk persoon deze tenaamstelling heeft verkregen. |
 | exploitantcode | codeExploitant | Het recht wat de exploitant van de eigenaar te weten de gemeente heeft gekregen. |
 | datumBeginGeldigheid | Date |  |
 | datumEindeGeldigheid | Date |  |
 | burgerlijkeStaatTenTijdeVanVerkrijging | burgelijkeStaat | De burgerlijke staat is een aanduiding voor de leefvorm van een persoon, zoals deze volgens het brondocument ten tijde van de verkrijging van het recht bestond. Leefvorm van een persoon heeft betrekking op huwelijk c.q. geregistreerd partnerschap. |
-| verklaringInzakeDerdenBescherming | AN100 |  |
+| verklaringInzakeDerdenBescherming | CharacterString |  |
 
 
 
@@ -1689,7 +1689,7 @@ Attributen van objecttype Tenaamstelling
     | author | Debat\_E |
     | version | 1.14.0 |
     | created | 2012-02-23 13:08:09 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_EE07AE43\_1825\_4377\_9984\_9636AB015C11 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1706,11 +1706,11 @@ Attributen van objecttype Tunneldeel
 | :--- | :--- | :--- |
 | identificatieTunneldeel | NEN3610ID | Een unieke identificatie voor een tunneldeel |
 | statusTunneldeel | statusGeoObject | De status gekoppeld aan de levenscyclus van het tunneldeel |
-| relatieveHoogteliggingTunneldeel | N2 | Aanduiding voor de relatieve hoogte van het tunneldeel |
-| geometrieTunneldeel | Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een tunneldeel. |
-| LOD0GeometrieTunneldeel | Surface | De geometrische representatie van een tunneldeel als vlak in 2.5D op level of detail 0. |
-| datumBeginGeldigheidTunneldeel | DATUM | De datum waarop het tunneldeel is ontstaan. |
-| datumEindeGeldigheidTunneldeel | DATUM | De datum waarop het tunneldeel ongeldig is geworden. |
+| relatieveHoogteliggingTunneldeel | Integer | Aanduiding voor de relatieve hoogte van het tunneldeel |
+| geometrieTunneldeel | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een tunneldeel. |
+| LOD0GeometrieTunneldeel | GM_Surface | De geometrische representatie van een tunneldeel als vlak in 2.5D op level of detail 0. |
+| datumBeginGeldigheidTunneldeel | Date | De datum waarop het tunneldeel is ontstaan. |
+| datumEindeGeldigheidTunneldeel | Date | De datum waarop het tunneldeel ongeldig is geworden. |
 
 
 
@@ -1731,7 +1731,7 @@ Attributen van objecttype Tunneldeel
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 16:09:33 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B60B8EF9\_D1C0\_4e36\_BF9B\_1C16F92518DD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1746,19 +1746,19 @@ Attributen van objecttype Vestiging
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| vestigingsnummer | AN12 | Landelijk uniek identificerend administratienummer van een VESTIGING zoals toegewezen door de Kamer van Koophandel (KvK). |
-| handelsnaam | AN625 | De naam van de vestiging waaronder gehandeld wordt. |
-| verkorteNaam | AN45 | De administratieve naam in het handelsregister indien de naam langer is dan 45 karakters |
-| datumAanvang | DATUM | De datum van aanvang van de vestiging. |
-| datumEinde | DATUM | De datum vanbeëindiging van de vestiging |
-| datumVoortzetting | DATUM | De datum van voortzetting van de vestiging. |
-| toevoegingAdres | AN100 | Nadere aanduiding van het adres van een vestiging |
-| fulltimeWerkzameMannen | N5 | Het aantal mannen dat minimaal 12 uur per week werkzaam is in of vanuit de vestiging. |
-| parttimeWerkzameMannen | N5 | Het aantal mannen dat minder dan 12 uur per week werkzaam is in of vanuit de vestiging |
-| fulltimeWerkzameVrouwen | N5 | Het aantal vrouwen dat minimaal 12 uur per week werkzaam is in of vanuit de vestiging |
-| parttimeWerkzameVrouwen | N5 | Het aantal vrouwen dat minder dan 12 uur per week werkzaam is in of vanuit de vestiging. |
+| vestigingsnummer | CharacterString | Landelijk uniek identificerend administratienummer van een VESTIGING zoals toegewezen door de Kamer van Koophandel (KvK). |
+| handelsnaam | CharacterString | De naam van de vestiging waaronder gehandeld wordt. |
+| verkorteNaam | CharacterString | De administratieve naam in het handelsregister indien de naam langer is dan 45 karakters |
+| datumAanvang | Date | De datum van aanvang van de vestiging. |
+| datumEinde | Date | De datum vanbeëindiging van de vestiging |
+| datumVoortzetting | Date | De datum van voortzetting van de vestiging. |
+| toevoegingAdres | CharacterString | Nadere aanduiding van het adres van een vestiging |
+| fulltimeWerkzameMannen | Integer | Het aantal mannen dat minimaal 12 uur per week werkzaam is in of vanuit de vestiging. |
+| parttimeWerkzameMannen | Integer | Het aantal mannen dat minder dan 12 uur per week werkzaam is in of vanuit de vestiging |
+| fulltimeWerkzameVrouwen | Integer | Het aantal vrouwen dat minimaal 12 uur per week werkzaam is in of vanuit de vestiging |
+| parttimeWerkzameVrouwen | Integer | Het aantal vrouwen dat minder dan 12 uur per week werkzaam is in of vanuit de vestiging. |
 | commercieleVestiging | Boolean |  |
-| totaalWerkzamePersonen | N5 |  |
+| totaalWerkzamePersonen | Integer |  |
 
 
 
@@ -1779,7 +1779,7 @@ Attributen van objecttype Vestiging
     | author | Ellen Debats |
     | version | 1.14.0 |
     | created | 2011-09-01 11:36:24 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_9980DF6D\_0C86\_4039\_8400\_C54DAC77FB79 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1797,11 +1797,11 @@ Attributen van objecttype Vegetatieobject
 | identificatieVegetatieobject | NEN3610ID | Een unieke identificatie voor een vegetatieobject. |
 | statusVegetatieobject | statusGeoObject | De status gekoppeld aan de levenscyclus van he vegetatieobject. |
 | typeVegetatieobject | typeringVegetatieobject | De specificatie van het soort vrijstaand vegetatieobject. |
-| relatieveHoogteliggingVegetatieobject | N2 | Aanduiding voor de relatieve hoogte van het vegetatieobject |
-| geometrieVegetatieobject | Surface | De geometrische representatie van een vegetatieobject als punt, lijn of vlak. |
-| LOD0GeometrieVegetatieobject | Surface | De geometrische representatie van een vegetatieobject als punt, lijn of vlak in 2.5D op level of detail 0. |
-| datumBeginGeldigheidVegetatieobject | DATUM | De datum waarop het vegetatieobject is ontstaan. |
-| datumEindeGeldigheidVegetatieobject | DATUM | De datum waarop het vegetatieobject ongeldig is geworden. |
+| relatieveHoogteliggingVegetatieobject | Integer | Aanduiding voor de relatieve hoogte van het vegetatieobject |
+| geometrieVegetatieobject | GM_Surface | De geometrische representatie van een vegetatieobject als punt, lijn of vlak. |
+| LOD0GeometrieVegetatieobject | GM_Surface | De geometrische representatie van een vegetatieobject als punt, lijn of vlak in 2.5D op level of detail 0. |
+| datumBeginGeldigheidVegetatieobject | Date | De datum waarop het vegetatieobject is ontstaan. |
+| datumEindeGeldigheidVegetatieobject | Date | De datum waarop het vegetatieobject ongeldig is geworden. |
 
 
 
@@ -1822,7 +1822,7 @@ Attributen van objecttype Vegetatieobject
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-06 13:56:29 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_FD0B5F4D\_AE9B\_47bd\_8C60\_031D21AC24B1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1839,12 +1839,12 @@ Attributen van objecttype Waterdeel
 | :--- | :--- | :--- |
 | identificatieWaterdeel | NEN3610ID | Een unieke identificatie voor een waterdeel |
 | statusWaterdeel | statusGeoObject | De status gekoppeld aan de levenscyclus van het waterdeel. |
-| relatieveHoogteliggingWaterdeel | N2 | Aanduiding voor de relatieve hoogte van het waterdeel |
-| geometrieWaterdeel | Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een waterdeel. |
+| relatieveHoogteliggingWaterdeel | Integer | Aanduiding voor de relatieve hoogte van het waterdeel |
+| geometrieWaterdeel | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een waterdeel. |
 | typeWaterdeel | typeringWater | Specificatie van het soort water |
 | plusTypeWaterdeel | typeringWaterPlus | Specificatie van het soort water, nadere classificatie. |
-| datumBeginGeldigheidWaterdeel | DATUM | De datum waarop het waterdeel is ontstaan. |
-| datumEindeGeldigheidWaterdeel | DATUM | De datum waarop het waterdeel ongeldig is geworden. |
+| datumBeginGeldigheidWaterdeel | Date | De datum waarop het waterdeel is ontstaan. |
+| datumEindeGeldigheidWaterdeel | Date | De datum waarop het waterdeel ongeldig is geworden. |
 
 
 
@@ -1865,7 +1865,7 @@ Attributen van objecttype Waterdeel
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-06 13:59:10 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_9B0F3F8B\_B79B\_46f7\_BF81\_96E4C63B9AC2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1882,17 +1882,17 @@ Attributen van objecttype Wegdeel
 | :--- | :--- | :--- |
 | identificatieWegdeel | NEN3610ID | Een unieke identificatie voor een wegdeel |
 | statusWegdeel | statusGeoObject | De status gekoppeld aan de levenscyclus van het wegdeel. |
-| relatieveHoogteliggingWegdeel | N2 | Aanduiding voor de relatieve hoogte van het wegdeel |
-| geometrieWegdeel | Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een wegdeel. |
-| kruinlijngeometrieWegdeel | Curve | Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling. |
-| LOD0GeometrieWegdeel | Surface | De geometrische representatie van een wegdeel als vlak in 2.5D op level of detail 0. |
+| relatieveHoogteliggingWegdeel | Integer | Aanduiding voor de relatieve hoogte van het wegdeel |
+| geometrieWegdeel | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een wegdeel. |
+| kruinlijngeometrieWegdeel | GM_Curve | Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling. |
+| LOD0GeometrieWegdeel | GM_Surface | De geometrische representatie van een wegdeel als vlak in 2.5D op level of detail 0. |
 | functieWegdeel | functieWeg | Specificatie van het hoofdgebruiksdoel van het wegdeel. |
 | plusFunctieWegdeel | functieWegPlus | Specificatie van het hoofdgebruiksdoel van het wegdeel, nadere classificatie. |
 | fysiekVoorkomenWegdeel | fysiekVoorkomenWeg | Mate waarin het wegdeel al of niet verhard is. |
 | plusFysiekVoorkomenWegdeel | fysiekVoorkomenWegPlus | Mate waarin het wegdeel al of niet verhard is, nadere classificatie. |
-| wegdeelOpTalud | boolean | Indicatie of het object wel of niet op een hellend vlak ligt. |
-| datumBeginGeldigheidWegdeel | Datum | De datum waarop het wegdeel is ontstaan. |
-| datumEindeGeldigheidWegdeel | Datum | De datum waarop het wegdeel ongeldig is geworden. |
+| wegdeelOpTalud | Boolean | Indicatie of het object wel of niet op een hellend vlak ligt. |
+| datumBeginGeldigheidWegdeel | Date | De datum waarop het wegdeel is ontstaan. |
+| datumEindeGeldigheidWegdeel | Date | De datum waarop het wegdeel ongeldig is geworden. |
 
 
 
@@ -1917,7 +1917,7 @@ Attributen van objecttype Wegdeel
     | author | mkampen |
     | version | 1.14.0 |
     | created | 2018-03-21 15:46:55 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A660422D\_E9ED\_47c9\_9978\_480E57572775 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1932,9 +1932,9 @@ Attributen van objecttype Verblijfstitel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aanduidingVerblijfstitel | AN30 | De code uit de Verblijfstiteltabel die aangeeft over welke verblijfsrechtelijke status de ingezetene beschikt. |
+| aanduidingVerblijfstitel | CharacterString | De code uit de Verblijfstiteltabel die aangeeft over welke verblijfsrechtelijke status de ingezetene beschikt. |
 | datumBeginGeldigheidVerblijfstitel | Date | De datum waarop de verblijfstitel is ontstaan. |
-| Verblijfstitel code | AN30 |  |
+| Verblijfstitel code | CharacterString |  |
 | Datum begin | Date |  |
 | Datum einde | Date |  |
 | Datum Opname | Date |  |
@@ -1958,7 +1958,7 @@ Attributen van objecttype Verblijfstitel
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 14:51:49 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_EEC30588\_0E12\_41c9\_977E\_C885A0A7EDC3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1973,11 +1973,11 @@ Attributen van objecttype WOZ-deelobject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| WOZDeelobjectNummer | N6 | Uniek identificatienummer voor het deelobject binnen een WOZ-object. |
+| WOZDeelobjectNummer | Integer | Uniek identificatienummer voor het deelobject binnen een WOZ-object. |
 | codeWOZDeelobject | WOZ-Deelobjectcode | Aanduiding van het soort deelobject ten behoeve van een correcte interpretatie van de onderbouwing van de taxatie. |
 | statusWOZDeelobject | statusWOZ(Deel)Object | De fase van de levenscyclus van een WOZ-DEELOBJECT, waarin het betreffende WOZ-DEELOBJECT zich bevindt. |
-| datumBeginGeldigheidDeelobject | DATUM | Een aanduiding op welk tijdstip een deelobject is ontstaan. |
-| datumEindeGeldigheidDeelobject | DATUM | Een aanduiding op welk tijdstip een deelobject is beëindigd. |
+| datumBeginGeldigheidDeelobject | Date | Een aanduiding op welk tijdstip een deelobject is ontstaan. |
+| datumEindeGeldigheidDeelobject | Date | Een aanduiding op welk tijdstip een deelobject is beëindigd. |
 
 
 
@@ -1998,7 +1998,7 @@ Attributen van objecttype WOZ-deelobject
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 14:55:02 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CB7BA76D\_0793\_4d5a\_9596\_533C5BC56BBF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2013,16 +2013,16 @@ Attributen van objecttype WOZ-object
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| WOZObjectnummer | AN12 | De unieke aanduiding van een WOZ-OBJECT. |
-| geometrieWOZObject | Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een WOZ-OBJECT. |
+| WOZObjectnummer | CharacterString | De unieke aanduiding van een WOZ-OBJECT. |
+| geometrieWOZObject | GM_Surface | De minimaal tweedimensionale geometrische representatie van de omtrekken van een WOZ-OBJECT. |
 | statusWOZObject | statusWOZ(Deel)Object | De fase van de levenscyclus van een WOZ-OBJECT, waarin het betreffende WOZ-OBJECT zich bevindt. |
-| grondoppervlakte | N12 | De oppervlakte grond in vierkante meters die behoort tot het WOZ-object. |
+| grondoppervlakte | Integer | De oppervlakte grond in vierkante meters die behoort tot het WOZ-object. |
 | gebruikscode | soortGebruik | Aanduiding van het feitelijk gebruik van een object zoals dat ten grondslag heeft gelegen aan de waardebepaling en voor zover relevant voor de afnemers, uitgedrukt in een code. |
 | soortobjectcode | SoortWOZObject | Aanduiding van het soort object ten behoeve van een correcte bepaling van de waarde. |
-| vastgesteldeWaarde | N11 | Waarde van het WOZ-object op de laatst bekende peildatum zoals deze in het kader van de Wet WOZ is vastgesteld. |
-| datumWaardepeiling | DATUM | De laatst bekende datum waarnaar de waarde van het WOZ-object wordt bepaald. |
-| datumBeginGeldigheidWOZObject | DATUM | Een aanduiding op welk tijdstip een object is ontstaan. |
-| datumEindeGeldigheidWOZObject | DATUM | Een aanduiding op welk tijdstip een object is beëindigd. |
+| vastgesteldeWaarde | Integer | Waarde van het WOZ-object op de laatst bekende peildatum zoals deze in het kader van de Wet WOZ is vastgesteld. |
+| datumWaardepeiling | Date | De laatst bekende datum waarnaar de waarde van het WOZ-object wordt bepaald. |
+| datumBeginGeldigheidWOZObject | Date | Een aanduiding op welk tijdstip een object is ontstaan. |
+| datumEindeGeldigheidWOZObject | Date | Een aanduiding op welk tijdstip een object is beëindigd. |
 
 
 
@@ -2043,7 +2043,7 @@ Attributen van objecttype WOZ-object
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 15:00:40 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7C387F42\_EC1A\_4a78\_B09B\_533AAB03C0C2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2058,9 +2058,9 @@ Attributen van objecttype WOZ-Waarde
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumWaardepeiling | DATUM | De datum waarnaar de waarde van het WOZ-object wordt bepaald. |
-| vastgesteldeWaarde | N11 | Waarde van het WOZ-object zoals deze in het kader van de Wet WOZ is vastgesteld. |
-| datumPeilingToestand | DATUM | Het in artikel 18 van de Wet WOZ bedoelde moment waarop de staat van de onroerende zaak in formele zin maatgevend is voor de waardebepaling. |
+| datumWaardepeiling | Date | De datum waarnaar de waarde van het WOZ-object wordt bepaald. |
+| vastgesteldeWaarde | Integer | Waarde van het WOZ-object zoals deze in het kader van de Wet WOZ is vastgesteld. |
+| datumPeilingToestand | Date | Het in artikel 18 van de Wet WOZ bedoelde moment waarop de staat van de onroerende zaak in formele zin maatgevend is voor de waardebepaling. |
 | statusBeschikking | statusWOZ-Beschikking | De fase van de levenscyclus van een WAARDE, zoals tot uitdrukking komt in de juridische status van de WOZ-beschikking. |
 
 
@@ -2082,7 +2082,7 @@ Attributen van objecttype WOZ-Waarde
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-06 11:00:41 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8C809341\_AC60\_4378\_8BA0\_0843E8C06AF3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2097,11 +2097,11 @@ Attributen van objecttype ZakelijkRecht
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatieZakelijkRecht | CompositeID | Een door het Kadaster toegekende landelijk uniek nummer aan een recht. |
+| identificatieZakelijkRecht | NEN3610ID | Een door het Kadaster toegekende landelijk uniek nummer aan een recht. |
 | aardZakelijkRecht | AardZakelijkRecht | Een aanduiding voor de aard van het recht. |
-| datumIngangRecht | DATUM | De datum waarop de notariële akte is ingeschreven of anderszins een brondocument waar het zakelijk recht op berust is ingeschreven. |
-| datumEindeRecht | DATUM | De laatste dag waarop het recht volgens het brondocument, op grond waarvan het recht is opgevoerd, nog van toepassing zal zijn. |
-| toelichtingBewaarder | AN100 | ToelichtingBewaarder is een toelichtende tekst die de bewaarder vermeld wil hebben bij de onroerende zaak. |
+| datumIngangRecht | Date | De datum waarop de notariële akte is ingeschreven of anderszins een brondocument waar het zakelijk recht op berust is ingeschreven. |
+| datumEindeRecht | Date | De laatste dag waarop het recht volgens het brondocument, op grond waarvan het recht is opgevoerd, nog van toepassing zal zijn. |
+| toelichtingBewaarder | CharacterString | ToelichtingBewaarder is een toelichtende tekst die de bewaarder vermeld wil hebben bij de onroerende zaak. |
 
 
 
@@ -2122,7 +2122,7 @@ Attributen van objecttype ZakelijkRecht
     | author | debat\_e |
     | version | 1.14.0 |
     | created | 2015-02-24 10:05:15 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3397A5B5\_E789\_46e6\_8559\_C528EA55F830 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2137,12 +2137,12 @@ Attributen van objecttype Zekerheidsrecht
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatieZekerheidsrecht | CompositeID | Een door het Kadaster toegekende landelijk uniek nummer aan een zekerheidsrecht. |
-| omschrijvingBetrokkenRecht | AN255 | Een beschrijving van het onbekende recht waarop het zekerheidsrecht betrekking heeft. |
+| identificatieZekerheidsrecht | NEN3610ID | Een door het Kadaster toegekende landelijk uniek nummer aan een zekerheidsrecht. |
+| omschrijvingBetrokkenRecht | CharacterString | Een beschrijving van het onbekende recht waarop het zekerheidsrecht betrekking heeft. |
 | typeZekerheidsrecht | typeringZekerheidsrecht | Nadere classificatie van het zekerheidsrecht. |
 | aandeelInBetrokkenRecht | TypeBreuk | Het aandeel in het betrokken recht, waaraan wordt gerefereerd. |
-| datumIngangRecht | DATUM | De datum waarop de notariële akte is ingeschreven of anderszins een brondocument waar het zekerheidsrecht op berust is ingeschreven. |
-| datumEindeRecht | DATUM | De laatste dag waarop het recht volgens het brondocument, op grond waarvan het recht is opgevoerd, nog van toepassing zal zijn. |
+| datumIngangRecht | Date | De datum waarop de notariële akte is ingeschreven of anderszins een brondocument waar het zekerheidsrecht op berust is ingeschreven. |
+| datumEindeRecht | Date | De laatste dag waarop het recht volgens het brondocument, op grond waarvan het recht is opgevoerd, nog van toepassing zal zijn. |
 
 
 

@@ -50,7 +50,7 @@ Het model 'Model Economie' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-12-18 13:52:42 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3BF6985C\_06AB\_4cfc\_9A0E\_5CC37C224245 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -65,9 +65,9 @@ Attributen van objecttype Contact
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| contactsoort | AN80 |  |
+| contactsoort | CharacterString |  |
 | datum | Date |  |
-| tekst | text |  |
+| tekst | CharacterString |  |
 
 
 
@@ -88,7 +88,7 @@ Attributen van objecttype Contact
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-12-18 14:20:03 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5805FA72\_C0CE\_43c1\_A53F\_B81166AEFDD4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -103,7 +103,7 @@ Attributen van objecttype Hotel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aantalKamers | int |  |
+| aantalKamers | Integer |  |
 
 
 
@@ -161,7 +161,7 @@ Attributen van objecttype Hotelbezoek
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-12-18 14:19:47 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8F05E7BA\_E7ED\_45d1\_9626\_C8D7FBDB2F1B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -176,7 +176,7 @@ Attributen van objecttype Verkooppunt
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| winkelformule | AN80 |  |
+| winkelformule | CharacterString |  |
 
 
 
@@ -197,7 +197,7 @@ Attributen van objecttype Verkooppunt
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-12-18 14:08:27 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_EB35F5B8\_9289\_49cc\_8DF4\_8BD20EC662A9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -212,11 +212,11 @@ Attributen van objecttype Werkgelegenheid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aantalFulltimeMannen | int |  |
-| aantalFulltimeVrouwen | int |  |
-| aantalParttimeVrouwen | int |  |
-| aantalParttimeMannen | int |  |
-| grootteklasse | AN2 | Grootteklasse volgens handboek LISA, zie lisa.nl |
+| aantalFulltimeMannen | Integer |  |
+| aantalFulltimeVrouwen | Integer |  |
+| aantalParttimeVrouwen | Integer |  |
+| aantalParttimeMannen | Integer |  |
+| grootteklasse | CharacterString | Grootteklasse volgens handboek LISA, zie lisa.nl |
 
 
 
@@ -237,7 +237,7 @@ Attributen van objecttype Werkgelegenheid
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-12-18 14:08:39 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0EABA880\_434F\_41c3\_A41D\_0002222AAC2A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -252,11 +252,11 @@ Attributen van objecttype Winkelvloeroppervlak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| winkelvloeroppervlakte | int |  |
-| WVOKlasse | AN40 |  |
-| bronWVO | An40 |  |
+| winkelvloeroppervlakte | Integer |  |
+| WVOKlasse | CharacterString |  |
+| bronWVO | CharacterString |  |
 | leegstand | Boolean |  |
-| aantalKassa | int |  |
+| aantalKassa | Integer |  |
 
 
 

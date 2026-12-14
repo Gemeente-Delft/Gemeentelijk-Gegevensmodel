@@ -93,7 +93,7 @@ Attributen van objecttype AanvraagStadspas
     | author | Ashkan Ashkpour |
     | version | 1.12.0 |
     | created | 2018-03-21 15:22:41 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DAF09055\_A5A6\_4ff4\_A158\_21B20567B296 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -108,10 +108,10 @@ Attributen van objecttype Client
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN80 |  |
-| gezagsdragerGekend | boolean |  |
-| juridischeStatus | AN80 |  |
-| wettelijkeVertegenwoordiging | AN80 |  |
+| code | CharacterString |  |
+| gezagsdragerGekend | Boolean |  |
+| juridischeStatus | CharacterString |  |
+| wettelijkeVertegenwoordiging | CharacterString |  |
 
 
 
@@ -132,7 +132,7 @@ Attributen van objecttype Client
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-12 16:00:19 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_276E1BF9\_E902\_4303\_A9E7\_048627E0DC84 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -147,7 +147,7 @@ Attributen van objecttype Clientbegeleider
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| begeleiderscode | An20 |  |
+| begeleiderscode | CharacterString |  |
 
 
 
@@ -203,7 +203,7 @@ Attributen van objecttype Gerechtelijke uitspraak
     | author | Arjen Brienen |
     | version | 1.10.0 |
     | created | 2024-03-07 10:09:21 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C18BB25F\_536F\_4b80\_BC7C\_7855DF2D7389 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -218,8 +218,8 @@ Attributen van objecttype Gezagsverhouding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| indicatie curateleregister | int |  |
-| indicatie gezag minderjarige | int |  |
+| indicatie curateleregister | Integer |  |
+| indicatie gezag minderjarige | Integer |  |
 | ingangsdatum | Date |  |
 | einddatum | Date |  |
 
@@ -278,7 +278,7 @@ Attributen van objecttype Huishouden
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-04-11 14:11:36 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_418C04F0\_F173\_4775\_9814\_D50F5EE79A38 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -295,10 +295,10 @@ Attributen van objecttype Incident
 | :--- | :--- | :--- |
 | datumtijdVanaf | DateTime |  |
 | datumTijdTot | DateTime |  |
-| omschrijving | Text |  |
-| toelichting | Text |  |
+| omschrijving | CharacterString |  |
+| toelichting | CharacterString |  |
 | soort | EnumIncidenttype |  |
-| locatie | Point |  |
+| locatie | GM_Point |  |
 
 
 
@@ -319,7 +319,7 @@ Attributen van objecttype Incident
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-04-23 14:46:34 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_51A266C7\_3BDA\_457c\_9A32\_CD1B166CA5BF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -334,11 +334,11 @@ Attributen van objecttype Leverancier
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| AGBCode | AN40 |  |
-| soortLeverancierCode | AN8 |  |
-| soortLeverancier | AN80 |  |
-| leverancierscode | AN8 |  |
-| naam | AN200 |  |
+| AGBCode | CharacterString |  |
+| soortLeverancierCode | CharacterString |  |
+| soortLeverancier | CharacterString |  |
+| leverancierscode | CharacterString |  |
+| naam | CharacterString |  |
 
 
 
@@ -359,7 +359,7 @@ Attributen van objecttype Leverancier
     | author | Arjen Brienen |
     | version | 1.8.0 |
     | created | 2024-08-20 15:28:07 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D8F2EAAD\_7C80\_4164\_8171\_C632F18A6742 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -374,8 +374,8 @@ Attributen van objecttype Profiel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| profielID | int |  |
-| profieltype | AN200 |  |
+| profielID | Integer |  |
+| profieltype | CharacterString |  |
 | datumAanvangProfiel | Date |  |
 | datumEindeProfiel | Date |  |
 
@@ -398,7 +398,7 @@ Attributen van objecttype Profiel
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-05-23 15:53:42 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3DF01B79\_6712\_473e\_9878\_594CB5AE95A7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -413,7 +413,7 @@ Attributen van objecttype Relatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| relatiesoort | int |  |
+| relatiesoort | Integer |  |
 
 
 
@@ -434,7 +434,7 @@ Attributen van objecttype Relatie
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-05-23 16:01:41 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F5FAF498\_F536\_4fb3\_9948\_73EBCDF61AD5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -449,7 +449,7 @@ Attributen van objecttype Relatiesoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Omschrijving | AN500 |  |
+| Omschrijving | CharacterString |  |
 
 
 
@@ -470,7 +470,7 @@ Attributen van objecttype Relatiesoort
     | author | Arjen Brienen |
     | version | 1.10.0 |
     | created | 2024-03-07 13:03:48 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A0D437D2\_BE13\_45a2\_8C8D\_1AE953B9404C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -485,11 +485,11 @@ Attributen van objecttype Sociale Groep
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 | startdatum | Date |  |
 | einddatum | Date |  |
-| typering | Text |  |
+| typering | CharacterString |  |
 
 
 
@@ -510,7 +510,7 @@ Attributen van objecttype Sociale Groep
     | author | Arjen Brienen |
     | version | 1.10.0 |
     | created | 2024-03-07 12:54:30 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CD519902\_210F\_4355\_8B24\_EAD513F61966 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -525,7 +525,7 @@ Attributen van objecttype Sociale Relatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| typering | text |  |
+| typering | CharacterString |  |
 | startdatum | Date |  |
 | einddatum | Date |  |
 

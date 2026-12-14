@@ -56,7 +56,7 @@ Het model 'Model Onderwijs' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 14:53:34 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CFFD5F20\_5FA9\_4d93\_AD34\_6867D64A58B9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -71,7 +71,7 @@ Attributen van objecttype Inschrijving
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datum | Datum |  |
+| datum | Date |  |
 
 
 
@@ -92,7 +92,7 @@ Attributen van objecttype Inschrijving
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 15:34:24 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D7ECEB92\_BE50\_4e30\_9F27\_54A008BC75DF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -107,8 +107,8 @@ Attributen van objecttype Leerjaar
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| jaarStart | int |  |
-| jaarEinde | int |  |
+| jaarStart | Integer |  |
+| jaarEinde | Integer |  |
 
 
 
@@ -129,7 +129,7 @@ Attributen van objecttype Leerjaar
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-05-28 16:42:46 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_266057AF\_58BD\_42e1\_B4D5\_16EB266B9B7A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -201,7 +201,7 @@ Attributen van objecttype Locatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 15:00:18 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0E3DE26B\_C535\_4a03\_98A4\_8D36DC3D5297 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -218,7 +218,7 @@ Attributen van objecttype Loopbaanstap
 | :--- | :--- | :--- |
 | schooljaar | Leerjaar |  |
 | onderwijstype | Onderwijstype |  |
-| klas | int |  |
+| klas | Integer |  |
 
 
 
@@ -309,7 +309,7 @@ Attributen van objecttype Onderwijsniveau
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 15:36:13 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8AF9FAE6\_13D8\_484d\_97F5\_2A3839BC8618 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -325,7 +325,7 @@ Attributen van objecttype Onderwijssoort
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | onderwijstype | Onderwijstype |  |
-| omschrijving | AN80 |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -381,7 +381,7 @@ Attributen van objecttype Ouder Of Verzorger
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 14:54:30 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_32DFC5DD\_79D9\_45d5\_8F9D\_7D5125961817 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -396,7 +396,7 @@ Attributen van objecttype School
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
+| naam | CharacterString |  |
 
 
 
@@ -417,7 +417,7 @@ Attributen van objecttype School
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 14:57:13 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E8301577\_1A49\_43cf\_A2CA\_0F042584EBB3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -432,7 +432,7 @@ Attributen van objecttype Startkwalificatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumBehaald | Datum |  |
+| datumBehaald | Date |  |
 
 
 
@@ -453,7 +453,7 @@ Attributen van objecttype Startkwalificatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 14:53:46 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_133AF611\_9FA0\_4a09\_BF12\_74C5FA5F6F60 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -468,7 +468,7 @@ Attributen van objecttype Uitschrijving
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datum | Datum |  |
+| datum | Date |  |
 | diplomaBehaald | Boolean |  |
 
 

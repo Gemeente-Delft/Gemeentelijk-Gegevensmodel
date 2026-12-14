@@ -161,7 +161,7 @@ Attributen van objecttype Maatregelen
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-10-23 15:45:54 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_10C06EB3\_F94A\_4005\_9C66\_0DAE61B96192 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -176,11 +176,11 @@ Attributen van objecttype Toepasbare Regel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| omschrijving | text |  |
-| domein | URL |  |
-| toestemming | AN200 |  |
-| soortAansluitpunt | AN200 | uitbreiden, uitsluiten of vervangen |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| domein | URI |  |
+| toestemming | CharacterString |  |
+| soortAansluitpunt | CharacterString | uitbreiden, uitsluiten of vervangen |
 | datumBeginGeldigheid | Date |  |
 | datumEindeGeldigheid | Date |  |
 
@@ -240,7 +240,7 @@ Attributen van objecttype ToepasbareRegelBestand
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-23 15:47:28 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1528D03C\_4F22\_4d6b\_A44F\_605802C195C4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -255,9 +255,9 @@ Attributen van objecttype Uitvoeringsregel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| omschrijving | text |  |
-| regel | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| regel | CharacterString |  |
 
 
 

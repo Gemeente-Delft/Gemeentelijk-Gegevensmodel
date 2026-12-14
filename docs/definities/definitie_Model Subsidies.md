@@ -53,7 +53,7 @@ Het model 'Model Subsidies' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2023-07-24 10:36:30 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_E403A215\_A367\_4eef\_8716\_075AF54388D0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -69,8 +69,8 @@ Attributen van objecttype Betaalmoment
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | bedrag | Bedrag |  |
-| datum | Datum |  |
-| voorschot | boolean |  |
+| datum | Date |  |
+| voorschot | Boolean |  |
 
 
 
@@ -91,7 +91,7 @@ Attributen van objecttype Betaalmoment
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:40:55 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_20CA8283\_CE99\_455c\_BF4D\_EAE3DF41AE5B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -107,9 +107,9 @@ Attributen van objecttype Rapportagemoment
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datum | Date |  |
-| naam | AN200 |  |
-| omschrijving | text |  |
-| termijn | int | Termijn in dagen |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| termijn | Integer | Termijn in dagen |
 
 
 
@@ -130,7 +130,7 @@ Attributen van objecttype Rapportagemoment
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:42:13 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DA4F9850\_4CA0\_4508\_9D57\_F631BC30B360 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -145,8 +145,8 @@ Attributen van objecttype Sector
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -167,7 +167,7 @@ Attributen van objecttype Sector
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:58:19 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_FD701A55\_6865\_44aa\_9A73\_C46E02481796 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -186,29 +186,29 @@ Attributen van objecttype Subsidie
 | deadlineIndiening | Date |  |
 | subsidiebedrag | Bedrag |  |
 | coFinanciering | Bedrag |  |
-| opmerkingen | Text |  |
-| status | AN80 |  |
+| opmerkingen | CharacterString |  |
+| status | CharacterString |  |
 | accountantscontrole | Boolean |  |
 | datumStart | Date |  |
 | datumEinde | Date |  |
 | datumVerzendingEindeafrekening | Date |  |
-| gerealiseerdeProjectkosten | Date |  |
+| gerealiseerdeProjectkosten | Bedrag |  |
 | hoogteSubsidie | Bedrag |  |
 | datumBehandeltermijn | Date |  |
 | datumSubsidievaststelling | Date |  |
 | subsidievaststellingBedrag | Bedrag |  |
 | ontvangenBedrag | Bedrag |  |
 | datumBewaartermijn | Date |  |
-| onderwerp | AN200 |  |
-| subsidiesoort | AN80 |  |
+| onderwerp | CharacterString |  |
+| subsidiesoort | CharacterString |  |
 | socialReturnVerplichting | Boolean |  |
 | socialReturnNagekomen | Boolean |  |
 | socialReturnBedrag | Bedrag |  |
 | verantwoordenOp | Date |  |
 | uitgaandeSubsidie | Boolean |  |
 | prestatiesubsidie | Boolean | Als Nee dan is het een stimuleringssubsidie<br>Alleen bij uitgaande subsidies, anders NULL! |
-| doelstelling | AN200 |  |
-| opmerkingenVoorschotten | Text |  |
+| doelstelling | CharacterString |  |
+| opmerkingenVoorschotten | CharacterString |  |
 
 
 
@@ -229,7 +229,7 @@ Attributen van objecttype Subsidie
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:39:05 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_26C0D33A\_B15A\_4256\_A5BF\_5382A4E03539 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -248,7 +248,7 @@ Attributen van objecttype Subsidieaanvraag
 | aangevraagdBedrag | Bedrag |  |
 | ontvangstbevestiging | Date |  |
 | verwachteBeschikking | Date |  |
-| kenmerk | AN80 |  |
+| kenmerk | CharacterString |  |
 
 
 
@@ -269,7 +269,7 @@ Attributen van objecttype Subsidieaanvraag
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:39:58 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_F8BD6D83\_D3F8\_4dd3\_B12E\_22A991D1A0A2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -286,11 +286,11 @@ Attributen van objecttype Subsidiebeschikking
 | :--- | :--- | :--- |
 | beschiktBedrag | Bedrag |  |
 | ontvangen | Date |  |
-| kenmerk | AN80 |  |
-| internKenmerk | AN80 |  |
-| opmerkingen | text |  |
-| besluit | AN80 |  |
-| beschikkingsnummer | AN80 |  |
+| kenmerk | CharacterString |  |
+| internKenmerk | CharacterString |  |
+| opmerkingen | CharacterString |  |
+| besluit | CharacterString |  |
+| beschikkingsnummer | CharacterString |  |
 
 
 
@@ -311,7 +311,7 @@ Attributen van objecttype Subsidiebeschikking
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2023-07-24 10:16:34 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_DB093A73\_BE89\_462b\_8FBA\_19B2629072ED |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -348,7 +348,7 @@ Attributen van objecttype Subsidiecomponent
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:41:40 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_8F1A719D\_C89A\_4194\_8FF4\_1F3E0F174D3D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -363,8 +363,8 @@ Attributen van objecttype Subsidieprogramma
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 | datumStart | Date |  |
 | datumEinde | Date |  |
 | programmabegroting | Bedrag |  |
@@ -388,7 +388,7 @@ Attributen van objecttype Subsidieprogramma
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:41:15 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_156C82B1\_2641\_40c8\_9E99\_60031643C29A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -405,8 +405,8 @@ Attributen van objecttype Taak
 | :--- | :--- | :--- |
 | datumStart | Date |  |
 | datumEinde | Date |  |
-| termijn | int | Termijn in dagen |
-| taakomschrijving | Text |  |
+| termijn | Integer | Termijn in dagen |
+| taakomschrijving | CharacterString |  |
 
 
 

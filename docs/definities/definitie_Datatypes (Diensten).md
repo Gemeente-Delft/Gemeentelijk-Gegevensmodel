@@ -119,7 +119,7 @@ De enumeratie CdSrtKostenBijzBijstand heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_04FDCC34\_F609\_6806\_EACA\_273ED24DC84B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -156,7 +156,7 @@ De enumeratie CdTypeVerstrekkingsvorm heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1BF36B3C\_888E\_945B\_4A20\_279DA7794D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -193,7 +193,7 @@ De enumeratie CodeSTORKbetrouwbaarheid heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1109D589\_B97C\_A8A4\_6808\_2999153EF348 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -210,7 +210,6 @@ Geen Definitie
 
 Het enumeratie OnderdeelDienstTypeRubriek kent de volgende waarden:
 
-* **bijstand instelling gehuwden 21+**: 
 * **bijstand instelling gehuwden 21+**: 
 * **bijstand instelling klant 21+**: 
 * **bijstand instelling partner 21+**: 
@@ -237,14 +236,9 @@ Het enumeratie OnderdeelDienstTypeRubriek kent de volgende waarden:
 * **bruto Anw alleenstaand klant**: 
 * **bruto Anw alleenstaande partner**: 
 * **bruto Aow afwijkend partner**: 
-* **bruto Aow afwijkend partner**: 
-* **bruto Aow alleenstaande partner**: 
 * **bruto Aow alleenstaande partner**: 
 * **bruto Aow eenoudergezin partner**: 
-* **bruto Aow eenoudergezin partner**: 
 * **Bruto Aow gezin 100% (partner < AOW) partner**: 
-* **Bruto Aow gezin 100% (partner < AOW) partner**: 
-* **bruto Aow gezin 50% partner**: 
 * **bruto Aow gezin 50% partner**: 
 * **bruto buitenlandse sociale uitkering klant**: 
 * **bruto buitenlandse sociale uitkering partner**: 
@@ -411,7 +405,6 @@ Het enumeratie OnderdeelDienstTypeRubriek kent de volgende waarden:
 * **Kostendeler partner 21+**: 
 * **Norm gezin in instelling 18 t/m 20 jr (handm)**: 
 * **norm pers. uitg. gehuwden 18 t/m 20 jr (handm)**: 
-* **norm pers. uitg. gehuwden 18 t/m 20 jr (handm)**: 
 * **premie deeltijdwerk periodiek**: 
 * **toeslag terugval inkomen**: 
 
@@ -430,7 +423,7 @@ De enumeratie OnderdeelDienstTypeRubriek heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_13A6000A\_69B8\_B1FD\_2DD8\_27AD47D46C44 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -467,7 +460,7 @@ De enumeratie Referteperiodebepalingtype heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1AAE1224\_E645\_5723\_1E03\_292F902A6CEF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -502,7 +495,7 @@ De enumeratie SoortAanvraag heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_00313AA4\_650D\_17D6\_54C6\_27D27D00CE13 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -540,7 +533,7 @@ De enumeratie SoortBetaling heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_14492B03\_7685\_5A7D\_67A3\_277C9A29450D |
     | domein_iv3 |  |
     | domein_dcat |  |

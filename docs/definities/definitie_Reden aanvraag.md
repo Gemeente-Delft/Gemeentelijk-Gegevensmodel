@@ -68,7 +68,7 @@ Het model 'Reden aanvraag' kent de volgende objecttypen:
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_237c7e1c\_5893\_475f\_be3f\_49b629316e1e |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -104,7 +104,7 @@ Attributen van objecttype Andere reden afwijkende startdatum
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1E8815BF\_5BAC\_6978\_BF60\_2791C1C96FC3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -211,7 +211,7 @@ Attributen van objecttype Diensten::Aanvraag levensonderhoud
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_16333246\_B1C9\_E9E9\_D5B6\_2791C02E05CB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -227,16 +227,16 @@ Attributen van objecttype Gestopt betaald werk
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Afwijsreden WW-aanvraag | CdRedenAanvraagWwafgewezen |  |
-| Bedrijfsadres | CdRedenAanvraagWwafgewezen |  |
-| Bedrijfstelefoonnummer | CdRedenAanvraagWwafgewezen |  |
+| Bedrijfsadres | CharacterString |  |
+| Bedrijfstelefoonnummer | Telefoonnummer |  |
 | Contractperiode | CdRedenAanvraagContractperiode |  |
-| Laatste salarisdatum | CdRedenAanvraagWwafgewezen |  |
+| Laatste salarisdatum | Date |  |
 | Minimaal 26 weken van 36 gewerkt | StdIndJN |  |
-| Naam bedrijf | CdRedenAanvraagWwafgewezen |  |
+| Naam bedrijf | CharacterString |  |
 | Ontslagbrief ontvangen | StdIndJN |  |
 | Ontslagvergoeding ontvangen | StdIndJN |  |
 | Reden einde werk | CdRedenAanvraagEindeWerk |  |
-| Specificatie reden einde werk | CdRedenAanvraagWwafgewezen |  |
+| Specificatie reden einde werk | CharacterString |  |
 | Wettelijke stappen gezet | StdIndJN |  |
 | WW-uitkering aangevraagd | CdRedenAanvraagWWgevraagd |  |
 | Ziektewet-uitkering aangevraagd | StdIndJN |  |
@@ -260,7 +260,7 @@ Attributen van objecttype Gestopt betaald werk
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0B7F7AD1\_661C\_8F1C\_4F9A\_2791C1C74BAB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -276,10 +276,10 @@ Attributen van objecttype Gestopt of verkocht eigen bedrijf
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Datum gestopt met eigen bedrijf | Date |  |
-| KvK-inschrijfnummer | Date |  |
+| KvK-inschrijfnummer | CharacterString |  |
 | Reden eigen bedrijfs gestopt | CdRedenAanvraagEindeEigenBedrijf |  |
 | Uitgeschreven bij Kamer van Koophandel | StdIndJN |  |
-| Verkoopbedrag | Date |  |
+| Verkoopbedrag | Bedrag |  |
 
 
 
@@ -300,7 +300,7 @@ Attributen van objecttype Gestopt of verkocht eigen bedrijf
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_15ABBF00\_EC46\_89CA\_680B\_2791C070D8E5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -317,8 +317,8 @@ Attributen van objecttype Gestopte bijstanduitkering
 | :--- | :--- | :--- |
 | Reden einde bijstandsuitkering | CdRedenAanvraagEindeBijstand |  |
 | Situatie gewijzigd | StdIndJN |  |
-| Specificatie reden einde bijstand | CdRedenAanvraagEindeBijstand |  |
-| Specificatie wijziging situatie | CdRedenAanvraagEindeBijstand |  |
+| Specificatie reden einde bijstand | CharacterString |  |
+| Specificatie wijziging situatie | CharacterString |  |
 
 
 
@@ -339,7 +339,7 @@ Attributen van objecttype Gestopte bijstanduitkering
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_16F72E30\_A6E2\_CEC4\_6AB8\_2791C1C8CC09 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -354,10 +354,10 @@ Attributen van objecttype Gestopte detentie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Duur detentie | StdIndJN |  |
-| Einddatum detentie | StdIndJN |  |
-| Soort uitkering voor detentie | StdIndJN |  |
-| Specificatie uitkering voor detentie | StdIndJN |  |
+| Duur detentie | CharacterString |  |
+| Einddatum detentie | Date |  |
+| Soort uitkering voor detentie | CharacterString |  |
+| Specificatie uitkering voor detentie | CharacterString |  |
 | Uitkering voor detentie | StdIndJN |  |
 
 
@@ -379,7 +379,7 @@ Attributen van objecttype Gestopte detentie
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1632E282\_377B\_77CF\_BF11\_2791C070C097 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -397,8 +397,8 @@ Attributen van objecttype Gestopte of verlaagde alimentatie
 | Einddatum alimentatie | Date |  |
 | LBIO ingeschakeld | StdIndJN |  |
 | Nabestaandeuitkering aangevraagd | CdRedenAanvraagANWaangevraagd |  |
-| Opgave financiële ondersteuning | Date |  |
-| Reden einde of verlaagde alimentatie | Date |  |
+| Opgave financiële ondersteuning | StdIndJN |  |
+| Reden einde of verlaagde alimentatie | CharacterString |  |
 
 
 
@@ -419,7 +419,7 @@ Attributen van objecttype Gestopte of verlaagde alimentatie
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1F0AACC8\_0CDE\_849C\_C1CC\_2791C070CCF8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -435,7 +435,7 @@ Attributen van objecttype Gestopte studiefinanciering
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Einddatum studiefinanciering | Date |  |
-| Specificatie studiefinanciering | Date |  |
+| Specificatie studiefinanciering | CharacterString |  |
 
 
 
@@ -456,7 +456,7 @@ Attributen van objecttype Gestopte studiefinanciering
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1BDF5AAF\_EDC4\_87BC\_16F2\_2791C06DC1FA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -478,8 +478,8 @@ Attributen van objecttype Gestopte uitkering
 | IOAW-uitkering ontvangen | StdIndJN |  |
 | minderDan35%AO | StdIndJN |  |
 | Reden einde uitkering | CdRedenAanvraagEindeUitkeringReden |  |
-| Specificatie andere uitkering | Date |  |
-| Specificatie reden einde uitkering | Date |  |
+| Specificatie andere uitkering | CharacterString |  |
+| Specificatie reden einde uitkering | CharacterString |  |
 | Startdatum WW- of WGA-uitkering | Date |  |
 | Uitkering | CdRedenAanvraagEindeUitkering |  |
 | Werkloosperiode | StdIndJN |  |
@@ -505,7 +505,7 @@ Attributen van objecttype Gestopte uitkering
     | author | janbr |
     | version | 1.9.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0572BF37\_A778\_273A\_32B0\_2791C2CC601A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -520,9 +520,9 @@ Attributen van objecttype Ingang bijstandsuitkering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Afwijkende ingangsdatum | StdIndJN |  |
-| Datum melding bij gemeente | StdIndJN |  |
-| Gewenste startdatum uitkering | StdIndJN |  |
+| Afwijkende ingangsdatum | Date |  |
+| Datum melding bij gemeente | Date |  |
+| Gewenste startdatum uitkering | Date |  |
 | Na melding gemeente digitaal verwezen | StdIndJN |  |
 
 
@@ -579,7 +579,7 @@ Attributen van objecttype Levenssituatie::Levenssituatie
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1ac5aa8f\_eb60\_4683\_acb8\_ca3308da1c3d |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -616,7 +616,7 @@ Attributen van objecttype Opname instelling
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_201D0432\_BDE5\_700A\_13F6\_2791C071691F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -654,7 +654,7 @@ Attributen van objecttype Overleden partner
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:49 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_cac6d8c1\_42e6\_41cb\_9907\_3c65c081afba |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -670,7 +670,7 @@ Attributen van objecttype Reden aanvraag
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Diensttype | CharacterString |  |
-| Gewenste ingangsdatum | CharacterString |  |
+| Gewenste ingangsdatum | Date |  |
 
 
 
@@ -691,7 +691,7 @@ Attributen van objecttype Reden aanvraag
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0BCC5755\_9F69\_A5D7\_4387\_2791BFCD4782 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -731,7 +731,7 @@ Attributen van objecttype Reden aanvraag Levensonderhoud
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_ed8f8dba\_b936\_40ad\_b443\_1ee91b8fe046 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -747,7 +747,7 @@ Attributen van objecttype Reden afwijkende startdatum
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Reden afwijking aanwezig | StdIndJN |  |
-| Reden Niet Eerder Aanvragen | StdIndJN |  |
+| Reden Niet Eerder Aanvragen | CharacterString |  |
 | RedenAfwijkendeStartdatumType | CodeRedenAfwijkendeStartdatum |  |
 
 
@@ -769,7 +769,7 @@ Attributen van objecttype Reden afwijkende startdatum
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_273AA921\_78AD\_0107\_6D04\_2791C07149E9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -785,7 +785,7 @@ Attributen van objecttype Verbroken relatie
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Afspraak onderhoudsbijdrage gemaakt | StdIndJN |  |
-| Datum relatie verbroken | StdIndJN |  |
+| Datum relatie verbroken | Date |  |
 | Geregistreerde partner | StdIndJN |  |
 | Opgave financiële ondersteuning | StdIndJN |  |
 
@@ -808,7 +808,7 @@ Attributen van objecttype Verbroken relatie
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_109FA03E\_8C65\_8EF6\_C7F0\_2791C1C80AFE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -823,9 +823,9 @@ Attributen van objecttype Vertrek uit asielzoekerscentrum
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Bedrag weekgeld COA | bedrag |  |
-| Einddatum weekgeld COA | bedrag |  |
-| Ingangsdatum huurcontract | bedrag |  |
+| Bedrag weekgeld COA | Bedrag |  |
+| Einddatum weekgeld COA | Date |  |
+| Ingangsdatum huurcontract | Date |  |
 | Weekgeld COA | StdIndJN |  |
 | Weekgeld COA stopt | StdIndJN |  |
 
@@ -848,7 +848,7 @@ Attributen van objecttype Vertrek uit asielzoekerscentrum
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_008977a4\_1342\_42b2\_be93\_bda49931fa51 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -884,7 +884,7 @@ Attributen van objecttype Wachten beslissing instantie
     | author | janbr |
     | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_32633236\_e5f5\_40eb\_a083\_fc12c3e8a7f8 |
     | domein_iv3 |  |
     | domein_dcat |  |

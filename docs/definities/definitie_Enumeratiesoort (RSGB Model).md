@@ -3420,3 +3420,38 @@ De enumeratie typeringZekerheidsrecht heeft de volgende kenmerken:
     
 
 
+### INDIC
+Indicatie ja/nee (RSGB/StUF-type INDIC).
+
+Het enumeratie INDIC kent de volgende waarden:
+
+* **Ja**: 
+* **Nee**: 
+
+
+De enumeratie INDIC heeft de volgende kenmerken:
+
+??? info "Kenmerken Model INDIC"
+
+    | Kenmerk | Waarde |
+    | :--- | :------ |
+    | name | INDIC |
+    | toelichting |  |
+    | synoniemen |  |
+    | uri |  |
+    | bron |  |
+    | author | fix\_datatypes\_mim |
+    | version | 1.1.0 |
+    | created | 2026-11-04 16:26:10 |
+    | modified | 2026-11-04 16:26:10 |
+    | id | EAID\_F02C5A5A\_19C9\_4C4E\_89CA\_210B1FA18573 |
+    | domein_iv3 |  |
+    | domein_dcat |  |
+    | gemma_naam |  |
+    | gemma_type |  |
+    | gemma_url |  |
+    | gemma_definitie |  |
+    | gemma_toelichting |  |
+    
+
+

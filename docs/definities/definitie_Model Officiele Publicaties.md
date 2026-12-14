@@ -81,7 +81,7 @@ Attributen van objecttype Omgevingsdocument
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-23 17:00:53 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A744FAF8\_16B7\_4e5d\_9C10\_203AA8E7C440 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -96,9 +96,9 @@ Attributen van objecttype Regeltekst
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| tekst | text |  |
-| identificatie | AN200 |  |
-| omschrijving | text |  |
+| tekst | CharacterString |  |
+| identificatie | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 

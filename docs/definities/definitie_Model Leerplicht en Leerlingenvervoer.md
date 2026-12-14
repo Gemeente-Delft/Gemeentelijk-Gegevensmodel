@@ -94,7 +94,7 @@ Attributen van objecttype Aanvraag Leerlingenvervoer
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-08 13:41:08 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_66E2B5BA\_44A0\_4fde\_AE33\_E211EE4832C2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -110,9 +110,9 @@ Attributen van objecttype AanvraagOfMelding
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datum | Date |  |
-| opmerkingen | AN300 |  |
+| opmerkingen | CharacterString |  |
 | soortVerzuimOfAanvraag | Verzuimsoort |  |
-| reden | AN300 |  |
+| reden | CharacterString |  |
 
 
 
@@ -133,7 +133,7 @@ Attributen van objecttype AanvraagOfMelding
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-07 17:08:58 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_450F47A7\_758F\_400c\_82EB\_05535EBDD426 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -149,7 +149,7 @@ Attributen van objecttype AanvraagVrijstelling
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datumAanvraag | Date |  |
-| buitenlandseSchoollocatie | AN300 |  |
+| buitenlandseSchoollocatie | CharacterString |  |
 
 
 
@@ -205,7 +205,7 @@ Attributen van objecttype Beschikking Leerlingenvervoer
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2019-10-07 17:07:12 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B65280CD\_3429\_4966\_AD2D\_CB3EE76EE2E8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -221,8 +221,8 @@ Attributen van objecttype Beslissing
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datum | Date |  |
-| reden | AN200 |  |
-| opmerkingen | text |  |
+| reden | CharacterString |  |
+| opmerkingen | CharacterString |  |
 
 
 
@@ -243,7 +243,7 @@ Attributen van objecttype Beslissing
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-10-07 17:09:13 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_90E49701\_2A06\_4669\_9199\_6FCFDFCA707A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -258,7 +258,7 @@ Attributen van objecttype Doorgeleiding OM
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| afdoening | AN300 |  |
+| afdoening | CharacterString |  |
 
 
 
@@ -272,14 +272,14 @@ Attributen van objecttype Doorgeleiding OM
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | HALT-verwijzing |
-    | toelichting | Halt heeft de wettelijke taak om strafbaar gedrag onder jongeren van 12 tot 23 jaar aan te pakken, zonder dat jongere een strafblad krijgt. Halt legt een maatregel op aan jongeren die een strafbaar licht vergrijp hebben gepleegd. Dit is de zogeheten Halt- |
+    | toelichting | Halt heeft de wettelijke taak om strafbaar gedrag onder jongeren van 12 tot 23 jaar aan te pakken, zonder dat jongere een strafblad krijgt. Halt legt een maatregel op aan jongeren die een strafbaar licht vergrijp hebben gepleegd. Dit is de zogeheten Halt- |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-07 17:25:07 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_70E3C6AF\_1117\_4cfc\_B61F\_0D168010FFB9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -287,17 +287,17 @@ Attributen van objecttype Doorgeleiding OM
     | gemma_type | business-object |
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1bd77fef-f3da-40cc-b94f-e325b0781719](https://gemmaonline.nl/index.php/GEMMA/id-1bd77fef-f3da-40cc-b94f-e325b0781719) |
     | gemma_definitie | Jongeren van 12 tot 18 jaar die strafbare feiten plegen, zoals bijvoorbeeld: winkeldiefstal, vernieling, openbaar dronkenschap of oplichting kunnen naar Halt worden verwezen. In sommige gevallen is daarvoor toestemming nodig van het Openbaar Ministerie. |
-    | gemma_toelichting | Halt heeft de wettelijke taak om strafbaar gedrag onder jongeren van 12 tot 23 jaar aan te pakken, zonder dat jongere een strafblad krijgt. Halt legt een maatregel op aan jongeren die een strafbaar licht vergrijp hebben gepleegd. Dit is de zogeheten Halt- |
+    | gemma_toelichting | Halt heeft de wettelijke taak om strafbaar gedrag onder jongeren van 12 tot 23 jaar aan te pakken, zonder dat jongere een strafblad krijgt. Halt legt een maatregel op aan jongeren die een strafbaar licht vergrijp hebben gepleegd. Dit is de zogeheten Halt- |
     
 
 Attributen van objecttype HALT-verwijzing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| afdoening | AN300 |  |
+| afdoening | CharacterString |  |
 | datumRetour | Date |  |
 | datumMutatie | Date |  |
-| memo | Text |  |
+| memo | CharacterString |  |
 
 
 
@@ -388,7 +388,7 @@ Attributen van objecttype Leerplichtambtenaar
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2018-05-04 14:58:20 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_697F1730\_B439\_4b35\_8799\_1B2E9AB04548 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -403,12 +403,12 @@ Attributen van objecttype Procesverbaal Onderwijs
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| reden | AN255 |  |
-| opmerkingen | An1000 |  |
+| reden | CharacterString |  |
+| opmerkingen | CharacterString |  |
 | datumIngelicht | Date |  |
-| sanctiesoort | AN100 |  |
-| uitspraak | AN500 |  |
-| proeftijd | int | Proeftijd in dagen |
+| sanctiesoort | CharacterString |  |
+| uitspraak | CharacterString |  |
+| proeftijd | Integer | Proeftijd in dagen |
 | geldboete | Bedrag |  |
 | verzuimsoort | Verzuimsoort |  |
 | datumZitting | Date |  |
@@ -436,7 +436,7 @@ Attributen van objecttype Procesverbaal Onderwijs
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-07 17:08:43 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E9DECE41\_F7F5\_49f1\_94B5\_63DE941F6094 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -453,7 +453,7 @@ Attributen van objecttype Verlofaanvraag
 | :--- | :--- | :--- |
 | datumStart | Date |  |
 | datumTot | Date |  |
-| soortVerlof | AN200 |  |
+| soortVerlof | CharacterString |  |
 
 
 
@@ -509,7 +509,7 @@ Attributen van objecttype Vervoerder
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 14:57:49 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_252C70B1\_4E02\_4033\_B2B5\_86F65496D7AB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -524,9 +524,9 @@ Attributen van objecttype Verzuimmelding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumStart | Datum |  |
-| datumEinde | Datum |  |
-| voorstelSchool | AN300 |  |
+| datumStart | Date |  |
+| datumEinde | Date |  |
+| voorstelSchool | CharacterString |  |
 
 
 
@@ -547,7 +547,7 @@ Attributen van objecttype Verzuimmelding
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2018-05-04 14:58:11 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B8584CD2\_A54A\_4a59\_82B6\_A597A0864CFA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -562,11 +562,11 @@ Attributen van objecttype Vrijstelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumStart | Datum |  |
-| datumEinde | Datum |  |
+| datumStart | Date |  |
+| datumEinde | Date |  |
 | aanvraagToegekend | Boolean |  |
 | verzuimsoort | Verzuimsoort |  |
-| buitenlandseSchoollocatie | AN500 |  |
+| buitenlandseSchoollocatie | CharacterString |  |
 
 
 

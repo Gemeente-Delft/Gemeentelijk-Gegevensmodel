@@ -57,7 +57,7 @@ Het model 'Model Parkeren' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 15:52:28 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6C283ABA\_C1A3\_465b\_B267\_39E75D06E41F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -72,7 +72,7 @@ Attributen van objecttype Belprovider
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
+| code | CharacterString |  |
 
 
 
@@ -93,7 +93,7 @@ Attributen van objecttype Belprovider
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-02-18 14:18:39 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_4EA4D754\_FAD7\_4caf\_8060\_342689EC16FE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -108,10 +108,10 @@ Attributen van objecttype MulderFeit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| bonnummer | int |  |
-| overtreding | AN80 |  |
-| vorderingnummer | int |  |
-| dienstCD | AN40 |  |
+| bonnummer | Integer |  |
+| overtreding | CharacterString |  |
+| vorderingnummer | Integer |  |
+| dienstCD | CharacterString |  |
 | bedrag | Bedrag |  |
 | parkeertarief | Bedrag |  |
 | datumBezwaar | Date |  |
@@ -121,8 +121,8 @@ Attributen van objecttype MulderFeit
 | datumGeseponeerd | Date |  |
 | datumBetaling | Date |  |
 | datumIndiening | Date |  |
-| redenSeponeren | AN300 |  |
-| organisatie | AN200 |  |
+| redenSeponeren | CharacterString |  |
+| organisatie | CharacterString |  |
 
 
 
@@ -143,7 +143,7 @@ Attributen van objecttype MulderFeit
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2019-02-13 16:05:29 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_4957AC99\_3F36\_4959\_A210\_9EC6759B87F8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -158,11 +158,11 @@ Attributen van objecttype Naheffing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| bonnummer | int |  |
-| overtreding | AN80 |  |
-| vorderingnummer | int |  |
-| dienstCD | AN40 |  |
-| fiscaal | boolean |  |
+| bonnummer | Integer |  |
+| overtreding | CharacterString |  |
+| vorderingnummer | Integer |  |
+| dienstCD | CharacterString |  |
+| fiscaal | Boolean |  |
 | bedrag | Bedrag |  |
 | parkeertarief | Bedrag |  |
 | datumBezwaar | Date |  |
@@ -172,8 +172,8 @@ Attributen van objecttype Naheffing
 | datumGeseponeerd | Date |  |
 | datumBetaling | Date |  |
 | datumIndiening | Date |  |
-| redenSeponeren | AN300 |  |
-| organisatie | AN200 |  |
+| redenSeponeren | CharacterString |  |
+| organisatie | CharacterString |  |
 
 
 
@@ -229,7 +229,7 @@ Attributen van objecttype Parkeergarage
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 14:32:45 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_9E0936E5\_6B50\_4205\_BA5D\_FEB80486D6F1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -247,8 +247,8 @@ Attributen van objecttype Parkeerrecht
 | datumtijdStart | DateTime |  |
 | datumtijdEinde | DateTime |  |
 | aanmaaktijd | DateTime |  |
-| productnaam | AN80 |  |
-| productomschrijving | Text |  |
+| productnaam | CharacterString |  |
+| productomschrijving | CharacterString |  |
 | bedragAankoop | Bedrag | Bedrag incl. BTW |
 | bedragBTW | Bedrag |  |
 
@@ -271,7 +271,7 @@ Attributen van objecttype Parkeerrecht
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 14:50:52 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_653EEEA7\_ED82\_427d\_BD72\_86C847793AD6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -286,14 +286,14 @@ Attributen van objecttype Parkeerscan
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| transactieID | AN40 |  |
-| codeScanvoertuig | AN40 |  |
-| codeGebruiker | AN40 |  |
-| kenteken | AN12 |  |
-| coordinaten | Point |  |
-| parkeerrecht | boolean |  |
+| transactieID | CharacterString |  |
+| codeScanvoertuig | CharacterString |  |
+| codeGebruiker | CharacterString |  |
+| kenteken | CharacterString |  |
+| coordinaten | GM_Point |  |
+| parkeerrecht | Boolean |  |
 | tijdstip | DateTime |  |
-| foto | BLOB |  |
+| foto | Blob |  |
 
 
 
@@ -314,7 +314,7 @@ Attributen van objecttype Parkeerscan
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-03-21 11:47:02 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_FF448272\_AB9D\_4ec9\_B4BE\_E60E2552817A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -329,15 +329,15 @@ Attributen van objecttype Parkeervergunning
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| nummer | int |  |
-| type | AN40 |  |
+| nummer | Integer |  |
+| type | CharacterString |  |
 | datumStart | DateTime |  |
 | datumEindeGeldigheid | DateTime |  |
 | datumReservering | Date |  |
-| minutenAfgeschreven | int |  |
-| minutenGeldig | int |  |
-| minutenResterend | int |  |
-| kenteken | AN12 |  |
+| minutenAfgeschreven | Integer |  |
+| minutenGeldig | Integer |  |
+| minutenResterend | Integer |  |
+| kenteken | CharacterString |  |
 
 
 
@@ -358,7 +358,7 @@ Attributen van objecttype Parkeervergunning
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 14:43:35 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5E5C58AD\_1634\_4656\_A183\_EBA00F18F30E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -373,12 +373,12 @@ Attributen van objecttype Parkeervlak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| vlakID | AN40 |  |
+| vlakID | CharacterString |  |
 | doelgroep | Doelgroepenplaatsen |  |
-| plaats | AN200 |  |
-| coordinaten | Point |  |
-| fiscaal | boolean |  |
-| aantal | int |  |
+| plaats | CharacterString |  |
+| coordinaten | GM_Point |  |
+| fiscaal | Boolean |  |
+| aantal | Integer |  |
 
 
 
@@ -399,7 +399,7 @@ Attributen van objecttype Parkeervlak
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-02-13 14:33:20 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_27219A32\_3B52\_4f54\_AA67\_A972F4B7D9D0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -414,24 +414,24 @@ Attributen van objecttype Parkeerzone
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| geometrie | MultiSurface |  |
-| naam | AN250 |  |
-| sectorcode | AN40 |  |
-| typeCode | AN40 |  |
-| typeNaam | AN250 |  |
-| soortCode | An40 |  |
-| IPMCode | AN40 |  |
-| IPMNaam | AN250 |  |
-| gebruik | AN250 |  |
-| aantalParkeervlakken | int |  |
-| alleenDagtarief | boolean |  |
+| geometrie | GM_MultiSurface |  |
+| naam | CharacterString |  |
+| sectorcode | CharacterString |  |
+| typeCode | CharacterString |  |
+| typeNaam | CharacterString |  |
+| soortCode | CharacterString |  |
+| IPMCode | CharacterString |  |
+| IPMNaam | CharacterString |  |
+| gebruik | CharacterString |  |
+| aantalParkeervlakken | Integer |  |
+| alleenDagtarief | Boolean |  |
 | uurtarief | Bedrag |  |
 | dagtarief | Bedrag |  |
 | starttarief | Bedrag |  |
-| startdag | AN20 |  |
-| eindedag | AN20 |  |
-| starttijd | int |  |
-| eindtijd | int |  |
+| startdag | CharacterString |  |
+| eindedag | CharacterString |  |
+| starttijd | Integer |  |
+| eindtijd | Integer |  |
 | isParkeergarage | Boolean |  |
 
 
@@ -453,7 +453,7 @@ Attributen van objecttype Parkeerzone
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-14 14:26:09 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_209ACADD\_34C7\_4dc8\_90AD\_C6B3E092FBFD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -468,9 +468,9 @@ Attributen van objecttype Productgroep
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN250 |  |
-| beslisboom | AN250 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
+| beslisboom | CharacterString |  |
 
 
 
@@ -491,7 +491,7 @@ Attributen van objecttype Productgroep
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-14 15:08:29 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1CB4051D\_B78A\_48f0\_AE3E\_A98D997A5612 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -506,10 +506,10 @@ Attributen van objecttype Productsoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN250 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
 | tarief | Bedrag |  |
-| tariefperiode | AN20 |  |
+| tariefperiode | CharacterString |  |
 
 
 
@@ -530,7 +530,7 @@ Attributen van objecttype Productsoort
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 14:46:01 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_339ACCD5\_1D13\_4a48\_83DE\_05A0A4A54C43 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -545,8 +545,8 @@ Attributen van objecttype Straatsectie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN500 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
 | zoneCode | Zonesoort |  |
 
 
@@ -568,7 +568,7 @@ Attributen van objecttype Straatsectie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 14:31:44 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6AD98160\_FFE6\_4105\_A724\_5D5733C87CD8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -583,11 +583,11 @@ Attributen van objecttype Voertuig
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| kenteken | AN12 |  |
-| merk | AN200 |  |
-| kleur | AN200 |  |
-| type | AN200 |  |
-| land | AN200 |  |
+| kenteken | CharacterString |  |
+| merk | CharacterString |  |
+| kleur | CharacterString |  |
+| type | CharacterString |  |
+| land | CharacterString |  |
 
 
 

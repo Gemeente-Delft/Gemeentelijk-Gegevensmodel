@@ -62,7 +62,7 @@ Het model 'Model Kern RSGB' kent de volgende objecttypen:
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 13:31:04 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_31A87864\_6CE0\_4e93\_A493\_ECD0FBDD4461 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -77,17 +77,17 @@ Attributen van objecttype Nummeraanduiding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| huisletter | AN1 | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende toevoeging aan een huisnummer in de vorm van een alfanumeriek teken. |
-| huisnummer | N5 | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nummering. |
-| huisnummertoevoeging | AN4 | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nadere toevoeging aan een huisnummer of een combinatie van huisnummer en huisletter. |
-| postcode | AN6 | De door PostNL vastgestelde code behorende bij een bepaalde combinatie van een naam van een woonplaats, naam van een openbare ruimte en een huisnummer |
-| datumBeginGeldigheidNummeraanduiding | DATUM | De datum waarop de ADRESSEERBAAR OBJECT AANDUIDING formeel is vastgesteld. |
-| DatumEindeGeldigheidNummeraanduiding | DATUM | De datum waarop de ADRESSEERBAAR OBJECT AANDUIDING formeel is ingetrokken. |
+| huisletter | CharacterString | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende toevoeging aan een huisnummer in de vorm van een alfanumeriek teken. |
+| huisnummer | Integer | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nummering. |
+| huisnummertoevoeging | CharacterString | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nadere toevoeging aan een huisnummer of een combinatie van huisnummer en huisletter. |
+| postcode | CharacterString | De door PostNL vastgestelde code behorende bij een bepaalde combinatie van een naam van een woonplaats, naam van een openbare ruimte en een huisnummer |
+| datumBeginGeldigheidNummeraanduiding | Date | De datum waarop de ADRESSEERBAAR OBJECT AANDUIDING formeel is vastgesteld. |
+| DatumEindeGeldigheidNummeraanduiding | Date | De datum waarop de ADRESSEERBAAR OBJECT AANDUIDING formeel is ingetrokken. |
 | status | statusNummeraanduiding |  |
-| geconstateerd | boolean |  |
+| geconstateerd | Boolean |  |
 | identificatie | BAGObjectnummering |  |
 | typeAdresseerbaarObject | TypeAdresseerbaarObject |  |
-| inOnderzoek | boolean | Een aanduiding waarmee wordt aangegeven dat een onderzoek wordt uitgevoerd naar de juistheid van een of meerdere gegevens van het betreffende object. |
+| inOnderzoek | Boolean | Een aanduiding waarmee wordt aangegeven dat een onderzoek wordt uitgevoerd naar de juistheid van een of meerdere gegevens van het betreffende object. |
 
 
 
@@ -108,7 +108,7 @@ Attributen van objecttype Nummeraanduiding
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-04 23:09:31 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3E9E08B7\_574E\_43dc\_8D93\_251BFA8F8D75 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -123,11 +123,11 @@ Attributen van objecttype BenoemdObject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatie | AN100 |  |
+| identificatie | CharacterString |  |
 | datumBeginGeldigheid | Date |  |
 | datumEindeGeldigheid | Date |  |
-| geometriePunt | Point |  |
-| geometrieVlak | Surface |  |
+| geometriePunt | GM_Point |  |
+| geometrieVlak | GM_Surface |  |
 
 
 
@@ -148,7 +148,7 @@ Attributen van objecttype BenoemdObject
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-04 23:25:38 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_73F1C4A1\_481E\_4052\_A372\_1A0895ED1295 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -163,7 +163,7 @@ Attributen van objecttype BenoemdTerrein
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatie | AN100 |  |
+| identificatie | CharacterString |  |
 
 
 
@@ -184,7 +184,7 @@ Attributen van objecttype BenoemdTerrein
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 14:39:50 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_67CC2144\_6B88\_433c\_853D\_07379C66D6CF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -199,13 +199,13 @@ Attributen van objecttype Buurt
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| buurtcode | AN2 | De code behorende bij de naam van de buurt. |
+| buurtcode | CharacterString | De code behorende bij de naam van de buurt. |
 | identificatieIMGeoBRT | NEN3610ID | De unieke identificatie van de buurt zoals is toegekend in de IMGeo administratie |
-| buurtnaam | AN40 | De naam van de buurt, zoals die door het CBS wordt gebruikt. |
-| buurtgeometrie | MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de buurt. |
-| datumBeginGeldigheidBuurt | DATUM | De datum waarop de buurt is gecreëerd. |
-| datumEindeGeldigheidBuurt | DATUM | De datum waarop een buurt is komen te vervallen. |
-| identificatie | AN100 |  |
+| buurtnaam | CharacterString | De naam van de buurt, zoals die door het CBS wordt gebruikt. |
+| buurtgeometrie | GM_MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de buurt. |
+| datumBeginGeldigheidBuurt | Date | De datum waarop de buurt is gecreëerd. |
+| datumEindeGeldigheidBuurt | Date | De datum waarop een buurt is komen te vervallen. |
+| identificatie | CharacterString |  |
 
 
 
@@ -226,7 +226,7 @@ Attributen van objecttype Buurt
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 00:32:55 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_752621CC\_D5CA\_4f4c\_A937\_AF6C84E6ADED |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -243,10 +243,10 @@ Attributen van objecttype GebouwdObject
 | :--- | :--- | :--- |
 | bouwkundigeBestemmingActueel | bouwkundigeBestemming | Zoals vastgelegd in de bouwvergunning of een toetsing van een melding bouwvoornemen dan wel vastgelegd in een zogenaamde herbeschrijving van een bestemming. |
 | statusVoortgangBouw | statusVoortgangBouw | De fase van de bouw, verbouw of sloop waarin het betreffende GEBOUWD OBJECT zich bevindt. |
-| brutoInhoud | N6 | Aanduiding in kubieke meters van de bruto inhoud van het GEBOUWD OBJECT |
-| oppervlakteObject | N6 | De gebruiksoppervlakte van een VERBLIJFSOBJECT of het OVERIG BOUWWERK |
+| brutoInhoud | Integer | Aanduiding in kubieke meters van de bruto inhoud van het GEBOUWD OBJECT |
+| oppervlakteObject | Integer | De gebruiksoppervlakte van een VERBLIJFSOBJECT of het OVERIG BOUWWERK |
 | inwinningOppervlakte | inwinningsmethodeOppervlakte | De wijze waarop de gebruiksoppervlakte van het GEBOUWD OBJECT verkregen is |
-| identificatie | AN100 |  |
+| identificatie | CharacterString |  |
 
 
 
@@ -267,7 +267,7 @@ Attributen van objecttype GebouwdObject
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 14:31:43 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B0D9792B\_46E7\_4b88\_B267\_C72691616733 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -282,13 +282,13 @@ Attributen van objecttype Gemeente
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| gemeentecode | AN4 | Een numerieke aanduiding waarmee een Nederlandse gemeente uniek wordt aangeduid |
-| gemeentenaam | AN80 | De officiële door de gemeente vastgestelde gemeentenaam. |
-| gemeentenaamNEN | AN24 | De officieel vastgestelde en waar nodig ingekorte naam van de gemeente |
-| gemeenteGeometrie | Surface | De tweedimensionale geometrische representatie van de omtrekken van het grondgebied van een gemeente. |
-| datumBeginGeldigheidGemeente | DATUM | De datum waarop de gemeente is ontstaan. |
-| datumEindeGeldigheidGemeente | DATUM | De datum waarop de gemeente is opgeheven. |
-| identificatie | AN100 |  |
+| gemeentecode | CharacterString | Een numerieke aanduiding waarmee een Nederlandse gemeente uniek wordt aangeduid |
+| gemeentenaam | CharacterString | De officiële door de gemeente vastgestelde gemeentenaam. |
+| gemeentenaamNEN | CharacterString | De officieel vastgestelde en waar nodig ingekorte naam van de gemeente |
+| gemeenteGeometrie | GM_Surface | De tweedimensionale geometrische representatie van de omtrekken van het grondgebied van een gemeente. |
+| datumBeginGeldigheidGemeente | Date | De datum waarop de gemeente is ontstaan. |
+| datumEindeGeldigheidGemeente | Date | De datum waarop de gemeente is opgeheven. |
+| identificatie | CharacterString |  |
 
 
 
@@ -313,7 +313,7 @@ Attributen van objecttype Gemeente
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 00:21:01 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F4978264\_32A5\_4e70\_97A8\_D142B64400A8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -329,11 +329,11 @@ Attributen van objecttype Ligplaats
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | ligplaatsidentificatie | BAGObjectnummering | De unieke aanduiding van een LIGPLAATS |
-| indicatieGeconstateerdeLigplaats | boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
+| indicatieGeconstateerdeLigplaats | Boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
 | ligplaatsstatus | StatLigplaatsStandplaats | De fase van de levenscyclus van een LIGPLAATS waarin de betreffende LIGPLAATS zich bevindt. |
-| inOnderzoek | boolean | BRK gegeven |
+| inOnderzoek | Boolean | BRK gegeven |
 | datumDocument | Date | De datum waarop het brondocument is vastgesteld op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van een object heeft plaatsgevonden. |
-| documentNummer | int | De unieke aanduiding van het brondocument op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van een woonplaats heef plaatsgevonden binnen een gemeente. |
+| documentNummer | Integer | De unieke aanduiding van het brondocument op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van een woonplaats heef plaatsgevonden binnen een gemeente. |
 
 
 
@@ -354,7 +354,7 @@ Attributen van objecttype Ligplaats
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-06 13:40:09 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_BA35A5E2\_5A1D\_4328\_91CD\_D51694ED5FBA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -369,7 +369,7 @@ Attributen van objecttype AdresseerbaarObjectAanduiding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatie | AN100 | De unieke aanduiding van een NUMMERAANDUIDING. |
+| identificatie | CharacterString | De unieke aanduiding van een NUMMERAANDUIDING. |
 
 
 
@@ -390,7 +390,7 @@ Attributen van objecttype AdresseerbaarObjectAanduiding
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 14:05:00 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_FB13857C\_C695\_4b53\_8060\_BACFA0E16950 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -408,19 +408,19 @@ Attributen van objecttype OpenbareRuimte
 | IdentificatiecodeOpenbareRuimte | BAGObjectnummering | De unieke aanduiding van een OPENBARE RUIMTE. |
 | identificatieIMGeoOPR | NEN3610ID | De unieke identificatie van de openbare ruimte zoals is toegekend in de IMGeo administratie |
 | statusOpenbareRuimte | statusOpenbareRuimte | De fase van de levenscyclus van een OPENBARE RUIMTE, waarin de betreffende OPENBARE RUIMTE zich bevindt |
-| naamOpenbareRuimte | AN80 | Een door het bevoegde gemeentelijke orgaan aan een OPENBARE RUIMTE toegekende benaming |
+| naamOpenbareRuimte | CharacterString | Een door het bevoegde gemeentelijke orgaan aan een OPENBARE RUIMTE toegekende benaming |
 | indicatieGeconstateerdeOpenbareRuimte | INDIC | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname |
 | typeOpenbareRuimte | typeringOpenbareRuimte | De aard van de als zodanig benoemde OPENBARE<br>RUIMTE. |
-| straatnaam | AN24 | De officiële straatnaam zoals door het bevoegd gemeentelijk orgaan is vastgesteld, zo nodig ingekort conform de specificaties van de NEN 5825. |
-| huisnummerrangeEvenNummers | AN11 | Het laagste en het hoogste huisnummer, zijnde even getallen, van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE en die gelegen zijn aan één van beide zijden van de OPENBARE RUIMTE. |
-| HuisnummerrangeOnevenNummers | AN11 | Het laagste en het hoogste huisnummer, zijnde oneven getallen, van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE en die gelegen zijn aan één van beide zijden van de OPENBARE RUIMTE. |
-| huisnummerrangeEvenEnOnevenNummers | AN11 | Het laagste en het hoogste huisnummer van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE in die gevallen dat aan één of beide zijden van de OPENBARE RUIMTE zowel even als oneven huisnummers voorkomen dan wel dat even en/of oneven huisnummers aan beide zijden van de openbare ruimte voorkomen. |
+| straatnaam | CharacterString | De officiële straatnaam zoals door het bevoegd gemeentelijk orgaan is vastgesteld, zo nodig ingekort conform de specificaties van de NEN 5825. |
+| huisnummerrangeEvenNummers | CharacterString | Het laagste en het hoogste huisnummer, zijnde even getallen, van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE en die gelegen zijn aan één van beide zijden van de OPENBARE RUIMTE. |
+| HuisnummerrangeOnevenNummers | CharacterString | Het laagste en het hoogste huisnummer, zijnde oneven getallen, van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE en die gelegen zijn aan één van beide zijden van de OPENBARE RUIMTE. |
+| huisnummerrangeEvenEnOnevenNummers | CharacterString | Het laagste en het hoogste huisnummer van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE in die gevallen dat aan één of beide zijden van de OPENBARE RUIMTE zowel even als oneven huisnummers voorkomen dan wel dat even en/of oneven huisnummers aan beide zijden van de openbare ruimte voorkomen. |
 | labelNaamOpenbareRuimte | TypeLabel | Bevat de naam van de openbare ruimte ten behoeve van visualisatie. |
-| openbareRuimteGeometrie | MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de openbare ruimte. |
-| wegsegment | Curve | De geometrische representatie van de openbare ruimte als een lijn. |
-| datumBeginGeldigheidOpenbareRuimte | DATUM | De datum waarop de OPENBARE RUIMTE formeel is benoemd. |
-| datumEindeGeldigheidOpenbareRuimte | DATUM | De datum waarop formeel is besloten de OPENBARE RUIMTE niet langer te laten bestaan. |
-| inOnderzoek | boolean | uit de BRK |
+| openbareRuimteGeometrie | GM_MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de openbare ruimte. |
+| wegsegment | GM_Curve | De geometrische representatie van de openbare ruimte als een lijn. |
+| datumBeginGeldigheidOpenbareRuimte | Date | De datum waarop de OPENBARE RUIMTE formeel is benoemd. |
+| datumEindeGeldigheidOpenbareRuimte | Date | De datum waarop formeel is besloten de OPENBARE RUIMTE niet langer te laten bestaan. |
+| inOnderzoek | Boolean | uit de BRK |
 
 
 
@@ -441,7 +441,7 @@ Attributen van objecttype OpenbareRuimte
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 14:45:48 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_26D1113F\_F7B3\_4bdd\_9AAE\_EA14CC9F3C3F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -459,26 +459,26 @@ Attributen van objecttype Pand
 | pandidentificatie | BAGObjectnummering | De unieke aanduiding van een PAND |
 | pandstatus | statusPand | De fase van de levenscyclus van een PAND, waarin het betreffende PAND zich bevindt. |
 | statusVoortgangBouw | statusVoortgangBouw | De fase van de bouw, verbouw of sloop waarin het betreffende PAND zich bevindt |
-| oorspronkelijkBouwjaarPand | N4 | De aanduiding van het jaar waarin een PAND oorspronkelijk als bouwkundig gereed is of wordt opgeleverd. |
-| oppervlaktePand | N6 | De gebruiksoppervlakte van een PAND in gehele vierkante meters. |
-| brutoInhoudPand | N6 | Aanduiding in kubieke meters van de bruto inhoud van het PAND. |
-| indicatieGeconstateerdPand | boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
-| hoogsteBouwlaagPand | N3 | De ligging van de hoogste bouwlaag van het pand gerekend ten opzichte van het straatpeil. |
-| laagsteBouwlaagPand | N3 | De ligging van de laagste bouwlaag van het pand gerekend ten opzichte van het straatpeil. |
-| pandgeometrieBovenaanzicht | Surface | De minimaal tweedimensionale geometrische representatie van het bovenaanzicht van de omtrekken van een PAND |
+| oorspronkelijkBouwjaarPand | Integer | De aanduiding van het jaar waarin een PAND oorspronkelijk als bouwkundig gereed is of wordt opgeleverd. |
+| oppervlaktePand | Integer | De gebruiksoppervlakte van een PAND in gehele vierkante meters. |
+| brutoInhoudPand | Integer | Aanduiding in kubieke meters van de bruto inhoud van het PAND. |
+| indicatieGeconstateerdPand | Boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
+| hoogsteBouwlaagPand | Integer | De ligging van de hoogste bouwlaag van het pand gerekend ten opzichte van het straatpeil. |
+| laagsteBouwlaagPand | Integer | De ligging van de laagste bouwlaag van het pand gerekend ten opzichte van het straatpeil. |
+| pandgeometrieBovenaanzicht | GM_Surface | De minimaal tweedimensionale geometrische representatie van het bovenaanzicht van de omtrekken van een PAND |
 | inwinningGeometrieBovenaanzicht | inwinningsmethodeGeometrie | De wijze waarop de geometrie van het bovenaanzicht van het PAND verkregen is |
-| pandgeometrieMaaiveld | MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van een PAND op maaiveldniveau |
+| pandgeometrieMaaiveld | GM_MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van een PAND op maaiveldniveau |
 | inwinningGeometrieMaaiveld | inwinningsmethodeGeometrie | De wijze waarop de geometrie van het PAND op maaiveldniveau verkregen is |
-| relatieveHoogteliggingPand | N2 | Aanduiding voor de relatieve hoogte van het pand |
-| LOD1GeometriePand | Object | De geometrische representatie van een pand als in 3D op level of detail 1. |
-| LOD2GeometriePand | Object | De geometrische representatie van een pand in 3D op level of detail 2. |
-| lod3GeometriePand | Object | De geometrische representatie van een pand in 3D op level of detail 3. |
+| relatieveHoogteliggingPand | Integer | Aanduiding voor de relatieve hoogte van het pand |
+| LOD1GeometriePand | GM_Object | De geometrische representatie van een pand als in 3D op level of detail 1. |
+| LOD2GeometriePand | GM_Object | De geometrische representatie van een pand in 3D op level of detail 2. |
+| lod3GeometriePand | GM_Object | De geometrische representatie van een pand in 3D op level of detail 3. |
 | identificatieBGTPND | NEN3610ID | Verwijzing naar de unieke identificatie van het pand zoals is toegekend in de BGT/IMGeo administratie. |
-| indicatiePlanobject | boolean | Een aanduiding dat de verwijzing naar het pandobject in de BGT een geplande geometriewijziging van een bestaand pandobject betreft. |
+| indicatiePlanobject | Boolean | Een aanduiding dat de verwijzing naar het pandobject in de BGT een geplande geometriewijziging van een bestaand pandobject betreft. |
 | labelNummeraanduidingreeks | TypeLabel | Bevat de reeks nummeraanduidingen behorend bij het pand ten behoeve van visualisatie. |
-| datumBeginGeldigheidPand | DATUM | De datum waarop van gemeentewege is vastgesteld dat de bouwwerkzaamheden betreffende de oprichting van een PAND conform de vergunning, de melding of de aanschrijving zijn uitgevoerd. |
-| datumEindeGeldigheidPand | DATUM | De datum waarop het pand is gesloopt volgens de sloopgereedmelding. |
-| geometriePunt | Point |  |
+| datumBeginGeldigheidPand | Date | De datum waarop van gemeentewege is vastgesteld dat de bouwwerkzaamheden betreffende de oprichting van een PAND conform de vergunning, de melding of de aanschrijving zijn uitgevoerd. |
+| datumEindeGeldigheidPand | Date | De datum waarop het pand is gesloopt volgens de sloopgereedmelding. |
+| geometriePunt | GM_Point |  |
 
 
 
@@ -499,7 +499,7 @@ Attributen van objecttype Pand
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 00:11:57 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B1C6CA45\_49C9\_45f0\_8B14\_A721AD505C50 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -515,7 +515,7 @@ Attributen van objecttype Standplaats
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | standplaatsidentificatie | BAGObjectnummering | De unieke aanduiding van een STANDPLAATS. |
-| indicatieGeconstateerdeStandplaats | boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
+| indicatieGeconstateerdeStandplaats | Boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
 | standplaatsstatus | StatLigplaatsStandplaats | De fase van de levenscyclus van een STANDPLAATS waarin de betreffende STANDPLAATS zich bevindt. |
 
 
@@ -537,7 +537,7 @@ Attributen van objecttype Standplaats
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 00:38:12 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A33151CE\_37B2\_4026\_B0AF\_B541687B5B7C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -555,12 +555,12 @@ Attributen van objecttype Verblijfsobject
 | verblijfsobjectidentificatie | BAGObjectnummering | De unieke identificatie van een VERBLIJFSOBJECT. |
 | verblijfsobjectstatus | statusVerblijfsobject | De fase van de levenscyclus van een VERBLIJFSOBJECT, waarin het betreffende VERBLIJFSOBJECT zich bevindt. |
 | indicatieGeconstateerdVerblijfsobject | INDIC | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
-| hoogsteBouwlaagVerblijfsobject | N3 | De ligging van de hoogste bouwlaag van het verblijfsobject gerekend ten opzichte van het straatpeil. |
-| laagsteBouwlaagVerblijfsobject | N3 | De ligging van de laagste bouwlaag van het verblijfsobject gerekend ten opzichte van het straatpeil. |
-| toegangBouwlaagVerblijfsobject | N3 | De ligging van de bouwlaag van het verblijfsobject, gerekend ten opzichte van het straatpeil, waarop zich de hoofdtoegang tot het verblijfsobject bevindt. |
+| hoogsteBouwlaagVerblijfsobject | Integer | De ligging van de hoogste bouwlaag van het verblijfsobject gerekend ten opzichte van het straatpeil. |
+| laagsteBouwlaagVerblijfsobject | Integer | De ligging van de laagste bouwlaag van het verblijfsobject gerekend ten opzichte van het straatpeil. |
+| toegangBouwlaagVerblijfsobject | Integer | De ligging van de bouwlaag van het verblijfsobject, gerekend ten opzichte van het straatpeil, waarop zich de hoofdtoegang tot het verblijfsobject bevindt. |
 | soortWoonobject | soortWoonobject | Indeling van woonverblijven volgens het CBS. |
-| aantalKamers | N2 | Het aantal kamers van het Verblijfsobject in de situatie tijdens de bouw. |
-| inOnderzoek | boolean | Een aanduiding waarmee wordt aangegeven dat een onderzoek wordt uitgevoerd naar de juistheid van een of meerdere gegevens van het betreffende object. |
+| aantalKamers | Integer | Het aantal kamers van het Verblijfsobject in de situatie tijdens de bouw. |
+| inOnderzoek | Boolean | Een aanduiding waarmee wordt aangegeven dat een onderzoek wordt uitgevoerd naar de juistheid van een of meerdere gegevens van het betreffende object. |
 | ontsluitingVerdieping | ontsluitingswijzeVerdieping | Aanduiding van de manier waarop de desbetreffende bouwlaag van een object toegankelijk is gemaakt. |
 
 
@@ -582,7 +582,7 @@ Attributen van objecttype Verblijfsobject
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 14:35:18 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2F759BC4\_7E3C\_4ce9\_94FF\_33A4106A6E5A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -597,13 +597,13 @@ Attributen van objecttype Wijk
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| wijkcode | AN2 | De code behorende bij de naam van de wijk. |
+| wijkcode | CharacterString | De code behorende bij de naam van de wijk. |
 | identificatieIMGeoWYK | NEN3610ID | De unieke identificatie van de wijk zoals is toegekend in de IMGeo administratie |
-| wijknaam | AN40 | De naam van de wijk, zoals die door het CBS wordt gebruikt. |
-| geometrieWijk | MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de wijk. |
-| datumBeginGeldigheidWijk | DATUM | De datum waarop de wijk is gecreëerd. |
-| datumEindeGeldigheidWijk | DATUM | De datum waarop een wijk is komen te vervallen. |
-| identificatie | AN100 |  |
+| wijknaam | CharacterString | De naam van de wijk, zoals die door het CBS wordt gebruikt. |
+| geometrieWijk | GM_MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de wijk. |
+| datumBeginGeldigheidWijk | Date | De datum waarop de wijk is gecreëerd. |
+| datumEindeGeldigheidWijk | Date | De datum waarop een wijk is komen te vervallen. |
+| identificatie | CharacterString |  |
 
 
 
@@ -624,7 +624,7 @@ Attributen van objecttype Wijk
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2010-07-05 14:23:09 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_039AFF88\_F5F7\_4c1a\_B7E4\_1BDFC495F67A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -639,15 +639,15 @@ Attributen van objecttype Woonplaats
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| woonplaatsIdentificatie | AN4 | De unieke aanduiding van een WOONPLAATS, zoals opgenomen in de landelijke woonplaatsentabel. |
-| woonplaatsNaam | AN80 | De door het bevoegde gemeentelijke orgaan aan een WOONPLAATS toegekende benaming. |
-| woonplaatsNaamNEN | AN24 | De officiële plaatsnaam conform NEN |
+| woonplaatsIdentificatie | CharacterString | De unieke aanduiding van een WOONPLAATS, zoals opgenomen in de landelijke woonplaatsentabel. |
+| woonplaatsNaam | CharacterString | De door het bevoegde gemeentelijke orgaan aan een WOONPLAATS toegekende benaming. |
+| woonplaatsNaamNEN | CharacterString | De officiële plaatsnaam conform NEN |
 | indicatieGeconstateerdeWoonplaats | INDIC | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
 | woonplaatsStatus | statusWoonplaats | De fase van de levenscyclus van een WOONPLAATS, waarin de betreffende WOONPLAATS zich bevindt. |
-| geometrieWoonplaats | Surface | De tweedimensionale geometrische representatie van het vlak dat wordt gevormd door de omtrekken van een woonplaats. |
-| datumBeginGeldigheidWoonplaats | DATUM | De datum waarop de woonplaats is ontstaan. |
-| datumEindeGeldigheidWoonplaats | DATUM | De datum waarop de woonplaats is komen te vervallen. |
-| inOnderzoek | boolean |  |
+| geometrieWoonplaats | GM_Surface | De tweedimensionale geometrische representatie van het vlak dat wordt gevormd door de omtrekken van een woonplaats. |
+| datumBeginGeldigheidWoonplaats | Date | De datum waarop de woonplaats is ontstaan. |
+| datumEindeGeldigheidWoonplaats | Date | De datum waarop de woonplaats is komen te vervallen. |
+| inOnderzoek | Boolean |  |
 
 
 

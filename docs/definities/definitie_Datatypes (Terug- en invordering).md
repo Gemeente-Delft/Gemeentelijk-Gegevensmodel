@@ -58,7 +58,7 @@ De enumeratie Brontype heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0DA8897C\_3C14\_4045\_E2EE\_26EBD163DD40 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -99,7 +99,7 @@ De enumeratie CategorieAnderInkomen heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_21B68B8A\_DC8F\_A75B\_F415\_27D2737A7691 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -147,7 +147,7 @@ De enumeratie CategorieVorderingCBS heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_047C453F\_0487\_7F8F\_EB24\_275D2ECDC261 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -198,7 +198,7 @@ De enumeratie CdPeriode heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_200929A2\_6298\_D8F4\_E42D\_273ED24CA79E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -242,7 +242,7 @@ De enumeratie CdPeriodiciteitStatusformulier heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0FEB588E\_763D\_7DFE\_3527\_279DA9365469 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -281,7 +281,7 @@ De enumeratie CdRedenAanvraagReden heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0A80EC2B\_059D\_DBFC\_76CB\_2791D2EEFC9B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -317,7 +317,7 @@ De enumeratie CodeSoortDebiteur heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0BEAB053\_61CB\_4D0C\_F2D5\_284A4BD0FAD6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -355,7 +355,7 @@ De enumeratie CodeSoortInterventie heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_28C5FD7C\_EE70\_3FFE\_CF60\_292797FDC516 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -394,7 +394,7 @@ De enumeratie CodeTypeInvorderingsmogelijkheid heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_02F0B4B6\_0E78\_D5D8\_FBF3\_2927D49D04EF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -412,8 +412,6 @@ Geen Definitie
 Het enumeratie DefaultEnumeratie kent de volgende waarden:
 
 * **Nader te bepalen**: 
-* **Nader te bepalen**: 
-* **Nader te bepalen**: 
 
 
 De enumeratie DefaultEnumeratie heeft de volgende kenmerken:
@@ -430,7 +428,7 @@ De enumeratie DefaultEnumeratie heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1DD00AE6\_E42A\_D26A\_2D48\_279DAD311BD9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -465,7 +463,7 @@ De enumeratie OnderdeelDienstGevalsrubriek heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1BF2BE80\_EDC4\_87BC\_16F2\_27AD4756C1FA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -504,7 +502,7 @@ De enumeratie OrganisatieSoort heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_19312057\_291D\_E81A\_5E9F\_27CBD31AD09D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -542,7 +540,7 @@ De enumeratie Regeling heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1C1DA017\_81B9\_2C6D\_472E\_270F04EA1656 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -578,7 +576,7 @@ De enumeratie Rekeningtype heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_26EDEDFD\_5254\_4A15\_1FCD\_27988F6C57B3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -629,16 +627,6 @@ Het enumeratie SubCategorieVordering kent de volgende waarden:
 * **Verwijtbare vordering bijzonder bijstand vermogen**: 
 * **Verwijtbare vordering bijzonder bijstand witte inkomsten**: 
 * **Verwijtbare vordering Ioaw**: 
-* **Verwijtbare vordering Ioaw**: 
-* **Verwijtbare vordering Ioaw**: 
-* **Verwijtbare vordering Ioaw**: 
-* **Verwijtbare vordering Ioaw**: 
-* **Verwijtbare vordering Ioaw**: 
-* **Verwijtbare vordering Ioaz**: 
-* **Verwijtbare vordering Ioaz**: 
-* **Verwijtbare vordering Ioaz**: 
-* **Verwijtbare vordering Ioaz**: 
-* **Verwijtbare vordering Ioaz**: 
 * **Verwijtbare vordering Ioaz**: 
 * **Verwijtbare vordering onjuiste opgave woonadres**: 
 * **Verwijtbare vordering overig**: 
@@ -664,7 +652,7 @@ De enumeratie SubCategorieVordering heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1285F5E6\_5076\_C254\_EF25\_275D3054916D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -701,7 +689,7 @@ De enumeratie Verwerkingsstatus heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_12208DB6\_AB42\_0CA7\_E004\_26EBD163AF49 |
     | domein_iv3 |  |
     | domein_dcat |  |

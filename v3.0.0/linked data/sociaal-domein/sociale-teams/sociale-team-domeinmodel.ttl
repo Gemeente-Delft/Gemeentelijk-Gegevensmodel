@@ -944,11 +944,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "datumVaststelling"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_9B45FA92_C999_4dc0_82CB_296FCD1401C9" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociale-teams/sociaalteamdossier> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociale-teams/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociale-teams/sociaalteamdossier/omschrijving> a mim:Attribuutsoort,
         owl:DatatypeProperty ;

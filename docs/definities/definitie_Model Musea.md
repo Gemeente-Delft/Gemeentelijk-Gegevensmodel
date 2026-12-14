@@ -76,7 +76,7 @@ Het model 'Model Musea' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:24:51 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A1C60F39\_3074\_4d1c\_A37D\_5F431F54DF92 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -91,9 +91,9 @@ Attributen van objecttype Activiteit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
-| aantalPersonen | int |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| aantalPersonen | Integer |  |
 
 
 
@@ -114,7 +114,7 @@ Attributen van objecttype Activiteit
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:25:49 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D77AB8CF\_E4B1\_49fd\_BE78\_FE358FF76F13 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -129,8 +129,8 @@ Attributen van objecttype Activiteitsoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -151,7 +151,7 @@ Attributen van objecttype Activiteitsoort
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 10:59:59 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_EA2D32A2\_5ED5\_45c8\_AC33\_57C35981B3BC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -167,8 +167,8 @@ Attributen van objecttype Balieverkoop
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | verkooptijd | DateTime |  |
-| kanaal | AN80 | Verkocht via kassa, online of ander kanaal |
-| aantal | int |  |
+| kanaal | CharacterString | Verkocht via kassa, online of ander kanaal |
+| aantal | Integer |  |
 
 
 
@@ -265,7 +265,7 @@ Attributen van objecttype Belanghebbende
     | author | Arjen |
     | version | 1.0 |
     | created | 2019-08-15 14:08:09 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3F7BCCE5\_7292\_40d6\_A4EB\_21F7B9F25236 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -280,8 +280,8 @@ Attributen van objecttype Belangtype
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -302,7 +302,7 @@ Attributen van objecttype Belangtype
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-15 09:07:44 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_452312FD\_05FB\_4abc\_A48B\_C605F7E3E193 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -320,8 +320,8 @@ Attributen van objecttype Bruikleen
 | datumAanvraag | Date |  |
 | datumStart | Date |  |
 | datumEinde | Date |  |
-| aanvraagDoor | AN80 |  |
-| toestemmingDoor | AN80 |  |
+| aanvraagDoor | CharacterString |  |
+| toestemmingDoor | CharacterString |  |
 
 
 
@@ -342,7 +342,7 @@ Attributen van objecttype Bruikleen
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-15 09:06:40 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6DC28A18\_DF54\_4b92\_A592\_5F717935CA67 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -357,8 +357,8 @@ Attributen van objecttype Collectie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -379,7 +379,7 @@ Attributen van objecttype Collectie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:25:14 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0598561F\_667E\_4926\_9BF5\_66A928358E9F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -394,10 +394,10 @@ Attributen van objecttype Doelgroep
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
-| branch | AN80 |  |
-| segment | AN80 |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| branch | CharacterString |  |
+| segment | CharacterString |  |
 
 
 
@@ -454,7 +454,7 @@ Attributen van objecttype Entreekaart
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-15 09:10:20 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CE85A5E9\_AD75\_40e7\_8EBF\_A484E4CBEEDC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -469,10 +469,10 @@ Attributen van objecttype Incident
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 | datum | Date |  |
-| locatie | AN300 |  |
+| locatie | CharacterString |  |
 
 
 
@@ -493,7 +493,7 @@ Attributen van objecttype Incident
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-15 09:10:04 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_68C42EEA\_6985\_483e\_99E6\_E0F1FB71D622 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -508,7 +508,7 @@ Attributen van objecttype Lener
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| opmerkingen | Text |  |
+| opmerkingen | CharacterString |  |
 
 
 
@@ -529,7 +529,7 @@ Attributen van objecttype Lener
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:23:59 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_48BCF2C2\_609C\_4e4c\_991E\_8BDA80E0C7C7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -544,8 +544,8 @@ Attributen van objecttype Mailing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 | datum | Date |  |
 
 
@@ -567,7 +567,7 @@ Attributen van objecttype Mailing
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-15 09:06:54 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_BBCF9DBE\_70AD\_431c\_B698\_7F0D69D07050 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -582,9 +582,9 @@ Attributen van objecttype Museumobject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| verkrijging | AN300 | Hoe en via wie object is verkregen. Informatie uit de Constituents-tabel. |
-| medium | AN300 | Materiaal waarvan object is vervaardigd |
-| afmeting | AN300 | Omschrijving van afmeting |
+| verkrijging | CharacterString | Hoe en via wie object is verkregen. Informatie uit de Constituents-tabel. |
+| medium | CharacterString | Materiaal waarvan object is vervaardigd |
+| afmeting | CharacterString | Omschrijving van afmeting |
 | bezitVanaf | Date |  |
 | bezitTot | Date |  |
 
@@ -607,7 +607,7 @@ Attributen van objecttype Museumobject
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:23:49 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C73389B7\_7BCD\_4496\_888B\_6ABEE9DE01FB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -622,7 +622,7 @@ Attributen van objecttype Museumrelatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| relatiesoort | AN80 |  |
+| relatiesoort | CharacterString |  |
 
 
 
@@ -643,7 +643,7 @@ Attributen van objecttype Museumrelatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 11:00:37 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2A7D73D7\_87EA\_4b61\_88BB\_F061DDBF52D9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -658,8 +658,8 @@ Attributen van objecttype Omzetgroep
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -680,7 +680,7 @@ Attributen van objecttype Omzetgroep
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 11:21:18 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_BF7BAB5F\_7025\_4792\_8288\_47F5B1C53E95 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -696,8 +696,8 @@ Attributen van objecttype Prijs
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | bedrag | Bedrag |  |
-| datumStart | Datum |  |
-| datumEindeGeldigheid | Datum |  |
+| datumStart | Date |  |
+| datumEindeGeldigheid | Date |  |
 
 
 
@@ -718,7 +718,7 @@ Attributen van objecttype Prijs
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 10:56:04 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_FF566C6B\_077B\_4914\_8AF7\_40EB1EDD388A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -733,12 +733,12 @@ Attributen van objecttype Product
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| omschrijving | AN80 |  |
+| omschrijving | CharacterString |  |
 | prijs | Bedrag |  |
-| datumStart | Datum |  |
-| datumEindeGeldigheid | Datum |  |
-| codeMuseumjaarkaart | AN40 |  |
-| entreekaart | int |  |
+| datumStart | Date |  |
+| datumEindeGeldigheid | Date |  |
+| codeMuseumjaarkaart | CharacterString |  |
+| entreekaart | Integer |  |
 
 
 
@@ -759,7 +759,7 @@ Attributen van objecttype Product
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 11:00:54 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_42EBA101\_3E51\_46d5\_A234\_EC7BA991D3AF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -774,8 +774,8 @@ Attributen van objecttype Productgroep
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -831,7 +831,7 @@ Attributen van objecttype Productie-eenheid
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:23:12 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_3B84D5F0\_FCA3\_47a5\_B90C\_F0834DAD6EBD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -846,15 +846,15 @@ Attributen van objecttype Programma
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 | starttijd | DateTime |  |
 | eindtijd | DateTime |  |
-| prijsExclusiefBTW | bedrag |  |
-| BTW | AN8 |  |
-| locatie | AN80 |  |
-| publiekstaak | AN80 |  |
-| schoolniveau | AN80 |  |
+| prijsExclusiefBTW | Bedrag |  |
+| BTW | CharacterString |  |
+| locatie | CharacterString |  |
+| publiekstaak | CharacterString |  |
+| schoolniveau | CharacterString |  |
 
 
 
@@ -875,7 +875,7 @@ Attributen van objecttype Programma
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:26:00 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_43EF5733\_B976\_4f21\_9906\_5349FD861BB5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -890,8 +890,8 @@ Attributen van objecttype Programmasoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -912,7 +912,7 @@ Attributen van objecttype Programmasoort
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-14 15:02:48 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_11AB7925\_5C96\_4615\_92F6\_4055935221A0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -927,11 +927,11 @@ Attributen van objecttype Reservering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aantal | int |  |
-| tijdVanaf | Datetime |  |
-| tijdTot | Datetime |  |
-| totaalprijs | bedrag | Bedrah exclusief BTW |
-| BTW | AN8 |  |
+| aantal | Integer |  |
+| tijdVanaf | DateTime |  |
+| tijdTot | DateTime |  |
+| totaalprijs | Bedrag | Bedrah exclusief BTW |
+| BTW | CharacterString |  |
 
 
 
@@ -952,7 +952,7 @@ Attributen van objecttype Reservering
     | author | Arjen |
     | version | 1.0 |
     | created | 2019-08-19 11:14:50 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_78C6EB53\_77EB\_4e9a\_B012\_E9CD989BDD06 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -967,8 +967,8 @@ Attributen van objecttype Rol
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -989,7 +989,7 @@ Attributen van objecttype Rol
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:22:59 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2EE54C3D\_0D8B\_440e\_A4A4\_031273313901 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1004,10 +1004,10 @@ Attributen van objecttype Rondleiding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
-| starttijd | Datetime |  |
-| eindtijd | Datetime |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| starttijd | DateTime |  |
+| eindtijd | DateTime |  |
 
 
 
@@ -1028,7 +1028,7 @@ Attributen van objecttype Rondleiding
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-15 10:58:21 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E5566AF6\_3D43\_4b2f\_B658\_F67F6C1C511D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1043,7 +1043,7 @@ Attributen van objecttype Samensteller
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| rol | AN80 |  |
+| rol | CharacterString |  |
 
 
 
@@ -1064,7 +1064,7 @@ Attributen van objecttype Samensteller
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-15 09:09:49 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_98F3132E\_F97A\_4f49\_B4F5\_28618BB693F8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1079,9 +1079,9 @@ Attributen van objecttype Standplaats
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| beschrijving | AN300 |  |
-| adres | An50 |  |
-| naamInstelling | AN80 |  |
+| beschrijving | CharacterString |  |
+| adres | CharacterString |  |
+| naamInstelling | CharacterString |  |
 
 
 
@@ -1102,7 +1102,7 @@ Attributen van objecttype Standplaats
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-14 15:30:28 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_069C9894\_5E07\_4c95\_AC28\_EB4A5EBFD165 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1117,11 +1117,11 @@ Attributen van objecttype Tentoonstelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| titel | AN80 |  |
-| omschrijving | Text |  |
+| titel | CharacterString |  |
+| omschrijving | CharacterString |  |
 | datumStart | Date |  |
 | datumEinde | Date |  |
-| subtitel | AN200 |  |
+| subtitel | CharacterString |  |
 
 
 
@@ -1142,7 +1142,7 @@ Attributen van objecttype Tentoonstelling
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:22:46 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8D3666E3\_F2DA\_4cba\_BF67\_EFED9AAD97CC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1157,9 +1157,9 @@ Attributen van objecttype Voorziening
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
-| aantalBeschikbaar | int |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| aantalBeschikbaar | Integer |  |
 
 
 
@@ -1215,7 +1215,7 @@ Attributen van objecttype Winkelverkoopgroep
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 11:00:25 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_9D19BC40\_5EED\_408d\_AFA3\_7C16F8E7E65F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1230,9 +1230,9 @@ Attributen van objecttype Winkelvoorraaditem
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aantal | int |  |
-| locatie | AN80 |  |
-| aantalInBestelling | int |  |
+| aantal | Integer |  |
+| locatie | CharacterString |  |
+| aantalInBestelling | Integer |  |
 | datumLeveringBestelling | Date |  |
 
 
@@ -1254,7 +1254,7 @@ Attributen van objecttype Winkelvoorraaditem
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:22:35 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6850BC5E\_444E\_4d33\_A8A7\_9B345502E275 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1269,10 +1269,10 @@ Attributen van objecttype Zaal
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
-| capaciteit | int |  |
-| nummer | int |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| capaciteit | Integer |  |
+| nummer | Integer |  |
 
 
 

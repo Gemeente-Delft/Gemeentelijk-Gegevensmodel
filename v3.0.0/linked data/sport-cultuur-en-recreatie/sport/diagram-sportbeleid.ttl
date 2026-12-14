@@ -918,6 +918,7 @@ kapitaalvennootschap zijn binnen of buiten de E.E.R."""@nl ;
         owl:DatatypeProperty ;
     rdfs:label "klokurenOnderwijs"@nl ;
     mim:definitie "Aantal klokuren per week"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/binnenlocatie/klokurenonderwijs"^^xsd:anyURI ;
@@ -928,17 +929,18 @@ kapitaalvennootschap zijn binnen of buiten de E.E.R."""@nl ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "klokurenOnderwijs"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Real ;
     dcterms:identifier "EAID_3A1FC714_21E8_4595_A47E_7DA39712E338" ;
     rdfs:comment "Aantal klokuren per week"@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/binnenlocatie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:double .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/binnenlocatie/klokurenverenigingen> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "klokurenVerenigingen"@nl ;
     mim:definitie "aantal klokuren per week"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/binnenlocatie/klokurenverenigingen"^^xsd:anyURI ;
@@ -949,12 +951,12 @@ kapitaalvennootschap zijn binnen of buiten de E.E.R."""@nl ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "klokurenVerenigingen"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Real ;
     dcterms:identifier "EAID_9C245010_A095_4788_99CF_ECD52F21B21D" ;
     rdfs:comment "aantal klokuren per week"@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/binnenlocatie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:double .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/binnenlocatie/locatie> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1125,11 +1127,11 @@ kapitaalvennootschap zijn binnen of buiten de E.E.R."""@nl ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "aantalNormTeams"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Real ;
     dcterms:identifier "EAID_43F42B1B_DBA9_4e92_9473_EAA4A6177B9C" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/sportvereniging> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:double .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/sportvereniging/adres> a mim:Gegevensgroep,
         owl:ObjectProperty ;

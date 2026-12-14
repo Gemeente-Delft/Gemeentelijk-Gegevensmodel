@@ -48,7 +48,7 @@ Het model 'Model Erfgoed Generiek' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-15 11:32:27 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_71A5C565\_C2CC\_495f\_910A\_76C199C6AF0E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -63,10 +63,10 @@ Attributen van objecttype Erfgoed Object
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| titel | AN80 |  |
-| omschrijving | Text |  |
-| dateringVanaf | int |  |
-| dateringTot | int |  |
+| titel | CharacterString |  |
+| omschrijving | CharacterString |  |
+| dateringVanaf | Integer |  |
+| dateringTot | Integer |  |
 
 
 
@@ -87,7 +87,7 @@ Attributen van objecttype Erfgoed Object
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-15 11:08:20 |
-    | modified | 2026-10-28 19:09:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3BBB3264\_592A\_4d8c\_A741\_C2A3C38E3932 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -102,12 +102,12 @@ Attributen van objecttype Historisch Persoon
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
+| naam | CharacterString |  |
 | datumGeboorte | Date |  |
 | datumOverlijden | Date |  |
-| omschrijving | Text |  |
-| woondeOp | AN50 |  |
-| beroep | AN200 |  |
+| omschrijving | CharacterString |  |
+| woondeOp | CharacterString |  |
+| beroep | CharacterString |  |
 | publiekToegankelijk | Boolean |  |
 
 
@@ -129,7 +129,7 @@ Attributen van objecttype Historisch Persoon
     | author | Arjen |
     | version | 1.0 |
     | created | 2019-08-15 11:35:12 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_4A1697B7\_534B\_4dc2\_A5A2\_8C13E7DA24B2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -144,8 +144,8 @@ Attributen van objecttype Historische Rol
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -166,7 +166,7 @@ Attributen van objecttype Historische Rol
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-15 13:21:48 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_65792171\_62FA\_4c35\_930A\_8B9C999ADC14 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -181,8 +181,8 @@ Attributen van objecttype Objectclassificatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 

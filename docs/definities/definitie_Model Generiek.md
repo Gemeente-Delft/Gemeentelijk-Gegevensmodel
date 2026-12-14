@@ -53,7 +53,7 @@ Het model 'Model Generiek' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-09 14:47:49 |
-    | modified | 2025-12-22 15:27:00 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7FE4B466\_B051\_4068\_9ED1\_6E60C3B2DBAD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -68,13 +68,13 @@ Attributen van objecttype Foto
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| bestandsnaam | AN200 |  |
-| bestandstype | AN80 |  |
+| bestandsnaam | CharacterString |  |
+| bestandstype | CharacterString |  |
 | datumtijd | DateTime |  |
-| bestandsgrootte | int | Bestandsgrootte in bytes |
-| pixelsX | int |  |
-| pixelsY | int |  |
-| locatie | Point |  |
+| bestandsgrootte | Integer | Bestandsgrootte in bytes |
+| pixelsX | Integer |  |
+| pixelsY | Integer |  |
+| locatie | GM_Point |  |
 
 
 
@@ -95,7 +95,7 @@ Attributen van objecttype Foto
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-22 09:39:03 |
-    | modified | 2025-12-22 15:27:00 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0303A7A4\_EF51\_4262\_AEE0\_642FA5064807 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -110,7 +110,7 @@ Attributen van objecttype Gebied
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| gebiedsAanduiding | MultiSurface |  |
+| gebiedsAanduiding | GM_MultiSurface |  |
 
 
 
@@ -166,7 +166,7 @@ Attributen van objecttype Gebiedengroep
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-22 09:38:52 |
-    | modified | 2025-12-22 15:27:00 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_FAB83AD1\_DC8C\_4f78\_B54F\_33466EB9B139 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -181,7 +181,7 @@ Attributen van objecttype Lijn
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| lijnLocatie | Lijn |  |
+| lijnLocatie | GM_Curve |  |
 
 
 
@@ -237,7 +237,7 @@ Attributen van objecttype Lijnengroep
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-22 09:37:55 |
-    | modified | 2025-12-22 15:27:00 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_79284529\_B817\_4e3f\_BE51\_AEAFC60BDE44 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -252,9 +252,9 @@ Attributen van objecttype Locatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| hoogte | int | Hoogte in meters. Negatief is onder het maaiveld en positief boven het maaiveld |
-| NEN3610ID | AN80 |  |
+| naam | CharacterString |  |
+| hoogte | Integer | Hoogte in meters. Negatief is onder het maaiveld en positief boven het maaiveld |
+| NEN3610ID | CharacterString |  |
 
 
 
@@ -275,7 +275,7 @@ Attributen van objecttype Locatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-22 09:38:45 |
-    | modified | 2025-12-22 15:27:00 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_20437683\_6777\_4c7b\_B44B\_1E3A216239AA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -290,7 +290,7 @@ Attributen van objecttype Punt
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| puntLocatie | Punt |  |
+| puntLocatie | GM_Point |  |
 
 
 
@@ -346,7 +346,7 @@ Attributen van objecttype Puntengroep
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 16:20:58 |
-    | modified | 2025-12-22 15:27:00 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_435883D2\_C399\_4590\_B4F5\_B07111103484 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -362,9 +362,9 @@ Attributen van objecttype Video-opname
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datumtijd | DateTime |  |
-| lengte | int |  |
-| videoformaat | AN80 |  |
-| bestandsgrootte | int |  |
+| lengte | Integer |  |
+| videoformaat | CharacterString |  |
+| bestandsgrootte | Integer |  |
 
 
 

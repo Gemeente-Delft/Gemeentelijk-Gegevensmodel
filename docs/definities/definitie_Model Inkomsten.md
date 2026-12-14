@@ -79,7 +79,7 @@ Het model 'Model Inkomsten' kent de volgende objecttypen:
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0CAB2134\_E295\_ADCD\_A732\_293A6ED5D9E0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -310,7 +310,7 @@ Attributen van objecttype Draagkracht
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0de9912b\_3c6f\_4d8a\_b2b1\_67de0c81ae16 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -499,7 +499,7 @@ Attributen van objecttype Hobby
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_2235FE95\_D319\_96D3\_FC70\_293A52BBE934 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -616,7 +616,7 @@ Attributen van objecttype Inkomstenvermindering
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_98746714\_07f9\_4942\_b7d1\_096f9631f90f |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -722,7 +722,7 @@ Attributen van objecttype Maaltijdvergoeding
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1DB40092\_C231\_63A1\_27BE\_2685FBFA9223 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1348,7 +1348,7 @@ Attributen van objecttype Verlaging door maatregel
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1DC195DD\_888E\_945B\_4A20\_2A2CB3694D4C |
     | domein_iv3 |  |
     | domein_dcat |  |

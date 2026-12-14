@@ -58,7 +58,7 @@ De enumeratie CdRedenAanvraagANWaangevraagd heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_16D70DCB\_ADAE\_1D4B\_065F\_2791D2EE5361 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -93,7 +93,7 @@ De enumeratie CdRedenAanvraagANWafgewezenReden heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1E48F987\_BB6E\_194A\_A2A2\_2791D2EECDD8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -128,7 +128,7 @@ De enumeratie CdRedenAanvraagContractperiode heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_05071C48\_F6F1\_A2DE\_C193\_2791D2EEEDFF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -164,7 +164,7 @@ De enumeratie CdRedenAanvraagEindeBijstand heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_235B7FF0\_0087\_835B\_285C\_2791D2EEA0E5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -203,7 +203,7 @@ De enumeratie CdRedenAanvraagEindeEigenBedrijf heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_17A54767\_6D53\_9083\_363F\_2791D2EE4726 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -241,7 +241,7 @@ De enumeratie CdRedenAanvraagEindeUitkering heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_2375A0C0\_C734\_755C\_A040\_2791D2EEEF81 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -279,7 +279,7 @@ De enumeratie CdRedenAanvraagEindeUitkeringReden heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_200BB9AA\_AB7A\_F280\_7AF9\_2791D2EEF8EB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -319,7 +319,7 @@ De enumeratie CdRedenAanvraagEindeWerk heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_173D36D8\_65AF\_B608\_F9E9\_2791D2EE3F81 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -361,7 +361,7 @@ De enumeratie CdRedenAanvraagOnvoldoendeInkomen heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1D4B1D0E\_B2A5\_67BD\_7B02\_2791D2EED98F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -396,7 +396,7 @@ De enumeratie CdRedenAanvraagVerblijfstatus heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0EDFBAB2\_9F43\_23A5\_C20B\_2791D2EE9434 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -432,7 +432,7 @@ De enumeratie CdRedenAanvraagWijzigingGezin heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1043B2C4\_4DF2\_6A93\_E44A\_2791D2EE7852 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -469,7 +469,7 @@ De enumeratie CdRedenAanvraagWwafgewezen heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0F9452B3\_CDCE\_D350\_3125\_2791D2EE3C92 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -506,7 +506,7 @@ De enumeratie CdRedenAanvraagWWgevraagd heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_05642845\_E84B\_8598\_150E\_2791D2EEA098 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -541,7 +541,7 @@ De enumeratie CdRedenAanvraagZelfstandige heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0EFB1635\_A6A8\_D10E\_CF08\_2791D2EE0D95 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -578,7 +578,7 @@ De enumeratie CodeRedenAfwijkendeStartdatum heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_7adc83f9\_0bb5\_4665\_a2ca\_bd3ebfdf0669 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -615,7 +615,7 @@ De enumeratie RedenKwijtscheldingVordering heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_63ede881\_e81f\_4445\_9e93\_7180d30a2390 |
     | domein_iv3 |  |
     | domein_dcat |  |

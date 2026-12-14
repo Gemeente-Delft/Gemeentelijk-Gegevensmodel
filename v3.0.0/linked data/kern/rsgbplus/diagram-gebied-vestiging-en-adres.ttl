@@ -1870,12 +1870,12 @@ Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG 
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde false ;
     mim:naam "datumEinde"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_BBE22FEB_797B_479d_80AC_97CD03396319" ;
     rdfs:comment "De datum waarop de object in de BAG formeel is ingetrokken."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/wijk> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/wijk/datumingang> a mim:Attribuutsoort,
         owl:DatatypeProperty ;

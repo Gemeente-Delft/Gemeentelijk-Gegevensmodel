@@ -944,6 +944,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/code> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "code"@nl ;
+    mim:definitie "Het factuurnummer: het unieke nummer waaronder de factuur is uitgegeven."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/code"^^xsd:anyURI ;
@@ -957,6 +958,7 @@
     mim:naam "code"@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_B077B7C0_6182_4e52_B6A2_72080AA83B45" ;
+    rdfs:comment "Het factuurnummer: het unieke nummer waaronder de factuur is uitgegeven."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
     rdfs:range xsd:string .
@@ -1021,6 +1023,72 @@
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
     rdfs:range xsd:decimal .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurstatus> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "factuurstatus"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De status van de factuur, bijvoorbeeld concept, geaccordeerd, geexporteerd, betaald."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurstatus"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "factuurstatus"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_97BAFD72_5025_4bf0_AB5A_EEF081FF5A68" ;
+    rdfs:comment "De status van de factuur, bijvoorbeeld concept, geaccordeerd, geexporteerd, betaald."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geaccordeerdop> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "geaccordeerdOp"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De datum waarop de factuur is geaccordeerd."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geaccordeerdop"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "geaccordeerdOp"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_C28292CB_B476_48fa_A5BC_F41A8D71C374" ;
+    rdfs:comment "De datum waarop de factuur is geaccordeerd."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:date .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geexporteerdop> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "geexporteerdOp"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De datum waarop de factuur(gegevens) zijn geexporteerd naar het financiele systeem."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geexporteerdop"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "geexporteerdOp"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_60AEA874_BEA1_4B2B_80B4_60D3BFFD7652" ;
+    rdfs:comment "De datum waarop de factuur(gegevens) zijn geexporteerd naar het financiele systeem."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/omschrijving> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -2496,13 +2564,16 @@
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/datumfactuur>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragbtw>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragexclusiefbtw>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurstatus>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geaccordeerdop>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geexporteerdop>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/omschrijving> ;
-    mim:definitie "Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten."@nl ;
+    mim:definitie "Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten. Dit kan een inkoopfactuur (van een leverancier) of een verkoopfactuur (aan een debiteur, bijvoorbeeld voor leges) zijn."@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Factuur"@nl ;
     dcterms:identifier "EAID_E1DA56C3_6ECA_4ec9_8CF4_FC57E1C43102" ;
-    rdfs:comment "Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten."@nl ;
+    rdfs:comment "Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten. Dit kan een inkoopfactuur (van een leverancier) of een verkoopfactuur (aan een debiteur, bijvoorbeeld voor leges) zijn."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/mutatie> a mim:Objecttype,

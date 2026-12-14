@@ -99,7 +99,7 @@ Attributen van objecttype Archeologiebesluit
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-11-26 16:14:39 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2C230EE7\_036D\_48be\_B82A\_FF45598170F7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -114,34 +114,34 @@ Attributen van objecttype Artefact
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| projectCD | AN20 |  |
-| putnummer | AN20 |  |
-| vondstnummer | An20 |  |
-| artefectnummer | AN20 |  |
-| datering | AN40 |  |
-| maten | AN80 |  |
-| type | AN80 |  |
-| beschrijving | text |  |
-| determinatieniveau | AN40 |  |
-| naam | AN40 |  |
-| doosnummer | AN40 |  |
-| tekeningnummer | AN200 |  |
-| dianummer | AN200 |  |
-| fotonummer | AN200 |  |
-| restauratieWenselijk | boolean |  |
-| exposabel | boolean |  |
-| conserveren | boolean |  |
-| key | AN40 |  |
-| keyPut | AN40 |  |
-| keyMagazijnplaatsing | AN40 |  |
-| keyDoos | AN40 |  |
-| dateringComplex | AN20 |  |
-| opmerkingen | text |  |
-| functie | AN80 |  |
-| origine | An80 |  |
-| literatuur | AN200 |  |
-| herkomst | AN80 |  |
-| keyVondst | An40 |  |
+| projectCD | CharacterString |  |
+| putnummer | CharacterString |  |
+| vondstnummer | CharacterString |  |
+| artefectnummer | CharacterString |  |
+| datering | CharacterString |  |
+| maten | CharacterString |  |
+| type | CharacterString |  |
+| beschrijving | CharacterString |  |
+| determinatieniveau | CharacterString |  |
+| naam | CharacterString |  |
+| doosnummer | CharacterString |  |
+| tekeningnummer | CharacterString |  |
+| dianummer | CharacterString |  |
+| fotonummer | CharacterString |  |
+| restauratieWenselijk | Boolean |  |
+| exposabel | Boolean |  |
+| conserveren | Boolean |  |
+| key | CharacterString |  |
+| keyPut | CharacterString |  |
+| keyMagazijnplaatsing | CharacterString |  |
+| keyDoos | CharacterString |  |
+| dateringComplex | CharacterString |  |
+| opmerkingen | CharacterString |  |
+| functie | CharacterString |  |
+| origine | CharacterString |  |
+| literatuur | CharacterString |  |
+| herkomst | CharacterString |  |
+| keyVondst | CharacterString |  |
 
 
 
@@ -162,7 +162,7 @@ Attributen van objecttype Artefact
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-06 15:02:51 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_67CF25EB\_EBB0\_4185\_8171\_1F9DD3B5D212 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -177,9 +177,9 @@ Attributen van objecttype Artefactsoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN8 |  |
-| naam | AN200 |  |
-| omschrijving | text |  |
+| code | CharacterString |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -238,7 +238,7 @@ Attributen van objecttype boring
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-21 22:07:15 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_703CAFCF\_FDC0\_4861\_AA76\_1692303DE7BE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -253,12 +253,12 @@ Attributen van objecttype Doos
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| projectCD | AN40 |  |
-| doosnummer | An40 |  |
-| inhoud | text |  |
-| herkomst | AN200 |  |
-| key | AN40 |  |
-| keyMagazijnlocatie | AN40 |  |
+| projectCD | CharacterString |  |
+| doosnummer | CharacterString |  |
+| inhoud | CharacterString |  |
+| herkomst | CharacterString |  |
+| key | CharacterString |  |
+| keyMagazijnlocatie | CharacterString |  |
 
 
 
@@ -279,7 +279,7 @@ Attributen van objecttype Doos
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-06 16:12:42 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F28DDE36\_7BE4\_45f7\_A820\_FFF0261CAA4E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -294,9 +294,9 @@ Attributen van objecttype Kaart
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| omschrijving | text |  |
-| content | BLOB |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| content | Blob |  |
 
 
 
@@ -317,7 +317,7 @@ Attributen van objecttype Kaart
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2018-06-06 15:08:13 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F25EE5A8\_2CF4\_498b\_8DAD\_8EEE48FAF3A5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -332,7 +332,7 @@ Attributen van objecttype locatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| locatiePunt | Point |  |
+| locatiePunt | GM_Point |  |
 
 
 
@@ -353,7 +353,7 @@ Attributen van objecttype locatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-05 16:18:27 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_4C1543FD\_250B\_4291\_9B23\_BC9D3D9C0C4A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -368,10 +368,10 @@ Attributen van objecttype Magazijnlocatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| vaknummer | AN8 |  |
-| volgletter | AN8 |  |
-| key | AN20 |  |
-| stelling | AN8 |  |
+| vaknummer | CharacterString |  |
+| volgletter | CharacterString |  |
+| key | CharacterString |  |
+| stelling | CharacterString |  |
 
 
 
@@ -392,7 +392,7 @@ Attributen van objecttype Magazijnlocatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-05 16:22:28 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F954FB72\_AE88\_4a0e\_A3D8\_555FCF8D9C9F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -407,14 +407,14 @@ Attributen van objecttype Magazijnplaatsing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| uitgeleend | boolean |  |
-| beschrijving | Text |  |
+| uitgeleend | Boolean |  |
+| beschrijving | CharacterString |  |
 | datumGeplaatst | Date |  |
-| key | AN40 |  |
-| keyDoos | AN40 |  |
-| keyMagazijnlocatie | AN40 |  |
-| projectCD | An40 |  |
-| herkomst | AN250 |  |
+| key | CharacterString |  |
+| keyDoos | CharacterString |  |
+| keyMagazijnlocatie | CharacterString |  |
+| projectCD | CharacterString |  |
+| herkomst | CharacterString |  |
 
 
 
@@ -435,7 +435,7 @@ Attributen van objecttype Magazijnplaatsing
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-06 15:00:39 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E42A32F7\_262F\_4005\_9EB9\_4674B76E8825 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -450,17 +450,17 @@ Attributen van objecttype Project
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| projectCD | AN40 |  |
-| naam | AN80 |  |
+| projectCD | CharacterString |  |
+| naam | CharacterString |  |
 | datumStart | Date |  |
 | datumEinde | Date |  |
-| naamcode | AN40 |  |
-| toponiem | AN80 |  |
-| locatie | Point |  |
-| coordinaten | Point |  |
-| jaarVan | N4 |  |
-| jaarTot | N4 |  |
-| trefwoorden | AN250 |  |
+| naamcode | CharacterString |  |
+| toponiem | CharacterString |  |
+| locatie | GM_Point |  |
+| coordinaten | GM_Point |  |
+| jaarVan | Integer |  |
+| jaarTot | Integer |  |
+| trefwoorden | CharacterString |  |
 
 
 
@@ -481,7 +481,7 @@ Attributen van objecttype Project
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-06 15:01:44 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_17286CE1\_21F2\_454b\_95A6\_3E4C0C6E2453 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -496,9 +496,9 @@ Attributen van objecttype Put
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| projectCD | AN40 |  |
-| putnummer | AN40 |  |
-| key | AN40 |  |
+| projectCD | CharacterString |  |
+| putnummer | CharacterString |  |
+| key | CharacterString |  |
 
 
 
@@ -519,7 +519,7 @@ Attributen van objecttype Put
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-06-06 15:02:07 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_14939C33\_2DCE\_41bf\_A2BE\_FF1EDD292FE7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -534,19 +534,19 @@ Attributen van objecttype Spoor
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| projectCD | AN40 |  |
-| putnummer | AN40 |  |
-| vlaknummer | AN40 |  |
-| spoornummer | AN40 |  |
-| hoogteBoven | AN20 |  |
-| hoogteOnder | AN20 |  |
-| aard | AN80 |  |
-| datering | AN20 |  |
+| projectCD | CharacterString |  |
+| putnummer | CharacterString |  |
+| vlaknummer | CharacterString |  |
+| spoornummer | CharacterString |  |
+| hoogteBoven | CharacterString |  |
+| hoogteOnder | CharacterString |  |
+| aard | CharacterString |  |
+| datering | CharacterString |  |
 | datum | Date |  |
-| vorm | AN20 |  |
-| beschrijving | text |  |
-| key | AN40 |  |
-| keyVlak | AN40 |  |
+| vorm | CharacterString |  |
+| beschrijving | CharacterString |  |
+| key | CharacterString |  |
+| keyVlak | CharacterString |  |
 
 
 
@@ -567,7 +567,7 @@ Attributen van objecttype Spoor
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-11-21 22:06:59 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_382D408F\_41A3\_49d2\_9F66\_DFFA6C75590D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -582,8 +582,8 @@ Attributen van objecttype Stelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| stellingcode | AN2 |  |
-| inhoud | text |  |
+| stellingcode | CharacterString |  |
+| inhoud | CharacterString |  |
 
 
 
@@ -604,7 +604,7 @@ Attributen van objecttype Stelling
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-11-21 22:13:10 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_84DED9A9\_2D33\_4a77\_94F2\_29657024590F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -619,20 +619,20 @@ Attributen van objecttype Vindplaats
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| projectcode | AN20 |  |
-| locatie | Point |  |
-| vindplaatsOmschrijving | AN40 |  |
-| gemeente | AN40 |  |
-| datering | AN40 |  |
-| begindatering | AN40 |  |
-| einddatering | AN40 |  |
-| aard | AN20 |  |
-| onderzoek | text |  |
-| mobilia | AN40 |  |
-| depot | AN40 |  |
-| documentatie | AN200 |  |
-| bibliografie | AN200 |  |
-| beschrijving | text |  |
+| projectcode | CharacterString |  |
+| locatie | GM_Point |  |
+| vindplaatsOmschrijving | CharacterString |  |
+| gemeente | CharacterString |  |
+| datering | CharacterString |  |
+| begindatering | CharacterString |  |
+| einddatering | CharacterString |  |
+| aard | CharacterString |  |
+| onderzoek | CharacterString |  |
+| mobilia | CharacterString |  |
+| depot | CharacterString |  |
+| documentatie | CharacterString |  |
+| bibliografie | CharacterString |  |
+| beschrijving | CharacterString |  |
 
 
 
@@ -653,7 +653,7 @@ Attributen van objecttype Vindplaats
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-06 15:01:55 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0644BD52\_8C2B\_462d\_94B9\_9C99908952F5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -668,13 +668,13 @@ Attributen van objecttype Vlak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| projectCD | AN20 |  |
-| putnummer | AN20 |  |
-| vlaknummer | AN20 |  |
-| diepteVan | N3 |  |
-| diepteTot | N3 |  |
-| key | AN40 |  |
-| keyPut | AN40 |  |
+| projectCD | CharacterString |  |
+| putnummer | CharacterString |  |
+| vlaknummer | CharacterString |  |
+| diepteVan | Integer |  |
+| diepteTot | Integer |  |
+| key | CharacterString |  |
+| keyPut | CharacterString |  |
 
 
 
@@ -695,7 +695,7 @@ Attributen van objecttype Vlak
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-06-06 15:02:35 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F8283401\_70F8\_41b8\_A97C\_32A9074AD4B1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -710,19 +710,19 @@ Attributen van objecttype Vondst
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| projectCD | AN20 |  |
-| vondstnummer | AN20 |  |
-| putnummer | AN20 |  |
-| vlaknummer | AN20 |  |
-| spoornummer | AN20 |  |
-| vullingnummer | AN20 |  |
-| omstandigheden | text |  |
-| omschrijving | text |  |
-| key | AN40 |  |
-| keyVulling | AN40 |  |
+| projectCD | CharacterString |  |
+| vondstnummer | CharacterString |  |
+| putnummer | CharacterString |  |
+| vlaknummer | CharacterString |  |
+| spoornummer | CharacterString |  |
+| vullingnummer | CharacterString |  |
+| omstandigheden | CharacterString |  |
+| omschrijving | CharacterString |  |
+| key | CharacterString |  |
+| keyVulling | CharacterString |  |
 | datum | Date |  |
-| XCoordinaat | int |  |
-| YCoordinaat | int |  |
+| XCoordinaat | Integer |  |
+| YCoordinaat | Integer |  |
 
 
 
@@ -743,7 +743,7 @@ Attributen van objecttype Vondst
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-06-06 15:02:19 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8417459E\_2193\_44a2\_A1AC\_38C39EA93CBF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -758,16 +758,16 @@ Attributen van objecttype Vulling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| projectCD | AN20 |  |
-| putnummer | An20 |  |
-| vlaknummer | AN20 |  |
-| spoornummer | AN20 |  |
-| vullingnummer | AN20 |  |
-| grondsoort | AN80 |  |
-| kleur | AN80 |  |
-| structuur | AN80 |  |
-| key | AN40 |  |
-| keySpoor | AN40 |  |
+| projectCD | CharacterString |  |
+| putnummer | CharacterString |  |
+| vlaknummer | CharacterString |  |
+| spoornummer | CharacterString |  |
+| vullingnummer | CharacterString |  |
+| grondsoort | CharacterString |  |
+| kleur | CharacterString |  |
+| structuur | CharacterString |  |
+| key | CharacterString |  |
+| keySpoor | CharacterString |  |
 
 
 

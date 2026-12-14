@@ -73,7 +73,7 @@ Het model 'Model Terug- en invordering' kent de volgende objecttypen:
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_196161F4\_8372\_6334\_AF08\_263C236F7A38 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -89,9 +89,9 @@ Attributen van objecttype Aflossing
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Aflossingskenmerk | CharacterString |  |
-| Bedrag | CharacterString |  |
-| Boekingsdatum | CharacterString |  |
-| Ontvangstdatum | CharacterString |  |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
+| Ontvangstdatum | Date |  |
 
 
 
@@ -112,7 +112,7 @@ Attributen van objecttype Aflossing
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0F06241B\_EBEF\_4053\_33E4\_263C236F76FC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -127,11 +127,11 @@ Attributen van objecttype Aflossingsafspraak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Bedrag | CharacterString |  |
-| Einddatum | CharacterString |  |
+| Bedrag | Bedrag |  |
+| Einddatum | Date |  |
 | Indicatie inclusief vakantiegeld | StdIndJN |  |
 | Periodiek | CdPeriode |  |
-| Startdatum | CharacterString |  |
+| Startdatum | Date |  |
 
 
 
@@ -152,7 +152,7 @@ Attributen van objecttype Aflossingsafspraak
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_234EB82E\_9EC6\_5904\_2634\_263C0A957ADF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -168,8 +168,8 @@ Attributen van objecttype Aflossingsplan
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Aflossingskenmerk | CharacterString |  |
-| Einddatum | CharacterString |  |
-| Startdatum | CharacterString |  |
+| Einddatum | Date |  |
+| Startdatum | Date |  |
 
 
 
@@ -190,7 +190,7 @@ Attributen van objecttype Aflossingsplan
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_c0026057\_03ab\_4e5b\_a021\_aa9175c4078c |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -206,7 +206,7 @@ Attributen van objecttype Afschrijving
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Aanmaakdatum | Date |  |
-| Reden afschrijving | Date |  |
+| Reden afschrijving | CharacterString |  |
 
 
 
@@ -227,7 +227,7 @@ Attributen van objecttype Afschrijving
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1D10018E\_888E\_945B\_4A20\_293102BE4D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -242,8 +242,8 @@ Attributen van objecttype Betaalcomponent
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Bedrag | bedrag |  |
-| Boekingsdatum | bedrag |  |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
 
 
 
@@ -299,7 +299,7 @@ Attributen van objecttype Boetevordering
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1CE90960\_888E\_945B\_4A20\_28F9C71E4D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -336,7 +336,7 @@ Attributen van objecttype Conservatoir beslag
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1B73F18A\_888E\_945B\_4A20\_26E8FA774D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -351,8 +351,8 @@ Attributen van objecttype Correctie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Bedrag | Geldbedrag |  |
-| Boekingsdatum | Geldbedrag |  |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
 | Reden | CdRedenAanvraagReden |  |
 
 
@@ -374,7 +374,7 @@ Attributen van objecttype Correctie
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_107E216A\_17F2\_DFCA\_EAFE\_263C7FFC912E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -390,7 +390,7 @@ Attributen van objecttype Debiteur
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Eigen kenmerk | CharacterString |  |
-| Opvoerdatum | CharacterString |  |
+| Opvoerdatum | Date |  |
 | Soort debiteur | CodeSoortDebiteur |  |
 
 
@@ -447,7 +447,7 @@ Attributen van objecttype Incassokostenvordering
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1BCE2533\_656D\_D59B\_6ECD\_28FC06D8D601 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -485,7 +485,7 @@ Attributen van objecttype Interventie
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0897E8F8\_77FF\_DE35\_D40E\_28FC069F6910 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -500,7 +500,7 @@ Attributen van objecttype Interventieverzoek
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Verzoekdatum | CharacterString |  |
+| Verzoekdatum | Date |  |
 
 
 
@@ -521,7 +521,7 @@ Attributen van objecttype Interventieverzoek
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0A9D7FDF\_4271\_2DBE\_58D2\_28F9CE6C00A4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -536,13 +536,13 @@ Attributen van objecttype Invorderingsbasis
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Aflossingscapaciteit | Geldbedrag |  |
-| Beslagvrije voet | Geldbedrag |  |
+| Aflossingscapaciteit | Bedrag |  |
+| Beslagvrije voet | Bedrag |  |
 | Invorderingsmogelijkheid | StdIndJN |  |
 | Type invorderingsmogelijkheid | CodeTypeInvorderingsmogelijkheid |  |
-| Vaststeldatum aflossingscapaciteit | Geldbedrag |  |
-| Vaststeldatum beslagvrije voet | Geldbedrag |  |
-| Vaststeldatum invorderingsmogelijkheid | Geldbedrag |  |
+| Vaststeldatum aflossingscapaciteit | Date |  |
+| Vaststeldatum beslagvrije voet | Date |  |
+| Vaststeldatum invorderingsmogelijkheid | Date |  |
 
 
 
@@ -563,7 +563,7 @@ Attributen van objecttype Invorderingsbasis
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_d3335b08\_9b4b\_4e55\_b507\_0e1d481f1409 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -578,8 +578,8 @@ Attributen van objecttype Krediethypotheek
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Bedrag | Geldbedrag |  |
-| Vestigingsdatum | Geldbedrag |  |
+| Bedrag | Bedrag |  |
+| Vestigingsdatum | Date |  |
 
 
 
@@ -635,7 +635,7 @@ Attributen van objecttype Krediethypotheekvordering
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1127D07A\_473D\_2912\_29AE\_2ABDF0E8A586 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -650,9 +650,9 @@ Attributen van objecttype Kwijtschelding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Bedrag | Geldbedrag |  |
-| Boekingsdatum | Geldbedrag |  |
-| Reden | Geldbedrag |  |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
+| Reden | RedenKwijtscheldingVordering |  |
 
 
 
@@ -673,7 +673,7 @@ Attributen van objecttype Kwijtschelding
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_18090A2C\_CED1\_0A51\_0DFD\_294370D99076 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -689,9 +689,9 @@ Attributen van objecttype Leenbijstand
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Aflossingskenmerk | CharacterString |  |
-| Bedrag | CharacterString |  |
-| Boekingsdatum | CharacterString |  |
-| Ontvangstdatum | CharacterString |  |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
+| Ontvangstdatum | Date |  |
 
 
 
@@ -782,7 +782,7 @@ Attributen van objecttype Loonbeslagafspraak
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0DF4970C\_7D69\_27D9\_7976\_263C0A6C41DC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -855,7 +855,7 @@ Attributen van objecttype Rentevordering
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_167B47ED\_CED1\_0A51\_0DFD\_2698932A9076 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -870,9 +870,9 @@ Attributen van objecttype Restitutie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Bedrag | Geldbedrag |  |
-| Betaaldatum | Geldbedrag |  |
-| Boekingsdatum | Geldbedrag |  |
+| Bedrag | Bedrag |  |
+| Betaaldatum | Date |  |
+| Boekingsdatum | Date |  |
 
 
 
@@ -893,7 +893,7 @@ Attributen van objecttype Restitutie
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_101157F7\_7852\_102E\_7547\_2698B55B6FF8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -914,7 +914,7 @@ Attributen van objecttype Terugvorderingsverzoek
 | Fiscaal | StdIndJN |  |
 | Periode einddatum | Date |  |
 | Periode startdatum | Date |  |
-| Priotype | Date |  |
+| Priotype | CharacterString |  |
 | Regeling | Regeling |  |
 | Subcategorie | SubCategorieVordering |  |
 
@@ -937,7 +937,7 @@ Attributen van objecttype Terugvorderingsverzoek
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_74e47f85\_a936\_43c0\_8ef2\_1605bdb5efed |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -976,7 +976,7 @@ Attributen van objecttype Uitstel aflossing
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1A6E0A2E\_9431\_0F7A\_1EAA\_263C1D239DF6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -991,11 +991,11 @@ Attributen van objecttype Vermindering terugvordering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Bedrag | Geldbedrag |  |
-| Boekingsdatum | Geldbedrag |  |
-| Motivatie vermindering | Geldbedrag |  |
-| Vaststeldatum | Geldbedrag |  |
-| Verminderingtype | Geldbedrag |  |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
+| Motivatie vermindering | CharacterString |  |
+| Vaststeldatum | Date |  |
+| Verminderingtype | CharacterString |  |
 
 
 
@@ -1086,7 +1086,7 @@ Attributen van objecttype Verwijtbare vordering
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_14116EEA\_C461\_0DB2\_97AB\_263C0A4777FC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1103,15 +1103,15 @@ Attributen van objecttype Vordering
 | :--- | :--- | :--- |
 | Categorie | CategorieAnderInkomen |  |
 | Fiscaal | StdIndJN |  |
-| Periode einddatum | CategorieAnderInkomen |  |
-| Periode startdatum | CategorieAnderInkomen |  |
-| Priotype | CategorieAnderInkomen |  |
+| Periode einddatum | Date |  |
+| Periode startdatum | Date |  |
+| Priotype | CharacterString |  |
 | Regeling | Regeling |  |
-| Stuitingsvoortgangsindicator | CategorieAnderInkomen |  |
+| Stuitingsvoortgangsindicator | CharacterString |  |
 | Subcategorie | SubCategorieVordering |  |
 | Titel | StdIndJN |  |
-| Vaststeldatum terugvordering | CategorieAnderInkomen |  |
-| Verjaringsdatum | CategorieAnderInkomen |  |
+| Vaststeldatum terugvordering | Date |  |
+| Verjaringsdatum | Date |  |
 | Verwerkingsstatus | Verwerkingsstatus |  |
 
 
@@ -1133,7 +1133,7 @@ Attributen van objecttype Vordering
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1A979E6B\_841E\_392B\_952F\_29311D13BF9F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1150,7 +1150,7 @@ Attributen van objecttype Vorderingscomponent
 | :--- | :--- | :--- |
 | Periode einddatum | Date |  |
 | Periode startdatum | Date |  |
-| Priotype | Date |  |
+| Priotype | CharacterString |  |
 
 
 

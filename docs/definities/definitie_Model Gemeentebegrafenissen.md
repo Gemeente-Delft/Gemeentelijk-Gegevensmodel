@@ -45,7 +45,7 @@ Het model 'Model Gemeentebegrafenissen' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-17 16:00:33 |
-    | modified | 2025-12-22 15:26:48 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_F2DBE01F\_7535\_4f26\_9DF2\_081EF8632F36 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -60,17 +60,17 @@ Attributen van objecttype Gemeentebegrafenis
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| melder | AN80 | Bijvoorbeeld: politie, De Laatste Eer, Familie of Instelling |
+| melder | CharacterString | Bijvoorbeeld: politie, De Laatste Eer, Familie of Instelling |
 | begrafeniskosten | Bedrag |  |
 | gemeentelijkeKosten | Bedrag |  |
 | verhaaldBedrag | Bedrag |  |
 | datumBegrafenis | Date |  |
 | datumAfgedaan | Date | Datum sluiting dossier (ook verhaal is afgesloten) |
 | datumGemeld | Date |  |
-| inkoopordernummer | AN40 |  |
-| doodsoorzaak | AN80 |  |
-| achtergrondMelding | AN200 |  |
-| urenGemeente | int | Aantal bestede uren gemeente |
+| inkoopordernummer | CharacterString |  |
+| doodsoorzaak | CharacterString |  |
+| achtergrondMelding | CharacterString |  |
+| urenGemeente | Integer | Aantal bestede uren gemeente |
 | datumRuimingGraf | Date |  |
 
 

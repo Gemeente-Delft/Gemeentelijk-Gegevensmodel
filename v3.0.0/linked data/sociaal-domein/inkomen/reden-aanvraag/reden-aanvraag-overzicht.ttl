@@ -945,7 +945,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk/bedrijfsadres> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Bedrijfsadres"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -957,15 +957,16 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Bedrijfsadres"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_B6B5972D_4FFE_4FF3_AA9A_64914A129261" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk/bedrijfstelefoonnummer> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Bedrijfstelefoonnummer"@nl ;
+    mim:formeelPatroon "^[0-9]{10}$" ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk/bedrijfstelefoonnummer"^^xsd:anyURI ;
@@ -974,13 +975,14 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Bedrijfstelefoonnummer"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_65D1058E_5F31_4BC7_8732_01A855836E9F" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk/contractperiode> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -1002,7 +1004,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagcontractperiode> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk/laatste-salarisdatum> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Laatste salarisdatum"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1014,11 +1016,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Laatste salarisdatum"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_CDF3DB90_C70C_452E_8AB2_E0BAB1DB108B" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk/minimaal-26-weken-van-36-gewerkt> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -1040,7 +1042,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk/naam-bedrijf> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Naam bedrijf"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1052,11 +1054,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Naam bedrijf"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_FC0D93B5_40C4_4C80_82C0_6E227F26D766" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk/ontslagbrief-ontvangen> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -1116,7 +1118,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindewerk> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk/specificatie-reden-einde-werk> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Specificatie reden einde werk"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1128,11 +1130,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Specificatie reden einde werk"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_88888ED7_3088_4655_9B5C_B71B4A9D153A" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-betaald-werk/wettelijke-stappen-gezet> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -1221,13 +1223,14 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "8" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "KvK-inschrijfnummer"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_DEACC608_919A_4553_B20D_5172AA16EDF4" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-of-verkocht-eigen-bedrijf> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-of-verkocht-eigen-bedrijf/reden-eigen-bedrijfs-gestopt> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -1270,6 +1273,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-of-verkocht-eigen-bedrijf/verkoopbedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Verkoopbedrag"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-of-verkocht-eigen-bedrijf/verkoopbedrag"^^xsd:anyURI ;
@@ -1278,13 +1282,14 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Verkoopbedrag"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:Decimal ;
     dcterms:identifier "EAID_DE7E7A25_DB88_4367_851A_FFC3AC67B5A1" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopt-of-verkocht-eigen-bedrijf> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:decimal .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-bijstanduitkering/reden-einde-bijstandsuitkering> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -1325,7 +1330,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-bijstanduitkering/specificatie-reden-einde-bijstand> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Specificatie reden einde bijstand"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1337,14 +1342,14 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Specificatie reden einde bijstand"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_3FE51012_7B01_4E58_BCE5_16B850D6ED90" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-bijstanduitkering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-bijstanduitkering/specificatie-wijziging-situatie> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Specificatie wijziging situatie"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1356,14 +1361,14 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Specificatie wijziging situatie"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_D861410E_399D_4B4C_B69C_4A9D4FBC7C5A" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-bijstanduitkering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-detentie/duur-detentie> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Duur detentie"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1375,14 +1380,14 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Duur detentie"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_C67DB452_59F7_4F15_8E64_D8C2D47FE209" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-detentie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-detentie/einddatum-detentie> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Einddatum detentie"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1394,14 +1399,14 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatum detentie"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_5993B83E_690F_48AF_ADBD_1D72897F7B02" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-detentie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-detentie/soort-uitkering-voor-detentie> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Soort uitkering voor detentie"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1413,14 +1418,14 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Soort uitkering voor detentie"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_21DE729C_AA9B_4F3C_BB2F_0161E7478750" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-detentie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-detentie/specificatie-uitkering-voor-detentie> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Specificatie uitkering voor detentie"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1432,11 +1437,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Specificatie uitkering voor detentie"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_887B197D_04A0_46B3_BBE0_84DFD45EA989" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-detentie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-detentie/uitkering-voor-detentie> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -1515,7 +1520,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraaganwaangevraagd> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-of-verlaagde-alimentatie/opgave-financi-le-ondersteuning> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
+        owl:ObjectProperty ;
     rdfs:label "Opgave financiële ondersteuning"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1527,11 +1532,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Opgave financiële ondersteuning"@nl ;
-    mim:type mim:Date ;
+    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> ;
     dcterms:identifier "EAID_D510FAAE_A87F_4545_AC2E_0C548A41A6C1" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-of-verlaagde-alimentatie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range xsd:date .
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-of-verlaagde-alimentatie/reden-einde-of-verlaagde-alimentatie> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1546,11 +1551,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Reden einde of verlaagde alimentatie"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_4EB2ADCC_3316_4BEE_8A34_771547D127EE" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-of-verlaagde-alimentatie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-studiefinanciering/einddatum-studiefinanciering> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1584,11 +1589,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Specificatie studiefinanciering"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_C52E2A4C_38CA_4397_8773_1F138E8BF726" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-studiefinanciering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-uitkering/einddatum-uitkering> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1736,11 +1741,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Specificatie andere uitkering"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_AAA1C238_D34F_4008_88B8_8F277D17CA50" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-uitkering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-uitkering/specificatie-reden-einde-uitkering> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1755,11 +1760,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Specificatie reden einde uitkering"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_DA3A35CB_8AEE_4AC6_A708_DE2A840813DF" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-uitkering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/gestopte-uitkering/startdatum-ww-of-wga-uitkering> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1819,7 +1824,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/ingang-bijstandsuitkering/afwijkende-ingangsdatum> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Afwijkende ingangsdatum"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1831,14 +1836,14 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Afwijkende ingangsdatum"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_BEA75159_0F62_4970_8F1E_1930F7AF72D6" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/ingang-bijstandsuitkering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/ingang-bijstandsuitkering/datum-melding-bij-gemeente> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Datum melding bij gemeente"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1850,14 +1855,14 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Datum melding bij gemeente"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_FAB4FEBD_7E9E_4481_9560_A1FF09583778" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/ingang-bijstandsuitkering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/ingang-bijstandsuitkering/gewenste-startdatum-uitkering> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Gewenste startdatum uitkering"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -1869,11 +1874,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Gewenste startdatum uitkering"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_0011A5C3_02F8_4C6B_9D21_167F34DB0872" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/ingang-bijstandsuitkering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/ingang-bijstandsuitkering/na-melding-gemeente-digitaal-verwezen> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -2116,11 +2121,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Gewenste ingangsdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_0713CE16_DC59_4553_A61B_B6F128CCC0FA" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/reden-aanvraag> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/reden-afwijkende-startdatum/reden-afwijking-aanwezig> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -2142,7 +2147,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/reden-afwijkende-startdatum/reden-niet-eerder-aanvragen> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Reden Niet Eerder Aanvragen"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -2154,11 +2159,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Reden Niet Eerder Aanvragen"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_71640F4E_1E17_46EC_84F7_B41633F30EA0" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/reden-afwijkende-startdatum> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/reden-afwijkende-startdatum/redenafwijkendestartdatumtype> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -2199,7 +2204,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/verbroken-relatie/datum-relatie-verbroken> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Datum relatie verbroken"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -2211,11 +2216,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Datum relatie verbroken"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_E49733F7_7418_4166_AC76_EC40952C59F1" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/verbroken-relatie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/verbroken-relatie/geregistreerde-partner> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -2279,7 +2284,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/vertrek-uit-asielzoekerscentrum/einddatum-weekgeld-coa> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Einddatum weekgeld COA"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/vertrek-uit-asielzoekerscentrum/einddatum-weekgeld-coa"^^xsd:anyURI ;
@@ -2288,19 +2292,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatum weekgeld COA"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_AA0CB3B8_C4D4_41CA_81CE_DCD68E3867D2" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/vertrek-uit-asielzoekerscentrum> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/vertrek-uit-asielzoekerscentrum/ingangsdatum-huurcontract> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Ingangsdatum huurcontract"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/vertrek-uit-asielzoekerscentrum/ingangsdatum-huurcontract"^^xsd:anyURI ;
@@ -2309,14 +2311,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Ingangsdatum huurcontract"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_7511B935_5041_4ACA_9550_8A3C37BDDD99" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/vertrek-uit-asielzoekerscentrum> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/vertrek-uit-asielzoekerscentrum/weekgeld-coa> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -2746,6 +2747,19 @@ Ingang bijstandsuitkering kan, zoals de naam al doet vermoeden, alleen van toepa
     rdfs:comment "*Reden afwijkende startdatum* is een categorie binnen het GBI-Ontologiemodel die aangeeft **waarom de ingangsdatum van een dienst of uitkering afwijkt van de standaard startdatum** (bijv. de datum van eerste melding)."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand> a mim:Enumeratie,
+        owl:Class,
+        skos:ConceptScheme ;
+    rdfs:label "CdRedenAanvraagEindeBijstand"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand"^^xsd:anyURI ;
+    mim:naam "CdRedenAanvraagEindeBijstand"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand/aangaan-relatie-met-nieuwe-partner>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand/andere-reden>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand/verhuizing-vanuit-andere-gemeente> ;
+    dcterms:identifier "EAID_235B7FF0_0087_835B_285C_2791D2EEA0E5" ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/> ;
+    rdfs:subClassOf skos:Concept .
+
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwijziginggezin> a mim:Enumeratie,
         owl:Class,
         skos:ConceptScheme ;
@@ -2796,6 +2810,20 @@ Ingang bijstandsuitkering kan, zoals de naam al doet vermoeden, alleen van toepa
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraaganwaangevraagd/ja-ik-wacht-nog-op-een-besluit>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraaganwaangevraagd/nee> ;
     dcterms:identifier "EAID_16D70DCB_ADAE_1D4B_065F_2791D2EE5361" ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/> ;
+    rdfs:subClassOf skos:Concept .
+
+<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> a mim:Enumeratie,
+        owl:Class,
+        skos:ConceptScheme ;
+    rdfs:label "CdRedenAanvraagWwafgewezen"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen"^^xsd:anyURI ;
+    mim:naam "CdRedenAanvraagWwafgewezen"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen/ik-ben-door-eigen-schuld-ontslagen-of-heb-zelf-ontslag-genomen>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen/ik-ben-minder-dan-5-uren-per-week-achteruit-gegaan-in-uren>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen/ik-ben-niet-voldoende-beschikbaar-voor-werk>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen/ik-heb-in-de-periode-ervoor-onvoldoende-gewerkt-wekeneis> ;
+    dcterms:identifier "EAID_0F9452B3_CDCE_D350_3125_2791D2EE3C92" ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/> ;
     rdfs:subClassOf skos:Concept .
 
@@ -2868,19 +2896,6 @@ Ingang bijstandsuitkering kan, zoals de naam al doet vermoeden, alleen van toepa
     rdfs:comment "*Gestopt betaald werk* is de situatie waarin iemand **zijn of haar betaalde arbeidsrelatie heeft beëindigd**, waardoor het reguliere inkomen uit werk is komen te vervallen en dit relevant is voor de beoordeling van een uitkeringsaanvraag of inkomenssituatie."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/reden-aanvraag-levensonderhoud> .
-
-<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand> a mim:Enumeratie,
-        owl:Class,
-        skos:ConceptScheme ;
-    rdfs:label "CdRedenAanvraagEindeBijstand"@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand"^^xsd:anyURI ;
-    mim:naam "CdRedenAanvraagEindeBijstand"@nl ;
-    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand/aangaan-relatie-met-nieuwe-partner>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand/andere-reden>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindebijstand/verhuizing-vanuit-andere-gemeente> ;
-    dcterms:identifier "EAID_235B7FF0_0087_835B_285C_2791D2EEA0E5" ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/> ;
-    rdfs:subClassOf skos:Concept .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/reden-aanvraag-levensonderhoud> a mim:Objecttype,
         owl:Class ;
@@ -2961,20 +2976,6 @@ Ingang bijstandsuitkering kan, zoals de naam al doet vermoeden, alleen van toepa
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindewerk/zelf-ontslag-genomen>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraageindewerk/ziekte> ;
     dcterms:identifier "EAID_173D36D8_65AF_B608_F9E9_2791D2EE3F81" ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/> ;
-    rdfs:subClassOf skos:Concept .
-
-<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen> a mim:Enumeratie,
-        owl:Class,
-        skos:ConceptScheme ;
-    rdfs:label "CdRedenAanvraagWwafgewezen"@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen"^^xsd:anyURI ;
-    mim:naam "CdRedenAanvraagWwafgewezen"@nl ;
-    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen/ik-ben-door-eigen-schuld-ontslagen-of-heb-zelf-ontslag-genomen>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen/ik-ben-minder-dan-5-uren-per-week-achteruit-gegaan-in-uren>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen/ik-ben-niet-voldoende-beschikbaar-voor-werk>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/cdredenaanvraagwwafgewezen/ik-heb-in-de-periode-ervoor-onvoldoende-gewerkt-wekeneis> ;
-    dcterms:identifier "EAID_0F9452B3_CDCE_D350_3125_2791D2EE3C92" ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/> ;
     rdfs:subClassOf skos:Concept .
 

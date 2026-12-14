@@ -48,7 +48,7 @@ Het model 'Model Jeugdbescherming' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.8.0 |
     | created | 2024-04-22 14:43:24 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_ACC7A392\_9A16\_42a8\_A58E\_1E8E6826B2D0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -64,9 +64,9 @@ Attributen van objecttype Informering
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | indicatieGeinformeerd | Boolean |  |
-| redenNietGeinformeerd | Text |  |
-| datum | Datum |  |
-| reactie | Text |  |
+| redenNietGeinformeerd | CharacterString |  |
+| datum | Date |  |
+| reactie | CharacterString |  |
 
 
 
@@ -87,7 +87,7 @@ Attributen van objecttype Informering
     | author | Arjen Brienen |
     | version | 1.10.0 |
     | created | 2024-04-22 14:32:30 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B061E420\_187A\_49dd\_B8DA\_2AF3FC5D860F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -102,7 +102,7 @@ Attributen van objecttype Leefgebied
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| toelichting | Text |  |
+| toelichting | CharacterString |  |
 | leefgebiedOmschrijving | EnumLeefgebied |  |
 
 
@@ -124,7 +124,7 @@ Attributen van objecttype Leefgebied
     | author | Arjen Brienen |
     | version | 1.10.0 |
     | created | 2024-04-11 14:09:56 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_AEF1825F\_C554\_4490\_975D\_93AEA24991A9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -139,8 +139,8 @@ Attributen van objecttype Zorgelijke Situatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| sitiuatieschets | Text |  |
-| nadereOmschrijving | Text |  |
+| sitiuatieschets | CharacterString |  |
+| nadereOmschrijving | CharacterString |  |
 
 
 
@@ -161,7 +161,7 @@ Attributen van objecttype Zorgelijke Situatie
     | author | Arjen Brienen |
     | version | 1.10.0 |
     | created | 2024-04-11 13:48:55 |
-    | modified | 2025-12-22 15:26:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B852AF03\_A5E0\_4148\_AFC1\_108509FF8BBD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -176,11 +176,11 @@ Attributen van objecttype Zorgmelding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| zorgmeldingsoort | int |  |
-| terugkoppelingGewenst | boolean |  |
+| zorgmeldingsoort | Integer |  |
+| terugkoppelingGewenst | Boolean |  |
 | verzoek | EnumVerzoeksoort |  |
-| omschrijving | Text |  |
-| nadereOmschrijving | Text |  |
+| omschrijving | CharacterString |  |
+| nadereOmschrijving | CharacterString |  |
 
 
 

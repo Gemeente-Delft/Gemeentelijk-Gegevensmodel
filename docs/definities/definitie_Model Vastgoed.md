@@ -108,7 +108,7 @@ Attributen van objecttype Aanbesteding Vastgoed
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-20 17:10:49 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_909E635B\_E33D\_4ded\_8471\_900CD175B7D1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -123,7 +123,7 @@ Attributen van objecttype Adresaanduiding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| adres | int |  |
+| adres | Integer |  |
 
 
 
@@ -144,7 +144,7 @@ Attributen van objecttype Adresaanduiding
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:51:14 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_9A739672\_6084\_4c05\_A13E\_59DB13551E58 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -159,8 +159,8 @@ Attributen van objecttype Bouwdeel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN80 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -181,7 +181,7 @@ Attributen van objecttype Bouwdeel
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:51:51 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_BE147761\_326E\_4859\_9366\_5157CE865EC1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -196,8 +196,8 @@ Attributen van objecttype Bouwdeelelement
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN80 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -289,7 +289,7 @@ Attributen van objecttype Eigenaar
     | author | Ashkan Ashkpour |
     | version | 1.12.0 |
     | created | 2020-03-30 14:26:44 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A5975EF7\_558A\_44fa\_A656\_AB43580D8C35 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -304,7 +304,7 @@ Attributen van objecttype Gebruiksdoel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| gebruiksdoelGebouwdObject | <Orphan Class> |  |
+| gebruiksdoelGebouwdObject | gebruiksdoel |  |
 
 
 
@@ -360,7 +360,7 @@ Attributen van objecttype Huurder
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-29 17:01:01 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A31C3B5D\_EAC5\_482d\_8816\_8B858EC4BE01 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -376,7 +376,7 @@ Attributen van objecttype Inspectie
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datum | Date |  |
-| bevindingen | text |  |
+| bevindingen | CharacterString |  |
 
 
 
@@ -471,7 +471,7 @@ Attributen van objecttype KpOnstaanUit
     | author | Ashkan Ashkpour |
     | version | 1.12.0 |
     | created | 2021-02-15 16:28:05 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0B3F8A89\_F21E\_4bea\_9620\_8D6713AB632C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -486,7 +486,7 @@ Attributen van objecttype LocatieaanduidingWozObject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| locatieOmschrijving | AN100 |  |
+| locatieOmschrijving | CharacterString |  |
 | datumBeginGeldigheid | Date |  |
 | datumEindeGeldigheid | Date |  |
 | primair | Boolean |  |
@@ -510,7 +510,7 @@ Attributen van objecttype LocatieaanduidingWozObject
     | author | Ashkan Ashkpour |
     | version | 1.12.0 |
     | created | 2020-04-08 17:00:47 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_049E7FD0\_D515\_4057\_9C87\_A09980C5DE6A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -525,12 +525,12 @@ Attributen van objecttype Locatieonroerendezaak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| locatieOmschrijving | AN800 |  |
+| locatieOmschrijving | CharacterString |  |
 | cultuurcodeBebouwd | CultuurcodeBebouwd |  |
 | adrestype | TypeAdresseerbaarObject |  |
 | datumBeginGeldigheid | Date |  |
 | datumEindeGeldigheid | Date |  |
-| geometrie | Surface |  |
+| geometrie | GM_Surface |  |
 
 
 
@@ -551,7 +551,7 @@ Attributen van objecttype Locatieonroerendezaak
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:53:05 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A110896B\_0CAD\_46cf\_9226\_840DEE3328F0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -567,7 +567,7 @@ Attributen van objecttype MJOP
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datum | Date |  |
-| omschrijving | text |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -588,7 +588,7 @@ Attributen van objecttype MJOP
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-11 14:41:07 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_54697170\_4C4D\_40f6\_9E08\_35DF1970B8C6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -603,13 +603,13 @@ Attributen van objecttype MJOP-Item
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN80 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
 | kosten | Bedrag |  |
 | datumStart | Date |  |
 | datumEinde | Date |  |
-| opzegtermijnAanbieder | int |  |
-| opzegtermijnOntvanger | int |  |
+| opzegtermijnAanbieder | Integer |  |
+| opzegtermijnOntvanger | Integer |  |
 | datumOpzeggingAanbieder | Date |  |
 | datumOpzeggingOntvanger | Date |  |
 
@@ -632,7 +632,7 @@ Attributen van objecttype MJOP-Item
     | author | Ashkan Ashkpour |
     | version | 1.10.0 |
     | created | 2021-12-15 15:57:45 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_46386087\_923F\_402e\_BB6B\_6DE39D73349A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -647,7 +647,7 @@ Attributen van objecttype NADAanvullingBRP
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| opmerkingen | an100 |  |
+| opmerkingen | CharacterString |  |
 
 
 
@@ -774,7 +774,7 @@ Attributen van objecttype Pachter
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:55:46 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_697512E4\_0C8E\_4be8\_8E95\_9E2E4BD50F85 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -789,7 +789,7 @@ Attributen van objecttype Prijzenboekitem
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| verrichting | AN80 |  |
+| verrichting | CharacterString |  |
 | prijs | Bedrag |  |
 | datumStart | Date |  |
 | datumEindeGeldigheid | Date |  |
@@ -813,7 +813,7 @@ Attributen van objecttype Prijzenboekitem
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-01-23 21:45:20 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1C84E4B6\_1BB5\_4a0d\_A945\_FFFDFDFB544B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -831,11 +831,11 @@ Attributen van objecttype Vastgoed Contract
 | datumStart | Date |  |
 | datumEinde | Date |  |
 | maandbedrag | Bedrag |  |
-| beschrijving | AN200 |  |
-| status | AN80 |  |
-| type | AN80 |  |
-| identificatie | AN80 |  |
-| opzegtermijn | AN80 |  |
+| beschrijving | CharacterString |  |
+| status | CharacterString |  |
+| type | CharacterString |  |
+| identificatie | CharacterString |  |
+| opzegtermijn | CharacterString |  |
 
 
 
@@ -856,7 +856,7 @@ Attributen van objecttype Vastgoed Contract
     | author | Ashkan Ashkpour |
     | version | 1.12.0 |
     | created | 2020-01-15 20:55:01 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1C25D70B\_AE22\_4654\_9190\_2F55272D9BE6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -871,14 +871,14 @@ Attributen van objecttype Vastgoedcontractregel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| type | AN80 |  |
-| omschrijving | AN200 |  |
-| status | AN80 |  |
+| type | CharacterString |  |
+| omschrijving | CharacterString |  |
+| status | CharacterString |  |
 | datumStart | Date |  |
-| bedrag | int |  |
+| bedrag | Bedrag |  |
 | datumEinde | Date |  |
-| frequentie | AN80 |  |
-| identificatie | AN80 |  |
+| frequentie | CharacterString |  |
+| identificatie | CharacterString |  |
 
 
 
@@ -899,7 +899,7 @@ Attributen van objecttype Vastgoedcontractregel
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:49:24 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_28A6F2AC\_5AB1\_4f25\_8876\_931152CA28E0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -919,58 +919,58 @@ Attributen van objecttype Vastgoedobject
 | marktwaarde | Bedrag |  |
 | boekwaarde | Bedrag |  |
 | verzekerdeWaarde | Bedrag |  |
-| omschrijving | AN80 |  |
-| portefeuille | AN80 |  |
-| naam | AN80 |  |
+| omschrijving | CharacterString |  |
+| portefeuille | CharacterString |  |
+| naam | CharacterString |  |
 | bedragAankoop | Bedrag |  |
-| aantalEtages | int |  |
+| aantalEtages | Integer |  |
 | afgekochteErfpacht | Boolean |  |
 | afkoopwaarde | Bedrag |  |
 | asbestrapportageAanwezig | Boolean |  |
 | datumAfstoten | Date |  |
 | datumBerekeningOppervlak | Date |  |
-| deelportefeuille | AN80 |  |
-| objecttype | AN80 |  |
+| deelportefeuille | CharacterString |  |
+| objecttype | CharacterString |  |
 | fiscaleWaarde | Bedrag |  |
 | gearchiveerd | Boolean |  |
 | herbouwwaarde | Bedrag |  |
 | monument | Monumenttypering |  |
-| onderhoudscategorie | AN80 |  |
+| onderhoudscategorie | CharacterString |  |
 | provincie | Provincie |  |
 | verkoopbedrag | Bedrag |  |
 | waardeGrond | Bedrag |  |
 | waardeOpstal | Bedrag |  |
 | wijk | Wijk |  |
 | energielabel | Energielabel Gebouwen |  |
-| energieverbruik | int | jaarlijks energieverbruik in Kwh |
+| energieverbruik | Integer | jaarlijks energieverbruik in Kwh |
 | energiekosten | Bedrag | Jaarlijkse energiekosten |
-| CO2Uitstoot | int | Jaarlijkse CO2 uitstoot in ton CO2-e |
-| jaarLaatsteRenovatie | n4 |  |
-| aantalRioleringen | int |  |
-| oppervlakteKantoor | int |  |
+| CO2Uitstoot | Integer | Jaarlijkse CO2 uitstoot in ton CO2-e |
+| jaarLaatsteRenovatie | Integer |  |
+| aantalRioleringen | Integer |  |
+| oppervlakteKantoor | Integer |  |
 | conditiescore | NEN2767 Conditiescore |  |
-| aantalParkeerplaatsen | int |  |
-| verkoopbaarheid | AN80 |  |
+| aantalParkeerplaatsen | Integer |  |
+| verkoopbaarheid | CharacterString |  |
 | afgesprokenConditiescore | NEN2767 Conditiescore |  |
-| kostenplaats | AN80 |  |
-| bovenliggendNiveau | AN80 |  |
-| bestemmingsplan | AN200 |  |
-| locatie | punt |  |
-| bouwjaar | int |  |
-| objectstatuscode | AN40 |  |
-| objectstatus | AN40 |  |
-| objecttypecode | AN40 |  |
-| portefeuillecode | AN40 |  |
-| bovenliggendNiveaucode | AN20 |  |
-| hoofdstuk | AN80 |  |
-| identificatie | AN80 |  |
+| kostenplaats | CharacterString |  |
+| bovenliggendNiveau | CharacterString |  |
+| bestemmingsplan | CharacterString |  |
+| locatie | GM_Point |  |
+| bouwjaar | Integer |  |
+| objectstatuscode | CharacterString |  |
+| objectstatus | CharacterString |  |
+| objecttypecode | CharacterString |  |
+| portefeuillecode | CharacterString |  |
+| bovenliggendNiveaucode | CharacterString |  |
+| hoofdstuk | CharacterString |  |
+| identificatie | CharacterString |  |
 | foto | Blob |  |
-| toelichting | text |  |
+| toelichting | CharacterString |  |
 | datumEigendom | Date |  |
 | datumVerkoop | Date |  |
-| bouwwerk | AN80 |  |
-| brutoVloeroppervlakte | int |  |
-| verhuurbaarVloeroppervlak | int |  |
+| bouwwerk | CharacterString |  |
+| brutoVloeroppervlakte | Integer |  |
+| verhuurbaarVloeroppervlak | Integer |  |
 
 
 
@@ -991,7 +991,7 @@ Attributen van objecttype Vastgoedobject
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-03-20 15:47:52 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_98A7AE65\_A061\_449a\_94CD\_6218069CA86A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1006,20 +1006,20 @@ Attributen van objecttype Verhuurbaar Eenheid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatie | AN80 |  |
-| naam | AN80 |  |
+| identificatie | CharacterString |  |
+| naam | CharacterString |  |
 | datumWerkelijkBegin | Date |  |
 | datumWerkelijkEinde | Date |  |
-| type | An80 |  |
-| adres | AN350 |  |
+| type | CharacterString |  |
+| adres | CharacterString |  |
 | datumStart | Date |  |
 | datumEinde | Date |  |
-| afmeting | int |  |
-| opmerkingen | text |  |
-| nettoOppervlak | int |  |
-| nettoOmtrek | int |  |
-| bezetting | int |  |
-| huurprijs | int |  |
+| afmeting | Integer |  |
+| opmerkingen | CharacterString |  |
+| nettoOppervlak | Integer |  |
+| nettoOmtrek | Integer |  |
+| bezetting | Integer |  |
+| huurprijs | Bedrag |  |
 
 
 
@@ -1077,7 +1077,7 @@ Attributen van objecttype Werkbon
     | author | Ashkan Ashkpour |
     | version | 1.15.0 |
     | created | 2021-02-11 12:34:19 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E71DC5EC\_EEEB\_4d27\_A3C1\_B46FD34AD41B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1092,8 +1092,8 @@ Attributen van objecttype WOZ-Belang
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumBeginGeldigheid | DATUM |  |
-| datumEindeGeldigheid | DATUM |  |
+| datumBeginGeldigheid | Date |  |
+| datumEindeGeldigheid | Date |  |
 | eigenaarGebruiker | aanduidingEigenaarGebruiker |  |
 
 
@@ -1115,7 +1115,7 @@ Attributen van objecttype WOZ-Belang
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:56:38 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_8D52E9F1\_9CC9\_42c6\_A347\_E68E29718E55 |
     | domein_iv3 |  |
     | domein_dcat |  |

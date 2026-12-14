@@ -158,7 +158,7 @@ Attributen van objecttype Initiatiefnemer
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 14:13:19 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E1FAE16A\_42AE\_4b7d\_88FC\_F429079D1C4D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -173,8 +173,8 @@ Attributen van objecttype Project
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | An200 |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -230,7 +230,7 @@ Attributen van objecttype Projectactiviteit
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 14:13:34 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D60910E1\_6E36\_4ebb\_9687\_2D2B1CE66E0B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -245,10 +245,10 @@ Attributen van objecttype Projectlocatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| adres | int |  |
-| kadastraalPerceel | AN80 |  |
-| kadastraleGemeente | AN80 |  |
-| kadastraleSectie | AN80 |  |
+| adres | Integer |  |
+| kadastraalPerceel | CharacterString |  |
+| kadastraleGemeente | CharacterString |  |
+| kadastraleSectie | CharacterString |  |
 
 
 
@@ -269,7 +269,7 @@ Attributen van objecttype Projectlocatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 13:54:41 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DF63FBD0\_DCA2\_45bd\_81E8\_EE5E72D38EDE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -284,13 +284,13 @@ Attributen van objecttype Specificatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| antwoord | An200 |  |
-| groepering | AN200 |  |
+| antwoord | CharacterString |  |
+| groepering | CharacterString |  |
 | publiceerbaar | Boolean |  |
-| vraagID | AN80 |  |
+| vraagID | CharacterString |  |
 | vraagClassificatie | Vraag Classificatie |  |
-| vraagreferentie | AN200 |  |
-| vraagtekst | text |  |
+| vraagreferentie | CharacterString |  |
+| vraagtekst | CharacterString |  |
 
 
 
@@ -311,7 +311,7 @@ Attributen van objecttype Specificatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 13:44:45 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1B3A22D3\_E2BA\_440a\_A2FD\_B3D322FB1171 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -326,7 +326,7 @@ Attributen van objecttype Uitvoerende instantie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
+| naam | CharacterString |  |
 
 
 
@@ -347,7 +347,7 @@ Attributen van objecttype Uitvoerende instantie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 13:29:00 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B18119D9\_5BF8\_498f\_B9D3\_ECCE7A770012 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -362,18 +362,18 @@ Attributen van objecttype Verzoek
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| akkoordverklaring | boolean |  |
-| ambtshalve | boolean |  |
+| akkoordverklaring | Boolean |  |
+| ambtshalve | Boolean |  |
 | doel | Doel verzoek |  |
 | datumIndiening | Date |  |
-| naam | AN200 |  |
-| referentieAanvrager | AN200 |  |
-| toelichtingLaterAanTeLeverenInformatie | text |  |
-| toelichtingNietAanTeLeverenInformatie | text |  |
-| toelichtingVerzoek | text |  |
+| naam | CharacterString |  |
+| referentieAanvrager | CharacterString |  |
+| toelichtingLaterAanTeLeverenInformatie | CharacterString |  |
+| toelichtingNietAanTeLeverenInformatie | CharacterString |  |
+| toelichtingVerzoek | CharacterString |  |
 | type | Doel verzoek |  |
-| verzoeknummer | An80 |  |
-| volgnummer | AN80 |  |
+| verzoeknummer | CharacterString |  |
+| volgnummer | CharacterString |  |
 
 
 

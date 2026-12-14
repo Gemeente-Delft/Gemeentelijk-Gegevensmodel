@@ -133,7 +133,7 @@ Attributen van objecttype Aanvraag
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-10 11:33:53 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_A8945FD7\_EA20\_418e\_8E7F\_18F13F16E338 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -148,14 +148,14 @@ Attributen van objecttype Applicatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN255 |  |
+| naam | CharacterString |  |
 | categorie | Applicatiecategorie |  |
-| beheerstatus | int |  |
-| packagingstatus | int |  |
-| applicatieURL | AN255 |  |
-| guid | guid |  |
-| omschrijving | Text |  |
-| beleidsdomein | AN255 |  |
+| beheerstatus | Integer |  |
+| packagingstatus | Integer |  |
+| applicatieURL | CharacterString |  |
+| guid | GUID |  |
+| omschrijving | CharacterString |  |
+| beleidsdomein | CharacterString |  |
 
 
 
@@ -179,7 +179,7 @@ Attributen van objecttype Applicatie
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-01-15 10:57:58 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_8D273DE5\_3529\_4652\_BCA1\_F86B28F26017 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -194,25 +194,24 @@ Attributen van objecttype Attribuutsoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| herkomst | AN80 | De registratie in wiens catalogus het objecttype is gespecificeerd (oftewel de registratie waar het objecttype deel van uitmaakt). Deze specificatie is toegevoegd omdat het wel duidelijk moet zijn in welke (basis)registratie of informatiemodel het objecttype voorkomt (indien van toepassing). |
-| definitie | Text | De beschrijving van de betekenis van het objecttype zoals gespecificeerd in de catalogus van de desbetreffende (basis)registratie of informatiemodel. |
-| herkomstDefinitie | AN80 |  |
+| naam | CharacterString |  |
+| herkomst | CharacterString | De registratie in wiens catalogus het objecttype is gespecificeerd (oftewel de registratie waar het objecttype deel van uitmaakt). Deze specificatie is toegevoegd omdat het wel duidelijk moet zijn in welke (basis)registratie of informatiemodel het objecttype voorkomt (indien van toepassing). |
+| definitie | CharacterString | De beschrijving van de betekenis van het objecttype zoals gespecificeerd in de catalogus van de desbetreffende (basis)registratie of informatiemodel. |
+| herkomstDefinitie | CharacterString |  |
 | datumOpname | Date | De datum waarop het objecttype is opgenomen in het informatiemodel. |
-| domein | AN80 | *Domein is zelf geen metadata aspect. Onder het kopje ‘domein’ vallen een aantal metadata aspecten die gelden voor een waarde, oftewel de eisen waaraan een waarde van een attribuutsoort moet voldoen.* |
-| lengte | AN40 | De aanduiding van de lengte van een gegeven. Getallen kunnen altijd positief of negatief zijn.<br>*Bijvoorbeeld:*<br>*‘1’ als de lengte exact 1 is;*<br>*‘1..2’ als de lengte 1 tot en met 2 lang kan zijn; '‘1,2’ voor Decimale getallen met 1 cijfer voor de komma en 2 erna.* Dit is van -9,99 tot +9,99; |
-| patroon | AN40 | Alleen van toepassing wanneer het type van het attribuutsoort een primitief datatype is.<br>De verzameling van waarden die gegevens van deze attribuutsoort kunnen hebben, dat wil zeggen het waardenbereik, uitgedrukt in een specifieke structuur. |
-| toelichting | Text |  |
-| indicatieMaterieleHistorie | boolean | Indicatie of de materiële historie van de attribuutsoort te bevragen is. Materiële historie geeft aan wanneer een verandering is opgetreden in de werkelijkheid die heeft geleid tot verandering van de attribuutwaarde. |
-| kardinaliteit | AN40 | Deze indicatie geeft aan hoeveel keer waarden van deze attribuutsoort kunnen voorkomen bij een object van het betreffende objecttype, of bij het betreffende gegevensgroeptype:<br>0..1: is soms niet beschikbaar<br>1 : is altijd beschikbaar<br>0..\*: is niet altijd beschikbaar, kan<br>meerdere malen voorkomen 1..\*: is altijd beschikbaar, kan<br>meerdere malen voorkomen<br>Indien een attribuutsoort deel uit maakt van een gegevensgroeptype, dan wordt de kardinaliteit vermeld van het attribuutsoort binnen het gegevensgroeptype. Voor de uiteindelijke kardinaliteit van hoe vaak een gegeven voorkomt bij het object moet rekening gehouden worden met de kardinaliteit van de gegevensgroep en met de kardinaliteit van de attribuutsoort. |
-| authentiek | boolean |  |
-| indicatieAfleidbaar | boolean | Aanduiding dat gegeven afleidbaar is uit andere attribuut- en/of relatiesoorten. |
-| mogelijkGeenWaarde | boolean |  |
-| identificerend | boolean | Aanduiding dat attribuutsoort onderdeel uitmaakt van de unieke aanduiding van een object |
-| id | int |  |
-| stereotype | AN40 |  |
-| precisie | int |  |
-| ea_guid | guid |  |
+| domein | CharacterString | *Domein is zelf geen metadata aspect. Onder het kopje ‘domein’ vallen een aantal metadata aspecten die gelden voor een waarde, oftewel de eisen waaraan een waarde van een attribuutsoort moet voldoen.* |
+| lengte | CharacterString | De aanduiding van de lengte van een gegeven. Getallen kunnen altijd positief of negatief zijn.<br>*Bijvoorbeeld:*<br>*‘1’ als de lengte exact 1 is;*<br>*‘1..2’ als de lengte 1 tot en met 2 lang kan zijn; '‘1,2’ voor Decimale getallen met 1 cijfer voor de komma en 2 erna.* Dit is van -9,99 tot +9,99; |
+| patroon | CharacterString | Alleen van toepassing wanneer het type van het attribuutsoort een primitief datatype is.<br>De verzameling van waarden die gegevens van deze attribuutsoort kunnen hebben, dat wil zeggen het waardenbereik, uitgedrukt in een specifieke structuur. |
+| toelichting | CharacterString |  |
+| indicatieMaterieleHistorie | Boolean | Indicatie of de materiële historie van de attribuutsoort te bevragen is. Materiële historie geeft aan wanneer een verandering is opgetreden in de werkelijkheid die heeft geleid tot verandering van de attribuutwaarde. |
+| kardinaliteit | CharacterString | Deze indicatie geeft aan hoeveel keer waarden van deze attribuutsoort kunnen voorkomen bij een object van het betreffende objecttype, of bij het betreffende gegevensgroeptype:<br>0..1: is soms niet beschikbaar<br>1 : is altijd beschikbaar<br>0..\*: is niet altijd beschikbaar, kan<br>meerdere malen voorkomen 1..\*: is altijd beschikbaar, kan<br>meerdere malen voorkomen<br>Indien een attribuutsoort deel uit maakt van een gegevensgroeptype, dan wordt de kardinaliteit vermeld van het attribuutsoort binnen het gegevensgroeptype. Voor de uiteindelijke kardinaliteit van hoe vaak een gegeven voorkomt bij het object moet rekening gehouden worden met de kardinaliteit van de gegevensgroep en met de kardinaliteit van de attribuutsoort. |
+| authentiek | Boolean |  |
+| indicatieAfleidbaar | Boolean | Aanduiding dat gegeven afleidbaar is uit andere attribuut- en/of relatiesoorten. |
+| mogelijkGeenWaarde | Boolean |  |
+| identificerend | Boolean | Aanduiding dat attribuutsoort onderdeel uitmaakt van de unieke aanduiding van een object |
+| stereotype | CharacterString |  |
+| precisie | Integer |  |
+| ea_guid | GUID |  |
 
 
 
@@ -233,7 +232,7 @@ Attributen van objecttype Attribuutsoort
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-10 14:51:23 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_81F207D0\_A071\_48c7\_8C4C\_25F8D25A3DE8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -248,8 +247,8 @@ Attributen van objecttype Classificatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| bevatPersoonsgegevens | boolean |  |
-| gerelateerdPersoonsgegevens | AN200 |  |
+| bevatPersoonsgegevens | Boolean |  |
+| gerelateerdPersoonsgegevens | CharacterString |  |
 
 
 
@@ -270,7 +269,7 @@ Attributen van objecttype Classificatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-10 15:17:26 |
-    | modified | 2026-10-28 19:09:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B027D022\_41D9\_4c63\_A63D\_8F5111689564 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -285,8 +284,8 @@ Attributen van objecttype CMDB-item
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN255 |  |
-| beschrijving | Text |  |
+| naam | CharacterString |  |
+| beschrijving | CharacterString |  |
 
 
 
@@ -307,7 +306,7 @@ Attributen van objecttype CMDB-item
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-10 11:48:48 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_FFD22E11\_7A3A\_459a\_B575\_928C67E8D1F3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -322,13 +321,13 @@ Attributen van objecttype Database
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| databaseInstantie | AN40 |  |
-| omschrijving | AN80 |  |
-| DBMS | AN40 |  |
-| architectuur | AN40 |  |
+| databaseInstantie | CharacterString |  |
+| omschrijving | CharacterString |  |
+| DBMS | CharacterString |  |
+| architectuur | CharacterString |  |
 | OTAP | Boolean |  |
-| databaseVersie | AN40 |  |
-| vlan | AN40 |  |
+| databaseVersie | CharacterString |  |
+| vlan | CharacterString |  |
 
 
 
@@ -352,7 +351,7 @@ Attributen van objecttype Database
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-01-15 15:05:26 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_7EFBF1CA\_EC6E\_4b8a\_B97F\_453CA32AB9A5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -367,17 +366,16 @@ Attributen van objecttype Datatype
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN255 |  |
-| herkomst | AN255 | De registratie in wiens catalogus het objecttype is gespecificeerd (oftewel de registratie waar het objecttype deel van uitmaakt). Deze specificatie is toegevoegd omdat het wel duidelijk moet zijn in welke (basis)registratie of informatiemodel het objecttype voorkomt (indien van toepassing). |
-| definitie | Text | De beschrijving van de betekenis van het objecttype zoals gespecificeerd in de catalogus van de desbetreffende (basis)registratie of informatiemodel. |
+| naam | CharacterString |  |
+| herkomst | CharacterString | De registratie in wiens catalogus het objecttype is gespecificeerd (oftewel de registratie waar het objecttype deel van uitmaakt). Deze specificatie is toegevoegd omdat het wel duidelijk moet zijn in welke (basis)registratie of informatiemodel het objecttype voorkomt (indien van toepassing). |
+| definitie | CharacterString | De beschrijving van de betekenis van het objecttype zoals gespecificeerd in de catalogus van de desbetreffende (basis)registratie of informatiemodel. |
 | datumOpname | Date | De datum waarop het objecttype is opgenomen in het informatiemodel. |
-| domein | AN255 | *Domein is zelf geen metadata aspect. Onder het kopje ‘domein’ vallen een aantal metadata aspecten die gelden voor een waarde, oftewel de eisen waaraan een waarde van een attribuutsoort moet voldoen.* |
-| lengte | AN40 | De aanduiding van de lengte van een gegeven. Getallen kunnen altijd positief of negatief zijn.<br>*Bijvoorbeeld:*<br>*‘1’ als de lengte exact 1 is;*<br>*‘1..2’ als de lengte 1 tot en met 2 lang kan zijn; '‘1,2’ voor Decimale getallen met 1 cijfer voor de komma en 2 erna.* Dit is van -9,99 tot +9,99; |
-| patroon | AN40 | Alleen van toepassing wanneer het type van het attribuutsoort een primitief datatype is.<br>De verzameling van waarden die gegevens van deze attribuutsoort kunnen hebben, dat wil zeggen het waardenbereik, uitgedrukt in een specifieke structuur. |
-| toelichting | Text |  |
-| id | int |  |
-| ea_guid | guid |  |
-| kardinaliteit | AN40 | Deze indicatie geeft aan hoeveel keer waarden van deze attribuutsoort kunnen voorkomen bij een object van het betreffende objecttype, of bij het betreffende gegevensgroeptype:<br>0..1: is soms niet beschikbaar<br>1 : is altijd beschikbaar<br>0..\*: is niet altijd beschikbaar, kan<br>meerdere malen voorkomen 1..\*: is altijd beschikbaar, kan<br>meerdere malen voorkomen<br>Indien een attribuutsoort deel uit maakt van een gegevensgroeptype, dan wordt de kardinaliteit vermeld van het attribuutsoort binnen het gegevensgroeptype. Voor de uiteindelijke kardinaliteit van hoe vaak een gegeven voorkomt bij het object moet rekening gehouden worden met de kardinaliteit van de gegevensgroep en met de kardinaliteit van de attribuutsoort. |
+| domein | CharacterString | *Domein is zelf geen metadata aspect. Onder het kopje ‘domein’ vallen een aantal metadata aspecten die gelden voor een waarde, oftewel de eisen waaraan een waarde van een attribuutsoort moet voldoen.* |
+| lengte | CharacterString | De aanduiding van de lengte van een gegeven. Getallen kunnen altijd positief of negatief zijn.<br>*Bijvoorbeeld:*<br>*‘1’ als de lengte exact 1 is;*<br>*‘1..2’ als de lengte 1 tot en met 2 lang kan zijn; '‘1,2’ voor Decimale getallen met 1 cijfer voor de komma en 2 erna.* Dit is van -9,99 tot +9,99; |
+| patroon | CharacterString | Alleen van toepassing wanneer het type van het attribuutsoort een primitief datatype is.<br>De verzameling van waarden die gegevens van deze attribuutsoort kunnen hebben, dat wil zeggen het waardenbereik, uitgedrukt in een specifieke structuur. |
+| toelichting | CharacterString |  |
+| ea_guid | GUID |  |
+| kardinaliteit | CharacterString | Deze indicatie geeft aan hoeveel keer waarden van deze attribuutsoort kunnen voorkomen bij een object van het betreffende objecttype, of bij het betreffende gegevensgroeptype:<br>0..1: is soms niet beschikbaar<br>1 : is altijd beschikbaar<br>0..\*: is niet altijd beschikbaar, kan<br>meerdere malen voorkomen 1..\*: is altijd beschikbaar, kan<br>meerdere malen voorkomen<br>Indien een attribuutsoort deel uit maakt van een gegevensgroeptype, dan wordt de kardinaliteit vermeld van het attribuutsoort binnen het gegevensgroeptype. Voor de uiteindelijke kardinaliteit van hoe vaak een gegeven voorkomt bij het object moet rekening gehouden worden met de kardinaliteit van de gegevensgroep en met de kardinaliteit van de attribuutsoort. |
 
 
 
@@ -468,7 +466,7 @@ Attributen van objecttype Domein/Taakveld
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-10 14:50:29 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_144D1047\_35BB\_4926\_9472\_895D89DC2E0C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -483,8 +481,8 @@ Attributen van objecttype Externe Bron
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| guid | guid |  |
-| naam | AN255 |  |
+| guid | GUID |  |
+| naam | CharacterString |  |
 
 
 
@@ -541,7 +539,7 @@ Attributen van objecttype Gebruikerrol
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-01-10 14:50:41 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_E846CC36\_DF4A\_4398\_AE4C\_122CAFEBAEAA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -556,12 +554,11 @@ Attributen van objecttype Gegeven
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| id | int |  |
-| naam | AN255 |  |
-| alias | AN255 |  |
-| toelichting | Text |  |
-| stereotype | AN255 |  |
-| ea_guid | guid |  |
+| naam | CharacterString |  |
+| alias | CharacterString |  |
+| toelichting | CharacterString |  |
+| stereotype | CharacterString |  |
+| ea_guid | GUID |  |
 
 
 
@@ -586,7 +583,7 @@ Attributen van objecttype Gegeven
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-01-15 14:59:27 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0CF1C34D\_8AD5\_4ac5\_8538\_87252E66A8C8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -601,15 +598,14 @@ Attributen van objecttype Generalisatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN255 |  |
-| herkomst | AN255 | De registratie in wiens catalogus het objecttype is gespecificeerd (oftewel de registratie waar het objecttype deel van uitmaakt). Deze specificatie is toegevoegd omdat het wel duidelijk moet zijn in welke (basis)registratie of informatiemodel het objecttype voorkomt (indien van toepassing). |
-| definitie | Text | De beschrijving van de betekenis van het objecttype zoals gespecificeerd in de catalogus van de desbetreffende (basis)registratie of informatiemodel. |
-| herkomstDefinitie | AN255 |  |
+| naam | CharacterString |  |
+| herkomst | CharacterString | De registratie in wiens catalogus het objecttype is gespecificeerd (oftewel de registratie waar het objecttype deel van uitmaakt). Deze specificatie is toegevoegd omdat het wel duidelijk moet zijn in welke (basis)registratie of informatiemodel het objecttype voorkomt (indien van toepassing). |
+| definitie | CharacterString | De beschrijving van de betekenis van het objecttype zoals gespecificeerd in de catalogus van de desbetreffende (basis)registratie of informatiemodel. |
+| herkomstDefinitie | CharacterString |  |
 | datumOpname | Date | De datum waarop het objecttype is opgenomen in het informatiemodel. |
-| id | int |  |
-| ea_guid | guid |  |
-| toelichting | Text |  |
-| indicatieMaterieleHistorie | boolean | Indicatie of de materiële historie van de attribuutsoort te bevragen is. Materiële historie geeft aan wanneer een verandering is opgetreden in de werkelijkheid die heeft geleid tot verandering van de attribuutwaarde. |
+| ea_guid | GUID |  |
+| toelichting | CharacterString |  |
+| indicatieMaterieleHistorie | Boolean | Indicatie of de materiële historie van de attribuutsoort te bevragen is. Materiële historie geeft aan wanneer een verandering is opgetreden in de werkelijkheid die heeft geleid tot verandering van de attribuutwaarde. |
 
 
 
@@ -700,7 +696,7 @@ Attributen van objecttype Inventaris
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-10 11:49:07 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_AB7CF266\_388F\_413a\_92D0\_B2FA67C75633 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -715,9 +711,9 @@ Attributen van objecttype Koppeling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| direct | boolean |  |
-| beschrijving | AN200 |  |
-| toelichting | text |  |
+| direct | Boolean |  |
+| beschrijving | CharacterString |  |
+| toelichting | CharacterString |  |
 
 
 
@@ -808,7 +804,7 @@ Attributen van objecttype Linkbaar CMDB-item
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-10 11:49:38 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5492ED6D\_608E\_465e\_B975\_BCADAAA3EE7F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -824,8 +820,8 @@ Attributen van objecttype Log
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | tijd | DateTime |  |
-| korteOmschrijving | AN80 |  |
-| omschrijving | Text |  |
+| korteOmschrijving | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -916,7 +912,7 @@ Attributen van objecttype Netwerkcomponent
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-14 16:44:58 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_354E5545\_D067\_4b81\_9D1D\_C5F5FFB532C7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -932,7 +928,7 @@ Attributen van objecttype Notitie
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datum | Date |  |
-| inhoud | Text |  |
+| inhoud | CharacterString |  |
 
 
 
@@ -956,7 +952,7 @@ Attributen van objecttype Notitie
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-01-10 14:50:11 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_A2451674\_6C19\_4bf9\_81F9\_57CDE2F60144 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -971,19 +967,18 @@ Attributen van objecttype Objecttype
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN255 |  |
-| herkomst | AN255 | De registratie in wiens catalogus het objecttype is gespecificeerd (oftewel de registratie waar het objecttype deel van uitmaakt). Deze specificatie is toegevoegd omdat het wel duidelijk moet zijn in welke (basis)registratie of informatiemodel het objecttype voorkomt (indien van toepassing). |
-| definitie | Text | De beschrijving van de betekenis van het objecttype zoals gespecificeerd in de catalogus van de desbetreffende (basis)registratie of informatiemodel. |
-| herkomstDefinitie | AN255 |  |
+| naam | CharacterString |  |
+| herkomst | CharacterString | De registratie in wiens catalogus het objecttype is gespecificeerd (oftewel de registratie waar het objecttype deel van uitmaakt). Deze specificatie is toegevoegd omdat het wel duidelijk moet zijn in welke (basis)registratie of informatiemodel het objecttype voorkomt (indien van toepassing). |
+| definitie | CharacterString | De beschrijving van de betekenis van het objecttype zoals gespecificeerd in de catalogus van de desbetreffende (basis)registratie of informatiemodel. |
+| herkomstDefinitie | CharacterString |  |
 | datumOpname | Date | De datum waarop het objecttype is opgenomen in het informatiemodel. |
-| uniekeAanduiding | AN255 | Voor objecttypen die deel uitmaken van een (basis)registratie of informatiemodel betreft dit de wijze waarop daarin voorkomende objecten (van dit type) uniek in de registratie worden aangeduid. |
-| populatie | Text | Voor objecttypen die deel uitmaken van een (basis)registratie betreft dit de beschrijving van de exemplaren van het gedefinieerde objecttype die in de desbetreffende (basis)- registratie voorhanden zijn. |
-| kwaliteit | AN255 | Voor objecttypen die deel uitmaken van een registratie betreft dit de waarborgen voor de juistheid van de in de registratie opgenomen objecten van het desbetreffende type. |
-| toelichting | Text |  |
-| indicatieAbstract | boolean | Conceptueel model: indicatie dat het objecttype een generalisatie is,<br>waarvan een object als specialisatie altijd voorkomt in de hoedanigheid van een (en slechts één) van de specialisaties van het betreffende objecttype.<br>Logisch model: Indicatie dat er geen instanties (objecten) voor het betreffende objecttype mogen voorkomen. |
-| id | int |  |
-| stereotype | AN255 |  |
-| ea_guid | guid |  |
+| uniekeAanduiding | CharacterString | Voor objecttypen die deel uitmaken van een (basis)registratie of informatiemodel betreft dit de wijze waarop daarin voorkomende objecten (van dit type) uniek in de registratie worden aangeduid. |
+| populatie | CharacterString | Voor objecttypen die deel uitmaken van een (basis)registratie betreft dit de beschrijving van de exemplaren van het gedefinieerde objecttype die in de desbetreffende (basis)- registratie voorhanden zijn. |
+| kwaliteit | CharacterString | Voor objecttypen die deel uitmaken van een registratie betreft dit de waarborgen voor de juistheid van de in de registratie opgenomen objecten van het desbetreffende type. |
+| toelichting | CharacterString |  |
+| indicatieAbstract | Boolean | Conceptueel model: indicatie dat het objecttype een generalisatie is,<br>waarvan een object als specialisatie altijd voorkomt in de hoedanigheid van een (en slechts één) van de specialisaties van het betreffende objecttype.<br>Logisch model: Indicatie dat er geen instanties (objecten) voor het betreffende objecttype mogen voorkomen. |
+| stereotype | CharacterString |  |
+| ea_guid | GUID |  |
 
 
 
@@ -1039,7 +1034,7 @@ Attributen van objecttype Onderwerp
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-14 16:49:18 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_ACE86CFF\_D6D0\_4cbd\_8395\_99BD763F1B37 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1054,11 +1049,11 @@ Attributen van objecttype Package
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| status | AN40 |  |
-| proces | AN40 |  |
-| project | AN40 |  |
-| toelichting | Text |  |
+| naam | CharacterString |  |
+| status | CharacterString |  |
+| proces | CharacterString |  |
+| project | CharacterString |  |
+| toelichting | CharacterString |  |
 
 
 
@@ -1154,7 +1149,7 @@ Attributen van objecttype Product
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-01-15 14:49:11 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_DFD2814E\_7D36\_45e2\_B082\_2ED574A409E1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1169,20 +1164,19 @@ Attributen van objecttype Relatiesoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| herkomst | AN80 | De registratie in wiens catalogus het objecttype is gespecificeerd (oftewel de registratie waar het objecttype deel van uitmaakt). Deze specificatie is toegevoegd omdat het wel duidelijk moet zijn in welke (basis)registratie of informatiemodel het objecttype voorkomt (indien van toepassing). |
-| definitie | Text | De beschrijving van de betekenis van het objecttype zoals gespecificeerd in de catalogus van de desbetreffende (basis)registratie of informatiemodel. |
-| herkomstDefinitie | AN80 |  |
+| naam | CharacterString |  |
+| herkomst | CharacterString | De registratie in wiens catalogus het objecttype is gespecificeerd (oftewel de registratie waar het objecttype deel van uitmaakt). Deze specificatie is toegevoegd omdat het wel duidelijk moet zijn in welke (basis)registratie of informatiemodel het objecttype voorkomt (indien van toepassing). |
+| definitie | CharacterString | De beschrijving van de betekenis van het objecttype zoals gespecificeerd in de catalogus van de desbetreffende (basis)registratie of informatiemodel. |
+| herkomstDefinitie | CharacterString |  |
 | datumOpname | Date | De datum waarop het objecttype is opgenomen in het informatiemodel. |
-| toelichting | Text |  |
-| indicatieMaterieleHistorie | boolean | Indicatie of de materiële historie van de attribuutsoort te bevragen is. Materiële historie geeft aan wanneer een verandering is opgetreden in de werkelijkheid die heeft geleid tot verandering van de attribuutwaarde. |
-| kardinaliteit | AN40 | Deze indicatie geeft aan hoeveel keer waarden van deze attribuutsoort kunnen voorkomen bij een object van het betreffende objecttype, of bij het betreffende gegevensgroeptype:<br>0..1: is soms niet beschikbaar<br>1 : is altijd beschikbaar<br>0..\*: is niet altijd beschikbaar, kan<br>meerdere malen voorkomen 1..\*: is altijd beschikbaar, kan<br>meerdere malen voorkomen<br>Indien een attribuutsoort deel uit maakt van een gegevensgroeptype, dan wordt de kardinaliteit vermeld van het attribuutsoort binnen het gegevensgroeptype. Voor de uiteindelijke kardinaliteit van hoe vaak een gegeven voorkomt bij het object moet rekening gehouden worden met de kardinaliteit van de gegevensgroep en met de kardinaliteit van de attribuutsoort. |
-| authentiek | boolean |  |
-| unidirectioneel | AN40 | Het gerelateerde objecttype (de target) waarvan het objecttype, die de eigenaar is van deze relatie (de source), kennis heeft.<br>Alle relaties zijn altijd gericht van het objecttype (source) naar het gerelateerde objecttype (target). |
-| id | int |  |
-| indicatieAfleidbaar | boolean | Aanduiding dat gegeven afleidbaar is uit andere attribuut- en/of relatiesoorten. |
-| ea_guid | guid |  |
-| mogelijkGeenWaarde | boolean |  |
+| toelichting | CharacterString |  |
+| indicatieMaterieleHistorie | Boolean | Indicatie of de materiële historie van de attribuutsoort te bevragen is. Materiële historie geeft aan wanneer een verandering is opgetreden in de werkelijkheid die heeft geleid tot verandering van de attribuutwaarde. |
+| kardinaliteit | CharacterString | Deze indicatie geeft aan hoeveel keer waarden van deze attribuutsoort kunnen voorkomen bij een object van het betreffende objecttype, of bij het betreffende gegevensgroeptype:<br>0..1: is soms niet beschikbaar<br>1 : is altijd beschikbaar<br>0..\*: is niet altijd beschikbaar, kan<br>meerdere malen voorkomen 1..\*: is altijd beschikbaar, kan<br>meerdere malen voorkomen<br>Indien een attribuutsoort deel uit maakt van een gegevensgroeptype, dan wordt de kardinaliteit vermeld van het attribuutsoort binnen het gegevensgroeptype. Voor de uiteindelijke kardinaliteit van hoe vaak een gegeven voorkomt bij het object moet rekening gehouden worden met de kardinaliteit van de gegevensgroep en met de kardinaliteit van de attribuutsoort. |
+| authentiek | Boolean |  |
+| unidirectioneel | CharacterString | Het gerelateerde objecttype (de target) waarvan het objecttype, die de eigenaar is van deze relatie (de source), kennis heeft.<br>Alle relaties zijn altijd gericht van het objecttype (source) naar het gerelateerde objecttype (target). |
+| indicatieAfleidbaar | Boolean | Aanduiding dat gegeven afleidbaar is uit andere attribuut- en/of relatiesoorten. |
+| ea_guid | GUID |  |
+| mogelijkGeenWaarde | Boolean |  |
 
 
 
@@ -1203,7 +1197,7 @@ Attributen van objecttype Relatiesoort
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-10 11:34:53 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3AFD7E5F\_8061\_4776\_A332\_334AF4125E7D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1218,14 +1212,14 @@ Attributen van objecttype Server
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| serverID | AN20 |  |
-| organisatie | AN80 |  |
+| serverID | CharacterString |  |
+| organisatie | CharacterString |  |
 | servertype | Servertypes |  |
-| IPAdres | AN40 |  |
-| vlan | AN40 |  |
-| serienummer | AN40 |  |
-| locatie | AN40 |  |
-| actief | boolean |  |
+| IPAdres | CharacterString |  |
+| vlan | CharacterString |  |
+| serienummer | CharacterString |  |
+| locatie | CharacterString |  |
+| actief | Boolean |  |
 
 
 
@@ -1386,7 +1380,7 @@ Attributen van objecttype Toegangsmiddel
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-14 16:36:00 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_39445166\_1EAB\_43f8\_9F5C\_89EA606605EE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1401,11 +1395,11 @@ Attributen van objecttype Versie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| versienummer | AN8 |  |
-| status | AN40 |  |
+| versienummer | CharacterString |  |
+| status | CharacterString |  |
 | datumEindeSupport | Date |  |
-| licentie | AN40 |  |
-| aantal | int |  |
+| licentie | CharacterString |  |
+| aantal | Integer |  |
 | kosten | Bedrag |  |
 
 

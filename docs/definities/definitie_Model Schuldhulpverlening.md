@@ -119,7 +119,7 @@ Het model 'Model Schuldhulpverlening' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-19 11:59:43 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1CE06538\_3F4A\_45ac\_AE86\_30A4250D3608 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -134,9 +134,9 @@ Attributen van objecttype Aanmelding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| startdatum | Datum | Datum waarop een persoon met een hulpvraag komt rondom (dreigende) schulden, en het eerste contact met schuldhulpverlening is geweest. Dit kan een persoonlijke, schriftelijke, digitale of telefonische vraag zijn. |
-| einddatum | Datum |  |
-| crisisinterventie | boolean | Is er sprake van een crisisinterventie? Indicator crisisinterventie. "Het afwenden van een crisis- of dreigende situatie om zo de mogelijkheid te creëren om de klant te helpen via de reguliere schuldhulpverlening.<br>Volgens de Wgs gaat het in elk geval om de volgende situaties:<br>- gedwongen woningontruiming;<br>- beëindiging van de levering van gas, water, elektriciteit of stadsverwarming;<br>- opzegging of ontbinding van de zorgverzekering.<br>Gemeenten kunnen extra situaties toevoegen aan hun crisisprotocol, zoals:<br>- aangekondigde boedelverkoop of verkoop van de eigen woning;<br>- loon- of bankbeslag;<br>- een faillissementsaanvraag.<br>En voor ondernemers:<br>- beslag op (on)roerende zaken dat het voortbestaan van de onderneming bedreigt;<br>- opzegging van het bankkrediet." |
+| startdatum | Date | Datum waarop een persoon met een hulpvraag komt rondom (dreigende) schulden, en het eerste contact met schuldhulpverlening is geweest. Dit kan een persoonlijke, schriftelijke, digitale of telefonische vraag zijn. |
+| einddatum | Date |  |
+| crisisinterventie | Boolean | Is er sprake van een crisisinterventie? Indicator crisisinterventie. "Het afwenden van een crisis- of dreigende situatie om zo de mogelijkheid te creëren om de klant te helpen via de reguliere schuldhulpverlening.<br>Volgens de Wgs gaat het in elk geval om de volgende situaties:<br>- gedwongen woningontruiming;<br>- beëindiging van de levering van gas, water, elektriciteit of stadsverwarming;<br>- opzegging of ontbinding van de zorgverzekering.<br>Gemeenten kunnen extra situaties toevoegen aan hun crisisprotocol, zoals:<br>- aangekondigde boedelverkoop of verkoop van de eigen woning;<br>- loon- of bankbeslag;<br>- een faillissementsaanvraag.<br>En voor ondernemers:<br>- beslag op (on)roerende zaken dat het voortbestaan van de onderneming bedreigt;<br>- opzegging van het bankkrediet." |
 
 
 
@@ -231,7 +231,7 @@ Attributen van objecttype Begeleidingssoort
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-19 12:00:13 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_B9287881\_AD66\_4396\_A629\_ED5FE9196316 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -246,10 +246,10 @@ Attributen van objecttype Contactpersoon
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| telefoonnummer | AN200 |  |
-| email | email |  |
-| functietitel | AN200 |  |
+| naam | CharacterString |  |
+| telefoonnummer | CharacterString |  |
+| email | Email |  |
+| functietitel | CharacterString |  |
 
 
 
@@ -287,7 +287,7 @@ Attributen van objecttype Contactpersoon
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-05-31 15:31:48 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0E3205DA\_BC88\_425b\_AF68\_882BFB316812 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -302,8 +302,8 @@ Attributen van objecttype Crisisinterventie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| startdatum | datum |  |
-| einddatum | datum |  |
+| startdatum | Date |  |
+| einddatum | Date |  |
 
 
 
@@ -324,7 +324,7 @@ Attributen van objecttype Crisisinterventie
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-08-30 10:20:15 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7CC8C026\_91CB\_422c\_84C6\_90401889F260 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -339,8 +339,8 @@ Attributen van objecttype InformatieEnAdvies
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| startdatum | Datum |  |
-| einddatum | Datum |  |
+| startdatum | Date |  |
+| einddatum | Date |  |
 
 
 
@@ -361,7 +361,7 @@ Attributen van objecttype InformatieEnAdvies
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-19 12:07:52 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_B2A3D4C2\_236C\_457f\_A2C8\_8F889C1427E9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -377,8 +377,8 @@ Attributen van objecttype Inkomen
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | startdatum | Date |  |
-| inkomstenbron | int |  |
-| inkomenscategorie | int |  |
+| inkomstenbron | Integer |  |
+| inkomenscategorie | Integer |  |
 | brutoBedrag | Bedrag |  |
 | einddatum | Date |  |
 | nettoBedrag | Bedrag |  |
@@ -402,7 +402,7 @@ Attributen van objecttype Inkomen
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-19 12:03:03 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F20A11B2\_0C6F\_4a52\_95BF\_AB73997C3378 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -417,9 +417,9 @@ Attributen van objecttype Intake
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| startdatum | Datum | Het gesprek dat plaatsvindt na aanmelding of na ontvangst hulpvraag (bijv. bij doorverwijzing vanuit vroegsignalering). Doel van dit gesprek is om de hulpvraag vast te stellen en te beoordelen welke instrumenten, ondersteuning, activiteiten en gegevens nodig zijn om een persoon te helpen om een duurzaam financieel evenwicht te bereiken. |
-| einddatum | Datum | De datum van afronding van de intake. Een klant ontvangt een gemotiveerde afwijzing of een toelatingsbeschikking. |
-| beschikkingsdatum | Datum | De datum waarop de beschikking is afgegeven. |
+| startdatum | Date | Het gesprek dat plaatsvindt na aanmelding of na ontvangst hulpvraag (bijv. bij doorverwijzing vanuit vroegsignalering). Doel van dit gesprek is om de hulpvraag vast te stellen en te beoordelen welke instrumenten, ondersteuning, activiteiten en gegevens nodig zijn om een persoon te helpen om een duurzaam financieel evenwicht te bereiken. |
+| einddatum | Date | De datum van afronding van de intake. Een klant ontvangt een gemotiveerde afwijzing of een toelatingsbeschikking. |
+| beschikkingsdatum | Date | De datum waarop de beschikking is afgegeven. |
 | beschikkingssoort | EnumBeschikkingssoort |  |
 
 
@@ -441,7 +441,7 @@ Attributen van objecttype Intake
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-06-13 13:31:03 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5CC59215\_5A63\_4ef8\_9D64\_C4FAC0619121 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -456,8 +456,8 @@ Attributen van objecttype Leefsituatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumGeldigVanaf | date |  |
-| datumGeldigTot | date |  |
+| datumGeldigVanaf | Date |  |
+| datumGeldigTot | Date |  |
 
 
 
@@ -489,7 +489,7 @@ Attributen van objecttype Leefsituatie
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-05-31 15:41:29 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5FC12BE5\_75F0\_4dd9\_8DA7\_993C03F3700A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -504,10 +504,10 @@ Attributen van objecttype Moratorium
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumAanvraag | Datum |  |
-| datumGoedkeuring | Datum |  |
-| startdatum | Datum |  |
-| einddatum | Datum |  |
+| datumAanvraag | Date |  |
+| datumGoedkeuring | Date |  |
+| startdatum | Date |  |
+| einddatum | Date |  |
 
 
 
@@ -528,7 +528,7 @@ Attributen van objecttype Moratorium
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-04-15 16:25:14 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_551A527B\_A2E2\_4409\_968B\_D1BE4612EB3C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -543,8 +543,8 @@ Attributen van objecttype Nazorg
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| startdatum | Datum |  |
-| einddatum | Datum |  |
+| startdatum | Date |  |
+| einddatum | Date |  |
 
 
 
@@ -565,7 +565,7 @@ Attributen van objecttype Nazorg
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-19 14:44:21 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_AA004853\_3565\_4634\_A434\_BD7F36ED0B1A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -580,8 +580,8 @@ Attributen van objecttype Ondernemer
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| startdatum | Datum |  |
-| einddatum | Datum |  |
+| startdatum | Date |  |
+| einddatum | Date |  |
 
 
 
@@ -602,7 +602,7 @@ Attributen van objecttype Ondernemer
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-19 12:11:12 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_7E274EE0\_FB77\_43ef\_ABCB\_91ACF0ACD469 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -617,8 +617,8 @@ Attributen van objecttype Oplossing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| startdatum | Datum | Het gaat om het moment dat een schuldregeling (saneringskrediet/schuldbemiddeling) of volledige afbetalingsregeling (betalingsregeling/herfinanciering) daadwerkelijk start na goedkeuring van de aanvraag. |
-| einddatum | Datum | Het gaat om het moment dat een schuldregeling (saneringskrediet/schuldbemiddeling) of volledige afbetalingsregeling (betalingsregeling/herfinanciering) daadwerkelijk eindigt. Dit kan zijn na de formele afgesproken periode of een voortijdige beeindiging. |
+| startdatum | Date | Het gaat om het moment dat een schuldregeling (saneringskrediet/schuldbemiddeling) of volledige afbetalingsregeling (betalingsregeling/herfinanciering) daadwerkelijk start na goedkeuring van de aanvraag. |
+| einddatum | Date | Het gaat om het moment dat een schuldregeling (saneringskrediet/schuldbemiddeling) of volledige afbetalingsregeling (betalingsregeling/herfinanciering) daadwerkelijk eindigt. Dit kan zijn na de formele afgesproken periode of een voortijdige beeindiging. |
 | soort | EnumOplossingssoort |  |
 | vtlb | Bedrag | Het “Vrij te laten bedrag” (VTLB) is het bedrag (in hele euro's per maand) dat een persoon of huishouden met schulden mag behouden om in de basisbehoeften te voorzien. Dit bedrag wordt vastgesteld tijdens schuldhulpverleningstrajecten. Het VTLB zorgt ervoor dat iemand niet verder in de problemen komt door schulden af te lossen en tegelijkertijd nog kan voorzien in noodzakelijke kosten van levensonderhoud. |
 
@@ -677,7 +677,7 @@ Attributen van objecttype Oplossingssoort
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-05-17 15:05:39 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_093B2482\_D72E\_4f88\_931C\_75C9DABED007 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -692,10 +692,10 @@ Attributen van objecttype Partner
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| samenwonend | boolean |  |
-| datumVanaf | Datum |  |
-| datumTot | Datum |  |
-| getrouwdOfGeregistreerdPartner | boolean |  |
+| samenwonend | Boolean |  |
+| datumVanaf | Date |  |
+| datumTot | Date |  |
+| getrouwdOfGeregistreerdPartner | Boolean |  |
 
 
 
@@ -724,7 +724,7 @@ Attributen van objecttype Partner
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-04-15 16:50:47 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7DA4A554\_10BF\_47d1\_ACED\_966712B043F4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -739,7 +739,7 @@ Attributen van objecttype PlanVanAanpak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumAfronding | Datum |  |
+| datumAfronding | Date |  |
 
 
 
@@ -760,7 +760,7 @@ Attributen van objecttype PlanVanAanpak
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-19 14:36:05 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_93E12A3E\_71E3\_431e\_9871\_BF6075EAAEF1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -777,7 +777,7 @@ Attributen van objecttype Schuld
 | :--- | :--- | :--- |
 | bedrag | Bedrag | Bedrag in hele euro's nauwkeurig |
 | peildatum | Date | Datum dat de schuld is vastgesteld. Het betreft hier het moment dat de vaststelling door de schuldhulpverlener in het kader van het schuldhulptraject is gedaan. |
-| zakelijkeSchuld | boolean | Betreft het een zakelijke schuld |
+| zakelijkeSchuld | Boolean | Betreft het een zakelijke schuld |
 | schuldsoort | EnumSchuldensoort |  |
 
 
@@ -799,7 +799,7 @@ Attributen van objecttype Schuld
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-19 14:46:01 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DCDAD212\_479E\_4fc3\_B886\_585AE57D8C21 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -815,7 +815,7 @@ Attributen van objecttype Schuldeiser
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | peildatum | Date |  |
-| naam | AN200 |  |
+| naam | CharacterString |  |
 
 
 
@@ -838,7 +838,7 @@ Attributen van objecttype Schuldeiser
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-19 11:59:53 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A947042E\_7CA6\_44f8\_902A\_1C1185A391F6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -853,7 +853,7 @@ Attributen van objecttype Schuldhulporganisatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
+| naam | CharacterString |  |
 
 
 
@@ -874,7 +874,7 @@ Attributen van objecttype Schuldhulporganisatie
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-06-13 12:09:16 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_839017B2\_0F95\_42d0\_AB2B\_E873636340DA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -889,10 +889,10 @@ Attributen van objecttype Schuldhulptraject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| omschrijving | text |  |
-| startdatum | date |  |
-| einddatum | date |  |
-| toekenningsdatum | date |  |
+| omschrijving | CharacterString |  |
+| startdatum | Date |  |
+| einddatum | Date |  |
+| toekenningsdatum | Date |  |
 | totaalSchuldbedragBijAanvangSchuld | Bedrag | Bedrag in hele euro's nauwkeurig voor elke schuld die meegaat in de schuldregeling. Per schuldeiser kunnen er meerdere openstaande schulden zijn. Deze afzonderlijk meenemen. |
 
 
@@ -914,7 +914,7 @@ Attributen van objecttype Schuldhulptraject
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-19 14:55:48 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_652A68C3\_618E\_4050\_AD4C\_E43469A7558C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -929,12 +929,12 @@ Attributen van objecttype Schuldregeling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datum | Datum | Datum dat schuldregeling door de schuldhulpverlener is ingediend. |
-| toegekend | Datum | Datum waarop toekenning heeft plaatgevonden. Leeg betekent: (nog) geen toekenning plaatgevonden |
-| afgewezen | Datum | Datum waarop afwijzingheeft plaatgevonden. Leeg betekent: (nog) geen afwijzing plaatgevonden |
-| ingetrokken | Datum | Datum waarop schuldregeling is ingetrokken. Leeg betekent: (nog) geen intrekking plaatgevonden |
-| dwangakkoord | boolean | Een vervolgstap die mogelijk is als een of meer schuldeisers blijven weigeren in te stemmen met de minnelijke schuldregelingaanvragen. Dit verzoek wordt ingediend bij de rechtbank (artikel 287a Fw). |
-| datumVerzoekDwangakkoord | Datum |  |
+| datum | Date | Datum dat schuldregeling door de schuldhulpverlener is ingediend. |
+| toegekend | Date | Datum waarop toekenning heeft plaatgevonden. Leeg betekent: (nog) geen toekenning plaatgevonden |
+| afgewezen | Date | Datum waarop afwijzingheeft plaatgevonden. Leeg betekent: (nog) geen afwijzing plaatgevonden |
+| ingetrokken | Date | Datum waarop schuldregeling is ingetrokken. Leeg betekent: (nog) geen intrekking plaatgevonden |
+| dwangakkoord | Boolean | Een vervolgstap die mogelijk is als een of meer schuldeisers blijven weigeren in te stemmen met de minnelijke schuldregelingaanvragen. Dit verzoek wordt ingediend bij de rechtbank (artikel 287a Fw). |
+| datumVerzoekDwangakkoord | Date |  |
 
 
 
@@ -957,7 +957,7 @@ Attributen van objecttype Schuldregeling
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-04-15 16:14:28 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B0384246\_6784\_4724\_B538\_CE18197061CD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -972,8 +972,8 @@ Attributen van objecttype Stabilisatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| startdatum | Datum |  |
-| einddatum | Datum |  |
+| startdatum | Date |  |
+| einddatum | Date |  |
 
 
 
@@ -994,7 +994,7 @@ Attributen van objecttype Stabilisatie
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-06-13 12:11:45 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_42D33289\_422A\_4d94\_BE6B\_44B34CC230B5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1009,10 +1009,10 @@ Attributen van objecttype Uitstroom
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| omschrijving | text |  |
-| datum | date | Datum dat clienten uit het schuldhulptraject zijn uitgestroomd. Deze datum is gelijk aan de datum beëindigingsbeschikking. |
+| omschrijving | CharacterString |  |
+| datum | Date | Datum dat clienten uit het schuldhulptraject zijn uitgestroomd. Deze datum is gelijk aan de datum beëindigingsbeschikking. |
 | reden | EnumUitstroomreden | Reden dat de hulpverlening op enig moment na aanmelding bij schuldhulpverlening eindigt. |
-| datumBeeindigingsbeschikking | Datum | Datum dat de Beëindigingsbeschikking is afgegeven. |
+| datumBeeindigingsbeschikking | Date | Datum dat de Beëindigingsbeschikking is afgegeven. |
 
 
 
@@ -1041,7 +1041,7 @@ Attributen van objecttype Uitstroom
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-08-29 12:19:39 |
-    | modified | 2026-10-28 19:09:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5DD63EFE\_649F\_484e\_BB10\_A18096B9ABDF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1056,8 +1056,8 @@ Attributen van objecttype VoorlopigeVoorziening
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| startdatum | Datum |  |
-| einddatum | Datum |  |
+| startdatum | Date |  |
+| einddatum | Date |  |
 
 
 
@@ -1078,7 +1078,7 @@ Attributen van objecttype VoorlopigeVoorziening
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-19 12:06:51 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DBFDE0B1\_FF6D\_422f\_BDDA\_42ED8A172260 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1093,8 +1093,8 @@ Attributen van objecttype Woningbezit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| startdatum | Datum |  |
-| einddatum | Datum |  |
+| startdatum | Date |  |
+| einddatum | Date |  |
 | soort | EnumWoningbezit |  |
 
 
@@ -1116,7 +1116,7 @@ Attributen van objecttype Woningbezit
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2024-02-20 16:37:12 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_513A944D\_0FEC\_4f78\_B290\_63274D22C58C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1131,10 +1131,10 @@ Attributen van objecttype WSNP-traject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumVerzoek | Datum |  |
-| datumGoedkeuring | Datum |  |
-| startdatum | Datum |  |
-| einddatum | Datum |  |
+| datumVerzoek | Date |  |
+| datumGoedkeuring | Date |  |
+| startdatum | Date |  |
+| einddatum | Date |  |
 
 
 

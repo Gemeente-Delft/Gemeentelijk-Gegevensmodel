@@ -2807,6 +2807,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/werk/loonkostensubsidie/percentageloonwaardewml> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "PercentageLoonwaardeWML"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/werk/loonkostensubsidie/percentageloonwaardewml"^^xsd:anyURI ;
@@ -2815,6 +2816,7 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "5,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "PercentageLoonwaardeWML"@nl ;
     mim:type mim:Decimal ;
@@ -5218,11 +5220,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Aantal jaren werkzaam in beroep"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:Integer ;
     dcterms:identifier "EAID_79194D00_CC2D_448e_B3FC_356CC81AA20B" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/werk/werkervaring> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/werk/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:integer .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/werk/werkervaring/toelichting-beroep> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -5436,6 +5438,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/werk/werkzaamheden-anders-dan-in-arbeidsverhouding/bedrag-netto-inkomsten-uit-wadia> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Bedrag netto inkomsten uit Wadia"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/werk/werkzaamheden-anders-dan-in-arbeidsverhouding/bedrag-netto-inkomsten-uit-wadia"^^xsd:anyURI ;
@@ -5444,13 +5447,14 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Bedrag netto inkomsten uit Wadia"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:Decimal ;
     dcterms:identifier "EAID_73E4A691_3DEC_4328_967C_5E868FD8D533" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/werk/werkzaamheden-anders-dan-in-arbeidsverhouding> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/werk/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:decimal .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/werk/werkzaamheden-anders-dan-in-arbeidsverhouding/code-maatschappelijke-context> a mim:Attribuutsoort,
         owl:ObjectProperty ;

@@ -62,7 +62,7 @@ Het model 'Model Archief' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:40:55 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2F2A3590\_9B34\_4ec5\_B0AE\_B487ED241155 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -77,7 +77,7 @@ Attributen van objecttype Aanvraag
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumtijd | Datetime |  |
+| datumtijd | DateTime |  |
 
 
 
@@ -98,7 +98,7 @@ Attributen van objecttype Aanvraag
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:26:01 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E09E5B44\_4D39\_455a\_B0A5\_390A63AC0C43 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -113,10 +113,10 @@ Attributen van objecttype Archief
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
-| openbaarheidsbeperking | int |  |
-| archiefnummer | AN20 |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| openbaarheidsbeperking | Integer |  |
+| archiefnummer | CharacterString |  |
 
 
 
@@ -137,7 +137,7 @@ Attributen van objecttype Archief
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:26:49 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_66DB38CC\_932D\_462c\_9791\_C60237EA9B7A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -152,9 +152,9 @@ Attributen van objecttype Archiefcategorie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
-| nummer | AN20 |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| nummer | CharacterString |  |
 
 
 
@@ -175,7 +175,7 @@ Attributen van objecttype Archiefcategorie
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-06-28 15:27:20 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_369E453B\_4C3A\_48dc\_9619\_C36232B339D9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -190,12 +190,12 @@ Attributen van objecttype Archiefstuk
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| trefwoorden | AN200 |  |
+| trefwoorden | CharacterString |  |
 | openbaarheidsbeperking | Boolean |  |
-| inventarisnummer | AN20 |  |
-| omvang | AN40 |  |
-| beschrijving | text |  |
-| uiterlijkeVorm | AN40 |  |
+| inventarisnummer | CharacterString |  |
+| omvang | CharacterString |  |
+| beschrijving | CharacterString |  |
+| uiterlijkeVorm | CharacterString |  |
 
 
 
@@ -288,7 +288,7 @@ Attributen van objecttype Bezoeker
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:43:33 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_604A6143\_DE7F\_4950\_B3D4\_DFB88C7F4670 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -303,8 +303,8 @@ Attributen van objecttype Depot
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -325,7 +325,7 @@ Attributen van objecttype Depot
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:38:26 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_FEFE9DBE\_921F\_4cc4\_99C5\_972A9C5F4C6E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -340,9 +340,9 @@ Attributen van objecttype DigitaalBestand
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
-| mimetype | AN20 |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| mimetype | CharacterString |  |
 | blob | Blob |  |
 
 
@@ -364,7 +364,7 @@ Attributen van objecttype DigitaalBestand
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-07-03 10:53:01 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_13119DEC\_D451\_4bec\_BB37\_7B1944ACCA9D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -379,10 +379,10 @@ Attributen van objecttype Indeling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| nummer | AN20 |  |
-| omschrijving | text |  |
-| indelingsoort | AN20 |  |
+| naam | CharacterString |  |
+| nummer | CharacterString |  |
+| omschrijving | CharacterString |  |
+| indelingsoort | CharacterString |  |
 
 
 
@@ -403,7 +403,7 @@ Attributen van objecttype Indeling
     | author | Arjen Brienen |
     | version | 1.10.0 |
     | created | 2018-07-03 13:25:27 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C45E0D5D\_3B2F\_40a7\_B12C\_B6E910C516FA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -418,8 +418,8 @@ Attributen van objecttype Index
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| indexnaam | AN80 |  |
-| indexwaarde | AN80 |  |
+| indexnaam | CharacterString |  |
+| indexwaarde | CharacterString |  |
 
 
 
@@ -440,7 +440,7 @@ Attributen van objecttype Index
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:46:17 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CA844994\_4AAE\_417f\_82A3\_31CA5432237A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -455,7 +455,7 @@ Attributen van objecttype Kast
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| kastnummer | AN20 |  |
+| kastnummer | CharacterString |  |
 
 
 
@@ -511,7 +511,7 @@ Attributen van objecttype Nadere Toegang
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-07-03 15:43:25 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B61986A2\_B8E7\_4e69\_AD55\_E61771FDEEB4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -526,8 +526,8 @@ Attributen van objecttype Ordeningsschema
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| text | text |  |
+| naam | CharacterString |  |
+| text | CharacterString |  |
 
 
 
@@ -548,7 +548,7 @@ Attributen van objecttype Ordeningsschema
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:46:46 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D9693C25\_0F66\_4504\_BE2B\_4BBF66071026 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -563,7 +563,7 @@ Attributen van objecttype Plank
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| planknummer | AN20 |  |
+| planknummer | CharacterString |  |
 
 
 
@@ -619,7 +619,7 @@ Attributen van objecttype Rechthebbende
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:45:19 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_78DA1B42\_4AF8\_4650\_81A0\_7F2C3A450B3D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -634,7 +634,7 @@ Attributen van objecttype Stelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| stellingnummer | AN20 |  |
+| stellingnummer | CharacterString |  |
 
 
 

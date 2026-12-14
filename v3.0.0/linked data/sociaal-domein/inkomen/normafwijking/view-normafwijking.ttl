@@ -83,7 +83,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/afwijkende-maatregel/code-reden-afwijking-maatregel> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Code reden afwijking maatregel"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/afwijkende-maatregel/code-reden-afwijking-maatregel"^^xsd:anyURI ;
@@ -92,19 +91,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Code reden afwijking maatregel"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_19C317C6_C17C_49F9_87B3_A48BF1527AEB" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/afwijkende-maatregel> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/afwijkende-maatregel/motivatie-afwijking-maatregel> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Motivatie afwijking maatregel"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/afwijkende-maatregel/motivatie-afwijking-maatregel"^^xsd:anyURI ;
@@ -113,14 +110,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Motivatie afwijking maatregel"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_1F204CAF_6922_4772_822A_542BE5A1093D" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/afwijkende-maatregel> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/afwijkende-maatregel/percentage> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -134,7 +130,7 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
+    mim:lengte "5,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Percentage"@nl ;
     mim:type mim:Decimal ;
@@ -167,7 +163,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/boete/boetevorm> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Boetevorm"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/boete/boetevorm"^^xsd:anyURI ;
@@ -176,19 +171,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Boetevorm"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_F25A9164_4A0B_44B5_B053_F3087FDD8843" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/boete> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/boete/reden-boete> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Reden boete"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/boete/reden-boete"^^xsd:anyURI ;
@@ -197,19 +190,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Reden boete"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_63A50914_77B2_4CB4_B31B_62934C4FBEAF" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/boete> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/boete/voorwaarde-boete> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Voorwaarde boete"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/boete/voorwaarde-boete"^^xsd:anyURI ;
@@ -218,14 +209,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Voorwaarde boete"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_B8A7BED9_6A36_4ACA_8AF5_8CBD38598723" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/boete> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/coderedenmaatregel/agressief-gedrag> a mim:Enumeratiewaarde,
         skos:Concept,
@@ -423,7 +413,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/coderedenmaatregel> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/maatregel-op-uitkering/motivatie-vermindering-maatregel> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Motivatie vermindering maatregel"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -435,15 +425,16 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Motivatie vermindering maatregel"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/coderedenmaatregel> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_78D02067_FFF4_4A54_BEDA_A2A4DE82E8DA" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/maatregel-op-uitkering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/coderedenmaatregel> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/maatregel-op-uitkering/percentage-maatregel> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Percentage maatregel"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/maatregel-op-uitkering/percentage-maatregel"^^xsd:anyURI ;
@@ -452,13 +443,14 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "5,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Percentage maatregel"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/coderedenmaatregel> ;
+    mim:type mim:Decimal ;
     dcterms:identifier "EAID_52F6DBB7_0B3D_464B_B274_9C4761D74A11" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/maatregel-op-uitkering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/coderedenmaatregel> .
+    rdfs:range xsd:decimal .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/maatregel/datum-aanvang-maatregel> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -530,11 +522,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "identificatie"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_FADFC7E4_72C9_471B_B343_B60C3C21D4E6" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/maatregel> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/maatregel/type-maatregel> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -606,11 +598,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "identificatie"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_BA504DC3_092E_47FE_8E36_60446B80C636" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/normafwijking> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/normafwijking/motivatie-verwijtbaarheid> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -625,11 +617,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Motivatie verwijtbaarheid"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_CA5347C3_0AEF_418E_AB7A_8C8D1D050A2E" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/normafwijking> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/normafwijking/recidive> a mim:Attribuutsoort,
         owl:ObjectProperty ;

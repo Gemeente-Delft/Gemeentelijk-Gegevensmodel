@@ -165,7 +165,6 @@ Het enumeratie CdSzWet kent de volgende waarden:
 * **Algemene Ouderdomswet**: 
 * **Algemene Wet Bijzondere Ziektekosten**: 
 * **AOW-Overbruggingsregeling**: 
-* **AOW-Overbruggingsregeling**: 
 * **Besluit Bijstandverlening Zelfstandigen**: 
 * **Besluit Bijstandverlening Zelfstandigen – Bedrijfskapitaal**: 
 * **Besluit Bijstandverlening Zelfstandigen – Bijzondere Bijstand**: 
@@ -201,7 +200,6 @@ Het enumeratie CdSzWet kent de volgende waarden:
 * **Wet Sociale Werkvooriening**: 
 * **Wet Voorzieningen Gehandicapten**: 
 * **Wet werk en arbeidsondersteuning jonggehandicapten (Wet Wajong)**: 
-* **Wet Werk en Arbeidsondersteuning Jonggehandicapten (Wet Wajong)**: 
 * **Wet Werk en Bijstand**: 
 * **Wet Werk en Inkomen Kunstenaars**: 
 * **Wet Werk en Inkomen naar Arbeidsvermogen**: 
@@ -224,7 +222,7 @@ De enumeratie CdSzWet heeft de volgende kenmerken:
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:49 |
+    | modified | 2026-11-04 18:08:31 |
     | id | EAID\_0AFBC0B5\_2217\_3FED\_8EE6\_273ED24E9888 |
     | domein_iv3 |  |
     | domein_dcat |  |

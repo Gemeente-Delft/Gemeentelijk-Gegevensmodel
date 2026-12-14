@@ -1799,6 +1799,7 @@ In het verleden was het gestapelde recht impliciet via de aard zakelijk recht co
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/vastgoedcontractregel/bedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "bedrag"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/vastgoedcontractregel/bedrag"^^xsd:anyURI ;
@@ -1807,13 +1808,14 @@ In het verleden was het gestapelde recht impliciet via de aard zakelijk recht co
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "bedrag"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:Decimal ;
     dcterms:identifier "EAID_1E39A69A_43FD_428b_A2A0_FEAB42AD3EFD" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/vastgoedcontractregel> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:decimal .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/vastgoedcontractregel/datumeinde> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -3196,6 +3198,7 @@ In het verleden was het gestapelde recht impliciet via de aard zakelijk recht co
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/verhuurbaar-eenheid/huurprijs> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "huurprijs"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/verhuurbaar-eenheid/huurprijs"^^xsd:anyURI ;
@@ -3204,13 +3207,14 @@ In het verleden was het gestapelde recht impliciet via de aard zakelijk recht co
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "huurprijs"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:Decimal ;
     dcterms:identifier "EAID_891D01DE_9F02_4b68_BC05_C9D862AAB1D4" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/verhuurbaar-eenheid> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:decimal .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/verhuurbaar-eenheid/identificatie> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -7436,12 +7440,12 @@ Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG 
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde false ;
     mim:naam "datumEinde"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_BBE22FEB_797B_479d_80AC_97CD03396319" ;
     rdfs:comment "De datum waarop de object in de BAG formeel is ingetrokken."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/wijk> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/wijk/datumingang> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -11312,7 +11316,6 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     mim:indicatieFormeleHistorie true ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "0..1" ;
-    mim:lengte "22" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "datumGeboorte"@nl ;
     mim:type mim:CharacterString ;
@@ -11334,7 +11337,6 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     mim:indicatieFormeleHistorie true ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "0..1" ;
-    mim:lengte "22" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "datumOverlijden"@nl ;
     mim:type mim:CharacterString ;

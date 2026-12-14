@@ -105,7 +105,7 @@ Attributen van objecttype Actie
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-11-07 17:27:26 |
-    | modified | 2025-12-22 15:26:56 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_9507EE24\_6397\_4a9c\_B478\_8C2899EC0BFB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -120,7 +120,7 @@ Attributen van objecttype Areaal
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| geometrie | MultiSurface |  |
+| geometrie | GM_MultiSurface |  |
 
 
 
@@ -177,7 +177,7 @@ Attributen van objecttype CROW-Melding
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-09-19 11:50:45 |
-    | modified | 2025-12-22 15:26:56 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_05B355EF\_39EA\_4bfb\_B1F3\_AB31841C986E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -192,10 +192,10 @@ Attributen van objecttype Geo-Object
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumBeginGeldigheid | datum |  |
-| datumEindeGeldigheid | datum |  |
+| datumBeginGeldigheid | Date |  |
+| datumEindeGeldigheid | Date |  |
 | identificatie | NEN3610ID |  |
-| geometrieSoort | AN40 |  |
+| geometrieSoort | CharacterString |  |
 
 
 
@@ -426,7 +426,7 @@ Attributen van objecttype Logboek
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-06 16:48:18 |
-    | modified | 2025-12-22 15:26:56 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C6094F79\_D8EA\_4763\_90DF\_4E30EFABA1FA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -441,17 +441,17 @@ Attributen van objecttype Melding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumMelding | dateTime |  |
-| status | AN40 |  |
-| categorie | AN80 |  |
-| constatering | Text |  |
-| opmerkingen | Text |  |
-| advies | Text |  |
+| datumMelding | DateTime |  |
+| status | CharacterString |  |
+| categorie | CharacterString |  |
+| constatering | CharacterString |  |
+| opmerkingen | CharacterString |  |
+| advies | CharacterString |  |
 | datumAdvies | DateTime |  |
-| uitgevoerd | boolean |  |
+| uitgevoerd | Boolean |  |
 | datumUitvoering | DateTime |  |
-| foto | Image |  |
-| locatie | Point |  |
+| foto | Blob |  |
+| locatie | GM_Point |  |
 
 
 
@@ -507,7 +507,7 @@ Attributen van objecttype MeldingOngeval
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-15 15:09:50 |
-    | modified | 2025-12-22 15:26:56 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_30D5F6E6\_DE8D\_46b6\_AC8A\_6CA1391ADFF7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -523,15 +523,15 @@ Attributen van objecttype MOOR-melding
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datumAanmelding | DateTime |  |
-| wegbeheerder | AN80 |  |
+| wegbeheerder | CharacterString |  |
 | adresaanduiding | Adresaanduiding |  |
 | starttijd | DateTime |  |
 | eindtijd | DateTime |  |
 | datumGoedkeuring | DateTime |  |
-| publiceren | boolean |  |
-| goedgekeurd | boolean |  |
-| herstelwerkzaamhedenVereist | boolean |  |
-| omschrijvingHerstelwerkzaamheden | text |  |
+| publiceren | Boolean |  |
+| goedgekeurd | Boolean |  |
+| herstelwerkzaamhedenVereist | Boolean |  |
+| omschrijvingHerstelwerkzaamheden | CharacterString |  |
 
 
 
@@ -657,7 +657,7 @@ Attributen van objecttype Opbreking
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-15 15:14:08 |
-    | modified | 2025-12-22 15:26:56 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2587938E\_CF7F\_499b\_BB21\_9CB8BBCC1DD2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -673,8 +673,8 @@ Attributen van objecttype Proces-verbaal-MOOR-melding
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datum | DateTime |  |
-| goedkeuring | boolean |  |
-| opmerkingen | text |  |
+| goedkeuring | Boolean |  |
+| opmerkingen | CharacterString |  |
 
 
 

@@ -45,7 +45,7 @@ Het model 'Model Dak- en thuislozen' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2019-09-10 15:28:20 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A0F8E790\_518A\_4717\_88C2\_1143DE9F944A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -62,9 +62,9 @@ Attributen van objecttype Dakloosheid
 | :--- | :--- | :--- |
 | datumStart | Date | Startdatum dat een persoon als dakloze is geregistreerd |
 | datumEind | Date | Einddatum dat een persoon als dakloze is geregistreerd |
-| toestemmingGemeentelijkBriefadres | boolean | Heeft de dakloze toestemming om een gemeentelijk briefadres te gebruiken |
-| toestemmingNachtopvang | boolean | Heeft de dakloze toestemming om gebruik te maken van de gemeentelijke nachtopvang |
-| gemeenteOorsprong | AN200 |  |
+| toestemmingGemeentelijkBriefadres | Boolean | Heeft de dakloze toestemming om een gemeentelijk briefadres te gebruiken |
+| toestemmingNachtopvang | Boolean | Heeft de dakloze toestemming om gebruik te maken van de gemeentelijke nachtopvang |
+| gemeenteOorsprong | CharacterString |  |
 
 
 

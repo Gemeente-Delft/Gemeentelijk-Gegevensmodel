@@ -45,7 +45,7 @@ Het model 'Model' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-15 10:31:56 |
-    | modified | 2025-12-22 15:27:00 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_137DECB4\_F249\_4039\_B4F3\_787852C4CB11 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -60,9 +60,9 @@ Attributen van objecttype Periode
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumStart | date |  |
-| datumEinde | date |  |
-| omschrijving | AN255 |  |
+| datumStart | Date |  |
+| datumEinde | Date |  |
+| omschrijving | CharacterString |  |
 
 
 

@@ -54,7 +54,7 @@ Het model 'Model Vroegsignalering' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2025-07-10 14:53:49 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3109FEF3\_A1CB\_4f50\_800B\_376A18465F9F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -69,8 +69,8 @@ Attributen van objecttype AanleverendeOrganisatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| kvk-nummer | AN80 |  |
+| naam | CharacterString |  |
+| kvk-nummer | CharacterString |  |
 
 
 
@@ -91,7 +91,7 @@ Attributen van objecttype AanleverendeOrganisatie
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2025-07-10 14:51:54 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_A629ED5F\_E919\_6316\_A279\_92891F2325BB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -106,10 +106,10 @@ Attributen van objecttype Contactpersoon
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| telefoonnummer | AN200 |  |
-| email | email |  |
-| functietitel | AN200 |  |
+| naam | CharacterString |  |
+| telefoonnummer | CharacterString |  |
+| email | Email |  |
+| functietitel | CharacterString |  |
 
 
 
@@ -130,7 +130,7 @@ Attributen van objecttype Contactpersoon
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2025-04-09 16:07:30 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C7000EFD\_826C\_4e47\_BD80\_075A6EF4E558 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -146,7 +146,7 @@ Attributen van objecttype Contactpoging
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | soort | EnumContactsoort |  |
-| bereikt | boolean | Er is succesvol contact met de client gemaakt. |
+| bereikt | Boolean | Er is succesvol contact met de client gemaakt. |
 | datum | Date |  |
 | dagdeel | EnumDagdeel | Ochtend, middag of avond |
 
@@ -209,7 +209,7 @@ Attributen van objecttype Signaalpartner
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2025-04-09 16:03:55 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_C6DA2586\_C0E3\_4868\_93E8\_64AF6D118092 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -224,9 +224,9 @@ Attributen van objecttype Vroegsignaal
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| crisissignaal | boolean | Betreft het een crisis? |
-| warmeOverdracht | boolean | Er is al contact met persoon. Betreft verzoek deze persoon op te pakken in het kader van vroegsignalering. |
-| bedrag | bedrag |  |
+| crisissignaal | Boolean | Betreft het een crisis? |
+| warmeOverdracht | Boolean | Er is al contact met persoon. Betreft verzoek deze persoon op te pakken in het kader van vroegsignalering. |
+| bedrag | Bedrag |  |
 | ontstaansdatum | Date |  |
 | signaaldatum | Date | Datum waarop de signaalpartner het signaal heeft verstuurd. |
 | status | EnumSignaalstatus |  |

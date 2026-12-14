@@ -66,7 +66,7 @@ Het model 'Model Diensten' kent de volgende objecttypen:
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_208D605F\_BDE5\_700A\_13F6\_281C3303691F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -82,8 +82,8 @@ Attributen van objecttype Aanvraag
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Aanvraagdatum | Date |  |
-| AanvraagId | Date |  |
-| Code ontvangende gemeente | Date |  |
+| AanvraagId | CharacterString |  |
+| Code ontvangende gemeente | CharacterString |  |
 
 
 
@@ -104,7 +104,7 @@ Attributen van objecttype Aanvraag
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_04035B37\_1A5F\_CC83\_48D3\_281C33030BAF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -120,10 +120,10 @@ Attributen van objecttype Aanvraagtype
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | AanvraagtypeId | CharacterString |  |
-| Einddatum | CharacterString |  |
+| Einddatum | Date |  |
 | Naam | CharacterString |  |
 | Soort Aanvraag | SoortAanvraag |  |
-| Startdatum | CharacterString |  |
+| Startdatum | Date |  |
 
 
 
@@ -144,7 +144,7 @@ Attributen van objecttype Aanvraagtype
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_16ABCFF8\_4817\_6A73\_59BA\_281C3303F8D2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -180,7 +180,7 @@ Attributen van objecttype Beschikking
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0CA08ED2\_6990\_8292\_BBC7\_281C33037374 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -216,7 +216,7 @@ Attributen van objecttype Besluit
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_24BA1E4E\_CF1D\_B8E9\_E3C3\_281C33039A81 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -233,7 +233,7 @@ Attributen van objecttype Betalingsblokkade
 | :--- | :--- | :--- |
 | Aanduiding | CharacterString |  |
 | Direct blokkeren | StdIndJN |  |
-| Initiële aanmaakdatum | CharacterString |  |
+| Initiële aanmaakdatum | Date |  |
 | Reden | CharacterString |  |
 
 
@@ -255,7 +255,7 @@ Attributen van objecttype Betalingsblokkade
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_022154F4\_817D\_0DFB\_5FFC\_281C33037384 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -271,11 +271,11 @@ Attributen van objecttype Dienst
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Aantal kostendelers | Integer |  |
-| Begindatum | Integer |  |
+| Begindatum | Date |  |
 | DienstId | Integer |  |
-| Einddatum | Integer |  |
+| Einddatum | Date |  |
 | Periodiciteit statusformulier | CdPeriodiciteitStatusformulier |  |
-| Startdatum statusformulier | Integer |  |
+| Startdatum statusformulier | Date |  |
 
 
 
@@ -296,7 +296,7 @@ Attributen van objecttype Dienst
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_07F494EF\_DD9B\_36A7\_4EE0\_281C33030C21 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -312,12 +312,12 @@ Attributen van objecttype Diensttype
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Duur referteperiode | CharacterString |  |
-| Einddatum | CharacterString |  |
+| Einddatum | Date |  |
 | minBetrouwbaarheidsniveau | CodeSTORKbetrouwbaarheid |  |
 | Naam | CharacterString |  |
 | Periodiciteit | CdPeriode |  |
 | Periodiciteit inkomstenformulier | CdPeriode |  |
-| Startdatum | CharacterString |  |
+| Startdatum | Date |  |
 | Type referteperiodebepaling | Referteperiodebepalingtype |  |
 
 
@@ -374,7 +374,7 @@ Attributen van objecttype Individuele plicht
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_117A52E7\_D317\_92C3\_C4DB\_281C33034B40 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -389,13 +389,13 @@ Attributen van objecttype Leveringscomponent
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Bedrag | bedrag |  |
-| Einddatum | bedrag |  |
+| Bedrag | Bedrag |  |
+| Einddatum | Date |  |
 | Gevalsrubriek | OnderdeelDienstGevalsrubriek |  |
-| Omschrijving afwijking | bedrag |  |
-| Percentage | bedrag |  |
-| Periode startdatum | bedrag |  |
-| Soort | bedrag |  |
+| Omschrijving afwijking | CharacterString |  |
+| Percentage | Decimal |  |
+| Periode startdatum | Date |  |
+| Soort | CharacterString |  |
 
 
 
@@ -416,7 +416,7 @@ Attributen van objecttype Leveringscomponent
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_23F6E69F\_CA5F\_A12B\_BCE4\_281C3303F966 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -432,14 +432,14 @@ Attributen van objecttype Leveringscomponenttype
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Afwijkende norm | CharacterString |  |
-| Einddatum | CharacterString |  |
+| Einddatum | Date |  |
 | Fiscaal | StdIndJN |  |
 | Kostensoort | CdSrtKostenBijzBijstand |  |
-| Normbedrag | CharacterString |  |
+| Normbedrag | Bedrag |  |
 | Normpercentage | CharacterString |  |
 | Rubriek | OnderdeelDienstTypeRubriek |  |
 | Soort wettelijke norm | CharacterString |  |
-| Startdatum | CharacterString |  |
+| Startdatum | Date |  |
 
 
 
@@ -460,7 +460,7 @@ Attributen van objecttype Leveringscomponenttype
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1CDDED16\_888E\_945B\_4A20\_28EA07CB4D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -475,7 +475,7 @@ Attributen van objecttype Leveringsopdracht
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Leveringskanaal | AN200 |  |
+| Leveringskanaal | CharacterString |  |
 
 
 
@@ -496,7 +496,7 @@ Attributen van objecttype Leveringsopdracht
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0EFDD70A\_7D69\_27D9\_7976\_2912C31741DC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -511,8 +511,8 @@ Attributen van objecttype Leveringsspecificatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Periode einddatum | CharacterString |  |
-| Periode startdatum | CharacterString |  |
+| Periode einddatum | Date |  |
+| Periode startdatum | Date |  |
 | Periodiciteit | CdPeriode |  |
 
 
@@ -534,7 +534,7 @@ Attributen van objecttype Leveringsspecificatie
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0962936F\_7373\_4176\_296A\_281C33036B9B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -549,7 +549,7 @@ Attributen van objecttype Onderdeel beschikking
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Datum beschikking diensttype | CharacterString |  |
+| Datum beschikking diensttype | Date |  |
 | Reden beschikking diensttype | CharacterString |  |
 
 
@@ -571,7 +571,7 @@ Attributen van objecttype Onderdeel beschikking
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1CE59AFB\_AA35\_C5DB\_C243\_2871BD384EF7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -586,12 +586,12 @@ Attributen van objecttype Periodiek dienst Bijz. bijstand
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Bedrag | Geldbedrag |  |
-| Einddatum | Geldbedrag |  |
+| Bedrag | Bedrag |  |
+| Einddatum | Date |  |
 | Fiscaal | StdIndJN |  |
 | Kostensoort | CdSrtKostenBijzBijstand |  |
 | Periodiciteit | CdPeriode |  |
-| Startdatum | Geldbedrag |  |
+| Startdatum | Date |  |
 
 
 
@@ -612,7 +612,7 @@ Attributen van objecttype Periodiek dienst Bijz. bijstand
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1CC0F6E1\_888E\_945B\_4A20\_28C0FB594D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -628,9 +628,9 @@ Attributen van objecttype Recht
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Begindatum van het recht | Date |  |
-| Beschrijving | Date |  |
+| Beschrijving | CharacterString |  |
 | Einddatum van het recht | Date |  |
-| RechtId | Date |  |
+| RechtId | CharacterString |  |
 | Vaststeldatum van het recht | Date |  |
 
 
@@ -652,7 +652,7 @@ Attributen van objecttype Recht
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1D0EFA3D\_888E\_945B\_4A20\_292F8D894D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -689,7 +689,7 @@ Attributen van objecttype Referteperiode
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1E5BDB79\_81B9\_2C6D\_472E\_2A2CBF9C1656 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -705,9 +705,9 @@ Attributen van objecttype Regeling
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Beschrijving | CharacterString |  |
-| Einddatum | CharacterString |  |
+| Einddatum | Date |  |
 | Naam | CharacterString |  |
-| Startdatum | CharacterString |  |
+| Startdatum | Date |  |
 
 
 
@@ -728,7 +728,7 @@ Attributen van objecttype Regeling
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_15A983E0\_2529\_75FE\_4ED9\_281C3303D234 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -765,7 +765,7 @@ Attributen van objecttype Uitsluitingsgrond
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1081AC17\_59B0\_A2F8\_A83C\_281C3303651D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -802,7 +802,7 @@ Attributen van objecttype Verstrekkingsvorm
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1361003F\_38E9\_A2A7\_3128\_281C33031270 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -818,7 +818,7 @@ Attributen van objecttype Voorliggende voorziening
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Type | CdTypeVerstrekkingsvorm |  |
-| Voorliggende voorziening Id | CdTypeVerstrekkingsvorm |  |
+| Voorliggende voorziening Id | CharacterString |  |
 
 
 
@@ -839,7 +839,7 @@ Attributen van objecttype Voorliggende voorziening
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1CC0F3FE\_888E\_945B\_4A20\_28C0F7424D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -855,8 +855,8 @@ Attributen van objecttype Voorwaarde
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Brontype | Brontype |  |
-| Conclusie | Brontype |  |
-| Vastleggingsdatum | Brontype |  |
+| Conclusie | CharacterString |  |
+| Vastleggingsdatum | Date |  |
 | Verantwoording vaststelling | Brontype |  |
 
 
@@ -878,7 +878,7 @@ Attributen van objecttype Voorwaarde
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_20BA95B7\_C12B\_F23F\_093F\_281C3303B58A |
     | domein_iv3 |  |
     | domein_dcat |  |

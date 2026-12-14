@@ -93,7 +93,7 @@ Attributen van objecttype Bankrekening
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_ea276d3a\_268a\_4fd6\_b14e\_65ebe5b00fd1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -166,7 +166,7 @@ Attributen van objecttype Motorvoertuig
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_bed1faca\_3a71\_4ca5\_b9f7\_85f766a1c118 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -202,7 +202,7 @@ Attributen van objecttype Onroerend goed
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_08000E15\_8AA2\_AE9A\_89F0\_262C7C061238 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -242,7 +242,7 @@ Attributen van objecttype Vermogenscomponent
     | author | janbr |
     | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1C1EF3EA\_888E\_945B\_4A20\_27DB5B434D4C |
     | domein_iv3 |  |
     | domein_dcat |  |

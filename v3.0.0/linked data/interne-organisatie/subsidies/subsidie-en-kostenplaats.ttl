@@ -604,6 +604,7 @@ Een 'Subsidiecomponent' heeft 1 of meer 'Betaalmoment' waarmee de geplande betal
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/subsidies/subsidie/gerealiseerdeprojectkosten> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "gerealiseerdeProjectkosten"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/subsidies/subsidie/gerealiseerdeprojectkosten"^^xsd:anyURI ;
@@ -612,13 +613,14 @@ Een 'Subsidiecomponent' heeft 1 of meer 'Betaalmoment' waarmee de geplande betal
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "gerealiseerdeProjectkosten"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:Decimal ;
     dcterms:identifier "EAID_1538451F_8A9B_404d_B995_F5089CA4A53F" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/subsidies/subsidie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/subsidies/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:decimal .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/subsidies/subsidie/hoogtesubsidie> a mim:Attribuutsoort,
         owl:DatatypeProperty ;

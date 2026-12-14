@@ -57,7 +57,7 @@ Het model 'Model BAG' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2025-12-18 15:09:35 |
-    | modified | 2025-12-22 15:26:59 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B7ABBC0B\_7686\_FEF4\_AB14\_1E9E649A722C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -72,12 +72,12 @@ Attributen van objecttype BinnenlandsAdres
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| straatnaam | AN200 |  |
-| gemeentenaam | AN80 |  |
-| huisnummer | N5 |  |
-| huisletter | N1 |  |
-| huisnummertoevoeging | AN4 |  |
-| postcode | AN6 |  |
+| straatnaam | CharacterString |  |
+| gemeentenaam | CharacterString |  |
+| huisnummer | Integer |  |
+| huisletter | Integer |  |
+| huisnummertoevoeging | CharacterString |  |
+| postcode | CharacterString |  |
 | BAGID | NEN3610ID |  |
 
 
@@ -99,7 +99,7 @@ Attributen van objecttype BinnenlandsAdres
     | author | Verho\_M |
     | version | 1.9.0 |
     | created | 2025-03-20 14:36:37 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5DB3AE05\_D225\_403e\_B376\_F163CD463ECF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -114,19 +114,19 @@ Attributen van objecttype Onderzoek
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| documentnummer | int | Het unieke nummer van het brondocument<br>Herkomst: BAG |
+| documentnummer | Integer | Het unieke nummer van het brondocument<br>Herkomst: BAG |
 | documentdatum | DateTime | De datum waarop het brondocument is vastgesteld<br>Herkomst: BAG |
 | beginGeldigheid | DateTime | De datum waarop het kenmerk of de relatie van een object bij de bronhouder in onderzoek is geplaatst.<br>Herkomst: BAG |
 | eindGeldigheid | DateTime | De datum waarop het onderzoek naar het kenmerk of de relatie van een object door de bronhouder is afgerond<br>Herkomst: BAG |
 | tijdstipRegistratie | DateTime | Het tijdstip waarop het onderzoek is geregistreerd bij de bronhouder.<br>Herkomst: BAG |
 | eindRegistratie | DateTime | Het tijdstip waarop de registratie van het onderzoek is beëindigd bij de bronhouder.<br>Herkomst: BAG |
-| identificatie | char | Identificatie van de objectklasse Onderzoek voor intern gebruik.<br>Herkomst: BAG Plus |
-| volgnummer | int | Uniek volgnummer van de toestand van het object.<br>Herkomst: BAG Plus |
-| objecttype | char | Geeft aan welke objectklasse in onderzoek staat.<br>Herkomst: BAG Plus |
-| inOnderzoek | boolean | Indicatie of het kenmerk wel of niet in onderzoek staat.<br>Herkomst BAG Plus |
+| identificatie | CharacterString | Identificatie van de objectklasse Onderzoek voor intern gebruik.<br>Herkomst: BAG Plus |
+| volgnummer | Integer | Uniek volgnummer van de toestand van het object.<br>Herkomst: BAG Plus |
+| objecttype | CharacterString | Geeft aan welke objectklasse in onderzoek staat.<br>Herkomst: BAG Plus |
+| inOnderzoek | Boolean | Indicatie of het kenmerk wel of niet in onderzoek staat.<br>Herkomst BAG Plus |
 | datumActueelTot | DateTime | Einddatum van de cyclus, eventueel in combinatie met het kenmerk Status.<br>Herkomst: BAG Plus |
-| kenmerk | char | De naam van het kenmerk van het object dat in onderzoek is geplaatst. Het kenmerk kan ook een relatie zijn met een ander object.<br>Per object kunnen de volgende kenmerken of relaties in onderzoek worden geplaatst:<br>Woonplaats:<br>- naam<br>- geometrie<br>- status<br>Openbare ruimte:<br>- naam<br>- type<br>- status<br>- ligt in woonplaats<br>Nummeraanduiding:<br>- huisnummer<br>- huisletter<br>- huisnummertoevoeging<br>- postcode<br>- type adresseerbaar object<br>- status<br>- ligt in woonplaats<br>- ligt aan openbare ruimte<br>Pand:<br>- geometrie<br>- bouwjaar<br>- status<br>Verblijfsobject:<br>- geometrie<br>- gebruiksdoel<br>- oppervlakte<br>- status<br>- ligt in pand<br>- heeft hoofdadres<br>- heeft nevenadres<br>Standplaats:<br>- geometrie<br>- status<br>- heeft hoofdadres<br>- heeft nevenadres<br>Ligplaats:<br>- geometrie<br>- status<br>- heeft hoofdadres<br>- heeft nevenadres<br>Herkomst: BAG |
-| objectIdentificatie | char | Unieke identificatie van het object dat in onderzoek is geplaatst.<br>Herkomst BAG |
+| kenmerk | CharacterString | De naam van het kenmerk van het object dat in onderzoek is geplaatst. Het kenmerk kan ook een relatie zijn met een ander object.<br>Per object kunnen de volgende kenmerken of relaties in onderzoek worden geplaatst:<br>Woonplaats:<br>- naam<br>- geometrie<br>- status<br>Openbare ruimte:<br>- naam<br>- type<br>- status<br>- ligt in woonplaats<br>Nummeraanduiding:<br>- huisnummer<br>- huisletter<br>- huisnummertoevoeging<br>- postcode<br>- type adresseerbaar object<br>- status<br>- ligt in woonplaats<br>- ligt aan openbare ruimte<br>Pand:<br>- geometrie<br>- bouwjaar<br>- status<br>Verblijfsobject:<br>- geometrie<br>- gebruiksdoel<br>- oppervlakte<br>- status<br>- ligt in pand<br>- heeft hoofdadres<br>- heeft nevenadres<br>Standplaats:<br>- geometrie<br>- status<br>- heeft hoofdadres<br>- heeft nevenadres<br>Ligplaats:<br>- geometrie<br>- status<br>- heeft hoofdadres<br>- heeft nevenadres<br>Herkomst: BAG |
+| objectIdentificatie | CharacterString | Unieke identificatie van het object dat in onderzoek is geplaatst.<br>Herkomst BAG |
 
 
 
@@ -147,7 +147,7 @@ Attributen van objecttype Onderzoek
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2023-09-27 10:06:15 |
-    | modified | 2026-10-28 19:50:16 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_32A22BC6\_89EC\_44af\_8D7D\_79B12311AE2D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -162,22 +162,22 @@ Attributen van objecttype Nummeraanduiding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| huisletter | AN1 | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende toevoeging aan een huisnummer in de vorm van een alfanumeriek teken. |
-| huisnummer | N5 | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nummering. |
-| huisnummertoevoeging | AN4 | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nadere toevoeging aan een huisnummer of een combinatie van huisnummer en huisletter. |
-| postcode | AN6 | De door PostNL vastgestelde code behorende bij een bepaalde combinatie van een naam van een woonplaats, naam van een openbare ruimte en een huisnummer |
-| beginGeldigheid | DATUM | Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
-| eindeGeldigheid | DATUM | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
+| huisletter | CharacterString | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende toevoeging aan een huisnummer in de vorm van een alfanumeriek teken. |
+| huisnummer | Integer | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nummering. |
+| huisnummertoevoeging | CharacterString | Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nadere toevoeging aan een huisnummer of een combinatie van huisnummer en huisletter. |
+| postcode | CharacterString | De door PostNL vastgestelde code behorende bij een bepaalde combinatie van een naam van een woonplaats, naam van een openbare ruimte en een huisnummer |
+| beginGeldigheid | Date | Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
+| eindeGeldigheid | Date | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
 | status | statusNummeraanduiding | De levenscyclus van een nummeraanduiding, waarin de betreffende nummeraanduiding zich bevindt.<br>- Naamgeving uitgegeven<br>- Naamgeving ingetrokken |
-| geconstateerd | boolean |  |
-| identificatie | Varchar | Unieke identificatiecode van het object |
+| geconstateerd | Boolean |  |
+| identificatie | CharacterString | Unieke identificatiecode van het object |
 | typeAdresseerbaarObject | TypeAdresseerbaarObject | Het type addresseerbaarobject (landelijke identificatie) wat door de nummeraanduiding wordt aangeduid. |
 | datumIngang | Date | Datum waarop het object is ontstaan |
-| datumEinde | DATUM | De datum waarop de object in de BAG formeel is ingetrokken. |
-| versie | int |  |
-| geometrie | point |  |
+| datumEinde | Date | De datum waarop de object in de BAG formeel is ingetrokken. |
+| versie | Integer |  |
+| geometrie | GM_Point |  |
 | documentdatum | Date | De datum op basis waarvan een opname of mutatie van gegevens ten aanzien van een BAG-object heeft plaatsgevonden. |
-| documentnummer | int | Het unieke nummer van het brondocument |
+| documentnummer | Integer | Het unieke nummer van het brondocument |
 
 
 
@@ -198,7 +198,7 @@ Attributen van objecttype Nummeraanduiding
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2023-09-27 10:29:27 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 20:50:07 |
     | id | EAID\_38649FF6\_88C6\_437d\_AF8E\_A9023D55E16C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -213,16 +213,16 @@ Attributen van objecttype Buurt
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN2 | De code behorende bij de naam van de buurt. |
-| naam | AN40 | De naam van de buurt, zoals die door het CBS wordt gebruikt. |
-| geometrie | MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de buurt. |
-| beginGeldigheid | DATUM | Definitie<br>BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.<br>Beschrijving<br>Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
-| eindGeldigheid | DATUM | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
-| identificatie | Varchar |  |
+| code | CharacterString | De code behorende bij de naam van de buurt. |
+| naam | CharacterString | De naam van de buurt, zoals die door het CBS wordt gebruikt. |
+| geometrie | GM_MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de buurt. |
+| beginGeldigheid | Date | Definitie<br>BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.<br>Beschrijving<br>Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
+| eindGeldigheid | Date | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
+| identificatie | CharacterString |  |
 | datumIngang | Date | Datum waarop het object is ontstaan |
 | status | statusOpenbareRuimte |  |
 | datumEinde | Date | De datum waarop de object in de BAG formeel is ingetrokken. |
-| versie | int |  |
+| versie | Integer |  |
 | Geconstateerd | Boolean |  |
 
 
@@ -244,7 +244,7 @@ Attributen van objecttype Buurt
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2023-09-27 10:39:36 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_EA6F820F\_C458\_4b24\_8055\_5C2CC76F5904 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -259,17 +259,17 @@ Attributen van objecttype Gemeente
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| gemeentecode | AN4 | Een numerieke aanduiding waarmee een Nederlandse gemeente uniek wordt aangeduid |
-| gemeentenaam | AN80 | De officiële door de gemeente vastgestelde gemeentenaam. |
-| gemeentenaam NEN | AN24 | De officieel vastgestelde en waar nodig ingekorte naam van de gemeente |
-| geometrie | Surface | De tweedimensionale geometrische representatie van de omtrekken van het grondgebied van een gemeente. |
-| beginGeldigheid | DATUM | Definitie<br>BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.<br>Beschrijving<br>Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
-| eindGeldigheid | DATUM | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
-| identificatie | Varchar |  |
+| gemeentecode | CharacterString | Een numerieke aanduiding waarmee een Nederlandse gemeente uniek wordt aangeduid |
+| gemeentenaam | CharacterString | De officiële door de gemeente vastgestelde gemeentenaam. |
+| gemeentenaam NEN | CharacterString | De officieel vastgestelde en waar nodig ingekorte naam van de gemeente |
+| geometrie | GM_Surface | De tweedimensionale geometrische representatie van de omtrekken van het grondgebied van een gemeente. |
+| beginGeldigheid | Date | Definitie<br>BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.<br>Beschrijving<br>Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
+| eindGeldigheid | Date | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
+| identificatie | CharacterString |  |
 | datumIngang | Date |  |
 | datumEinde | Date | De datum waarop de object in de BAG formeel is ingetrokken. |
-| versie | int |  |
-| Geconstateerd | boolean |  |
+| versie | Integer |  |
+| Geconstateerd | Boolean |  |
 
 
 
@@ -290,7 +290,7 @@ Attributen van objecttype Gemeente
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2023-09-27 10:26:44 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_785E3B69\_19DA\_4952\_84A8\_592965B9229A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -305,13 +305,13 @@ Attributen van objecttype Ligplaats
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatie | Varchar | De unieke aanduiding van een LIGPLAATS |
+| identificatie | CharacterString | De unieke aanduiding van een LIGPLAATS |
 | geconstateerd | Boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
 | status | statusLigplaats | De fase van de levenscyclus van een LIGPLAATS waarin de betreffende LIGPLAATS zich bevindt.<br>- Plaats aangewezen<br>- Plaats ingetrokken |
 | documentdatum | Date | De datum waarop het brondocument is vastgesteld op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van een object heeft plaatsgevonden. |
-| documentnummer | int | De unieke aanduiding van het brondocument op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van een woonplaats heeft plaatsgevonden binnen een gemeente. |
-| versie | Number |  |
-| geometrie | Surface | Loodrechte bovenaanzicht van de ligplaats in het Nationale Rijksdriehoekstelsel, inclusief alle zichtbare en onzichtbare delen boven en onder de grond, maar exclusief alle delen die kunnen bewegen ten opzichte van de aarde |
+| documentnummer | Integer | De unieke aanduiding van het brondocument op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van een woonplaats heeft plaatsgevonden binnen een gemeente. |
+| versie | Integer |  |
+| geometrie | GM_Surface | Loodrechte bovenaanzicht van de ligplaats in het Nationale Rijksdriehoekstelsel, inclusief alle zichtbare en onzichtbare delen boven en onder de grond, maar exclusief alle delen die kunnen bewegen ten opzichte van de aarde |
 | beginGeldigheid | Date | Definitie<br>BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.<br>Beschrijving<br>Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
 | eindGeldigheid | Date | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
 | datumIngang | Date | Datum waarop het object is ontstaan |
@@ -336,7 +336,7 @@ Attributen van objecttype Ligplaats
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2023-09-27 10:26:44 |
-    | modified | 2026-10-28 19:50:16 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8A04280B\_E0B4\_4e36\_B448\_C99750393D0D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -351,8 +351,8 @@ Attributen van objecttype AdresseerbaarObject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatie | Varchar | De unieke aanduiding van een AdresseerbaarObject. |
-| versie | int |  |
+| identificatie | CharacterString | De unieke aanduiding van een AdresseerbaarObject. |
+| versie | Integer |  |
 | typeAdresseerbaarObject | TypeAdresseerbaarObject |  |
 
 
@@ -374,7 +374,7 @@ Attributen van objecttype AdresseerbaarObject
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2023-09-27 10:26:44 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_BFE30E32\_8CB9\_4272\_A559\_9FB3FD74DACC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -389,26 +389,26 @@ Attributen van objecttype OpenbareRuimte
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatie | Varchar | De unieke aanduiding van een OPENBARE RUIMTE. |
+| identificatie | CharacterString | De unieke aanduiding van een OPENBARE RUIMTE. |
 | status | statusOpenbareRuimte | De fase van de levenscyclus van een OPENBARE RUIMTE, waarin de betreffende OPENBARE RUIMTE zich bevindt |
-| naamOpenbareruimte | AN80 | Een door het bevoegde gemeentelijke orgaan aan een OPENBARE RUIMTE toegekende benaming |
-| geconstateerd | boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname |
+| naamOpenbareruimte | CharacterString | Een door het bevoegde gemeentelijke orgaan aan een OPENBARE RUIMTE toegekende benaming |
+| geconstateerd | Boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname |
 | typeOpenbareruimte | typeringOpenbareRuimte | De aard van de als zodanig benoemde OPENBARE<br>RUIMTE. |
-| straatnaam | AN24 | De officiële straatnaam zoals door het bevoegd gemeentelijk orgaan is vastgesteld, zo nodig ingekort conform de specificaties van de NEN 5825. |
-| Huisnummerrange even nummers | AN11 | Het laagste en het hoogste huisnummer, zijnde even getallen, van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE en die gelegen zijn aan één van beide zijden van de OPENBARE RUIMTE. |
-| Huisnummerrange oneven nummers | AN11 | Het laagste en het hoogste huisnummer, zijnde oneven getallen, van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE en die gelegen zijn aan één van beide zijden van de OPENBARE RUIMTE. |
-| Huisnummerrange even en oneven nummers | AN11 | Het laagste en het hoogste huisnummer van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE in die gevallen dat aan één of beide zijden van de OPENBARE RUIMTE zowel even als oneven huisnummers voorkomen dan wel dat even en/of oneven huisnummers aan beide zijden van de openbare ruimte voorkomen. |
-| labelNaam | AN80 | Bevat de naam van de openbare ruimte ten behoeve van visualisatie. |
-| geometrie | MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de openbare ruimte. |
-| wegsegment | Curve | De geometrische representatie van de openbare ruimte als een lijn. |
-| begingeldigheid | DATUM | Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
-| eindGeldigheid | DATUM | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
-| straatcode | AN80 |  |
-| versie | int |  |
+| straatnaam | CharacterString | De officiële straatnaam zoals door het bevoegd gemeentelijk orgaan is vastgesteld, zo nodig ingekort conform de specificaties van de NEN 5825. |
+| Huisnummerrange even nummers | CharacterString | Het laagste en het hoogste huisnummer, zijnde even getallen, van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE en die gelegen zijn aan één van beide zijden van de OPENBARE RUIMTE. |
+| Huisnummerrange oneven nummers | CharacterString | Het laagste en het hoogste huisnummer, zijnde oneven getallen, van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE en die gelegen zijn aan één van beide zijden van de OPENBARE RUIMTE. |
+| Huisnummerrange even en oneven nummers | CharacterString | Het laagste en het hoogste huisnummer van de objecten waaraan NUMMERAANDUIDINGen zijn toegekend die gerelateerd zijn aan de OPENBARE RUIMTE in die gevallen dat aan één of beide zijden van de OPENBARE RUIMTE zowel even als oneven huisnummers voorkomen dan wel dat even en/of oneven huisnummers aan beide zijden van de openbare ruimte voorkomen. |
+| labelNaam | CharacterString | Bevat de naam van de openbare ruimte ten behoeve van visualisatie. |
+| geometrie | GM_MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de openbare ruimte. |
+| wegsegment | GM_Curve | De geometrische representatie van de openbare ruimte als een lijn. |
+| begingeldigheid | Date | Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
+| eindGeldigheid | Date | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
+| straatcode | CharacterString |  |
+| versie | Integer |  |
 | datumIngang | Date | Datum waarop het object is ontstaan |
 | datumEinde | Date | De datum waarop de object in de BAG formeel is ingetrokken. |
 | documentdatum | DateTime |  |
-| documentnummer | int | Het unieke nummer van het brondocument |
+| documentnummer | Integer | Het unieke nummer van het brondocument |
 
 
 
@@ -429,7 +429,7 @@ Attributen van objecttype OpenbareRuimte
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2023-09-27 10:25:15 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_11595AD8\_CE67\_40dd\_BDA9\_489DC7D244ED |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -444,26 +444,26 @@ Attributen van objecttype Pand
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatie | Varchar | De unieke aanduiding van een PAND |
+| identificatie | CharacterString | De unieke aanduiding van een PAND |
 | status | statusPand | De fase van de levenscyclus van een PAND, waarin het betreffende PAND zich bevindt.<br>- Bouwvergunning verleend<br>- Niet gerealiseerd pand<br>- Bouw gestart<br>- Pand in gebruik (niet ingemeten)<br>- Pand in gebruik<br>- Sloopvergunning verleend<br>- Pand gesloopt<br>- Pand buiten gebruik<br>- Verbouwing pand<br>- Pand ten onrechte opgevoerd |
 | statusVoortgangBouw | statusVoortgangBouw | De fase van de bouw, verbouw of sloop waarin het betreffende PAND zich bevindt |
-| oorspronkelijkBouwjaar | N4 | De aanduiding van het jaar waarin een PAND oorspronkelijk als bouwkundig gereed is of wordt opgeleverd. |
-| oppervlakte | N6 | De gebruiksoppervlakte van een PAND in gehele vierkante meters. |
-| brutoInhoudPand | N6 | Aanduiding in kubieke meters van de bruto inhoud van het PAND. |
-| geconstateerd | boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname.<br>Dit geeft aan dat een PAND in de registratie is opgenomen als gevolg van een feitelijke constatering en niet op basis van een regulier brondocument |
-| hoogsteBouwlaag | N3 | De ligging van de hoogste bouwlaag van het pand gerekend ten opzichte van het straatpeil. |
-| laagsteBouwlaag | N3 | De ligging van de laagste bouwlaag van het pand gerekend ten opzichte van het straatpeil. |
-| geometrieBovenaanzicht | Surface | De minimaal tweedimensionale geometrische representatie van het bovenaanzicht van de omtrekken van een PAND |
-| geometrieMaaiveld | MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van een PAND op maaiveldniveau |
-| relatieveHoogteligging | N2 | Aanduiding voor de relatieve hoogte van het pand |
-| documentnummer | char | Het unieke nummer van het brondocument |
+| oorspronkelijkBouwjaar | Integer | De aanduiding van het jaar waarin een PAND oorspronkelijk als bouwkundig gereed is of wordt opgeleverd. |
+| oppervlakte | Integer | De gebruiksoppervlakte van een PAND in gehele vierkante meters. |
+| brutoInhoudPand | Integer | Aanduiding in kubieke meters van de bruto inhoud van het PAND. |
+| geconstateerd | Boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname.<br>Dit geeft aan dat een PAND in de registratie is opgenomen als gevolg van een feitelijke constatering en niet op basis van een regulier brondocument |
+| hoogsteBouwlaag | Integer | De ligging van de hoogste bouwlaag van het pand gerekend ten opzichte van het straatpeil. |
+| laagsteBouwlaag | Integer | De ligging van de laagste bouwlaag van het pand gerekend ten opzichte van het straatpeil. |
+| geometrieBovenaanzicht | GM_Surface | De minimaal tweedimensionale geometrische representatie van het bovenaanzicht van de omtrekken van een PAND |
+| geometrieMaaiveld | GM_MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van een PAND op maaiveldniveau |
+| relatieveHoogteligging | Integer | Aanduiding voor de relatieve hoogte van het pand |
+| documentnummer | CharacterString | Het unieke nummer van het brondocument |
 | documentdatum | DateTime | De datum waarop het brondocument is vastgesteld |
-| beginGeldigheid | DATUM | Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
-| eindGeldigheid | DATUM | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
-| geometriePunt | Point |  |
-| datumIngang | DATUM | Datum waarop het object is ontstaan |
-| versie | int |  |
-| datumEinde | DATUM | De datum waarop de object in de BAG formeel is ingetrokken. |
+| beginGeldigheid | Date | Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
+| eindGeldigheid | Date | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
+| geometriePunt | GM_Point |  |
+| datumIngang | Date | Datum waarop het object is ontstaan |
+| versie | Integer |  |
+| datumEinde | Date | De datum waarop de object in de BAG formeel is ingetrokken. |
 
 
 
@@ -484,7 +484,7 @@ Attributen van objecttype Pand
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2023-09-27 10:26:45 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_86952BDA\_ADF6\_4ff0\_B8C7\_BA3AA889A40B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -499,13 +499,13 @@ Attributen van objecttype Standplaats
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Identificatie | Varchar | De unieke aanduiding van een STANDPLAATS. |
-| Geconstateerd | boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
+| Identificatie | CharacterString | De unieke aanduiding van een STANDPLAATS. |
+| Geconstateerd | Boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
 | Status | statusStandplaats | De fase van de levenscyclus van een STANDPLAATS waarin de betreffende STANDPLAATS zich bevindt. |
-| Versie | int |  |
-| Geometrie | Surface | Loodrechte bovenaanzicht van de standplaats in het Nationale Rijksdriehoekstelsel, inclusief alle zichbare en onzichtbare delen boven en onder de grond, maar exclusief alle delen die kunnen bewegen ten opzichte van de aarde |
+| Versie | Integer |  |
+| Geometrie | GM_Surface | Loodrechte bovenaanzicht van de standplaats in het Nationale Rijksdriehoekstelsel, inclusief alle zichbare en onzichtbare delen boven en onder de grond, maar exclusief alle delen die kunnen bewegen ten opzichte van de aarde |
 | documentdatum | Date | De datum waarop het brondocument is vastgesteld |
-| documentnummer | int | Het unieke nummer van het brondocument |
+| documentnummer | Integer | Het unieke nummer van het brondocument |
 | Datum Begin Geldigheid | Date | Definitie<br>BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.<br>Beschrijving<br>Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
 | Datum Einde Geldigheid | Date | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
 | Datum Ingang | Date | Datum waarop het object is ontstaan |
@@ -530,7 +530,7 @@ Attributen van objecttype Standplaats
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2023-09-27 10:26:45 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_461EFCF0\_E65E\_4c7c\_B44D\_8F36C36FDCE4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -545,25 +545,25 @@ Attributen van objecttype Verblijfsobject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatie | Varchar | De unieke identificatie van een VERBLIJFSOBJECT. |
+| identificatie | CharacterString | De unieke identificatie van een VERBLIJFSOBJECT. |
 | status | statusVerblijfsobject | De fase van de levenscyclus van een VERBLIJFSOBJECT, waarin het betreffende VERBLIJFSOBJECT zich bevindt. |
-| geconstateerd | boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
-| hoogsteBouwlaag | N3 | De ligging van de hoogste bouwlaag van het verblijfsobject gerekend ten opzichte van het straatpeil. |
-| laagsteBouwlaag | N3 | De ligging van de laagste bouwlaag van het verblijfsobject gerekend ten opzichte van het straatpeil. |
-| toegangBouwlaag | N3 | De ligging van de bouwlaag van het verblijfsobject, gerekend ten opzichte van het straatpeil, waarop zich de hoofdtoegang tot het verblijfsobject bevindt. |
+| geconstateerd | Boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
+| hoogsteBouwlaag | Integer | De ligging van de hoogste bouwlaag van het verblijfsobject gerekend ten opzichte van het straatpeil. |
+| laagsteBouwlaag | Integer | De ligging van de laagste bouwlaag van het verblijfsobject gerekend ten opzichte van het straatpeil. |
+| toegangBouwlaag | Integer | De ligging van de bouwlaag van het verblijfsobject, gerekend ten opzichte van het straatpeil, waarop zich de hoofdtoegang tot het verblijfsobject bevindt. |
 | soortWoonobject | soortWoonobject | Indeling van woonverblijven volgens het CBS. |
-| aantalKamers | N2 | Het aantal kamers van het Verblijfsobject in de situatie tijdens de bouw. |
+| aantalKamers | Integer | Het aantal kamers van het Verblijfsobject in de situatie tijdens de bouw. |
 | ontsluitingVerdieping | ontsluitingswijzeVerdieping | Aanduiding van de manier waarop de desbetreffende bouwlaag van een object toegankelijk is gemaakt. |
-| documentnummer | int | Het unieke nummer van het brondocument |
+| documentnummer | Integer | Het unieke nummer van het brondocument |
 | documentdatum | Date | De datum waarop het brondocument is vastgesteld |
-| geometrie | Point |  |
-| Versie | int |  |
+| geometrie | GM_Point |  |
+| Versie | Integer |  |
 | gebruiksdoel | gebruiksdoel | Een gebruiksdoel is een categorisering van de gebruiksdoelen van het betreffende verblijfsobject zoals in de vergunning is opgenomen of bij constatering is vastgesteld. |
 | beginGeldigheid | Date | Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
 | eindGeldigheid | Date | Definitie EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid. Beschrijving Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
 | datumEinde | Date | De datum waarop de object in de BAG formeel is ingetrokken. |
 | datumIngang | Date | Datum waarop het object is ontstaan |
-| oppervlakte | int | De gebruiksoppervlakte van het verblijfsobject conform hetgeen in NEN 2580 is vastgelegd omtrent gebruiksoppervlakte |
+| oppervlakte | Integer | De gebruiksoppervlakte van het verblijfsobject conform hetgeen in NEN 2580 is vastgelegd omtrent gebruiksoppervlakte |
 
 
 
@@ -584,7 +584,7 @@ Attributen van objecttype Verblijfsobject
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2023-09-27 10:29:27 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_120EA50B\_B9A2\_4869\_A3BE\_46931F631D33 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -599,17 +599,17 @@ Attributen van objecttype Wijk
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| wijkcode | AN2 | De code behorende bij de naam van de wijk. |
-| wijknaam | AN40 | De naam van de wijk, zoals die door het CBS wordt gebruikt. |
-| geometrie | MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de wijk. |
-| beginGeldigheid | DATUM | Definitie<br>BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.<br>Beschrijving<br>Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
-| eindGeldigheid | DATUM | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
-| identificatie | Varchar |  |
+| wijkcode | CharacterString | De code behorende bij de naam van de wijk. |
+| wijknaam | CharacterString | De naam van de wijk, zoals die door het CBS wordt gebruikt. |
+| geometrie | GM_MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van de wijk. |
+| beginGeldigheid | Date | Definitie<br>BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.<br>Beschrijving<br>Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
+| eindGeldigheid | Date | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
+| identificatie | CharacterString |  |
 | datumIngang | Date | Datum waarop het object is ontstaan |
 | status | statusOpenbareRuimte |  |
-| datumEinde | char | De datum waarop de object in de BAG formeel is ingetrokken. |
-| versie | int |  |
-| Geconstateerd | boolean |  |
+| datumEinde | Date | De datum waarop de object in de BAG formeel is ingetrokken. |
+| versie | Integer |  |
+| Geconstateerd | Boolean |  |
 
 
 
@@ -630,7 +630,7 @@ Attributen van objecttype Wijk
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2023-09-27 10:29:28 |
-    | modified | 2025-12-22 15:44:36 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_24BDA4BA\_CFCC\_4e3f\_8305\_671F4ED7C502 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -645,18 +645,18 @@ Attributen van objecttype Woonplaats
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatie | Varchar | De unieke aanduiding van een WOONPLAATS, zoals opgenomen in de landelijke woonplaatsentabel. |
-| woonplaatsnaam | AN80 | De door het bevoegde gemeentelijke orgaan aan een WOONPLAATS toegekende benaming. |
-| woonplaatsnaamNEN | AN24 | De officiële plaatsnaam conform NEN |
+| identificatie | CharacterString | De unieke aanduiding van een WOONPLAATS, zoals opgenomen in de landelijke woonplaatsentabel. |
+| woonplaatsnaam | CharacterString | De door het bevoegde gemeentelijke orgaan aan een WOONPLAATS toegekende benaming. |
+| woonplaatsnaamNEN | CharacterString | De officiële plaatsnaam conform NEN |
 | geconstateerd | Boolean | Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname. |
 | status | statusWoonplaats | De fase van de levenscyclus van een WOONPLAATS, waarin de betreffende WOONPLAATS zich bevindt. |
-| geometrie | Surface | De tweedimensionale geometrische representatie van het vlak dat wordt gevormd door de omtrekken van een woonplaats. |
-| beginGeldigheid | DATUM | Definitie<br>BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.<br>Beschrijving<br>Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
-| eindGeldigheid | DATUM | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
+| geometrie | GM_Surface | De tweedimensionale geometrische representatie van het vlak dat wordt gevormd door de omtrekken van een woonplaats. |
+| beginGeldigheid | Date | Definitie<br>BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.<br>Beschrijving<br>Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum |
+| eindGeldigheid | Date | Definitie<br>EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.<br>Beschrijving<br>Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig. |
 | datumIngang | Date | Datum waarop het object is ontstaan |
 | datumEinde | Date | De datum waarop de object in de BAG formeel is ingetrokken. |
-| versie | int |  |
-| documentnummer | int | Het unieke nummer van het brondocument |
+| versie | Integer |  |
+| documentnummer | Integer | Het unieke nummer van het brondocument |
 | documentdatum | Date | De datum waarop het brondocument is vastgesteld |
 | voorkomen | Date |  |
 | tijdstipRegistratie | DateTime |  |

@@ -106,6 +106,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/geboortedatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "geboortedatum"@nl ;
+    mim:definitie "De datum waarop de werknemer is geboren."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/geboortedatum"^^xsd:anyURI ;
@@ -116,8 +117,10 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "geboortedatum"@nl ;
+    mim:toelichting "Grondslag voor de leeftijdsopbouw. In een uitwisseling volstaat het geboortejaar."@nl ;
     mim:type mim:Date ;
     dcterms:identifier "EAID_BDC30711_7425_4b51_BA3F_148CC3DE7D64" ;
+    rdfs:comment "De datum waarop de werknemer is geboren."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:date .
@@ -125,6 +128,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/naam> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "naam"@nl ;
+    mim:definitie "De achternaam van de werknemer."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/naam"^^xsd:anyURI ;
@@ -138,6 +142,7 @@
     mim:naam "naam"@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_96DB65D5_F296_4d9b_857F_8327DFF570DE" ;
+    rdfs:comment "De achternaam van de werknemer."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:string .
@@ -145,6 +150,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/voornaam> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "voornaam"@nl ;
+    mim:definitie "De voornaam of roepnaam van de werknemer."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/voornaam"^^xsd:anyURI ;
@@ -158,6 +164,7 @@
     mim:naam "voornaam"@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_3CA4032A_9C8A_42e5_8111_F5BA1E4C6EDA" ;
+    rdfs:comment "De voornaam of roepnaam van de werknemer."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:string .
@@ -165,6 +172,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/woonplaats> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "woonplaats"@nl ;
+    mim:definitie "De plaats waar de werknemer woont."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/woonplaats"^^xsd:anyURI ;
@@ -178,6 +186,7 @@
     mim:naam "woonplaats"@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_65070346_259F_4cb3_8963_3DBDEEDA1BDE" ;
+    rdfs:comment "De plaats waar de werknemer woont."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:string .
@@ -1104,7 +1113,6 @@ kapitaalvennootschap zijn binnen of buiten de E.E.R."""@nl ;
     mim:indicatieFormeleHistorie true ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "0..1" ;
-    mim:lengte "22" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "datumGeboorte"@nl ;
     mim:type mim:CharacterString ;
@@ -1126,7 +1134,6 @@ kapitaalvennootschap zijn binnen of buiten de E.E.R."""@nl ;
     mim:indicatieFormeleHistorie true ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "0..1" ;
-    mim:lengte "22" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "datumOverlijden"@nl ;
     mim:type mim:CharacterString ;
@@ -1780,12 +1787,13 @@ geslachtsnaam voorafgaat.."""@nl ;
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/naam>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/voornaam>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/woonplaats> ;
-    mim:definitie "De contractuele wederpartij van de werkgever bij de arbeidsovereenkomst."@nl ;
+    mim:definitie "Een persoon die op grond van een aanstellingscontract werkzaamheden verricht voor de organisatie."@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Werknemer"@nl ;
+    mim:toelichting "Omvat eigen personeel (arbeidsovereenkomst) en externen (inhuurovereenkomst). Specialisatie van Medewerker uit het RGBZ; de identificatie, de geslachtsaanduiding en de data van in- en uitdiensttreding worden daarvan geërfd. De huidige definitie luidt: de contractuele wederpartij van de werkgever bij de arbeidsovereenkomst."@nl ;
     dcterms:identifier "EAID_BBBB63AC_B546_409b_B6D4_53DB561253B7" ;
-    rdfs:comment "De contractuele wederpartij van de werkgever bij de arbeidsovereenkomst."@nl ;
+    rdfs:comment "Een persoon die op grond van een aanstellingscontract werkzaamheden verricht voor de organisatie."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> .
 

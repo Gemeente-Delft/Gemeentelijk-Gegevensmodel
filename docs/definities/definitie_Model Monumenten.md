@@ -50,7 +50,7 @@ Het model 'Model Monumenten' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-07-03 15:42:28 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_54944273\_F312\_44b2\_A78D\_43488F915429 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -65,9 +65,9 @@ Attributen van objecttype Ambacht
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| jaarAmbachtVanaf | int |  |
-| jaarAmbachtTot | int |  |
-| ambachtsoort | AN300 |  |
+| jaarAmbachtVanaf | Integer |  |
+| jaarAmbachtTot | Integer |  |
+| ambachtsoort | CharacterString |  |
 
 
 
@@ -88,7 +88,7 @@ Attributen van objecttype Ambacht
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-07-03 15:12:51 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_32C02923\_EE3A\_4553\_B94B\_31E0C273A829 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -103,16 +103,16 @@ Attributen van objecttype Beschermde Status
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| rijksmonumentcode | AN80 |  |
-| gemeentelijkMonumentCode | AN80 |  |
+| rijksmonumentcode | CharacterString |  |
+| gemeentelijkMonumentCode | CharacterString |  |
 | datumInschrijvingRegister | Date |  |
-| naam | AN200 |  |
+| naam | CharacterString |  |
 | type | TypeMonument |  |
-| gezichtscode | AN20 |  |
-| complex | AN200 |  |
-| opmerkingen | text |  |
-| bronnen | AN400 |  |
-| omschrijving | Text |  |
+| gezichtscode | CharacterString |  |
+| complex | CharacterString |  |
+| opmerkingen | CharacterString |  |
+| bronnen | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -133,7 +133,7 @@ Attributen van objecttype Beschermde Status
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-07-03 15:45:18 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_4AD539EC\_A308\_43da\_B025\_17A1647303F3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -148,11 +148,11 @@ Attributen van objecttype Bouwactiviteit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| bouwjaarVan | int |  |
-| bouwjaarTot | int |  |
-| indicatie | AN8 |  |
-| bouwjaarklasse | AN80 |  |
-| omschrijving | AN300 |  |
+| bouwjaarVan | Integer |  |
+| bouwjaarTot | Integer |  |
+| indicatie | CharacterString |  |
+| bouwjaarklasse | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -173,7 +173,7 @@ Attributen van objecttype Bouwactiviteit
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-07-03 15:39:34 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8C0888C9\_7B2E\_4fcb\_AEFF\_E1733875CDCA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -188,10 +188,10 @@ Attributen van objecttype Bouwstijl
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| hoofdstijl | AN200 |  |
-| substijl | AN200 |  |
-| zuiverheid | AN200 |  |
-| toelichting | text |  |
+| hoofdstijl | CharacterString |  |
+| substijl | CharacterString |  |
+| zuiverheid | CharacterString |  |
+| toelichting | CharacterString |  |
 
 
 
@@ -212,7 +212,7 @@ Attributen van objecttype Bouwstijl
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-07-03 15:39:43 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5E9DAFBB\_C9B5\_4706\_A43D\_07AD4979DED4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -227,9 +227,9 @@ Attributen van objecttype Bouwtype
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| hoofdcategorie | AN200 |  |
-| subcategorie | AN200 |  |
-| toelichting | text |  |
+| hoofdcategorie | CharacterString |  |
+| subcategorie | CharacterString |  |
+| toelichting | CharacterString |  |
 
 
 
@@ -250,7 +250,7 @@ Attributen van objecttype Bouwtype
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-07-03 15:39:16 |
-    | modified | 2025-12-22 15:26:47 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_49993EF9\_ED8B\_49e0\_B8F7\_FC7C8C28669D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -266,12 +266,12 @@ Attributen van objecttype OorspronkelijkeFunctie
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | hoofdfunctie | Boolean |  |
-| functiesoort | An200 |  |
-| hoofdcategorie | AN200 |  |
-| subcategorie | AN200 |  |
-| functie | AN200 |  |
-| verbijzondering | AN200 |  |
-| toelichting | Text |  |
+| functiesoort | CharacterString |  |
+| hoofdcategorie | CharacterString |  |
+| subcategorie | CharacterString |  |
+| functie | CharacterString |  |
+| verbijzondering | CharacterString |  |
+| toelichting | CharacterString |  |
 
 
 

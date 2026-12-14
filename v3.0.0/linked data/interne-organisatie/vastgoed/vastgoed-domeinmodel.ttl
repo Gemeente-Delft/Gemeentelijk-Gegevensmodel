@@ -3430,6 +3430,7 @@ In het verleden was het gestapelde recht impliciet via de aard zakelijk recht co
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/verhuurbaar-eenheid/huurprijs> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "huurprijs"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/verhuurbaar-eenheid/huurprijs"^^xsd:anyURI ;
@@ -3438,13 +3439,14 @@ In het verleden was het gestapelde recht impliciet via de aard zakelijk recht co
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "huurprijs"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:Decimal ;
     dcterms:identifier "EAID_891D01DE_9F02_4b68_BC05_C9D862AAB1D4" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/verhuurbaar-eenheid> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:decimal .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/verhuurbaar-eenheid/identificatie> a mim:Attribuutsoort,
         owl:DatatypeProperty ;

@@ -51,7 +51,7 @@ Het model 'Groepattribuutsoort' kent de volgende objecttypen:
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2010-08-23 10:24:50 |
-    | modified | 2025-12-22 15:27:01 |
+    | modified | 2026-11-04 20:50:07 |
     | id | EAID\_6F75D9F8\_50B8\_4d89\_9798\_26B7FD9A6DA2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -66,10 +66,10 @@ Attributen van objecttype AfwijkendBuitenlandsCorrespondentieadresRol
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| adresBuitenland1 | AN200 | <ontbrekende specificatie> |
-| adresBuitenland2 | AN200 | <ontbrekende specificatie> |
-| adresBuitenland3 | AN200 | <ontbrekende specificatie> |
-| landPostadres | LAND | Het LAND dat behoort bij het afwijkend buitenlandse correspondentieadres van de betrokkene in zijn/haar rol bij de zaak |
+| adresBuitenland1 | CharacterString | <ontbrekende specificatie> |
+| adresBuitenland2 | CharacterString | <ontbrekende specificatie> |
+| adresBuitenland3 | CharacterString | <ontbrekende specificatie> |
+| landPostadres | Land | Het LAND dat behoort bij het afwijkend buitenlandse correspondentieadres van de betrokkene in zijn/haar rol bij de zaak |
 
 
 
@@ -90,7 +90,7 @@ Attributen van objecttype AfwijkendBuitenlandsCorrespondentieadresRol
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2010-08-20 04:08:34 |
-    | modified | 2025-12-22 15:27:01 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8F133649\_AE11\_491c\_998B\_6288B7FC8FE4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -105,9 +105,9 @@ Attributen van objecttype AfwijkendCorrespondentiePostadresRol
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| postcodePostadres | AN6 | De officiële Nederlandse PTT codering, bestaande uit een numerieke woonplaatscode en een alfabetische lettercode. |
-| postadresType | A1 | Aanduiding van het soort postadres |
-| postbusOfAntwoordnummer | N5 | De numerieke aanduiding zoals deze door de Nederlandse PTT is vastgesteld voor postbusadressen en antwoordnummeradressen. |
+| postcodePostadres | CharacterString | De officiële Nederlandse PTT codering, bestaande uit een numerieke woonplaatscode en een alfabetische lettercode. |
+| postadresType | CharacterString | Aanduiding van het soort postadres |
+| postbusOfAntwoordnummer | Integer | De numerieke aanduiding zoals deze door de Nederlandse PTT is vastgesteld voor postbusadressen en antwoordnummeradressen. |
 
 
 
@@ -128,7 +128,7 @@ Attributen van objecttype AfwijkendCorrespondentiePostadresRol
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2010-08-24 15:53:55 |
-    | modified | 2025-12-22 15:27:01 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_ABF8E616\_8600\_49e8\_BD38\_52F7C9FB70CA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -143,10 +143,10 @@ Attributen van objecttype AnderZaakobjectZaak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| anderZaakobjectRegistratie | AN50 | De naam van de registratie waarin gegevens van het ANDER ZAAKOBJECT worden beheerd. |
-| anderZaakobjectOmschrijving | AN80 | Een korte omschrijving van de aard van het zaakobject. |
-| anderZaakobjectAanduiding | AN80 | Een identificerende beschrijving van het zaakobject. |
-| anderZaakobjectLocatie | Point | De minimaal tweedimensionale geometrische representatie van de ligging of de omtrek van het zaakobject. |
+| anderZaakobjectRegistratie | CharacterString | De naam van de registratie waarin gegevens van het ANDER ZAAKOBJECT worden beheerd. |
+| anderZaakobjectOmschrijving | CharacterString | Een korte omschrijving van de aard van het zaakobject. |
+| anderZaakobjectAanduiding | CharacterString | Een identificerende beschrijving van het zaakobject. |
+| anderZaakobjectLocatie | GM_Point | De minimaal tweedimensionale geometrische representatie van de ligging of de omtrek van het zaakobject. |
 
 
 
@@ -167,7 +167,7 @@ Attributen van objecttype AnderZaakobjectZaak
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2010-10-19 16:48:16 |
-    | modified | 2025-12-22 15:27:01 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_22A29BB4\_15B8\_43bb\_ACF5\_2EAF09ABFFFB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -182,10 +182,10 @@ Attributen van objecttype ContactpersoonRol
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Contactpersoonnaam | AN40 | De opgemaakte naam van de contactpersoon namens de BETROKKENE. |
-| contactpersoonFunctie | AN50 | De aanduiding van de taken, rechten en plichten die de contactpersoon heeft binnen de organisatie van BETROKKENE. |
-| contactpersoonTelefoonnummer | AN20 | Telefoonnummer waaronder de contactpersoon in de regel bereikbaar is. |
-| contactpersoonEmailadres | AN80 | Elektronich postadres waaronder de contactpersoon in de regel bereikbaar is. |
+| Contactpersoonnaam | CharacterString | De opgemaakte naam van de contactpersoon namens de BETROKKENE. |
+| contactpersoonFunctie | CharacterString | De aanduiding van de taken, rechten en plichten die de contactpersoon heeft binnen de organisatie van BETROKKENE. |
+| contactpersoonTelefoonnummer | CharacterString | Telefoonnummer waaronder de contactpersoon in de regel bereikbaar is. |
+| contactpersoonEmailadres | CharacterString | Elektronich postadres waaronder de contactpersoon in de regel bereikbaar is. |
 
 
 
@@ -206,7 +206,7 @@ Attributen van objecttype ContactpersoonRol
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2010-08-23 11:32:53 |
-    | modified | 2025-12-22 15:27:01 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_9E261D63\_5143\_4aa8\_A1DA\_554AB3D27025 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -221,8 +221,8 @@ Attributen van objecttype KenmerkenZaak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| kenmerkBron | AN40 | De aanduiding van de administratie waar het kenmerk op slaat. |
-| kenmerk | AN40 | Identificeert uniek de zaak in een andere administratie. |
+| kenmerkBron | CharacterString | De aanduiding van de administratie waar het kenmerk op slaat. |
+| kenmerk | CharacterString | Identificeert uniek de zaak in een andere administratie. |
 
 
 
@@ -243,7 +243,7 @@ Attributen van objecttype KenmerkenZaak
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2010-08-24 15:36:26 |
-    | modified | 2025-12-22 15:27:01 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8EF0E043\_5575\_42fe\_B2E7\_81D8F12ADC77 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -258,8 +258,8 @@ Attributen van objecttype OpschortingZaak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| indicatieOpschorting | A1 | Aanduiding of de behandeling van de ZAAK tijdelijk is opgeschort. |
-| redenOpschorting | AN200 | Omschrijving van de reden voor het opschorten van de behandeling van de zaak. |
+| indicatieOpschorting | CharacterString | Aanduiding of de behandeling van de ZAAK tijdelijk is opgeschort. |
+| redenOpschorting | CharacterString | Omschrijving van de reden voor het opschorten van de behandeling van de zaak. |
 
 
 
@@ -280,7 +280,7 @@ Attributen van objecttype OpschortingZaak
     | author | mante\_h |
     | version | 1.12.0 |
     | created | 2010-08-24 15:47:01 |
-    | modified | 2025-12-22 15:27:01 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7014565C\_F8AF\_459a\_A2FD\_30E8D7F9F0CC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -295,8 +295,8 @@ Attributen van objecttype VerlengingZaak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| redenVerlenging | AN200 | Omschrijving van de reden voor het verlengen van de behandeling van de zaak. |
-| duurVerlenging | N3 | Het aantal werkbare dagen waarmee de doorlooptijd van de behandeling van de ZAAK is verlengd (of verkort) ten opzichte van de eerder gecommuniceerde doorlooptijd. |
+| redenVerlenging | CharacterString | Omschrijving van de reden voor het verlengen van de behandeling van de zaak. |
+| duurVerlenging | Integer | Het aantal werkbare dagen waarmee de doorlooptijd van de behandeling van de ZAAK is verlengd (of verkort) ten opzichte van de eerder gecommuniceerde doorlooptijd. |
 
 
 

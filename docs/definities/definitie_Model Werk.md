@@ -76,7 +76,7 @@ Het model 'Model Werk' kent de volgende objecttypen:
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-03-10 17:37:58 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E771BA5B\_93D4\_48a0\_A6FC\_BEBDD18C8975 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -91,11 +91,11 @@ Attributen van objecttype Arbeidsmarktkwalificaties
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| KlantTypering | String |  |
+| KlantTypering | CharacterString |  |
 | Code taalbeheersing mondeling | Taalvaardigheid |  |
 | Code taalbeheersing schriftelijk | Taalvaardigheid |  |
 | Code werk en denkniveau | Taalvaardigheid |  |
-| ToelichtingArbeidsmarktKwalificaties | String |  |
+| ToelichtingArbeidsmarktKwalificaties | CharacterString |  |
 
 
 
@@ -116,7 +116,7 @@ Attributen van objecttype Arbeidsmarktkwalificaties
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 13:32:55 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_E2F30023\_4E8C\_44fc\_8989\_1E467EA8618F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -131,14 +131,14 @@ Attributen van objecttype Arbeidsperiode
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Datum aanvang arbeidsperiode | date |  |
-| Datum einde arbeidsperiode | date |  |
-| Gemiddeld aantal uur per week | int |  |
-| Functienaam | string |  |
-| Functieomschrijving | string |  |
-| Contact persoon | string |  |
-| Contact email | string |  |
-| Contact telefoon | telefoonnummer |  |
+| Datum aanvang arbeidsperiode | Date |  |
+| Datum einde arbeidsperiode | Date |  |
+| Gemiddeld aantal uur per week | Integer |  |
+| Functienaam | CharacterString |  |
+| Functieomschrijving | CharacterString |  |
+| Contact persoon | CharacterString |  |
+| Contact email | CharacterString |  |
+| Contact telefoon | Telefoonnummer |  |
 
 
 
@@ -159,7 +159,7 @@ Attributen van objecttype Arbeidsperiode
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 13:31:24 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_BDC8C949\_2563\_45eb\_9E85\_866ED51B3AC4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -174,8 +174,8 @@ Attributen van objecttype Arbeidsverhouding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Datum aanvraag arbeidsverhouding | date |  |
-| Datum einde arbeidsverhouding | date |  |
+| Datum aanvraag arbeidsverhouding | Date |  |
+| Datum einde arbeidsverhouding | Date |  |
 
 
 
@@ -268,7 +268,7 @@ Attributen van objecttype Bemiddelingsberoep
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 13:22:23 |
-    | modified | 2026-11-02 14:26:26 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1C180C62\_5B5E\_45b4\_BB94\_F44454D11BDE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -283,12 +283,12 @@ Attributen van objecttype Bemiddelingsactiviteit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| DatumBemiddeling | date |  |
+| DatumBemiddeling | Date |  |
 | OmschrijvingSoortContactbemiddeling | Kanaal contactmoment |  |
-| OmschrijvingStatusbemiddeling | text |  |
-| OmschrijvingResultaatbemiddeling | text |  |
-| DatumVerwijzingVacature | date |  |
-| IndicatiePlaatsing | bool |  |
+| OmschrijvingStatusbemiddeling | CharacterString |  |
+| OmschrijvingResultaatbemiddeling | CharacterString |  |
+| DatumVerwijzingVacature | Date |  |
+| IndicatiePlaatsing | Boolean |  |
 
 
 
@@ -309,7 +309,7 @@ Attributen van objecttype Bemiddelingsactiviteit
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 13:57:11 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A0F5CBE4\_67D2\_47bb\_9CE9\_B104E7093D12 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -324,16 +324,16 @@ Attributen van objecttype BeschikbaarVoorArbeid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| StartdatumBeschikbaarheid | date |  |
+| StartdatumBeschikbaarheid | Date |  |
 | DagBeschikbaarheid | Dag beschikbaarheid |  |
-| AantalUrenpwBeschikbaar | int |  |
+| AantalUrenpwBeschikbaar | Integer |  |
 | Interval opzegtermijn | Interval opzegtermijn |  |
-| WaardeOpzegtermijn | int |  |
-| StartdagBeschikbaarheid | date |  |
-| EinddatumBeschikbaarheid | date |  |
-| EindtijdDagBeschikbaarheid | dateTime |  |
-| ToelichtingBeschikbaarheid | String |  |
-| Indicatie nog werkzaam | bool |  |
+| WaardeOpzegtermijn | Integer |  |
+| StartdagBeschikbaarheid | Date |  |
+| EinddatumBeschikbaarheid | Date |  |
+| EindtijdDagBeschikbaarheid | DateTime |  |
+| ToelichtingBeschikbaarheid | CharacterString |  |
+| Indicatie nog werkzaam | Boolean |  |
 
 
 
@@ -354,7 +354,7 @@ Attributen van objecttype BeschikbaarVoorArbeid
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 12:51:09 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1F4F46AC\_825C\_46c7\_A417\_BFA6775FF3D9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -369,8 +369,8 @@ Attributen van objecttype BeschikbaarVoorBemiddeling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| IndicatieDirectBemiddelbaar | bool |  |
-| DatumEinde | date |  |
+| IndicatieDirectBemiddelbaar | Boolean |  |
+| DatumEinde | Date |  |
 
 
 
@@ -391,7 +391,7 @@ Attributen van objecttype BeschikbaarVoorBemiddeling
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-10-03 13:39:44 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_FF5A6019\_C72C\_4bcc\_ADDF\_84811CBDA79B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -406,8 +406,8 @@ Attributen van objecttype Doelgroep
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | string |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -466,7 +466,7 @@ Attributen van objecttype Doelgroepenregister
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 14:08:41 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2F1FD6B9\_AF03\_4864\_B40C\_027155621707 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -481,7 +481,7 @@ Attributen van objecttype DoelReintegratievoorziening
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| CodeDoelReintegratievoorziening | int |  |
+| CodeDoelReintegratievoorziening | Integer |  |
 
 
 
@@ -502,7 +502,7 @@ Attributen van objecttype DoelReintegratievoorziening
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 13:52:38 |
-    | modified | 2026-10-28 19:09:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E7BC941E\_A54D\_49e1\_8F77\_1D8D7CE8EBD7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -517,11 +517,11 @@ Attributen van objecttype Flexibiliteit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| IngeschrevenbijUitzendbureau | bool |  |
-| IndicatieBereidBuitenBeroepswens | bool |  |
-| IndicatieBereidheidZoekenOnderNiveau | bool |  |
-| IndicatieBereidheidZwaarWerk | bool |  |
-| IndicatieBereidheidOnregelmatigWerk | bool |  |
+| IngeschrevenbijUitzendbureau | Boolean |  |
+| IndicatieBereidBuitenBeroepswens | Boolean |  |
+| IndicatieBereidheidZoekenOnderNiveau | Boolean |  |
+| IndicatieBereidheidZwaarWerk | Boolean |  |
+| IndicatieBereidheidOnregelmatigWerk | Boolean |  |
 
 
 
@@ -542,7 +542,7 @@ Attributen van objecttype Flexibiliteit
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 14:23:22 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_F600A89B\_EE8E\_4b86\_949E\_F15E9328EB83 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -557,7 +557,7 @@ Attributen van objecttype Loonkostensubsidie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| PercentageLoonwaardeWML | double |  |
+| PercentageLoonwaardeWML | Decimal |  |
 
 
 
@@ -578,7 +578,7 @@ Attributen van objecttype Loonkostensubsidie
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 14:00:51 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8C8FAE2D\_5F4D\_4e3b\_8EA3\_43FF544775F2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -593,11 +593,11 @@ Attributen van objecttype Mobiliteit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| IndicatieBereidheidVerhuizen | bool |  |
-| MaximaleReistijd | int |  |
-| ToelichtingMaximaleReistijd | string |  |
+| IndicatieBereidheidVerhuizen | Boolean |  |
+| MaximaleReistijd | Integer |  |
+| ToelichtingMaximaleReistijd | CharacterString |  |
 | CodeVervoermiddel | Vervoermiddel |  |
-| ToelichtingVervoermiddel | string |  |
+| ToelichtingVervoermiddel | CharacterString |  |
 
 
 
@@ -618,7 +618,7 @@ Attributen van objecttype Mobiliteit
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-02 16:58:35 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8EE515EA\_11F9\_4f56\_B9AA\_F7B0904B39E7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -633,7 +633,7 @@ Attributen van objecttype Ontheffing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| RedenAanvraag | String |  |
+| RedenAanvraag | CharacterString |  |
 | AanvraagdatumOntheffing | Date |  |
 | Ontheffingsbesluit | Document |  |
 | MotivatieOntheffingsbesluit | Document |  |
@@ -642,10 +642,10 @@ Attributen van objecttype Ontheffing
 | EinddatumOntheffing | Date |  |
 | ResultaatInstrumentbeoordeling | document |  |
 | OntheffenVerplichtingen | Ontheffingsverplichting |  |
-| VersieNummerAanvraag | int |  |
+| VersieNummerAanvraag | Integer |  |
 | BijlagenBijAanvraag | Document |  |
 | BijlagenBijOntheffingsbesluit | Document |  |
-| HerzieningsdatumOntheffing | date |  |
+| HerzieningsdatumOntheffing | Date |  |
 | MotivatieHerzieningsbesluit | Document |  |
 | BijlagenBijHerzieningsbesluit | Document |  |
 
@@ -668,7 +668,7 @@ Attributen van objecttype Ontheffing
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 11:10:32 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 20:50:07 |
     | id | EAID\_E250F980\_18C3\_4666\_8022\_302ACDC18A56 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -684,21 +684,21 @@ Attributen van objecttype Opleiding
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Opleidingstype | Opleidingsrichting |  |
-| Instituutnaam | Text |  |
-| DatumAanvang | date |  |
-| DatumEinde | date |  |
+| Instituutnaam | CharacterString |  |
+| DatumAanvang | Date |  |
+| DatumEinde | Date |  |
 | CodeStatusOpleiding | CodeStatusOpleiding |  |
-| IndicatieDiploma | Bool |  |
-| DatumDiploma | date |  |
+| IndicatieDiploma | Boolean |  |
+| DatumDiploma | Date |  |
 | CodeNiveauOpleiding | CodeNiveauOpleiding |  |
 | Opleidingsrichting | Opleidingsrichting |  |
 | CodeLeerwegMBO | CodeLeerwegMBO |  |
-| AantalJarenOpleiding | int |  |
+| AantalJarenOpleiding | Integer |  |
 | CodeTijdsBeslagOpleiding | Code tijdsbeslag opleiding |  |
-| IndicatieDeeltijdopleiding | Bool |  |
-| ToelichtingBeeindigenOpleiding | string |  |
-| Indicatiebuitenlandseopleiding | bool |  |
-| ToelichtingOpleiding | string |  |
+| IndicatieDeeltijdopleiding | Boolean |  |
+| ToelichtingBeeindigenOpleiding | CharacterString |  |
+| Indicatiebuitenlandseopleiding | Boolean |  |
+| ToelichtingOpleiding | CharacterString |  |
 
 
 
@@ -719,7 +719,7 @@ Attributen van objecttype Opleiding
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 11:33:56 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DD9C65D4\_0B47\_4623\_9BE4\_6CE711DB846E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -734,7 +734,7 @@ Attributen van objecttype Opleidingsnaam
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naamOpleiding | string |  |
+| naamOpleiding | CharacterString |  |
 
 
 
@@ -755,7 +755,7 @@ Attributen van objecttype Opleidingsnaam
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-17 17:19:33 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 20:50:07 |
     | id | EAID\_E194EC08\_CD47\_4429\_9598\_FDA0AF9E3C2A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -771,9 +771,9 @@ Attributen van objecttype OpleidingsnaamGecodeerd
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | CodeOpleidingsnaam | CodeOpleidingsnaam |  |
-| OmschrijvingOpleidingsnaam | string |  |
+| OmschrijvingOpleidingsnaam | CharacterString |  |
 | CodeSoortOpleidingsnaam | CodeSoortOpleidingsnaam |  |
-| IndicatieOpleidingsnaamActief | bool |  |
+| IndicatieOpleidingsnaamActief | Boolean |  |
 
 
 
@@ -794,7 +794,7 @@ Attributen van objecttype OpleidingsnaamGecodeerd
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-17 17:17:57 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5CA681BF\_8AC1\_4161\_921F\_F5F78C9DB65F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -809,7 +809,7 @@ Attributen van objecttype OpleidingsnaamOngecodeerd
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naamOpleidingOngecodeerd | string |  |
+| naamOpleidingOngecodeerd | CharacterString |  |
 
 
 
@@ -866,7 +866,7 @@ Attributen van objecttype Opleidingsniveau
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 14:15:34 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6B1C7773\_77F8\_47a5\_8C4E\_E7E129148ADB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -881,18 +881,18 @@ Attributen van objecttype Reintegratievoorziening
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| RegistratienummerReintegratievoorziening | int |  |
-| DatumStartVoorlopigeToekenning | date |  |
-| DatumStart | date |  |
-| DatumVerwachtEinde | date |  |
-| DatumEinde | date |  |
-| DatumIngebruikname | date |  |
-| DatumInname | date |  |
-| DatumEindeVerlengdeBeslistermijn | date |  |
-| CodeType | int |  |
-| Omschrijving | string |  |
-| OmschrijvingType | string |  |
-| ToelichtingOmschrijving | string |  |
+| RegistratienummerReintegratievoorziening | Integer |  |
+| DatumStartVoorlopigeToekenning | Date |  |
+| DatumStart | Date |  |
+| DatumVerwachtEinde | Date |  |
+| DatumEinde | Date |  |
+| DatumIngebruikname | Date |  |
+| DatumInname | Date |  |
+| DatumEindeVerlengdeBeslistermijn | Date |  |
+| CodeType | Integer |  |
+| Omschrijving | CharacterString |  |
+| OmschrijvingType | CharacterString |  |
+| ToelichtingOmschrijving | CharacterString |  |
 
 
 
@@ -913,7 +913,7 @@ Attributen van objecttype Reintegratievoorziening
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 10:48:11 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_40C7DD8D\_7F0A\_4019\_860A\_EB59841D1DAF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -928,14 +928,14 @@ Attributen van objecttype Rijbewijs /Certificaat
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| CodeSoortRijbewijs | AN12 |  |
-| NummerCertificaat | varchar |  |
+| CodeSoortRijbewijs | CharacterString |  |
+| NummerCertificaat | CharacterString |  |
 | NaamCertificaat | enum |  |
-| GeldigVanaf | date |  |
-| GeldigTot | date |  |
+| GeldigVanaf | Date |  |
+| GeldigTot | Date |  |
 | VerstrekkendePartij | Enum |  |
-| Beschrijving | string |  |
-| IndicatieGeldigheidRijbewijs | Bool |  |
+| Beschrijving | CharacterString |  |
+| IndicatieGeldigheidRijbewijs | Boolean |  |
 
 
 
@@ -956,7 +956,7 @@ Attributen van objecttype Rijbewijs /Certificaat
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 12:40:13 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_AFB7351F\_6761\_4db2\_ACC4\_537A1B7C0CAA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -971,9 +971,9 @@ Attributen van objecttype Taalbeheersing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Taalcode | varchar |  |
-| Taalnaam | string |  |
-| Moedertaal | Bool |  |
+| Taalcode | CharacterString |  |
+| Taalnaam | CharacterString |  |
+| Moedertaal | Boolean |  |
 | Leesvaardigheid | Taalvaardigheid |  |
 | Schrijfvaardigheid | Taalvaardigheid |  |
 | Spreekvaardigheid | Taalvaardigheid |  |
@@ -997,7 +997,7 @@ Attributen van objecttype Taalbeheersing
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 12:26:59 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_14E98618\_2093\_4442\_9593\_1B15890260A8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1012,7 +1012,7 @@ Attributen van objecttype TaalbeheersingNederlands
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| OntheffingTaaleis | Bool |  |
+| OntheffingTaaleis | Boolean |  |
 | SpreeksvaardigheidNederlands | Taalvaardigheid |  |
 | LuistervaardigheidNederlands | Taalvaardigheid |  |
 | LeesvaardigheidNederlands | Taalvaardigheid |  |
@@ -1038,7 +1038,7 @@ Attributen van objecttype TaalbeheersingNederlands
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-18 18:01:52 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A1912CA8\_11EA\_4d8a\_A5FB\_C5F98F521367 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1053,7 +1053,7 @@ Attributen van objecttype Vaardigheidsvaststelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumLaatsteVaststelling | date |  |
+| datumLaatsteVaststelling | Date |  |
 | Indicatie mate van vaardigheid | Taalvaardigheid |  |
 
 
@@ -1075,7 +1075,7 @@ Attributen van objecttype Vaardigheidsvaststelling
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 13:17:36 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A514BC85\_0096\_4bbc\_B393\_DE1784056420 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1090,16 +1090,16 @@ Attributen van objecttype Voorkeur
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| BrancheCode | int |  |
-| BrancheNaam | string |  |
+| BrancheCode | Integer |  |
+| BrancheNaam | CharacterString |  |
 | SoortBaan | SETU job category |  |
 | SoortWerk | SoortWerk |  |
 | GegevensWerklocatie | Nummeraanduiding |  |
 | Vervoermiddel | Vervoermiddel |  |
-| ToelichtingVervoersmiddel | string |  |
-| BezitPersoonlijkeOVkaart | bool |  |
-| NummerOVK | int |  |
-| VerloopdatumOVK | date |  |
+| ToelichtingVervoersmiddel | CharacterString |  |
+| BezitPersoonlijkeOVkaart | Boolean |  |
+| NummerOVK | Integer |  |
+| VerloopdatumOVK | Date |  |
 
 
 
@@ -1120,7 +1120,7 @@ Attributen van objecttype Voorkeur
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 13:37:57 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5E0C3ED7\_DCB9\_4fc0\_A11C\_50F079D74EFD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1135,11 +1135,11 @@ Attributen van objecttype VrijstellingArbeidsplicht
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| IndicatieVrijstelling | bool |  |
-| CodeVrijstelling | Int |  |
-| DatumStart | date |  |
-| DatumEinde | date |  |
-| CodeRedenVrijheidstelling | int |  |
+| IndicatieVrijstelling | Boolean |  |
+| CodeVrijstelling | Integer |  |
+| DatumStart | Date |  |
+| DatumEinde | Date |  |
+| CodeRedenVrijheidstelling | Integer |  |
 
 
 
@@ -1160,7 +1160,7 @@ Attributen van objecttype VrijstellingArbeidsplicht
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-03 13:29:59 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_48CCBBD0\_2327\_4620\_881C\_A39F151BABD6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1175,8 +1175,8 @@ Attributen van objecttype Werkervaring
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Aantal jaren werkzaam in beroep | date |  |
-| Toelichting beroep | string |  |
+| Aantal jaren werkzaam in beroep | Integer |  |
+| Toelichting beroep | CharacterString |  |
 
 
 
@@ -1197,7 +1197,7 @@ Attributen van objecttype Werkervaring
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-20 10:48:12 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D985F79E\_8616\_4144\_9071\_238FB9240B85 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1212,15 +1212,15 @@ Attributen van objecttype Werkzaamheden als mantelzorger
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Mantelzorgverkalring verstrekt | bool |  |
-| Mantelzorgovereenkomst afgesloten | bool |  |
-| Hulp bij medicatie | bool |  |
-| Toezicht houden | bool |  |
-| Verzorgde actviteiten | bool |  |
-| Vervoer en begeleiding | bool |  |
-| Andere mantelzorgtaken | bool |  |
-| Te bespreken mantelzorgtaken | string |  |
-| Omschrijving andere mantelzorgtaken | string |  |
+| Mantelzorgverkalring verstrekt | Boolean |  |
+| Mantelzorgovereenkomst afgesloten | Boolean |  |
+| Hulp bij medicatie | Boolean |  |
+| Toezicht houden | Boolean |  |
+| Verzorgde actviteiten | Boolean |  |
+| Vervoer en begeleiding | Boolean |  |
+| Andere mantelzorgtaken | Boolean |  |
+| Te bespreken mantelzorgtaken | CharacterString |  |
+| Omschrijving andere mantelzorgtaken | CharacterString |  |
 
 
 
@@ -1241,7 +1241,7 @@ Attributen van objecttype Werkzaamheden als mantelzorger
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-20 10:42:35 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_F0C047DA\_725B\_486b\_9FF3\_EB60662C1895 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1257,14 +1257,14 @@ Attributen van objecttype Werkzaamheden anders dan in arbeidsverhouding
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Code maatschappelijke context | Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding |  |
-| Omschrijving werkzaamheden | string |  |
-| Datum aanvang werkzaamheden | date |  |
-| Datum einde werkzaamheden | date |  |
-| Omschrijving reden einde werkzaamheden | string |  |
-| aantalUrenGemiddeldWeek | int |  |
-| Functienaam | string |  |
-| PersoonOrganisatieWaarbij | string |  |
-| Bedrag netto inkomsten uit Wadia | int |  |
+| Omschrijving werkzaamheden | CharacterString |  |
+| Datum aanvang werkzaamheden | Date |  |
+| Datum einde werkzaamheden | Date |  |
+| Omschrijving reden einde werkzaamheden | CharacterString |  |
+| aantalUrenGemiddeldWeek | Integer |  |
+| Functienaam | CharacterString |  |
+| PersoonOrganisatieWaarbij | CharacterString |  |
+| Bedrag netto inkomsten uit Wadia | Bedrag |  |
 
 
 
@@ -1285,7 +1285,7 @@ Attributen van objecttype Werkzaamheden anders dan in arbeidsverhouding
     | author | Bert van Ark |
     | version | 1.11.0 |
     | created | 2025-03-10 17:45:40 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_24A45AF2\_13FF\_491d\_9E3D\_F8D8113F28E1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1300,8 +1300,8 @@ Attributen van objecttype Werkzoekende
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| DatumAanvangWerkzoekende | DATE |  |
-| DatumEindeWerkzoekende | DATE |  |
+| DatumAanvangWerkzoekende | Date |  |
+| DatumEindeWerkzoekende | Date |  |
 
 
 
@@ -1322,7 +1322,7 @@ Attributen van objecttype Werkzoekende
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-06-02 16:50:09 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_609AECDB\_CFEA\_4316\_9541\_5239A26CC069 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1340,7 +1340,7 @@ Attributen van objecttype ZelfredzaamheidScore
 | Domein van Zelfredzaamheid | Domein van zelfredzaamheid |  |
 | ZRM score | score |  |
 | DatumBeoordeling | Date |  |
-| KenmerkBeoordelaar | AN200 |  |
+| KenmerkBeoordelaar | CharacterString |  |
 | IndicatieHulpAanwezig | Boolean |  |
 | Woongemeente | Gemeente |  |
 

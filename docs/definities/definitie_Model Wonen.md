@@ -51,7 +51,7 @@ Het model 'Model Wonen' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-13 15:42:45 |
-    | modified | 2025-12-22 15:26:56 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_681DB26F\_D779\_4796\_B467\_576E5A25F581 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -66,15 +66,15 @@ Attributen van objecttype Gebouw
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aantal | int |  |
-| aantalAdressen | int |  |
-| aantalKamers | int |  |
+| aantal | Integer |  |
+| aantalAdressen | Integer |  |
+| aantalKamers | Integer |  |
 | energielabel | Energielabel |  |
 | oppervlakte | Oppervlakte Woning |  |
-| duurzaam | boolean |  |
-| natuurinclusief | boolean |  |
-| regenwater | boolean |  |
-| aardgasloos | boolean |  |
+| duurzaam | Boolean |  |
+| natuurinclusief | Boolean |  |
+| regenwater | Boolean |  |
+| aardgasloos | Boolean |  |
 
 
 
@@ -95,7 +95,7 @@ Attributen van objecttype Gebouw
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-13 15:38:20 |
-    | modified | 2025-12-22 15:26:56 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_E0F7D3A0\_46C8\_4e70\_AA10\_3888B60D14C0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -131,7 +131,7 @@ Attributen van objecttype Huurwoningen
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-13 15:38:08 |
-    | modified | 2025-12-22 15:26:56 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_7FECB5B2\_E6CB\_4637\_9FD4\_6EBA2CA96BBA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -167,7 +167,7 @@ Attributen van objecttype Koopwoningen
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-13 15:37:15 |
-    | modified | 2025-12-22 15:26:56 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D857E285\_1EA3\_4ba3\_9614\_5FACAC8BA133 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -182,20 +182,20 @@ Attributen van objecttype Plan
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| nummer | AN40 |  |
-| aardgasloos | boolean |  |
-| gebiedstransformatie | boolean |  |
-| intentie | boolean |  |
-| bestemmingGoedgekeurd | boolean |  |
-| onherroepelijk | boolean |  |
-| eigendomGemeente | boolean |  |
-| 70ProcentVerkocht | boolean |  |
+| naam | CharacterString |  |
+| nummer | CharacterString |  |
+| aardgasloos | Boolean |  |
+| gebiedstransformatie | Boolean |  |
+| intentie | Boolean |  |
+| bestemmingGoedgekeurd | Boolean |  |
+| onherroepelijk | Boolean |  |
+| eigendomGemeente | Boolean |  |
+| 70ProcentVerkocht | Boolean |  |
 | startVerkoop | Date |  |
 | startbouw | Date |  |
 | eersteOplevering | Date |  |
 | laatsteOplevering | Date |  |
-| percelen | MultiSurface |  |
+| percelen | GM_MultiSurface |  |
 
 
 
@@ -216,7 +216,7 @@ Attributen van objecttype Plan
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-13 16:05:41 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_888BBB4F\_BEBA\_4b9a\_BB2E\_0E1F2A3606DF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -231,7 +231,7 @@ Attributen van objecttype Projectleider
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
+| naam | CharacterString |  |
 
 
 
@@ -252,7 +252,7 @@ Attributen van objecttype Projectleider
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-13 15:37:40 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6BBB2AE0\_6F42\_4676\_8C6C\_E727032F5F47 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -267,8 +267,8 @@ Attributen van objecttype Projectontwikkelaar
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| adres | AN200 |  |
+| naam | CharacterString |  |
+| adres | CharacterString |  |
 
 
 
@@ -289,7 +289,7 @@ Attributen van objecttype Projectontwikkelaar
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-11-13 15:38:41 |
-    | modified | 2025-12-22 15:26:57 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_98C74EAB\_3411\_4d1a\_8321\_FF30567B6877 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -304,7 +304,7 @@ Attributen van objecttype Studentenwoningen
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| zelfstandig | boolean |  |
+| zelfstandig | Boolean |  |
 | huurprijs | Bedrag |  |
 
 

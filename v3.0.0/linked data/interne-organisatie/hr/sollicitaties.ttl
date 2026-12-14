@@ -4,6 +4,7 @@
 @prefix mim: <http://modellen.mim-standaard.nl/def/mim#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/sollicitant/solliciteert-op-functie> a mim:Relatiesoort,
@@ -168,7 +169,8 @@
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/code> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
-    rdfs:label "Code"@nl ;
+    rdfs:label "code"@nl ;
+    mim:definitie "De code waarmee de functie in de organisatie wordt aangeduid."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/code"^^xsd:anyURI ;
@@ -179,16 +181,43 @@
     mim:kardinaliteit "1..1" ;
     mim:lengte "50" ;
     mim:mogelijkGeenWaarde true ;
-    mim:naam "Code"@nl ;
+    mim:naam "code"@nl ;
+    mim:toelichting "Sleutel voor de vertaaltabel naar een landelijke indeling."@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_BF09A2D1_DF5F_456c_892B_02651CF01F0B" ;
+    rdfs:comment "De code waarmee de functie in de organisatie wordt aangeduid."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:string .
 
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/leidinggevend> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "leidinggevend"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "Aanduiding dat aan de functie leidinggevende taken en personele verantwoordelijkheid zijn verbonden."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:herkomst "Proposal HR: aanstelling, inzet en verzuim (Verzuimportaal en Venster voor Bedrijfsvoering, 2026)" ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/leidinggevend"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "leidinggevend"@nl ;
+    mim:toelichting "Projectleiders, meewerkend voorlieden en coördinatoren tellen niet als leidinggevend."@nl ;
+    mim:type mim:Boolean ;
+    dcterms:identifier "EAID_0A80EC27_1B08_43E5_9839_4E42B751D0C5" ;
+    rdfs:comment "Aanduiding dat aan de functie leidinggevende taken en personele verantwoordelijkheid zijn verbonden."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
+    rdfs:range xsd:boolean .
+
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/naam> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
-    rdfs:label "Naam"@nl ;
+    rdfs:label "naam"@nl ;
+    mim:definitie "De naam van de functie."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/naam"^^xsd:anyURI ;
@@ -199,16 +228,18 @@
     mim:kardinaliteit "1..1" ;
     mim:lengte "80" ;
     mim:mogelijkGeenWaarde true ;
-    mim:naam "Naam"@nl ;
+    mim:naam "naam"@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_737B12A2_9FD0_42ef_AA45_87701F4DEC8A" ;
+    rdfs:comment "De naam van de functie."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/omschrijving> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
-    rdfs:label "Omschrijving"@nl ;
+    rdfs:label "omschrijving"@nl ;
+    mim:definitie "Een beschrijving van de functie."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/omschrijving"^^xsd:anyURI ;
@@ -216,18 +247,21 @@
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
+    mim:kardinaliteit "0..1" ;
     mim:mogelijkGeenWaarde true ;
-    mim:naam "Omschrijving"@nl ;
+    mim:naam "omschrijving"@nl ;
+    mim:toelichting "Optioneel gemaakt."@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_AD3E7953_2497_4f85_9AAF_B9AD6D610986" ;
+    rdfs:comment "Een beschrijving van de functie."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/schaal> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
-    rdfs:label "Schaal"@nl ;
+    rdfs:label "schaal"@nl ;
+    mim:definitie "De salarisschaal waarin de functie is gewaardeerd."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/schaal"^^xsd:anyURI ;
@@ -236,18 +270,20 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "20" ;
     mim:mogelijkGeenWaarde true ;
-    mim:naam "Schaal"@nl ;
-    mim:type mim:CharacterString ;
+    mim:naam "schaal"@nl ;
+    mim:toelichting "Geheel getal in plaats van tekst, gelijk aan de schaal in Arbeidsovereenkomst."@nl ;
+    mim:type mim:Integer ;
     dcterms:identifier "EAID_118E0FD1_E5BC_4bfc_9F71_9F078F57BA1F" ;
+    rdfs:comment "De salarisschaal waarin de functie is gewaardeerd."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:integer .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/taken> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
-    rdfs:label "Taken"@nl ;
+    rdfs:label "taken"@nl ;
+    mim:definitie "De taken die bij de functie horen."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/taken"^^xsd:anyURI ;
@@ -255,14 +291,39 @@
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
+    mim:kardinaliteit "0..1" ;
     mim:mogelijkGeenWaarde true ;
-    mim:naam "Taken"@nl ;
+    mim:naam "taken"@nl ;
+    mim:toelichting "Optioneel gemaakt."@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_BFF4AD20_8200_4ffe_8CB0_A879BB76B5E0" ;
+    rdfs:comment "De taken die bij de functie horen."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/werkomgeving> a mim:Attribuutsoort,
+        owl:ObjectProperty ;
+    rdfs:label "werkomgeving"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De omgeving waarin het werk van de functie zich hoofdzakelijk afspeelt."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:herkomst "Proposal HR: aanstelling, inzet en verzuim (Verzuimportaal en Venster voor Bedrijfsvoering, 2026)" ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/werkomgeving"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "werkomgeving"@nl ;
+    mim:type <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> ;
+    dcterms:identifier "EAID_FD91C700_7767_4F45_82BE_646592013CAE" ;
+    rdfs:comment "De omgeving waarin het werk van de functie zich hoofdzakelijk afspeelt."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/sollicitatie/datum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -476,6 +537,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/geboortedatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "geboortedatum"@nl ;
+    mim:definitie "De datum waarop de werknemer is geboren."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/geboortedatum"^^xsd:anyURI ;
@@ -486,8 +548,10 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "geboortedatum"@nl ;
+    mim:toelichting "Grondslag voor de leeftijdsopbouw. In een uitwisseling volstaat het geboortejaar."@nl ;
     mim:type mim:Date ;
     dcterms:identifier "EAID_BDC30711_7425_4b51_BA3F_148CC3DE7D64" ;
+    rdfs:comment "De datum waarop de werknemer is geboren."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:date .
@@ -495,6 +559,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/naam> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "naam"@nl ;
+    mim:definitie "De achternaam van de werknemer."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/naam"^^xsd:anyURI ;
@@ -508,6 +573,7 @@
     mim:naam "naam"@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_96DB65D5_F296_4d9b_857F_8327DFF570DE" ;
+    rdfs:comment "De achternaam van de werknemer."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:string .
@@ -515,6 +581,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/voornaam> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "voornaam"@nl ;
+    mim:definitie "De voornaam of roepnaam van de werknemer."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/voornaam"^^xsd:anyURI ;
@@ -528,6 +595,7 @@
     mim:naam "voornaam"@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_3CA4032A_9C8A_42e5_8111_F5BA1E4C6EDA" ;
+    rdfs:comment "De voornaam of roepnaam van de werknemer."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:string .
@@ -535,6 +603,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/woonplaats> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "woonplaats"@nl ;
+    mim:definitie "De plaats waar de werknemer woont."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/woonplaats"^^xsd:anyURI ;
@@ -548,31 +617,49 @@
     mim:naam "woonplaats"@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_65070346_259F_4cb3_8963_3DBDEEDA1BDE" ;
+    rdfs:comment "De plaats waar de werknemer woont."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:range xsd:string .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/cocumentbeschrijving> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "cocumentBeschrijving"@nl ;
-    mim:definitie "Een generieke beschrijving van de inhoud van het document."@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/cocumentbeschrijving"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "0..1" ;
-    mim:lengte "1000" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "cocumentBeschrijving"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_1DB068B6_3EAE_4d79_B1EC_73905A5994FC" ;
-    rdfs:comment "Een generieke beschrijving van de inhoud van het document."@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
-    rdfs:range xsd:string .
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving/binnendienst> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> ;
+    rdfs:label "Binnendienst"@nl ;
+    mim:definitie "Overwegend kantoor- of beeldschermwerk."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving/binnendienst"^^xsd:anyURI ;
+    mim:naam "Binnendienst"@nl ;
+    dcterms:identifier "EAID_8D34D313_BA6E_4682_A51E_A4F38C3C7F51" ;
+    skos:definition "Overwegend kantoor- of beeldschermwerk."@nl ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> ;
+    skos:prefLabel "Binnendienst"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving/buitendienst> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> ;
+    rdfs:label "Buitendienst"@nl ;
+    mim:definitie "Overwegend fysiek werk op locatie of in de buitenruimte, zoals groen, afval, reiniging, beheer en handhaving."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving/buitendienst"^^xsd:anyURI ;
+    mim:naam "Buitendienst"@nl ;
+    dcterms:identifier "EAID_574224AC_8351_4054_9D2E_C355DD82FAEE" ;
+    skos:definition "Overwegend fysiek werk op locatie of in de buitenruimte, zoals groen, afval, reiniging, beheer en handhaving."@nl ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> ;
+    skos:prefLabel "Buitendienst"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving/gemengd> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> ;
+    rdfs:label "Gemengd"@nl ;
+    mim:definitie "Een wezenlijk deel van beide."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving/gemengd"^^xsd:anyURI ;
+    mim:naam "Gemengd"@nl ;
+    dcterms:identifier "EAID_EE517372_5EA7_4F86_8B60_74437675FD27" ;
+    skos:definition "Een wezenlijk deel van beide."@nl ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> ;
+    skos:prefLabel "Gemengd"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/datumcreatiedocument> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -659,6 +746,28 @@
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range xsd:string .
 
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/documentbeschrijving> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "documentBeschrijving"@nl ;
+    mim:definitie "Een generieke beschrijving van de inhoud van het document."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/documentbeschrijving"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..1" ;
+    mim:lengte "1000" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "documentBeschrijving"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_1DB068B6_3EAE_4d79_B1EC_73905A5994FC" ;
+    rdfs:comment "Een generieke beschrijving van de inhoud van het document."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/documentidentificatie> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "documentIdentificatie"@nl ;
@@ -738,22 +847,6 @@ Bijvoorbeeld potsregistratienummer"""@nl ;
     rdfs:comment "Persoon die werk zoekt"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "Functie"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/code>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/naam>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/omschrijving>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/schaal>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/taken> ;
-    mim:definitie "Een samenhangende verzameling van rollen. Een functie kan worden gedefinieerd als het samenstel van feitelijk opgedragen taken en werkzaamheden"@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "Functie"@nl ;
-    dcterms:identifier "EAID_F29C11C1_477C_4b90_985C_43F94D08230A" ;
-    rdfs:comment "Een samenhangende verzameling van rollen. Een functie kan worden gedefinieerd als het samenstel van feitelijk opgedragen taken en werkzaamheden"@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> .
-
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Werknemer"@nl ;
@@ -761,22 +854,23 @@ Bijvoorbeeld potsregistratienummer"""@nl ;
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/naam>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/voornaam>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer/woonplaats> ;
-    mim:definitie "De contractuele wederpartij van de werkgever bij de arbeidsovereenkomst."@nl ;
+    mim:definitie "Een persoon die op grond van een aanstellingscontract werkzaamheden verricht voor de organisatie."@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werknemer"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Werknemer"@nl ;
+    mim:toelichting "Omvat eigen personeel (arbeidsovereenkomst) en externen (inhuurovereenkomst). Specialisatie van Medewerker uit het RGBZ; de identificatie, de geslachtsaanduiding en de data van in- en uitdiensttreding worden daarvan geërfd. De huidige definitie luidt: de contractuele wederpartij van de werkgever bij de arbeidsovereenkomst."@nl ;
     dcterms:identifier "EAID_BBBB63AC_B546_409b_B6D4_53DB561253B7" ;
-    rdfs:comment "De contractuele wederpartij van de werkgever bij de arbeidsovereenkomst."@nl ;
+    rdfs:comment "Een persoon die op grond van een aanstellingscontract werkzaamheden verricht voor de organisatie."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Document"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/cocumentbeschrijving>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/datumcreatiedocument>,
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/datumcreatiedocument>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/datumontvangstdocument>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/datumverzendingdocument>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/documentauteur>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/documentbeschrijving>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/documentidentificatie>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/documenttitel>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/document/vertrouwelijkaanduiding> ;
@@ -787,6 +881,25 @@ Bijvoorbeeld potsregistratienummer"""@nl ;
     dcterms:identifier "EAID_5641C50A_C0FA_4e71_B07B_26C7B1CE94ED" ;
     rdfs:comment "Geheel van gegevens met een eigen identiteit ongeacht zijn vorm, met de bijbehorende metadata ontvangen of opgemaakt door een natuurlijke en/of rechtspersoon bij de uitvoering van taken, zijnde een ENKELVOUDIG DOCUMENT of een SAMENGESTELD DOCUMENT."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Functie"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/code>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/leidinggevend>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/naam>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/omschrijving>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/schaal>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/taken>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie/werkomgeving> ;
+    mim:definitie "Het samenstel van taken en werkzaamheden dat aan een werknemer kan worden opgedragen."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/functie"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Functie"@nl ;
+    mim:toelichting "De kenmerken zijn in het GGM met een hoofdletter geschreven; voorgesteld wordt de schrijfwijze met een kleine letter, zoals elders in het model."@nl ;
+    dcterms:identifier "EAID_F29C11C1_477C_4b90_985C_43F94D08230A" ;
+    rdfs:comment "Het samenstel van taken en werkzaamheden dat aan een werknemer kan worden opgedragen."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/sollicitatie> a mim:Objecttype,
         owl:Class ;
@@ -831,4 +944,21 @@ Bijvoorbeeld potsregistratienummer"""@nl ;
     dcterms:identifier "EAID_DC978807_5F36_4148_B816_D6886D026DD8" ;
     rdfs:comment "Een arbeidsplaats binnen een bedrijf of organisatie die nog gevuld dient te worden door werkzoekenden."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving> a mim:Enumeratie,
+        owl:Class,
+        skos:ConceptScheme ;
+    rdfs:label "Werkomgeving"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De omgeving waarin het werk van een functie zich hoofdzakelijk afspeelt."@nl ;
+    mim:herkomst "Proposal HR: aanstelling, inzet en verzuim (Verzuimportaal en Venster voor Bedrijfsvoering, 2026)" ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving"^^xsd:anyURI ;
+    mim:naam "Werkomgeving"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving/binnendienst>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving/buitendienst>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/werkomgeving/gemengd> ;
+    dcterms:identifier "EAID_4AEA89AA_0671_417C_BD16_697EF13A9D8F" ;
+    rdfs:comment "De omgeving waarin het werk van een functie zich hoofdzakelijk afspeelt."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
+    rdfs:subClassOf skos:Concept .
 

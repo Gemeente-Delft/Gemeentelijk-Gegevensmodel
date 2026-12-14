@@ -283,18 +283,18 @@
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/sportlocatie> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/is-onderdeel-van> a mim:Relatiesoort,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/is-onderdeel-van> a mim:Relatiesoort,
         owl:ObjectProperty ;
     rdfs:label "is onderdeel van"@nl ;
     mim:aggregatietype mim:Geen ;
     mim:authentiek mim:OverigeAuthenticiteit ;
-    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
+    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
-    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw> ;
+    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/basis-imbor/imbor/zwembadgebouw> ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/is-onderdeel-van"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/is-onderdeel-van"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
@@ -304,22 +304,22 @@
     mim:naam "is onderdeel van"@nl ;
     mim:unidirectioneel true ;
     dcterms:identifier "EAID_D45F17CB_12C6_4e54_9AA3_6395B6F78C7D" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw> .
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/basis-imbor/imbor/zwembadgebouw> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/ligt-op> a mim:Relatiesoort,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/ligt-op> a mim:Relatiesoort,
         owl:ObjectProperty ;
     rdfs:label "ligt op"@nl ;
     mim:aggregatietype mim:Geen ;
     mim:authentiek mim:OverigeAuthenticiteit ;
-    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
+    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
     mim:doel <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/sportlocatie> ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/ligt-op"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/ligt-op"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
@@ -329,8 +329,8 @@
     mim:naam "ligt op"@nl ;
     mim:unidirectioneel true ;
     dcterms:identifier "EAID_DAFAF3AB_19E8_478D_A80D_346B0E5AA515" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/sportlocatie> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/v3.0.0/sport-cultuur-en-recreatie/sport/diagram-zwembaden> a owl:Ontology ;
@@ -339,18 +339,18 @@
     dcterms:isPartOf <https://lod.gemeentelijkgegevensmodel.nl/> ;
     owl:versionInfo "v3.0.0" .
 
-<https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw/ligt-op> a mim:Relatiesoort,
+<https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/basis-imbor/imbor/zwembadgebouw/ligt-op> a mim:Relatiesoort,
         owl:ObjectProperty ;
     rdfs:label "ligt op"@nl ;
     mim:aggregatietype mim:Geen ;
     mim:authentiek mim:OverigeAuthenticiteit ;
-    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw> ;
+    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/basis-imbor/imbor/zwembadgebouw> ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
     mim:doel <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/sportlocatie> ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw/ligt-op"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/basis-imbor/imbor/zwembadgebouw/ligt-op"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
@@ -360,8 +360,8 @@
     mim:naam "ligt op"@nl ;
     mim:unidirectioneel true ;
     dcterms:identifier "EAID_5A591CF3_8EDE_42ec_B0C2_656D0BFFE449" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/> ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/basis-imbor/imbor/zwembadgebouw> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/basis-imbor/imbor/> ;
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/sportlocatie> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/betaalbaarper> a mim:Attribuutsoort,
@@ -406,6 +406,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/code> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "code"@nl ;
+    mim:definitie "Het factuurnummer: het unieke nummer waaronder de factuur is uitgegeven."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/code"^^xsd:anyURI ;
@@ -419,6 +420,7 @@
     mim:naam "code"@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_B077B7C0_6182_4e52_B6A2_72080AA83B45" ;
+    rdfs:comment "Het factuurnummer: het unieke nummer waaronder de factuur is uitgegeven."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
     rdfs:range xsd:string .
@@ -483,6 +485,72 @@
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
     rdfs:range xsd:decimal .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurstatus> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "factuurstatus"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De status van de factuur, bijvoorbeeld concept, geaccordeerd, geexporteerd, betaald."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurstatus"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "factuurstatus"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_97BAFD72_5025_4bf0_AB5A_EEF081FF5A68" ;
+    rdfs:comment "De status van de factuur, bijvoorbeeld concept, geaccordeerd, geexporteerd, betaald."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geaccordeerdop> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "geaccordeerdOp"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De datum waarop de factuur is geaccordeerd."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geaccordeerdop"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "geaccordeerdOp"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_C28292CB_B476_48fa_A5BC_F41A8D71C374" ;
+    rdfs:comment "De datum waarop de factuur is geaccordeerd."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:date .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geexporteerdop> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "geexporteerdOp"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De datum waarop de factuur(gegevens) zijn geexporteerd naar het financiele systeem."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geexporteerdop"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "geexporteerdOp"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_60AEA874_BEA1_4B2B_80B4_60D3BFFD7652" ;
+    rdfs:comment "De datum waarop de factuur(gegevens) zijn geexporteerd naar het financiele systeem."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/omschrijving> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1382,7 +1450,6 @@ kapitaalvennootschap zijn binnen of buiten de E.E.R."""@nl ;
     mim:indicatieFormeleHistorie true ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "0..1" ;
-    mim:lengte "22" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "datumGeboorte"@nl ;
     mim:type mim:CharacterString ;
@@ -1404,7 +1471,6 @@ kapitaalvennootschap zijn binnen of buiten de E.E.R."""@nl ;
     mim:indicatieFormeleHistorie true ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "0..1" ;
-    mim:lengte "22" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "datumOverlijden"@nl ;
     mim:type mim:CharacterString ;
@@ -2756,11 +2822,11 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "aantalNormTeams"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Real ;
     dcterms:identifier "EAID_43F42B1B_DBA9_4e92_9473_EAA4A6177B9C" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/sportvereniging> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:double .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/sportvereniging/adres> a mim:Gegevensgroep,
         owl:ObjectProperty ;
@@ -2891,7 +2957,7 @@ geslachtsnaam voorafgaat.."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
     rdfs:range xsd:string .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/aantalbanen> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/aantalbanen> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "aantalBanen"@nl ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
@@ -2899,7 +2965,7 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/aantalbanen"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/aantalbanen"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
@@ -2910,11 +2976,11 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:type mim:Integer ;
     dcterms:identifier "EAID_80EF04F4_0353_4244_9715_DE8C2DF766C2" ;
     rdfs:comment "Aantal zwembanen van het zwembad."@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
     rdfs:range xsd:integer .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/breedte> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/breedte> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "breedte"@nl ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
@@ -2923,7 +2989,7 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/breedte"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/breedte"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
@@ -2931,14 +2997,14 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "breedte"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Real ;
     dcterms:identifier "EAID_EEA3A442_EA8B_447C_9154_D02F9CB6C538" ;
     rdfs:comment "Breedte van het zwembad in meters."@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> ;
-    rdfs:range xsd:decimal .
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
+    rdfs:range xsd:double .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/dieptemaximaal> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/dieptemaximaal> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "diepteMaximaal"@nl ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
@@ -2947,7 +3013,7 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/dieptemaximaal"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/dieptemaximaal"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
@@ -2955,14 +3021,14 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "diepteMaximaal"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Real ;
     dcterms:identifier "EAID_558A8999_BC76_43F8_BB78_DE0A3EFA88B4" ;
     rdfs:comment "Grootste waterdiepte van het zwembad in meters."@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> ;
-    rdfs:range xsd:decimal .
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
+    rdfs:range xsd:double .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/diepteminimaal> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/diepteminimaal> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "diepteMinimaal"@nl ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
@@ -2971,7 +3037,7 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/diepteminimaal"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/diepteminimaal"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
@@ -2979,14 +3045,14 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "diepteMinimaal"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Real ;
     dcterms:identifier "EAID_16198EEF_698D_49D1_868F_838515D8242B" ;
     rdfs:comment "Kleinste waterdiepte van het zwembad in meters."@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> ;
-    rdfs:range xsd:decimal .
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
+    rdfs:range xsd:double .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/indicatiebeweegbarebodem> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/indicatiebeweegbarebodem> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "indicatieBeweegbareBodem"@nl ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
@@ -2994,7 +3060,7 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/indicatiebeweegbarebodem"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/indicatiebeweegbarebodem"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
@@ -3005,11 +3071,11 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:type mim:Boolean ;
     dcterms:identifier "EAID_20270677_5C41_4012_8100_263C05C9CEE4" ;
     rdfs:comment "Indicatie of het zwembad een beweegbare bodem heeft."@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
     rdfs:range xsd:boolean .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/indicatiebuitenbad> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/indicatiebuitenbad> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "indicatieBuitenbad"@nl ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
@@ -3017,7 +3083,7 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/indicatiebuitenbad"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/indicatiebuitenbad"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
@@ -3028,11 +3094,11 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:type mim:Boolean ;
     dcterms:identifier "EAID_B0F5625D_B454_4DB1_A10F_1F53D092366E" ;
     rdfs:comment "Indicatie of het zwembad in de openlucht ligt."@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
     rdfs:range xsd:boolean .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/lengte> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/lengte> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "lengte"@nl ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
@@ -3041,7 +3107,7 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/lengte"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/lengte"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
@@ -3049,14 +3115,14 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "lengte"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Real ;
     dcterms:identifier "EAID_7AD748BB_D1BB_48B2_AC3A_F550F813CB14" ;
     rdfs:comment "Lengte van het zwembad in meters."@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> ;
-    rdfs:range xsd:decimal .
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
+    rdfs:range xsd:double .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/naam> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/naam> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "naam"@nl ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
@@ -3064,7 +3130,7 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/naam"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/naam"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
@@ -3076,11 +3142,11 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_B7113A00_D38F_4F17_A9C1_8F1E8B8B09AC" ;
     rdfs:comment "Naam van het zwembad."@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
     rdfs:range xsd:string .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/soort> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/soort> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "soort"@nl ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
@@ -3088,7 +3154,7 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/soort"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/soort"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
@@ -3100,32 +3166,8 @@ geslachtsnaam voorafgaat.."""@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_49C0EBCA_8216_4A2E_B3F5_2137BB4CFD04" ;
     rdfs:comment "Soort zwembad, zoals wedstrijdbad, instructiebad, recreatiebad, peuterbad of doelgroepenbad."@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw/naam> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "naam"@nl ;
-    mim:datumOpname "2026-11-11"^^xsd:date ;
-    mim:definitie "Naam van het zwembadgebouw."@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw/naam"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "200" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "naam"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_4992517E_3864_4296_B8AC_F060029E73C9" ;
-    rdfs:comment "Naam van het zwembadgebouw."@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/> ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
     rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/afnemer> a mim:Objecttype,
@@ -3146,6 +3188,21 @@ geslachtsnaam voorafgaat.."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/rechtspersoon> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/basis-imbor/imbor/zwembadgebouw> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Zwembadgebouw"@nl ;
+    mim:datumOpname "2026-11-11"^^xsd:date ;
+    mim:definitie "Een zwembadgebouw is een gebouw dat is ontworpen en gebouwd om een of meer zwembaden te huisvesten, inclusief voorzieningen voor zwemmers en toeschouwers, en andere ondersteunende functies. Het kan een openbaar of particulier zwembad zijn en omvat vaak kleedkamers, douches, sanitaire voorzieningen, een ontvangstruimte en technische ruimtes voor de waterbehandeling en verwarming."@nl ;
+    mim:herkomst "IMBOR 2025 (CROW)" ;
+    mim:herkomstDefinitie "IMBOR 2025 (CROW)" ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/basis-imbor/imbor/zwembadgebouw"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Zwembadgebouw"@nl ;
+    mim:toelichting "Dit objecttype komt uit IMBOR 2025 (CROW) en is voor het proposal Zwembaden overgenomen omdat IMBOR 2025 nog niet in het GGM is opgenomen. Bij de opname van IMBOR 2025 moet dit objecttype worden vervangen door het objecttype uit IMBOR 2025. In IMBOR heeft Zwembadgebouw geen eigen attributen en is het samengesteld uit Constructie, FysiekObject, Gebouw, Geo-object, Object en ReëelObject."@nl ;
+    dcterms:identifier "EAID_42A61A85_526A_4813_96CA_7922FD6DD049" ;
+    rdfs:comment "Een zwembadgebouw is een gebouw dat is ontworpen en gebouwd om een of meer zwembaden te huisvesten, inclusief voorzieningen voor zwemmers en toeschouwers, en andere ondersteunende functies. Het kan een openbaar of particulier zwembad zijn en omvat vaak kleedkamers, douches, sanitaire voorzieningen, een ontvangstruimte en technische ruimtes voor de waterbehandeling en verwarming."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/basis-imbor/imbor/> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/gebruikstype> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Gebruikstype"@nl ;
@@ -3162,40 +3219,6 @@ geslachtsnaam voorafgaat.."""@nl ;
     dcterms:identifier "EAID_29F5D117_2C0D_4eb8_80B1_E38134D32C1F" ;
     rdfs:comment "Typering van de vorm waarin een afnemer een sportlocatie gebruikt, zoals huur, gratis toegang, losse entree, tienrittenkaart of abonnement."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> .
-
-<https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "Zwembadgebouw"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw/naam> ;
-    mim:datumOpname "2026-11-11"^^xsd:date ;
-    mim:definitie "Een zwembadgebouw is een gebouw dat is ontworpen en gebouwd om een of meer zwembaden te huisvesten, inclusief voorzieningen voor zwemmers en toeschouwers, en andere ondersteunende functies. Het kan een openbaar of particulier zwembad zijn en omvat vaak kleedkamers, douches, sanitaire voorzieningen, een ontvangstruimte en technische ruimtes voor de waterbehandeling en verwarming."@nl ;
-    mim:herkomst "IMBOR 2025 (CROW)" ;
-    mim:herkomstDefinitie "IMBOR 2025 (CROW)" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/zwembadgebouw"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "Zwembadgebouw"@nl ;
-    mim:toelichting "Dit objecttype komt uit IMBOR 2025 (CROW) en is voor het proposal Zwembaden overgenomen omdat IMBOR 2025 nog niet in het GGM is opgenomen. Bij de opname van IMBOR 2025 moet dit objecttype worden vervangen door het objecttype uit IMBOR 2025. In IMBOR heeft Zwembadgebouw geen eigen attributen en is het samengesteld uit Constructie, FysiekObject, Gebouw, Geo-object, Object en ReëelObject."@nl ;
-    dcterms:identifier "EAID_42A61A85_526A_4813_96CA_7922FD6DD049" ;
-    rdfs:comment "Een zwembadgebouw is een gebouw dat is ontworpen en gebouwd om een of meer zwembaden te huisvesten, inclusief voorzieningen voor zwemmers en toeschouwers, en andere ondersteunende functies. Het kan een openbaar of particulier zwembad zijn en omvat vaak kleedkamers, douches, sanitaire voorzieningen, een ontvangstruimte en technische ruimtes voor de waterbehandeling en verwarming."@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/imbor-2025/> .
-
-<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "Factuur"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/betaalbaarper>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/betaaltermijn>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/code>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/datumfactuur>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragbtw>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragexclusiefbtw>,
-        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/omschrijving> ;
-    mim:definitie "Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten."@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "Factuur"@nl ;
-    dcterms:identifier "EAID_E1DA56C3_6ECA_4ec9_8CF4_FC57E1C43102" ;
-    rdfs:comment "Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten."@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/gebruik> a mim:Objecttype,
         owl:Class ;
@@ -3277,6 +3300,27 @@ geslachtsnaam voorafgaat.."""@nl ;
     rdfs:comment "Overzicht van de activiteiten die in een bepaalde periode op een sportlocatie zijn gepland."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Factuur"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/betaalbaarper>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/betaaltermijn>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/code>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/datumfactuur>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragbtw>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragexclusiefbtw>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurstatus>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geaccordeerdop>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geexporteerdop>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/omschrijving> ;
+    mim:definitie "Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten. Dit kan een inkoopfactuur (van een leverancier) of een verkoopfactuur (aan een debiteur, bijvoorbeeld voor leges) zijn."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Factuur"@nl ;
+    dcterms:identifier "EAID_E1DA56C3_6ECA_4ec9_8CF4_FC57E1C43102" ;
+    rdfs:comment "Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten. Dit kan een inkoopfactuur (van een leverancier) of een verkoopfactuur (aan een debiteur, bijvoorbeeld voor leges) zijn."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/sportlocatie> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Sportlocatie"@nl ;
@@ -3289,29 +3333,29 @@ geslachtsnaam voorafgaat.."""@nl ;
     rdfs:comment "Locatie waar de betreffende sport plaatsvindt"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad> a mim:Objecttype,
+<https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Zwembad"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/aantalbanen>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/breedte>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/dieptemaximaal>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/diepteminimaal>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/indicatiebeweegbarebodem>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/indicatiebuitenbad>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/lengte>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/naam>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad/soort> ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/aantalbanen>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/breedte>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/dieptemaximaal>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/diepteminimaal>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/indicatiebeweegbarebodem>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/indicatiebuitenbad>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/lengte>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/naam>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad/soort> ;
     mim:datumOpname "2026-11-11"^^xsd:date ;
     mim:definitie "Kunstmatig aangelegd bassin met water dat bestemd is om in te zwemmen of te baden."@nl ;
     mim:herkomst "Proposal Zwembaden (Michiel Verhoef, VNG, 2026)" ;
     mim:herkomstDefinitie "GGM" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/zwembad"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembad"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Zwembad"@nl ;
     mim:toelichting "Met een zwembad is hier één bassin bedoeld, zoals een wedstrijdbad, instructiebad of peuterbad, en niet de hele zwemaccommodatie; dat is de Sportlocatie. Een binnenbad is onderdeel van een Zwembadgebouw, een buitenbad niet."@nl ;
     dcterms:identifier "EAID_397B4ED8_307A_48c9_ADEA_E3D840DA8F28" ;
     rdfs:comment "Kunstmatig aangelegd bassin met water dat bestemd is om in te zwemmen of te baden."@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/zwembaden/> .
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/rechtspersoon> a mim:Objecttype,
         owl:Class ;

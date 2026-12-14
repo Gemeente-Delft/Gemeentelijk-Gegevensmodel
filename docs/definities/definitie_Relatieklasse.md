@@ -45,7 +45,7 @@ Het model 'Relatieklasse' kent de volgende objecttypen:
     | author | debat\_e |
     | version | 1.12.0 |
     | created | 2011-11-28 14:45:08 |
-    | modified | 2025-12-22 15:27:03 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DF81069D\_CBE4\_433e\_AB7C\_CB06170275C9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -60,7 +60,7 @@ Attributen van objecttype LocatieaanduidingAdresWOZObject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| locatieOmschrijving | AN40 | De aanvullende omschrijving van de ligging van een WOZ-OBJECT ten opzichte van een betrokken of het dichtstbijzijnde VERBLIJFSOBJECT, STANDPLAATS, LIGPLAATS, OVERIG GEBOUWD OBJECT of OVERIG BENOEMD TERREIN. |
+| locatieOmschrijving | CharacterString | De aanvullende omschrijving van de ligging van een WOZ-OBJECT ten opzichte van een betrokken of het dichtstbijzijnde VERBLIJFSOBJECT, STANDPLAATS, LIGPLAATS, OVERIG GEBOUWD OBJECT of OVERIG BENOEMD TERREIN. |
 
 
 

@@ -1440,7 +1440,6 @@ Gezinsmigrant en Overige Migrant heeft geen kenmerken en is bedoeld om relaties 
     mim:indicatieFormeleHistorie true ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "0..1" ;
-    mim:lengte "22" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "datumGeboorte"@nl ;
     mim:type mim:CharacterString ;
@@ -1462,7 +1461,6 @@ Gezinsmigrant en Overige Migrant heeft geen kenmerken en is bedoeld om relaties 
     mim:indicatieFormeleHistorie true ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "0..1" ;
-    mim:lengte "22" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "datumOverlijden"@nl ;
     mim:type mim:CharacterString ;
@@ -3749,6 +3747,7 @@ Z1"""@nl ;
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/inburgeringstermijn/boetebedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "BoeteBedrag"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/inburgeringstermijn/boetebedrag"^^xsd:anyURI ;
@@ -3757,6 +3756,7 @@ Z1"""@nl ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "BoeteBedrag"@nl ;
     mim:type mim:Decimal ;
@@ -4047,11 +4047,11 @@ Z1"""@nl ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "DatumEindgesprekMAP"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_48066A01_0599_4757_B34D_8AB23E78E869" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/map> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/map/indicatorverwijtbaar> a mim:Attribuutsoort,
         owl:DatatypeProperty ;

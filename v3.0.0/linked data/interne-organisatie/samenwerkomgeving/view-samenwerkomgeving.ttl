@@ -665,6 +665,7 @@
     rdfs:label "grootte"@nl ;
     mim:datumOpname "2026-11-04"^^xsd:date ;
     mim:definitie "Grootte van het bestand in MB."@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Samenwerkomgeving, gemeente 's-Hertogenbosch (Erik de Lepper, 2025)" ;
@@ -676,12 +677,12 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "grootte"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Real ;
     dcterms:identifier "EAID_3BD5A344_BF08_4538_A5C4_5D2398044149" ;
     rdfs:comment "Grootte van het bestand in MB."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/samenwerkomgeving/bestand> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/samenwerkomgeving/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:double .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/samenwerkomgeving/bestand/naam> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1135,6 +1136,7 @@
     rdfs:label "grootte"@nl ;
     mim:datumOpname "2026-11-04"^^xsd:date ;
     mim:definitie "Opslagruimte die de totale samenwerkomgeving inneemt, in MB."@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "Proposal Samenwerkomgeving, gemeente 's-Hertogenbosch (Erik de Lepper, 2025)" ;
@@ -1146,12 +1148,12 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "grootte"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Real ;
     dcterms:identifier "EAID_36FDA38D_FF4D_4296_8015_2C2C16CAB942" ;
     rdfs:comment "Opslagruimte die de totale samenwerkomgeving inneemt, in MB."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/samenwerkomgeving/samenwerkomgeving> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/samenwerkomgeving/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:double .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/samenwerkomgeving/samenwerkomgeving/soort> a mim:Attribuutsoort,
         owl:DatatypeProperty ;

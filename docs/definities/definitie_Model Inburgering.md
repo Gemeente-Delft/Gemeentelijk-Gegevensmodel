@@ -81,7 +81,7 @@ Het model 'Model Inburgering' kent de volgende objecttypen:
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-02-26 16:13:54 |
-    | modified | 2026-10-28 19:09:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F188F63C\_0033\_4164\_9F73\_413AE6943497 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -97,8 +97,8 @@ Attributen van objecttype Aandachtspunt
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | aandachtspuntOmschrijving | EnumAandachtspunt |  |
-| StartDatum | date |  |
-| EindDatum | date |  |
+| StartDatum | Date |  |
+| EindDatum | Date |  |
 
 
 
@@ -119,7 +119,7 @@ Attributen van objecttype Aandachtspunt
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 13:06:14 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_63D30089\_AD78\_4c29\_9D17\_160FE4A242E8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -135,7 +135,7 @@ Attributen van objecttype Aanvraag verlenging Inburgeringstermijn
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | BeoordelingAanvraagVerlenging | BeoordelingAanvraagVerlenging |  |
-| VerlengingsGrond | string |  |
+| VerlengingsGrond | CharacterString |  |
 
 
 
@@ -156,7 +156,7 @@ Attributen van objecttype Aanvraag verlenging Inburgeringstermijn
     | author | Ashkan Ashkpour |
     | version | 1.11.0 |
     | created | 2022-11-21 13:47:46 |
-    | modified | 2025-12-22 15:26:48 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_598F7015\_C6B5\_4eed\_80A6\_139B62324678 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -171,12 +171,12 @@ Attributen van objecttype Asielstatushouder
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Telefoonnummer verblijf AZC | AN10 | Het telefoonummer van Asielstatushouder tijdens het verblijf in het AZC.<br>Dit gegeven wordt door COA bijgewerkt totdat Asielstatushouder het AZV verlaat. |
-| Emailadres verblijf AZC | AN40 | Het emailadres van Asielstatushouder tijdens verblijf in het AZC.<br>Dit gegeven wordt door COA bijgewerkt totdat Asielstatushouder het AZC verlaat. |
+| Telefoonnummer verblijf AZC | CharacterString | Het telefoonummer van Asielstatushouder tijdens het verblijf in het AZC.<br>Dit gegeven wordt door COA bijgewerkt totdat Asielstatushouder het AZV verlaat. |
+| Emailadres verblijf AZC | CharacterString | Het emailadres van Asielstatushouder tijdens verblijf in het AZC.<br>Dit gegeven wordt door COA bijgewerkt totdat Asielstatushouder het AZC verlaat. |
 | DigiD aangevraagd | Boolean | Heeft de Asielstatushouder een DigiD aangevraagd?<br>Mogelijke waarden: ja, nee of onbekend. |
 | Rijbewijs | Boolean | Is de Asielstatushouder in het bezit van een rijbewijs?<br>Mogelijke waarden: ja, nee of onbekend |
-| Land Rijbewijs | AN50 | Het land waar het rijbewijs is gehaald door Asielstatushouder. |
-| Is gekoppeld aan | AN40 | Is de naam van de Gemeente waar de Asielstatushouder aan is gekoppeld voor huisvesting en verdere inburgering. |
+| Land Rijbewijs | CharacterString | Het land waar het rijbewijs is gehaald door Asielstatushouder. |
+| Is gekoppeld aan | CharacterString | Is de naam van de Gemeente waar de Asielstatushouder aan is gekoppeld voor huisvesting en verdere inburgering. |
 
 
 
@@ -197,7 +197,7 @@ Attributen van objecttype Asielstatushouder
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-03-25 14:30:41 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_09D462A9\_94C8\_4803\_A0A0\_B7DB4363B45D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -212,11 +212,11 @@ Attributen van objecttype B1-route
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| ExamenDatum | date |  |
-| Resultaat | int |  |
-| RedenGeenResultaat | string |  |
-| AantalGratisExamenpogingenTegoed | int |  |
-| GevolgdeUrenParticipatieTaalles | int |  |
+| ExamenDatum | Date |  |
+| Resultaat | Integer |  |
+| RedenGeenResultaat | CharacterString |  |
+| AantalGratisExamenpogingenTegoed | Integer |  |
+| GevolgdeUrenParticipatieTaalles | Integer |  |
 
 
 
@@ -237,7 +237,7 @@ Attributen van objecttype B1-route
     | author | mkampen |
     | version | 1.5.0 |
     | created | 2022-11-28 16:48:20 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8B394DCE\_C3C4\_4262\_9460\_8EF130E90D83 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -252,11 +252,11 @@ Attributen van objecttype Brede Intake
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| GevolgdeUrenKNMenTaalles | int |  |
-| UrenGeoorloofdVerzuim | int |  |
-| UrenOngeoorloofdVerzuim | int |  |
+| GevolgdeUrenKNMenTaalles | Integer |  |
+| UrenGeoorloofdVerzuim | Integer |  |
+| UrenOngeoorloofdVerzuim | Integer |  |
 | DatumTot(Peildatum) | Date |  |
-| AantalUrenAlfabetiseringsOnderwijs | int |  |
+| AantalUrenAlfabetiseringsOnderwijs | Integer |  |
 | startdatum | Date |  |
 | einddatum | Date |  |
 
@@ -279,7 +279,7 @@ Attributen van objecttype Brede Intake
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 11:55:15 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_950DD620\_01C0\_4594\_875F\_AE23C9154826 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -295,9 +295,9 @@ Attributen van objecttype Diplomawaardering
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | NiveauCompetentie | ClassificatieArmTotUitstekend |  |
-| WaarderingAangevraagd | Bool |  |
+| WaarderingAangevraagd | Boolean |  |
 | DiplomaWaarderingVoor | Opleidingsniveau |  |
-| DiplomaWaarderingNederlandsNiveau | boolean |  |
+| DiplomaWaarderingNederlandsNiveau | Boolean |  |
 | DiplomaWaarderingRichting | Opleidingsniveau |  |
 
 
@@ -319,7 +319,7 @@ Attributen van objecttype Diplomawaardering
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 11:59:33 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8C5FEEDF\_1AE5\_44a6\_8A13\_53A70F06DBBC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -336,10 +336,10 @@ Attributen van objecttype Educatie
 | :--- | :--- | :--- |
 | Opleiding | CodeNiveauOpleiding |  |
 | EducatieVan | Date |  |
-| EducatieTot | date |  |
+| EducatieTot | Date |  |
 | EducatieLand | Land |  |
 | EducatieDiploma | Opleidingsniveau |  |
-| EducatieInBezit | boolean |  |
+| EducatieInBezit | Boolean |  |
 
 
 
@@ -360,7 +360,7 @@ Attributen van objecttype Educatie
     | author | mkampen |
     | version | 1.5.0 |
     | created | 2022-11-28 16:59:53 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DCE46ABA\_613D\_4204\_86F4\_35F517FF680F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -375,7 +375,7 @@ Attributen van objecttype Examen
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| ExamenResultaat | AN200 |  |
+| ExamenResultaat | CharacterString |  |
 
 
 
@@ -396,7 +396,7 @@ Attributen van objecttype Examen
     | author | mkampen |
     | version | 1.5.0 |
     | created | 2022-11-28 17:00:52 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D41DCE2D\_4AD5\_45b8\_9527\_EC416F4A4CC7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -411,12 +411,12 @@ Attributen van objecttype Examenonderdeel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| ExamenOnderdeelSpecificatie | String |  |
-| Resultaat | int |  |
-| Ontheffing | boolean |  |
-| RedenVrijstelling | AN200 |  |
+| ExamenOnderdeelSpecificatie | CharacterString |  |
+| Resultaat | Integer |  |
+| Ontheffing | Boolean |  |
+| RedenVrijstelling | CharacterString |  |
 | DatumRegistratieUitslag | Date |  |
-| BehaaldeScore | int |  |
+| BehaaldeScore | Integer |  |
 
 
 
@@ -512,7 +512,7 @@ Attributen van objecttype Hoofddoel
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 12:47:24 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1095BF0E\_087F\_4341\_8B3C\_E0DD4C9AF269 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -527,7 +527,7 @@ Attributen van objecttype ICT-Vaardigheid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| ICTVaardigheid | boolean |  |
+| ICTVaardigheid | Boolean |  |
 | NiveauICTVaardigheid | ClassificatieArmTotUitstekend |  |
 
 
@@ -549,7 +549,7 @@ Attributen van objecttype ICT-Vaardigheid
     | author | Ashkan Ashkpour |
     | version | 1.14.0 |
     | created | 2022-11-21 13:35:31 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_EE5472C2\_193E\_4432\_B175\_78D6DF1D357B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -565,7 +565,7 @@ Attributen van objecttype Inburgeraar
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Gedetailleerde Doelgroep | Doelgroep | Is een indeling (op basis van een verblijfsdoel van een Inburgeraar) in een groep. |
-| Doelgroep | int | Een indeling (op basis van een verblijfsdoen van een Inburgeraar en het onderscheid dat de Wi2021 maakt tussen de verschillende waarden in een groep. Zie ook de objecten Asielstatushouder en Gezinsmigrant / overige migrant. |
+| Doelgroep | Integer | Een indeling (op basis van een verblijfsdoen van een Inburgeraar en het onderscheid dat de Wi2021 maakt tussen de verschillende waarden in een groep. Zie ook de objecten Asielstatushouder en Gezinsmigrant / overige migrant. |
 
 
 
@@ -586,7 +586,7 @@ Attributen van objecttype Inburgeraar
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 14:40:19 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D9FAEFEC\_2B8E\_48dc\_A1E8\_E134754E9943 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -601,15 +601,15 @@ Attributen van objecttype InburgeringsAanbod
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| DatumInburgeringsAanbod | date |  |
-| DatumAanvangTaalschakelTraject | date |  |
-| DatumEindeCursus | date |  |
-| CursusInstelling | AN200 |  |
+| DatumInburgeringsAanbod | Date |  |
+| DatumAanvangTaalschakelTraject | Date |  |
+| DatumEindeCursus | Date |  |
+| CursusInstelling | CharacterString |  |
 | IndicatorAlfabetisering | ClassificatieVoldoendeOnvoldoende |  |
-| TaalschakelTraject | boolean |  |
-| DatumTaalschakelDiploma | date |  |
+| TaalschakelTraject | Boolean |  |
+| DatumTaalschakelDiploma | Date |  |
 | ParticipatieDeelname | ClassificatieVoldoendeOnvoldoende |  |
-| ContractId | int |  |
+| ContractId | Integer |  |
 
 
 
@@ -630,7 +630,7 @@ Attributen van objecttype InburgeringsAanbod
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 13:07:51 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E2C66E88\_930E\_460f\_93F8\_8CD160DCEE15 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -645,17 +645,17 @@ Attributen van objecttype Inburgeringsplicht
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| IndicatorInburgeringsplicht | boolean |  |
+| IndicatorInburgeringsplicht | Boolean |  |
 | UitkomstLeerbaarheidstoets | UitkomstLeerbaarheidstoets | B1<br>Z1 |
-| BeschikkingVoldaanInburgeringsplicht | string |  |
-| V-nummer | int |  |
-| InburgeraarSpecialisatie | string |  |
-| DatumStart | date |  |
-| DatumEind | date |  |
-| RedenGeenInburgeringsplicht | string |  |
-| DatumGewijzigdInburgeringsplicht | date |  |
-| WordtBehandelsAls | string |  |
-| DatumGewijzigdWordtBehandeldAls | date |  |
+| BeschikkingVoldaanInburgeringsplicht | CharacterString |  |
+| V-nummer | Integer |  |
+| InburgeraarSpecialisatie | CharacterString |  |
+| DatumStart | Date |  |
+| DatumEind | Date |  |
+| RedenGeenInburgeringsplicht | CharacterString |  |
+| DatumGewijzigdInburgeringsplicht | Date |  |
+| WordtBehandelsAls | CharacterString |  |
+| DatumGewijzigdWordtBehandeldAls | Date |  |
 
 
 
@@ -676,7 +676,7 @@ Attributen van objecttype Inburgeringsplicht
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 13:10:15 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_E07490AD\_C5DE\_4665\_8540\_92B19656A027 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -691,11 +691,11 @@ Attributen van objecttype Inburgeringstermijn
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| DatumAanvangInburgeringstermijn | date |  |
-| DatumEindeInburgeringstermijn | date |  |
-| VooraankondigingBoete | boolean |  |
-| BoeteBedrag | double |  |
-| DatumBoete | date |  |
+| DatumAanvangInburgeringstermijn | Date |  |
+| DatumEindeInburgeringstermijn | Date |  |
+| VooraankondigingBoete | Boolean |  |
+| BoeteBedrag | Bedrag |  |
+| DatumBoete | Date |  |
 
 
 
@@ -716,7 +716,7 @@ Attributen van objecttype Inburgeringstermijn
     | author | mkampen |
     | version | 1.5.0 |
     | created | 2022-11-22 11:48:25 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F9B2A863\_63C8\_4229\_906A\_D0891BB4F021 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -731,7 +731,7 @@ Attributen van objecttype Inburgeringstraject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| UItkomstLeerbaarheidstoets | AN200 |  |
+| UItkomstLeerbaarheidstoets | CharacterString |  |
 
 
 
@@ -752,7 +752,7 @@ Attributen van objecttype Inburgeringstraject
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 11:52:41 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7328FC95\_FA03\_405d\_8EC4\_5C4B3D5CF042 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -768,7 +768,7 @@ Attributen van objecttype Introductiemodule
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | ModuleNaam | Leerroute |  |
-| DeelnameIntroductieModule | Bool |  |
+| DeelnameIntroductieModule | Boolean |  |
 
 
 
@@ -789,7 +789,7 @@ Attributen van objecttype Introductiemodule
     | author | mkampen |
     | version | 1.11.0 |
     | created | 2022-11-28 16:50:29 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_51285531\_9529\_4b2d\_9EC6\_B6BAEA729D9A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -809,9 +809,9 @@ Attributen van objecttype Leerroute
 | GeschatteIntensiteitB1Route | Enum |  |
 | IndicatorAlfabetisering | ClassificatieArmTotUitstekend |  |
 | IndicatorToestemmingExamenA2 | Enum |  |
-| IndicatorMagOpleidingAfmaken | Bool |  |
-| geenLeerbaarheidstoetsZB | Bool | *Indicator die aangeeft of de leerbaarheidstoets niet is afgenomen vanwege een zintuigelijke beperking van de inburgeraar.* |
-| ExamenA2 | Bool |  |
+| IndicatorMagOpleidingAfmaken | Boolean |  |
+| geenLeerbaarheidstoetsZB | Boolean | *Indicator die aangeeft of de leerbaarheidstoets niet is afgenomen vanwege een zintuigelijke beperking van de inburgeraar.* |
+| ExamenA2 | Boolean |  |
 
 
 
@@ -832,7 +832,7 @@ Attributen van objecttype Leerroute
     | author | mkampen |
     | version | 1.5.0 |
     | created | 2022-11-28 16:53:41 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_2177E7F0\_0F76\_41b7\_B5CA\_5FE182355E94 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -847,9 +847,9 @@ Attributen van objecttype MAP
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Resultaat | int |  |
-| DatumEindgesprekMAP | int |  |
-| RedenNietSuccesvolVoltooid | AN200 |  |
+| Resultaat | Integer |  |
+| DatumEindgesprekMAP | Date |  |
+| RedenNietSuccesvolVoltooid | CharacterString |  |
 | IndicatorVerwijtbaar | Boolean |  |
 
 
@@ -871,7 +871,7 @@ Attributen van objecttype MAP
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 13:10:40 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3F5932BD\_C721\_402d\_8154\_74A1CE097825 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -886,8 +886,8 @@ Attributen van objecttype Ontheffing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| BeslissingOntheffing | boolean |  |
-| DatumOntheffing | date |  |
+| BeslissingOntheffing | Boolean |  |
+| DatumOntheffing | Date |  |
 
 
 
@@ -908,7 +908,7 @@ Attributen van objecttype Ontheffing
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-02-26 16:13:24 |
-    | modified | 2026-10-28 19:09:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_AE33D54A\_A105\_4fac\_B378\_D5651B66F0F0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -924,8 +924,8 @@ Attributen van objecttype Ontwikkelwens
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | ontwikkelwensOmschrijving | EnumOntwikkelwens |  |
-| StartDatum | date |  |
-| EindDatum | date |  |
+| StartDatum | Date |  |
+| EindDatum | Date |  |
 
 
 
@@ -946,7 +946,7 @@ Attributen van objecttype Ontwikkelwens
     | author | mkampen |
     | version | 1.5.0 |
     | created | 2022-11-28 16:49:50 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_94EB7844\_F863\_4330\_A15A\_06ED4D1401E0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -963,8 +963,8 @@ Attributen van objecttype PIP
 | :--- | :--- | :--- |
 | DagtekeningInitielePIP | Date |  |
 | DagtekeningPIP | Date |  |
-| NaamContactPersoon | String |  |
-| EmailContactPersoon | String |  |
+| NaamContactPersoon | CharacterString |  |
+| EmailContactPersoon | CharacterString |  |
 | IndicatorMagOpleidingAfmaken | Boolean |  |
 
 
@@ -986,7 +986,7 @@ Attributen van objecttype PIP
     | author | mkampen |
     | version | 1.5.0 |
     | created | 2022-11-28 16:53:50 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_783B026E\_E993\_467c\_85E0\_E90E9E01BAA0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1001,10 +1001,10 @@ Attributen van objecttype PVT
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Resultaat | int |  |
+| Resultaat | Integer |  |
 | DatumOndertekening PVT | Date |  |
-| RedenNietVoldaan | AN200 |  |
-| VerwijtbaarNietVoldaan | Bool |  |
+| RedenNietVoldaan | CharacterString |  |
+| VerwijtbaarNietVoldaan | Boolean |  |
 
 
 
@@ -1025,7 +1025,7 @@ Attributen van objecttype PVT
     | author | zoutwater |
     | version | 1.11.0 |
     | created | 2025-07-27 14:25:29 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0279048D\_E742\_400c\_9D86\_03085E5EF917 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1040,9 +1040,9 @@ Attributen van objecttype Subdoel Aandachtspunt
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Subdoel | string |  |
-| Startdatum | date |  |
-| Einddatum | date |  |
+| Subdoel | CharacterString |  |
+| Startdatum | Date |  |
+| Einddatum | Date |  |
 
 
 
@@ -1063,7 +1063,7 @@ Attributen van objecttype Subdoel Aandachtspunt
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-02-26 16:12:58 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_564CEF80\_C5BE\_4d74\_8BC7\_B48BEFDEE655 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1078,7 +1078,7 @@ Attributen van objecttype Subdoel Ontwikkelwens
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Subdoel | string |  |
+| Subdoel | CharacterString |  |
 | StartDatum | Date |  |
 | EindDatum | Date |  |
 
@@ -1101,7 +1101,7 @@ Attributen van objecttype Subdoel Ontwikkelwens
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2025-03-26 12:23:53 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0C74C068\_BA3A\_4394\_AA76\_16B47FEFC88C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1117,16 +1117,16 @@ Attributen van objecttype Taalvaardigheid
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | ToetsTaalleerbaarheid | ClassificatieArmTotUitstekend |  |
-| Score | int |  |
-| ResultaatToetsTaalleerbaarheid | int |  |
+| Score | Integer |  |
+| ResultaatToetsTaalleerbaarheid | Integer |  |
 | ToetsSpreekvaardigheid | ClassificatieArmTotUitstekend |  |
-| ResultaatToetsSpreekvaardigheid | int |  |
-| OpleidingsniveauGeschat | string |  |
-| TaallesActiviteit | Bool |  |
-| StartVanTaallesActviteit | date |  |
-| EindeVanTaallesActviteit | date |  |
+| ResultaatToetsSpreekvaardigheid | Integer |  |
+| OpleidingsniveauGeschat | CharacterString |  |
+| TaallesActiviteit | Boolean |  |
+| StartVanTaallesActviteit | Date |  |
+| EindeVanTaallesActviteit | Date |  |
 | ResultaatTaalles | ClassificatieArmTotUitstekend |  |
-| PresentieTaalles | string |  |
+| PresentieTaalles | CharacterString |  |
 | TaalvaardigheidOverall | ClassificatieArmTotUitstekend |  |
 | TaalvaardigheidMondeling | ClassificatieArmTotUitstekend |  |
 | TaalvaardigheidSchriftelijk | ClassificatieArmTotUitstekend |  |
@@ -1150,7 +1150,7 @@ Attributen van objecttype Taalvaardigheid
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 12:42:47 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_88DF555F\_9F2F\_4274\_A1ED\_B201EEE0E62E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1165,8 +1165,8 @@ Attributen van objecttype Training
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| TrainingGevolgd | boolean |  |
-| PeriodeTraining | String |  |
+| TrainingGevolgd | Boolean |  |
+| PeriodeTraining | CharacterString |  |
 | ResultaatTraining | ClassificatieArmTotUitstekend |  |
 
 
@@ -1188,7 +1188,7 @@ Attributen van objecttype Training
     | author | Ashkan Ashkpour |
     | version | 1.5.0 |
     | created | 2022-11-28 12:03:41 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_40C9655E\_15CF\_4b46\_8B59\_FD8D4CBC57B5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1204,8 +1204,8 @@ Attributen van objecttype Verblijfplaats AZC
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Plaats | Gemeente |  |
-| Straatnummer | String |  |
-| Huisnummer | String |  |
+| Straatnummer | CharacterString |  |
+| Huisnummer | CharacterString |  |
 
 
 
@@ -1226,7 +1226,7 @@ Attributen van objecttype Verblijfplaats AZC
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 13:10:32 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_951AC549\_985D\_4bdb\_BEE0\_65AD3C1ED9E2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1241,8 +1241,8 @@ Attributen van objecttype Verlengingsgrond
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| AanwezigheidAanvraagVerlening | boolean |  |
-| VerlengingInWeken | int |  |
+| AanwezigheidAanvraagVerlening | Boolean |  |
+| VerlengingInWeken | Integer |  |
 | Verlengingsgrondslag | Verlengingsgrond |  |
 | DatumAanvangVerlengingsgrond | Date |  |
 | DatumEindeVerlengingsgrond | Date |  |
@@ -1267,7 +1267,7 @@ Attributen van objecttype Verlengingsgrond
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 11:41:43 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6AEA0314\_895B\_46be\_B525\_96F4657E7F0D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1282,9 +1282,9 @@ Attributen van objecttype Voorbereiding op Inburgering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| InstemmingDeelnameVoorinburgering | boolean |  |
-| DatumInstemming | date |  |
-| Reden | string |  |
+| InstemmingDeelnameVoorinburgering | Boolean |  |
+| DatumInstemming | Date |  |
+| Reden | CharacterString |  |
 
 
 
@@ -1305,7 +1305,7 @@ Attributen van objecttype Voorbereiding op Inburgering
     | author | Ashkan Ashkpour |
     | version | 1.13.0 |
     | created | 2022-11-21 13:24:45 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3BBDD95F\_6586\_4591\_BBD0\_D04D1CF2801E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1320,8 +1320,8 @@ Attributen van objecttype Vreemdeling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| v-nummer | AN10 | Vreemdelingennummer, uniek, identificerend nummer dat door de Nederlandse overheid wordt uitgereikt aan een Vreemdeling na registratie in de vreemdelingenadministratie. |
-| Sociaal Referent | AN10 | een |
+| v-nummer | CharacterString | Vreemdelingennummer, uniek, identificerend nummer dat door de Nederlandse overheid wordt uitgereikt aan een Vreemdeling na registratie in de vreemdelingenadministratie. |
+| Sociaal Referent | CharacterString | een |
 
 
 
@@ -1342,7 +1342,7 @@ Attributen van objecttype Vreemdeling
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 13:10:49 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C31D4A7E\_1F25\_4b85\_B49C\_AEC45EB3DB54 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1357,8 +1357,8 @@ Attributen van objecttype Vrijstelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| EindoordeelVrijstelling | string |  |
-| DatumVrijstelling | date |  |
+| EindoordeelVrijstelling | CharacterString |  |
+| DatumVrijstelling | Date |  |
 
 
 
@@ -1379,7 +1379,7 @@ Attributen van objecttype Vrijstelling
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 12:05:16 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_45BB12F8\_C796\_43aa\_A4D0\_FDC724601EB9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1394,17 +1394,17 @@ Attributen van objecttype Werk
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| CVGemaakt | boolean |  |
-| VrijeTekstBesteding | String |  |
-| Ambitie | String |  |
-| ContactUAF | String |  |
+| CVGemaakt | Boolean |  |
+| VrijeTekstBesteding | CharacterString |  |
+| Ambitie | CharacterString |  |
+| ContactUAF | CharacterString |  |
 | Beroep | SETU job category |  |
-| BeroepVan | date |  |
-| BeroepTot | date |  |
+| BeroepVan | Date |  |
+| BeroepTot | Date |  |
 | SoortAanstelling | SoortWerk |  |
-| Taak | string |  |
-| TaakVan | date |  |
-| TaakTot | date |  |
+| Taak | CharacterString |  |
+| TaakVan | Date |  |
+| TaakTot | Date |  |
 
 
 
@@ -1425,7 +1425,7 @@ Attributen van objecttype Werk
     | author | Eigenaar |
     | version | 1.4.0 |
     | created | 2024-09-16 14:29:20 |
-    | modified | 2025-12-22 15:44:35 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_42CA98D5\_0E2F\_4110\_AED0\_6B8ADB955BBF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1440,13 +1440,13 @@ Attributen van objecttype Z-route
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Resultaat | int |  |
+| Resultaat | Integer |  |
 | ExamenDatum | Date |  |
-| Onderdeel | AN200 |  |
+| Onderdeel | CharacterString |  |
 | Niveau | Opleidingsniveau |  |
-| RedenGeenResultaat | String |  |
-| AantalGratisExamenpogingenTegoed | int |  |
-| GevolgdeUrenParticipatieActiviteiten | int |  |
+| RedenGeenResultaat | CharacterString |  |
+| AantalGratisExamenpogingenTegoed | Integer |  |
+| GevolgdeUrenParticipatieActiviteiten | Integer |  |
 
 
 

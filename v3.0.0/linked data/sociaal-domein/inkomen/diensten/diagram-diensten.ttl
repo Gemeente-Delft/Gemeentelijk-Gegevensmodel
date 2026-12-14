@@ -597,11 +597,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "AanvraagId"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_4F7F4960_98BA_41ED_A094_4F9C0B249519" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/aanvraag> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/aanvraag/code-ontvangende-gemeente> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -614,13 +614,14 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "4" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Code ontvangende gemeente"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_8139CED9_8475_4D5D_90D5_392418342C27" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/aanvraag> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/aanvraagtype/aanvraagtypeid> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -654,11 +655,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_DE59483F_ADD9_4364_B865_43D5138340D2" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/aanvraagtype> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/aanvraagtype/naam> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -711,11 +712,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Startdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_0FCD439E_217D_4CA5_92FF_B16216B1E5E9" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/aanvraagtype> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/beschikking/datum-beschikking> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -806,11 +807,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Initiële aanmaakdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_7F1BCB59_5B92_430E_861A_102AF03F24A1" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/betalingsblokkade> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/betalingsblokkade/reden> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -3899,11 +3900,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Begindatum"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_678A1A26_179B_477A_B9D6_908114338529" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/dienst> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/dienst/dienstid> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -3937,11 +3938,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatum"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_043821FD_404A_4621_80D3_CCF1E2A8FA05" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/dienst> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/dienst/periodiciteit-statusformulier> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -3975,11 +3976,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Startdatum statusformulier"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_FBD3DACC_E2E4_4A82_A6B4_1A065454A1F7" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/dienst> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/diensttype/duur-referteperiode> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4013,11 +4014,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_D76966D4_2D97_468B_9839_521992995802" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/diensttype> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/diensttype/minbetrouwbaarheidsniveau> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -4108,11 +4109,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Startdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_E3177099_B77D_4696_9A66_5E791DB8A473" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/diensttype> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/diensttype/type-referteperiodebepaling> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -4157,7 +4158,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent/einddatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Einddatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent/einddatum"^^xsd:anyURI ;
@@ -4166,14 +4166,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_249D5D67_6A87_4DFB_923B_559FDB61DA08" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent/gevalsrubriek> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -4197,7 +4196,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent/omschrijving-afwijking> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Omschrijving afwijking"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent/omschrijving-afwijking"^^xsd:anyURI ;
@@ -4206,14 +4204,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Omschrijving afwijking"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_B4B37A65_8AF0_409A_BAB4_C58698B111C0" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent/percentage> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4227,7 +4224,7 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
+    mim:lengte "5,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Percentage"@nl ;
     mim:type mim:Decimal ;
@@ -4239,7 +4236,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent/periode-startdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Periode startdatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent/periode-startdatum"^^xsd:anyURI ;
@@ -4248,19 +4244,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Periode startdatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_9D6481B8_5756_4A56_94DB_7D1937200CD8" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent/soort> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Soort"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent/soort"^^xsd:anyURI ;
@@ -4269,14 +4263,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Soort"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_B977AFEF_3909_44F0_9320_AC487E105D9B" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponent> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponenttype/afwijkende-norm> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4310,11 +4303,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_53BC9D9B_2352_4658_ACE9_B147B6E6EE82" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponenttype> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponenttype/fiscaal> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -4357,6 +4350,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponenttype/normbedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Normbedrag"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponenttype/normbedrag"^^xsd:anyURI ;
@@ -4365,13 +4359,14 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Normbedrag"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Decimal ;
     dcterms:identifier "EAID_6A491E5A_BDEE_4981_9824_BEDAF8FB632F" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponenttype> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:decimal .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponenttype/normpercentage> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4443,11 +4438,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Startdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_439050B9_A9D9_4357_AAA8_903818BE41A0" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringscomponenttype> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringsopdracht/leveringskanaal> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4482,11 +4477,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Periode einddatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_295C0304_9F6D_425C_B145_8BD82BF6EA49" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringsspecificatie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringsspecificatie/periode-startdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4501,11 +4496,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Periode startdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_61CCDED8_3A03_4BE1_822A_9C83A8186E82" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringsspecificatie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/leveringsspecificatie/periodiciteit> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -4539,11 +4534,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Datum beschikking diensttype"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_B89F1C27_F96E_4336_BF68_9E62BDE92C53" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/onderdeel-beschikking> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/onderdeel-beschikking/reden-beschikking-diensttype> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4588,7 +4583,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/periodiek-dienst-bijz-bijstand/einddatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Einddatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/periodiek-dienst-bijz-bijstand/einddatum"^^xsd:anyURI ;
@@ -4597,14 +4591,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_44761B7A_FD68_4041_BF26_762B673F99AD" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/periodiek-dienst-bijz-bijstand> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/periodiek-dienst-bijz-bijstand/fiscaal> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -4666,7 +4659,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/periodiek-dienst-bijz-bijstand/startdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Startdatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/periodiek-dienst-bijz-bijstand/startdatum"^^xsd:anyURI ;
@@ -4675,14 +4667,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Startdatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_1F6D9354_55C9_4C18_8914_849174A4366A" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/periodiek-dienst-bijz-bijstand> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/recht/begindatum-van-het-recht> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4716,11 +4707,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Beschrijving"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_5B1AB332_2005_4751_94A8_504AB0EC9E31" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/recht> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/recht/einddatum-van-het-recht> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4754,11 +4745,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "RechtId"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_7BBCA0C8_6BC1_49DD_9F30_4350BABCC734" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/recht> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/recht/vaststeldatum-van-het-recht> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4849,11 +4840,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_03F674F1_951C_489E_B3E9_288F23D55DC8" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/regeling> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/regeling/naam> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4887,11 +4878,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Startdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_B5A15DE3_46C4_46A8_AFD0_FDED0D12E9EC" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/regeling> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/uitsluitingsgrond/type> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4989,7 +4980,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/voorliggende-voorziening/voorliggende-voorziening-id> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Voorliggende voorziening Id"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -5001,11 +4992,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Voorliggende voorziening Id"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_257A5689_12A0_486C_B694_DD94E617CD7F" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/voorliggende-voorziening> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/voorwaarde/brontype> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -5027,7 +5018,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/voorwaarde/conclusie> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Conclusie"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -5039,14 +5030,14 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Conclusie"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_A93BBA01_5178_42EB_A7DE_5918CC0087C8" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/voorwaarde> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/voorwaarde/vastleggingsdatum> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Vastleggingsdatum"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -5058,11 +5049,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Vastleggingsdatum"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype> ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_89CB9C4E_1B5E_41CB_BC41_6F5A52A9400A" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/voorwaarde> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype> .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/voorwaarde/verantwoording-vaststelling> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -5836,6 +5827,20 @@
     rdfs:comment "Een samenstellend deel van het product dat word geleverd, bijvoorbeeld in het geval van een fysieke product:Product = huisraadDeelproduct 1= bankstel,Deelproduct 2 = eettafel, etc.Of in het geval van een financieel product Product = IITIIT-norm alleenstaande"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm> a mim:Enumeratie,
+        owl:Class,
+        skos:ConceptScheme ;
+    rdfs:label "CdTypeVerstrekkingsvorm"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm"^^xsd:anyURI ;
+    mim:naam "CdTypeVerstrekkingsvorm"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm/krediethypotheek>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm/om-niet>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm/rentedragende-lening>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm/renteloze-lening> ;
+    dcterms:identifier "EAID_1BF36B3C_888E_945B_4A20_279DA7794D4C" ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/> ;
+    rdfs:subClassOf skos:Concept .
+
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/codestorkbetrouwbaarheid> a mim:Enumeratie,
         owl:Class,
         skos:ConceptScheme ;
@@ -5879,18 +5884,18 @@
     rdfs:comment "De voorwaarde is de instantie van een **relevant** voorwaardetype bij een dienst, waarvan de conclusie wordt vastgelegd en daarmee een onderdeel vormt van het recht op het verkrijgen van een dienst."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm> a mim:Enumeratie,
+<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype> a mim:Enumeratie,
         owl:Class,
         skos:ConceptScheme ;
-    rdfs:label "CdTypeVerstrekkingsvorm"@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm"^^xsd:anyURI ;
-    mim:naam "CdTypeVerstrekkingsvorm"@nl ;
-    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm/krediethypotheek>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm/om-niet>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm/rentedragende-lening>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/cdtypeverstrekkingsvorm/renteloze-lening> ;
-    dcterms:identifier "EAID_1BF36B3C_888E_945B_4A20_279DA7794D4C" ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/datatypes/> ;
+    rdfs:label "Brontype"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype"^^xsd:anyURI ;
+    mim:naam "Brontype"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype/externe-bron>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype/klant>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype/professional>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype/register> ;
+    dcterms:identifier "EAID_0DA8897C_3C14_4045_E2EE_26EBD163DD40" ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/> ;
     rdfs:subClassOf skos:Concept .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/dienst> a mim:Objecttype,
@@ -5909,20 +5914,6 @@
     dcterms:identifier "EAID_022154F4_817D_0DFB_5FFC_281C33037384" ;
     rdfs:comment "Een door de burger of bedrijf afgenomen dienst als een uit het aanbod van een overheidsorgaan in het kader van de Participatiewet.Let wel! Het gaat hier om dienst als de uiteindelijke levering van een diensttype op een aanvraag."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/> .
-
-<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype> a mim:Enumeratie,
-        owl:Class,
-        skos:ConceptScheme ;
-    rdfs:label "Brontype"@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype"^^xsd:anyURI ;
-    mim:naam "Brontype"@nl ;
-    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype/externe-bron>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype/klant>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype/professional>,
-        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/brontype/register> ;
-    dcterms:identifier "EAID_0DA8897C_3C14_4045_E2EE_26EBD163DD40" ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/> ;
-    rdfs:subClassOf skos:Concept .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/diensten/diensttype> a mim:Objecttype,
         owl:Class ;

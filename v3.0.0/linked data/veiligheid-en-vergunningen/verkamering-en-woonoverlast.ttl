@@ -8,6 +8,30 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/aanvraagofmelding/behandelaar> a mim:Relatiesoort,
+        owl:ObjectProperty ;
+    rdfs:label "behandelaar"@nl ;
+    mim:aggregatietype mim:Geen ;
+    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/aanvraagofmelding> ;
+    mim:definitie "De medewerker die de aanvraag of melding behandelt."@nl ;
+    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/aanvraagofmelding/behandelaar"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..1" ;
+    mim:kardinaliteitRelatieBron "0..*" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "behandelaar"@nl ;
+    mim:unidirectioneel true ;
+    dcterms:identifier "EAID_F902F46D_BDE5_43F1_9940_742B2FB3D36E" ;
+    rdfs:comment "De medewerker die de aanvraag of melding behandelt."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/aanvraagofmelding> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/aanvraagofmelding/ingediend-door> a mim:Relatiesoort,
         owl:ObjectProperty ;
     rdfs:label "ingediend door"@nl ;
@@ -73,6 +97,50 @@
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/aanvraagofmelding> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/> ;
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/rechtspersoon> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/debiteur/heeft> a mim:Relatiesoort,
+        owl:ObjectProperty ;
+    rdfs:label "heeft"@nl ;
+    mim:aggregatietype mim:Geen ;
+    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/debiteur> ;
+    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/debiteur/heeft"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..*" ;
+    mim:kardinaliteitRelatieBron "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "heeft"@nl ;
+    mim:unidirectioneel true ;
+    dcterms:identifier "EAID_E206BCA6_B3F5_4376_8CC4_67310C284E95" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/debiteur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/heeft> a mim:Relatiesoort,
+        owl:ObjectProperty ;
+    rdfs:label "heeft"@nl ;
+    mim:aggregatietype mim:Geen ;
+    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel> ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/heeft"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..*" ;
+    mim:kardinaliteitRelatieBron "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "heeft"@nl ;
+    mim:unidirectioneel true ;
+    dcterms:identifier "EAID_8FF67C2D_BF63_4860_9E51_C4BF24F61872" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/adresseerbaarobject/heeft-als-hoofdadres> a mim:Relatiesoort,
         owl:ObjectProperty ;
@@ -189,6 +257,30 @@
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/binnenlandsadres> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/betrokkene/is-medewerker> a mim:Relatiesoort,
+        owl:ObjectProperty ;
+    rdfs:label "is"@nl ;
+    mim:aggregatietype mim:Geen ;
+    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/betrokkene> ;
+    mim:definitie "Een MEDEWERKER als specialisatie van BETROKKENE."@nl ;
+    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/betrokkene/is-medewerker"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:kardinaliteitRelatieBron "0..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "is"@nl ;
+    mim:unidirectioneel true ;
+    dcterms:identifier "EAID_F096C1D1_2139_414d_AF41_CDC5AB0453EE" ;
+    rdfs:comment "Een MEDEWERKER als specialisatie van BETROKKENE."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/betrokkene> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/betrokkene/oefent-uit> a mim:Relatiesoort,
         owl:ObjectProperty ;
     rdfs:label "oefent uit"@nl ;
@@ -213,27 +305,6 @@
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaak> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/betreft> a mim:Relatiesoort,
-        owl:ObjectProperty ;
-    rdfs:label "betreft"@nl ;
-    mim:aggregatietype mim:Geen ;
-    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> ;
-    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/betreft"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteitRelatieBron "0..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "betreft"@nl ;
-    mim:unidirectioneel true ;
-    dcterms:identifier "EAID_DE71ABE2_98B3_4ed8_9C03_D54816E84F9A" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> .
-
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/heeft-grondslag> a mim:Relatiesoort,
         owl:ObjectProperty ;
     rdfs:label "heeft grondslag"@nl ;
@@ -255,6 +326,52 @@
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/in-rekening-gebracht-op> a mim:Relatiesoort,
+        owl:ObjectProperty ;
+    rdfs:label "in rekening gebracht op"@nl ;
+    mim:aggregatietype mim:Geen ;
+    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> ;
+    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel> ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/in-rekening-gebracht-op"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..1" ;
+    mim:kardinaliteitRelatieBron "0..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "in rekening gebracht op"@nl ;
+    mim:unidirectioneel true ;
+    dcterms:identifier "EAID_51DC55CF_9A6B_47FF_8093_AA58ACF32052" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/is-verantwoordelijke-voor> a mim:Relatiesoort,
+        owl:ObjectProperty ;
+    rdfs:label "is verantwoordelijke voor"@nl ;
+    mim:aggregatietype mim:Geen ;
+    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    mim:definitie "De MEDEWERKER die verantwoordelijk is voor ZAAKen van het ZAAKTYPE."@nl ;
+    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaaktype> ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/is-verantwoordelijke-voor"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..*" ;
+    mim:kardinaliteitRelatieBron "0..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "is verantwoordelijke voor"@nl ;
+    mim:unidirectioneel true ;
+    dcterms:identifier "EAID_DE49408A_E6E8_44c9_B127_6365ABD57598" ;
+    rdfs:comment "De MEDEWERKER die verantwoordelijk is voor ZAAKen van het ZAAKTYPE."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaaktype> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/adresbinnenland> a mim:Relatiesoort,
         owl:ObjectProperty ;
@@ -372,6 +489,28 @@
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/statustype> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaak/afhandelend-medewerker> a mim:Relatiesoort,
+        owl:ObjectProperty ;
+    rdfs:label "afhandelend medewerker"@nl ;
+    mim:aggregatietype mim:Geen ;
+    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaak> ;
+    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaak/afhandelend-medewerker"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..*" ;
+    mim:kardinaliteitRelatieBron "0..*" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "afhandelend medewerker"@nl ;
+    mim:unidirectioneel true ;
+    dcterms:identifier "EAID_5118E6F9_F965_4953_8F8D_5F9F1D0A2121" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaak> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaak/heeft-betrekking-op-andere> a mim:Relatiesoort,
         owl:ObjectProperty ;
     rdfs:label "heeft betrekking op andere"@nl ;
@@ -408,7 +547,7 @@
     mim:indicatieAfleidbaar false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "0..1" ;
+    mim:kardinaliteit "0..*" ;
     mim:kardinaliteitRelatieBron "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "heeft"@nl ;
@@ -688,7 +827,7 @@ De relatie wordt ook wel aangeduid met ‘filiatie’."""@nl ;
     dcterms:isPartOf <https://lod.gemeentelijkgegevensmodel.nl/> ;
     owl:versionInfo "v3.0.0" .
 
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/activiteit-omgevingswet/heeft-vthzaak> a mim:Relatiesoort,
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/activiteit-omgevingswet/heeft> a mim:Relatiesoort,
         owl:ObjectProperty ;
     rdfs:label "Heeft"@nl ;
     mim:aggregatietype mim:Geen ;
@@ -696,7 +835,7 @@ De relatie wordt ook wel aangeduid met ‘filiatie’."""@nl ;
     mim:doel <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak> ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/activiteit-omgevingswet/heeft-vthzaak"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/activiteit-omgevingswet/heeft"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
@@ -765,7 +904,8 @@ De relatie wordt ook wel aangeduid met ‘filiatie’."""@nl ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteitRelatieBron "1..*" ;
+    mim:kardinaliteit "0..*" ;
+    mim:kardinaliteitRelatieBron "0..*" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "heeft"@nl ;
     mim:unidirectioneel true ;
@@ -878,48 +1018,6 @@ De relatie wordt ook wel aangeduid met ‘filiatie’."""@nl ;
     mim:unidirectioneel true ;
     dcterms:identifier "EAID_FA102DCE_9AB3_46cb_9715_340B3A43ACDD" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/subproducttype> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak> .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/heeft-vorderingregel> a mim:Relatiesoort,
-        owl:ObjectProperty ;
-    rdfs:label "heeft"@nl ;
-    mim:aggregatietype mim:Geen ;
-    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/heeft-vorderingregel"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..*" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "heeft"@nl ;
-    mim:unidirectioneel true ;
-    dcterms:identifier "EAID_7BBFA897_6852_412c_926B_E156B7A48C23" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/heeft-vthzaak> a mim:Relatiesoort,
-        owl:ObjectProperty ;
-    rdfs:label "heeft"@nl ;
-    mim:aggregatietype mim:Geen ;
-    mim:bron <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    mim:doel <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak> ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/heeft-vthzaak"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteitRelatieBron "1..*" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "heeft"@nl ;
-    mim:unidirectioneel true ;
-    dcterms:identifier "EAID_F9EED8C4_63F8_409b_8B6C_1CD783D7A903" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak> .
 
@@ -1391,6 +1489,336 @@ De relatie wordt ook wel aangeduid met ‘filiatie’."""@nl ;
     dcterms:identifier "EAID_BBFFE25E_9DFA_4ac2_AAA7_48104E0ADD60" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/aanvraagofmelding> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/betaalbaarper> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "betaalbaarPer"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/betaalbaarper"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "betaalbaarPer"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_43DE6E8A_7162_4116_9861_A462F5498991" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:date .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/betaaltermijn> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "betaaltermijn"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/betaaltermijn"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "3" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "betaaltermijn"@nl ;
+    mim:type mim:Integer ;
+    dcterms:identifier "EAID_85AB6128_D177_4d42_9720_D18DDF281E2B" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:integer .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/code> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "code"@nl ;
+    mim:definitie "Het factuurnummer: het unieke nummer waaronder de factuur is uitgegeven."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/code"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "40" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "code"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_B077B7C0_6182_4e52_B6A2_72080AA83B45" ;
+    rdfs:comment "Het factuurnummer: het unieke nummer waaronder de factuur is uitgegeven."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/datumfactuur> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "datumFactuur"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/datumfactuur"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "datumFactuur"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_0A720195_77F4_4f05_A69D_F78D6D4DBD54" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:date .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragbtw> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "factuurbedragBTW"@nl ;
+    mim:eenheid [ ] ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragbtw"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "factuurbedragBTW"@nl ;
+    mim:type mim:Decimal ;
+    dcterms:identifier "EAID_2C12A7DB_3D7C_4292_B184_6480A49EA49B" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:decimal .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragexclusiefbtw> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "factuurbedragExclusiefBTW"@nl ;
+    mim:eenheid [ ] ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragexclusiefbtw"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "factuurbedragExclusiefBTW"@nl ;
+    mim:type mim:Decimal ;
+    dcterms:identifier "EAID_56E3A62D_BEE2_44e1_856C_43A70A871133" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:decimal .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurstatus> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "factuurstatus"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De status van de factuur, bijvoorbeeld concept, geaccordeerd, geexporteerd, betaald."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurstatus"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "factuurstatus"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_97BAFD72_5025_4bf0_AB5A_EEF081FF5A68" ;
+    rdfs:comment "De status van de factuur, bijvoorbeeld concept, geaccordeerd, geexporteerd, betaald."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geaccordeerdop> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "geaccordeerdOp"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De datum waarop de factuur is geaccordeerd."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geaccordeerdop"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "geaccordeerdOp"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_C28292CB_B476_48fa_A5BC_F41A8D71C374" ;
+    rdfs:comment "De datum waarop de factuur is geaccordeerd."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:date .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geexporteerdop> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "geexporteerdOp"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De datum waarop de factuur(gegevens) zijn geexporteerd naar het financiele systeem."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geexporteerdop"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "geexporteerdOp"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_60AEA874_BEA1_4B2B_80B4_60D3BFFD7652" ;
+    rdfs:comment "De datum waarop de factuur(gegevens) zijn geexporteerd naar het financiele systeem."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:date .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/omschrijving> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "omschrijving"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/omschrijving"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "200" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "omschrijving"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_62FBF9C8_0818_42f2_B8CA_A837AC0A297A" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/aantal> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "aantal"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/aantal"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "6" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "aantal"@nl ;
+    mim:type mim:Integer ;
+    dcterms:identifier "EAID_9041298D_0FFE_4a7e_918A_D93DD8080DD1" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:integer .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/bedragbtw> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "bedragBTW"@nl ;
+    mim:eenheid [ ] ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/bedragbtw"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "bedragBTW"@nl ;
+    mim:type mim:Decimal ;
+    dcterms:identifier "EAID_985525AC_0BD8_4a9f_A433_6D27F7C11B12" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:decimal .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/bedragexbtw> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "bedragExBTW"@nl ;
+    mim:eenheid [ ] ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/bedragexbtw"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "bedragExBTW"@nl ;
+    mim:type mim:Decimal ;
+    dcterms:identifier "EAID_F3BA9C6D_E7F2_4f0c_9DBD_42A2BCF701CD" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:decimal .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/btwpercentage> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "BTWPercentage"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/btwpercentage"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "2" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "BTWPercentage"@nl ;
+    mim:type mim:Integer ;
+    dcterms:identifier "EAID_FFB28054_B2B3_4c7b_A09A_3F737B0B43FE" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:integer .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/nummer> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "nummer"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/nummer"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "4" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "nummer"@nl ;
+    mim:type mim:Integer ;
+    dcterms:identifier "EAID_ED4A13C2_B5D1_4519_9BF3_41761A92B846" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:range xsd:integer .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/omschrijving> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "omschrijving"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/omschrijving"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "80" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "omschrijving"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_86C8AFD8_DAC9_46ef_A06A_BDB587761718" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
     rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/adresseerbaarobject/identificatie> a mim:Attribuutsoort,
@@ -2384,9 +2812,56 @@ Zie verder de toelichting in de BAG."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range xsd:string .
 
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalopgegeven> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "aantalOpgegeven"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "Het aantal of de maatstaf zoals opgegeven door de aanvrager, bijvoorbeeld de bouwkosten."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalopgegeven"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "12,2" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "aantalOpgegeven"@nl ;
+    mim:type mim:Decimal ;
+    dcterms:identifier "EAID_87F52FED_D057_4eb9_B199_29E1FB60F219" ;
+    rdfs:comment "Het aantal of de maatstaf zoals opgegeven door de aanvrager, bijvoorbeeld de bouwkosten."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:decimal .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalvastgesteld> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "aantalVastgesteld"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "Het aantal of de maatstaf zoals vastgesteld door de gemeente."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalvastgesteld"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "12,2" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "aantalVastgesteld"@nl ;
+    mim:type mim:Decimal ;
+    dcterms:identifier "EAID_88DEBCCE_0E9E_4bb8_AFED_6364E210D047" ;
+    rdfs:comment "Het aantal of de maatstaf zoals vastgesteld door de gemeente."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:decimal .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/bedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "bedrag"@nl ;
+    mim:definitie "het vastgestelde bedrag van deze heffing."@nl ;
     mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -2401,6 +2876,7 @@ Zie verder de toelichting in de BAG."""@nl ;
     mim:naam "bedrag"@nl ;
     mim:type mim:Decimal ;
     dcterms:identifier "EAID_05C9F7C0_804B_48c7_AC72_17B7F5DA0B36" ;
+    rdfs:comment "het vastgestelde bedrag van deze heffing."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range xsd:decimal .
@@ -2521,6 +2997,289 @@ Zie verder de toelichting in de BAG."""@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range xsd:integer .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/achternaam> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "achternaam"@nl ;
+    mim:definitie "De achternaam zoals de medewerker die in het dagelijkse verkeer gebruikt."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/achternaam"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "200" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "achternaam"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_79457AE1_2585_4ce0_A864_D4ADE30A2135" ;
+    rdfs:comment "De achternaam zoals de medewerker die in het dagelijkse verkeer gebruikt."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/datumindienst> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "datumInDienst"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/datumindienst"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "datumInDienst"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_4BD35398_345A_4d24_84A5_34D79A764C7F" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:date .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/datumuitdienst> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "datumUitDienst"@nl ;
+    mim:definitie "Een aanduiding van de datum waarop de arbeidsplaatsvervulling eindigt."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/datumuitdienst"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie true ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "datumUitDienst"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_AE3CF305_B845_40cf_A9E3_2DE97CB31F46" ;
+    rdfs:comment "Een aanduiding van de datum waarop de arbeidsplaatsvervulling eindigt."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:date .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/emailadres> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "emailadres"@nl ;
+    mim:definitie "Elektronisch postadres waaronder de medewerker in de regel bereikbaar is."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/emailadres"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..1" ;
+    mim:lengte "254" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "emailadres"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_2EEFDDE3_164E_4dc6_8573_205834C1AF47" ;
+    rdfs:comment "Elektronisch postadres waaronder de medewerker in de regel bereikbaar is."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/extern> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "extern"@nl ;
+    mim:definitie "Medewerker is een externe?"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/extern"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "extern"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_8DDB6FA2_A79D_4423_9969_7AF045B86351" ;
+    rdfs:comment "Medewerker is een externe?"@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/functie> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "functie"@nl ;
+    mim:definitie "De aanduiding van de taken, rechten en plichten die de medewerker heeft of heeft gehad binnen de zaakbehandelende organisatie."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/functie"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie true ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "50" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "functie"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_F17EE707_8A6A_483b_9ED7_204707E1F384" ;
+    rdfs:comment "De aanduiding van de taken, rechten en plichten die de medewerker heeft of heeft gehad binnen de zaakbehandelende organisatie."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/geslachtsaanduiding> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "geslachtsaanduiding"@nl ;
+    mim:definitie "Een aanduiding die aangeeft of de persoon een man of een vrouw is, of dat het geslacht nog onbekend is."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/geslachtsaanduiding"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "geslachtsaanduiding"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_AA40C186_C355_457e_99D9_24BE43B05301" ;
+    rdfs:comment "Een aanduiding die aangeeft of de persoon een man of een vrouw is, of dat het geslacht nog onbekend is."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/medewerkeridentificatie> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "medewerkerIdentificatie"@nl ;
+    mim:definitie "Een korte unieke aanduiding van de medewerker."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/medewerkeridentificatie"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "24" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "medewerkerIdentificatie"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_FF819D54_0C4A_4cf7_A828_6587669A8702" ;
+    rdfs:comment "Een korte unieke aanduiding van de medewerker."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/medewerkertoelichting> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "medewerkerToelichting"@nl ;
+    mim:definitie "Toelichting bij en/of over de medewerker."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/medewerkertoelichting"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..1" ;
+    mim:lengte "1000" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "medewerkerToelichting"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_C59B1A14_1E2F_4a54_B273_6D4C84713390" ;
+    rdfs:comment "Toelichting bij en/of over de medewerker."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/roepnaam> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "roepnaam"@nl ;
+    mim:definitie "Naam waarmee de werknemer wordt aangesproken."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/roepnaam"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "30" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "roepnaam"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_A7726010_7E58_40b6_9523_A4CC9844F5DD" ;
+    rdfs:comment "Naam waarmee de werknemer wordt aangesproken."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/telefoonnummer> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "telefoonnummer"@nl ;
+    mim:definitie "Telefoonnummer waaronder de medewerker in de regel bereikbaar is."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/telefoonnummer"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..1" ;
+    mim:lengte "20" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "telefoonnummer"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_0BE56460_275E_4dcb_9946_5B88658BF3BD" ;
+    rdfs:comment "Telefoonnummer waaronder de medewerker in de regel bereikbaar is."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/voorletters> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "voorletters"@nl ;
+    mim:definitie "De verzameling letters die gevormd wordt door de eerste letter van alle in volgorde voorkomende voornamen."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/voorletters"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "20" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "voorletters"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_65D1582C_5922_4ebb_8CE6_3B0F1BBD0941" ;
+    rdfs:comment "De verzameling letters die gevormd wordt door de eerste letter van alle in volgorde voorkomende voornamen."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/voorvoegselachternaam> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "voorvoegselAchternaam"@nl ;
+    mim:definitie """Dat deel van de geslachtsnaam dat voorkomt in Tabel 36 (GBA), voorvoegseltabel, en door een spatie van de geslachtsnaam is
+gescheiden."""@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/voorvoegselachternaam"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..1" ;
+    mim:lengte "10" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "voorvoegselAchternaam"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_01234EAF_833A_4cd6_8EA0_045F889301FF" ;
+    rdfs:comment """Dat deel van de geslachtsnaam dat voorkomt in Tabel 36 (GBA), voorvoegseltabel, en door een spatie van de geslachtsnaam is
+gescheiden."""@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/adresbuitenland> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -4763,9 +5522,56 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
     rdfs:range xsd:string .
 
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/artikel> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "artikel"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "Het nummer van het artikel in de heffingsverordening, bijvoorbeeld 2.3.1."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/artikel"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "20" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "artikel"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_91B1BD2D_AC5D_4732_B42C_BC89103D2AB2" ;
+    rdfs:comment "Het nummer van het artikel in de heffingsverordening, bijvoorbeeld 2.3.1."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/artikeltype> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "artikelType"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De wijze waarop het bedrag volgens dit artikel wordt bepaald, bijvoorbeeld vast bedrag, percentage of bedrag per eenheid."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/artikeltype"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "50" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "artikelType"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_FD282BE0_48DB_452E_8B2C_87ED265D3ABE" ;
+    rdfs:comment "De wijze waarop het bedrag volgens dit artikel wordt bepaald, bijvoorbeeld vast bedrag, percentage of bedrag per eenheid."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
+    rdfs:range xsd:string .
+
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/bedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "bedrag"@nl ;
+    mim:definitie "vast bedrag uit de verordening;"@nl ;
     mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -4780,6 +5586,7 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     mim:naam "bedrag"@nl ;
     mim:type mim:Decimal ;
     dcterms:identifier "EAID_3A1565A7_9BF9_4183_AA3C_E0D53768E632" ;
+    rdfs:comment "vast bedrag uit de verordening;"@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
     rdfs:range xsd:decimal .
@@ -4800,6 +5607,51 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     mim:naam "domein"@nl ;
     mim:type mim:CharacterString ;
     dcterms:identifier "EAID_FE752997_841D_4160_AD9B_4292AA71BB2E" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/eenheid> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "eenheid"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "eenheid waarop het tarief van toepassing is"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/eenheid"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "eenheid"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_E0339D1E_104A_4a5b_B034_4ACE3EA4FD80" ;
+    rdfs:comment "eenheid waarop het tarief van toepassing is"@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/externecode> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "externeCode"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De code waarmee deze grondslag wordt meegegeven bij de export naar het financiele systeem."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/externecode"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:lengte "50" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "externeCode"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_A135090C_BD75_4DF2_9C3F_7CE6F59F4C28" ;
+    rdfs:comment "De code waarmee deze grondslag wordt meegegeven bij de export naar het financiele systeem."@nl ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
     rdfs:range xsd:string .
@@ -4863,6 +5715,39 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
     rdfs:range xsd:string .
 
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/tarief> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "tarief"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "percentage of prijs per eenheid"@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/tarief"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "tarief"@nl ;
+    mim:type mim:CharacterString ;
+    dcterms:identifier "EAID_1860F830_B374_4c09_9709_E84CC1B401A7" ;
+    rdfs:comment "percentage of prijs per eenheid"@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
+    rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/kadegelden> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> ;
+    rdfs:label "kadegelden"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/kadegelden"^^xsd:anyURI ;
+    mim:naam "kadegelden"@nl ;
+    dcterms:identifier "EAID_F2934F43_FB20_4C24_AC8D_3CF231854BFA" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> ;
+    skos:prefLabel "kadegelden"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/leges> a mim:Enumeratiewaarde,
         skos:Concept,
         <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> ;
@@ -4884,6 +5769,61 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> ;
     skos:prefLabel "precario"@nl ;
     skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/reclamebelasting> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> ;
+    rdfs:label "reclamebelasting"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/reclamebelasting"^^xsd:anyURI ;
+    mim:naam "reclamebelasting"@nl ;
+    dcterms:identifier "EAID_995FBE12_A696_47DA_93B6_DAC9F0419F56" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> ;
+    skos:prefLabel "reclamebelasting"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening/datumbegingeldigheidverordening> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "datumBeginGeldigheidVerordening"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De datum met ingang waarvan de heffingsverordening geldt."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening/datumbegingeldigheidverordening"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "datumBeginGeldigheidVerordening"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_91EDD85F_C359_4BB6_9D3E_3717E125E4AC" ;
+    rdfs:comment "De datum met ingang waarvan de heffingsverordening geldt."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
+    rdfs:range xsd:date .
+
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening/datumeindegeldigheidverordening> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "datumEindeGeldigheidVerordening"@nl ;
+    mim:datumOpname "2026-11-18"^^xsd:date ;
+    mim:definitie "De datum waarop de geldigheid van de heffingsverordening eindigt."@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening/datumeindegeldigheidverordening"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "datumEindeGeldigheidVerordening"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_A2D37F20_2554_496E_BD66_FFD57D49BE36" ;
+    rdfs:comment "De datum waarop de geldigheid van de heffingsverordening eindigt."@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/inspectie/aangemaaktdoor> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -5476,465 +6416,6 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
     rdfs:range xsd:string .
 
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/aangemaaktdoor> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "aangemaaktDoor"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/aangemaaktdoor"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "aangemaaktDoor"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_E90DA007_0B26_4142_B384_1B1154E7AE41" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/bedragbtw> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "bedragBTW"@nl ;
-    mim:eenheid [ ] ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/bedragbtw"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "bedragBTW"@nl ;
-    mim:type mim:Decimal ;
-    dcterms:identifier "EAID_ABCEF776_E578_4d5a_81E9_F18FDED3C1DA" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:decimal .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/datumaanmaak> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "datumAanmaak"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/datumaanmaak"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "datumAanmaak"@nl ;
-    mim:type mim:Date ;
-    dcterms:identifier "EAID_B5C152CA_BCBB_4927_A552_A85DC18B475D" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:date .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/datummutatie> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "datumMutatie"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/datummutatie"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "datumMutatie"@nl ;
-    mim:type mim:Date ;
-    dcterms:identifier "EAID_2F0E4D6E_13F1_4eed_B0D1_A803DF8072B6" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:date .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geaccordeerd> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "geaccordeerd"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geaccordeerd"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "geaccordeerd"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_4F6037CB_E57D_4298_BB7E_609224B5E4E3" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geaccordeerddoor> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "geaccordeerdDoor"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geaccordeerddoor"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "geaccordeerdDoor"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_09627D60_CF83_439f_8BC7_CC95568B3DE4" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geaccordeerdop> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "geaccordeerdOp"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geaccordeerdop"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "geaccordeerdOp"@nl ;
-    mim:type mim:Date ;
-    dcterms:identifier "EAID_6C16640B_BC4D_4ce2_A0C1_985404675CC2" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:date .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geexporteerd> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "geexporteerd"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geexporteerd"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "geexporteerd"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_B9F044F3_E763_4178_8981_C19C0AD64BD2" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/gemuteerddoor> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "gemuteerdDoor"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/gemuteerddoor"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "gemuteerdDoor"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_CAB37C79_B1D6_4fd3_81F7_C69578B2B5DF" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/omschrijving> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "omschrijving"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/omschrijving"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "omschrijving"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_38D1822C_09BA_4e63_8328_A2278EE2265A" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/totaalbedrag> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "totaalbedrag"@nl ;
-    mim:eenheid [ ] ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/totaalbedrag"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "totaalbedrag"@nl ;
-    mim:type mim:Decimal ;
-    dcterms:identifier "EAID_A68DF304_513F_464c_82EC_8F8BB2D7A586" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:decimal .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/totaalbedraginclusief> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "totaalbedragInclusief"@nl ;
-    mim:eenheid [ ] ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/totaalbedraginclusief"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "totaalbedragInclusief"@nl ;
-    mim:type mim:Decimal ;
-    dcterms:identifier "EAID_0C4DCB1D_1B1A_4932_9EF4_357A41775021" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:decimal .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/vorderingnummer> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "vorderingnummer"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/vorderingnummer"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "vorderingnummer"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_B7BC20B2_3A44_415c_AA0F_D18814001162" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/aangemaakt-door> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "Aangemaakt_door"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/aangemaakt-door"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "Aangemaakt_door"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_1DE3FB69_FF6F_43db_8F16_7740D013B97C" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/aanmaakdatum> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "Aanmaakdatum"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/aanmaakdatum"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "Aanmaakdatum"@nl ;
-    mim:type mim:Date ;
-    dcterms:identifier "EAID_82EEA0BC_68AD_4b8f_A5C5_CCE7C5C129FB" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:date .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/bedrag-excl-btw> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "Bedrag_excl_btw"@nl ;
-    mim:eenheid [ ] ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/bedrag-excl-btw"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "Bedrag_excl_btw"@nl ;
-    mim:type mim:Decimal ;
-    dcterms:identifier "EAID_D868D538_3CF2_499c_8226_80C6279B0B1A" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:decimal .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/bedrag-incl-btw> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "Bedrag_incl_btw"@nl ;
-    mim:eenheid [ ] ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/bedrag-incl-btw"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "Bedrag_incl_btw"@nl ;
-    mim:type mim:Decimal ;
-    dcterms:identifier "EAID_697369C4_82AB_4fc5_986E_6AD37BC6F0F5" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:decimal .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/btwcategorie> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "Btwcategorie"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/btwcategorie"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "Btwcategorie"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_9FE5FFDF_9E3D_4645_AFBF_EC4B5FA7A75A" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/gemuteerd-door> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "Gemuteerd_door"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/gemuteerd-door"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "Gemuteerd_door"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_E60C7FE4_03BB_485f_9735_6EFF8B3B8962" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/mutatiedatum> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "Mutatiedatum"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/mutatiedatum"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "Mutatiedatum"@nl ;
-    mim:type mim:Date ;
-    dcterms:identifier "EAID_82F783E7_6F43_4e03_84B7_420A7DCF95A1" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:date .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/omschrijving> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "Omschrijving"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/omschrijving"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "Omschrijving"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_A13C0C9E_7BED_4562_AFF3_20E8FF6D01EB" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/periodiek> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "Periodiek"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/periodiek"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "Periodiek"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_6902877A_2497_4e3a_85E5_6889F2A83395" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/type> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "Type"@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/type"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:lengte "50" ;
-    mim:mogelijkGeenWaarde true ;
-    mim:naam "Type"@nl ;
-    mim:type mim:CharacterString ;
-    dcterms:identifier "EAID_47DD955D_D867_4899_960A_BBE3C73829AB" ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:range xsd:string .
-
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthaanvraagofmelding> a mim:Objecttype,
         owl:Class ;
     rdfs:label "VTHAanvraagOfMelding"@nl ;
@@ -6367,18 +6848,17 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
     rdfs:range xsd:string .
 
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening> a mim:Objecttype,
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/debiteur> a mim:Objecttype,
         owl:Class ;
-    rdfs:label "Heffingsverordening"@nl ;
-    mim:definitie "Een *heffingsverordening* is een door de gemeenteraad vastgestelde verordening die de **heffing en invordering van gemeentelijke belastingen en rechten** regelt, zoals afvalstoffenheffing, precariobelasting of marktgelden."@nl ;
-    mim:herkomstDefinitie "https://www.rijksoverheid.nl/onderwerpen/gemeenten/vraag-en-antwoord/welke-belastingen-heft-de-gemeente" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening"^^xsd:anyURI ;
+    rdfs:label "Debiteur"@nl ;
+    mim:definitie "Iemand aan wie een dienst of product geleverd is waardoor recht op een vergoeding is ontstaan"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/debiteur"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
-    mim:naam "Heffingsverordening"@nl ;
-    mim:toelichting "Gemeenten mogen alleen heffingen vaststellen binnen de kaders die de wet hen geeft. Een heffingsverordening bevat de regels over **welke belastingen of rechten worden geheven, wie belastingplichtig is, wat de maatstaf en tarieven zijn, en hoe invordering plaatsvindt**. Dit is de lokale juridische basis voor het innen van gemeentelijke heffingen waarvoor de gemeenteraad een verordening opstelt."@nl ;
-    dcterms:identifier "EAID_C29CCD49_04E2_44b4_A6B0_AD8B10552628" ;
-    rdfs:comment "Een *heffingsverordening* is een door de gemeenteraad vastgestelde verordening die de **heffing en invordering van gemeentelijke belastingen en rechten** regelt, zoals afvalstoffenheffing, precariobelasting of marktgelden."@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> .
+    mim:naam "Debiteur"@nl ;
+    dcterms:identifier "EAID_E74D0D46_66EB_4deb_A540_7AB08E95F956" ;
+    rdfs:comment "Iemand aan wie een dienst of product geleverd is waardoor recht op een vergoeding is ontstaan"@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> ;
+    rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/rechtspersoon> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/indiener> a mim:Objecttype,
         owl:Class ;
@@ -6391,6 +6871,21 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:comment "Persoon die meldiing of aanvraag doet"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/rechtspersoon> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Heffingsverordening"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening/datumbegingeldigheidverordening>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening/datumeindegeldigheidverordening> ;
+    mim:definitie "Een *heffingsverordening* is een door de gemeenteraad vastgestelde verordening die de **heffing en invordering van gemeentelijke belastingen en rechten** regelt, zoals afvalstoffenheffing, precariobelasting of marktgelden."@nl ;
+    mim:herkomstDefinitie "https://www.rijksoverheid.nl/onderwerpen/gemeenten/vraag-en-antwoord/welke-belastingen-heft-de-gemeente" ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsverordening"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Heffingsverordening"@nl ;
+    mim:toelichting "Gemeenten mogen alleen heffingen vaststellen binnen de kaders die de wet hen geeft. Een heffingsverordening bevat de regels over **welke belastingen of rechten worden geheven, wie belastingplichtig is, wat de maatstaf en tarieven zijn, en hoe invordering plaatsvindt**. Dit is de lokale juridische basis voor het innen van gemeentelijke heffingen waarvoor de gemeenteraad een verordening opstelt."@nl ;
+    dcterms:identifier "EAID_C29CCD49_04E2_44b4_A6B0_AD8B10552628" ;
+    rdfs:comment "Een *heffingsverordening* is een door de gemeenteraad vastgestelde verordening die de **heffing en invordering van gemeentelijke belastingen en rechten** regelt, zoals afvalstoffenheffing, precariobelasting of marktgelden."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/woonoverlastaanvraagofmelding> a mim:Objecttype,
         owl:Class ;
@@ -6491,18 +6986,6 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/aanvraagofmelding> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> a mim:Enumeratie,
-        owl:Class,
-        skos:ConceptScheme ;
-    rdfs:label "Heffingsoort"@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort"^^xsd:anyURI ;
-    mim:naam "Heffingsoort"@nl ;
-    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/leges>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/precario> ;
-    dcterms:identifier "EAID_356C8F59_3721_46d0_BCD0_C17B0130035C" ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:subClassOf skos:Concept .
-
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/subproducttype> a mim:Objecttype,
         owl:Class ;
     rdfs:label "SubProducttype"@nl ;
@@ -6533,6 +7016,20 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/status> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Status"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/status/datumstatusgezet>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/status/indicatieiaatstgezettestatus>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/status/statustoelichting> ;
+    mim:definitie "Een aanduiding van de stand van zaken van een zaak op basis van betekenisvol behaald resultaat voor de initiator van de zaak."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/status"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Status"@nl ;
+    dcterms:identifier "EAID_7C975D37_670B_405e_B825_924BCAFA74C7" ;
+    rdfs:comment "Een aanduiding van de stand van zaken van een zaak op basis van betekenisvol behaald resultaat voor de initiator van de zaak."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/betrokkene> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Betrokkene"@nl ;
@@ -6547,20 +7044,6 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:comment "Een SUBJECT, zijnde een NATUURLIJK PERSOON, NIET-NATUURLIJK PERSOON of VESTIGING, ORGANISATORISCHE EENHEID (binnen een vestiging van de zaak-behandelende niet-natuurlijk persoon), of MEDEWERKER (van die organisatorische eenheid) die een rol kan spelen bij een ZAAK."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/rechtspersoon> .
-
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/status> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "Status"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/status/datumstatusgezet>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/status/indicatieiaatstgezettestatus>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/status/statustoelichting> ;
-    mim:definitie "Een aanduiding van de stand van zaken van een zaak op basis van betekenisvol behaald resultaat voor de initiator van de zaak."@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/status"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "Status"@nl ;
-    dcterms:identifier "EAID_7C975D37_670B_405e_B825_924BCAFA74C7" ;
-    rdfs:comment "Een aanduiding van de stand van zaken van een zaak op basis van betekenisvol behaald resultaat voor de initiator van de zaak."@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/benoemdobject> a mim:Objecttype,
         owl:Class ;
@@ -6594,6 +7077,23 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     dcterms:identifier "EAID_03B4B3C0_3616_4ea2_A8B1_3D6754325F02" ;
     rdfs:comment "Een *producttype* is een categorie of variant van producten die dezelfde aard of kenmerken delen, waarmee producten binnen een groep worden ingedeeld op basis van gemeenschappelijke eigenschappen."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Factuurregel"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/aantal>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/bedragbtw>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/bedragexbtw>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/btwpercentage>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/nummer>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel/omschrijving> ;
+    mim:definitie "Een item op de factuur"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuurregel"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Factuurregel"@nl ;
+    dcterms:identifier "EAID_65E960EA_CC92_4af1_AF2B_B4625FA6AEA0" ;
+    rdfs:comment "Een item op de factuur"@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/statustype> a mim:Objecttype,
         owl:Class ;
@@ -6646,6 +7146,20 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/> ;
     rdfs:subClassOf skos:Concept .
 
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> a mim:Enumeratie,
+        owl:Class,
+        skos:ConceptScheme ;
+    rdfs:label "Heffingsoort"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort"^^xsd:anyURI ;
+    mim:naam "Heffingsoort"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/kadegelden>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/leges>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/precario>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/reclamebelasting> ;
+    dcterms:identifier "EAID_356C8F59_3721_46d0_BCD0_C17B0130035C" ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
+    rdfs:subClassOf skos:Concept .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/typeadresseerbaarobject> a mim:Enumeratie,
         owl:Class,
         skos:ConceptScheme ;
@@ -6658,40 +7172,6 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     dcterms:identifier "EAID_8C51DCF1_E81C_4590_88B2_EE5661B15F9A" ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
     rdfs:subClassOf skos:Concept .
-
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "Heffing"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/bedrag>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/code>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/datumindiening>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/gefactureerd>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/inrekening>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/nummer>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/runnummer> ;
-    mim:definitie "Een door de overheid opgelegde verplichting tot betaling"@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "Heffing"@nl ;
-    dcterms:identifier "EAID_B3371695_97AD_49d2_9AF1_15591B422007" ;
-    rdfs:comment "Een door de overheid opgelegde verplichting tot betaling"@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
-
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "Heffinggrondslag"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/bedrag>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/domein>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/hoofdstuk>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/omschrijving>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/paragraaf> ;
-    mim:definitie "De maatstaf waarop een belasting is gebaseerd, het bedrag op basis waarvan een bepaalde belasting wordt geheven of de premie voor sociale zekerheid wordt vastgesteld."@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "Heffinggrondslag"@nl ;
-    dcterms:identifier "EAID_3D2D5426_653C_485c_A99C_8AD933E76D78" ;
-    rdfs:comment "De maatstaf waarop een belasting is gebaseerd, het bedrag op basis waarvan een bepaalde belasting wordt geheven of de premie voor sociale zekerheid wordt vastgesteld."@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vomaanvraagofmelding> a mim:Objecttype,
         owl:Class ;
@@ -6716,6 +7196,27 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/aanvraagofmelding> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Factuur"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/betaalbaarper>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/betaaltermijn>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/code>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/datumfactuur>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragbtw>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurbedragexclusiefbtw>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/factuurstatus>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geaccordeerdop>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/geexporteerdop>,
+        <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur/omschrijving> ;
+    mim:definitie "Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten. Dit kan een inkoopfactuur (van een leverancier) of een verkoopfactuur (aan een debiteur, bijvoorbeeld voor leges) zijn."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/factuur"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Factuur"@nl ;
+    dcterms:identifier "EAID_E1DA56C3_6ECA_4ec9_8CF4_FC57E1C43102" ;
+    rdfs:comment "Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten. Dit kan een inkoopfactuur (van een leverancier) of een verkoopfactuur (aan een debiteur, bijvoorbeeld voor leges) zijn."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusnummeraanduiding> a mim:Enumeratie,
         owl:Class,
         skos:ConceptScheme ;
@@ -6730,28 +7231,45 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
     rdfs:subClassOf skos:Concept .
 
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel> a mim:Objecttype,
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak> a mim:Objecttype,
         owl:Class ;
-    rdfs:label "Vorderingregel"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/aangemaakt-door>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/aanmaakdatum>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/bedrag-excl-btw>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/bedrag-incl-btw>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/btwcategorie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/gemuteerd-door>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/mutatiedatum>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/omschrijving>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/periodiek>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel/type> ;
-    mim:definitie "Een *vorderingregel* is een afzonderlijke regel of entry in een gegevensset of lijst die een specifieke *vordering* beschrijft, inclusief kenmerken zoals de omvang, datum, type en status van de vordering."@nl ;
-    mim:herkomstDefinitie "https://incasso.nl/wiki/incassotermen/wat-is-een-vordering" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vorderingregel"^^xsd:anyURI ;
+    rdfs:label "VTHzaak"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/behandelaar>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/bevoegdgezag>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/prioritering>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/teambehandelaar>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/uitvoerendeinstantie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/verkamering> ;
+    mim:definitie "Een *VTHzaak* is een zaak of dossier binnen de gemeentelijke administratie die betrekking heeft op **vergunningverlening, toezicht en handhaving (VTH)** van regels en voorschriften in de fysieke leefomgeving."@nl ;
+    mim:herkomstDefinitie "Model VTH uit het Gemeentelijk Gegevensmodel (GEMMA/GBI), waarin *VTH* staat voor Vergunning, Toezicht en Handhaving en gekoppeld is aan de registratie van bijbehorende aanvragen of meldingen." ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
-    mim:naam "Vorderingregel"@nl ;
-    mim:toelichting "In administratieve en financiële gegevensverzamelingen (zoals lijsten van terugvorderingen in het sociaal domein) vormt een *vorderingregel* een enkele record waarin alle relevante gegevens van één specifieke vordering staan. Dit kan bijvoorbeeld betrekking hebben op de terugvordering van ten onrechte betaalde bijstand, boetes of andere openstaande schulden. Elke regel bevat de attributen die nodig zijn voor identificatie, berekening en verwerking van die vordering in administratieve of rapportagedoeleinden."@nl ;
-    dcterms:identifier "EAID_E2B83F97_FDFD_4876_9E66_23D79D4A4C03" ;
-    rdfs:comment "Een *vorderingregel* is een afzonderlijke regel of entry in een gegevensset of lijst die een specifieke *vordering* beschrijft, inclusief kenmerken zoals de omvang, datum, type en status van de vordering."@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> .
+    mim:naam "VTHzaak"@nl ;
+    mim:toelichting "*VTH* staat voor *Vergunningverlening, Toezicht en Handhaving*, de samenhangende taken waarmee gemeenten (en bevoegde overheden) controleren of activiteiten voldoen aan wettelijke eisen, vergunningen verlenen, toezicht houden en handhavend optreden bij overtredingen van regels. Een *VTHzaak* is het **geautomatiseerde of administratieve traject** waarin een specifieke melding, aanvraag, controle, overtreding of handhavingsactie wordt behandeld en geregistreerd. Dit kan bijvoorbeeld gaan over een omgevingsvergunning, een melding van overtreding, inspectieresultaten of een handhavingsbesluit in het kader van het omgevings-, milieu- of bouwrecht."@nl ;
+    dcterms:identifier "EAID_88AF7A2E_C508_464a_AD22_DD9B156D570D" ;
+    rdfs:comment "Een *VTHzaak* is een zaak of dossier binnen de gemeentelijke administratie die betrekking heeft op **vergunningverlening, toezicht en handhaving (VTH)** van regels en voorschriften in de fysieke leefomgeving."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
+    rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaak> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Heffing"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalopgegeven>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalvastgesteld>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/bedrag>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/code>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/datumindiening>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/gefactureerd>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/inrekening>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/nummer>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/runnummer> ;
+    mim:definitie "Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor één zaak, op basis van een heffinggrondslag."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Heffing"@nl ;
+    dcterms:identifier "EAID_B3371695_97AD_49d2_9AF1_15591B422007" ;
+    rdfs:comment "Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor één zaak, op basis van een heffinggrondslag."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/inspectie> a mim:Objecttype,
         owl:Class ;
@@ -6817,26 +7335,6 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:comment "Een NATUURLIJK PERSOON of een NIET-NATUURLIJK PERSOON"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "VTHzaak"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/behandelaar>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/bevoegdgezag>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/prioritering>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/teambehandelaar>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/uitvoerendeinstantie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak/verkamering> ;
-    mim:definitie "Een *VTHzaak* is een zaak of dossier binnen de gemeentelijke administratie die betrekking heeft op **vergunningverlening, toezicht en handhaving (VTH)** van regels en voorschriften in de fysieke leefomgeving."@nl ;
-    mim:herkomstDefinitie "Model VTH uit het Gemeentelijk Gegevensmodel (GEMMA/GBI), waarin *VTH* staat voor Vergunning, Toezicht en Handhaving en gekoppeld is aan de registratie van bijbehorende aanvragen of meldingen." ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "VTHzaak"@nl ;
-    mim:toelichting "*VTH* staat voor *Vergunningverlening, Toezicht en Handhaving*, de samenhangende taken waarmee gemeenten (en bevoegde overheden) controleren of activiteiten voldoen aan wettelijke eisen, vergunningen verlenen, toezicht houden en handhavend optreden bij overtredingen van regels. Een *VTHzaak* is het **geautomatiseerde of administratieve traject** waarin een specifieke melding, aanvraag, controle, overtreding of handhavingsactie wordt behandeld en geregistreerd. Dit kan bijvoorbeeld gaan over een omgevingsvergunning, een melding van overtreding, inspectieresultaten of een handhavingsbesluit in het kader van het omgevings-, milieu- of bouwrecht."@nl ;
-    dcterms:identifier "EAID_88AF7A2E_C508_464a_AD22_DD9B156D570D" ;
-    rdfs:comment "Een *VTHzaak* is een zaak of dossier binnen de gemeentelijke administratie die betrekking heeft op **vergunningverlening, toezicht en handhaving (VTH)** van regels en voorschriften in de fysieke leefomgeving."@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaak> .
-
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/bevinding> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Bevinding"@nl ;
@@ -6861,30 +7359,25 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:comment "Een *bevinding* is de uitkomst van een waarneming of onderzoek die aangeeft wat is geconstateerd bij beoordeling of inspectie."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering> a mim:Objecttype,
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag> a mim:Objecttype,
         owl:Class ;
-    rdfs:label "Vordering"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/aangemaaktdoor>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/bedragbtw>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/datumaanmaak>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/datummutatie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geaccordeerd>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geaccordeerddoor>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geaccordeerdop>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/geexporteerd>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/gemuteerddoor>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/omschrijving>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/totaalbedrag>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/totaalbedraginclusief>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering/vorderingnummer> ;
-    mim:definitie "Een *vordering* is een juridisch recht dat een schuldeiser heeft om van een andere partij (schuldenaar) een prestatie te ontvangen, zoals een geldbedrag, levering van goederen of uitvoering van een dienst."@nl ;
-    mim:herkomstDefinitie "https://incasso.nl/wiki/incassotermen/wat-is-een-vordering" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vordering"^^xsd:anyURI ;
+    rdfs:label "Heffinggrondslag"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/artikel>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/artikeltype>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/bedrag>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/domein>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/eenheid>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/externecode>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/hoofdstuk>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/omschrijving>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/paragraaf>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag/tarief> ;
+    mim:definitie "De maatstaf waarop een belasting is gebaseerd, het bedrag op basis waarvan een bepaalde belasting wordt geheven of de premie voor sociale zekerheid wordt vastgesteld."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffinggrondslag"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
-    mim:naam "Vordering"@nl ;
-    mim:toelichting "In de juridische context verwijst een vordering naar de **eis of aanspraak** die een persoon of organisatie tegenover een ander heeft op grond van een overeenkomst, wettelijke verplichting of andere rechtsgrond. Een vordering kan bestaan uit geld, goederen of diensten en ontstaat vaak omdat een prestatie is verricht of doordat schadevergoeding wordt gevorderd. Zodra de schuldenaar verplicht is tot de prestatie, is de vordering **opeisbaar** en kan deze eventueel via incasso of rechtsgang worden afgedwongen."@nl ;
-    dcterms:identifier "EAID_341942C1_0F72_4e13_ADD1_235805BB81C0" ;
-    rdfs:comment "Een *vordering* is een juridisch recht dat een schuldeiser heeft om van een andere partij (schuldenaar) een prestatie te ontvangen, zoals een geldbedrag, levering van goederen of uitvoering van een dienst."@nl ;
+    mim:naam "Heffinggrondslag"@nl ;
+    dcterms:identifier "EAID_3D2D5426_653C_485c_A99C_8AD933E76D78" ;
+    rdfs:comment "De maatstaf waarop een belasting is gebaseerd, het bedrag op basis waarvan een bepaalde belasting wordt geheven of de premie voor sociale zekerheid wordt vastgesteld."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/nummeraanduiding> a mim:Objecttype,
@@ -6914,6 +7407,50 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:comment "Een nummeraanduiding is een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een verblijfsobject, een standplaats of een ligplaats."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Medewerker"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/achternaam>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/datumindienst>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/datumuitdienst>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/emailadres>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/extern>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/functie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/geslachtsaanduiding>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/medewerkeridentificatie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/medewerkertoelichting>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/roepnaam>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/telefoonnummer>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/voorletters>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/voorvoegselachternaam> ;
+    mim:definitie "Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Medewerker"@nl ;
+    dcterms:identifier "EAID_16EB3936_03CB_4854_9CD8_9F0911EEA51B" ;
+    rdfs:comment "Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Object"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/adresbuitenland>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/domein>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/geometrie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/identificatie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/indicatierisico>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/kadastraleaanduiding>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/naam>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/objecttype>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/toelichting> ;
+    mim:definitie "Het OBJECT waarop een ZAAK betrekking kan hebben zijnde één of meer voorkomens van de in het RSGB en het RGBZ onderscheiden objecttypen."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Object"@nl ;
+    dcterms:identifier "EAID_91F9D39E_0322_42c6_AE7F_5027B36F3EC3" ;
+    rdfs:comment "Het OBJECT waarop een ZAAK betrekking kan hebben zijnde één of meer voorkomens van de in het RSGB en het RGBZ onderscheiden objecttypen."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaaktype> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Zaaktype"@nl ;
@@ -6935,26 +7472,6 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     mim:naam "Zaaktype"@nl ;
     dcterms:identifier "EAID_7210A379_17EE_4143_A106_ECD9414B2A0D" ;
     rdfs:comment "Generieke aanduiding van de aard van een zaak"@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
-
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "Object"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/adresbuitenland>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/domein>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/geometrie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/identificatie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/indicatierisico>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/kadastraleaanduiding>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/naam>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/objecttype>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object/toelichting> ;
-    mim:definitie "Het OBJECT waarop een ZAAK betrekking kan hebben zijnde één of meer voorkomens van de in het RSGB en het RGBZ onderscheiden objecttypen."@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/object"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "Object"@nl ;
-    dcterms:identifier "EAID_91F9D39E_0322_42c6_AE7F_5027B36F3EC3" ;
-    rdfs:comment "Het OBJECT waarop een ZAAK betrekking kan hebben zijnde één of meer voorkomens van de in het RSGB en het RGBZ onderscheiden objecttypen."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/kadastraleonroerendezaak> a mim:Objecttype,

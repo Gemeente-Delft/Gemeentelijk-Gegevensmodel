@@ -1563,11 +1563,11 @@ gekozen doorlooptijd. Dit is datum plan, datum beschikking, datum afsluiten proc
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatumgepland"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_93499A8A_FB74_4265_80A9_375E03FA35A8" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/generiek-jeugd-en-wmo/jeugd-en-wmo-generiek/verplichting-wmo-jeugd> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/generiek-jeugd-en-wmo/jeugd-en-wmo-generiek/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/generiek-jeugd-en-wmo/jeugd-en-wmo-generiek/verplichting-wmo-jeugd/feitelijke-einddatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1582,11 +1582,11 @@ gekozen doorlooptijd. Dit is datum plan, datum beschikking, datum afsluiten proc
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Feitelijke Einddatum"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_BBDE5037_4E83_4346_A963_CD38188D04E7" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/generiek-jeugd-en-wmo/jeugd-en-wmo-generiek/verplichting-wmo-jeugd> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/generiek-jeugd-en-wmo/jeugd-en-wmo-generiek/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/generiek-jeugd-en-wmo/jeugd-en-wmo-generiek/verplichting-wmo-jeugd/jaar> a mim:Attribuutsoort,
         owl:DatatypeProperty ;

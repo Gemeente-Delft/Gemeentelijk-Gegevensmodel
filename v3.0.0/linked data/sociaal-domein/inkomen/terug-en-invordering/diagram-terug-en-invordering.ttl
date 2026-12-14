@@ -726,6 +726,50 @@
     skos:prefLabel "Nee"@nl ;
     skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/ambtshalve> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> ;
+    rdfs:label "Ambtshalve"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/ambtshalve"^^xsd:anyURI ;
+    mim:naam "Ambtshalve"@nl ;
+    dcterms:identifier "EAID_3365737F_B073_4808_A516_1483863E9FD3" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> ;
+    skos:prefLabel "Ambtshalve"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/beleid-nette-betaling-gedurende-afgesproken-periode> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> ;
+    rdfs:label "Beleid - Nette betaling gedurende afgesproken periode"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/beleid-nette-betaling-gedurende-afgesproken-periode"^^xsd:anyURI ;
+    mim:naam "Beleid - Nette betaling gedurende afgesproken periode"@nl ;
+    dcterms:identifier "EAID_D5E15678_3B02_4F95_9F60_9BE4DFC33448" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> ;
+    skos:prefLabel "Beleid - Nette betaling gedurende afgesproken periode"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/beleid-overig> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> ;
+    rdfs:label "Beleid - Overig"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/beleid-overig"^^xsd:anyURI ;
+    mim:naam "Beleid - Overig"@nl ;
+    dcterms:identifier "EAID_B2BB8C41_6FEF_4D13_819F_EE098C6648A7" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> ;
+    skos:prefLabel "Beleid - Overig"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/externe-reden-schuldsanering> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> ;
+    rdfs:label "Externe reden (schuldsanering)"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/externe-reden-schuldsanering"^^xsd:anyURI ;
+    mim:naam "Externe reden (schuldsanering)"@nl ;
+    dcterms:identifier "EAID_3886519C_8CC6_4688_9129_E60E77A76D94" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> ;
+    skos:prefLabel "Externe reden (schuldsanering)"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossing/aflossingskenmerk> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Aflossingskenmerk"@nl ;
@@ -748,6 +792,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossing/bedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Bedrag"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossing/bedrag"^^xsd:anyURI ;
@@ -756,13 +801,14 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Bedrag"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Decimal ;
     dcterms:identifier "EAID_CE88C09F_1827_4891_9BBF_6506FF4B9303" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossing> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:decimal .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossing/boekingsdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -777,11 +823,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Boekingsdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_C111FC35_8811_42F7_88DF_C001FF412050" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossing> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossing/ontvangstdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -796,15 +842,16 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Ontvangstdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_0C25BE94_A305_4EEF_B19F_F697B5D4061E" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossing> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsafspraak/bedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Bedrag"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsafspraak/bedrag"^^xsd:anyURI ;
@@ -813,13 +860,14 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Bedrag"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Decimal ;
     dcterms:identifier "EAID_A39D4EB5_8BAA_4791_B563_3AF07140ECC3" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsafspraak> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:decimal .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsafspraak/einddatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -834,11 +882,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_E571E08E_25D3_437A_A4A8_105506772517" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsafspraak> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsafspraak/indicatie-inclusief-vakantiegeld> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -891,11 +939,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Startdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_8900CB18_EA10_43AF_987F_A8799CD327FE" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsafspraak> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsplan/aflossingskenmerk> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -929,11 +977,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Einddatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_0681A6C4_E88E_4054_8136_8AEC2AF0169D" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsplan> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsplan/startdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -948,11 +996,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Startdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_879A7335_C4A1_4F30_AD28_D70525172E32" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsplan> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/afschrijving/aanmaakdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -986,11 +1034,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Reden afschrijving"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_F210833D_AA4A_495D_856B_040867ABB11B" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/afschrijving> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/betaalcomponent/bedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1016,7 +1064,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/betaalcomponent/boekingsdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Boekingsdatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/betaalcomponent/boekingsdatum"^^xsd:anyURI ;
@@ -1025,14 +1072,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Boekingsdatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_886BAAEB_6CC6_46FD_834C_047093C9EFB6" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/betaalcomponent> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/conservatoir-beslag/aanvraagdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1096,7 +1142,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/correctie/boekingsdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Boekingsdatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/correctie/boekingsdatum"^^xsd:anyURI ;
@@ -1105,14 +1150,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Boekingsdatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_3FB2F2C9_B4F9_4E80_886B_588FA5DFF8B1" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/correctie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/correctie/reden> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -2419,11 +2463,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Opvoerdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_AF5302E4_CFC7_4BA4_8FD1_182660BFA0D4" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/debiteur> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/debiteur/soort-debiteur> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -2514,11 +2558,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Verzoekdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_E9297A6D_6757_4DB5_B078_5935A3CE78B6" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/interventieverzoek> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/invorderingsbasis/aflossingscapaciteit> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -2603,7 +2647,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/invorderingsbasis/vaststeldatum-aflossingscapaciteit> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Vaststeldatum aflossingscapaciteit"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/invorderingsbasis/vaststeldatum-aflossingscapaciteit"^^xsd:anyURI ;
@@ -2612,19 +2655,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Vaststeldatum aflossingscapaciteit"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_12B62AA6_2988_4DFC_B22F_266D083991FD" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/invorderingsbasis> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/invorderingsbasis/vaststeldatum-beslagvrije-voet> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Vaststeldatum beslagvrije voet"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/invorderingsbasis/vaststeldatum-beslagvrije-voet"^^xsd:anyURI ;
@@ -2633,19 +2674,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Vaststeldatum beslagvrije voet"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_C2928694_F32F_46B6_B518_460EAB3556B6" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/invorderingsbasis> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/invorderingsbasis/vaststeldatum-invorderingsmogelijkheid> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Vaststeldatum invorderingsmogelijkheid"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/invorderingsbasis/vaststeldatum-invorderingsmogelijkheid"^^xsd:anyURI ;
@@ -2654,14 +2693,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Vaststeldatum invorderingsmogelijkheid"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_781E3360_4838_4403_9FD1_F3FE0CA8B1AD" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/invorderingsbasis> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/krediethypotheek/bedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -2687,7 +2725,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/krediethypotheek/vestigingsdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Vestigingsdatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/krediethypotheek/vestigingsdatum"^^xsd:anyURI ;
@@ -2696,14 +2733,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Vestigingsdatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_795B58C1_A47B_4EF9_A839_CDCEC8CDB660" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/krediethypotheek> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/kwijtschelding/bedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -2729,7 +2765,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/kwijtschelding/boekingsdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Boekingsdatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/kwijtschelding/boekingsdatum"^^xsd:anyURI ;
@@ -2738,19 +2773,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Boekingsdatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_2BEE3AA8_376E_4FC2_AF6E_7A18868BD886" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/kwijtschelding> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/kwijtschelding/reden> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
+        owl:ObjectProperty ;
     rdfs:label "Reden"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/kwijtschelding/reden"^^xsd:anyURI ;
@@ -2759,14 +2792,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Reden"@nl ;
-    mim:type mim:Decimal ;
+    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> ;
     dcterms:identifier "EAID_46D56291_47F4_4F1C_9B6F_5A6DBE4176EC" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/kwijtschelding> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/leenbijstand/aflossingskenmerk> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -2790,6 +2822,7 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/leenbijstand/bedrag> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Bedrag"@nl ;
+    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/leenbijstand/bedrag"^^xsd:anyURI ;
@@ -2798,13 +2831,14 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
+    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Bedrag"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Decimal ;
     dcterms:identifier "EAID_6610AF69_4DC9_4900_96C2_B4083907F5B7" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/leenbijstand> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:decimal .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/leenbijstand/boekingsdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -2819,11 +2853,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Boekingsdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_46E54340_C2A8_4E6C_9DB5_F406329D6857" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/leenbijstand> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/leenbijstand/ontvangstdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -2838,11 +2872,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Ontvangstdatum"@nl ;
-    mim:type mim:CharacterString ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_213E2979_209E_4846_B03C_C9F64AD32863" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/leenbijstand> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:string .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/rechtmaand/boekjaar> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -2925,7 +2959,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/restitutie/betaaldatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Betaaldatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/restitutie/betaaldatum"^^xsd:anyURI ;
@@ -2934,19 +2967,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Betaaldatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_F3E69C32_28F2_4388_A312_E14C6C2A46FF" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/restitutie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/restitutie/boekingsdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Boekingsdatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/restitutie/boekingsdatum"^^xsd:anyURI ;
@@ -2955,14 +2986,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Boekingsdatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_4C25CB47_7B36_4F97_BD21_A01ED24228AF" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/restitutie> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/terugvorderingsverzoek/aanmaakdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -3091,11 +3121,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Priotype"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_07670AC3_69EE_4F56_8455_3F6ED7F8F3D8" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/terugvorderingsverzoek> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/terugvorderingsverzoek/regeling> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -3235,7 +3265,6 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering/boekingsdatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Boekingsdatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering/boekingsdatum"^^xsd:anyURI ;
@@ -3244,19 +3273,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Boekingsdatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_6A2EEDA0_51D3_4474_A6C7_47ABE8F153A5" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering/motivatie-vermindering> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Motivatie vermindering"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering/motivatie-vermindering"^^xsd:anyURI ;
@@ -3265,19 +3292,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Motivatie vermindering"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_2CE7AEAD_2E23_4CB3_B9DC_CA5DF82389AF" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering/vaststeldatum> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Vaststeldatum"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering/vaststeldatum"^^xsd:anyURI ;
@@ -3286,19 +3311,17 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Vaststeldatum"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_512C5DA1_9CCD_4FAB_BAEB_0943CE4F6176" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering/verminderingtype> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "Verminderingtype"@nl ;
-    mim:eenheid [ ] ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering/verminderingtype"^^xsd:anyURI ;
@@ -3307,14 +3330,13 @@
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
-    mim:lengte "10,2" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Verminderingtype"@nl ;
-    mim:type mim:Decimal ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_6ADAF3E4_687F_4F42_9AE6_667F2CD531E8" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vermindering-terugvordering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:decimal .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering/categorie> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -3355,7 +3377,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering/periode-einddatum> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Periode einddatum"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -3367,14 +3389,14 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Periode einddatum"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_F48B9436_C3E6_47D6_A441_214ED94AC9F5" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering/periode-startdatum> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Periode startdatum"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -3386,14 +3408,14 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Periode startdatum"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_FD50AC53_71ED_45FB_B526_3643CD409BCC" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering/priotype> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Priotype"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -3405,11 +3427,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Priotype"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_A7CB0091_812D_4157_83A9_E9559EF0A1F4" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering/regeling> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -3431,7 +3453,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/regeling> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering/stuitingsvoortgangsindicator> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Stuitingsvoortgangsindicator"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -3443,11 +3465,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Stuitingsvoortgangsindicator"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_1EE73210_EC40_4525_87DA_8D63B4D47C2E" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering/subcategorie> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -3488,7 +3510,7 @@
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/normafwijking/datatypes/stdindjn> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering/vaststeldatum-terugvordering> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Vaststeldatum terugvordering"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -3500,14 +3522,14 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Vaststeldatum terugvordering"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_D12AA7E1_56C5_4E3B_B388_5119280247B2" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering/verjaringsdatum> a mim:Attribuutsoort,
-        owl:ObjectProperty ;
+        owl:DatatypeProperty ;
     rdfs:label "Verjaringsdatum"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
@@ -3519,11 +3541,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Verjaringsdatum"@nl ;
-    mim:type <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> ;
+    mim:type mim:Date ;
     dcterms:identifier "EAID_179EED91_D480_4BD4_8E0F_055B3F103F78" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/datatypes/categorieanderinkomen> .
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vordering/verwerkingsstatus> a mim:Attribuutsoort,
         owl:ObjectProperty ;
@@ -3595,11 +3617,11 @@
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "Priotype"@nl ;
-    mim:type mim:Date ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_B202DD63_8B35_4BE4_BA18_9B08A056A10D" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/vorderingscomponent> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> ;
-    rdfs:range xsd:date .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/boetevordering> a mim:Objecttype,
         owl:Class ;
@@ -3971,6 +3993,20 @@
     dcterms:identifier "EAID_101157F7_7852_102E_7547_2698B55B6FF8" ;
     rdfs:comment "Het vorderingsverzoek is de handshake tussen een voorliggend proces en de bedrijfsfunctie Terug- en Invorderen. In het kader van een bepaalde regeling is geconstateerd dat een zeker bedrag terug moet worden gevorderd. Dit wordt her gemakshalve het voorliggende proces genoemd. Het voorliggende proces moet de juiste, noodzakelijke en voldoende gegevens toeleveren aan Terug- en invorderen opdat het verzoek tot terugvorderen in behandeling kan worden genomen.Het vorderingsverzoek start een terugvorderingszaak. Op basis van de voortgang van die zaak kan het verzoekende voorliggende proces op de hoogte worden gehouden van de voortgang via zaakstatusinformatie."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering> a mim:Enumeratie,
+        owl:Class,
+        skos:ConceptScheme ;
+    rdfs:label "RedenKwijtscheldingVordering"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering"^^xsd:anyURI ;
+    mim:naam "RedenKwijtscheldingVordering"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/ambtshalve>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/beleid-nette-betaling-gedurende-afgesproken-periode>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/beleid-overig>,
+        <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/redenkwijtscheldingvordering/externe-reden-schuldsanering> ;
+    dcterms:identifier "EAID_63ede881_e81f_4445_9e93_7180d30a2390" ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/reden-aanvraag/datatypes/> ;
+    rdfs:subClassOf skos:Concept .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inkomen/terug-en-invordering/aflossingsafspraak> a mim:Objecttype,
         owl:Class ;

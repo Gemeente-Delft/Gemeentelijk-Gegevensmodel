@@ -46,7 +46,7 @@ Het model 'Model Organisatie' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-13 15:49:09 |
-    | modified | 2025-12-22 15:26:59 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0E19C86B\_9088\_41bd\_9DD0\_15094426570E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -61,7 +61,7 @@ Attributen van objecttype Programma
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
+| naam | CharacterString |  |
 
 
 
