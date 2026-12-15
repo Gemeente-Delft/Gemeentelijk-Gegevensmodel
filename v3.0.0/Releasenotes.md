@@ -25,10 +25,10 @@ Telling over het hele EA-bestand.
 | | v2.5.1 | v3.0.0 |
 |---|---:|---:|
 | Objecttypen (klassen) | 1.000 | 1.511 |
-| Attributen | 4.618 | 5.830 |
+| Attributen | 4.618 | 5.833 |
 | Enumeraties | 389 | 838 |
 | Enumeratiewaarden | 4.235 | 9.714 |
-| Relaties (associaties) | 1.027 | 1.470 |
+| Relaties (associaties) | 1.027 | 1.467 |
 | Generalisaties | 305 | 884 |
 | Diagrammen | 254 | 249 |
 | Attributen zonder GUID | 787 | 0 |
@@ -49,6 +49,9 @@ De groei komt vooral uit IMBOR 2025.
   attributen *id* in Model ICT zijn verwijderd: technische sleutels horen niet in het informatiemodel.
 - **Typen gekoppeld.** 222 attributen hadden alleen de naam van hun type als tekst. Ze zijn nu gekoppeld aan de
   enumeratie of klasse met die naam.
+- **Volledig MIM-profiel.** Elk objecttype, attribuut en elke relatie heeft het profiel VNGR SIM+Grouping NL.
+  Drie relaties van een klasse naar een enumeratie zijn attributen geworden, omdat een relatie in MIM twee
+  objecttypen verbindt: *GebouwdObject.gebruiksdoel*, *Klantcontact.soort* en *Heffing.soort*.
 - **Overzichtsdiagrammen** van een model heten nu *View \<model\>*, bijvoorbeeld *View BAG* en *View Subsidies*.
 
 ## IMBOR 2025

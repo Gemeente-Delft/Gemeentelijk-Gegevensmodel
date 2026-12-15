@@ -2998,6 +2998,26 @@ Zie verder de toelichting in de BAG."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range xsd:integer .
 
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/soort> a mim:Attribuutsoort,
+        owl:ObjectProperty ;
+    rdfs:label "soort"@nl ;
+    mim:datumOpname "2026-12-15"^^xsd:date ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/soort"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "soort"@nl ;
+    mim:type <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> ;
+    dcterms:identifier "EAID_E6949168_B922_5677_85DD_4CA677E8CED3" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker/achternaam> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "achternaam"@nl ;
@@ -7146,20 +7166,6 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/> ;
     rdfs:subClassOf skos:Concept .
 
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> a mim:Enumeratie,
-        owl:Class,
-        skos:ConceptScheme ;
-    rdfs:label "Heffingsoort"@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort"^^xsd:anyURI ;
-    mim:naam "Heffingsoort"@nl ;
-    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/kadegelden>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/leges>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/precario>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/reclamebelasting> ;
-    dcterms:identifier "EAID_356C8F59_3721_46d0_BCD0_C17B0130035C" ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:subClassOf skos:Concept .
-
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/typeadresseerbaarobject> a mim:Enumeratie,
         owl:Class,
         skos:ConceptScheme ;
@@ -7231,6 +7237,20 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
     rdfs:subClassOf skos:Concept .
 
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> a mim:Enumeratie,
+        owl:Class,
+        skos:ConceptScheme ;
+    rdfs:label "Heffingsoort"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort"^^xsd:anyURI ;
+    mim:naam "Heffingsoort"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/kadegelden>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/leges>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/precario>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/reclamebelasting> ;
+    dcterms:identifier "EAID_356C8F59_3721_46d0_BCD0_C17B0130035C" ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
+    rdfs:subClassOf skos:Concept .
+
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak> a mim:Objecttype,
         owl:Class ;
     rdfs:label "VTHzaak"@nl ;
@@ -7250,26 +7270,6 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     rdfs:comment "Een *VTHzaak* is een zaak of dossier binnen de gemeentelijke administratie die betrekking heeft op **vergunningverlening, toezicht en handhaving (VTH)** van regels en voorschriften in de fysieke leefomgeving."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaak> .
-
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "Heffing"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalopgegeven>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalvastgesteld>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/bedrag>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/code>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/datumindiening>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/gefactureerd>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/inrekening>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/nummer>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/runnummer> ;
-    mim:definitie "Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor één zaak, op basis van een heffinggrondslag."@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "Heffing"@nl ;
-    dcterms:identifier "EAID_B3371695_97AD_49d2_9AF1_15591B422007" ;
-    rdfs:comment "Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor één zaak, op basis van een heffinggrondslag."@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/inspectie> a mim:Objecttype,
         owl:Class ;
@@ -7312,6 +7312,27 @@ ONROERENDE ZAAK gelegen is."""@nl ;
     mim:naam "Besluit"@nl ;
     dcterms:identifier "EAID_AFB100D2_8C68_4488_8949_13E945D15920" ;
     rdfs:comment "Een na overweging of beraadslaging vastgestelde beslissing voor een individueel of concreet geval."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Heffing"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalopgegeven>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalvastgesteld>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/bedrag>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/code>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/datumindiening>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/gefactureerd>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/inrekening>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/nummer>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/runnummer>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/soort> ;
+    mim:definitie "Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor één zaak, op basis van een heffinggrondslag."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Heffing"@nl ;
+    dcterms:identifier "EAID_B3371695_97AD_49d2_9AF1_15591B422007" ;
+    rdfs:comment "Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor één zaak, op basis van een heffinggrondslag."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/rechtspersoon> a mim:Objecttype,

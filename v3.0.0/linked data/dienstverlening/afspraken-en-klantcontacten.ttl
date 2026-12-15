@@ -4,6 +4,7 @@
 @prefix mim: <http://modellen.mim-standaard.nl/def/mim#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/balieafspraak/betreft> a mim:Relatiesoort,
@@ -916,6 +917,61 @@
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/> ;
     rdfs:range xsd:string .
 
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/balie> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    rdfs:label "balie"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/balie"^^xsd:anyURI ;
+    mim:naam "balie"@nl ;
+    dcterms:identifier "EAID_064280BB_6C21_44eb_97C9_B9D890EBE5C4" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    skos:prefLabel "balie"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/brief> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    rdfs:label "brief"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/brief"^^xsd:anyURI ;
+    mim:naam "brief"@nl ;
+    dcterms:identifier "EAID_FA2B50CB_6498_4b1a_BCE2_E42610C150E3" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    skos:prefLabel "brief"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/internet> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    rdfs:label "internet"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/internet"^^xsd:anyURI ;
+    mim:naam "internet"@nl ;
+    dcterms:identifier "EAID_7E43760C_CB26_4cdc_B216_9F1C0330FDB6" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    skos:prefLabel "internet"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/selfserviceloket> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    rdfs:label "selfserviceloket"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/selfserviceloket"^^xsd:anyURI ;
+    mim:naam "selfserviceloket"@nl ;
+    dcterms:identifier "EAID_732A3C17_312F_4c2a_BA59_A89E11912217" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    skos:prefLabel "selfserviceloket"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/telefonisch> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    rdfs:label "telefonisch"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/telefonisch"^^xsd:anyURI ;
+    mim:naam "telefonisch"@nl ;
+    dcterms:identifier "EAID_C9CE1C14_C173_405a_93B4_F8F8B8D4DCA1" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    skos:prefLabel "telefonisch"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/eindtijd> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "eindtijd"@nl ;
@@ -977,6 +1033,26 @@ Bij digitaal klantcontact (het indienen van een webformulier) zijn start- en ein
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/soort> a mim:Attribuutsoort,
+        owl:ObjectProperty ;
+    rdfs:label "soort"@nl ;
+    mim:datumOpname "2026-12-15"^^xsd:date ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/soort"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..*" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "soort"@nl ;
+    mim:type <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    dcterms:identifier "EAID_7D0BCD02_47B0_5D13_BB1C_D9E46C72F408" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/starttijd> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -1930,6 +2006,21 @@ gescheiden."""@nl ;
     rdfs:comment "De telefoontgesprekken zijn alle keren dat iemand naar de gemeente belt en het telefoonsysteem neemt deze telefoongesprekken aan. Ongeacht of iemand daarna ophangt, door het systeem uit de wachtrij wordt gezet, doorverbonden wordt met een derde partij of er werkelijk wordt opgenomen."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> a mim:Enumeratie,
+        owl:Class,
+        skos:ConceptScheme ;
+    rdfs:label "Soorten Klantcontact"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact"^^xsd:anyURI ;
+    mim:naam "Soorten Klantcontact"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/balie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/brief>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/internet>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/selfserviceloket>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/telefonisch> ;
+    dcterms:identifier "EAID_D2F0A41E_E49A_4d27_B0A2_DEF81C612A5B" ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/> ;
+    rdfs:subClassOf skos:Concept .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/medewerker> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Medewerker"@nl ;
@@ -1954,28 +2045,6 @@ gescheiden."""@nl ;
     rdfs:comment "Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "Klantcontact"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/eindtijd>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/kanaal>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/notitie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/starttijd>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/tijdsduur>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/toelichting>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/wachttijdtotaal> ;
-    mim:definitie """Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden.
-
-Hetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, dat zijn alle telefoontjes die werkelijk met een medewerker (of een gedelegeerde) hebben plaatsgevonden (soms zelfs meerdere binnen 1 telefoontje)."""@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "Klantcontact"@nl ;
-    dcterms:identifier "EAID_A3DAD553_0E55_4256_824B_CDB5E12CB545" ;
-    rdfs:comment """Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden.
-
-Hetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, dat zijn alle telefoontjes die werkelijk met een medewerker (of een gedelegeerde) hebben plaatsgevonden (soms zelfs meerdere binnen 1 telefoontje)."""@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
-
 <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/balieafspraak> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Balieafspraak"@nl ;
@@ -1997,6 +2066,29 @@ Hetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, 
     dcterms:identifier "EAID_631FEEF1_88D3_4d18_ADB2_BF999068493E" ;
     rdfs:comment "Balieafspraken zijn afspraken voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden of gaat plaatsvinden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/dienstverlening/> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Klantcontact"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/eindtijd>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/kanaal>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/notitie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/soort>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/starttijd>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/tijdsduur>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/toelichting>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/wachttijdtotaal> ;
+    mim:definitie """Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden.
+
+Hetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, dat zijn alle telefoontjes die werkelijk met een medewerker (of een gedelegeerde) hebben plaatsgevonden (soms zelfs meerdere binnen 1 telefoontje)."""@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Klantcontact"@nl ;
+    dcterms:identifier "EAID_A3DAD553_0E55_4256_824B_CDB5E12CB545" ;
+    rdfs:comment """Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden.
+
+Hetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, dat zijn alle telefoontjes die werkelijk met een medewerker (of een gedelegeerde) hebben plaatsgevonden (soms zelfs meerdere binnen 1 telefoontje)."""@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/zaak> a mim:Objecttype,
         owl:Class ;

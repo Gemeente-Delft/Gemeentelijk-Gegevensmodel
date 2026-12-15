@@ -537,6 +537,7 @@ Attributen van objecttype Heffing
 | nummer | Integer |  |
 | aantalOpgegeven | Decimal | Het aantal of de maatstaf zoals opgegeven door de aanvrager, bijvoorbeeld de bouwkosten. |
 | aantalVastgesteld | Decimal | Het aantal of de maatstaf zoals vastgesteld door de gemeente. |
+| soort | Heffingsoort |  |
 
 
 
@@ -617,6 +618,7 @@ Attributen van objecttype Klantcontact
 | kanaal | CharacterString |  |
 | toelichting | CharacterString |  |
 | notitie | CharacterString |  |
+| soort | Soorten Klantcontact |  |
 
 
 

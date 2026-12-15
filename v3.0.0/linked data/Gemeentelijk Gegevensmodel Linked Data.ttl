@@ -64935,6 +64935,26 @@ Bijvoorbeeld potsregistratienummer"""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range xsd:integer .
 
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/soort> a mim:Attribuutsoort,
+        owl:ObjectProperty ;
+    rdfs:label "soort"@nl ;
+    mim:datumOpname "2026-12-15"^^xsd:date ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/soort"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "soort"@nl ;
+    mim:type <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> ;
+    dcterms:identifier "EAID_E6949168_B922_5677_85DD_4CA677E8CED3" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/identificatiekenmerk/kenmerk> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "kenmerk"@nl ;
@@ -65016,6 +65036,26 @@ Bij digitaal klantcontact (het indienen van een webformulier) zijn start- en ein
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
     rdfs:range xsd:string .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/soort> a mim:Attribuutsoort,
+        owl:ObjectProperty ;
+    rdfs:label "soort"@nl ;
+    mim:datumOpname "2026-12-15"^^xsd:date ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/soort"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "0..*" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "soort"@nl ;
+    mim:type <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> ;
+    dcterms:identifier "EAID_7D0BCD02_47B0_5D13_BB1C_D9E46C72F408" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/starttijd> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -67804,6 +67844,26 @@ doorgetrokken of de nok verhoogd. Een dakkapel is slechts een uitbouw uit het sc
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/> ;
     rdfs:range xsd:integer .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/gebruiksdoel> a mim:Attribuutsoort,
+        owl:ObjectProperty ;
+    rdfs:label "gebruiksdoel"@nl ;
+    mim:datumOpname "2026-12-15"^^xsd:date ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/gebruiksdoel"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..*" ;
+    mim:mogelijkGeenWaarde true ;
+    mim:naam "gebruiksdoel"@nl ;
+    mim:type <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel> ;
+    dcterms:identifier "EAID_0533A65E_5CC6_58B5_9C1F_451DEFB45AB7" ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/> ;
+    rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/identificatie> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -308850,29 +308910,6 @@ Een attribuutsoort is een type van gelijksoortige attributen of gegevens. Daarto
     rdfs:comment "het onderhandigen of overboeken van geld in ruil voor goed of dienst"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "GebouwdObject"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/bouwkundigebestemmingactueel>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/brutoinhoud>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/identificatie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/inwinningoppervlakte>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/oppervlakteobject>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/statusvoortgangbouw> ;
-    mim:datumOpname "2007-04-09"^^xsd:date ;
-    mim:definitie "Een VERBLIJFSOBJECT of een OVERIG GEBOUWD OBJECT"@nl ;
-    mim:herkomst "Door KING toegevoegd objecttype (maakt geen deel uit van enige basisregistratie)." ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "GebouwdObject"@nl ;
-    mim:toelichting """Een gebouwd object is de groepering van de authentieke verblijfsobjecten en de overige bouwwerken en modelleert daarmee de gebouwde omgeving op het niveau van het verblijfsobject en daarmee vergelijkbare objecten voor zover dat door de gemeente als relevant wordt gezien. Het gaat daarbij primair om objecten met een verblijfsfunctie, naar analogie van de verblijfsobjecten, zijnde geen verblijfsobjecten en waarvan de vindbaarheid in het maatschappelijk verkeer op basis van een officieel adres dringend gewenst is.
-De minimale verzameling is die van de verblijfsobjecten; een gemeente kan daaraan toevoegen andere (overige) bouwwerken.
-Een GEBOUWD OBJECT is een specialisatie van BENOEMD OBJECT."""@nl ;
-    dcterms:identifier "EAID_752621CC_D5CA_4f4c_A937_AF6C84E6ADED" ;
-    rdfs:comment "Een VERBLIJFSOBJECT of een OVERIG GEBOUWD OBJECT"@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/> ;
-    rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/benoemdobject> .
-
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/boolean> a mim:Enumeratie,
         owl:Class,
         skos:ConceptScheme ;
@@ -309287,20 +309324,6 @@ De juridische grondslag voor het ontvangen en verwerken van vroegsignalen is vas
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/nietnatuurlijkpersoon> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> a mim:Enumeratie,
-        owl:Class,
-        skos:ConceptScheme ;
-    rdfs:label "Heffingsoort"@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort"^^xsd:anyURI ;
-    mim:naam "Heffingsoort"@nl ;
-    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/kadegelden>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/leges>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/precario>,
-        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/reclamebelasting> ;
-    dcterms:identifier "EAID_356C8F59_3721_46d0_BCD0_C17B0130035C" ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
-    rdfs:subClassOf skos:Concept .
-
 <https://lod.gemeentelijkgegevensmodel.nl/verkeer-vervoer-en-waterstaat/parkeren/parkeervlak> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Parkeervlak"@nl ;
@@ -309705,6 +309728,30 @@ De juridische grondslag voor het ontvangen en verwerken van vroegsignalen is vas
     dcterms:identifier "EAID_14E4AF23_21E9_412a_B78D_C208EE9F419D" ;
     rdfs:comment "soort Bedrijfsproces met bepaalde kenmerken"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "GebouwdObject"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/bouwkundigebestemmingactueel>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/brutoinhoud>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/gebruiksdoel>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/identificatie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/inwinningoppervlakte>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/oppervlakteobject>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject/statusvoortgangbouw> ;
+    mim:datumOpname "2007-04-09"^^xsd:date ;
+    mim:definitie "Een VERBLIJFSOBJECT of een OVERIG GEBOUWD OBJECT"@nl ;
+    mim:herkomst "Door KING toegevoegd objecttype (maakt geen deel uit van enige basisregistratie)." ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/gebouwdobject"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "GebouwdObject"@nl ;
+    mim:toelichting """Een gebouwd object is de groepering van de authentieke verblijfsobjecten en de overige bouwwerken en modelleert daarmee de gebouwde omgeving op het niveau van het verblijfsobject en daarmee vergelijkbare objecten voor zover dat door de gemeente als relevant wordt gezien. Het gaat daarbij primair om objecten met een verblijfsfunctie, naar analogie van de verblijfsobjecten, zijnde geen verblijfsobjecten en waarvan de vindbaarheid in het maatschappelijk verkeer op basis van een officieel adres dringend gewenst is.
+De minimale verzameling is die van de verblijfsobjecten; een gemeente kan daaraan toevoegen andere (overige) bouwwerken.
+Een GEBOUWD OBJECT is een specialisatie van BENOEMD OBJECT."""@nl ;
+    dcterms:identifier "EAID_752621CC_D5CA_4f4c_A937_AF6C84E6ADED" ;
+    rdfs:comment "Een VERBLIJFSOBJECT of een OVERIG GEBOUWD OBJECT"@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/> ;
+    rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/benoemdobject> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/ondersteunendwegdeel> a mim:Objecttype,
         owl:Class ;
@@ -310971,6 +311018,20 @@ Deze entiteit ondersteunt de registratie van **het proces van signaleren, ontvan
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/erfgoed/generieke-entiteiten-erfgoed/erfgoed-generiek/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/natuurlijkpersoon> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort> a mim:Enumeratie,
+        owl:Class,
+        skos:ConceptScheme ;
+    rdfs:label "Heffingsoort"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort"^^xsd:anyURI ;
+    mim:naam "Heffingsoort"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/kadegelden>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/leges>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/precario>,
+        <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/heffingsoort/reclamebelasting> ;
+    dcterms:identifier "EAID_356C8F59_3721_46d0_BCD0_C17B0130035C" ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> ;
+    rdfs:subClassOf skos:Concept .
+
 <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/vthzaak> a mim:Objecttype,
         owl:Class ;
     rdfs:label "VTHzaak"@nl ;
@@ -312167,41 +312228,6 @@ Deze entiteit ondersteunt de registratie van **het proces van signaleren, ontvan
     rdfs:comment "De adresaanduiding van het WOZ-OBJECT"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> a mim:Enumeratie,
-        owl:Class,
-        skos:ConceptScheme ;
-    rdfs:label "Soorten Klantcontact"@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact"^^xsd:anyURI ;
-    mim:naam "Soorten Klantcontact"@nl ;
-    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/balie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/brief>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/internet>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/selfserviceloket>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/telefonisch> ;
-    dcterms:identifier "EAID_D2F0A41E_E49A_4d27_B0A2_DEF81C612A5B" ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/> ;
-    rdfs:subClassOf skos:Concept .
-
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "Heffing"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalopgegeven>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalvastgesteld>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/bedrag>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/code>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/datumindiening>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/gefactureerd>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/inrekening>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/nummer>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/runnummer> ;
-    mim:definitie "Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor één zaak, op basis van een heffinggrondslag."@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "Heffing"@nl ;
-    dcterms:identifier "EAID_B3371695_97AD_49d2_9AF1_15591B422007" ;
-    rdfs:comment "Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor één zaak, op basis van een heffinggrondslag."@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
-
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/benoemdobject> a mim:Objecttype,
         owl:Class ;
     rdfs:label "BenoemdObject"@nl ;
@@ -312767,6 +312793,27 @@ Objecttype WEGDEEL is het equivalent van het city gml objecttype TRAFFIC AREA.""
     dcterms:identifier "EAID_CB0A6B53_D263_459e_8C28_AD97E5552FFF" ;
     rdfs:comment "Boeking van een bedrag van de ene hoofdrekening naar de andere op een datum, toegeschreven aan een kostenplaats. Een mutatie ontstaat uit een factuurregel, batchregel of bankafschriftregel en kan met verbijzonderingen vanuit extra perspectieven worden gerapporteerd."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/financien/> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Heffing"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalopgegeven>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/aantalvastgesteld>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/bedrag>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/code>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/datumindiening>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/gefactureerd>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/inrekening>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/nummer>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/runnummer>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing/soort> ;
+    mim:definitie "Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor één zaak, op basis van een heffinggrondslag."@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/heffing"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Heffing"@nl ;
+    dcterms:identifier "EAID_B3371695_97AD_49d2_9AF1_15591B422007" ;
+    rdfs:comment "Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor één zaak, op basis van een heffinggrondslag."@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/metagegevens/> a mim:Domein,
         owl:Ontology ;
@@ -313511,6 +313558,21 @@ Of voor levering personeel"""@nl ;
     rdfs:comment "Een standplaats is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen terrein of gedeelte daarvan dat bestemd is voor het permanent plaatsen van een niet direct en niet duurzaam met de aarde verbonden en voor woon-, bedrijfsmatige, of recreatieve doeleinden geschikte ruimte. Beschrijving: Een terrein of een deel daarvan dat moet kunnen worden gebruikt om langere tijd een object neer te zetten. Dit object moet geschikt zijn om in te wonen, om een bedrijf in te hebben of om voor plezier in te verblijven. Het moet verplaatsbaar zijn en mag dus niet helemaal vastgemaakt worden aan de grond. Bijvoorbeeld een woonwagen of strandtent. De gemeente mag zeggen of er voor de BAG ergens een standplaats komt."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/adresseerbaarobject> .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact> a mim:Enumeratie,
+        owl:Class,
+        skos:ConceptScheme ;
+    rdfs:label "Soorten Klantcontact"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact"^^xsd:anyURI ;
+    mim:naam "Soorten Klantcontact"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/balie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/brief>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/internet>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/selfserviceloket>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/soorten-klantcontact/telefonisch> ;
+    dcterms:identifier "EAID_D2F0A41E_E49A_4d27_B0A2_DEF81C612A5B" ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/enumeratiesoort/> ;
+    rdfs:subClassOf skos:Concept .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/ontsluitingswijzeverdieping> a mim:Enumeratie,
         owl:Class,
@@ -319108,28 +319170,6 @@ De unieke identificatie van het WOZ-object is het WOZ-objectnummer. De WOZ-objec
     rdfs:comment "De locatie beschrijft middels co√∂rdinaten de ruimtelijke dimensie of ruimtelijke afbakening van een regel of van een objecttype die in de regel beschreven wordt. (CIMOW)"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/generiek/> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact> a mim:Objecttype,
-        owl:Class ;
-    rdfs:label "Klantcontact"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/eindtijd>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/kanaal>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/notitie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/starttijd>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/tijdsduur>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/toelichting>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/wachttijdtotaal> ;
-    mim:definitie """Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden.
-
-Hetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, dat zijn alle telefoontjes die werkelijk met een medewerker (of een gedelegeerde) hebben plaatsgevonden (soms zelfs meerdere binnen 1 telefoontje)."""@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact"^^xsd:anyURI ;
-    mim:indicatieAbstractObject false ;
-    mim:naam "Klantcontact"@nl ;
-    dcterms:identifier "EAID_A3DAD553_0E55_4256_824B_CDB5E12CB545" ;
-    rdfs:comment """Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden.
-
-Hetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, dat zijn alle telefoontjes die werkelijk met een medewerker (of een gedelegeerde) hebben plaatsgevonden (soms zelfs meerdere binnen 1 telefoontje)."""@nl ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
-
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/land> a mim:Referentielijst,
         owl:Class ;
     rdfs:label "Land"@nl ;
@@ -319286,6 +319326,29 @@ Hetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, 
     rdfs:comment "De reden waarom een arbeidsovereenkomst is geëindigd."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/hr/> ;
     rdfs:subClassOf skos:Concept .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact> a mim:Objecttype,
+        owl:Class ;
+    rdfs:label "Klantcontact"@nl ;
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/eindtijd>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/kanaal>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/notitie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/soort>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/starttijd>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/tijdsduur>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/toelichting>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact/wachttijdtotaal> ;
+    mim:definitie """Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden.
+
+Hetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, dat zijn alle telefoontjes die werkelijk met een medewerker (of een gedelegeerde) hebben plaatsgevonden (soms zelfs meerdere binnen 1 telefoontje)."""@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/klantcontact"^^xsd:anyURI ;
+    mim:indicatieAbstractObject false ;
+    mim:naam "Klantcontact"@nl ;
+    dcterms:identifier "EAID_A3DAD553_0E55_4256_824B_CDB5E12CB545" ;
+    rdfs:comment """Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden.
+
+Hetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, dat zijn alle telefoontjes die werkelijk met een medewerker (of een gedelegeerde) hebben plaatsgevonden (soms zelfs meerdere binnen 1 telefoontje)."""@nl ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/aangever> a mim:Enumeratie,
         owl:Class,
@@ -323845,29 +323908,6 @@ De definitie beperkt de locaties van VESTIGINGen tot gebouwen, In het RSGB gaan 
     rdfs:comment "Alle objecttypen uit het domein Wonen"@nl ;
     owl:versionInfo "1.1.0" .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel> a mim:Enumeratie,
-        owl:Class,
-        skos:ConceptScheme ;
-    rdfs:label "gebruiksdoel"@nl ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel"^^xsd:anyURI ;
-    mim:naam "gebruiksdoel"@nl ;
-    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/bijeenkomstfunctie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/celfunctie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/gezondheidszorgfunctie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/industriefunctie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/kantoorfunctie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/leeg>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/logiesfunctie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/onbekend>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/onderwijsfunctie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/overige-gebruiksfunctie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/sportfunctie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/winkelfunctie>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/woonfunctie> ;
-    dcterms:identifier "EAID_6C1FC62B_EE66_4c73_BDBF_A59114A3806A" ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/> ;
-    rdfs:subClassOf skos:Concept .
-
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/statusgeoobject> a mim:Enumeratie,
         owl:Class,
         skos:ConceptScheme ;
@@ -324403,6 +324443,29 @@ De definitie beperkt de locaties van VESTIGINGen tot gebouwen, In het RSGB gaan 
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/adelijketitel/prinses>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/adelijketitel/ridder> ;
     dcterms:identifier "EAID_C27488AF_81A5_4ae3_8838_C036EA0B3167" ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/> ;
+    rdfs:subClassOf skos:Concept .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel> a mim:Enumeratie,
+        owl:Class,
+        skos:ConceptScheme ;
+    rdfs:label "gebruiksdoel"@nl ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel"^^xsd:anyURI ;
+    mim:naam "gebruiksdoel"@nl ;
+    mim:waarde <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/bijeenkomstfunctie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/celfunctie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/gezondheidszorgfunctie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/industriefunctie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/kantoorfunctie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/leeg>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/logiesfunctie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/onbekend>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/onderwijsfunctie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/overige-gebruiksfunctie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/sportfunctie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/winkelfunctie>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/gebruiksdoel/woonfunctie> ;
+    dcterms:identifier "EAID_6C1FC62B_EE66_4c73_BDBF_A59114A3806A" ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/> ;
     rdfs:subClassOf skos:Concept .
 

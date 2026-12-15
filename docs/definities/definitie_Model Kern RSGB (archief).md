@@ -247,6 +247,7 @@ Attributen van objecttype GebouwdObject
 | oppervlakteObject | Integer | De gebruiksoppervlakte van een VERBLIJFSOBJECT of het OVERIG BOUWWERK |
 | inwinningOppervlakte | inwinningsmethodeOppervlakte | De wijze waarop de gebruiksoppervlakte van het GEBOUWD OBJECT verkregen is |
 | identificatie | CharacterString |  |
+| gebruiksdoel | gebruiksdoel |  |
 
 
 
