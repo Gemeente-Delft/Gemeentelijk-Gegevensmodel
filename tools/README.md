@@ -4,6 +4,24 @@ Dit package bevat tooling voor het manipuleren van de database van het GGM. Hier
 
 De gebruikte tooling is gebaseerd op [Jupyter Notebooks](https://jupyter.org) en [Python](https://www.python.org).
 
+## Indeling
+
+| Map of bestand | Inhoud | In git |
+|---|---|---|
+| `README-lod.md` | Werking van de Linked Data-pijplijn (`task generate:lod`, `task publish:lod`) | ja |
+| `scripts/` | Scripts en templates van de pijplijn in `TaskFile.yml` | alleen wat de pijplijn gebruikt |
+| `notities/` | Analyses, verantwoording en rapporten | nee |
+| `fixes/` | Eenmalige scripts die de EA-repository wijzigen | nee |
+| `notebooks/`, `Dockerfile`, `docker-compose.yml` | Jupyter-notebooks voor de uitwisseling met GEMMA | ja, zonder werkversies |
+| `input/` | Invoer voor de notebooks | nee, alleen de map |
+| `output/` | Uitwisseling met GEMMA (`ggm_export_*.csv`) | alleen de GEMMA-exports |
+| `docs/` | Afbeeldingen bij deze README | ja |
+| `mdg/`, `termbanken/`, `.venv-crunch/` | MDG, termbanken voor de vertalingen, omgeving van crunch_uml | nee |
+
+Wat lokaal blijft, regelt `.gitignore`: `fixes/`, `notities/`, `mdg/` en `termbanken/` staan er helemaal in, en
+`input/`, `output/` en `scripts/` laten alleen door wat er expliciet in staat. Een nieuw werkbestand blijft dus
+vanzelf lokaal.
+
 ## Aan de slag
 
 Zorg dat je [Docker](https://www.docker.com) en [Docker-compose](https://github.com/docker/compose) hebt geïnstalleerd. Dit project is voortgebouwd op [Docker Jupyter Minimal Notebook](https://github.com/jupyter/docker-stacks). Om te kunnen werken met de Jupoyter notebooks moet je de hele repository van het Gemeentelijk Gegevensmodel hebben gedownload. De notebooks bevragen direct de [EA 16-versie](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/gemeentelijk%20gegevensmodel%20EA16.qea) van het Gemeentelijk Gegevensmodel. 

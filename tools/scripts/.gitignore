@@ -1,0 +1,6 @@
+# In git staat alleen wat de pijplijn (TaskFile.yml) gebruikt; andere scripts blijven lokaal.
+# Krijgt de pijplijn een nieuw script, zet het dan hieronder.
+*
+!.gitignore
+!stage_lod_views.py
+!ggm_markdown.j2

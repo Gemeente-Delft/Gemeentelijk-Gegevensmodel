@@ -232,7 +232,7 @@ tasks:
       - echo "Generating Markdown documentation..."
       - mkdir -p "{{.DEFS}}"
       - rm -rf "{{.DEFS}}"/*.md
-      - '{{.CRUNCH}} -sch "{{.GGM_ROOT_SCHEMA}}" export -t jinja2 --output_jinja2_template ggm_markdown.j2 -f "{{.DEFS}}/definitie.md" --output_jinja2_templatedir ./tools/'
+      - '{{.CRUNCH}} -sch "{{.GGM_ROOT_SCHEMA}}" export -t jinja2 --output_jinja2_template ggm_markdown.j2 -f "{{.DEFS}}/definitie.md" --output_jinja2_templatedir ./tools/scripts/'
       - |
         # Vervang de versies in de uitwisselspecificatie-templates
         # Loop door alle .template-bestanden in de directory en submappen
@@ -303,8 +303,15 @@ tasks:
       - echo "Generating Linked Data..."
       # Verdwenen of hernoemde diagrammen opruimen: crunch_uml overschrijft bestanden, maar wist niet.
       # Het geheel en de shapes blijven staan; de export hieronder overschrijft ze.
+      # Eerst controleren dat LOD_FILE de ontologie aanwijst: met de oude naam '...Linked Data-draft.ttl'
+      # (een verouderde .env) zou de opruimstap de echte ontologie en shapes wissen.
       - |
         set -euo pipefail
+        case "{{.LOD_FILE}}" in
+          ""|*-draft.ttl)
+            echo "Error: LOD_FILE in .env is '{{.LOD_FILE}}'; dat moet 'Gemeentelijk Gegevensmodel Linked Data.ttl' zijn (zonder -draft). Er is niets gegenereerd of gewist." >&2
+            exit 1;;
+        esac
         mkdir -p "{{.LOD_DIR}}"
         find "{{.LOD_DIR}}" -mindepth 1 -name '*.ttl' ! -path "{{.LOD}}" ! -path "{{.LOD_SHAPES}}" -delete
         find "{{.LOD_DIR}}" -mindepth 1 -type d -empty -delete
@@ -326,7 +333,7 @@ tasks:
         --lod_views_exclude "{{.LOD_EXCLUDE_DIAGRAMS}}"
       # Controle van de deelmodellen: kopregel, uniek graph-pad, geldige Turtle (zie publish:lod).
       - >-
-        "{{.CRUNCH_VENV}}/bin/python" tools/stage_lod_views.py "{{.LOD_DIR}}"
+        "{{.CRUNCH_VENV}}/bin/python" tools/scripts/stage_lod_views.py "{{.LOD_DIR}}"
         --namespace "{{.LINKED_DATA_NS}}" --version "{{.VERSION}}"
         --skip "{{.LOD}}" --skip "{{.LOD_SHAPES}}"
     shell: bash
@@ -435,7 +442,7 @@ tasks:
         # 2. Controleren, klaarzetten als <STAGE>/<pad>.ttl (de loader leidt de graph-IRI af uit
         #    het pad in de dropmap). Het geheel en de shapes gaan niet mee. Een script, geen
         #    shell-lus: Task draait cmds in een Go-shell waarin while-read-lussen blijven hangen.
-        "{{.CRUNCH_VENV}}/bin/python" tools/stage_lod_views.py "{{.LOD_DIR}}" \
+        "{{.CRUNCH_VENV}}/bin/python" tools/scripts/stage_lod_views.py "{{.LOD_DIR}}" \
           --namespace "{{.LINKED_DATA_NS}}" --version "{{.VERSION}}" \
           --skip "{{.LOD}}" --skip "{{.LOD_SHAPES}}" \
           --stage "$STAGE" --live-graphs "$LIVE"

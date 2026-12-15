@@ -44,7 +44,7 @@ Welke diagrammen meedoen bepaalt `LOD_EXCLUDE_DIAGRAMS` (patronen op diagram- en
 De stack (github.com/AshkanA/lod-browser: Virtuoso, loader, Flask-app, Caddy) bewaakt de dropmap
 `LOD_DROP`. Elke `*.ttl` daarin wordt een named graph met als IRI `GRAPH_BASE` plus het relatieve
 pad zonder `.ttl`. De loader leest de kopregel `# graph:` dus niet; de dropmap moet de
-graph-IRI's volgen. Daarom zet `tools/stage_lod_views.py` de bestanden eerst in een staging-boom
+graph-IRI's volgen. Daarom zet `tools/scripts/stage_lod_views.py` de bestanden eerst in een staging-boom
 `<pad>.ttl`, die `publish:lod` naar `<LOD_DROP>/<versie>/` rsynct.
 
 De loader herlaadt een graph (`CLEAR GRAPH` + laden) zodra de md5 van het bestand wijzigt, elke

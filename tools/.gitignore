@@ -5,3 +5,17 @@
 .local
 __*
 ~*
+
+# Alleen lokaal (zie README.md, Indeling):
+# - fixes/: de eenmalige scripts die de EA-repository wijzigen
+# - notities/: analyses, verantwoording en rapporten
+# - mdg/, termbanken/: grote of eigen bestanden
+# - werkversies van notebooks en npm-logs
+fixes/
+notities/
+mdg/
+termbanken/
+notebooks/.npm/
+notebooks/work in progress/
+notebooks/Import for Name Change.ipynb
+notebooks/export to MIM.ipynb
