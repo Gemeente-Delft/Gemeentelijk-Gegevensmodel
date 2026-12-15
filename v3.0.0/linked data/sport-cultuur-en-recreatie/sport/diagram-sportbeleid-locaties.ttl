@@ -623,6 +623,19 @@ bestaat"""@nl ;
     skos:prefLabel "verblijfsobject ingetrokken"@nl ;
     skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject> .
 
+<https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject/verblijfsobject-verbouwing> a mim:Enumeratiewaarde,
+        skos:Concept,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject> ;
+    rdfs:label "verblijfsobject verbouwing"@nl ;
+    mim:code "7" ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject/verblijfsobject-verbouwing"^^xsd:anyURI ;
+    mim:naam "verblijfsobject verbouwing"@nl ;
+    dcterms:identifier "EAID_C5145749_4A18_498f_AC9E_0415F62B8ADC" ;
+    skos:inScheme <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject> ;
+    skos:notation "7" ;
+    skos:prefLabel "verblijfsobject verbouwing"@nl ;
+    skos:topConceptOf <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject> .
+
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/verblijfsobject/aantalkamers> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
     rdfs:label "aantalKamers"@nl ;
@@ -2164,7 +2177,8 @@ De objecttypecode kent in de BAG de volgende waarde:
         <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject/verblijfsobject-gevormd>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject/verblijfsobject-in-gebruik>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject/verblijfsobject-in-gebruik-niet-ingemeten>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject/verblijfsobject-ingetrokken> ;
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject/verblijfsobject-ingetrokken>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/statusverblijfsobject/verblijfsobject-verbouwing> ;
     dcterms:identifier "EAID_77D2A1A7_BD0E_4d9f_B1AB_4C150BBE9804" ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
     rdfs:subClassOf skos:Concept .

@@ -1970,23 +1970,23 @@ Dit geeft aan dat een PAND in de registratie is opgenomen als gevolg van een fei
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
     rdfs:range xsd:integer .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-begin-geldigheid> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/begingeldigheid> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
-    rdfs:label "Datum Begin Geldigheid"@nl ;
+    rdfs:label "beginGeldigheid"@nl ;
     mim:definitie """Definitie
 BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.
 Beschrijving
 Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"""@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-begin-geldigheid"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/begingeldigheid"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde false ;
-    mim:naam "Datum Begin Geldigheid"@nl ;
+    mim:naam "beginGeldigheid"@nl ;
     mim:type mim:Date ;
     dcterms:identifier "EAID_D9EEC4B0_62B8_40c2_96C4_E8C25A14372A" ;
     rdfs:comment """Definitie
@@ -1997,20 +1997,20 @@ Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG 
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
     rdfs:range xsd:date .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-einde> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datumeinde> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
-    rdfs:label "Datum Einde"@nl ;
+    rdfs:label "datumEinde"@nl ;
     mim:definitie "De datum waarop de object in de BAG formeel is ingetrokken."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-einde"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datumeinde"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde false ;
-    mim:naam "Datum Einde"@nl ;
+    mim:naam "datumEinde"@nl ;
     mim:type mim:Date ;
     dcterms:identifier "EAID_14F96E9A_2AF0_4e11_B8FE_71B528B363CC" ;
     rdfs:comment "De datum waarop de object in de BAG formeel is ingetrokken."@nl ;
@@ -2018,47 +2018,20 @@ Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG 
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
     rdfs:range xsd:date .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-einde-geldigheid> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datumingang> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
-    rdfs:label "Datum Einde Geldigheid"@nl ;
-    mim:definitie """Definitie
-EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.
-Beschrijving
-Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."""@nl ;
-    mim:heeftTijdlijnGeldigheid false ;
-    mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-einde-geldigheid"^^xsd:anyURI ;
-    mim:indicatieAfleidbaar false ;
-    mim:indicatieClassificerend false ;
-    mim:indicatieFormeleHistorie false ;
-    mim:indicatieMaterieleHistorie false ;
-    mim:kardinaliteit "1..1" ;
-    mim:mogelijkGeenWaarde false ;
-    mim:naam "Datum Einde Geldigheid"@nl ;
-    mim:type mim:Date ;
-    dcterms:identifier "EAID_7C3D9368_E8DD_4494_B241_01F9C02F52CF" ;
-    rdfs:comment """Definitie
-EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.
-Beschrijving
-Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."""@nl ;
-    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats> ;
-    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
-    rdfs:range xsd:date .
-
-<https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-ingang> a mim:Attribuutsoort,
-        owl:DatatypeProperty ;
-    rdfs:label "Datum Ingang"@nl ;
+    rdfs:label "datumIngang"@nl ;
     mim:definitie "Datum waarop het object is ontstaan"@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-ingang"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datumingang"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde false ;
-    mim:naam "Datum Ingang"@nl ;
+    mim:naam "datumIngang"@nl ;
     mim:type mim:Date ;
     dcterms:identifier "EAID_CD895AD0_9EB8_4dec_9765_C3A68814079A" ;
     rdfs:comment "Datum waarop het object is ontstaan"@nl ;
@@ -2110,6 +2083,33 @@ Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van e
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
     rdfs:range xsd:integer .
+
+<https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/eindgeldigheid> a mim:Attribuutsoort,
+        owl:DatatypeProperty ;
+    rdfs:label "eindGeldigheid"@nl ;
+    mim:definitie """Definitie
+EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.
+Beschrijving
+Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."""@nl ;
+    mim:heeftTijdlijnGeldigheid false ;
+    mim:heeftTijdlijnRegistratie false ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/eindgeldigheid"^^xsd:anyURI ;
+    mim:indicatieAfleidbaar false ;
+    mim:indicatieClassificerend false ;
+    mim:indicatieFormeleHistorie false ;
+    mim:indicatieMaterieleHistorie false ;
+    mim:kardinaliteit "1..1" ;
+    mim:mogelijkGeenWaarde false ;
+    mim:naam "eindGeldigheid"@nl ;
+    mim:type mim:Date ;
+    dcterms:identifier "EAID_7C3D9368_E8DD_4494_B241_01F9C02F52CF" ;
+    rdfs:comment """Definitie
+EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.
+Beschrijving
+Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."""@nl ;
+    rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats> ;
+    rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
+    rdfs:range xsd:date .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/geconstateerd> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -7914,12 +7914,12 @@ Zie verder BGT en IMGeo.""" ;
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Standplaats"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-begin-geldigheid>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-einde>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-einde-geldigheid>,
-        <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datum-ingang>,
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/begingeldigheid>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datumeinde>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/datumingang>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/documentdatum>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/documentnummer>,
+        <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/eindgeldigheid>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/geconstateerd>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/geometrie>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/standplaats/identificatie>,
