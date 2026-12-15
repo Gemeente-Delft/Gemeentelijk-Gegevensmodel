@@ -41,7 +41,6 @@ vars:
   GGM: "{{.VERSION_DIR}}/{{.GGM_FILE}}"
   PREVIOUS_GGM: "{{.PREVIOUS_VERSION_DIR}}/{{.GGM_FILE}}"
   EXCEL: "{{.VERSION_DIR}}/{{.EXCEL_FILE}}"
-  MIM: "{{.VERSION_DIR}}/{{.GGM_MIM_FILE}}"
   TRANSLATIONS_DIR: "{{.VERSION_DIR}}/{{.TRANSLATIONS_DIR}}"
   i18N_FILE: "{{.TRANSLATIONS_DIR}}/{{.i18N_FILE}}"
   GGM_ROOT_SCHEMA: "GGM_ROOT_SCHEMA"
@@ -338,14 +337,6 @@ tasks:
         --skip "{{.LOD}}" --skip "{{.LOD_SHAPES}}"
     shell: bash
 
-  generate:mim:
-    desc: "Generate MIM Version from model to repository {{.MIM}}."
-    deps: [import:model]
-    cmds:
-      - echo "Generating MIM version in repo "{{.MIM}}"..."
-      - '{{.CRUNCH}} -sch "{{.GGM_ROOT_SCHEMA}}" export -t eamimrepo -f "{{.MIM}}" --tag_strategy upsert'
-    shell: bash
-
   generate:diff:
     desc: "Generate Changes to previous version {{.PREVIOUS_VERSION}} in Markdown file {{.CHANGES_MD}}."
     deps: [import:model, import:previous]
@@ -488,7 +479,6 @@ tasks:
       - task: generate:translations
       - task: publish:local
       - task: generate:lod
-      - task: generate:mim
       - task: generate:diff
       - echo "Full deployment completed."
     shell: bash
