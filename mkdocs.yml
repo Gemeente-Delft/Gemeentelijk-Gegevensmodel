@@ -158,6 +158,7 @@ nav:
     - Toegepaste patronen: cookbook/patronen.md
     - Ondersteunde Modelelementen: cookbook/modelelementen.md
     - Aan de slag, een Uitbreiding maken: cookbook/uitbreiden.md
+    - IMBOR 2025 in het GGM: cookbook/imbor.md
     - Aanpak informatieanalyse:
         - 'Uitleg Werkwijze': cookbook/totstandkoming.md
         - 'Voorbeeld: Gemeentelijke Monumenten': monumenten.md

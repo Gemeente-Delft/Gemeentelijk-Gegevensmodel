@@ -47,7 +47,7 @@ Het GGM ondersteunt de volgende [datatypes uit het MIM](https://docs.geostandaar
 
 ### Ondersteunde primitieve datatypes
 
-In het GGM kunnen alle primitieve datatypes zoals gespecificeerd in het MIM woerden toegepast. Daarnaast is er een aantal datatypes dat als extensie op MIM kan worden toegepast. Deze worden in de volgende tabel getoond. Het GGM ondersteunt bovendien aanvullende namen voor verschillende primitieve datatypes, dit om compatibiliteit met oudere informatiemodellen te garanderen. Deze worden in de derde kolom van de tabel getoond.
+In het GGM kunnen alle primitieve datatypes zoals gespecificeerd in het MIM worden toegepast. Daarnaast is er een aantal datatypes dat als extensie op MIM kan worden toegepast. Deze worden in de volgende tabel getoond. Het GGM ondersteunt bovendien aanvullende namen voor verschillende primitieve datatypes, dit om compatibiliteit met oudere informatiemodellen te garanderen. Deze worden in de derde kolom van de tabel getoond.
 
 | **MIM-primitieve**        | **UML-equivalent**            | **Door GGM ondersteunde varianten (case insensitive)**                                                                 |
 |--------------------------|-------------------------------|----------------------------------------------------------------------------------------------------------------|
@@ -61,12 +61,67 @@ In het GGM kunnen alle primitieve datatypes zoals gespecificeerd in het MIM woer
 | [URI](https://docs.geostandaarden.nl/mim/mim/#datatypen)                      | String (gespecialiseerd)      | uri, url, link                                                                                                 |
 | [Bedrag (Extensie op MIM)](https://docs.geostandaarden.nl/mim/mim/#datatypen) | Class / DataType (specifiek) | bedrag, currency, monetair, geldbedrag                                                                         |
 | [Email (Extensie op MIM)](https://docs.geostandaarden.nl/mim/mim/#datatypen) | Class / DataType (specifiek) | email, e-mail                                                                         |
-| [Blob (Extensie op MIM)](https://docs.geostandaarden.nl/mim/mim/#datatypen) | Class / DataType (specifiek) | blob                                                                         |
 | [Onvolledige datum (Extensie op MIM)](https://docs.geostandaarden.nl/mim/mim/#datatypen) | Class / DataType (specifiek) | onvolledigedatum, onvolledige_datum                                                                         |
 | [GM_Point (Extensie op MIM)](https://docs.geostandaarden.nl/mim/mim/#datatypen) | Class (geo-objecttype)     | GM_Point, punt, point, coordinate, coördinaat, geopunt, coordinaat, gml, locatie, spatial, geometrie           |
 | [Blob (Extensie op MIM)](https://docs.geostandaarden.nl/mim/mim/#datatypen)  | DataType (binary)             | blob, binary, byte                                                                                             |
 | [GUID (Extensie op MIM)](https://docs.geostandaarden.nl/mim/mim/#datatypen)  | DataType (identifier)         | guid                                                                                                           |
 | [GM_… (Geofamilie) (Extensie op MIM)](https://docs.geostandaarden.nl/mim/mim/#datatypen)       | Class (geo-objecttypen)       | alle GM-namen die beginnen met GM_ (bijv. GM_Curve, GM_Surface, GM_Solid), plus hun varianten                  |
+
+### Keuze van het datatype
+
+In Enterprise Architect staan de datatypes van het GGM in drie pakketten met stereotype «Extern», direct onder de
+wortel van het model. Elk attribuut krijgt een datatype uit een van deze pakketten, of verwijst naar een enumeratie
+of objecttype (ontwerpregel m3). De typetekst van het attribuut is gelijk aan de naam van het datatype.
+
+| **Pakket**                 | **Datatypes**                                                                                       |
+|----------------------------|-----------------------------------------------------------------------------------------------------|
+| MIM11 Primitieve datatypen | Boolean, CharacterString, Date, DateTime, Day, Decimal, Integer, Month, Real, URI, Year             |
+| GGM Datatypes              | Bedrag, Blob, Email, GUID, IBAN, NEN3610ID, OnvolledigeDatum, Telefoonnummer, Tijd                  |
+| GML3                       | GM_Point, GM_Curve, GM_Surface, GM_MultiPoint, GM_MultiCurve, GM_MultiSurface en de andere GML-geometrieën |
+
+Zo kies je het datatype van een attribuut:
+
+1. **Een objecttype of een vaste lijst?** Verwijs naar het objecttype met een relatie, of naar de enumeratie.
+2. **Past een GGM-datatype?** Dat zegt meer dan een algemeen type. Gebruik *Bedrag* voor geldbedragen,
+   *Telefoonnummer*, *Email*, *IBAN* en *GUID* voor die soorten gegevens, *OnvolledigeDatum* voor een datum die
+   deels onbekend kan zijn (zoals de geboortedatum van een persoon), *Tijd* voor een tijdstip op de dag, *Blob* voor
+   een bestand of afbeelding, en *NEN3610ID* voor een identificatie volgens NEN 3610.
+3. **Anders een MIM-datatype:**
+    - *CharacterString* voor tekst;
+    - *Integer* voor gehele getallen;
+    - *Decimal* voor exacte getallen met cijfers achter de komma;
+    - *Real* voor gemeten waarden, zoals een temperatuur of een afstand;
+    - *Boolean* voor ja of nee;
+    - *Date* voor een volledige datum, *DateTime* voor een datum met tijd;
+    - *Year*, *Month* en *Day* voor alleen een jaar, maand of dag;
+    - *URI* voor een webadres of een verwijzing naar een andere bron.
+4. **Een geometrie?** Gebruik een type uit GML3, zoals *GM_Point* voor een punt of *GM_Surface* voor een vlak.
+
+Gebruik in nieuwe modellen geen oude notaties als AN80, N2, int, datum of Text: de tabel hierboven met varianten is
+er alleen om oudere modellen te kunnen inlezen. Gebruik voor ja/nee-gegevens *Boolean*; de enumeraties *StdIndJN* en
+*INDIC* komen alleen nog voor in oudere delen van het model. Gebruik voor jaar, maand en dag de MIM-typen *Year*,
+*Month* en *Day*, niet de oudere GGM-varianten *Jaar*, *Maand* en *Dag*.
+
+#### Lengte, eenheid en patroon
+
+Wat een datatype niet zelf zegt, staat in de MIM-metagegevens (tagged values) van het attribuut:
+
+| **Tag**           | **Gebruik**                                                                         | **Voorbeeld**                  |
+|-------------------|-------------------------------------------------------------------------------------|--------------------------------|
+| *Lengte*          | Maximale lengte van een *CharacterString* of *Integer*; bij *Decimal* het aantal cijfers en het aantal daarvan achter de komma | `80`, `10,2` |
+| *Eenheid*         | De eenheid van een getal, voluit geschreven                                         | `Meter`, `Vierkante meter`, `EUR` |
+| *Formeel patroon* | Een reguliere expressie waaraan de waarde moet voldoen                              | zie hieronder                  |
+
+Het GGM gebruikt nu deze formele patronen:
+
+| **Soort**                                   | **Formeel patroon**                                                                 |
+|---------------------------------------------|-------------------------------------------------------------------------------------|
+| *GUID* (UUID zonder accolades)              | `^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$`     |
+| *Email*                                     | `^[^@\s]+@[^@\s]+\.[^@\s]+$`                                                        |
+| *IBAN*                                      | `^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$`                                                  |
+| *Telefoonnummer* (10 cijfers)               | `^[0-9]{10}$`                                                                       |
+
+De Linked Data neemt de tag *Lengte* over als `sh:maxLength` in de SHACL-shapes.
 
 ### Ondersteuning overige modelelementen
 
