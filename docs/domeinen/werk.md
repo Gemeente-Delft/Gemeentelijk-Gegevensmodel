@@ -50,3 +50,11 @@ Een participatie- of re-integratietraject als geheel en de tegenprestatie hebben
 * **ZelfredzaamheidScore**: de zelfredzaamheid per levensdomein volgens de Zelfredzaamheid-Matrix.
 
 Enumeraties leggen de toegestane waarden vast, zoals beroepscategorieën volgens SETU, opleidingsniveaus, taalvaardigheid, soorten ontheffing en het kanaal van een contactmoment. Daarmee blijven registratie en gegevensuitwisseling tussen systemen eenduidig.
+
+## Werkzoekende en client
+
+In de volgende figuur is te zien hoe de **Werkzoekende** aansluit op *Sociaal Domein Generiek*. Een **Werkzoekende** is een specialisatie van de **Client**, en erft zo de gegevens van de client en van de ingeschreven persoon. Van de werkzoekende zelf worden alleen de begin- en einddatum vastgelegd. Een **Client** kan binnen een of meer **Doelgroepen** vallen: groepen personen met gedeelde kenmerken, zoals afstand tot de arbeidsmarkt, die in aanmerking komen voor bepaalde voorzieningen of begeleiding. Een **Clientbegeleider**, een medewerker, ondersteunt de client.
+
+![Client en Werkzoekende][clientEnWerkzoekende]
+
+[clientEnWerkzoekende]: image/EAID_793F0822_F942_4948_A3EA_24C60FCAB576.jpg "Client en Werkzoekende"

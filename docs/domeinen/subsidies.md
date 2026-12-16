@@ -4,9 +4,18 @@ In het gegevensmodel voor subsidies staat ‘Subsidie’ centraal. Hiermee wordt
 
 Op basis van een ‘Subsidie’ kunnen er meerdere voorschotten ontvangen/betaald worden, en kunnen er meerdere taken bij een ‘Medewerker’ van de gemeente liggen. Ook kunnen er meerdere rapportagemomenten aan een subsidie zijn gekoppeld.
 
-Een ‘Subsidie’ kan binnen een ‘Subsidieproject’ vallen, waarbinnen de doelstelling van dat programma is vastgelegd. Een ‘Subsidieproject’ valt binnen een ‘Subsidieprogramma’ dat is gekoppeld aan een ‘Kostenplaats’ en een ‘Organisatorische Eenheid’ (Afdeling). Subsidies vallen binnen een bepaalde ‘Sector’. Een subsidiedossier kan onder meerdere begrotingsposten hebben. Een begrotingspost heeft meerdere subsidiedossiers eronder hangen. 
-‘Component’ stelt ons in staat een subsidie in componenten over meerdere kostenplaatsen te verdelen. 
+Een ‘Subsidieprogramma’ gaat over een of meer subsidies; een ‘OrganisatorischeEenheid’ (afdeling) is verantwoordelijk voor het programma. Subsidies vallen binnen een bepaalde ‘Sector’ en zijn gekoppeld aan een ‘Kostenplaats’.
+‘Subsidiecomponent’ stelt ons in staat een subsidie in componenten over meerdere kostenplaatsen te verdelen. 
 
 ![Gegevensdefinities Subsidies][subsidies]
 
+In de volgende figuur is uitgewerkt hoe een subsidie aansluit op de kostenplaatsen en boekingen uit [Financiën](financien.md).
+
+![Subsidie en Kostenplaats][subsidieEnKostenplaats]
+
+Een ‘Subsidiecomponent’ is een onderdeel van een subsidie met een eigen ‘Kostenplaats’, waarvan het toegekende en het gereserveerde bedrag worden vastgelegd. Per ‘Subsidiecomponent’ zijn een of meer betaalmomenten gepland. Een ‘Betaalmoment’ is het moment waarop een bepaald deel van de subsidie betaald moet worden, met de datum, het bedrag en of het om een voorschot gaat. Ook een ‘Subsidie’ zelf kan aan een ‘Kostenplaats’ zijn gekoppeld.
+
+De betalingen die in het kader van een subsidie plaatsvinden, staan als ‘Mutatie’ op de kostenplaatsen. Een ‘Mutatie’ uit het model Financiën is de boeking van een bedrag van de ene hoofdrekening naar de andere op een datum, toegeschreven aan één ‘Kostenplaats’.
+
 [subsidies]: image/EAID_F408BDED_51D4_4204_9B95_F0C6C2474DC3.jpg "Gegevensdefinities Subsidies"
+[subsidieEnKostenplaats]: image/EAID_ACD61AD1_1B3D_46aa_96E7_F438387BE495.jpg "Subsidie en Kostenplaats"

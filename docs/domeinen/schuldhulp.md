@@ -16,31 +16,25 @@ De kern van het informatiemodel Schuldhulpverlening bestaat uit een Schuldhulptr
 
 Eén of meer Schuldhulporganisaties leveren het Schuldhulptraject aan de client(en). Vaak zijn er naast de gemeente ook andere partijen die betrokken zijn bij onderdelen van het Schuldhulptraject.
 
-[![Hoofdindeling](image/EAID_9060F49C_F450_4693_A636_0E1384D677AE.jpg)](image/EAID_9060F49C_F450_4693_A636_0E1384D677AE.jpg)
-
-Figuur 2 Hoofdindeling Schuldhulpverlening
+![Hoofdindeling Schuldhulpverlening][schuldhulpHoofdindeling]
 
 Een Client is altijd een Ingeschreven Persoon, zoals bekend in de BRP (Basisregistratie Personen), en heeft de kenmerken die daar zijn vastgelegd. Voor een client geldt echter wel dat niet op alle momenten in het proces al deze gegevens beschikbaar hoeven te zijn. Een Schuldhulporganisatie is een Niet Natuurlijk Persoon (bedrijf, instelling of overheidsorganisatie) en heeft hiervan ook de kenmerken.
 
 ## Processen
 
-Het procesdeel van het informatiemodel is gebaseerd op het NVVK-Referentieproces (zie paragraaf 1.4) en geeft uitwerking van de processen die in het kader van een Schuldhulptraject kunnen voorkomen.
+Het procesdeel van het informatiemodel is gebaseerd op het NVVK-Referentieproces en geeft uitwerking van de processen die in het kader van een Schuldhulptraject kunnen voorkomen.
 
-[![Proces Schuldhulpverlening](image/EAID_BBE1A03C_2D40_48cb_91AE_EF630304F490.jpg)](image/EAID_BBE1A03C_2D40_48cb_91AE_EF630304F490.jpg)
+![Proces Schuldhulpverlening][schuldhulpProces]
 
-Figuur 3 Proces Schuldhulpverlening
-
-Een Schuldhulptraject kan de volgende fasen bevatten: Aanmelding, Intake, Stabilisatie, Schuldregeling, Oplossing en Nazorg. Daarnaast kan het meerdere soorten begeleiding bevatten. Als een Schuldhulptraject een van de volgende zaken bevat: Aanmelding, Intake, Stabilisatie, Schuldregeling, Oplossing of Nazorg, dan impliceert dat de volgorde zoals weergegeven in Figuur 3. Een Schuldhulptraject kan maar één Oplossing hebben, maar er zijn verschillende oplossingen mogelijk, deze zijn vastgelegd in EnumOplossingssoort. De verschillende soorten mogelijke Begeleiding zijn gespecificeerd in EnumBegeleidingssoort.
+Een Schuldhulptraject kan de volgende fasen bevatten: Aanmelding, Intake, Stabilisatie, Schuldregeling, Oplossing en Nazorg. Daarnaast kan het meerdere soorten begeleiding bevatten. Als een Schuldhulptraject een van de volgende zaken bevat: Aanmelding, Intake, Stabilisatie, Schuldregeling, Oplossing of Nazorg, dan impliceert dat de volgorde zoals weergegeven in de figuur hierboven. Een Schuldhulptraject kan maar één Oplossing hebben, maar er zijn verschillende oplossingen mogelijk, deze zijn vastgelegd in EnumOplossingssoort. De verschillende soorten mogelijke Begeleiding zijn gespecificeerd in EnumBegeleidingssoort.
 
 Daarnaast kan een Schuldhulptraject een Plan van aanpak hebben en een Uitstroomreden. Als er een Uitstroomreden is dan is het Schuldhulptraject beëindigd. Een lijst met de mogelijke uitstroomredenen is vastgelegd in EnumUitstroomreden. Binnen een Schuldhulptraject kunnen meerdere Crisisinterventies plaatsvinden, en er kunnen meerdere Mortuaria onderdeel van zijn.
 
 ## Cliënten
 
-Binnen het Informatiemodel Schuldhulpverlening worden de volgende objecttypen vastgelegd rond de Client in het kader van een Schuldhulptraject. Van een client worden niet alle vastgelegde attributen uit de BRP overgenomen. Alleen die attributen worden gebruikt die noodzakelijk zijn om de client te identificeren: BSN en door het geval deze niet beschikbaar is: geboortedatum, geslacht, postcode, huisnummer en huisnummertoevoeging. In Figuur 4 zijn deze uitgewerkt.
+Binnen het Informatiemodel Schuldhulpverlening worden de volgende objecttypen vastgelegd rond de Client in het kader van een Schuldhulptraject. Van een client worden niet alle vastgelegde attributen uit de BRP overgenomen. Alleen die attributen worden gebruikt die noodzakelijk zijn om de client te identificeren: BSN en door het geval deze niet beschikbaar is: geboortedatum, geslacht, postcode, huisnummer en huisnummertoevoeging. In de volgende figuur zijn deze uitgewerkt.
 
-[![Client Schuldhulpverlening](image/EAID_60622F3B_724C_487b_B974_EAFC4A8DD0BE.jpg)](image/EAID_60622F3B_724C_487b_B974_EAFC4A8DD0BE.jpg)
-
-Figuur 4 Informatiemodel Client
+![Informatiemodel Client][schuldhulpClient]
 
 Allereerst maakt een Client onderdeel uit van een Huishouden. Dat kan een eenpersoonshuishouden zijn of een huishouden dat met meerdere Natuurlijke Personen wordt gedeeld. De verschillende soorten mogelijke huishoudens (Particulier huishouden of Institutioneel Huishouden) zijn vastgelegd in EnumHuishoudenssoort.
 
@@ -48,10 +42,13 @@ In het kader van de Schuldhulpverlening heeft een Client een Leefstituatie. In d
 
 ## Organisaties
 
-In het informatiemodel Schuldhulpverlening worden de volgende objecttypen en relaties vastgelegd over de schuldhulp verlenende organisatie. Van een organisatie worden niet alle kenmerken zoals vastgelegd in de NHR overgenomen, alleen kvk-nummer, naam en als het een gemeente betreft de gemeentecode, deze zijn in Figuur 5 uitgewerkt.
+In het informatiemodel Schuldhulpverlening worden de volgende objecttypen en relaties vastgelegd over de schuldhulp verlenende organisatie. Van een organisatie worden niet alle kenmerken zoals vastgelegd in de NHR overgenomen, alleen kvk-nummer, naam en als het een gemeente betreft de gemeentecode, deze zijn in de volgende figuur uitgewerkt.
 
-[![Schuldhulpverlenende organisatie](image/EAID_752DF3AE_43AC_4165_8FCD_FDDE73075872.jpg)](image/EAID_752DF3AE_43AC_4165_8FCD_FDDE73075872.jpg)
-
-Figuur 5 Schuldhulpverlenende Organisatie
+![Schuldhulpverlenende organisatie][schuldhulpOrganisatie]
 
 In bovenstaande figuur worden de volgende zaken weergegeven: Een Schuldhulporganisatie kan meerdere schuldhulptrajecten uitvoeren. Een Schuldhulporganisatie kan als dienstverlening meerdere soorten begeleiding en meerdere soorten oplossingen aanbieden. Alle Oplossingen binnen een Schuldhulptraject zijn van een bepaald soort, en hetzelfde geldt voor Begeleiding. De soorten mogelijke begeleiding zijn vastgelegd in EnumBegeleidingssoort en de soorten oplossingen in EnumOplossingssoort.
+
+[schuldhulpHoofdindeling]: image/EAID_9060F49C_F450_4693_A636_0E1384D677AE.jpg "Hoofdindeling Schuldhulpverlening"
+[schuldhulpProces]: image/EAID_BBE1A03C_2D40_48cb_91AE_EF630304F490.jpg "Proces Schuldhulpverlening"
+[schuldhulpClient]: image/EAID_60622F3B_724C_487b_B974_EAFC4A8DD0BE.jpg "Informatiemodel Client"
+[schuldhulpOrganisatie]: image/EAID_752DF3AE_43AC_4165_8FCD_FDDE73075872.jpg "Schuldhulpverlenende organisatie"

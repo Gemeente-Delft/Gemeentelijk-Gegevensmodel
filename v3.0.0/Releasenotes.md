@@ -239,7 +239,12 @@ LOD-browser toont ze bij elk objecttype onder *Zelfde begrip in*.
   enumeraties in een pakket zonder objecttypen.
 - De kenmerkentabel van elk objecttype en elke enumeratie toont de koppelingen met andere linked data
   (*owl:equivalentClass* en *skos:exactMatch*), als link naar het begrip bij de bron.
-- Nieuwe of herschreven domeinpagina's: Samenwerkomgeving, Financiën, Werk, Inkomen en de MOR bij Dienstverlening.
+- Nieuwe of herschreven domeinpagina's: Samenwerkomgeving, Financiën, Werk, Inkomen, de MOR bij Dienstverlening,
+  HR, Sport (zwembaden), VTH, Openbare ruimte (IMBOR 2025), Mobiliteit en Vroegsignalering. Nieuw is de pagina
+  Jeugdbescherming en reclassering. Alle diagramafbeeldingen zijn opnieuw uit EA geëxporteerd, en ook de diagrammen
+  die nog op geen pagina stonden, zijn nu beschreven.
+- De Engelse pagina's volgen de Nederlandse; Samenwerkomgeving en Jeugdbescherming en reclassering zijn nieuw.
+- De XMI 2.1 is opnieuw uit EA geëxporteerd en bevat alle wijzigingen van deze release.
 - De installatiepagina heeft een sectie Linked Data.
 - De Excel-specificatie is opnieuw gegenereerd.
 - De pagina over generatie verwijst weer naar de juiste map met DDL's en noemt de JSON-schema's.

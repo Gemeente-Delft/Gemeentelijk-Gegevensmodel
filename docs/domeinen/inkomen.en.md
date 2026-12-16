@@ -7,6 +7,8 @@ This sub-domain is based on [GBI (Generic Basic Processes for Income)](https://v
 3. *Reason for application* — the underlying reason for an income-provision application.
 4. *Service model* — generic model with which income-related services can be shaped.
 
+In addition, the GBI sub-models *Inkomsten* (income) and *Vermogen* (assets) are included as generic profiles in [Generic Social Domain Definitions](socdomeingeneriek.en.md), because they apply more broadly than the income domain alone.
+
 The basis of this sub-domain is `Income (Basic object types)`, supplemented with the GBI sub-models. These are described in the sections below.
 
 !!! danger "Observation"
@@ -31,6 +33,10 @@ The *Income* information model offers a structured view of the data and relation
 6. **Regeling (Scheme)** — linked to a registered person (client), describing the specific arrangements or conditions under which income support is granted. Always has a relationship with a *RegelingSoort* specifying the type of scheme.
 7. **RegelingSoort (Scheme type)** — defines the type of scheme, e.g. general social assistance or specific support.
 8. **Registered Person (Client)** — represents the person entitled to income support and possibly debt counselling.
+9. **Huisvestingsoort (Housing type)** — describes the client's type of housing, such as living independently, living with others or staying in an institution. The housing situation can affect the level and composition of the income provision.
+10. **RedenBlokkering (Reason for blocking)** — when a benefit is paid periodically, payment can be blocked for certain reasons. *RedenBlokkering* records why a block was set, for example pending termination of the benefit.
+11. **RedenInstroom (Reason for inflow)** — the reason why a person was granted a benefit, for example loss of work, the end of another benefit or a move. This is needed to analyse the benefit caseload.
+12. **RedenUitstroom (Reason for outflow)** — the reason why a person's benefit ended, for example outflow to work. This supports policy analysis of the effectiveness of reintegration.
 
 ### Relationships between entities
 
@@ -39,6 +45,16 @@ The *Income* information model offers a structured view of the data and relation
 - An *Inkomensvoorziening* consists of one or more *Components* and always has a relationship with one type of provision (*InkomensvoorzieningSoort*).
 - A registered person (client) is entitled to one or more schemes (*Regeling*) within the social domain.
 - Each scheme has a specific type (*RegelingSoort*).
+
+### Inflow and outflow
+
+The next figure shows which reasons for inflow, outflow and blocking, and which type of housing, are recorded for an *Inkomensvoorziening* (income provision).
+
+![Inflow and outflow of income provisions][inkomeninuitstroom]
+
+<em>Diagram (in Dutch): reasons for inflow, outflow and blocking, and type of housing, for an income provision.</em>
+
+An *Inkomensvoorziening* has one or more reasons for inflow (*RedenInstroom*), and can have reasons for outflow (*RedenUitstroom*), reasons for blocking (*RedenBlokkering*) and types of housing (*Huisvestingsoort*). Each of these four object types has a code, a description and a start and end date of validity. For *RedenInstroom* and *RedenUitstroom*, the CBS code and CBS description are recorded as well.
 
 ### Application
 
@@ -191,6 +207,7 @@ The *Service model* gives a structured view of the processes and object types in
 [terug]: image/EAID_CE436DEE_AB15_4f23_B191_FA8A63FB488D.jpg "Recovery and collection"
 [gbienggm]: image/EAID_FD4BAB10_5D3E_4d14_8949_24CA09AC42A7.jpg "Relationship between GBI and GGM"
 [normafwijking]: image/EAID_1818B773_1463_43c7_BACA_FEE391FE27CD.jpg "Norm deviation"
-[redenaanvraag]: image/EAID_B87D7E99_417E_4b99_BEC1_B319BE85AECA.jpg "Reason for application"
+[redenaanvraag]: image/EAID_FAF0844E_6F79_49f6_995C_177FF02FAF1F.jpg "Reason for application"
 [diensten]: image/EAID_49670B34_2BC4_4972_BC7C_3F5793B27A73.jpg "Service model"
 [inkomenbasis]: image/EAID_9CEE3C86_9B9F_472f_A104_61FFC01DAC5A.jpg "Income base model"
+[inkomeninuitstroom]: image/EAID_390FED22_863F_46c6_8DAF_DBFEABC77AA8.jpg "Inflow and outflow of income provisions"

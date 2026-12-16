@@ -65,6 +65,14 @@ Het informatiemodel *Inkomen* biedt een gestructureerde weergave van de gegevens
 - Een ingeschreven persoon (client) heeft recht op één of meerdere regelingen (*Regeling*) binnen het sociaal domein.
 - Elke regeling heeft een specifieke soort (*RegelingSoort*).
 
+### In- en uitstroom
+
+In de volgende figuur is uitgewerkt welke redenen van instroom, uitstroom en blokkering en welke soort huisvesting bij een *Inkomensvoorziening* worden vastgelegd.
+
+![In- en uitstroom inkomensvoorziening][inkomeninuitstroom]
+
+Een *Inkomensvoorziening* heeft een of meer redenen van instroom (*RedenInstroom*), en kan redenen van uitstroom (*RedenUitstroom*), redenen van blokkering (*RedenBlokkering*) en soorten huisvesting (*Huisvestingsoort*) hebben. Deze vier objecttypen hebben elk een code, een omschrijving en een begin- en einddatum van geldigheid. Bij *RedenInstroom* en *RedenUitstroom* worden daarnaast de CBS-code en de CBS-omschrijving vastgelegd.
+
 ### Toepassing
 Het informatiemodel ondersteunt gemeenten bij het uitvoeren van hun taken binnen de Participatiewet. Het biedt inzicht in hoe inkomensvoorzieningen worden opgebouwd, beheerd en gekoppeld aan cliënten, inclusief de administratieve processen rondom uitkeringen en regelingen. Hierdoor wordt consistente en efficiënte gegevensverwerking mogelijk gemaakt.
 
@@ -264,6 +272,7 @@ De afbeelding toont hoe deze objecttypen met elkaar verbonden zijn:
 [terug]: image/EAID_CE436DEE_AB15_4f23_B191_FA8A63FB488D.jpg "Terug- en invordering"
 [gbienggm]: image/EAID_FD4BAB10_5D3E_4d14_8949_24CA09AC42A7.jpg "Relatie tussen GBI en GGM"
 [normafwijking]: image/EAID_1818B773_1463_43c7_BACA_FEE391FE27CD.jpg "Normafwijking"
-[redenaanvraag]: image/EAID_B87D7E99_417E_4b99_BEC1_B319BE85AECA.jpg "Reden aanvraag"
+[redenaanvraag]: image/EAID_FAF0844E_6F79_49f6_995C_177FF02FAF1F.jpg "Reden aanvraag"
 [diensten]: image/EAID_49670B34_2BC4_4972_BC7C_3F5793B27A73.jpg "Dienstenmodel"
 [inkomenbasis]: image/EAID_9CEE3C86_9B9F_472f_A104_61FFC01DAC5A.jpg "Basismodel Inkomen"
+[inkomeninuitstroom]: image/EAID_390FED22_863F_46c6_8DAF_DBFEABC77AA8.jpg "In- en uitstroom inkomensvoorziening"

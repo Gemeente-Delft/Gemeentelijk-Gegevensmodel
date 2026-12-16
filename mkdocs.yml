@@ -86,6 +86,7 @@ nav:
             - 'Schuldhulverlening': domeinen/schuldhulp.md
             - 'Vroegsignalering': domeinen/vroegsignalering.md
         - 'Sociale Teams': domeinen/socteam.md
+        - 'Jeugdbescherming en reclassering': domeinen/jeugdbescherming.md
         - 'Gemeentebegraven': domeinen/gemeentebegraven.md
         - 'Dak- en thuislozen': domeinen/dakloos.md
         - 'Generieke definities Sociaal Domein': domeinen/socdomeingeneriek.md
@@ -157,6 +158,7 @@ nav:
         - 'Afval': definities/definitie_Model Afval.md
     - 'Volkshuisvesting, leefomgeving en stedelijke vernieuwing':
         - 'Openbare ruimte': definities/definitie_Model Beheer Openbare Ruimte.md
+        - 'Openbare ruimte: IMBOR 2025': definities/definitie_Model IMBOR.md
         - 'Openbare ruimte: Enumeraties (IMBOR)': definities/definitie_Enumeratiesoort (Model Basis IMBOR).md
         - 'Bouwen en Wonen': definities/definitie_Model Wonen.md
         - 'Omgevingswet': definities/definitie_Model Omgevingswet.md
@@ -194,31 +196,6 @@ nav:
     - Documentatie aanpassen: documentatie.md
     - Backup maken: backup.md
     - Tooling voor manipulatie repository: tools.md
-
-not_in_nav: |
-  /definities/definitie_Complex datatype.md
-  /definities/definitie_Datatypes (Normafwijking).md
-  /definities/definitie_Diagram.md
-  /definities/definitie_Groepattribuutsoort (Model RGBZ).md
-  /definities/definitie_Groepattribuutsoort (RSGB Model).md
-  /definities/definitie_Model Kern RSGB (archief).md
-  /definities/definitie_Metagegevens.md
-  /definities/definitie_Model Aanvragen en Meldingen.md
-  /definities/definitie_Model IMBOR.md
-  /definities/definitie_Model Officiele Publicaties.md
-  /definities/definitie_Model Toepasbare Regels.md
-  /definities/definitie_Model.md
-  /definities/definitie_Referentielijsten.md
-  /definities/definitie_Relatieklasse.md
-  /definities/definitie_Semantische relaties.md
-  /definities/definitie_Tekenwijze.md
-  /definities/definitie_Union.md
-  /definities/definitie_View (Zaak)objecten.md
-  /definities/definitie_View Betrokkene.md
-  /startersgids/format-proposal.md
-  /startersgids/word/Startdocument.md
-  /startersgids/word/format-proposal.md
-
 
 markdown_extensions:
   - admonition
@@ -328,6 +305,7 @@ plugins:
             "Generieke definities Sociaal Domein": "Generic Social Domain Definitions"
             Afval: Waste
             "Openbare ruimte": "Public Space"
+            "Openbare ruimte: IMBOR 2025": "Public Space: IMBOR 2025"
             "Bouwen en wonen": "Building and Housing"
             Omgevingswet: "Environment Act"
             ICT: ICT
@@ -336,6 +314,7 @@ plugins:
             Financiën: Finance
             HR: HR
             Inkoop: Procurement
+            Samenwerkomgeving: "Collaboration Environment"
             BAG: BAG
             RSGB: RSGB
             RGBZ: RGBZ
@@ -347,6 +326,7 @@ plugins:
             "Inkomen: Dienstenmodel (GBI)": "Income: Service Model (GBI)"
             "Erfgoed Generiek": "Generic Heritage"
             Jeugdbescherming: "Youth Protection"
+            "Jeugdbescherming en reclassering": "Youth Protection and Probation"
             Gemeentebegrafenissen: "Municipal Funerals"
             "Sociaal Domein Generiek": "Generic Social Domain"
             "Generiek: Profiel inkomsten": "Generic: Income Profile"

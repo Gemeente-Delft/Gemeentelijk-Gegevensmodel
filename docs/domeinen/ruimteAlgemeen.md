@@ -4,16 +4,16 @@
 
 ### Standaarden
 
-In het de uitwerking van de openbare ruimte komt een aantal landelijke en internationale gegevensstandaarden samen, welke niet naadloos op elkaar aansluiten:
+In de uitwerking van de openbare ruimte komt een aantal landelijke en internationale gegevensstandaarden samen, die niet naadloos op elkaar aansluiten:
 
 1. [GML 3.2.1. (Geography Markup Language)](https://www.geonovum.nl/geo-standaarden/geography-markup-language-gml/gml-encoding-standard-321), GML beschrijft hoe geografische locaties, lijnen, vlakken en combinaties daartussen vastgelegd en uitgewisseld dienen te worden. GML 3.2.1 is gestandaardiseerd bij het OGC en, daar OGC en ISO met elkaar samenwerken, tevens gestandaardiseerd als ISO 19136:2007. De ISO variant is opgenomen als nationale standaard in de Pas-toe-of-leg-uit-lijst van het Forum Standaardisatie.
 2. [NEN3610: 2011 (Basismodel geo-informatie)](https://www.geonovum.nl/geo-standaarden/nen-3610-basismodel-voor-informatiemodellen). Het Basismodel geo-informatie. Het bevat de termen, definities, relaties en algemene regels voor de uitwisseling van informatie over ruimtelijke objecteninformatiemodellen). De standaard NEN3610 staat op de Pas-toe-of-leg-uit-lijst van het Forum Standaardisatie.
 3. [IMBGT/IMGeo versie 2.1.1: (Informatiemodel Basisregistratie grootschalige Topografie/ Informatiemodel Geo)](https://www.geonovum.nl/geo-standaarden/bgt-imgeo/gegevenscatalogus-imgeo-versie-211). De kern van dit model (BGT) definieert informatie zoals die via de BGT beschikbaar is, en als basis/ondergrond dient voor de overige modellen. 
 4. [IMBAG versie 0.99: (Gegevenscatalogus Basisregistratie Adressen en Gebouwen)](https://www.geonovum.nl/geo-standaarden/informatiemodellen-nen3610-familie/gegevenscatalogus-basisregistratie-adressen-en). De Basisregistraties Adressen en Gebouwen (BAG) bevatten gegevens van alle adressen en gebouwen in Nederland. In de Gegevenscatalogus BAG zijn de afspraken vastgelegd om digitale uitwisseling mogelijk te maken. Het informatiemodel voor de BAG is geënt op de principes van NEN3610. 
-5. [RSGB 3.0](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=2ahUKEwijyviY2a_mAhWjz4UKHcUOBc8QFjAAegQIBRAB&url=https%3A%2F%2Fwww.gemmaonline.nl%2Findex.php%2FRSGB_3.0_in_ontwikkeling&usg=AOvVaw3O8og-k89BKiugDa4WNsMn): Het Referentiemodel Stelsel van Gemeentelijke Basisgegevens is de semantische standaard voor gemeentelijke basisgegevens. Het RSGB specificeert de basis- en kerngegevens waaraan gemeentebreed behoefte is.
-6. [IMBOR versie 2018-1](https://www.crow.nl/thema-s/management-openbare-ruimte/imbor/project-imbor): In het IMBOR zijn landelijke afspraken gemaakt over de objectgegevens voor het beheer van de openbare ruimte.  
+5. [RSGB 3.0](https://www.gemmaonline.nl/index.php/RSGB_3.0_in_ontwikkeling): Het Referentiemodel Stelsel van Gemeentelijke Basisgegevens is de semantische standaard voor gemeentelijke basisgegevens. Het RSGB specificeert de basis- en kerngegevens waaraan gemeentebreed behoefte is.
+6. [IMBOR 2025 (Informatiemodel Beheer Openbare Ruimte)](https://www.crow.nl/thema-s/management-openbare-ruimte/imbor): In het IMBOR van CROW zijn landelijke afspraken gemaakt over de objectgegevens voor het beheer van de openbare ruimte. Het GGM volgt sinds versie 3.0.0 IMBOR 2025. IMBOR 2025 is gebaseerd op NEN 2660 en NEN 3610:2022.
 
-Voor zover van toepassing op Delft wordt zoveel mogelijk van deze standaarden gebruik gemaakt. Ook is er een aantal objecttypen die (nog) niet in deze modellen voorkomen, zoals het [IMKL (Informatiemodel kabels en leidingen)](https://www.geonovum.nl/geo-standaarden/informatiemodellen-nen3610-familie/informatiemodel-kabels-en-leidingen-imkl), [IMWV (Informatiemodel Wegen en verkeer)](https://www.crow.nl/thema-s/wegontwerp/imwv-informatiemodel-wegen-en-verkeer) en het [IMWA (Informatiemodel Water)](http://www.aquo.nl/over-aquo/aquo-onderdelen/aquo-modellen/imwa/). In de figuur hierna is te zien hoe de samenhang van deze standaarden in het Gemeentelijk Gegevensmodel is uitgewerkt.
+Het GGM maakt zoveel mogelijk gebruik van deze standaarden. Ook is er een aantal objecttypen die (nog) niet in deze modellen voorkomen, zoals het [IMKL (Informatiemodel kabels en leidingen)](https://www.geonovum.nl/geo-standaarden/informatiemodellen-nen3610-familie/informatiemodel-kabels-en-leidingen-imkl), [IMWV (Informatiemodel Wegen en verkeer)](https://www.crow.nl/thema-s/wegontwerp/imwv-informatiemodel-wegen-en-verkeer) en het [IMWA (Informatiemodel Water)](http://www.aquo.nl/over-aquo/aquo-onderdelen/aquo-modellen/imwa/). In de figuur hierna is te zien hoe de samenhang van deze standaarden in het Gemeentelijk Gegevensmodel is uitgewerkt.
 
 ![Samenhang Ruimtelijke Standaarden][samenhangRuimtelijkeStandaarden]
 
@@ -21,27 +21,30 @@ Voor zover van toepassing op Delft wordt zoveel mogelijk van deze standaarden ge
 Geo-objecten zijn objecttypes die informatie bevatten over objecten in de ruimte, en hoe deze afgebeeld kunnen worden. In IMGeo en het RSGB zijn Geo-objecttypes opgenomen. De RSGB 3.0 bevat weinig tot geen informatie over het beheer van de objecten in de openbare ruimte, dit is opgenomen in IMBOR. 
 Het gemeentelijk gegevensmodel bouwt voort op de RSGB en vult aan met andere standaarden als deze niet in de RSGB zijn opgenomen. Als er geen standaard is wordt het gemeentelijk gegevensmodel aangevuld met nieuwe objecttypen. Om aansluiting met de overige ruimtelijke standaarden te houden worden GML en NEN3610 toegepast.
 
-Er is gekozen voor RSGB versie 3.0 (nog in concept), omdat daar IMGeo en IMBAG in is verwerkt. Daaraan is een generiek nieuw objecttype toegevoegd, dat niet in RSGB 3.0 is opgenomen: IMGeo-object (tot v3.0.0: Geo-Object). De benodigde onderdelen uit RSGB 3.0 zijn toegevoegd aan het model _Kern_.
+Er is gekozen voor RSGB versie 3.0 (nog in concept), omdat daar IMGeo en IMBAG in is verwerkt. Daaraan is een generiek nieuw objecttype toegevoegd, dat niet in RSGB 3.0 is opgenomen: ‘IMGeo-object’. Tot versie 3.0.0 heette dit objecttype ‘Geo-Object’; de nieuwe naam voorkomt verwarring met ‘Geo-object’ uit IMBOR 2025. De benodigde onderdelen uit RSGB 3.0 zijn toegevoegd aan het model _Kern_.
 
 ![Geo-objecten uit RSGB][geoObjectenUitRSGB]
 
-In voorgaand figuur is te zien hoe alle Geo-objecten uit de RSGB zijn afgeleid van het objecttype IMGeo-object, en hoe deze is gekoppeld aan het objecttype Beheerobject uit IMBOR. De getoonde objecttypen zijn allemaal overgenomen uit IMGeo, waardoor de aansluiting is gemaakt met de BGT.
+In voorgaand figuur is te zien hoe alle Geo-objecten uit de RSGB zijn afgeleid van het objecttype ‘IMGeo-object’, en hoe dit verwijst naar het objecttype ‘Beheerobject’ in Model IMBOR. De getoonde objecttypen zijn allemaal overgenomen uit IMGeo, waardoor de aansluiting is gemaakt met de BGT. Niet ieder Geo-object wordt door de gemeente beheerd, maar een beheerobject is altijd verbonden met één ‘IMGeo-object’.
 
 In RSGB 3.0 zijn de volgende objecttypen niet overgenomen uit IMGeo: Bak, Bord, Bouwwerk, Installatie, Kast, Mast, OverigeConstructie, Paal, Put, RegistratiefGebied, Sensor, Straatmeubilair, Waterinrichtingselement, Weginrichtingselement. Hier hebben de ontwerpers en goedkeurders van RSGB 3.0 voor gekozen omdat men vond dat deze geen volwaardige representatie ‘verdienden’. Hiervoor in de plaatse is het generieke objecttype ‘Inrichtingselement’ aan het RSGB toegevoegd. Al deze objecttypes dienen te worden gezien als ‘Inrichtingselement’.
 
 ### Beheerobjecten
 
-Beheerobjecten zijn objecttypes uit de openbare ruimte met hun beheeraspecten, dit in tegenstelling tot de Geo-objecten die iets zeggen over het afbeelden van objecten op een kaart. Beheerobjecten zijn afgeleid uit IMBOR, en die objecttypes waar Delft beheer over voert of anderszins een rol spelen zijn overgenomen
+Beheerobjecten zijn objecttypes uit de openbare ruimte met hun beheeraspecten, dit in tegenstelling tot de Geo-objecten die iets zeggen over het afbeelden van objecten op een kaart. Denk aan een boom, een bank, een speeltoestel of een kademuur. Sinds versie 3.0.0 komen de beheerobjecten uit IMBOR 2025 van CROW. Ze staan in _Model IMBOR_, onder Beheer Openbare Ruimte › Model Basis IMBOR.
 
 ![Beheerobjecten][beheerobjecten]
 
-In voorgaande figuur is te zien welke beheerobjecten uit IMBOR in het gemeentelijk gegevensmodel zijn overgenomen, en hoe deze zich verhouden tot de Geo-objecten. Hier zijn alleen de hoofdobjecten overgenomen, die allemaal afgeleid zijn van beheerobject. Er is ook een set beheerobjecten die weer zijn afgeleid van deze hoofdobjecten. Het betreft de volgende objecttypes: 
+In voorgaande figuur zijn de hoofdobjecten te zien. Alle beheerobjecten zijn afgeleid van ‘Geo-object’ uit IMBOR 2025, met de objecttypen erboven: ‘Object’, ‘FysiekObject’, ‘ReëelObject’ en ‘RuimtelijkGebied’. Onder de hoofdobjecten, zoals ‘Constructie’, ‘Kunstwerk’, ‘Groenobject’ en ‘Vegetatieobject’, hangen de concrete beheerobjecten, zoals ‘Boom’, ‘Bank’, ‘Afvalbak’, ‘Speeltoestel’, ‘Kademuur’ en ‘Bergingsbassin’. Model IMBOR telt ongeveer 560 objecttypen; het voert te ver om deze hier allemaal op te nemen.
 
-```
-Aansluitput, Abri, AED, Afvalbak, Afwateringsgebied, Bank, Bemalingsgebied, Bergingsbassin, Beschoeiing, Boom, Brug, Container, Debietmeter, Dek, Depot, Detectielus, Drainageput, Drinkkraan, Drukknoppaal, Ecoduct, Fietsparkeervoorziening, Filterput, Flyover, Geluidsscherm, Gemaal, Halteplaats, Hondenpoeppaal, Hoogtebegrenzer, Hotspot, Huisnummerbord, Infiltratieput, InklapbarePaal, Inzamelpunt, Kademuur, Keermuur, Kering, Klimplant, Klok, Kolk, Landhoofd, Lichtmast,Ligplaatsstrook, Mottobord, OndergrondseContainer, Onttrekkingsput, OV-kast, Overstortconstructie, Park, Parkeerautomaat, Parkeerbeugel, Parkeerdek, Parkeerverwijssysteem, Picknicktafel, Pijlbak, Plaatsnaambord, Pomp, Putdeksel, Recreatie, Regenmeter, Rioleringsgebied, Rioolkast, Rioolput, Risicogebied, Rooster, Sloof, SolitairePlant, Speelterrein, Speeltoestel, Sportcomplex, Sportterrein, Steiger, Straatnaambord, Stuwgebied, Toilet, Trap, Tunnelbak, Tunnelbuis, Tunnelgang, Tunnelwand, Uitlaatconstructie, Urinoir, Vacuümopslagtank, Veldverlichting, Verkeersbord, Verkeersbordpaal, Verkeersdrempel, Verkeerskast, Verkeerslichtmast, Verkeerslichtportaal, Viaduct, Vlonder, VRI-locatie, VRI-paal, Walstroomkast, Zandkist, Zoutbak en Zuiveringsgebied
-```
+Het GGM neemt IMBOR 2025 op een paar punten niet één-op-één over:
 
-Deze staan wel in het model opgenomen, maar het voert te ver om deze hier allemaal op te nemen.
+* **Soorten in plaats van objecttypen.** Een objecttype uit IMBOR zonder eigen attributen is in het GGM geen eigen objecttype, maar een waarde van het attribuut ‘soort’ van het objecttype erboven. Zo is ‘Spoelvoorziening’ een soort ‘Constructieonderdeel’.
+* **Beheerobject.** Ieder beheerobject is ook een ‘Beheerobject’ (generalisatie ‘Geo-object’ → ‘Beheerobject’). Zo erft ieder beheerobject de beheergegevens, zoals beheergebied, onderhoudsplichtige, type beheerder, type eigenaar en garantieperiode. IMBOR 2025 kent ‘Beheerobject’ niet; het GGM houdt het, omdat het de beheerobjecten verbindt met de objecten uit IMGeo.
+* **Eigen objecttypen.** Negen objecttypen zonder tegenhanger in IMBOR 2025 blijven, zoals ‘Brug’, ‘Verlichtingsobject’ en ‘Waterobject’. Ze hangen onder ‘Geo-object’; ‘Brug’ is een subtype van ‘Overbrugging’.
+* **Relaties.** De samenhang tussen beheerobjecten legt IMBOR 2025 vast in relaties als _heeft deel_, _bevat_, _is verbonden met_ en _is onderdeel van_. Het GGM neemt er 426 over. Zo heeft een ‘Bergingsbassin’ als deel een ‘Constructieonderdeel’ van de soort ‘Spoelvoorziening’.
+
+Hoe het GGM IMBOR 2025 overneemt, en hoe je een relatie uit IMBOR 2025 in het GGM terugvindt, staat in de cookbook op de pagina [IMBOR 2025 in het GGM](../cookbook/imbor.md). De definities van alle beheerobjecten staan in [Model IMBOR](../definities/definitie_Model IMBOR.md).
 
 ### Beheerobjecten vs Geo-objecten
 
@@ -49,7 +52,7 @@ In de volgende figuur is de verhouding tussen de Geo-objecten en de beheerobject
 
 ![IMGeo vs IMBOR][imgeovsimbor]
 
-Er zijn twee perspectieven van een boom afgebeeld. In het BGT/IMGeo (RSGB 3.0) domein worden attributen getoond die te maken hebben met het op de juiste plek kunnen afbeelden van de boom. In het beheerdeel worden attributen bijgehouden die nodig zijn om de boom te kunnen beheren. In de volgende figuur is te zien welke verschillende soorten informatie over hetzelfde objecttype wordt bijgehouden.
+Er zijn twee perspectieven van een boom afgebeeld. In het BGT/IMGeo (RSGB 3.0) domein is een boom een ‘Vegetatieobject’, met attributen die te maken hebben met het op de juiste plek kunnen afbeelden van de boom. In het beheerdeel is het een ‘Boom’ uit IMBOR 2025, met de gegevens die nodig zijn om de boom te kunnen beheren, zoals hoogte, soort en plantjaar. In de volgende figuur staan het objecttype uit IMGeo en het beheerobject naast elkaar.
 
 ![Objecttypen IMGeo vs IMBOR][imborvsimgeoobjecttypen]
 
@@ -67,6 +70,8 @@ Er zijn verschillende soorten meldingen:
 3. Storing, meldingen bij verkeerslichten en straatverlichting, waar storingen in het systeem zelf zichtbaar worden en verholpen worden door een leverancier.
 4. Inspecties, worden door een inspecteur gedaan en als zodanig gemeld.
 5. Acties, dit zijn geplande onderhoudsacties.
+
+Meldingen die inwoners doen over de openbare ruimte, bijvoorbeeld via een meldapp, staan niet hier maar bij [Dienstverlening](dienstverlening.md), als ‘MOR-AanvraagOfMelding’.
 
 ![Schouwrondes beheerobjecten][schouwrondesbeheerobjecten]
 

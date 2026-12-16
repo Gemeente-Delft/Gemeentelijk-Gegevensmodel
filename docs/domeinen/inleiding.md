@@ -1,8 +1,8 @@
 # Inleiding
 
-Onder het kopje _Inhoud_ vind je de uitwerking van de beleidsdomeinen in het Gemeentelijk Gegevensmodel. Alleen de uitleg over de gegevensdefinities is hier opgenomen. Tijdens de [totstandkoming](../cookbook/totstandkoming.md) van het GGM zijn voor ieder beleidsdomein ook steeds de applicaties en hun gegevens geinventariseerd. Hierin is steeds de Delftse situatie uitgewerkt, inclusief de gebruikte applicaties. 
+Onder _Beschrijving Domeinen_ vind je de uitwerking van de beleidsdomeinen in het Gemeentelijk Gegevensmodel. Alleen de uitleg over de gegevensdefinities is hier opgenomen. Tijdens de [totstandkoming](../cookbook/totstandkoming.md) van het GGM zijn voor ieder beleidsdomein ook steeds de applicaties en hun gegevens geïnventariseerd. Daarbij is de situatie bij de gemeente Delft uitgewerkt, inclusief de gebruikte applicaties. 
 
-Houd rekening mert de [gelaagde opbouw van het GGM](../index.md#opbouw-gemeentelijk-gegevensmodel), waarbij verschillende objecttypen over beleidsdomeinen heen zoveel mogelijk zijn ontkoppeld. Alleen objecttypen in de onderste lagen van het model worden gebruikt door de bovenliggende onderdelen.
+Houd rekening met de [gelaagde opbouw van het GGM](../index.md#opbouw-gemeentelijk-gegevensmodel), waarbij verschillende objecttypen over beleidsdomeinen heen zoveel mogelijk zijn ontkoppeld. Alleen objecttypen in de onderste lagen van het model worden gebruikt door de bovenliggende onderdelen.
 
 ![Gelaagdheid Domeinen][gelaagdheidDomeinen]
 

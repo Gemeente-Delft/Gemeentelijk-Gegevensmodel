@@ -23,10 +23,12 @@ Vanwege het generiek karakter worden zijn de objecttypen in het kader van 'Bouwe
 
 ![Gegevensmodel vergunnings- en handhavingszaken][vthHandhaving]
 
-In de voorgaande figuur is te zien hoe een ‘AanvraagOfMelding’ kan leiden tot een ‘ZAAK’. ‘AanvraagOfMelding’ is het generieke objecttype dat wordt gebruikt voor alle binnenkomende aanvragen en meldingen, waaronder de VJV’s. Hiervan is het VTH-specifieke ‘VOMAanvraagOfMelding’ afgeleid, waarvan weer ‘WABOAanvraagOfMelding’ is afgeleid specifiek voor alles in het kader van de WABO.
-Een aanvraag heeft een ‘Indiener’ wat weer een natuurlijk of niet natuurlijk persoon kan zijn (‘RECHTSPERSOON’). Een ‘ZAAK’ kan meerdere betrokkenen hebben, en uit verschillende deelzaken bestaan, of betrekking hebben op andere zaken. Een zaak is van een bepaald ‘ZAAKTYPE’. De status van een ‘ZAAK’ wordt vastgelegd in ‘STATUS’ dat van een bepaald ‘STATUSTYPE’ is. Een BESLUIT is de uitkomst van een zaak. Zowel de aanvragen, de zaken en de besluiten kunnen een of meer documenten gekoppeld hebben.
+In de voorgaande figuur is te zien hoe een ‘AanvraagOfMelding’ kan leiden tot een ‘Zaak’. ‘AanvraagOfMelding’ is het generieke objecttype dat wordt gebruikt voor alle binnenkomende aanvragen en meldingen, waaronder de VJV’s. Hiervan is het VTH-specifieke ‘VOMAanvraagOfMelding’ afgeleid, waarvan weer ‘WABOAanvraagOfMelding’ is afgeleid specifiek voor alles in het kader van de WABO.
+Een aanvraag heeft een ‘Indiener’ wat weer een natuurlijk of niet natuurlijk persoon kan zijn (‘Rechtspersoon’). Een ‘Zaak’ kan meerdere betrokkenen hebben, en uit verschillende deelzaken bestaan, of betrekking hebben op andere zaken. Een zaak is van een bepaald ‘Zaaktype’. De status van een ‘Zaak’ wordt vastgelegd in ‘Status’ dat van een bepaald ‘Statustype’ is. Een Besluit is de uitkomst van een zaak. Zowel de aanvragen, de zaken en de besluiten kunnen een of meer documenten gekoppeld hebben.
   
-Heffingen zijn vastgelegd in de Verordeningen, zoals de legesverordening en de precarioverordening die geldig zijn voor een bepaalde periode. Leges worden ook wel retributies genoemd. Een retributie wil zeggen een betaling aan de overheid waar een individueel aanwijsbare tegenprestatie van die overheid tegenover staat. Het gaat om een bedrag dat betaald moet worden aan de overheid (of aan een bevoegd gezag) voor het gebruik van hun diensten of producten. Precario zijn de vergoedingen die worden geheven voor het gebruik van openbare ruimte. Aan ieder ‘ZAAKTYPE’ is een ‘Heffingsgrondslag’ gekoppeld, op basis waarvan een ‘Heffing aan een bepaalde ‘ZAAK’ wordt gekoppeld.  De volgende soorten heffingen worden onderscheiden: leges, precario, reclamebelasting en liggelden.
+Heffingen zijn vastgelegd in een ‘Heffingsverordening’, zoals de legesverordening en de precarioverordening, die geldig is van een begindatum tot een einddatum. Leges worden ook wel retributies genoemd. Een retributie wil zeggen een betaling aan de overheid waar een individueel aanwijsbare tegenprestatie van die overheid tegenover staat. Het gaat om een bedrag dat betaald moet worden aan de overheid (of aan een bevoegd gezag) voor het gebruik van hun diensten of producten. Precario zijn de vergoedingen die worden geheven voor het gebruik van openbare ruimte. De enumeratie ‘Heffingsoort’ onderscheidt leges, precario, kadegelden en reclamebelasting.
+
+Aan ieder ‘Zaaktype’ zijn een of meer heffinggrondslagen gekoppeld. Een ‘Heffinggrondslag’ is vermeld in een ‘Heffingsverordening’, met onder meer het tarief, de eenheid en het artikel uit de verordening. Een ‘Zaak’ kan een of meer heffingen hebben. Een ‘Heffing’ heeft een ‘Heffinggrondslag’, legt het opgegeven en het vastgestelde aantal vast, en wordt in rekening gebracht op een ‘Factuurregel’ van een ‘Factuur’ aan een ‘Debiteur’ uit het domein [Financiën](financien.md). Zo lopen de leges bij een vergunning via dezelfde heffingen als andere gemeentelijke heffingen. Tot versie 3.0.0 kende het model voor de leges eigen objecttypen (‘Grondslag’, ‘Kosten’, ‘Leges_Grondslag’, ‘Vordering’ en ‘Vorderingregel’); die zijn vervallen.
 
 ![Koppeling zaken aan besluiten][vthZakenEnBesluiten]
 
@@ -36,12 +38,24 @@ Voorbeeld: een aanvraag en toekenning ligplaatsontheffing wordt het volgende:
 * 1 VOMAanvraagOfMelding dat verwijst naar een Object met verwijzing naar een vaartuig.
 * 1 Besluit van het type Ligplaatsontheffing
 * 1 Ligplaatsontheffing met sticker-informatie
-* 1 Object met verwijzing naar een LIGPLAATS
+* 1 Object met verwijzing naar een Ligplaats
 * 1 Object met verwijzing naar een Vaartuig
 
-In Figuur 10 is te zien hoe het RGBZ-objecttype ‘Object’ verwijst naar allerlei objecttypen uit het Gemeentelijk Gegevensmodel (en vaak het RSGB). Op deze manier kan er in aanvragen, zaken en besluiten verwezen worden naar het abstracte type ‘Object’ waarvandaan naar allerlei concrete objecttypen verwezen kan worden.
+In de volgende figuur is te zien hoe het RGBZ-objecttype ‘Object’ verwijst naar allerlei objecttypen uit het Gemeentelijk Gegevensmodel (en vaak het RSGB). Op deze manier kan er in aanvragen, zaken en besluiten verwezen worden naar het abstracte type ‘Object’ waarvandaan naar allerlei concrete objecttypen verwezen kan worden.
 
 ![Objecten bij vergunningverlening][vthObjectenVergunning]
+
+## Toezicht en handhaving: VTH-zaken, inspecties en woonoverlast
+
+Voor toezicht en handhaving kent het GGM de ‘VTHzaak’: een zaak over vergunningverlening, toezicht en handhaving van regels in de fysieke leefomgeving. Een ‘VTHzaak’ is een ‘Zaak’ uit het RGBZ, aangevuld met onder meer het bevoegd gezag, de uitvoerende instantie, de prioritering, de behandelaar en het behandelend team, en of er sprake is van verkamering. In de volgende figuur is de ‘VTHzaak’ uitgewerkt, met de aanvragen en meldingen die tot zo’n zaak kunnen leiden en de heffingen die erbij horen.
+
+![VTH-zaken, verkamering en woonoverlast][vthVerkameringEnWoonoverlast]
+
+Een ‘VTHzaak’ heeft een ‘Producttype’ en eventueel een of meer ‘SubProducttypen’, waarmee zaken naar onderwerp worden ingedeeld. Een ‘VTHzaak’ betreft een of meer activiteiten in het kader van de Omgevingswet (‘Activiteit Omgevingswet’); een ‘Heffinggrondslag’ kan bij zo’n activiteit horen.
+
+Binnen een ‘VTHzaak’ worden inspecties uitgevoerd. Een ‘Inspectie’ legt de geplande en de werkelijke datum, het type en de status vast, en leidt tot een of meer ‘Bevindingen’: wat bij de inspectie is geconstateerd, met het gecontroleerde element, het resultaat en het risico.
+
+Signalen komen binnen als een afgeleide van ‘AanvraagOfMelding’. Naast de ‘VOMAanvraagOfMelding’ zijn dat onder meer de ‘WoonfraudeAanvraagOfMelding’ en de ‘WoonoverlastAanvraagOfMelding’, voor meldingen van woonfraude en woonoverlast, met de locatie en een omschrijving van de melding. Zo’n melding kan leiden tot een ‘Zaak’, die een ‘Object’ betreft, bijvoorbeeld een adresseerbaar object uit de BAG of een kadastrale onroerende zaak.
 
 ## Openbare orde en veiligheid
 
@@ -54,3 +68,4 @@ Ook meldingen in het kader van openbare orde en veiligheid verwijzen naar het ge
 [vthZakenEnBesluiten]: image/EAID_A2BA1F0D_8428_42fc_80D6_7184F243D268.jpg "Koppeling zaken aan besluiten"
 [vthHandhaving]: image/EAID_BB52C835_0B2D_4164_AC9D_9D6EDBD7E267.jpg "Gegevensmodel vergunnings- en handhavingszaken"
 [riha]: image/riha.png "Gegevensmodel RiHa"
+[vthVerkameringEnWoonoverlast]: image/EAID_B039478A_DAF7_458f_A7C7_E4744EC08DBF.jpg "VTH-zaken, verkamering en woonoverlast"

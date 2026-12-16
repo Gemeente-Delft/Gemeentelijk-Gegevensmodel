@@ -11,9 +11,9 @@ A number of national and international data standards come together in the elabo
 3. [IMBGT/IMGeo version 2.1.1](https://www.geonovum.nl/geo-standaarden/bgt-imgeo/gegevenscatalogus-imgeo-versie-211) — the BGT defines information available via the BGT base registration, serving as a base layer for the other models.
 4. [IMBAG version 0.99](https://www.geonovum.nl/geo-standaarden/informatiemodellen-nen3610-familie/gegevenscatalogus-basisregistratie-adressen-en) — addresses and buildings in the Netherlands. Based on NEN 3610 principles.
 5. [RSGB 3.0](https://www.gemmaonline.nl/index.php/RSGB_3.0_in_ontwikkeling) — the semantic standard for municipal basic data.
-6. [IMBOR version 2018-1](https://www.crow.nl/thema-s/management-openbare-ruimte/imbor/project-imbor) — national agreements on object data for managing public space.
+6. [IMBOR 2025 (Public Space Management Information Model)](https://www.crow.nl/thema-s/management-openbare-ruimte/imbor) — CROW's national agreements on object data for managing public space. Since version 3.0.0 the GGM follows IMBOR 2025. IMBOR 2025 is based on NEN 2660 and NEN 3610:2022.
 
-Where applicable to Delft, these standards are used as much as possible. Some object types are not (yet) in these models, such as [IMKL](https://www.geonovum.nl/geo-standaarden/informatiemodellen-nen3610-familie/informatiemodel-kabels-en-leidingen-imkl) (cables and pipelines), [IMWV](https://www.crow.nl/thema-s/wegontwerp/imwv-informatiemodel-wegen-en-verkeer) (roads and traffic) and [IMWA](http://www.aquo.nl/over-aquo/aquo-onderdelen/aquo-modellen/imwa/) (water). The next figure shows how the coherence of these standards is elaborated in the GGM.
+The GGM uses these standards as much as possible. Some object types are not (yet) in these models, such as [IMKL](https://www.geonovum.nl/geo-standaarden/informatiemodellen-nen3610-familie/informatiemodel-kabels-en-leidingen-imkl) (cables and pipelines), [IMWV](https://www.crow.nl/thema-s/wegontwerp/imwv-informatiemodel-wegen-en-verkeer) (roads and traffic) and [IMWA](http://www.aquo.nl/over-aquo/aquo-onderdelen/aquo-modellen/imwa/) (water). The next figure shows how the coherence of these standards is elaborated in the GGM.
 
 ![Coherence of Spatial Standards][samenhangRuimtelijkeStandaarden]
 
@@ -24,31 +24,34 @@ Where applicable to Delft, these standards are used as much as possible. Some ob
 Geo-objects are object types containing information about objects in space and how they can be rendered. IMGeo and the RSGB include geo-object types. RSGB 3.0 contains little to no information about managing public-space objects — that is in IMBOR.
 The GGM builds on the RSGB and supplements it with other standards when not covered by the RSGB. Where no standard is available, the GGM is extended with new object types. To stay aligned with the other spatial standards, GML and NEN 3610 are applied.
 
-RSGB version 3.0 (still in concept) was chosen because it incorporates IMGeo and IMBAG. A generic new object type, *IMGeo-object* (called *Geo-Object* before v3.0.0), has been added that is not in RSGB 3.0. The required RSGB 3.0 parts were added to the *Core* model.
+RSGB version 3.0 (still in concept) was chosen because it incorporates IMGeo and IMBAG. A generic new object type has been added that is not in RSGB 3.0: *IMGeo-object*. Until version 3.0.0 this object type was called *Geo-Object*; the new name avoids confusion with *Geo-object* from IMBOR 2025. The required RSGB 3.0 parts were added to the *Core* model.
 
 ![Geo-objects from RSGB][geoObjectenUitRSGB]
 
-<em>Diagram (in Dutch): how geo-objects from RSGB derive from IMGeo-object, and link to Management Object from IMBOR.</em>
+<em>Diagram (in Dutch): how geo-objects from RSGB derive from IMGeo-object, and refer to Beheerobject in Model IMBOR.</em>
 
-The figure shows how all geo-objects from the RSGB derive from the object type *IMGeo-object*, and how it links to the object type *Management Object* from IMBOR. The shown object types are all adopted from IMGeo, establishing the connection with the BGT.
+The figure shows how all geo-objects from the RSGB derive from the object type *IMGeo-object*, and how it refers to the object type *Beheerobject* (management object) in Model IMBOR. The shown object types are all adopted from IMGeo, establishing the connection with the BGT. Not every geo-object is managed by the municipality, but a management object is always linked to one *IMGeo-object*.
 
 In RSGB 3.0, the following object types are not adopted from IMGeo: Bak, Bord, Bouwwerk, Installatie, Kast, Mast, OverigeConstructie, Paal, Put, RegistratiefGebied, Sensor, Straatmeubilair, Waterinrichtingselement, Weginrichtingselement. The designers and reviewers of RSGB 3.0 chose this because these did not merit a full representation. Instead, the generic object type *Inrichtingselement* (furnishing element) was added to the RSGB. All of the above object types are to be seen as *Inrichtingselement*.
 
 ### Management objects
 
-Management objects are object types from public space with their management aspects — in contrast to geo-objects, which describe how objects are rendered on a map. Management objects derive from IMBOR, and the object types that Delft manages or that otherwise play a role are adopted.
+Management objects are object types from public space with their management aspects — in contrast to geo-objects, which describe how objects are rendered on a map. Think of a tree, a bench, a play device or a quay wall. Since version 3.0.0 the management objects come from CROW's IMBOR 2025. They are in *Model IMBOR*, under Beheer Openbare Ruimte › Model Basis IMBOR.
 
 ![Management Objects][beheerobjecten]
 
-<em>Diagram (in Dutch): management objects from IMBOR adopted into the GGM, and their relation to geo-objects.</em>
+<em>Diagram (in Dutch): the main management objects from IMBOR 2025 under Geo-object, and the link to Beheerobject and IMGeo-object.</em>
 
-The figure above shows which management objects from IMBOR are adopted in the GGM and how they relate to the geo-objects. Only the main objects are adopted, all derived from *Management Object*. There is also a set of management objects derived from these main objects:
+The figure above shows the main objects. All management objects derive from *Geo-object* from IMBOR 2025, with the object types above it: *Object*, *FysiekObject*, *ReëelObject* and *RuimtelijkGebied*. Below main objects such as *Constructie*, *Kunstwerk*, *Groenobject* and *Vegetatieobject* sit the concrete management objects, such as *Boom* (tree), *Bank* (bench), *Afvalbak* (litter bin), *Speeltoestel* (play device), *Kademuur* (quay wall) and *Bergingsbassin* (storage basin). Model IMBOR has about 560 object types; listing them all here goes beyond scope.
 
-```
-Aansluitput, Abri, AED, Afvalbak, Afwateringsgebied, Bank, Bemalingsgebied, Bergingsbassin, Beschoeiing, Boom, Brug, Container, Debietmeter, Dek, Depot, Detectielus, Drainageput, Drinkkraan, Drukknoppaal, Ecoduct, Fietsparkeervoorziening, Filterput, Flyover, Geluidsscherm, Gemaal, Halteplaats, Hondenpoeppaal, Hoogtebegrenzer, Hotspot, Huisnummerbord, Infiltratieput, InklapbarePaal, Inzamelpunt, Kademuur, Keermuur, Kering, Klimplant, Klok, Kolk, Landhoofd, Lichtmast, Ligplaatsstrook, Mottobord, OndergrondseContainer, Onttrekkingsput, OV-kast, Overstortconstructie, Park, Parkeerautomaat, Parkeerbeugel, Parkeerdek, Parkeerverwijssysteem, Picknicktafel, Pijlbak, Plaatsnaambord, Pomp, Putdeksel, Recreatie, Regenmeter, Rioleringsgebied, Rioolkast, Rioolput, Risicogebied, Rooster, Sloof, SolitairePlant, Speelterrein, Speeltoestel, Sportcomplex, Sportterrein, Steiger, Straatnaambord, Stuwgebied, Toilet, Trap, Tunnelbak, Tunnelbuis, Tunnelgang, Tunnelwand, Uitlaatconstructie, Urinoir, Vacuümopslagtank, Veldverlichting, Verkeersbord, Verkeersbordpaal, Verkeersdrempel, Verkeerskast, Verkeerslichtmast, Verkeerslichtportaal, Viaduct, Vlonder, VRI-locatie, VRI-paal, Walstroomkast, Zandkist, Zoutbak en Zuiveringsgebied
-```
+The GGM does not adopt IMBOR 2025 one-to-one on a few points:
 
-These are included in the model, but listing them all here goes beyond scope.
+* **Kinds instead of object types.** An object type from IMBOR without attributes of its own is not a separate object type in the GGM, but a value of the attribute *soort* (kind) of the object type above it. For example, *Spoelvoorziening* (flushing facility) is a kind of *Constructieonderdeel*.
+* **Beheerobject.** Every management object is also a *Beheerobject* (generalisation *Geo-object* → *Beheerobject*). In this way every management object inherits the management data, such as management area, party responsible for maintenance, type of manager, type of owner and warranty period. IMBOR 2025 has no *Beheerobject*; the GGM keeps it because it connects the management objects with the objects from IMGeo.
+* **Own object types.** Nine object types without a counterpart in IMBOR 2025 remain, such as *Brug* (bridge), *Verlichtingsobject* (lighting object) and *Waterobject*. They sit under *Geo-object*; *Brug* is a subtype of *Overbrugging*.
+* **Relationships.** IMBOR 2025 records the coherence between management objects in relationships such as *heeft deel* (has part), *bevat* (contains), *is verbonden met* (is connected to) and *is onderdeel van* (is part of). The GGM adopts 426 of them. For example, a *Bergingsbassin* has as part a *Constructieonderdeel* of the kind *Spoelvoorziening*.
+
+How the GGM adopts IMBOR 2025, and how to find a relationship from IMBOR 2025 in the GGM, is described in the cookbook page [IMBOR 2025 in the GGM](../cookbook/imbor.md). The definitions of all management objects are in [Model IMBOR](../definities/definitie_Model IMBOR.md).
 
 ### Management objects vs geo-objects
 
@@ -58,7 +61,7 @@ The next figure shows the relationship between geo-objects and management object
 
 <em>Diagram (in Dutch): two perspectives on a tree — IMGeo (rendering attributes) vs IMBOR (management attributes).</em>
 
-Two perspectives on a tree are shown. In the BGT/IMGeo (RSGB 3.0) domain, attributes are shown for correctly rendering the tree. In the management part, attributes needed for managing the tree are held. The next figure shows the different kinds of information held about the same object type.
+Two perspectives on a tree are shown. In the BGT/IMGeo (RSGB 3.0) domain a tree is a *Vegetatieobject*, with attributes for correctly rendering the tree. In the management part it is a *Boom* from IMBOR 2025, with the data needed to manage the tree, such as height, species and planting year. The next figure shows the object type from IMGeo and the management object side by side.
 
 ![IMGeo vs IMBOR object types][imborvsimgeoobjecttypen]
 
@@ -78,6 +81,8 @@ There are several kinds of report:
 3. Malfunction — reports on traffic lights and street lighting, where malfunctions in the system become visible and are resolved by a supplier.
 4. Inspection — done by an inspector and reported as such.
 5. Action — planned maintenance actions.
+
+Reports that residents make about public space, for example through a reporting app, are not here but under [Service Delivery](dienstverlening.en.md), as *MOR-AanvraagOfMelding*.
 
 ![Inspection rounds management objects][schouwrondesbeheerobjecten]
 

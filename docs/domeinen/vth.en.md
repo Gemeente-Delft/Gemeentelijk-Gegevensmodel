@@ -27,11 +27,13 @@ Because of their generic nature, the object types for *Building and Housing* and
 
 <em>Diagram (in Dutch): data model for permit and enforcement cases — AanvraagOfMelding, Zaak, Object, Besluit.</em>
 
-The figure shows how an *AanvraagOfMelding* may lead to a *CASE*. *AanvraagOfMelding* is the generic object type used for all incoming applications and reports, including VJVs. The VTH-specific *VOMAanvraagOfMelding* is derived from it, from which *WABOAanvraagOfMelding* is derived for things specific to the WABO (Environmental Permits Act).
+The figure shows how an *AanvraagOfMelding* may lead to a *Case*. *AanvraagOfMelding* is the generic object type used for all incoming applications and reports, including VJVs. The VTH-specific *VOMAanvraagOfMelding* is derived from it, from which *WABOAanvraagOfMelding* is derived for things specific to the WABO (Environmental Permits Act).
 
-An application has a *Submitter* which may be a natural or non-natural person (*LEGAL ENTITY*). A *CASE* may have multiple stakeholders, consist of sub-cases, or relate to other cases. A case is of a particular *CASE TYPE*. The case status is recorded in *STATUS*, which is of a particular *STATUS TYPE*. A *DECISION* is the outcome of a case. Applications, cases and decisions can each have one or more documents attached.
+An application has a *Submitter* which may be a natural or non-natural person (*Legal entity*). A *Case* may have multiple stakeholders, consist of sub-cases, or relate to other cases. A case is of a particular *Case type*. The case status is recorded in *Status*, which is of a particular *Status type*. A *Decision* is the outcome of a case. Applications, cases and decisions can each have one or more documents attached.
 
-Levies are recorded in bylaws such as the *Legesverordening* (fee bylaw) and the *Precarioverordening*, valid for a particular period. *Leges* are also called *retributies*: payments to government for specific services or products. *Precario* are fees for the use of public space. Each *CASE TYPE* has a *Levy Basis* by which a *Levy* is linked to a particular *CASE*. The distinguished levy kinds are: *leges*, *precario*, advertising tax and mooring fees.
+Levies are recorded in a *Heffingsverordening* (levy bylaw), such as the fee bylaw and the precario bylaw, valid from a start date to an end date. *Leges* are also called *retributies*: payments to government for specific services or products. *Precario* are fees for the use of public space. The enumeration *Heffingsoort* distinguishes *leges*, *precario*, quay dues (kadegelden) and advertising tax.
+
+Each *Case type* has one or more levy bases. A *Heffinggrondslag* (levy basis) is stated in a *Heffingsverordening*, with among other things the tariff, the unit and the article of the bylaw. A *Case* may have one or more levies. A *Heffing* (levy) has a *Heffinggrondslag*, records the declared and the established quantity, and is charged on a *Factuurregel* (invoice line) of a *Factuur* (invoice) to a *Debiteur* (debtor) from the [Finance](financien.en.md) domain. In this way the fees for a permit run through the same levies as other municipal levies. Until version 3.0.0 the model had separate object types for fees (*Grondslag*, *Kosten*, *Leges_Grondslag*, *Vordering* and *Vorderingregel*); these have been removed.
 
 ![Linking cases to decisions][vthZakenEnBesluiten]
 
@@ -44,7 +46,7 @@ Example: an application and grant of a mooring dispensation becomes:
 * 1 VOMAanvraagOfMelding referring to an Object referring to a vessel.
 * 1 Decision of type *Mooring Dispensation*.
 * 1 Mooring Dispensation with sticker information.
-* 1 Object referring to a LIGPLAATS (mooring place).
+* 1 Object referring to a Ligplaats (mooring place).
 * 1 Object referring to a vessel.
 
 The figure below shows how the RGBZ object type *Object* refers to all kinds of object types in the GGM (often the RSGB). In applications, cases and decisions you can thus reference the abstract type *Object* from which various concrete object types can be reached.
@@ -52,6 +54,20 @@ The figure below shows how the RGBZ object type *Object* refers to all kinds of 
 ![Objects at permit issuance][vthObjectenVergunning]
 
 <em>Diagram (in Dutch): how "Object" in the VTH model links to various object types from the GGM.</em>
+
+## Supervision and enforcement: VTH cases, inspections and housing nuisance
+
+For supervision and enforcement the GGM has the *VTHzaak* (VTH case): a case about permits, supervision and enforcement of rules in the physical living environment. A *VTHzaak* is a *Zaak* (case) from the RGBZ, supplemented with among other things the competent authority, the executing body, the priority, the case handler and the handling team, and whether room splitting (verkamering) is involved. The next figure elaborates the *VTHzaak*, with the applications and reports that can lead to such a case and the levies that belong to it.
+
+![VTH cases, room splitting and housing nuisance][vthVerkameringEnWoonoverlast]
+
+<em>Diagram (in Dutch): VTHzaak with product types, inspections and findings, housing-fraud and housing-nuisance reports, and levies.</em>
+
+A *VTHzaak* has a *Producttype* (product type) and optionally one or more *SubProducttypen*, with which cases are classified by subject. A *VTHzaak* concerns one or more activities under the Environment Act (*Activiteit Omgevingswet*); a *Heffinggrondslag* can belong to such an activity.
+
+Inspections are carried out within a *VTHzaak*. An *Inspectie* (inspection) records the planned and the actual date, the type and the status, and leads to one or more *Bevindingen* (findings): what was established during the inspection, with the element checked, the result and the risk.
+
+Signals come in as a derivative of *AanvraagOfMelding*. Besides the *VOMAanvraagOfMelding* these include the *WoonfraudeAanvraagOfMelding* and the *WoonoverlastAanvraagOfMelding*, for reports of housing fraud and housing nuisance, with the location and a description of the report. Such a report can lead to a *Zaak*, which concerns an *Object*, for example an addressable object from the BAG or a cadastral real-estate object.
 
 ## Public order and safety
 
@@ -66,3 +82,4 @@ Reports in the context of public order and safety also refer to the generic obje
 [vthZakenEnBesluiten]: image/EAID_A2BA1F0D_8428_42fc_80D6_7184F243D268.jpg "Linking cases to decisions"
 [vthHandhaving]: image/EAID_BB52C835_0B2D_4164_AC9D_9D6EDBD7E267.jpg "Data model for permit and enforcement cases"
 [riha]: image/riha.png "RiHA data model"
+[vthVerkameringEnWoonoverlast]: image/EAID_B039478A_DAF7_458f_A7C7_E4744EC08DBF.jpg "VTH cases, room splitting and housing nuisance"
