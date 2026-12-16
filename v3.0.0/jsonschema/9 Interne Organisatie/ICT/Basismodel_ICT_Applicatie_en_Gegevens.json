@@ -137,7 +137,7 @@
     },
     "Datatype": {
       "title": "Datatype",
-      "description": "Attribuutsoort – Stereotype «Attribuutsoort»: De UML-representatie van een attribuutsoort, uitgedrukt in een stereotype van UML-Property3 (metaclass).\nEr zijn verschillende modelelementen die gebaseerd zijn op UML-property, zoals aangegeven in §2.1.2. Wanneer een UML-property in het informatiemodel de betekenis heeft van een attribuut van een objecttype, dan heeft deze het stereotype «Attribuutsoort».\nEen attribuutsoort is een type van gelijksoortige attributen of gegevens. Daartoe kijken we eerst naar het begrip ‘gegeven’.",
+      "description": "Een beschrijving van de structuur waaraan een waarde, oftewel de data, zich dient te houden.",
       "type": "object",
       "properties": {
         "naam": {

@@ -263,7 +263,7 @@
     },
     "Loonbeslag": {
       "title": "Loonbeslag",
-      "description": "Een persoon kan vermindering van inkomsten hebben door loonbeslag.",
+      "description": "Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger.",
       "type": "object",
       "properties": {}
     },
@@ -328,7 +328,7 @@
     },
     "Pensioen": {
       "title": "Pensioen",
-      "description": "Een persoon kan inkomsten hebben uit pensioen.",
+      "description": "Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar.",
       "type": "object",
       "properties": {
         "beslagOpPensioen": {
@@ -400,7 +400,7 @@
     },
     "Studiefinanciering": {
       "title": "Studiefinanciering",
-      "description": "Een persoon kan inkomsten hebben uit studiefinanciering.",
+      "description": "Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct.",
       "type": "object",
       "properties": {
         "daadwerkelijkGenoten": {
@@ -454,7 +454,7 @@
     },
     "Vakantiegeld": {
       "title": "Vakantiegeld",
-      "description": "Een persoon kan inkomsten hebben uit vakantiegeld.",
+      "description": "Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon.",
       "type": "object",
       "properties": {}
     },

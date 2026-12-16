@@ -5,7 +5,7 @@
   "$defs": {
     "Dakloosheid": {
       "title": "Dakloosheid",
-      "description": "Informatie met betrekking tot dakloosheid",
+      "description": "De periode waarin een cliënt dakloos is: geen eigen woonruimte heeft en buiten, in de nachtopvang of tijdelijk bij anderen slaapt.",
       "type": "object",
       "properties": {
         "datumStart": {

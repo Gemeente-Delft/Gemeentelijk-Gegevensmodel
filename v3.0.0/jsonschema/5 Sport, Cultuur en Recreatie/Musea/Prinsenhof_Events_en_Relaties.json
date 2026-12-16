@@ -5,7 +5,7 @@
   "$defs": {
     "Activiteit": {
       "title": "Activiteit",
-      "description": "Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd.",
+      "description": "Een onderdeel van het programma van een museum waaraan bezoekers kunnen deelnemen, zoals een rondleiding, workshop of lezing.",
       "type": "object",
       "properties": {
         "naam": {
@@ -93,7 +93,7 @@
     },
     "Programma": {
       "title": "Programma",
-      "description": "Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te co&#246;rdineren, te sturen en te controleren teneinde te zorgen voor de realisatie van de eindresultaten en benefits die zijn gerelateerd aan de strategische doelstellingen van de organisatie.",
+      "description": "Het geheel van activiteiten dat een museum in een periode aanbiedt, zoals tentoonstellingen, rondleidingen en educatieve activiteiten.",
       "type": "object",
       "properties": {
         "naam": {

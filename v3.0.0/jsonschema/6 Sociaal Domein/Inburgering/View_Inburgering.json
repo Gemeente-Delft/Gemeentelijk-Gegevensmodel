@@ -395,7 +395,7 @@
     },
     "Inburgeringsplicht": {
       "title": "Inburgeringsplicht",
-      "description": "Bevat de uitkomst Leerbaarheidstoets dat een groot deel van de leerroutes bepaalt. Bevat mogelijk ook de Examenresultaten (nog toe te voegen als Ja). Dit zijn DUO berichten (Opvragen en per API beschikbaar stellen aan deze Entiteit/Attributen.",
+      "description": "De wettelijke verplichting voor een nieuwkomer om in te burgeren op grond van de Wet inburgering 2021. DUO stelt vast of iemand inburgeringsplichtig is; de gemeente begeleidt de inburgeraar binnen de inburgeringstermijn.",
       "type": "object",
       "properties": {
         "indicatorInburgeringsplicht": {

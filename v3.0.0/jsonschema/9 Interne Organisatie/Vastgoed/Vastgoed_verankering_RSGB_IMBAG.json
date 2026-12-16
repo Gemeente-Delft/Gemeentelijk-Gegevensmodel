@@ -2168,7 +2168,7 @@
     },
     "CultuurcodeOnbebouwd": {
       "title": "CultuurcodeOnbebouwd",
-      "description": "De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster",
+      "description": "De mogelijke cultuurcodes onbebouwd conform de waardelijst Cultuurcode Onbebouwd van het Kadaster",
       "type": "object",
       "properties": {
         "code": {

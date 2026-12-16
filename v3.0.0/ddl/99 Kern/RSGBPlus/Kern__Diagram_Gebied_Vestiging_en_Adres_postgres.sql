@@ -34,7 +34,7 @@ CREATE TABLE buurt (
 
 CREATE TABLE gebied (
     gebied_id INTEGER PRIMARY KEY,
-    datum_begin_geldigheid_buurt DATE,
+    datum_begin_geldigheid_gebied DATE,
     datum_einde_geldigheid_gebied DATE,
     gebiedcode VARCHAR(2),
     gebiedsoort VARCHAR(80),

@@ -324,7 +324,7 @@
     },
     "Gebied": {
       "title": "Gebied",
-      "description": "Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen.",
+      "description": "Een aaneengesloten deel van het grondgebied van een gemeente met een eigen code en naam, volgens een gebiedsindeling naast de CBS-indeling in wijken en buurten, zoals een stadsdeel of beleidsgebied. De soort indeling staat in gebiedsoort.",
       "type": "object",
       "properties": {
         "gebiedcode": {
@@ -345,7 +345,7 @@
           "type": "string",
           "description": "De tweedimensionale geometrische representatie van de omtrekken van het gebied."
         },
-        "datumBeginGeldigheidBuurt": {
+        "datumBeginGeldigheidGebied": {
           "type": "string",
           "format": "date",
           "description": "De datum waarop de gebied is gecreëerd."

@@ -235,7 +235,7 @@
     },
     "Werkbon": {
       "title": "Werkbon",
-      "description": "Document waarin een heoveelheid werk is beschreven",
+      "description": "Document waarin een hoeveelheid werk is beschreven",
       "type": "object",
       "properties": {}
     },

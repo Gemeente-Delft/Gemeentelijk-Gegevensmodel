@@ -35,7 +35,7 @@
     },
     "Inspectie": {
       "title": "Inspectie",
-      "description": "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.",
+      "description": "Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een vastgoedobject vast te stellen.",
       "type": "object",
       "properties": {
         "datum": {
@@ -49,7 +49,7 @@
     },
     "MJOP": {
       "title": "MJOP",
-      "description": "Meerjaren Onderhoudsplanning",
+      "description": "Een meerjarenonderhoudsplanning: de planning van het onderhoud aan een vastgoedobject over meerdere jaren. Een MJOP bestaat uit items met de geplande werkzaamheden, volgt uit inspecties en wordt uitgevoerd met werkbonnen.",
       "type": "object",
       "properties": {
         "datum": {
@@ -461,7 +461,7 @@
     },
     "Werkbon": {
       "title": "Werkbon",
-      "description": "Document waarin een heoveelheid werk is beschreven",
+      "description": "Document waarin een hoeveelheid werk is beschreven",
       "type": "object",
       "properties": {}
     },

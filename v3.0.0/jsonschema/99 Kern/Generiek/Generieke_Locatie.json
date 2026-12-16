@@ -5,7 +5,7 @@
   "$defs": {
     "Gebied": {
       "title": "Gebied",
-      "description": "Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen.",
+      "description": "Een begrensd deel van het aardoppervlak, vastgelegd met een vlakgeometrie, dat als locatie dient. Gebieden kunnen samen een gebiedengroep vormen.",
       "type": "object",
       "properties": {
         "gebiedsAanduiding": {

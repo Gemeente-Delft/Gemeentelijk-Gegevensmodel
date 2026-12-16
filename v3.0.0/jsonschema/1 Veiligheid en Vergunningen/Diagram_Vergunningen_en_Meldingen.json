@@ -128,7 +128,7 @@
     },
     "Inspectie": {
       "title": "Inspectie",
-      "description": "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.",
+      "description": "Het inwinnen, verwerken en interpreteren van informatie met het doel vast te stellen of een object of activiteit voldoet aan de regels en voorschriften, als onderdeel van toezicht en handhaving.",
       "type": "object",
       "properties": {
         "datumInspectie": {
