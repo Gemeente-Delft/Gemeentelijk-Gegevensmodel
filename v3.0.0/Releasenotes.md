@@ -52,11 +52,12 @@ De groei komt vooral uit IMBOR 2025.
 - **Volledig MIM-profiel.** Elk objecttype, attribuut en elke relatie heeft het profiel VNGR SIM+Grouping NL.
   Drie relaties van een klasse naar een enumeratie zijn attributen geworden, omdat een relatie in MIM twee
   objecttypen verbindt: *GebouwdObject.gebruiksdoel*, *Klantcontact.soort* en *Heffing.soort*.
-- **Overzichtsdiagrammen** van een model heten nu *View \<model\>*, bijvoorbeeld *View BAG* en *View Subsidies*.
+- **Overzichtsdiagrammen** van een model heten nu *View \<model\>*, bijvoorbeeld *View Subsidies*. Het
+  diagram *BAG* heet nu *IMBAG*.
 
 ## IMBOR 2025
 
-Het deel Beheer openbare ruimte van het GGM volgt nu [IMBOR 2025](https://www.crow.nl/thema-s/management-openbare-ruimte/imbor)
+Het deel Beheer openbare ruimte van het GGM volgt nu [IMBOR 2025](https://www.crow.nl/imbor)
 van CROW. Het vervangt het eerdere IMBOR in het GGM. We hebben de uitkomst vergeleken met de
 [IMBOR Viewer](https://imbor-viewer.apps.crow.nl/) van CROW.
 
@@ -258,7 +259,7 @@ LOD-browser toont ze bij elk objecttype onder *Zelfde begrip in*.
 
 ## Vertalingen
 
-Het model is vertaald naar het Engels, Frans, Duits, Noors (Bokmål), Pools en, nieuw, Zweeds. De vertalingen staan
+Het model is vertaald naar het Engels, Frans, Duits, Noors (Bokmål) en Pools. De vertalingen staan
 in [`translations/ggm.i18n.json`](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/tree/master/v3.0.0/translations),
 en per taal is er een vertaald EA-bestand. Het zijn machinale vertalingen (Microsoft Translator, via crunch_uml), dus
 controleer ze voordat je ze gebruikt. Codes en getallen, zoals de codes van enumeratiewaarden, blijven onvertaald.
