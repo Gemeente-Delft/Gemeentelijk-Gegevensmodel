@@ -22,7 +22,7 @@
 
 Het model 'Model BAG' kent de volgende objecttypen:
 
-* **BinnenlandsAdres**: De adresaanduiding van het WOZ-OBJECT
+* **BinnenlandsAdres**: Een adres in Nederland, bestaande uit straatnaam, huisnummer, eventueel huisletter en huisnummertoevoeging, postcode en gemeentenaam, zo nodig met de identificatie van de nummeraanduiding in de BAG.
 * **Onderzoek**: Basisinformatie zet een kenmerk, waarvan een formele terugmelding of correctieverzoek niet binnen twee werkdagen is afgehandeld, in de Basisregistratie adressen en gebouwen in onderzoek.
 * **Nummeraanduiding**: Een nummeraanduiding is een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een verblijfsobject, een standplaats of een ligplaats.
 * **Buurt**: Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen.
@@ -43,7 +43,7 @@ Het model 'Model BAG' kent de volgende objecttypen:
 ### BinnenlandsAdres
 > **Definitie BinnenlandsAdres:** 
 >
-> De adresaanduiding van het WOZ-OBJECT
+> Een adres in Nederland, bestaande uit straatnaam, huisnummer, eventueel huisletter en huisnummertoevoeging, postcode en gemeentenaam, zo nodig met de identificatie van de nummeraanduiding in de BAG.
 
 ??? info "Kenmerken Model BinnenlandsAdres"
 
@@ -57,7 +57,7 @@ Het model 'Model BAG' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2025-12-18 15:09:35 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_B7ABBC0B\_7686\_FEF4\_AB14\_1E9E649A722C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -76,7 +76,7 @@ Attributen van objecttype BinnenlandsAdres
 | straatnaam | CharacterString |  |
 | gemeentenaam | CharacterString |  |
 | huisnummer | Integer |  |
-| huisletter | Integer |  |
+| huisletter | CharacterString |  |
 | huisnummertoevoeging | CharacterString |  |
 | postcode | CharacterString |  |
 | BAGID | NEN3610ID |  |

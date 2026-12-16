@@ -38,7 +38,7 @@ Het model 'Model Inburgering' kent de volgende objecttypen:
 * **ICT-Vaardigheid**: ICT-vaardigheid betreft het vermogen van de inburgeringsplichtige om digitale middelen en toepassingen zelfstandig en doelgericht te gebruiken voor communicatie, informatieverwerking en deelname aan de samenleving.
 * **Inburgeraar**: De gemeente gaat inburgeringsplichtige nieuwkomers begeleiden bij hun inburgering. Voor asielstatushouders doen zij dit vanaf het moment van koppeling  aan een gemeente
 * **InburgeringsAanbod**: Het Inburgeringsaanbod is het geheel van activiteiten, voorzieningen en ondersteuning dat door de gemeente wordt aangeboden aan de inburgeringsplichtige om de inburgeringsdoelen te behalen, zoals vastgelegd in het persoonlijk plan inburgering en participatie (PIP).
-* **Inburgeringsplicht**: Bevat de uitkomst Leerbaarheidstoets dat een groot deel van de leerroutes bepaalt. Bevat mogelijk ook de Examenresultaten (nog toe te voegen als Ja). Dit zijn DUO berichten (Opvragen en per API beschikbaar stellen aan deze Entiteit/Attributen.
+* **Inburgeringsplicht**: De wettelijke verplichting voor een nieuwkomer om in te burgeren op grond van de Wet inburgering 2021. DUO stelt vast of iemand inburgeringsplichtig is; de gemeente begeleidt de inburgeraar binnen de inburgeringstermijn.
 * **Inburgeringstermijn**: De Inburgeringstermijn is de wettelijke periode waarbinnen een inburgeringsplichtige moet voldoen aan de inburgeringsplicht, gerekend vanaf de startdatum van de verplichting zoals vastgesteld door DUO of de gemeente.
 * **Inburgeringstraject**: Een Inburgeringstraject in de context van inburgering bij gemeenten is een persoonlijk begeleidingstraject dat nieuwkomers ondersteunt bij het leren van de Nederlandse taal, het begrijpen van de samenleving, en het ontwikkelen van vaardigheden om zelfstandig te participeren in de Nederlandse maatschappij. Het traject omvat doorgaans onderdelen zoals taallessen (NT2), kennis van de Nederlandse maatschappij (KNM), en participatieactiviteiten, zoals vrijwilligerswerk of een werkstage. Het inburgeringstraject wordt afgestemd op de behoeften, achtergrond en mogelijkheden van de nieuwkomer en heeft als doel hen te begeleiden naar maatschappelijke zelfredzaamheid en een actieve rol in de samenleving.
 * **Introductiemodule**: De Introductiemodule is een verplicht onderdeel van het inburgeringstraject waarin de inburgeringsplichtige basisinformatie ontvangt over de Nederlandse samenleving, de inburgeringsplicht en het lokale voorzieningenaanbod, direct na de brede intake.
@@ -630,21 +630,21 @@ Attributen van objecttype InburgeringsAanbod
 ### Inburgeringsplicht
 > **Definitie Inburgeringsplicht:** 
 >
-> Bevat de uitkomst Leerbaarheidstoets dat een groot deel van de leerroutes bepaalt. Bevat mogelijk ook de Examenresultaten (nog toe te voegen als Ja). Dit zijn DUO berichten (Opvragen en per API beschikbaar stellen aan deze Entiteit/Attributen.
+> De wettelijke verplichting voor een nieuwkomer om in te burgeren op grond van de Wet inburgering 2021. DUO stelt vast of iemand inburgeringsplichtig is; de gemeente begeleidt de inburgeraar binnen de inburgeringstermijn.
 
 ??? info "Kenmerken Model Inburgeringsplicht"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Inburgeringsplicht |
-    | toelichting |  |
+    | toelichting | Bevat de uitkomst van de leerbaarheidstoets, die een groot deel van de leerroute bepaalt, en mogelijk de examenresultaten. Deze gegevens komen van DUO. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
     | version | 1.11.0 |
     | created | 2024-09-16 13:07:51 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_E2C66E88\_930E\_460f\_93F8\_8CD160DCEE15 |
     | domein_iv3 |  |
     | domein_dcat |  |

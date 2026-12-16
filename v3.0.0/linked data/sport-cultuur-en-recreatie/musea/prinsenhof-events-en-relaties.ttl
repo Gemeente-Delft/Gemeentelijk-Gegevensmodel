@@ -1957,13 +1957,14 @@
     mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/activiteit/aantalpersonen>,
         <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/activiteit/naam>,
         <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/activiteit/omschrijving> ;
-    mim:definitie "Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd."@nl ;
+    mim:definitie "Een onderdeel van het programma van een museum waaraan bezoekers kunnen deelnemen, zoals een rondleiding, workshop of lezing."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/activiteit"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Activiteit"@nl ;
-    mim:toelichting "Bijvoorbeeld: het lozen van afvalwater, het bouwen van hoogbouw, het exploiteren van een jachthaven. Het objecttype activiteit is een typering van alle activiteiten die bijvoorbeeld een initiatiefnemer kan uitvoeren in de leefomgeving. Er wordt geen speci"@nl ;
+    mim:toelichting "Een activiteit is van een activiteitsoort, kan uit andere activiteiten bestaan en kan worden gereserveerd."@nl ;
     dcterms:identifier "EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92" ;
-    rdfs:comment "Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd."@nl ;
+    rdfs:comment "Een onderdeel van het programma van een museum waaraan bezoekers kunnen deelnemen, zoals een rondleiding, workshop of lezing."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/programma> a mim:Objecttype,
@@ -1978,11 +1979,11 @@
         <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/programma/publiekstaak>,
         <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/programma/schoolniveau>,
         <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/programma/starttijd> ;
-    mim:definitie "Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te coördineren, te sturen en te controleren teneinde te zorgen voor de realisatie van de eindresultaten en benefits die zijn gerelateerd aan de strategische doelstellingen van de organisatie."@nl ;
+    mim:definitie "Het geheel van activiteiten dat een museum in een periode aanbiedt, zoals tentoonstellingen, rondleidingen en educatieve activiteiten."@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/programma"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Programma"@nl ;
     dcterms:identifier "EAID_3B84D5F0_FCA3_47a5_B90C_F0834DAD6EBD" ;
-    rdfs:comment "Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te coördineren, te sturen en te controleren teneinde te zorgen voor de realisatie van de eindresultaten en benefits die zijn gerelateerd aan de strategische doelstellingen van de organisatie."@nl ;
+    rdfs:comment "Het geheel van activiteiten dat een museum in een periode aanbiedt, zoals tentoonstellingen, rondleidingen en educatieve activiteiten."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/> .
 

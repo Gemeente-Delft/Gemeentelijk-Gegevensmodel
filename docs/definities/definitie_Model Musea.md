@@ -22,7 +22,7 @@
 
 Het model 'Model Musea' kent de volgende objecttypen:
 
-* **Activiteit**: Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd.
+* **Activiteit**: Een onderdeel van het programma van een museum waaraan bezoekers kunnen deelnemen, zoals een rondleiding, workshop of lezing.
 * **Activiteitsoort**: Typering van een activiteit
 * **Balieverkoop**: Verkoop aan de balie
 * **Balieverkoop Entreekaart**: Verkoop van een entreekaart aan de balie
@@ -42,7 +42,7 @@ Het model 'Model Musea' kent de volgende objecttypen:
 * **Product**: Het resultaat van een proces dat in het economisch verkeer een waarde bezit.
 * **Productgroep**: Groepering van producten
 * **Productie-eenheid**: Een (deel van een) productiemiddel, dat zelfstandig (ofwel onafhankelijk van de andere delen van het desbetreffende productiemiddel) kan worden ingezet.
-* **Programma**: Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te coördineren, te sturen en te controleren teneinde te zorgen voor de realisatie van de eindresultaten en benefits die zijn gerelateerd aan de strategische doelstellingen van de organisatie.
+* **Programma**: Het geheel van activiteiten dat een museum in een periode aanbiedt, zoals tentoonstellingen, rondleidingen en educatieve activiteiten.
 * **Programmasoort**: Typering van een programma
 * **Reservering**: Het vooraf bespreken van een plaats in een openbare gelegenheid, vervoermiddel, restaurant e.d.
 * **Rol**: Een samenhangende set van taken, bevoegdheden en verantwoordelijkheden van een gebruiker.
@@ -62,21 +62,21 @@ Het model 'Model Musea' kent de volgende objecttypen:
 ### Activiteit
 > **Definitie Activiteit:** 
 >
-> Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd.
+> Een onderdeel van het programma van een museum waaraan bezoekers kunnen deelnemen, zoals een rondleiding, workshop of lezing.
 
 ??? info "Kenmerken Model Activiteit"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Activiteit |
-    | toelichting | Bijvoorbeeld: het lozen van afvalwater, het bouwen van hoogbouw, het exploiteren van een jachthaven. Het objecttype activiteit is een typering van alle activiteiten die bijvoorbeeld een initiatiefnemer kan uitvoeren in de leefomgeving. Er wordt geen speci |
+    | toelichting | Een activiteit is van een activiteitsoort, kan uit andere activiteiten bestaan en kan worden gereserveerd. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:24:51 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_A1C60F39\_3074\_4d1c\_A37D\_5F431F54DF92 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -837,7 +837,7 @@ Attributen van objecttype Productie-eenheid
 ### Programma
 > **Definitie Programma:** 
 >
-> Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te coördineren, te sturen en te controleren teneinde te zorgen voor de realisatie van de eindresultaten en benefits die zijn gerelateerd aan de strategische doelstellingen van de organisatie.
+> Het geheel van activiteiten dat een museum in een periode aanbiedt, zoals tentoonstellingen, rondleidingen en educatieve activiteiten.
 
 ??? info "Kenmerken Model Programma"
 
@@ -851,7 +851,7 @@ Attributen van objecttype Productie-eenheid
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-12 13:23:12 |
-    | modified | 2026-12-02 16:21:48 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_3B84D5F0\_FCA3\_47a5\_B90C\_F0834DAD6EBD |
     | domein_iv3 |  |
     | domein_dcat |  |

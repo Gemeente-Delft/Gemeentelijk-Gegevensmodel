@@ -31,10 +31,7 @@ Het model 'Model ICT' kent de volgende objecttypen:
 * **Classificatie**: Ordening van informatieobjecten in een logisch verband, zoals vastgelegd in een classificatieschema.
 * **CMDB-item**: Item in een Configuratie Management DataBase
 * **Database**: Een applicatiecomponent die een dataset bevat.
-* **Datatype**: 
-> Attribuutsoort – Stereotype «Attribuutsoort»: De UML-representatie van een attribuutsoort, uitgedrukt in een stereotype van UML-Property3 (metaclass).
-> Er zijn verschillende modelelementen die gebaseerd zijn op UML-property, zoals aangegeven in §2.1.2. Wanneer een UML-property in het informatiemodel de betekenis heeft van een attribuut van een objecttype, dan heeft deze het stereotype «Attribuutsoort».
-> Een attribuutsoort is een type van gelijksoortige attributen of gegevens. Daartoe kijken we eerst naar het begrip ‘gegeven’.
+* **Datatype**: Een beschrijving van de structuur waaraan een waarde, oftewel de data, zich dient te houden.
 * **Dienst**: Het uitvoeren van werkzaamheden met een continu of periodiek karakter om waarde te realiseren voor een afnemer.
 * **Domein/Taakveld**: Kennisgebied of activiteit gekarakteriseerd door een verzameling van concepten, begrippen en/of waarden
 * **Externe Bron**: Bron buiten de eigen organisatie
@@ -340,10 +337,7 @@ Attributen van objecttype Database
 ### Datatype
 > **Definitie Datatype:** 
 >
-> 
-> Attribuutsoort – Stereotype «Attribuutsoort»: De UML-representatie van een attribuutsoort, uitgedrukt in een stereotype van UML-Property3 (metaclass).
-> Er zijn verschillende modelelementen die gebaseerd zijn op UML-property, zoals aangegeven in §2.1.2. Wanneer een UML-property in het informatiemodel de betekenis heeft van een attribuut van een objecttype, dan heeft deze het stereotype «Attribuutsoort».
-> Een attribuutsoort is een type van gelijksoortige attributen of gegevens. Daartoe kijken we eerst naar het begrip ‘gegeven’.
+> Een beschrijving van de structuur waaraan een waarde, oftewel de data, zich dient te houden.
 
 ??? info "Kenmerken Model Datatype"
 
@@ -357,7 +351,7 @@ Attributen van objecttype Database
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-01-15 15:05:26 |
-    | modified | 2026-12-02 16:21:48 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_7EFBF1CA\_EC6E\_4b8a\_B97F\_453CA32AB9A5 |
     | domein_iv3 |  |
     | domein_dcat |  |

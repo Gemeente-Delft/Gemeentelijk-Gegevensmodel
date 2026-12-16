@@ -9,7 +9,7 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 | Element | + (struct.) | − (struct.) | ~ (struct.) | ~ (beschr.) |
 | --- | ---: | ---: | ---: | ---: |
-| Classes | 541 | 16 | 10 | 429 |
+| Classes | 541 | 16 | 10 | 442 |
 | Datatypes | 0 | 0 | 0 | 0 |
 | Enumeraties | 483 | 33 | 61 | 166 |
 | Attributen | 1654 | 336 | 4006 | 215 |
@@ -148,7 +148,7 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/BAG** — [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernbag)
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/BAG/Model BAG** — [structureel](#structureel-delfts-gemeentelijk-gegevensmodel99-kernbagmodel-bag) · [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernbagmodel-bag)
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/Dimensies/Model** — [structureel](#structureel-delfts-gemeentelijk-gegevensmodel99-kerndimensiesmodel)
-- **Delfts Gemeentelijk Gegevensmodel/99 Kern/Generiek/Model Generiek** — [structureel](#structureel-delfts-gemeentelijk-gegevensmodel99-kerngeneriekmodel-generiek)
+- **Delfts Gemeentelijk Gegevensmodel/99 Kern/Generiek/Model Generiek** — [structureel](#structureel-delfts-gemeentelijk-gegevensmodel99-kerngeneriekmodel-generiek) · [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kerngeneriekmodel-generiek)
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/RGBZPlus** — [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernrgbzplus)
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/RGBZPlus/Diagram** — [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernrgbzplusdiagram)
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/RGBZPlus/Model RGBZ** — [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernrgbzplusmodel-rgbz)
@@ -32745,8 +32745,8 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
     - **lengte**: _(leeg)_ → `80`
 - 🟡 `huisletter` — Gewijzigd
     - **stereotype**: _(leeg)_ → `Attribuutsoort`
-    - **primitieve type**: `N1` → `Integer`
-    - **type (class)**: _(leeg)_ → `Class: <onbekend:EAID_F38912FB_7856_4a9d_AF96_CB2238371C04>`
+    - **primitieve type**: `N1` → `CharacterString`
+    - **type (class)**: _(leeg)_ → `Class: <onbekend:EAID_18BFBA8D_E3F4_4d8c_9A8F_4429FA54B041>`
     - **lengte**: _(leeg)_ → `1`
 - 🟡 `huisnummer` — Gewijzigd
     - **stereotype**: _(leeg)_ → `Attribuutsoort`
@@ -35494,7 +35494,8 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 **Attributen:**
 
-- 🟡 `datumBeginGeldigheidBuurt` — Gewijzigd
+- 🟡 `datumBeginGeldigheidGebied` — Gewijzigd
+    - **naam**: `datumBeginGeldigheidBuurt` → `datumBeginGeldigheidGebied`
     - **primitieve type**: `DATUM` → `Date`
     - **type (class)**: _(leeg)_ → `Class: <onbekend:EAID_3E6F5023_BF71_4da0_8747_0B8D334A8D04>`
 - 🟡 `datumEindeGeldigheidGebied` — Gewijzigd
@@ -38116,6 +38117,7 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Inspectie` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
+- **definitie**: `het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.` → `Het inwinnen, verwerken en interpreteren van informatie met het doel vast te stellen of een object of activiteit voldoet aan de regels en voorschriften, als onderdeel van toezicht en handhaving.`
 
 ##### `Ligplaatsontheffing` — 🟡 Gewijzigd
 
@@ -38482,6 +38484,18 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **versie**: `1.10.0` → `1.2`
 - **definitie**: _(leeg)_ → `Het informatiedomein dat gegevens omvat over de verwerving, het beheer, het onderzoek en de presentatie van museale collecties en tentoonstellingen binnen een overheidsorganisatie.`
 
+#### Classes
+
+##### `Activiteit` — 🟡 Gewijzigd
+
+- **definitie**: `Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd.` → `Een onderdeel van het programma van een museum waaraan bezoekers kunnen deelnemen, zoals een rondleiding, workshop of lezing.`
+- **toelichting**: `Bijvoorbeeld: het lozen van afvalwater, het bouwen van hoogbouw, het exploiteren van een jachthaven. Het objecttype activiteit is een typering van alle activiteiten die bijvoorbeeld een initiatiefnemer kan uitvoeren in de leefomgeving. E…` → `Een activiteit is van een activiteitsoort, kan uit andere activiteiten bestaan en kan worden gereserveerd.`
+- **herkomst definitie**: _(leeg)_ → `GGM`
+
+##### `Programma` — 🟡 Gewijzigd
+
+- **definitie**: `Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te co&#246;rdineren, te sturen en te controleren teneinde te zorgen voor de realisa…` → `Het geheel van activiteiten dat een museum in een periode aanbiedt, zoals tentoonstellingen, rondleidingen en educatieve activiteiten.`
+
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel5-sport-cultuur-en-recreatiesport"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/5 Sport, Cultuur en Recreatie/Sport
 
@@ -38543,6 +38557,8 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Dakloosheid` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
+- **definitie**: `Informatie met betrekking tot dakloosheid` → `De periode waarin een cliënt dakloos is: geen eigen woonruimte heeft en buiten, in de nachtopvang of tijdelijk bij anderen slaapt.`
+- **herkomst definitie**: _(leeg)_ → `GGM`
 - **populatie**: `<memo>#NOTES#Voor objecttypen die deel uitmaken van een (basis)registratie betreft dit de beschrijving van de exemplaren van het gedefinieerde objecttype die in de desbetreffende (basis)-registratie voorhanden zijn.#NOTES#Voor objecttype…` → `<memo>`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel6-sociaal-domeingemeentebegrafenissen"></a>
@@ -38696,6 +38712,9 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Inburgeringsplicht` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
+- **definitie**: `Bevat de uitkomst Leerbaarheidstoets dat een groot deel van de leerroutes bepaalt. Bevat mogelijk ook de Examenresultaten (nog toe te voegen als Ja). Dit zijn DUO berichten (Opvragen en per API beschikbaar stellen aan deze Entiteit/Attri…` → `De wettelijke verplichting voor een nieuwkomer om in te burgeren op grond van de Wet inburgering 2021. DUO stelt vast of iemand inburgeringsplichtig is; de gemeente begeleidt de inburgeraar binnen de inburgeringstermijn.`
+- **toelichting**: _(leeg)_ → `Bevat de uitkomst van de leerbaarheidstoets, die een groot deel van de leerroute bepaalt, en mogelijk de examenresultaten. Deze gegevens komen van DUO.`
+- **herkomst definitie**: _(leeg)_ → `Wet inburgering 2021`
 
 ##### `Inburgeringstermijn` — 🟡 Gewijzigd
 
@@ -39783,6 +39802,28 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.1` → `1.2.0`
 - **definitie**: _(leeg)_ → `Alle objecttypen overgenomen uit het GBI (Generieke Basisprocessen Inkomen) die de Inkomsten van clienten in het sociaal domein betreffen.`
+
+#### Classes
+
+##### `Loonbeslag` — 🟡 Gewijzigd
+
+- **definitie**: `Een persoon kan vermindering van inkomsten hebben door loonbeslag.` → `Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger.`
+- **herkomst definitie**: _(leeg)_ → `GGM`
+
+##### `Pensioen` — 🟡 Gewijzigd
+
+- **definitie**: `Een persoon kan inkomsten hebben uit pensioen.` → `Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar.`
+- **herkomst definitie**: _(leeg)_ → `GGM`
+
+##### `Studiefinanciering` — 🟡 Gewijzigd
+
+- **definitie**: `Een persoon kan inkomsten hebben uit studiefinanciering.` → `Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct.`
+- **herkomst definitie**: _(leeg)_ → `Wet studiefinanciering 2000`
+
+##### `Vakantiegeld` — 🟡 Gewijzigd
+
+- **definitie**: `Een persoon kan inkomsten hebben uit vakantiegeld.` → `Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon.`
+- **herkomst definitie**: _(leeg)_ → `Wet minimumloon en minimumvakantiebijslag`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel6-sociaal-domeinsociaal-domein-generiekmodel-sociaal-domein-generiekvermogen"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/6 Sociaal Domein/Sociaal Domein Generiek/Model Sociaal Domein Generiek/Vermogen
@@ -41468,6 +41509,10 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 #### Classes
 
+##### `Inspectie` — 🟡 Gewijzigd
+
+- **definitie**: `het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.` → `Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een beheerobject in de openbare ruimte vast te stellen.`
+
 ##### `Kwaliteitscatalogus Openbare Ruimte` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
@@ -41870,6 +41915,8 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Datatype` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
+- **definitie**: `Attribuutsoort – Stereotype «Attribuutsoort»: De UML-representatie van een attribuutsoort, uitgedrukt in een stereotype van UML-Property3 (metaclass). Er zijn verschillende modelelementen die gebaseerd zijn op UML-property, zoals aangege…` → `Een beschrijving van de structuur waaraan een waarde, oftewel de data, zich dient te houden.`
+- **herkomst definitie**: _(leeg)_ → `MIM 1.2`
 
 ##### `Generalisatie` — 🟡 Gewijzigd
 
@@ -41984,6 +42031,19 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 #### Classes
 
+##### `Inspectie` — 🟡 Gewijzigd
+
+- **definitie**: `het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.` → `Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een vastgoedobject vast te stellen.`
+
+##### `MJOP` — 🟡 Gewijzigd
+
+- **definitie**: `Meerjaren Onderhoudsplanning` → `Een meerjarenonderhoudsplanning: de planning van het onderhoud aan een vastgoedobject over meerdere jaren. Een MJOP bestaat uit items met de geplande werkzaamheden, volgt uit inspecties en wordt uitgevoerd met werkbonnen.`
+- **herkomst definitie**: _(leeg)_ → `GGM`
+
+##### `Werkbon` — 🟡 Gewijzigd
+
+- **definitie**: `Document waarin een heoveelheid werk is beschreven` → `Document waarin een hoeveelheid werk is beschreven`
+
 ##### `WOZ-Belang` — 🟡 Gewijzigd
 
 - **versie**: `1.13.0` → `1.15.0`
@@ -42018,6 +42078,11 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `AdresseerbaarObject` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
+
+##### `BinnenlandsAdres` — 🟡 Gewijzigd
+
+- **definitie**: `De adresaanduiding van het WOZ-OBJECT` → `Een adres in Nederland, bestaande uit straatnaam, huisnummer, eventueel huisletter en huisnummertoevoeging, postcode en gemeentenaam, zo nodig met de identificatie van de nummeraanduiding in de BAG.`
+- **herkomst definitie**: _(leeg)_ → `GGM`
 
 ##### `Buurt` — 🟡 Gewijzigd
 
@@ -42127,6 +42192,16 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `typeringOpenbareRuimte` — 🟡 Gewijzigd
 
 - **versie**: `1.11.0` → `1.13.0`
+
+<a id="beschrijvend-delfts-gemeentelijk-gegevensmodel99-kerngeneriekmodel-generiek"></a>
+### Package: Delfts Gemeentelijk Gegevensmodel/99 Kern/Generiek/Model Generiek
+
+#### Classes
+
+##### `Gebied` — 🟡 Gewijzigd
+
+- **definitie**: `Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen.` → `Een begrensd deel van het aardoppervlak, vastgelegd met een vlakgeometrie, dat als locatie dient. Gebieden kunnen samen een gebiedengroep vormen.`
+- **herkomst definitie**: _(leeg)_ → `GGM`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernrgbzplus"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/99 Kern/RGBZPlus
@@ -42405,8 +42480,9 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Gebied` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **toelichting**: _(leeg)_ → `Het betreft hier de in overleg met het CBS bepaalde indeling van wijken in buurten.`
-- **populatie**: `<memo>#NOTES#Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onderdeel uit van de populatie.  #NOTES#Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onde…` → `<memo>#NOTES#Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onderdeel uit van de populatie.`
+- **definitie**: `Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen.` → `Een aaneengesloten deel van het grondgebied van een gemeente met een eigen code en naam, volgens een gebiedsindeling naast de CBS-indeling in wijken en buurten, zoals een stadsdeel of beleidsgebied. De soort indeling staat in gebiedsoort.`
+- **herkomst definitie**: _(leeg)_ → `GGM`
+- **populatie**: `<memo>#NOTES#Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onderdeel uit van de populatie.  #NOTES#Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onde…` → _(leeg)_
 
 ##### `Gebouwinstallatie` — 🟡 Gewijzigd
 
@@ -42641,6 +42717,8 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `CultuurcodeOnbebouwd` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
+- **definitie**: `De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster` → `De mogelijke cultuurcodes onbebouwd conform de waardelijst Cultuurcode Onbebouwd van het Kadaster`
+- **herkomst definitie**: _(leeg)_ → `Kadaster`
 
 ##### `KadastraleGemeente` — 🟡 Gewijzigd
 
@@ -42660,7 +42738,8 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Provincie` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **herkomst definitie**: `GFO BG#NOTES#Description: Voor referentielijsten die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegde referentielij…` → `GFO BG`
+- **definitie**: `Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend.` → `Een deel van het grondgebied van Nederland met een eigen bestuur, tussen het Rijk en de gemeenten in.`
+- **herkomst definitie**: `GFO BG#NOTES#Description: Voor referentielijsten die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegde referentielij…` → `Grondwet hoofdstuk 7, Provinciewet`
 
 ##### `RedenVerkrijgingNationaliteit` — 🟡 Gewijzigd
 
@@ -42686,6 +42765,11 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `SoortWOZObject` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
+
+##### `Valuta` — 🟡 Gewijzigd
+
+- **definitie**: `De hoedanigheid van tot een bepaalde natie te behoren.` → `De munteenheid waarin een bedrag is uitgedrukt, zoals de euro, aangeduid met de code volgens ISO 4217.`
+- **herkomst definitie**: _(leeg)_ → `ISO 4217`
 
 ##### `Valutasoort` — 🟡 Gewijzigd
 

@@ -23,7 +23,7 @@
 Het model 'Model Generiek' kent de volgende objecttypen:
 
 * **Foto**: Afbeelding op een plat vlak vervaardigd door middel van fotografie
-* **Gebied**: Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen.
+* **Gebied**: Een begrensd deel van het aardoppervlak, vastgelegd met een vlakgeometrie, dat als locatie dient. Gebieden kunnen samen een gebiedengroep vormen.
 * **Gebiedengroep**: Verzameling van gebieden
 * **Lijn**: Denkbeeldige streep op de aardoppervlakte
 * **Lijnengroep**: Verzameling van lijnen
@@ -82,7 +82,7 @@ Attributen van objecttype Foto
 ### Gebied
 > **Definitie Gebied:** 
 >
-> Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen.
+> Een begrensd deel van het aardoppervlak, vastgelegd met een vlakgeometrie, dat als locatie dient. Gebieden kunnen samen een gebiedengroep vormen.
 
 ??? info "Kenmerken Model Gebied"
 
@@ -96,7 +96,7 @@ Attributen van objecttype Foto
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-22 09:39:03 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_0303A7A4\_EF51\_4262\_AEE0\_642FA5064807 |
     | domein_iv3 |  |
     | domein_dcat |  |

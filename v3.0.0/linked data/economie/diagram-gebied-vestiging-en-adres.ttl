@@ -2959,23 +2959,23 @@ Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van e
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
     rdfs:range xsd:string .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidbuurt> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidgebied> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
-    rdfs:label "datumBeginGeldigheidBuurt"@nl ;
+    rdfs:label "datumBeginGeldigheidGebied"@nl ;
     mim:datumOpname "2007-04-09"^^xsd:date ;
     mim:definitie "De datum waarop de gebied is gecreëerd."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "GFO BG" ;
     mim:herkomstDefinitie "GFO BG" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidbuurt"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidgebied"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde false ;
-    mim:naam "datumBeginGeldigheidBuurt"@nl ;
+    mim:naam "datumBeginGeldigheidGebied"@nl ;
     mim:toelichting "Het betreft het attribuutsoort objectBeginTijd van het overeenkomstige Geo-object in het BGT. Vanwege naamsconventies binnen het stelsel van basisgegevens is voor een andere attribuutnaam gekozen."@nl ;
     mim:type mim:Date ;
     dcterms:identifier "EAID_F4C13EC1_83D7_41b3_85AA_0FAC33288EDD" ;
@@ -3481,7 +3481,7 @@ vestiging heeft een eigen uniek nummer van 12 cijfers."""@nl ;
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Gebied"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidbuurt>,
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidgebied>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumeindegeldigheidgebied>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/gebiedcode>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/gebiedsoort>,
@@ -3489,14 +3489,13 @@ vestiging heeft een eigen uniek nummer van 12 cijfers."""@nl ;
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/identificatieimgeobrt>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/naam> ;
     mim:datumOpname "2007-04-09"^^xsd:date ;
-    mim:definitie "Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen."@nl ;
+    mim:definitie "Een aaneengesloten deel van het grondgebied van een gemeente met een eigen code en naam, volgens een gebiedsindeling naast de CBS-indeling in wijken en buurten, zoals een stadsdeel of beleidsgebied. De soort indeling staat in gebiedsoort."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Gebied"@nl ;
-    mim:populatie "Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onderdeel uit van de populatie." ;
-    mim:toelichting "Het betreft hier de in overleg met het CBS bepaalde indeling van wijken in buurten."@nl ;
     dcterms:identifier "EAID_5835F691_4452_44de_A1E9_07088AC16D69" ;
-    rdfs:comment "Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen."@nl ;
+    rdfs:comment "Een aaneengesloten deel van het grondgebied van een gemeente met een eigen code en naam, volgens een gebiedsindeling naast de CBS-indeling in wijken en buurten, zoals een stadsdeel of beleidsgebied. De soort indeling staat in gebiedsoort."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/typeadresseerbaarobject> a mim:Enumeratie,

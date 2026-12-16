@@ -121,12 +121,12 @@
 <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/inspectie> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Inspectie"@nl ;
-    mim:definitie "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    mim:definitie "Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een beheerobject in de openbare ruimte vast te stellen."@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/inspectie"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Inspectie"@nl ;
     dcterms:identifier "EAID_C73E52A5_F66E_47f0_8DEA_467A54F64DD2" ;
-    rdfs:comment "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    rdfs:comment "Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een beheerobject in de openbare ruimte vast te stellen."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/melding> .
 

@@ -35882,12 +35882,12 @@ Gezinsmigrant en Overige Migrant heeft geen kenmerken en is bedoeld om relaties 
 <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/inspectie> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Inspectie"@nl ;
-    mim:definitie "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    mim:definitie "Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een beheerobject in de openbare ruimte vast te stellen."@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/inspectie"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Inspectie"@nl ;
     dcterms:identifier "EAID_C73E52A5_F66E_47f0_8DEA_467A54F64DD2" ;
-    rdfs:comment "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    rdfs:comment "Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een beheerobject in de openbare ruimte vast te stellen."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing/beheer-openbare-ruimte/melding> .
 
@@ -57215,11 +57215,11 @@ Alleen bij uitgaande subsidies, anders NULL!"""@nl ;
     mim:lengte "1" ;
     mim:mogelijkGeenWaarde true ;
     mim:naam "huisletter"@nl ;
-    mim:type mim:Integer ;
+    mim:type mim:CharacterString ;
     dcterms:identifier "EAID_81649487_538C_DF8F_994C_76B14AAC6245" ;
     rdfs:domain <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/binnenlandsadres> ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> ;
-    rdfs:range xsd:integer .
+    rdfs:range xsd:string .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/binnenlandsadres/huisnummer> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
@@ -84680,23 +84680,23 @@ Voor de identificatie worden de richtlijnen van NEN 3610 gehanteerd."""@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/> ;
     rdfs:range <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/enumeratiesoort/statusgeoobject> .
 
-<https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidbuurt> a mim:Attribuutsoort,
+<https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidgebied> a mim:Attribuutsoort,
         owl:DatatypeProperty ;
-    rdfs:label "datumBeginGeldigheidBuurt"@nl ;
+    rdfs:label "datumBeginGeldigheidGebied"@nl ;
     mim:datumOpname "2007-04-09"^^xsd:date ;
     mim:definitie "De datum waarop de gebied is gecreëerd."@nl ;
     mim:heeftTijdlijnGeldigheid false ;
     mim:heeftTijdlijnRegistratie false ;
     mim:herkomst "GFO BG" ;
     mim:herkomstDefinitie "GFO BG" ;
-    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidbuurt"^^xsd:anyURI ;
+    mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidgebied"^^xsd:anyURI ;
     mim:indicatieAfleidbaar false ;
     mim:indicatieClassificerend false ;
     mim:indicatieFormeleHistorie false ;
     mim:indicatieMaterieleHistorie false ;
     mim:kardinaliteit "1..1" ;
     mim:mogelijkGeenWaarde false ;
-    mim:naam "datumBeginGeldigheidBuurt"@nl ;
+    mim:naam "datumBeginGeldigheidGebied"@nl ;
     mim:toelichting "Het betreft het attribuutsoort objectBeginTijd van het overeenkomstige Geo-object in het BGT. Vanwege naamsconventies binnen het stelsel van basisgegevens is voor een andere attribuutnaam gekozen."@nl ;
     mim:type mim:Date ;
     dcterms:identifier "EAID_F4C13EC1_83D7_41b3_85AA_0FAC33288EDD" ;
@@ -290541,12 +290541,13 @@ gelegen."""@nl ;
     rdfs:label "Studiefinanciering"@nl ;
     mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/studiefinanciering/daadwerkelijk-genoten>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/studiefinanciering/inkomstensoort-studiefinanciering> ;
-    mim:definitie "Een persoon kan inkomsten hebben uit studiefinanciering."@nl ;
+    mim:definitie "Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct."@nl ;
+    mim:herkomstDefinitie "Wet studiefinanciering 2000" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/studiefinanciering"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Studiefinanciering"@nl ;
     dcterms:identifier "EAID_23245F44_F332_6237_D733_293A6E6E621D" ;
-    rdfs:comment "Een persoon kan inkomsten hebben uit studiefinanciering."@nl ;
+    rdfs:comment "Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/primair-inkomstencomponent> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q1649594> .
@@ -292273,12 +292274,13 @@ Een middel om door boren of steken toegang te krijgen tot de ondergrond om bijvo
         owl:Class ;
     rdfs:label "Gebied"@nl ;
     mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/generiek/gebied/gebiedsaanduiding> ;
-    mim:definitie "Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen."@nl ;
+    mim:definitie "Een begrensd deel van het aardoppervlak, vastgelegd met een vlakgeometrie, dat als locatie dient. Gebieden kunnen samen een gebiedengroep vormen."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/generiek/gebied"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Gebied"@nl ;
     dcterms:identifier "EAID_0303A7A4_EF51_4262_AEE0_642FA5064807" ;
-    rdfs:comment "Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen."@nl ;
+    rdfs:comment "Een begrensd deel van het aardoppervlak, vastgelegd met een vlakgeometrie, dat als locatie dient. Gebieden kunnen samen een gebiedengroep vormen."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/generiek/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/generiek/locatie> .
 
@@ -298349,12 +298351,12 @@ ID: REQ_DATA icm VELD_NAAM"""@nl ;
     rdfs:label "Inspectie"@nl ;
     mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/inspectie/bevindingen>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/inspectie/datum> ;
-    mim:definitie "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    mim:definitie "Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een vastgoedobject vast te stellen."@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/inspectie"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Inspectie"@nl ;
     dcterms:identifier "EAID_A31C3B5D_EAC5_482d_8816_8B858EC4BE01" ;
-    rdfs:comment "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    rdfs:comment "Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een vastgoedobject vast te stellen."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/kpbetrokkenbij> a mim:Objecttype,
@@ -298720,7 +298722,8 @@ Zie verder de toelichting in de BRWOZ."""@nl ;
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/valuta> a mim:Referentielijst,
         owl:Class ;
     rdfs:label "Valuta"@nl ;
-    mim:definitie "De hoedanigheid van tot een bepaalde natie te behoren."@nl ;
+    mim:definitie "De munteenheid waarin een bedrag is uitgedrukt, zoals de euro, aangeduid met de code volgens ISO 4217."@nl ;
+    mim:herkomstDefinitie "ISO 4217" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/valuta"^^xsd:anyURI ;
     mim:naam "Valuta"@nl ;
     mim:referentieElement <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/valuta/datumbegingeldigheid>,
@@ -298728,7 +298731,7 @@ Zie verder de toelichting in de BRWOZ."""@nl ;
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/valuta/naam>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/valuta/valutacode> ;
     dcterms:identifier "EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E" ;
-    rdfs:comment "De hoedanigheid van tot een bepaalde natie te behoren."@nl ;
+    rdfs:comment "De munteenheid waarin een bedrag is uitgedrukt, zoals de euro, aangeduid met de code volgens ISO 4217."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/valutasoort> a mim:Referentielijst,
@@ -299348,12 +299351,13 @@ Het moratorium duurt maximaal zes maanden."""@nl ;
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/loonbeslag> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Loonbeslag"@nl ;
-    mim:definitie "Een persoon kan vermindering van inkomsten hebben door loonbeslag."@nl ;
+    mim:definitie "Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/loonbeslag"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Loonbeslag"@nl ;
     dcterms:identifier "EAID_08266C73_A8CD_3503_F3FB_293A7989FC40" ;
-    rdfs:comment "Een persoon kan vermindering van inkomsten hebben door loonbeslag."@nl ;
+    rdfs:comment "Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/inkomstenvermindering> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q2153374> .
@@ -299361,12 +299365,13 @@ Het moratorium duurt maximaal zes maanden."""@nl ;
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/vakantiegeld> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Vakantiegeld"@nl ;
-    mim:definitie "Een persoon kan inkomsten hebben uit vakantiegeld."@nl ;
+    mim:definitie "Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon."@nl ;
+    mim:herkomstDefinitie "Wet minimumloon en minimumvakantiebijslag" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/vakantiegeld"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Vakantiegeld"@nl ;
     dcterms:identifier "EAID_24B39342_7142_86B3_3DBD_293A7780A28B" ;
-    rdfs:comment "Een persoon kan inkomsten hebben uit vakantiegeld."@nl ;
+    rdfs:comment "Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/secundair-inkomstencomponent> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q319324> .
@@ -300723,12 +300728,13 @@ Zichtbare muren enz. die de buitenste delen van een tunnel vormen worden in de B
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/dak-en-thuislozen/dakloosheid/gemeenteoorsprong>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/dak-en-thuislozen/dakloosheid/toestemminggemeentelijkbriefadres>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/dak-en-thuislozen/dakloosheid/toestemmingnachtopvang> ;
-    mim:definitie "Informatie met betrekking tot dakloosheid"@nl ;
+    mim:definitie "De periode waarin een cliënt dakloos is: geen eigen woonruimte heeft en buiten, in de nachtopvang of tijdelijk bij anderen slaapt."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/dak-en-thuislozen/dakloosheid"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Dakloosheid"@nl ;
     dcterms:identifier "EAID_A0F8E790_518A_4717_88C2_1143DE9F944A" ;
-    rdfs:comment "Informatie met betrekking tot dakloosheid"@nl ;
+    rdfs:comment "De periode waarin een cliënt dakloos is: geen eigen woonruimte heeft en buiten, in de nachtopvang of tijdelijk bij anderen slaapt."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/dak-en-thuislozen/> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q131327> .
 
@@ -302142,7 +302148,8 @@ RSGB3.0 onderkent alleen Datum einde en Datum ingang. Dat is onvoldoende om volg
         owl:Class ;
     rdfs:label "CultuurcodeOnbebouwd"@nl ;
     mim:datumOpname "2016-05-01"^^xsd:date ;
-    mim:definitie "De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster"@nl ;
+    mim:definitie "De mogelijke cultuurcodes onbebouwd conform de waardelijst Cultuurcode Onbebouwd van het Kadaster"@nl ;
+    mim:herkomstDefinitie "Kadaster" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/cultuurcodeonbebouwd"^^xsd:anyURI ;
     mim:naam "CultuurcodeOnbebouwd"@nl ;
     mim:referentieElement <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/cultuurcodeonbebouwd/code>,
@@ -302150,7 +302157,7 @@ RSGB3.0 onderkent alleen Datum einde en Datum ingang. Dat is onvoldoende om volg
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/cultuurcodeonbebouwd/datumeindegeldigheidcultuurcodeonbebouwd>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/cultuurcodeonbebouwd/naamcultuurcodeonbebouwd> ;
     dcterms:identifier "EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B" ;
-    rdfs:comment "De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster"@nl ;
+    rdfs:comment "De mogelijke cultuurcodes onbebouwd conform de waardelijst Cultuurcode Onbebouwd van het Kadaster"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/sbiactiviteit> a mim:Referentielijst,
@@ -305512,12 +305519,13 @@ Het betreft een gemeenten of een SHV-organisatie die de gemeentelijke schuldhulp
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/pensioen/loonheffingskorting>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/pensioen/periodiciteit-uitbetaling-pensioen>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/pensioen/uitbetaling-vakantiegeld-pensioen> ;
-    mim:definitie "Een persoon kan inkomsten hebben uit pensioen."@nl ;
+    mim:definitie "Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/pensioen"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Pensioen"@nl ;
     dcterms:identifier "EAID_28CBC627_9980_C06E_492F_293A6E4EE649" ;
-    rdfs:comment "Een persoon kan inkomsten hebben uit pensioen."@nl ;
+    rdfs:comment "Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/primair-inkomstencomponent> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q156223> .
@@ -306051,12 +306059,13 @@ Voorbeeld: PERCEEL is specialisatie van KADASTRAAL ONROERENDE ZAAK, APPARTEMENTS
     rdfs:label "MJOP"@nl ;
     mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/mjop/datum>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/mjop/omschrijving> ;
-    mim:definitie "Meerjaren Onderhoudsplanning"@nl ;
+    mim:definitie "Een meerjarenonderhoudsplanning: de planning van het onderhoud aan een vastgoedobject over meerdere jaren. Een MJOP bestaat uit items met de geplande werkzaamheden, volgt uit inspecties en wordt uitgevoerd met werkbonnen."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/mjop"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "MJOP"@nl ;
     dcterms:identifier "EAID_A110896B_0CAD_46cf_9226_840DEE3328F0" ;
-    rdfs:comment "Meerjaren Onderhoudsplanning"@nl ;
+    rdfs:comment "Een meerjarenonderhoudsplanning: de planning van het onderhoud aan een vastgoedobject over meerdere jaren. Een MJOP bestaat uit items met de geplande werkzaamheden, volgt uit inspecties en wordt uitgevoerd met werkbonnen."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q4681438> .
 
@@ -306375,8 +306384,8 @@ Objecttype WATERDEEL is een specialisatie van het city gml objecttype WATERBODY.
         owl:Class ;
     rdfs:label "Provincie"@nl ;
     mim:datumOpname "2008-11-01"^^xsd:date ;
-    mim:definitie "Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend."@nl ;
-    mim:herkomstDefinitie "GFO BG" ;
+    mim:definitie "Een deel van het grondgebied van Nederland met een eigen bestuur, tussen het Rijk en de gemeenten in."@nl ;
+    mim:herkomstDefinitie "Grondwet hoofdstuk 7, Provinciewet" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/provincie"^^xsd:anyURI ;
     mim:naam "Provincie"@nl ;
     mim:referentieElement <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/provincie/datumeindeprovincie>,
@@ -306386,7 +306395,7 @@ Objecttype WATERDEEL is een specialisatie van het city gml objecttype WATERBODY.
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/provincie/provinciecode>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/provincie/provincienaam> ;
     dcterms:identifier "EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8" ;
-    rdfs:comment "Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend."@nl ;
+    rdfs:comment "Een deel van het grondgebied van Nederland met een eigen bestuur, tussen het Rijk en de gemeenten in."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/generiek-jeugd-en-wmo/jeugd-en-wmo-generiek/beperking> a mim:Objecttype,
@@ -309389,16 +309398,13 @@ mim:Real a mim:PrimitiefDatatype .
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/naam>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/patroon>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/toelichting> ;
-    mim:definitie """Attribuutsoort – Stereotype «Attribuutsoort»: De UML-representatie van een attribuutsoort, uitgedrukt in een stereotype van UML-Property3 (metaclass).
-Er zijn verschillende modelelementen die gebaseerd zijn op UML-property, zoals aangegeven in §2.1.2. Wanneer een UML-property in het informatiemodel de betekenis heeft van een attribuut van een objecttype, dan heeft deze het stereotype «Attribuutsoort».
-Een attribuutsoort is een type van gelijksoortige attributen of gegevens. Daartoe kijken we eerst naar het begrip ‘gegeven’."""@nl ;
+    mim:definitie "Een beschrijving van de structuur waaraan een waarde, oftewel de data, zich dient te houden."@nl ;
+    mim:herkomstDefinitie "MIM 1.2" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Datatype"@nl ;
     dcterms:identifier "EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5" ;
-    rdfs:comment """Attribuutsoort – Stereotype «Attribuutsoort»: De UML-representatie van een attribuutsoort, uitgedrukt in een stereotype van UML-Property3 (metaclass).
-Er zijn verschillende modelelementen die gebaseerd zijn op UML-property, zoals aangegeven in §2.1.2. Wanneer een UML-property in het informatiemodel de betekenis heeft van een attribuut van een objecttype, dan heeft deze het stereotype «Attribuutsoort».
-Een attribuutsoort is een type van gelijksoortige attributen of gegevens. Daartoe kijken we eerst naar het begrip ‘gegeven’."""@nl ;
+    rdfs:comment "Een beschrijving van de structuur waaraan een waarde, oftewel de data, zich dient te houden."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/server> a mim:Objecttype,
@@ -310918,12 +310924,12 @@ ONDERSTEUNEND WEGDEEL is het equivalent van het  city gml objecttype AUXILIARY T
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/werkbon> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Werkbon"@nl ;
-    mim:definitie "Document waarin een heoveelheid werk is beschreven"@nl ;
+    mim:definitie "Document waarin een hoeveelheid werk is beschreven"@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/werkbon"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Werkbon"@nl ;
     dcterms:identifier "EAID_C5AA8835_219D_4bfa_85EF_8BA45F732BCD" ;
-    rdfs:comment "Document waarin een heoveelheid werk is beschreven"@nl ;
+    rdfs:comment "Document waarin een hoeveelheid werk is beschreven"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/zakelijk-recht> a mim:Objecttype,
@@ -312865,12 +312871,13 @@ Deze entiteit ondersteunt de registratie van **het proces van signaleren, ontvan
         <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/binnenlandsadres/huisnummertoevoeging>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/binnenlandsadres/postcode>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/binnenlandsadres/straatnaam> ;
-    mim:definitie "De adresaanduiding van het WOZ-OBJECT"@nl ;
+    mim:definitie "Een adres in Nederland, bestaande uit straatnaam, huisnummer, eventueel huisletter en huisnummertoevoeging, postcode en gemeentenaam, zo nodig met de identificatie van de nummeraanduiding in de BAG."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/bag/binnenlandsadres"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "BinnenlandsAdres"@nl ;
     dcterms:identifier "EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C" ;
-    rdfs:comment "De adresaanduiding van het WOZ-OBJECT"@nl ;
+    rdfs:comment "Een adres in Nederland, bestaande uit straatnaam, huisnummer, eventueel huisletter en huisnummertoevoeging, postcode en gemeentenaam, zo nodig met de identificatie van de nummeraanduiding in de BAG."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/archief/kern-rsgb/benoemdobject> a mim:Objecttype,
@@ -312910,7 +312917,7 @@ Deze entiteit ondersteunt de registratie van **het proces van signaleren, ontvan
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Gebied"@nl ;
-    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidbuurt>,
+    mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidgebied>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumeindegeldigheidgebied>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/gebiedcode>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/gebiedsoort>,
@@ -312918,14 +312925,13 @@ Deze entiteit ondersteunt de registratie van **het proces van signaleren, ontvan
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/identificatieimgeobrt>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/naam> ;
     mim:datumOpname "2007-04-09"^^xsd:date ;
-    mim:definitie "Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen."@nl ;
+    mim:definitie "Een aaneengesloten deel van het grondgebied van een gemeente met een eigen code en naam, volgens een gebiedsindeling naast de CBS-indeling in wijken en buurten, zoals een stadsdeel of beleidsgebied. De soort indeling staat in gebiedsoort."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Gebied"@nl ;
-    mim:populatie "Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onderdeel uit van de populatie." ;
-    mim:toelichting "Het betreft hier de in overleg met het CBS bepaalde indeling van wijken in buurten."@nl ;
     dcterms:identifier "EAID_5835F691_4452_44de_A1E9_07088AC16D69" ;
-    rdfs:comment "Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen."@nl ;
+    rdfs:comment "Een aaneengesloten deel van het grondgebied van een gemeente met een eigen code en naam, volgens een gebiedsindeling naast de CBS-indeling in wijken en buurten, zoals een stadsdeel of beleidsgebied. De soort indeling staat in gebiedsoort."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/ingezetene> a mim:Objecttype,
@@ -313176,13 +313182,14 @@ Objecttype WEGDEEL is het equivalent van het city gml objecttype TRAFFIC AREA.""
     mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/activiteit/aantalpersonen>,
         <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/activiteit/naam>,
         <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/activiteit/omschrijving> ;
-    mim:definitie "Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd."@nl ;
+    mim:definitie "Een onderdeel van het programma van een museum waaraan bezoekers kunnen deelnemen, zoals een rondleiding, workshop of lezing."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/activiteit"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Activiteit"@nl ;
-    mim:toelichting "Bijvoorbeeld: het lozen van afvalwater, het bouwen van hoogbouw, het exploiteren van een jachthaven. Het objecttype activiteit is een typering van alle activiteiten die bijvoorbeeld een initiatiefnemer kan uitvoeren in de leefomgeving. Er wordt geen speci"@nl ;
+    mim:toelichting "Een activiteit is van een activiteitsoort, kan uit andere activiteiten bestaan en kan worden gereserveerd."@nl ;
     dcterms:identifier "EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92" ;
-    rdfs:comment "Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd."@nl ;
+    rdfs:comment "Een onderdeel van het programma van een museum waaraan bezoekers kunnen deelnemen, zoals een rondleiding, workshop of lezing."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/sport/sportlocatie> a mim:Objecttype,
@@ -313211,12 +313218,12 @@ Objecttype WEGDEEL is het equivalent van het city gml objecttype TRAFFIC AREA.""
         <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/inspectie/omschrijving>,
         <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/inspectie/opmerkingen>,
         <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/inspectie/status> ;
-    mim:definitie "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    mim:definitie "Het inwinnen, verwerken en interpreteren van informatie met het doel vast te stellen of een object of activiteit voldoet aan de regels en voorschriften, als onderdeel van toezicht en handhaving."@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/inspectie"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Inspectie"@nl ;
     dcterms:identifier "EAID_F73901FC_A78E_486f_B6C6_74CFCBE26CAB" ;
-    rdfs:comment "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    rdfs:comment "Het inwinnen, verwerken en interpreteren van informatie met het doel vast te stellen of een object of activiteit voldoet aan de regels en voorschriften, als onderdeel van toezicht en handhaving."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/verkeer-vervoer-en-waterstaat/mobiliteit/hindercategorie> a mim:Enumeratie,
@@ -314557,12 +314564,12 @@ In PxQ uren maal tarief"""@nl ;
         <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/programma/publiekstaak>,
         <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/programma/schoolniveau>,
         <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/programma/starttijd> ;
-    mim:definitie "Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te coördineren, te sturen en te controleren teneinde te zorgen voor de realisatie van de eindresultaten en benefits die zijn gerelateerd aan de strategische doelstellingen van de organisatie."@nl ;
+    mim:definitie "Het geheel van activiteiten dat een museum in een periode aanbiedt, zoals tentoonstellingen, rondleidingen en educatieve activiteiten."@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/programma"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Programma"@nl ;
     dcterms:identifier "EAID_3B84D5F0_FCA3_47a5_B90C_F0834DAD6EBD" ;
-    rdfs:comment "Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te coördineren, te sturen en te controleren teneinde te zorgen voor de realisatie van de eindresultaten en benefits die zijn gerelateerd aan de strategische doelstellingen van de organisatie."@nl ;
+    rdfs:comment "Het geheel van activiteiten dat een museum in een periode aanbiedt, zoals tentoonstellingen, rondleidingen en educatieve activiteiten."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sport-cultuur-en-recreatie/musea/tentoonstelling> a mim:Objecttype,
@@ -318089,12 +318096,14 @@ Het regelbeheerobject is onderdeel van de functionele structuur. De set met rege
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/inburgeringsplicht/uitkomstleerbaarheidstoets>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/inburgeringsplicht/v-nummer>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/inburgeringsplicht/wordtbehandelsals> ;
-    mim:definitie "Bevat de uitkomst Leerbaarheidstoets dat een groot deel van de leerroutes bepaalt. Bevat mogelijk ook de Examenresultaten (nog toe te voegen als Ja). Dit zijn DUO berichten (Opvragen en per API beschikbaar stellen aan deze Entiteit/Attributen."@nl ;
+    mim:definitie "De wettelijke verplichting voor een nieuwkomer om in te burgeren op grond van de Wet inburgering 2021. DUO stelt vast of iemand inburgeringsplichtig is; de gemeente begeleidt de inburgeraar binnen de inburgeringstermijn."@nl ;
+    mim:herkomstDefinitie "Wet inburgering 2021" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/inburgeringsplicht"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Inburgeringsplicht"@nl ;
+    mim:toelichting "Bevat de uitkomst van de leerbaarheidstoets, die een groot deel van de leerroute bepaalt, en mogelijk de examenresultaten. Deze gegevens komen van DUO."@nl ;
     dcterms:identifier "EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15" ;
-    rdfs:comment "Bevat de uitkomst Leerbaarheidstoets dat een groot deel van de leerroutes bepaalt. Bevat mogelijk ook de Examenresultaten (nog toe te voegen als Ja). Dit zijn DUO berichten (Opvragen en per API beschikbaar stellen aan deze Entiteit/Attributen."@nl ;
+    rdfs:comment "De wettelijke verplichting voor een nieuwkomer om in te burgeren op grond van de Wet inburgering 2021. DUO stelt vast of iemand inburgeringsplichtig is; de gemeente begeleidt de inburgeraar binnen de inburgeringstermijn."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociale-teams/sociaalteamdossier> a mim:Objecttype,

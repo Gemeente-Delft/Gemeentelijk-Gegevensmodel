@@ -37,7 +37,7 @@ Het model 'Model Kern RSGB' kent de volgende objecttypen:
 > gebruikt (art. 5:106 lid 4 BW).
 * **Appartementsrechtsplitsing**: Het recht op een stuk grond of op een gebouw met toebehoren op de daarbij behorende grond met toebehoren is gesplitst in appartementsrechten.
 * **BegroeidTerreindeel**: Kleinste functioneel onafhankelijk stukje van een terrein dat er binnen het objecttype Terrein van NEN 3610 wordt onderscheiden, met aaneengesloten homogene vegetatie.
-* **Gebied**: Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen.
+* **Gebied**: Een aaneengesloten deel van het grondgebied van een gemeente met een eigen code en naam, volgens een gebiedsindeling naast de CBS-indeling in wijken en buurten, zoals een stadsdeel of beleidsgebied. De soort indeling staat in gebiedsoort.
 * **FunctioneelGebied**: Begrensd en benoemd gebied dat door een functionele eenheid beschreven wordt.
 * **Gebouwinstallatie**: Een component aan de buitenzijde van een gebouw, die het aanzicht van het gebouw mede bepaalt.
 * **Huishouden**: Een duurzame samenlevingsvorm van een of meer natuurlijke personen binnen een VERBLIJFSOBJECT, STANDPLAATS of LIGPLAATS.
@@ -433,21 +433,21 @@ Attributen van objecttype BegroeidTerreindeel
 ### Gebied
 > **Definitie Gebied:** 
 >
-> Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen.
+> Een aaneengesloten deel van het grondgebied van een gemeente met een eigen code en naam, volgens een gebiedsindeling naast de CBS-indeling in wijken en buurten, zoals een stadsdeel of beleidsgebied. De soort indeling staat in gebiedsoort.
 
 ??? info "Kenmerken Model Gebied"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Gebied |
-    | toelichting | Het betreft hier de in overleg met het CBS bepaalde indeling van wijken in buurten. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-12-18 14:57:13 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_5835F691\_4452\_44de\_A1E9\_07088AC16D69 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -467,7 +467,7 @@ Attributen van objecttype Gebied
 | identificatieIMGeoBRT | NEN3610ID | De unieke identificatie van de buurt zoals is toegekend in de IMGeo administratie |
 | naam | CharacterString | De naam van de buurt, zoals die door het CBS wordt gebruikt. |
 | geometrie | GM_MultiSurface | De tweedimensionale geometrische representatie van de omtrekken van het gebied. |
-| datumBeginGeldigheidBuurt | Date | De datum waarop de gebied is gecreëerd. |
+| datumBeginGeldigheidGebied | Date | De datum waarop de gebied is gecreëerd. |
 | datumEindeGeldigheidGebied | Date | De datum waarop een gebied is komen te vervallen. |
 | gebiedsoort | CharacterString |  |
 

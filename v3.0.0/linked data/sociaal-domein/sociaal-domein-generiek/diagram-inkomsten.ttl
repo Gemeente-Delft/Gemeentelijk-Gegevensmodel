@@ -4028,12 +4028,13 @@
     rdfs:label "Studiefinanciering"@nl ;
     mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/studiefinanciering/daadwerkelijk-genoten>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/studiefinanciering/inkomstensoort-studiefinanciering> ;
-    mim:definitie "Een persoon kan inkomsten hebben uit studiefinanciering."@nl ;
+    mim:definitie "Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct."@nl ;
+    mim:herkomstDefinitie "Wet studiefinanciering 2000" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/studiefinanciering"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Studiefinanciering"@nl ;
     dcterms:identifier "EAID_23245F44_F332_6237_D733_293A6E6E621D" ;
-    rdfs:comment "Een persoon kan inkomsten hebben uit studiefinanciering."@nl ;
+    rdfs:comment "Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/primair-inkomstencomponent> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q1649594> .
@@ -4266,12 +4267,13 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/loonbeslag> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Loonbeslag"@nl ;
-    mim:definitie "Een persoon kan vermindering van inkomsten hebben door loonbeslag."@nl ;
+    mim:definitie "Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/loonbeslag"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Loonbeslag"@nl ;
     dcterms:identifier "EAID_08266C73_A8CD_3503_F3FB_293A7989FC40" ;
-    rdfs:comment "Een persoon kan vermindering van inkomsten hebben door loonbeslag."@nl ;
+    rdfs:comment "Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/inkomstenvermindering> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q2153374> .
@@ -4279,12 +4281,13 @@
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/vakantiegeld> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Vakantiegeld"@nl ;
-    mim:definitie "Een persoon kan inkomsten hebben uit vakantiegeld."@nl ;
+    mim:definitie "Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon."@nl ;
+    mim:herkomstDefinitie "Wet minimumloon en minimumvakantiebijslag" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/vakantiegeld"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Vakantiegeld"@nl ;
     dcterms:identifier "EAID_24B39342_7142_86B3_3DBD_293A7780A28B" ;
-    rdfs:comment "Een persoon kan inkomsten hebben uit vakantiegeld."@nl ;
+    rdfs:comment "Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/secundair-inkomstencomponent> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q319324> .
@@ -4379,12 +4382,13 @@
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/pensioen/loonheffingskorting>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/pensioen/periodiciteit-uitbetaling-pensioen>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/pensioen/uitbetaling-vakantiegeld-pensioen> ;
-    mim:definitie "Een persoon kan inkomsten hebben uit pensioen."@nl ;
+    mim:definitie "Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/pensioen"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Pensioen"@nl ;
     dcterms:identifier "EAID_28CBC627_9980_C06E_492F_293A6E4EE649" ;
-    rdfs:comment "Een persoon kan inkomsten hebben uit pensioen."@nl ;
+    rdfs:comment "Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/sociaal-domein-generiek/inkomsten/primair-inkomstencomponent> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q156223> .

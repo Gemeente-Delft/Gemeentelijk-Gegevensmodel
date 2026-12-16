@@ -31,7 +31,7 @@ Het model 'Model Beheer Openbare Ruimte' kent de volgende objecttypen:
 * **CROW-Melding**: BOR-MELD is een CROW-standaard voor het vastleggen van meldingen.
 * **IMGeo-object**: Abstractie van een fenomeen in de werkelijkheid, dat direct of indirect is geassocieerd met een locatie relatief ten opzichte van de aarde. [NEN 3610:2011]
 * **Grondbeheerder**: Beheerder van grondgrondbeheer., oplossing voor duurzaam landbeheer en voedselproductie
-* **Inspectie**: het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.
+* **Inspectie**: Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een beheerobject in de openbare ruimte vast te stellen.
 * **KadastraleMutatie**: Wijziging in de kadatrale registratie
 * **Kwaliteitscatalogus Openbare Ruimte**: Catalogus van CROW met landelijke standaard kwaliteitsniveaus voor het beheer en onderhoud van de openbare ruimte, vastgelegd in beeldmeetlatten met foto's, beschrijvingen en prestatie-eisen. Zie https://www.crow.nl/kennisproducten/kwaliteitscatalogus-openbare-ruimte-2023/
 * **Logboek**: Registratie waarin gebeurtenissen worden bijgehouden.
@@ -238,7 +238,7 @@ Attributen van objecttype Grondbeheerder
 ### Inspectie
 > **Definitie Inspectie:** 
 >
-> het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.
+> Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een beheerobject in de openbare ruimte vast te stellen.
 
 ??? info "Kenmerken Model Inspectie"
 
@@ -252,7 +252,7 @@ Attributen van objecttype Grondbeheerder
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-06 16:50:09 |
-    | modified | 2025-12-22 15:26:56 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_C73E52A5\_F66E\_47f0\_8DEA\_467A54F64DD2 |
     | domein_iv3 |  |
     | domein_dcat |  |

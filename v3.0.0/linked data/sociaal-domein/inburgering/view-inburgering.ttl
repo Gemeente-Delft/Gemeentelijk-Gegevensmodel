@@ -7752,12 +7752,14 @@ Z1"""@nl ;
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/inburgeringsplicht/uitkomstleerbaarheidstoets>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/inburgeringsplicht/v-nummer>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/inburgeringsplicht/wordtbehandelsals> ;
-    mim:definitie "Bevat de uitkomst Leerbaarheidstoets dat een groot deel van de leerroutes bepaalt. Bevat mogelijk ook de Examenresultaten (nog toe te voegen als Ja). Dit zijn DUO berichten (Opvragen en per API beschikbaar stellen aan deze Entiteit/Attributen."@nl ;
+    mim:definitie "De wettelijke verplichting voor een nieuwkomer om in te burgeren op grond van de Wet inburgering 2021. DUO stelt vast of iemand inburgeringsplichtig is; de gemeente begeleidt de inburgeraar binnen de inburgeringstermijn."@nl ;
+    mim:herkomstDefinitie "Wet inburgering 2021" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/inburgeringsplicht"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Inburgeringsplicht"@nl ;
+    mim:toelichting "Bevat de uitkomst van de leerbaarheidstoets, die een groot deel van de leerroute bepaalt, en mogelijk de examenresultaten. Deze gegevens komen van DUO."@nl ;
     dcterms:identifier "EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15" ;
-    rdfs:comment "Bevat de uitkomst Leerbaarheidstoets dat een groot deel van de leerroutes bepaalt. Bevat mogelijk ook de Examenresultaten (nog toe te voegen als Ja). Dit zijn DUO berichten (Opvragen en per API beschikbaar stellen aan deze Entiteit/Attributen."@nl ;
+    rdfs:comment "De wettelijke verplichting voor een nieuwkomer om in te burgeren op grond van de Wet inburgering 2021. DUO stelt vast of iemand inburgeringsplichtig is; de gemeente begeleidt de inburgeraar binnen de inburgeringstermijn."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/inburgering/asielstatushouder> a mim:Objecttype,

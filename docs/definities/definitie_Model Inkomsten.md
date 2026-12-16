@@ -37,21 +37,21 @@ Het model 'Model Inkomsten' kent de volgende objecttypen:
 * **Inkomstenverhouding**: Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. Er zijn nu twee gegevensbehoeften:Enerzijds het kunnen vastleggen van de inkomstencomponenten (zie daarvoor het gelijknamige concept)Anderzijds het vastleggen van de inkomstenverhouding.Een voorbeeld van zo'n inkomstenverhouding is een arbeidsverhouding.De inkomstenverhouding geeft per inkomstensoort aan:de partij die de inkomsten verstrekt, hetgeen een organisatie of een persoon kan zijn ende partij die de inkomsten ontvangtVerder zijn we geïnteresseerd in de periode waarin deze inkomstenverhouding bestond en de periodiciteit van de uitbetalingen.Inkomstenverhoudingen worden geadministreerd in het profiel van de klant. De klant is de ontvanger van de inkomsten. Vandaar dat in de inkomstenverhouding zelf geen expliciete verwijzing is opgenomen naar de ontvanger.Ten aanzien van de bekostiger van de inkomsten geldt, dat dit niet voor elke inkomstenverhouding relevant is. Bij uitkeringen, arbeid, studiefinanciering, stage en pensioen bijvoorbeeld wel, maar bij hobbies niet.
 * **Inkomstenvermindering**: Een persoon kan vermindering van inkomsten hebben.
 * **Kostencomponent**: Noodzakelijke kosten voor het bestaan welke leiden tot een lager (berekend) inkomen.
-* **Loonbeslag**: Een persoon kan vermindering van inkomsten hebben door loonbeslag.
+* **Loonbeslag**: Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger.
 * **Maaltijdvergoeding**: Een persoon kan inkomsten hebben uit maaltijdvergoeding.
 * **Onderhoudsplicht**: Onderhoudsplicht is een wettelijke verplichting van iemand om een ander te onderhouden.Echtgenoten en geregistreerde partners hebben een onderhoudsplicht ten opzichte van elkaar. Ouders hebben een onderhoudsplicht voor hun kinderen tot ze 21 jaar zijn (ook al is het met 18 jaar al meerderjarig). Ex-partners hebben een onderhoudsplicht als een van de partners te weinig inkomen heeft om van te leven. Het in sommige gevallen moeten betalen van alimentatie is ook op de onderhoudsplicht gebaseerd. De inkomsten uit alimentatie zijn in het model zelf een inkomstencomponent.De onderhoudsplicht van ouders om hun kind te onderhouden staat geschreven als artikel: 395a van Boek 1 van het Nederlandse Burgerlijk Wetboek.Dit houdt in ieder geval in dat ouders ervoor moeten zorgen dat het kind de meest basale dingen krijgt, zoals onderdak, kleding, voeding, scholing en medische hulp.Het niet nakomen van de onderhoudsplicht, hetzij wel of niet bij vonnis gesteld, kan strafrechtelijke gevolgen hebben. Dit is strafbaar gesteld in artikel 255 van het Wetboek van Strafrecht.Het betreft hier een verhouding tussen een partij, zijnde een persoon of een organisatie, en de burger, waarbij de onderhoudsplichtige partij de betreffende burger onderhoudt in zijn bestaan.NB: Onderhoudsplicht en onderhoudsplichtverhouding leggen we vast als de onderhoudsplichtige (na verhaal) de onderhoudsplicht voldoet aan de gemeente. In alle gevallen dat een onderhoudsplichtige een onderhoudsbijdrage betaalt aan de onderhoudsgerechtigde spreken we van alimentatie. Dit is opgenomen als inkomstencomponent onder een inkomstenverhouding.
 * **Onderhoudsverhouding**: Onderhoudsplicht is een wettelijke verplichting van iemand om een ander te onderhouden. In de onderhoudsplichtverhouding wordt vastgelegd wie de onderhoudsplicht heeft. Omdat de onderhoudsplichtverhouding in het profiel van de klant is opgenomen, wordt de onderhoudsgerechtigde in deze verhouding niet opgenomen. De klant is de onderhoudsgerechtigde.NB:Onderhoudsplicht en onderhoudsplichtverhouding leggen we vast als de onderhoudsplichtige (na verhaal) de onderhoudsplicht voldoet aan de gemeente. In alle gevallen dat een onderhoudsplichtige een onderhoudsbijdrage betaalt aan de onderhoudsgerechtigde spreken we van alimentatie. Alimentatie is opgenomen als inkomstencomponent onder een inkomstenverhouding.Onderhoudsplicht kan gelden voor de ex-partner en/of voor kinderen.
 * **Onkostenvergoeding**: Een persoon kan inkomsten hebben uit onkostenvergoeding.
-* **Pensioen**: Een persoon kan inkomsten hebben uit pensioen.
+* **Pensioen**: Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar.
 * **Primair inkomstencomponent**: Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van een persoon. Hiermee leggen we vast het type inkomste, het bedrag en de periode waarover dat bedrag is ontvangen en de boekingsdatum waarop het bedrag is ontvangen.Dat laatste is belangrijk voor de verschillende perspectieven op inkomsten te onderscheiden naar loon-in en loon-over.Achtergrond hierbij zijn twee regelingenLoon wordt als regel toegerekend aan het tijdvak waarin het aan de werknemer is betaald (loon-in). Onder bepaalde voorwaarden mogen werkgevers het uitbetaalde loon toerekenen aan een verstreken loontijdvak. Dit wordt de 'loon-over-regeling' genoemd. Waarom populair: voor een werknemer kan het verstrekken van een uitkering e.d. niet in het kalenderjaar maar bijvoorbeeld in het jaar daarop, hem fiscaal gezien voordelen geven.Bij loon-over gaat het om twee regelingen:De eerste regeling houdt in dat een werkgever een in de maand januari van het nieuwe jaar gedane inhouding op loon dat de werknemer voor het voorgaande jaar nog toekomt, mag opnemen in de laatste aangifte over het oude jaar. Daarbij wordt de inhouding volgens de tarieven van het voorgaande jaar berekend. Deze regeling is structureel in de wet opgenomen.De tweede regeling houdt in dat de werkgever binnen het kalenderjaar loonbetalingen mag toerekenen aan de verstreken loontijdvakken waarop zij betrekking hebben, zo nodig door het indienen van correctieberichten.
 * **Reiskosten naar het werk**: Reiskosten naar het werk
 * **Reiskostenvergoeding**: Een persoon kan inkomsten hebben uit reisvergoeding.
 * **Secundair inkomstencomponent**: Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van een persoon. Hiermee leggen we vast het type inkomste, het bedrag en de periode waarover dat bedrag is ontvangen en de boekingsdatum waarop het bedrag is ontvangen.Dat laatste is belangrijk voor de verschillende perspectieven op inkomsten te onderscheiden naar loon-in en loon-over.Achtergrond hierbij zijn twee regelingenLoon wordt als regel toegerekend aan het tijdvak waarin het aan de werknemer is betaald (loon-in). Onder bepaalde voorwaarden mogen werkgevers het uitbetaalde loon toerekenen aan een verstreken loontijdvak. Dit wordt de 'loon-over-regeling' genoemd. Waarom populair: voor een werknemer kan het verstrekken van een uitkering e.d. niet in het kalenderjaar maar bijvoorbeeld in het jaar daarop, hem fiscaal gezien voordelen geven.Bij loon-over gaat het om twee regelingen:De eerste regeling houdt in dat een werkgever een in de maand januari van het nieuwe jaar gedane inhouding op loon dat de werknemer voor het voorgaande jaar nog toekomt, mag opnemen in de laatste aangifte over het oude jaar. Daarbij wordt de inhouding volgens de tarieven van het voorgaande jaar berekend. Deze regeling is structureel in de wet opgenomen.De tweede regeling houdt in dat de werkgever binnen het kalenderjaar loonbetalingen mag toerekenen aan de verstreken loontijdvakken waarop zij betrekking hebben, zo nodig door het indienen van correctieberichten.
 * **Stage**: Een persoon kan inkomsten hebben uit stage.
-* **Studiefinanciering**: Een persoon kan inkomsten hebben uit studiefinanciering.
+* **Studiefinanciering**: Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct.
 * **Te betalen alimentatie**: Te betalen alimentatie
 * **Uitkering**: Een persoon kan inkomsten hebben uit uitkering.
-* **Vakantiegeld**: Een persoon kan inkomsten hebben uit vakantiegeld.
+* **Vakantiegeld**: Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon.
 * **Vergoeding**: Een persoon kan inkomsten hebben uit vergoedingen als voor maaltijden, onkosten of reizen
 * **Vergoeding in natura**: Een persoon kan inkomsten hebben uit vergoeding in natura.
 * **Verlaging door boete**: Een persoon kan vermindering van inkomsten hebben door boete.
@@ -653,7 +653,7 @@ Attributen van objecttype Kostencomponent
 ### Loonbeslag
 > **Definitie Loonbeslag:** 
 >
-> Een persoon kan vermindering van inkomsten hebben door loonbeslag.
+> Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger.
 
 ??? info "Kenmerken Model Loonbeslag"
 
@@ -667,7 +667,7 @@ Attributen van objecttype Kostencomponent
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_08266C73\_A8CD\_3503\_F3FB\_293A7989FC40 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -842,7 +842,7 @@ Attributen van objecttype Onkostenvergoeding
 ### Pensioen
 > **Definitie Pensioen:** 
 >
-> Een persoon kan inkomsten hebben uit pensioen.
+> Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar.
 
 ??? info "Kenmerken Model Pensioen"
 
@@ -856,7 +856,7 @@ Attributen van objecttype Onkostenvergoeding
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_28CBC627\_9980\_C06E\_492F\_293A6E4EE649 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1069,7 +1069,7 @@ Attributen van objecttype Stage
 ### Studiefinanciering
 > **Definitie Studiefinanciering:** 
 >
-> Een persoon kan inkomsten hebben uit studiefinanciering.
+> Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct.
 
 ??? info "Kenmerken Model Studiefinanciering"
 
@@ -1083,7 +1083,7 @@ Attributen van objecttype Stage
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_23245F44\_F332\_6237\_D733\_293A6E6E621D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1188,7 +1188,7 @@ Attributen van objecttype Uitkering
 ### Vakantiegeld
 > **Definitie Vakantiegeld:** 
 >
-> Een persoon kan inkomsten hebben uit vakantiegeld.
+> Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon.
 
 ??? info "Kenmerken Model Vakantiegeld"
 
@@ -1202,7 +1202,7 @@ Attributen van objecttype Uitkering
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-22 15:26:51 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_24B39342\_7142\_86B3\_3DBD\_293A7780A28B |
     | domein_iv3 |  |
     | domein_dcat |  |

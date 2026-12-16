@@ -58669,7 +58669,7 @@
 									<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI015885_96FE_2000_A1A3_55EF77ABBD24" value="1"/>
 								</ownedAttribute>
 								<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_81649487_538C_DF8F_994C_76B14AAC6245" name="huisletter" visibility="public" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false">
-									<type xmi:idref="EAID_F38912FB_7856_4a9d_AF96_CB2238371C04"/>
+									<type xmi:idref="EAID_18BFBA8D_E3F4_4d8c_9A8F_4429FA54B041"/>
 									<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI015886_538C_DF8F_994C_76B14AAC6245" value="1"/>
 									<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI015887_538C_DF8F_994C_76B14AAC6245" value="1"/>
 								</ownedAttribute>
@@ -64061,7 +64061,7 @@
 										<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI017707_4859_45de_B820_2FC593000338" value="0"/>
 										<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI017708_4859_45de_B820_2FC593000338" value="1"/>
 									</ownedAttribute>
-									<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_F4C13EC1_83D7_41b3_85AA_0FAC33288EDD" name="datumBeginGeldigheidBuurt" visibility="public" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false">
+									<ownedAttribute xmi:type="uml:Property" xmi:id="EAID_F4C13EC1_83D7_41b3_85AA_0FAC33288EDD" name="datumBeginGeldigheidGebied" visibility="public" isStatic="false" isReadOnly="false" isDerived="false" isOrdered="false" isUnique="true" isDerivedUnion="false">
 										<type xmi:idref="EAID_3E6F5023_BF71_4da0_8747_0B8D334A8D04"/>
 										<lowerValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI017709_83D7_41b3_85AA_0FAC33288EDD" value="1"/>
 										<upperValue xmi:type="uml:LiteralInteger" xmi:id="EAID_LI017710_83D7_41b3_85AA_0FAC33288EDD" value="1"/>
@@ -71421,7 +71421,7 @@
 		<thecustomprofile:GEMMA-alternate-name base_Class="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92" GEMMA-alternate-name="Activiteit (Museum)"/>
 		<thecustomprofile:GEMMA-naam base_Class="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92" GEMMA-naam="Activiteit"/>
 		<thecustomprofile:GEMMA_naam base_Class="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92" __EAStereoName="GEMMA naam" GEMMA_naam="Activiteit"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92" Toelichting="Bijvoorbeeld: het lozen van afvalwater, het bouwen van hoogbouw, het exploiteren van een jachthaven. Het objecttype activiteit is een typering van alle activiteiten die bijvoorbeeld een initiatiefnemer kan uitvoeren in de leefomgeving. Er wordt geen speci"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92" Herkomst_definitie="GGM" Toelichting="Een activiteit is van een activiteitsoort, kan uit andere activiteiten bestaan en kan worden gereserveerd."/>
 		<thecustomprofile:GEMMA-definitie base_Class="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92" GEMMA-definitie="Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd."/>
 		<thecustomprofile:GEMMA_definitie base_Class="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92" __EAStereoName="GEMMA definitie" GEMMA_definitie="Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd."/>
 		<thecustomprofile:GEMMA-guid base_Class="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92" GEMMA-guid="b9283c74-797a-4a79-83a7-ca5619ef8b1d"/>
@@ -72083,7 +72083,7 @@
 		<VNGR_SIM_Grouping_NL:Domein base_Package="EAPK_B88A8152_6617_4451_B7EF_FBFB5A06159F" Release="20250327" Is_afgeleid="Zie package"/>
 		<VNGR_SIM_Grouping_NL:Domein base_Package="EAPK_7EBCDBB1_6E9C_4f09_AE96_71822F2CC050" Release="20250327" Is_afgeleid="Zie package"/>
 		<thecustomprofile:skos_exactMatch base_Class="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A" __EAStereoName="skos:exactMatch" skos_exactMatch="http://www.wikidata.org/entity/Q131327"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A" Herkomst_definitie="GGM"/>
 		<thecustomprofile:GEMMA_guid base_Class="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A" __EAStereoName="GEMMA guid" GEMMA_guid="id-a0f8e790-518a-4717-88c2-1143de9f944a"/>
 		<thecustomprofile:Archimate_type base_Class="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A" __EAStereoName="Archimate type" Archimate_type="Data object"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_18B043C7_9235_433d_8194_BB6AF0108014"/>
@@ -72712,7 +72712,7 @@
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_3EE6CB56_7E19_4adf_83D7_A5F706DF7F3C"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_75D0BC44_63E4_47a8_9513_7D5048907607"/>
 		<VNGR_SIM_Grouping_NL:Relatiesoort base_Association="EAID_39B99BE0_69B3_47a0_B6FC_991C56118F85"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15" Herkomst_definitie="Wet inburgering 2021" Toelichting="Bevat de uitkomst van de leerbaarheidstoets, die een groot deel van de leerroute bepaalt, en mogelijk de examenresultaten. Deze gegevens komen van DUO."/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_BD3AE99B_108E_4783_B883_DEDDA891C2FB"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_CFA6CC85_1A85_4c20_BB4F_CF1AD166914A"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_8F10D933_C08B_4d68_9390_E7B2C70C4639"/>
@@ -75010,7 +75010,7 @@
 		<thecustomprofile:GEMMA-type base_Class="EAID_98746714_07f9_4942_b7d1_096f9631f90f" GEMMA-type="business-object"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_9347232D_F75D_453c_835F_1D17D798E511"/>
 		<thecustomprofile:skos_exactMatch base_Class="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40" __EAStereoName="skos:exactMatch" skos_exactMatch="http://www.wikidata.org/entity/Q2153374"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40" Herkomst_definitie="GGM"/>
 		<VNGR_SIM_Grouping_NL:Generalisatie base_Generalization="EAID_1F333AF9_ACA5_F5D3_AC85_293A79D4C1BA"/>
 		<VNGR_SIM_Grouping_NL:Relatiesoort base_Association="EAID_051B3B08_AC73_9932_0A02_293A9202426F"/>
 		<VNGR_SIM_Grouping_NL:Relatiesoort base_Association="EAID_21F0287F_025D_3A81_6CF2_293A9180B50A"/>
@@ -75035,7 +75035,7 @@
 		<thecustomprofile:skos_exactMatch base_Class="EAID_28CBC627_9980_C06E_492F_293A6E4EE649" __EAStereoName="skos:exactMatch" skos_exactMatch="http://www.wikidata.org/entity/Q156223"/>
 		<thecustomprofile:GEMMA-URL base_Class="EAID_28CBC627_9980_C06E_492F_293A6E4EE649" GEMMA-URL="https://gemmaonline.nl/index.php/GEMMA/id-78c663af-21a2-41b8-8f17-d350ddb4efb8"/>
 		<thecustomprofile:GEMMA-naam base_Class="EAID_28CBC627_9980_C06E_492F_293A6E4EE649" GEMMA-naam="Pensioen"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_28CBC627_9980_C06E_492F_293A6E4EE649"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_28CBC627_9980_C06E_492F_293A6E4EE649" Herkomst_definitie="GGM"/>
 		<thecustomprofile:GEMMA-definitie base_Class="EAID_28CBC627_9980_C06E_492F_293A6E4EE649" GEMMA-definitie="Een persoon kan inkomsten hebben uit pensioen."/>
 		<thecustomprofile:GEMMA-guid base_Class="EAID_28CBC627_9980_C06E_492F_293A6E4EE649" GEMMA-guid="78c663af-21a2-41b8-8f17-d350ddb4efb8"/>
 		<thecustomprofile:GEMMA-type base_Class="EAID_28CBC627_9980_C06E_492F_293A6E4EE649" GEMMA-type="business-object"/>
@@ -75082,7 +75082,7 @@
 		<thecustomprofile:skos_exactMatch base_Class="EAID_23245F44_F332_6237_D733_293A6E6E621D" __EAStereoName="skos:exactMatch" skos_exactMatch="http://www.wikidata.org/entity/Q1649594"/>
 		<thecustomprofile:GEMMA-URL base_Class="EAID_23245F44_F332_6237_D733_293A6E6E621D" GEMMA-URL="https://gemmaonline.nl/index.php/GEMMA/id-41b27c27-c186-4027-9d9a-8d8c7a211997"/>
 		<thecustomprofile:GEMMA-naam base_Class="EAID_23245F44_F332_6237_D733_293A6E6E621D" GEMMA-naam="Studiefinanciering"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_23245F44_F332_6237_D733_293A6E6E621D"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_23245F44_F332_6237_D733_293A6E6E621D" Herkomst_definitie="Wet studiefinanciering 2000"/>
 		<thecustomprofile:GEMMA-definitie base_Class="EAID_23245F44_F332_6237_D733_293A6E6E621D" GEMMA-definitie="Een persoon kan inkomsten hebben uit studiefinanciering."/>
 		<thecustomprofile:GEMMA-guid base_Class="EAID_23245F44_F332_6237_D733_293A6E6E621D" GEMMA-guid="41b27c27-c186-4027-9d9a-8d8c7a211997"/>
 		<thecustomprofile:GEMMA-type base_Class="EAID_23245F44_F332_6237_D733_293A6E6E621D" GEMMA-type="business-object"/>
@@ -75113,7 +75113,7 @@
 		<thecustomprofile:skos_exactMatch base_Class="EAID_24B39342_7142_86B3_3DBD_293A7780A28B" __EAStereoName="skos:exactMatch" skos_exactMatch="http://www.wikidata.org/entity/Q319324"/>
 		<thecustomprofile:GEMMA-URL base_Class="EAID_24B39342_7142_86B3_3DBD_293A7780A28B" GEMMA-URL="https://gemmaonline.nl/index.php/GEMMA/id-0692f33f-39d7-4cbc-b655-96e2e0ea0c56"/>
 		<thecustomprofile:GEMMA-naam base_Class="EAID_24B39342_7142_86B3_3DBD_293A7780A28B" GEMMA-naam="Vakantiegeld"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_24B39342_7142_86B3_3DBD_293A7780A28B"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_24B39342_7142_86B3_3DBD_293A7780A28B" Herkomst_definitie="Wet minimumloon en minimumvakantiebijslag"/>
 		<thecustomprofile:GEMMA-definitie base_Class="EAID_24B39342_7142_86B3_3DBD_293A7780A28B" GEMMA-definitie="Een persoon kan inkomsten hebben uit vakantiegeld."/>
 		<thecustomprofile:GEMMA-guid base_Class="EAID_24B39342_7142_86B3_3DBD_293A7780A28B" GEMMA-guid="0692f33f-39d7-4cbc-b655-96e2e0ea0c56"/>
 		<thecustomprofile:GEMMA-type base_Class="EAID_24B39342_7142_86B3_3DBD_293A7780A28B" GEMMA-type="business-object"/>
@@ -90422,7 +90422,7 @@
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_6D9EA959_F082_4f7e_936C_ED53C4F3E8F0"/>
 		<VNGR_SIM_Grouping_NL:Relatiesoort base_Association="EAID_647B7DC0_6FCE_4d30_9CC7_9739BA6627E8"/>
 		<VNGR_SIM_Grouping_NL:Generalisatie base_Generalization="EAID_D3B2CB64_5809_4f22_9702_11BF9D5D31E8"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5" Herkomst_definitie="MIM 1.2"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_F19BD0F4_D947_4e1a_90F4_35F109E01F9E"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_BD3FA19F_6899_4497_AD3F_3E8562B9B9EE"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_660B2450_D612_4489_BD0B_8D1127662394"/>
@@ -91138,7 +91138,7 @@
 		<thecustomprofile:GEMMA-URL base_Class="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0" GEMMA-URL="https://gemmaonline.nl/index.php/GEMMA/id-e1be07bf-e9fb-488e-9b03-785b44167e43"/>
 		<thecustomprofile:GEMMA-naam base_Class="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0" GEMMA-naam="MJOP"/>
 		<thecustomprofile:GEMMA_naam base_Class="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0" __EAStereoName="GEMMA naam" GEMMA_naam="MJOP"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0" Herkomst_definitie="GGM"/>
 		<thecustomprofile:GEMMA-definitie base_Class="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0" GEMMA-definitie="Meerjaren Onderhoudsplanning"/>
 		<thecustomprofile:GEMMA_definitie base_Class="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0" __EAStereoName="GEMMA definitie" GEMMA_definitie="Meerjaren Onderhoudsplanning"/>
 		<thecustomprofile:GEMMA-guid base_Class="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0" GEMMA-guid="e1be07bf-e9fb-488e-9b03-785b44167e43"/>
@@ -93060,7 +93060,7 @@
 		<VNGR_SIM_Grouping_NL:Domein base_Package="EAPK_2EEC0A24_2953_49cb_9CF1_1A19CCE84E97" Release="20251218" Is_afgeleid="Zie package"/>
 		<VNGR_SIM_Grouping_NL:Domein base_Package="EAPK_FC04420D_2055_4fcf_A2DB_E4C12E2150F1" Release="20250327" Is_afgeleid="Zie package"/>
 		<thecustomprofile:Datum_tijd_export base_Class="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C" __EAStereoName="Datum tijd export" Datum_tijd_export="28062023-11:06:06"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C" Herkomst_definitie="GGM"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_BEF2684C_3AA7_EC65_8748_9F455B99047E"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_9F45C2D4_D0F1_11A0_8359_58D3C1BA7AFC"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_8A0D181B_96FE_2000_A1A3_55EF77ABBD24"/>
@@ -93570,7 +93570,7 @@
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_496C79A7_0BB7_4488_957F_5F641632C07A"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_DFCE5483_A58F_4591_92C0_3E2BD7276FF6"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_E940C72E_D575_4bb2_9954_8D482DE286C6"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_0303A7A4_EF51_4262_AEE0_642FA5064807"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_0303A7A4_EF51_4262_AEE0_642FA5064807" Herkomst_definitie="GGM"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_2DC4E719_E39D_461e_A307_5A2DE296C2BD"/>
 		<VNGR_SIM_Grouping_NL:Generalisatie base_Generalization="EAID_055869D2_9B49_49d5_BB2A_87FD878FBEEF"/>
 		<VNGR_SIM_Grouping_NL:Relatiesoort base_Association="EAID_D5C41A3E_F7C6_47ce_89E8_55CD70D5B20B"/>
@@ -94720,7 +94720,7 @@
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_DB92496A_C2E5_42e2_BC32_E52837333090"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_EB409FAC_92D4_4f9b_BDBA_E17F56F98003"/>
 		<VNGR_SIM_Grouping_NL:Generalisatie base_Generalization="EAID_BB3C02D1_EEDC_4505_BDEC_718A6C9A2A33"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_5835F691_4452_44de_A1E9_07088AC16D69" Datum_opname="2007-04-09 00:00:00" Toelichting="Het betreft hier de in overleg met het CBS bepaalde indeling van wijken in buurten." Populatie="Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onderdeel uit van de populatie."/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_5835F691_4452_44de_A1E9_07088AC16D69" Herkomst_definitie="GGM" Datum_opname="2007-04-09 00:00:00"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_BB1EFC30_656F_4196_A06A_C31456EB703C"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_5A872FE6_E2AA_48c2_9CD9_483AB3ED189D"/>
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_1A31E176_D08A_4cdf_A519_21BA6CBD5B7B"/>
@@ -95859,7 +95859,7 @@
 		<VNGR_SIM_Grouping_NL:Attribuutsoort base_Property="EAID_BC56B35C_7744_4f22_A803_B3EAA6CE9799"/>
 		<thecustomprofile:Data_locatie base_Class="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B" __EAStereoName="Data locatie" Data_locatie="zie http://www.kadaster.nl/schemas/waardelijsten/CultuurcodeOnbebouwd/"/>
 		<thecustomprofile:GEMMA_naam base_Class="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B" __EAStereoName="GEMMA naam" GEMMA_naam="CultuurcodeOnbebouwd"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B" Datum_opname="1 mei 2016"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B" Herkomst_definitie="Kadaster" Datum_opname="1 mei 2016"/>
 		<thecustomprofile:GEMMA_definitie base_Class="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B" __EAStereoName="GEMMA definitie" GEMMA_definitie="De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster"/>
 		<thecustomprofile:GEMMA_guid base_Class="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B" __EAStereoName="GEMMA guid" GEMMA_guid="a4a3eb70-32b8-4b20-abbc-a3849b1fcfd1"/>
 		<thecustomprofile:GEMMA_url base_Class="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B" __EAStereoName="GEMMA url" GEMMA_url="https://gemmaonline.nl/index.php/GEMMA/id-a4a3eb70-32b8-4b20-abbc-a3849b1fcfd1"/>
@@ -95918,7 +95918,7 @@
 		<thecustomprofile:Data_locatie base_Class="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8" __EAStereoName="Data locatie" Data_locatie="zie de stamtabellen bij het logisch ontwerp BRP"/>
 		<thecustomprofile:GEMMA-naam base_Class="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8" GEMMA-naam="Provincie"/>
 		<thecustomprofile:GEMMA_naam base_Class="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8" __EAStereoName="GEMMA naam" GEMMA_naam="Provincie"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8" Herkomst_definitie="GFO BG" Datum_opname="2008-11-01 00:00:00"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8" Herkomst_definitie="Grondwet hoofdstuk 7, Provinciewet" Datum_opname="2008-11-01 00:00:00"/>
 		<thecustomprofile:GEMMA-definitie base_Class="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8" GEMMA-definitie="Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend."/>
 		<thecustomprofile:GEMMA_definitie base_Class="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8" __EAStereoName="GEMMA definitie" GEMMA_definitie="Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend."/>
 		<thecustomprofile:GEMMA-guid base_Class="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8" GEMMA-guid="3d323476-1d44-4b8f-87bf-a6157bf888e5"/>
@@ -96064,7 +96064,7 @@
 		<thecustomprofile:Code_referentielijst base_Class="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E" __EAStereoName="Code referentielijst" Code_referentielijst="&lt;&lt;niet gespecificeerd&gt;&gt;"/>
 		<thecustomprofile:Unieke_aanduiding_referentielijst base_Class="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E" __EAStereoName="Unieke aanduiding referentielijst" Unieke_aanduiding_referentielijst="Nationaliteitcode"/>
 		<thecustomprofile:Datum_opname_referentielijst base_Class="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E" __EAStereoName="Datum opname referentielijst" Datum_opname_referentielijst="1 maart 2009"/>
-		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E"/>
+		<VNGR_SIM_Grouping_NL:Objecttype base_Class="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E" Herkomst_definitie="ISO 4217"/>
 		<thecustomprofile:Herkomst_definitie_referentielijst base_Class="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E" __EAStereoName="Herkomst definitie referentielijst" Herkomst_definitie_referentielijst="GFO BG"/>
 		<thecustomprofile:Toelichting_referentielijst base_Class="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E" __EAStereoName="Toelichting referentielijst" Toelichting_referentielijst="Het betreft een zgn. tabel-objecttype, afgeleid van de nationaliteitentabel in de GBA.&#xA;"/>
 		<thecustomprofile:Herkomst_referentielijst base_Class="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E" __EAStereoName="Herkomst referentielijst" Herkomst_referentielijst="GFO BG"/>
@@ -102007,8 +102007,8 @@
 			</element>
 			<element xmi:idref="EAID_F73901FC_A78E_486f_B6C6_74CFCBE26CAB" xmi:type="uml:Class" name="Inspectie" scope="public">
 				<model package="EAPK_AA7AC6CA_3F75_4f72_9941_AC3710C5F46A" tpos="0" ea_localid="13054" ea_eleType="element"/>
-				<properties documentation="het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Ashkan Ashkpour" version="1.11.0" phase="1.0" created="2022-08-08 14:30:16" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="Het inwinnen, verwerken en interpreteren van informatie met het doel vast te stellen of een object of activiteit voldoet aan de regels en voorschriften, als onderdeel van toezicht en handhaving." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Ashkan Ashkpour" version="1.11.0" phase="1.0" created="2022-08-08 14:30:16" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -128194,8 +128194,8 @@
 			</element>
 			<element xmi:idref="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92" xmi:type="uml:Class" name="Activiteit" scope="public">
 				<model package="EAPK_BC31E8F4_1A54_4d7a_A3D5_C9B72022BBD9" tpos="0" ea_localid="13232" ea_eleType="element"/>
-				<properties documentation="Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd. " isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2019-08-12 13:24:51" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="Een onderdeel van het programma van een museum waaraan bezoekers kunnen deelnemen, zoals een rondleiding, workshop of lezing." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2019-08-12 13:24:51" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -128224,11 +128224,11 @@
 					<tag xmi:id="EAID_8EAAECD3_A408_4AA8_9A4F_E0BE0C7A1B9D" name="GEMMA-type" value="business-object" modelElement="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92"/>
 					<tag xmi:id="EAID_3599C34D_0E48_42DC_9D71_8A724954E315" name="GEMMA-URL" value="https://gemmaonline.nl/index.php/GEMMA/id-b9283c74-797a-4a79-83a7-ca5619ef8b1d" modelElement="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92"/>
 					<tag xmi:id="EAID_58AF8EBB_6C61_4248_B4DA_95B309CD5827" name="Herkomst" modelElement="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92"/>
-					<tag xmi:id="EAID_e8f2b65a_f117_4f85_85c4_26cc1a6b3483" name="Herkomst definitie" modelElement="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92"/>
+					<tag xmi:id="EAID_e8f2b65a_f117_4f85_85c4_26cc1a6b3483" name="Herkomst definitie" value="GGM" modelElement="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92"/>
 					<tag xmi:id="EAID_a276b19e_db0a_4909_8bb8_ba3e3f12e70b" name="Kwaliteit" modelElement="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92"/>
 					<tag xmi:id="EAID_6c916092_5c61_4eb6_9c4f_80e6c82c086b" name="Populatie" modelElement="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92"/>
 					<tag xmi:id="EAID_B43F981F_D9FE_48B4_8FD4_44AC5FAF38DA" name="Synoniemen" modelElement="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92"/>
-					<tag xmi:id="EAID_31BE24CE_B6C3_4FCA_9388_BF0C314A7F89" name="Toelichting" value="Bijvoorbeeld: het lozen van afvalwater, het bouwen van hoogbouw, het exploiteren van een jachthaven. Het objecttype activiteit is een typering van alle activiteiten die bijvoorbeeld een initiatiefnemer kan uitvoeren in de leefomgeving. Er wordt geen speci" modelElement="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92"/>
+					<tag xmi:id="EAID_31BE24CE_B6C3_4FCA_9388_BF0C314A7F89" name="Toelichting" value="Een activiteit is van een activiteitsoort, kan uit andere activiteiten bestaan en kan worden gereserveerd." modelElement="EAID_A1C60F39_3074_4d1c_A37D_5F431F54DF92"/>
 				</tags>
 				<xrefs value="$XREFPROP=$XID={6b5731c9-d442-4838-853b-da15297d33f2}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$DES=@STEREO;Name=Objecttype;FQName=VNGR SIM+Grouping NL::Objecttype;@ENDSTEREO;$DES;$CLT={A1C60F39-3074-4d1c-A37D-5F431F54DF92}$CLT;$ENDXREF;"/>
 				<extendedProperties tagged="0" package_name="Model Musea"/>
@@ -131208,8 +131208,8 @@
 			</element>
 			<element xmi:idref="EAID_3B84D5F0_FCA3_47a5_B90C_F0834DAD6EBD" xmi:type="uml:Class" name="Programma" scope="public">
 				<model package="EAPK_BC31E8F4_1A54_4d7a_A3D5_C9B72022BBD9" tpos="0" ea_localid="13252" ea_eleType="element"/>
-				<properties documentation="Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te co&amp;#246;rdineren, te sturen en te controleren teneinde te zorgen voor de realisatie van de eindresultaten en benefits die zijn gerelateerd aan de strategische doelstellingen van de organisatie." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2019-08-12 13:23:12" modified="2026-12-02 16:21:48" complexity="1" status="Proposed"/>
+				<properties documentation="Het geheel van activiteiten dat een museum in een periode aanbiedt, zoals tentoonstellingen, rondleidingen en educatieve activiteiten." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2019-08-12 13:23:12" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -136637,8 +136637,8 @@
 			</element>
 			<element xmi:idref="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A" xmi:type="uml:Class" name="Dakloosheid" scope="public">
 				<model package="EAPK_95AB6823_A14D_461c_A034_C5060BD659E0" tpos="0" ea_localid="13286" ea_eleType="element"/>
-				<properties documentation="Informatie met betrekking tot dakloosheid" isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.11.0" phase="1.0" created="2019-09-10 15:28:20" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="De periode waarin een cliënt dakloos is: geen eigen woonruimte heeft en buiten, in de nachtopvang of tijdelijk bij anderen slaapt." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.11.0" phase="1.0" created="2019-09-10 15:28:20" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code product_name="Python" gentype="Python"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -136658,7 +136658,7 @@
 					<tag xmi:id="EAID_f0a1fa98_0816_4b93_b677_8eb21cdd1d32" name="GEMMA type" modelElement="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A"/>
 					<tag xmi:id="EAID_a824cd3d_bede_4e33_9cbe_3507d2e6d00d" name="GEMMA url" modelElement="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A"/>
 					<tag xmi:id="EAID_6B33862D_C751_5dc7_B7FE_BF7AF880CABA" name="Herkomst" value="#NOTES#Description: De registratie of het informatiemodel waaraan het informatie-element ontleend is dan wel de eigen organisatie indien het door de eigen organisatie toegevoegd is." modelElement="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A"/>
-					<tag xmi:id="EAID_1FAA1D3E_1B62_631b_BA08_AECE2A9FEBD8" name="Herkomst definitie" value="#NOTES#Description: De registratie of het informatiemodel waaruit de definitie is overgenomen dan wel een aanduiding die aangeeft uit welke bronnen de definitie is samengesteld." modelElement="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A"/>
+					<tag xmi:id="EAID_1FAA1D3E_1B62_631b_BA08_AECE2A9FEBD8" name="Herkomst definitie" value="GGM#NOTES#Description: De registratie of het informatiemodel waaruit de definitie is overgenomen dan wel een aanduiding die aangeeft uit welke bronnen de definitie is samengesteld." modelElement="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A"/>
 					<tag xmi:id="EAID_B108BD8E_2332_7b23_B8AF_819BE7246367" name="Kwaliteit" value="#NOTES#Description: Voor objecttypen die deel uitmaken van een registratie betreft dit de waarborgen voor de juistheid van de in de registratie opgenomen objecten van het desbetreffende type." modelElement="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A"/>
 					<tag xmi:id="EAID_2D3C6693_CC37_aecc_80A3_E6794B0DF4B2" name="Populatie" value="&lt;memo&gt;" modelElement="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A"/>
 					<tag xmi:id="EAID_1CD563EE_9119_590A_8DC9_1D878444FCF8" name="skos:exactMatch" value="http://www.wikidata.org/entity/Q131327" modelElement="EAID_A0F8E790_518A_4717_88C2_1143DE9F944A"/>
@@ -147522,8 +147522,8 @@
 			</element>
 			<element xmi:idref="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15" xmi:type="uml:Class" name="Inburgeringsplicht" scope="public">
 				<model package="EAPK_1A306FCA_5794_4a29_A5FA_EAE2DBD07DA6" tpos="0" ea_localid="13344" ea_eleType="element"/>
-				<properties documentation="Bevat de uitkomst Leerbaarheidstoets dat een groot deel van de leerroutes bepaalt. Bevat mogelijk ook de Examenresultaten (nog toe te voegen als Ja). Dit zijn DUO berichten (Opvragen en per API beschikbaar stellen aan deze Entiteit/Attributen." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Eigenaar" version="1.11.0" phase="1.0" created="2024-09-16 13:07:51" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="De wettelijke verplichting voor een nieuwkomer om in te burgeren op grond van de Wet inburgering 2021. DUO stelt vast of iemand inburgeringsplichtig is; de gemeente begeleidt de inburgeraar binnen de inburgeringstermijn." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Eigenaar" version="1.11.0" phase="1.0" created="2024-09-16 13:07:51" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code product_name="Java" gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -147540,11 +147540,11 @@
 					<tag xmi:id="EAID_87b2576a_670f_4492_af4a_1599ef9bc3f7" name="GEMMA type" modelElement="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15"/>
 					<tag xmi:id="EAID_e8202c4f_5d15_412d_ae3e_37450be2408f" name="GEMMA url" modelElement="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15"/>
 					<tag xmi:id="EAID_6B33862D_C751_5dc7_B9C1_36EE6946019D" name="Herkomst" value="#NOTES#Description: De registratie of het informatiemodel waaraan het modelelement ontleend is dan wel de eigen organisatie indien het door de eigen organisatie toegevoegd is." modelElement="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15"/>
-					<tag xmi:id="EAID_1FAA1D3E_1B62_631b_A0A9_2045041329D6" name="Herkomst definitie" value="#NOTES#Description: De registratie of het informatiemodel waaruit de definitie is overgenomen dan wel een aanduiding die aangeeft uit welke bronnen de definitie is samengesteld." modelElement="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15"/>
+					<tag xmi:id="EAID_1FAA1D3E_1B62_631b_A0A9_2045041329D6" name="Herkomst definitie" value="Wet inburgering 2021#NOTES#Description: De registratie of het informatiemodel waaruit de definitie is overgenomen dan wel een aanduiding die aangeeft uit welke bronnen de definitie is samengesteld." modelElement="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15"/>
 					<tag xmi:id="EAID_B108BD8E_2332_7b23_91EB_D7EE86302AFB" name="Kwaliteit" value="#NOTES#Description: Beschrijving van de mate waarin in de registratie opgenomen objecten van het desbetreffende type volledig, juist, actueel, nauwkeurig en betrouwbaar zijn." modelElement="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15"/>
 					<tag xmi:id="EAID_2D3C6693_CC37_aecc_82D0_52894B66C48D" name="Populatie" modelElement="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15"/>
 					<tag xmi:id="EAID_1c28cea0_ae1a_4f32_8e9e_b47aa2c625dd" name="Synoniemen" modelElement="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15"/>
-					<tag xmi:id="EAID_50A2721A_D0BE_44d0_B861_D8F273F8BCA2" name="Toelichting" modelElement="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15"/>
+					<tag xmi:id="EAID_50A2721A_D0BE_44d0_B861_D8F273F8BCA2" name="Toelichting" value="Bevat de uitkomst van de leerbaarheidstoets, die een groot deel van de leerroute bepaalt, en mogelijk de examenresultaten. Deze gegevens komen van DUO." modelElement="EAID_E2C66E88_930E_460f_93F8_8CD160DCEE15"/>
 				</tags>
 				<xrefs value="$XREFPROP=$XID={b49fb05a-f362-4a0c-802f-bd7250523661}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$DES=@STEREO;Name=Objecttype;FQName=VNGR SIM+Grouping NL::Objecttype;@ENDSTEREO;$DES;$CLT={E2C66E88-930E-460f-93F8-8CD160DCEE15}$CLT;$ENDXREF;"/>
 				<extendedProperties tagged="0" package_name="Model Inburgering" multiplicity="1"/>
@@ -195152,8 +195152,8 @@
 			</element>
 			<element xmi:idref="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40" xmi:type="uml:Class" name="Loonbeslag" scope="public">
 				<model package="EAPK_2FF1DB74_1407_C3BE_D193_304A6309B694" tpos="0" ea_localid="13698" ea_eleType="element"/>
-				<properties documentation="Een persoon kan vermindering van inkomsten hebben door loonbeslag." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="janbr" version="1.11.0" phase="1.0" created="2024-03-07 12:33:22" modified="2025-12-22 15:26:51" complexity="1" status="Proposed"/>
+				<properties documentation="Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="janbr" version="1.11.0" phase="1.0" created="2024-03-07 12:33:22" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code product_name="Java" gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -195170,7 +195170,7 @@
 					<tag xmi:id="EAID_b18750cc_4fb0_4d4c_ac46_5fcc356bbb41" name="GEMMA type" modelElement="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40"/>
 					<tag xmi:id="EAID_c252fd42_1939_4ba5_8cae_92a0f0724ff0" name="GEMMA url" modelElement="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40"/>
 					<tag xmi:id="EAID_eb358f0f_d143_43d3_96cc_635637711f15" name="Herkomst" modelElement="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40"/>
-					<tag xmi:id="EAID_f0f463ac_954a_47c8_8608_d9f43fed91a0" name="Herkomst definitie" modelElement="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40"/>
+					<tag xmi:id="EAID_f0f463ac_954a_47c8_8608_d9f43fed91a0" name="Herkomst definitie" value="GGM" modelElement="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40"/>
 					<tag xmi:id="EAID_09c64f64_6862_4a0b_b26e_2ba8fcddc304" name="Kwaliteit" modelElement="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40"/>
 					<tag xmi:id="EAID_9ff2efa5_416b_4446_897f_4dd2250981c4" name="Populatie" modelElement="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40"/>
 					<tag xmi:id="EAID_CE195241_CFEC_5F35_81AB_F9B8F6CF8875" name="skos:exactMatch" value="http://www.wikidata.org/entity/Q2153374" modelElement="EAID_08266C73_A8CD_3503_F3FB_293A7989FC40"/>
@@ -195675,8 +195675,8 @@
 			</element>
 			<element xmi:idref="EAID_28CBC627_9980_C06E_492F_293A6E4EE649" xmi:type="uml:Class" name="Pensioen" scope="public">
 				<model package="EAPK_2FF1DB74_1407_C3BE_D193_304A6309B694" tpos="0" ea_localid="13703" ea_eleType="element"/>
-				<properties documentation="Een persoon kan inkomsten hebben uit pensioen." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="janbr" version="1.11.0" phase="1.0" created="2024-03-07 12:33:22" modified="2025-12-22 15:26:51" complexity="1" status="Proposed"/>
+				<properties documentation="Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="janbr" version="1.11.0" phase="1.0" created="2024-03-07 12:33:22" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code product_name="Java" gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -195698,7 +195698,7 @@
 					<tag xmi:id="EAID_E1BAC8FF_4B34_4C9E_8762_29005318C5EE" name="GEMMA-type" value="business-object" modelElement="EAID_28CBC627_9980_C06E_492F_293A6E4EE649"/>
 					<tag xmi:id="EAID_6F631614_5266_4375_961F_F656C646C7AA" name="GEMMA-URL" value="https://gemmaonline.nl/index.php/GEMMA/id-78c663af-21a2-41b8-8f17-d350ddb4efb8" modelElement="EAID_28CBC627_9980_C06E_492F_293A6E4EE649"/>
 					<tag xmi:id="EAID_dd76d438_9dfa_4495_bc69_8148424f7fa8" name="Herkomst" modelElement="EAID_28CBC627_9980_C06E_492F_293A6E4EE649"/>
-					<tag xmi:id="EAID_cc2474d0_20d2_41a8_a0e5_3c088d57f4ed" name="Herkomst definitie" modelElement="EAID_28CBC627_9980_C06E_492F_293A6E4EE649"/>
+					<tag xmi:id="EAID_cc2474d0_20d2_41a8_a0e5_3c088d57f4ed" name="Herkomst definitie" value="GGM" modelElement="EAID_28CBC627_9980_C06E_492F_293A6E4EE649"/>
 					<tag xmi:id="EAID_8ef10858_f3fd_4211_b8b9_d2441df0fa9b" name="Kwaliteit" modelElement="EAID_28CBC627_9980_C06E_492F_293A6E4EE649"/>
 					<tag xmi:id="EAID_c65ea68d_b2b1_4ba0_a3f4_89535b88f593" name="Populatie" modelElement="EAID_28CBC627_9980_C06E_492F_293A6E4EE649"/>
 					<tag xmi:id="EAID_FCCA169C_8062_54D2_A60D_319D9BDD27DF" name="skos:exactMatch" value="http://www.wikidata.org/entity/Q156223" modelElement="EAID_28CBC627_9980_C06E_492F_293A6E4EE649"/>
@@ -196346,8 +196346,8 @@
 			</element>
 			<element xmi:idref="EAID_23245F44_F332_6237_D733_293A6E6E621D" xmi:type="uml:Class" name="Studiefinanciering" scope="public">
 				<model package="EAPK_2FF1DB74_1407_C3BE_D193_304A6309B694" tpos="0" ea_localid="13709" ea_eleType="element"/>
-				<properties documentation="Een persoon kan inkomsten hebben uit studiefinanciering." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="janbr" version="1.11.0" phase="1.0" created="2024-03-07 12:33:22" modified="2025-12-22 15:26:51" complexity="1" status="Proposed"/>
+				<properties documentation="Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="janbr" version="1.11.0" phase="1.0" created="2024-03-07 12:33:22" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code product_name="Java" gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -196369,7 +196369,7 @@
 					<tag xmi:id="EAID_ECEEA297_FEE4_408F_8E45_35C59C60B59E" name="GEMMA-type" value="business-object" modelElement="EAID_23245F44_F332_6237_D733_293A6E6E621D"/>
 					<tag xmi:id="EAID_1B12DA45_671F_4DA0_A7BF_5461AC0ED25B" name="GEMMA-URL" value="https://gemmaonline.nl/index.php/GEMMA/id-41b27c27-c186-4027-9d9a-8d8c7a211997" modelElement="EAID_23245F44_F332_6237_D733_293A6E6E621D"/>
 					<tag xmi:id="EAID_693db05b_3ee5_430d_9443_b125270fc99c" name="Herkomst" modelElement="EAID_23245F44_F332_6237_D733_293A6E6E621D"/>
-					<tag xmi:id="EAID_f54f2e0e_b0b3_4497_b02a_8b732c552c42" name="Herkomst definitie" modelElement="EAID_23245F44_F332_6237_D733_293A6E6E621D"/>
+					<tag xmi:id="EAID_f54f2e0e_b0b3_4497_b02a_8b732c552c42" name="Herkomst definitie" value="Wet studiefinanciering 2000" modelElement="EAID_23245F44_F332_6237_D733_293A6E6E621D"/>
 					<tag xmi:id="EAID_4689d7b5_6eda_4e1d_b556_5f9bf16141ca" name="Kwaliteit" modelElement="EAID_23245F44_F332_6237_D733_293A6E6E621D"/>
 					<tag xmi:id="EAID_8d366fee_304f_4e8d_8b8a_622a177a41e7" name="Populatie" modelElement="EAID_23245F44_F332_6237_D733_293A6E6E621D"/>
 					<tag xmi:id="EAID_869C1ABB_704A_5BF1_96BC_91D3BA827AC6" name="skos:exactMatch" value="http://www.wikidata.org/entity/Q1649594" modelElement="EAID_23245F44_F332_6237_D733_293A6E6E621D"/>
@@ -196892,8 +196892,8 @@
 			</element>
 			<element xmi:idref="EAID_24B39342_7142_86B3_3DBD_293A7780A28B" xmi:type="uml:Class" name="Vakantiegeld" scope="public">
 				<model package="EAPK_2FF1DB74_1407_C3BE_D193_304A6309B694" tpos="0" ea_localid="13712" ea_eleType="element"/>
-				<properties documentation="Een persoon kan inkomsten hebben uit vakantiegeld." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="janbr" version="1.11.0" phase="1.0" created="2024-03-07 12:33:22" modified="2025-12-22 15:26:51" complexity="1" status="Proposed"/>
+				<properties documentation="Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="janbr" version="1.11.0" phase="1.0" created="2024-03-07 12:33:22" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code product_name="Java" gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -196915,7 +196915,7 @@
 					<tag xmi:id="EAID_D114B186_C06D_4031_B9E6_D97FE77F82A8" name="GEMMA-type" value="business-object" modelElement="EAID_24B39342_7142_86B3_3DBD_293A7780A28B"/>
 					<tag xmi:id="EAID_34D46EB2_EAB8_4230_BDC7_769F4ADE813B" name="GEMMA-URL" value="https://gemmaonline.nl/index.php/GEMMA/id-0692f33f-39d7-4cbc-b655-96e2e0ea0c56" modelElement="EAID_24B39342_7142_86B3_3DBD_293A7780A28B"/>
 					<tag xmi:id="EAID_1de39cda_dae0_49bc_b144_66413c90b7f0" name="Herkomst" modelElement="EAID_24B39342_7142_86B3_3DBD_293A7780A28B"/>
-					<tag xmi:id="EAID_a8f4943e_5b8b_4602_a810_0ffb111a4081" name="Herkomst definitie" modelElement="EAID_24B39342_7142_86B3_3DBD_293A7780A28B"/>
+					<tag xmi:id="EAID_a8f4943e_5b8b_4602_a810_0ffb111a4081" name="Herkomst definitie" value="Wet minimumloon en minimumvakantiebijslag" modelElement="EAID_24B39342_7142_86B3_3DBD_293A7780A28B"/>
 					<tag xmi:id="EAID_16408ebe_bcf4_4690_8942_dc997656db26" name="Kwaliteit" modelElement="EAID_24B39342_7142_86B3_3DBD_293A7780A28B"/>
 					<tag xmi:id="EAID_4fdb1df2_6877_4db0_bf50_ae36b5a5df48" name="Populatie" modelElement="EAID_24B39342_7142_86B3_3DBD_293A7780A28B"/>
 					<tag xmi:id="EAID_43BFD896_DCCD_5562_AE43_349DAA0C0528" name="skos:exactMatch" value="http://www.wikidata.org/entity/Q319324" modelElement="EAID_24B39342_7142_86B3_3DBD_293A7780A28B"/>
@@ -469717,8 +469717,8 @@
 			</element>
 			<element xmi:idref="EAID_C73E52A5_F66E_47f0_8DEA_467A54F64DD2" xmi:type="uml:Class" name="Inspectie" scope="public">
 				<model package="EAPK_18DA1C0F_39A8_419a_B10A_D939009CC0C2" tpos="0" ea_localid="14024" ea_eleType="element"/>
-				<properties documentation="het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2018-11-06 16:50:09" modified="2025-12-22 15:26:56" complexity="1" status="Proposed"/>
+				<properties documentation="Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een beheerobject in de openbare ruimte vast te stellen." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2018-11-06 16:50:09" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code product_name="Java" gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -479806,8 +479806,8 @@
 			</element>
 			<element xmi:idref="EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5" xmi:type="uml:Class" name="Datatype" scope="public">
 				<model package="EAPK_C45CFEC0_B841_4e3b_86BD_A4F3246E94D2" tpos="0" ea_localid="14109" ea_eleType="element"/>
-				<properties documentation="Attribuutsoort – Stereotype «Attribuutsoort»: De UML-representatie van een attribuutsoort, uitgedrukt in een stereotype van UML-Property3 (metaclass).&#xA;Er zijn verschillende modelelementen die gebaseerd zijn op UML-property, zoals aangegeven in §2.1.2. Wanneer een UML-property in het informatiemodel de betekenis heeft van een attribuut van een objecttype, dan heeft deze het stereotype «Attribuutsoort».&#xA;Een attribuutsoort is een type van gelijksoortige attributen of gegevens. Daartoe kijken we eerst naar het begrip ‘gegeven’.&#xA;" isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.14.0" phase="1.0" created="2019-01-15 15:05:26" modified="2026-12-02 16:21:48" complexity="1" status="Proposed"/>
+				<properties documentation="Een beschrijving van de structuur waaraan een waarde, oftewel de data, zich dient te houden." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.14.0" phase="1.0" created="2019-01-15 15:05:26" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -479825,7 +479825,7 @@
 					<tag xmi:id="EAID_39cefd29_4659_407c_bff3_74cd06646b07" name="GEMMA type" modelElement="EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5"/>
 					<tag xmi:id="EAID_c5847e93_a234_4602_89c2_0c2c14d02393" name="GEMMA url" modelElement="EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5"/>
 					<tag xmi:id="EAID_66ea7c10_86ee_448f_b0f0_563f05906e4e" name="Herkomst" modelElement="EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5"/>
-					<tag xmi:id="EAID_7430052c_3811_41a7_b510_2dd9ef9859ba" name="Herkomst definitie" modelElement="EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5"/>
+					<tag xmi:id="EAID_7430052c_3811_41a7_b510_2dd9ef9859ba" name="Herkomst definitie" value="MIM 1.2" modelElement="EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5"/>
 					<tag xmi:id="EAID_92a24b1b_fde8_42fb_be39_0cb672df48bd" name="Kwaliteit" modelElement="EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5"/>
 					<tag xmi:id="EAID_09c297ac_f1ec_40af_ad9c_6a2054cfabf0" name="Populatie" modelElement="EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5"/>
 					<tag xmi:id="EAID_D2BDD516_2634_4403_B6B8_52550CF3724E" name="Synoniemen" modelElement="EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5"/>
@@ -488243,8 +488243,8 @@
 			</element>
 			<element xmi:idref="EAID_A31C3B5D_EAC5_482d_8816_8B858EC4BE01" xmi:type="uml:Class" name="Inspectie" scope="public">
 				<model package="EAPK_AAB5C359_578D_4791_B9B1_0B68629BE333" tpos="0" ea_localid="14171" ea_eleType="element"/>
-				<properties documentation="het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2018-11-29 17:01:01" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een vastgoedobject vast te stellen." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2018-11-29 17:01:01" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code product_name="Java" gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -489066,8 +489066,8 @@
 			</element>
 			<element xmi:idref="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0" xmi:type="uml:Class" name="MJOP" scope="public">
 				<model package="EAPK_AAB5C359_578D_4791_B9B1_0B68629BE333" tpos="0" ea_localid="14176" ea_eleType="element"/>
-				<properties documentation="Meerjaren Onderhoudsplanning" isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2018-05-29 13:53:05" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="Een meerjarenonderhoudsplanning: de planning van het onderhoud aan een vastgoedobject over meerdere jaren. Een MJOP bestaat uit items met de geplande werkzaamheden, volgt uit inspecties en wordt uitgevoerd met werkbonnen." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2018-05-29 13:53:05" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -489094,7 +489094,7 @@
 					<tag xmi:id="EAID_4376E6E2_4805_4547_87A5_5F11E6521236" name="GEMMA-type" value="business-object" modelElement="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0"/>
 					<tag xmi:id="EAID_1A69F8D2_82C4_424E_9EDF_59269F46BC25" name="GEMMA-URL" value="https://gemmaonline.nl/index.php/GEMMA/id-e1be07bf-e9fb-488e-9b03-785b44167e43" modelElement="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0"/>
 					<tag xmi:id="EAID_BF9050C9_A918_4C5C_86F2_4577B9BA96C2" name="Herkomst" modelElement="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0"/>
-					<tag xmi:id="EAID_30fcfac4_801f_4bc2_9be2_a974b0dbdf7e" name="Herkomst definitie" modelElement="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0"/>
+					<tag xmi:id="EAID_30fcfac4_801f_4bc2_9be2_a974b0dbdf7e" name="Herkomst definitie" value="GGM" modelElement="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0"/>
 					<tag xmi:id="EAID_c9b24120_cd89_4803_8019_821787409a9e" name="Kwaliteit" modelElement="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0"/>
 					<tag xmi:id="EAID_c4224529_25c9_47ed_a454_26d3238306a9" name="Populatie" modelElement="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0"/>
 					<tag xmi:id="EAID_C2D78B65_4E69_5965_B26D_26CD10EE25A6" name="skos:exactMatch" value="http://www.wikidata.org/entity/Q4681438" modelElement="EAID_A110896B_0CAD_46cf_9226_840DEE3328F0"/>
@@ -493574,8 +493574,8 @@
 			</element>
 			<element xmi:idref="EAID_C5AA8835_219D_4bfa_85EF_8BA45F732BCD" xmi:type="uml:Class" name="Werkbon" scope="public">
 				<model package="EAPK_AAB5C359_578D_4791_B9B1_0B68629BE333" tpos="0" ea_localid="14187" ea_eleType="element"/>
-				<properties documentation="Document waarin een heoveelheid werk is beschreven" isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2018-05-29 13:54:47" modified="2025-12-22 15:26:58" complexity="1" status="Proposed"/>
+				<properties documentation="Document waarin een hoeveelheid werk is beschreven" isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2018-05-29 13:54:47" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -521937,8 +521937,8 @@
 			</element>
 			<element xmi:idref="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C" xmi:type="uml:Class" name="BinnenlandsAdres" scope="public">
 				<model package="EAPK_9FF2D5CA_5A1A_40c8_B76E_F447E358D440" tpos="0" ea_localid="14319" ea_eleType="element"/>
-				<properties documentation="De adresaanduiding van het WOZ-OBJECT" isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.11.0" phase="1.0" created="2025-12-18 15:09:35" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="Een adres in Nederland, bestaande uit straatnaam, huisnummer, eventueel huisletter en huisnummertoevoeging, postcode en gemeentenaam, zo nodig met de identificatie van de nummeraanduiding in de BAG." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.11.0" phase="1.0" created="2025-12-18 15:09:35" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -521956,7 +521956,7 @@
 					<tag xmi:id="EAID_62e67925_ec7b_4e45_8AED_39B03D790775" name="GEMMA type" modelElement="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C"/>
 					<tag xmi:id="EAID_d3c13e7a_1d7b_4757_9BA1_8B8EB43537B3" name="GEMMA url" modelElement="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C"/>
 					<tag xmi:id="EAID_c9c31e30_3336_44a0_AF91_A6C7CF39F61C" name="Herkomst" modelElement="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C"/>
-					<tag xmi:id="EAID_67a39924_19da_4824_B121_5079ED15F7BF" name="Herkomst definitie" modelElement="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C"/>
+					<tag xmi:id="EAID_67a39924_19da_4824_B121_5079ED15F7BF" name="Herkomst definitie" value="GGM" modelElement="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C"/>
 					<tag xmi:id="EAID_3dee1737_c352_4abd_A2C0_72EF47DE01ED" name="Kwaliteit" modelElement="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C"/>
 					<tag xmi:id="EAID_bdcf0a1d_1233_4ec1_985F_8BF127952985" name="Populatie" modelElement="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C"/>
 					<tag xmi:id="EAID_293E6585_0AFF_4B84_95F9_C77D6D873EC2" name="Synoniemen" modelElement="EAID_B7ABBC0B_7686_FEF4_AB14_1E9E649A722C"/>
@@ -522086,7 +522086,7 @@
 						<initial/>
 						<documentation/>
 						<model ea_localid="68931" ea_guid="{81649487-538C-DF8F-994C-76B14AAC6245}"/>
-						<properties type="Integer" derived="0" precision="0" collection="false" length="1" static="0" duplicates="0" changeability="changeable"/>
+						<properties type="CharacterString" derived="0" precision="0" collection="false" length="1" static="0" duplicates="0" changeability="changeable"/>
 						<coords ordered="0" scale="0"/>
 						<containment containment="Not Specified" position="3"/>
 						<stereotype stereotype="Attribuutsoort"/>
@@ -532505,8 +532505,8 @@
 			</element>
 			<element xmi:idref="EAID_0303A7A4_EF51_4262_AEE0_642FA5064807" xmi:type="uml:Class" name="Gebied" scope="public">
 				<model package="EAPK_1738C6AD_81AA_423a_B053_982B95D9468A" tpos="0" ea_localid="14354" ea_eleType="element"/>
-				<properties documentation="Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2019-10-22 09:39:03" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="Een begrensd deel van het aardoppervlak, vastgelegd met een vlakgeometrie, dat als locatie dient. Gebieden kunnen samen een gebiedengroep vormen." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2019-10-22 09:39:03" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="Python"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -532524,7 +532524,7 @@
 					<tag xmi:id="EAID_66611d9c_2dde_46ca_bcf0_9bf318a271d5" name="GEMMA type" modelElement="EAID_0303A7A4_EF51_4262_AEE0_642FA5064807"/>
 					<tag xmi:id="EAID_6e8b3306_735f_47c5_8ef0_49d27eac3a46" name="GEMMA url" modelElement="EAID_0303A7A4_EF51_4262_AEE0_642FA5064807"/>
 					<tag xmi:id="EAID_c6e92f46_40cb_4d32_a132_1e18ef59c852" name="Herkomst" modelElement="EAID_0303A7A4_EF51_4262_AEE0_642FA5064807"/>
-					<tag xmi:id="EAID_4a640748_adff_4832_8380_a658c943b5d5" name="Herkomst definitie" modelElement="EAID_0303A7A4_EF51_4262_AEE0_642FA5064807"/>
+					<tag xmi:id="EAID_4a640748_adff_4832_8380_a658c943b5d5" name="Herkomst definitie" value="GGM" modelElement="EAID_0303A7A4_EF51_4262_AEE0_642FA5064807"/>
 					<tag xmi:id="EAID_ee6297bb_508e_4ea2_96a7_49ec98a2f108" name="Kwaliteit" modelElement="EAID_0303A7A4_EF51_4262_AEE0_642FA5064807"/>
 					<tag xmi:id="EAID_47f1061e_78a1_4ea2_828b_0e2bc22820c9" name="Populatie" modelElement="EAID_0303A7A4_EF51_4262_AEE0_642FA5064807"/>
 					<tag xmi:id="EAID_94672A0A_6132_4C77_B2F1_B432D2B1BC0D" name="Synoniemen" modelElement="EAID_0303A7A4_EF51_4262_AEE0_642FA5064807"/>
@@ -554398,8 +554398,8 @@
 			</element>
 			<element xmi:idref="EAID_5835F691_4452_44de_A1E9_07088AC16D69" xmi:type="uml:Class" name="Gebied" scope="public">
 				<model package="EAPK_2833C85B_BA94_4b59_80C0_2F665B589FBF" tpos="9" ea_localid="14509" ea_eleType="element"/>
-				<properties documentation="Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.14.0" phase="1.0" created="2019-12-18 14:57:13" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="Een aaneengesloten deel van het grondgebied van een gemeente met een eigen code en naam, volgens een gebiedsindeling naast de CBS-indeling in wijken en buurten, zoals een stadsdeel of beleidsgebied. De soort indeling staat in gebiedsoort." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.14.0" phase="1.0" created="2019-12-18 14:57:13" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -554418,12 +554418,12 @@
 					<tag xmi:id="EAID_9f25abfb_7605_47e5_9fb0_62c1cef23edf" name="GEMMA type" modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
 					<tag xmi:id="EAID_ff4983b2_4b9c_48c3_a318_fbdc55c49257" name="GEMMA url" modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
 					<tag xmi:id="EAID_D1A44BED_E84B_9de8_A78C_5B3A9A66EDD2" name="Herkomst" value="#NOTES#Description: De basisregistratie in wiens catalogus het objecttype is gespecificeerd (oftewel de basisregistratie waar het objecttype deel van uitmaakt)." modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
-					<tag xmi:id="EAID_1FAA1D3E_835C_1483_87E5_921F7C544C11" name="Herkomst definitie" value="#NOTES#Description: Voor objecttypen die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegd objecttype betreft." modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
+					<tag xmi:id="EAID_1FAA1D3E_835C_1483_87E5_921F7C544C11" name="Herkomst definitie" value="GGM#NOTES#Description: Voor objecttypen die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegd objecttype betreft." modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
 					<tag xmi:id="EAID_9188f7bb_cc3f_48ea_a8d5_729ed15120b1" name="Kwaliteit" modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
 					<tag xmi:id="EAID_5F1722FA_6998_d569_88A0_940D39A3B3A6" name="Kwaliteitsbegrip" value="&lt;memo&gt;" modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
-					<tag xmi:id="EAID_2D3C6693_02F1_3602_AE1E_D49F54951BB7" name="Populatie" value="&lt;memo&gt;#NOTES#Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onderdeel uit van de populatie." modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
+					<tag xmi:id="EAID_2D3C6693_02F1_3602_AE1E_D49F54951BB7" name="Populatie" modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
 					<tag xmi:id="EAID_02B42D5D_9810_407B_B234_30432A2DEDA9" name="Synoniemen" modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
-					<tag xmi:id="EAID_50A2721A_9DF8_749d_A76B_238BA20A4108" name="Toelichting" value="Het betreft hier de in overleg met het CBS bepaalde indeling van wijken in buurten.#NOTES#Het betreft hier de in overleg met het CBS bepaalde indeling van wijken in buurten." modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
+					<tag xmi:id="EAID_50A2721A_9DF8_749d_A76B_238BA20A4108" name="Toelichting" modelElement="EAID_5835F691_4452_44de_A1E9_07088AC16D69"/>
 				</tags>
 				<xrefs value="$XREFPROP=$XID={cd619750-8f7b-4e9d-b926-a7c68bfa4788}$XID;$NAM=Stereotypes$NAM;$TYP=element property$TYP;$VIS=Public$VIS;$DES=@STEREO;Name=Objecttype;FQName=VNGR SIM+Grouping NL::Objecttype;@ENDSTEREO;$DES;$CLT={5835F691-4452-44de-A1E9-07088AC16D69}$CLT;$ENDXREF;"/>
 				<extendedProperties tagged="0" package_name="Model Kern RSGB"/>
@@ -554604,7 +554604,7 @@
 						</tags>
 						<xrefs value="$XREFPROP=$XID={9d18512d-9ba2-4cf4-9a05-c04bd53dc0ee}$XID;$NAM=Stereotypes$NAM;$TYP=attribute property$TYP;$VIS=Public$VIS;$DES=@STEREO;Name=Attribuutsoort;FQName=VNGR SIM+Grouping NL::Attribuutsoort;@ENDSTEREO;$DES;$CLT={96DB43AD-4859-45de-B820-2FC593000338}$CLT;$ENDXREF;$XREFPROP=$XID={0289828B-7F1E-4566-B00C-1AAF66843E4C}$XID;$NAM=CustomProperties$NAM;$TYP=attribute property$TYP;$VIS=Public$VIS;$PAR=0$PAR;$DES=@PROP=@NAME=isID@ENDNAME;@TYPE=Boolean@ENDTYPE;@VALU=0@ENDVALU;@PRMT=@ENDPRMT;@ENDPROP;$DES;$CLT={96DB43AD-4859-45de-B820-2FC593000338}$CLT;$ENDXREF;"/>
 					</attribute>
-					<attribute xmi:idref="EAID_F4C13EC1_83D7_41b3_85AA_0FAC33288EDD" name="datumBeginGeldigheidBuurt" scope="Public">
+					<attribute xmi:idref="EAID_F4C13EC1_83D7_41b3_85AA_0FAC33288EDD" name="datumBeginGeldigheidGebied" scope="Public">
 						<initial/>
 						<documentation value="De datum waarop de gebied is gecreëerd."/>
 						<model ea_localid="69600" ea_guid="{F4C13EC1-83D7-41b3-85AA-0FAC33288EDD}"/>
@@ -586036,8 +586036,8 @@ BgAAAAABAAEAPgAAAMNDAwAAAA==
 			</element>
 			<element xmi:idref="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B" xmi:type="uml:Class" name="CultuurcodeOnbebouwd" scope="public">
 				<model package="EAPK_38DBC4A7_96E3_4e93_AD37_84BF1310F685" tpos="6" ea_localid="14612" ea_eleType="element"/>
-				<properties documentation="De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster" isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="debat_e" version="1.14.0" phase="1.0" created="2015-02-27 14:08:48" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="De mogelijke cultuurcodes onbebouwd conform de waardelijst Cultuurcode Onbebouwd van het Kadaster" isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="debat_e" version="1.14.0" phase="1.0" created="2015-02-27 14:08:48" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="&lt;none&gt;"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -586061,7 +586061,7 @@ BgAAAAABAAEAPgAAAMNDAwAAAA==
 					<tag xmi:id="EAID_44B1A2FC_4144_4DD4_971E_E4E7B382E38D" name="GEMMA type" value="business-object" modelElement="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B"/>
 					<tag xmi:id="EAID_6EC94B1D_70CC_4E32_8A9A_83BA3C3ED6E4" name="GEMMA url" value="https://gemmaonline.nl/index.php/GEMMA/id-a4a3eb70-32b8-4b20-abbc-a3849b1fcfd1" modelElement="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B"/>
 					<tag xmi:id="EAID_6B33862D_D341_0dd3_AC6E_67DA376C697A" name="Herkomst" value="#NOTES#Description: De basisregistratie in wiens catalogus de referentielijst is gespecificeerd (oftewel de basisregistratie waar de referentielijst deel van uitmaakt)." modelElement="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B"/>
-					<tag xmi:id="EAID_1FAA1D3E_D352_c6d3_AD0A_D9AAC7A5F50D" name="Herkomst definitie" value="#NOTES#Description: Voor referentielijsten die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegde referentielijst  betreft." modelElement="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B"/>
+					<tag xmi:id="EAID_1FAA1D3E_D352_c6d3_AD0A_D9AAC7A5F50D" name="Herkomst definitie" value="Kadaster#NOTES#Description: Voor referentielijsten die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegde referentielijst  betreft." modelElement="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B"/>
 					<tag xmi:id="EAID_7a68ed45_7724_4748_86e3_a53c3b3cbb1a" name="Kwaliteit" modelElement="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B"/>
 					<tag xmi:id="EAID_44616610_0550_45ba_b8f6_4c60ab414fd3" name="Populatie" modelElement="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B"/>
 					<tag xmi:id="EAID_1445C159_944D_48B5_BDE5_CF5D9EF5DAD1" name="Synoniemen" modelElement="EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B"/>
@@ -586876,8 +586876,8 @@ BgAAAAABAAEAPgAAAMNDAwAAAA==
 			</element>
 			<element xmi:idref="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8" xmi:type="uml:Class" name="Provincie" scope="public">
 				<model package="EAPK_38DBC4A7_96E3_4e93_AD37_84BF1310F685" tpos="9" ea_localid="14616" ea_eleType="element"/>
-				<properties documentation="Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="mante_h" version="1.14.0" phase="1.0" created="2019-01-21 14:39:45" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="Een deel van het grondgebied van Nederland met een eigen bestuur, tussen het Rijk en de gemeenten in." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="mante_h" version="1.14.0" phase="1.0" created="2019-01-21 14:39:45" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -586907,7 +586907,7 @@ BgAAAAABAAEAPgAAAMNDAwAAAA==
 					<tag xmi:id="EAID_A24907F7_A929_4029_B64C_509A8DF073E1" name="GEMMA-type" value="business-object" modelElement="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8"/>
 					<tag xmi:id="EAID_3BD53528_080A_4237_8839_D3FD163CBC5E" name="GEMMA-URL" value="https://gemmaonline.nl/index.php/GEMMA/id-3d323476-1d44-4b8f-87bf-a6157bf888e5" modelElement="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8"/>
 					<tag xmi:id="EAID_6B33862D_D341_0dd3_A3F2_ED00D5A5613C" name="Herkomst" value="#NOTES#Description: De basisregistratie in wiens catalogus de referentielijst is gespecificeerd (oftewel de basisregistratie waar de referentielijst deel van uitmaakt)." modelElement="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8"/>
-					<tag xmi:id="EAID_1FAA1D3E_D352_c6d3_A608_79DB8D0EAFDD" name="Herkomst definitie" value="GFO BG#NOTES#Description: Voor referentielijsten die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegde referentielijst  betreft." modelElement="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8"/>
+					<tag xmi:id="EAID_1FAA1D3E_D352_c6d3_A608_79DB8D0EAFDD" name="Herkomst definitie" value="Grondwet hoofdstuk 7, Provinciewet#NOTES#Description: Voor referentielijsten die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegde referentielijst  betreft." modelElement="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8"/>
 					<tag xmi:id="EAID_7fb5d2f3_c7ec_47a1_8347_e003a40e7a8a" name="Kwaliteit" modelElement="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8"/>
 					<tag xmi:id="EAID_0f27ee38_28db_4625_8594_4937d96327b4" name="Populatie" modelElement="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8"/>
 					<tag xmi:id="EAID_FB76B421_3875_43C8_BDEF_A3515448A3C8" name="Synoniemen" modelElement="EAID_5A8F56B7_AE35_4212_B059_DAD064EDBAB8"/>
@@ -589620,8 +589620,8 @@ BgAAAAABAAEAPgAAAMNDAwAAAA==
 			</element>
 			<element xmi:idref="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E" xmi:type="uml:Class" name="Valuta" scope="public">
 				<model package="EAPK_38DBC4A7_96E3_4e93_AD37_84BF1310F685" tpos="33" ea_localid="14627" ea_eleType="element"/>
-				<properties documentation="De hoedanigheid van tot een bepaalde natie te behoren." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
-				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2018-08-09 15:43:04" modified="2026-11-04 16:26:10" complexity="1" status="Proposed"/>
+				<properties documentation="De munteenheid waarin een bedrag is uitgedrukt, zoals de euro, aangeduid met de code volgens ISO 4217." isSpecification="false" sType="Class" nType="0" scope="public" stereotype="Objecttype" isRoot="false" isLeaf="false" isAbstract="false" isActive="false"/>
+				<project author="Arjen Brienen" version="1.12.0" phase="1.0" created="2018-08-09 15:43:04" modified="2026-12-16 16:49:39" complexity="1" status="Proposed"/>
 				<code gentype="Java"/>
 				<style appearance="BackColor=-1;BorderColor=-1;BorderWidth=-1;FontColor=-1;VSwimLanes=1;HSwimLanes=1;BorderStyle=0;"/>
 				<tags>
@@ -589641,7 +589641,7 @@ BgAAAAABAAEAPgAAAMNDAwAAAA==
 					<tag xmi:id="EAID_478d6e53_7716_4aaf_8a47_8c1342091ede" name="GEMMA type" modelElement="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E"/>
 					<tag xmi:id="EAID_145d7e02_1998_4db6_bedc_3214954ed6ac" name="GEMMA url" modelElement="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E"/>
 					<tag xmi:id="EAID_10040279_6351_4d2e_bd48_54f01a916fd3" name="Herkomst" modelElement="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E"/>
-					<tag xmi:id="EAID_9b149fc7_552a_42c5_9061_259993d26f8f" name="Herkomst definitie" modelElement="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E"/>
+					<tag xmi:id="EAID_9b149fc7_552a_42c5_9061_259993d26f8f" name="Herkomst definitie" value="ISO 4217" modelElement="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E"/>
 					<tag xmi:id="EAID_9C8F7EED_F4BF_43f4_8969_FE90F752353F" name="Herkomst definitie referentielijst" value="GFO BG#NOTES#Description: Voor referentielijsten die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegde referentielijst  betreft.&#xA;" modelElement="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E"/>
 					<tag xmi:id="EAID_7752E5DC_8D2E_d88d_8D69_0231480D132B" name="Herkomst referentielijst" value="GFO BG#NOTES#Description: De basisregistratie in wiens catalogus de referentielijst is gespecificeerd (oftewel de basisregistratie waar de referentielijst deel van uitmaakt).&#xA;" modelElement="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E"/>
 					<tag xmi:id="EAID_1c9a7927_0d69_46e5_b250_a64f782a5adc" name="Kwaliteit" modelElement="EAID_ABC4F2A1_A1C6_4db4_9227_4D7D63C5F94E"/>

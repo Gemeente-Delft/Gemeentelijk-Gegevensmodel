@@ -12970,7 +12970,8 @@ De populatie van overige gebouwde objecten is een deelverzameling van de populat
         owl:Class ;
     rdfs:label "CultuurcodeOnbebouwd"@nl ;
     mim:datumOpname "2016-05-01"^^xsd:date ;
-    mim:definitie "De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster"@nl ;
+    mim:definitie "De mogelijke cultuurcodes onbebouwd conform de waardelijst Cultuurcode Onbebouwd van het Kadaster"@nl ;
+    mim:herkomstDefinitie "Kadaster" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/cultuurcodeonbebouwd"^^xsd:anyURI ;
     mim:naam "CultuurcodeOnbebouwd"@nl ;
     mim:referentieElement <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/cultuurcodeonbebouwd/code>,
@@ -12978,7 +12979,7 @@ De populatie van overige gebouwde objecten is een deelverzameling van de populat
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/cultuurcodeonbebouwd/datumeindegeldigheidcultuurcodeonbebouwd>,
         <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/cultuurcodeonbebouwd/naamcultuurcodeonbebouwd> ;
     dcterms:identifier "EAID_ACAF3418_7E0F_43eb_B470_4AF98C37A49B" ;
-    rdfs:comment "De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster"@nl ;
+    rdfs:comment "De mogelijke cultuurcodes onbebouwd conform de waardelijst Cultuurcode Onbebouwd van het Kadaster"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/referentielijsten/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/locatieonroerendezaak> a mim:Objecttype,

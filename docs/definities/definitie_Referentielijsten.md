@@ -31,11 +31,11 @@ Het model 'Referentielijsten' kent de volgende objecttypen:
 * **AcademischeTitel**: Een formeel via het Staatsblad gepubliceerde aanduiding van een wetenschappelijke of andere graad van opleiding welke bij aanschrijving voorafgaat aan de voornamen (dan wel de daarvan afgeleide naamgegevens) dan wel volgt op de achternaam.
 * **AkrKadastraleGemeentecode**: De door de Dienst Kadaster onderkende AKR codes voor  kadastrale gemeenten
 * **CultuurcodeBebouwd**: De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster
-* **CultuurcodeOnbebouwd**: De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster
+* **CultuurcodeOnbebouwd**: De mogelijke cultuurcodes onbebouwd conform de waardelijst Cultuurcode Onbebouwd van het Kadaster
 * **WOZ-Deelobjectcode**: De mogelijke codes  waarin een soort object kan worden uitgedrukt conform de uniforme deelobjectcodelijst van de Waarderingskamer
 * **KadastraleGemeente**: De mogelijke onderscheiden gedeeltes van het grondgebied van Nederland, volgens de Dienst Kadaster en de Openbare Registers, zoals nader omschreven in het Kadasterbesluit
 * **LandOfgebied**: Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend.
-* **Provincie**: Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend.
+* **Provincie**: Een deel van het grondgebied van Nederland met een eigen bestuur, tussen het Rijk en de gemeenten in.
 * **Partij**: Een PARTIJ die bij de centrale voorzieningen van de BRP bekend is.
 * **RedenVerkrijgingNationaliteit**: Tabel waarin de redenen staan voor opname van de Nederlandse nationaliteit.
 * **RedenVerliesNationaliteit**: Tabel waarin de redenen staan voor beëindiging van de Nederlandse nationaliteit.
@@ -46,7 +46,7 @@ Het model 'Referentielijsten' kent de volgende objecttypen:
 * **Valutasoort**: De mogelijke munteenheden waarin een geldbedrag kan worden uitgedrukt conform de waardelijst Valutasoort van het Kadaster
 * **Land**: Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend.
 * **Nationaliteit**: De hoedanigheid van tot een bepaalde natie te behoren.
-* **Valuta**: De hoedanigheid van tot een bepaalde natie te behoren.
+* **Valuta**: De munteenheid waarin een bedrag is uitgedrukt, zoals de euro, aangeduid met de code volgens ISO 4217.
 
 
 ## Objecttypen Referentielijsten
@@ -416,7 +416,7 @@ Attributen van objecttype CultuurcodeBebouwd
 ### CultuurcodeOnbebouwd
 > **Definitie CultuurcodeOnbebouwd:** 
 >
-> De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster
+> De mogelijke cultuurcodes onbebouwd conform de waardelijst Cultuurcode Onbebouwd van het Kadaster
 
 ??? info "Kenmerken Model CultuurcodeOnbebouwd"
 
@@ -430,7 +430,7 @@ Attributen van objecttype CultuurcodeBebouwd
     | author | debat\_e |
     | version | 1.14.0 |
     | created | 2015-02-27 14:08:48 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_ACAF3418\_7E0F\_43eb\_B470\_4AF98C37A49B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -577,7 +577,7 @@ Attributen van objecttype LandOfgebied
 ### Provincie
 > **Definitie Provincie:** 
 >
-> Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend.
+> Een deel van het grondgebied van Nederland met een eigen bestuur, tussen het Rijk en de gemeenten in.
 
 ??? info "Kenmerken Model Provincie"
 
@@ -591,7 +591,7 @@ Attributen van objecttype LandOfgebied
     | author | mante\_h |
     | version | 1.14.0 |
     | created | 2019-01-21 14:39:45 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_5A8F56B7\_AE35\_4212\_B059\_DAD064EDBAB8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1030,7 +1030,7 @@ Attributen van objecttype Nationaliteit
 ### Valuta
 > **Definitie Valuta:** 
 >
-> De hoedanigheid van tot een bepaalde natie te behoren.
+> De munteenheid waarin een bedrag is uitgedrukt, zoals de euro, aangeduid met de code volgens ISO 4217.
 
 ??? info "Kenmerken Model Valuta"
 
@@ -1044,7 +1044,7 @@ Attributen van objecttype Nationaliteit
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-08-09 15:43:04 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_ABC4F2A1\_A1C6\_4db4\_9227\_4D7D63C5F94E |
     | domein_iv3 |  |
     | domein_dcat |  |

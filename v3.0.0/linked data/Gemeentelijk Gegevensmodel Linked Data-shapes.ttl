@@ -7206,7 +7206,7 @@ Alleen bij uitgaande subsidies, anders NULL!"""@nl ;
             sh:maxLength 4 ;
             sh:name "huisnummertoevoeging"@nl ;
             sh:path <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/binnenlandsadres/huisnummertoevoeging> ],
-        [ sh:datatype xsd:integer ;
+        [ sh:datatype xsd:string ;
             sh:maxCount 1 ;
             sh:maxLength 1 ;
             sh:name "huisletter"@nl ;
@@ -13716,17 +13716,17 @@ geslachtsnaam voorafgaat.."""@nl ;
             sh:minCount 1 ;
             sh:name "naam"@nl ;
             sh:path <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/naam> ],
+        [ sh:datatype xsd:date ;
+            sh:description "De datum waarop de gebied is gecreëerd."@nl ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:name "datumBeginGeldigheidGebied"@nl ;
+            sh:path <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidgebied> ],
         [ sh:datatype xsd:string ;
             sh:description "De unieke identificatie van de buurt zoals is toegekend in de IMGeo administratie"@nl ;
             sh:maxCount 1 ;
             sh:name "identificatieIMGeoBRT"@nl ;
             sh:path <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/identificatieimgeobrt> ],
-        [ sh:datatype xsd:date ;
-            sh:description "De datum waarop de gebied is gecreëerd."@nl ;
-            sh:maxCount 1 ;
-            sh:minCount 1 ;
-            sh:name "datumBeginGeldigheidBuurt"@nl ;
-            sh:path <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/gebied/datumbegingeldigheidbuurt> ],
         [ sh:datatype xsd:date ;
             sh:description "De datum waarop een gebied is komen te vervallen."@nl ;
             sh:maxCount 1 ;

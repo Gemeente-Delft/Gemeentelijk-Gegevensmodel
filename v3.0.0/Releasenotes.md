@@ -201,6 +201,11 @@ volgen nu ook MIM.
 
 - **GUID's.** 2.108 GUID's hadden een teken te weinig, en 787 attributen hadden geen GUID. Dat gaf problemen bij
   het inlezen van de XMI, bijvoorbeeld in BiZZdesign. De GUID's zijn hersteld en elk attribuut heeft er nu een.
+- **Definities.** 20 definities zijn verbeterd. Een deel was gekopieerd van een ander begrip: Provincie had de tekst
+  van Land, Valuta die van Nationaliteit, Activiteit en Programma bij Musea kwamen uit de Omgevingswet en uit
+  projectmanagement, en Inspectie ging over een boezemkade. Andere zeiden te weinig, zoals Pensioen, Vakantiegeld,
+  Loonbeslag, Dakloosheid en MJOP. Daarbij is *BinnenlandsAdres.huisletter* een CharacterString geworden, en heet
+  *Gebied.datumBeginGeldigheidBuurt* (Kern RSGB) nu *datumBeginGeldigheidGebied*.
 - **Lege klassen.** *Kwaliteitskenmerken*, *Onderhoud*, *Taak* en *Verkeerslicht* in Model Beheer Openbare Ruimte
   hadden geen attributen, relaties of diagrammen. Ze zijn vervallen.
 - **GEMMA.** De GEMMA-gegevens bij objecttypen en relaties (naam, type, definitie, URL) komen uit de

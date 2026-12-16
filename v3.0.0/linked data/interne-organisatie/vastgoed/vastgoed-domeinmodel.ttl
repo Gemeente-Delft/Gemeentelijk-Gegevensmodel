@@ -4069,12 +4069,12 @@ LokaalId is unieke identifciatie binnen de kadastrale registratie""" ;
     rdfs:label "Inspectie"@nl ;
     mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/inspectie/bevindingen>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/inspectie/datum> ;
-    mim:definitie "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    mim:definitie "Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een vastgoedobject vast te stellen."@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/inspectie"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Inspectie"@nl ;
     dcterms:identifier "EAID_A31C3B5D_EAC5_482d_8816_8B858EC4BE01" ;
-    rdfs:comment "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    rdfs:comment "Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een vastgoedobject vast te stellen."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/prijzenboekitem> a mim:Objecttype,
@@ -4139,12 +4139,13 @@ LokaalId is unieke identifciatie binnen de kadastrale registratie""" ;
     rdfs:label "MJOP"@nl ;
     mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/mjop/datum>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/mjop/omschrijving> ;
-    mim:definitie "Meerjaren Onderhoudsplanning"@nl ;
+    mim:definitie "Een meerjarenonderhoudsplanning: de planning van het onderhoud aan een vastgoedobject over meerdere jaren. Een MJOP bestaat uit items met de geplande werkzaamheden, volgt uit inspecties en wordt uitgevoerd met werkbonnen."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/mjop"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "MJOP"@nl ;
     dcterms:identifier "EAID_A110896B_0CAD_46cf_9226_840DEE3328F0" ;
-    rdfs:comment "Meerjaren Onderhoudsplanning"@nl ;
+    rdfs:comment "Een meerjarenonderhoudsplanning: de planning van het onderhoud aan een vastgoedobject over meerdere jaren. Een MJOP bestaat uit items met de geplande werkzaamheden, volgt uit inspecties en wordt uitgevoerd met werkbonnen."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q4681438> .
 
@@ -4170,12 +4171,12 @@ LokaalId is unieke identifciatie binnen de kadastrale registratie""" ;
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/werkbon> a mim:Objecttype,
         owl:Class ;
     rdfs:label "Werkbon"@nl ;
-    mim:definitie "Document waarin een heoveelheid werk is beschreven"@nl ;
+    mim:definitie "Document waarin een hoeveelheid werk is beschreven"@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/werkbon"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Werkbon"@nl ;
     dcterms:identifier "EAID_C5AA8835_219D_4bfa_85EF_8BA45F732BCD" ;
-    rdfs:comment "Document waarin een heoveelheid werk is beschreven"@nl ;
+    rdfs:comment "Document waarin een hoeveelheid werk is beschreven"@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/vastgoed/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rsgbplus/rsgb/kern-rsgb/zakelijkrecht> a mim:Objecttype,

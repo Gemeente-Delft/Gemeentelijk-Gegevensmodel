@@ -2027,16 +2027,13 @@ Voorbeeld: PERCEEL is specialisatie van KADASTRAAL ONROERENDE ZAAK, APPARTEMENTS
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/naam>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/patroon>,
         <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype/toelichting> ;
-    mim:definitie """Attribuutsoort – Stereotype «Attribuutsoort»: De UML-representatie van een attribuutsoort, uitgedrukt in een stereotype van UML-Property3 (metaclass).
-Er zijn verschillende modelelementen die gebaseerd zijn op UML-property, zoals aangegeven in §2.1.2. Wanneer een UML-property in het informatiemodel de betekenis heeft van een attribuut van een objecttype, dan heeft deze het stereotype «Attribuutsoort».
-Een attribuutsoort is een type van gelijksoortige attributen of gegevens. Daartoe kijken we eerst naar het begrip ‘gegeven’."""@nl ;
+    mim:definitie "Een beschrijving van de structuur waaraan een waarde, oftewel de data, zich dient te houden."@nl ;
+    mim:herkomstDefinitie "MIM 1.2" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/datatype"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Datatype"@nl ;
     dcterms:identifier "EAID_7EFBF1CA_EC6E_4b8a_B97F_453CA32AB9A5" ;
-    rdfs:comment """Attribuutsoort – Stereotype «Attribuutsoort»: De UML-representatie van een attribuutsoort, uitgedrukt in een stereotype van UML-Property3 (metaclass).
-Er zijn verschillende modelelementen die gebaseerd zijn op UML-property, zoals aangegeven in §2.1.2. Wanneer een UML-property in het informatiemodel de betekenis heeft van een attribuut van een objecttype, dan heeft deze het stereotype «Attribuutsoort».
-Een attribuutsoort is een type van gelijksoortige attributen of gegevens. Daartoe kijken we eerst naar het begrip ‘gegeven’."""@nl ;
+    rdfs:comment "Een beschrijving van de structuur waaraan een waarde, oftewel de data, zich dient te houden."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/interne-organisatie/ict/gegeven> a mim:Objecttype,

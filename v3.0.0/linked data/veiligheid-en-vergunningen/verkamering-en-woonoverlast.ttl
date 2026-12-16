@@ -7290,12 +7290,12 @@ ONROERENDE ZAAK gelegen is."""@nl ;
         <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/inspectie/omschrijving>,
         <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/inspectie/opmerkingen>,
         <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/inspectie/status> ;
-    mim:definitie "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    mim:definitie "Het inwinnen, verwerken en interpreteren van informatie met het doel vast te stellen of een object of activiteit voldoet aan de regels en voorschriften, als onderdeel van toezicht en handhaving."@nl ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/inspectie"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Inspectie"@nl ;
     dcterms:identifier "EAID_F73901FC_A78E_486f_B6C6_74CFCBE26CAB" ;
-    rdfs:comment "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen."@nl ;
+    rdfs:comment "Het inwinnen, verwerken en interpreteren van informatie met het doel vast te stellen of een object of activiteit voldoet aan de regels en voorschriften, als onderdeel van toezicht en handhaving."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/veiligheid-en-vergunningen/vth/> .
 
 <https://lod.gemeentelijkgegevensmodel.nl/kern/rgbzplus/rgbz/kern-rgbz/besluit> a mim:Objecttype,

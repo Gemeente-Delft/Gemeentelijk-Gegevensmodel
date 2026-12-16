@@ -30,12 +30,12 @@ Het model 'Model Vastgoed' kent de volgende objecttypen:
 * **Eigenaar**: Eigenaar is een persoon die de eigenaar is van een gebouw of stuk grond en ook alle rechten daarvan bezit.
 * **Gebruiksdoel**: Een aanduiding va alle waarden waarmee het gebruiksdoel van een object kan worden verbijzonderd.
 * **Huurder**: Een partij die een zaak of een gedeelte daarvan in gebruik verstrekt heeft gekregen en zich heeft verbonden tot een tegenprestatie.
-* **Inspectie**: het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.
+* **Inspectie**: Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een vastgoedobject vast te stellen.
 * **KpBetrokkenBij**: 
 * **KpOnstaanUit**: 
 * **LocatieaanduidingWozObject**: Nadere aanduiding van het WOZ-object
 * **Locatieonroerendezaak**: Locatie van een geregistreerd goed
-* **MJOP**: Meerjaren Onderhoudsplanning
+* **MJOP**: Een meerjarenonderhoudsplanning: de planning van het onderhoud aan een vastgoedobject over meerdere jaren. Een MJOP bestaat uit items met de geplande werkzaamheden, volgt uit inspecties en wordt uitgevoerd met werkbonnen.
 * **MJOP-Item**: Onderdeel van een MJOP
 * **NADAanvullingBRP**: 
 * **Objectrelatie**: Relatie tot een object
@@ -46,7 +46,7 @@ Het model 'Model Vastgoed' kent de volgende objecttypen:
 * **Vastgoedcontractregel**: ONderdeel van een vastgoedcontract
 * **Vastgoedobject**: Perceel of vastgoed waar de gemeente een zakelijk recht heeft, en optioneel verhuurd, verpacht of anderzinds aan een derde partij.
 * **Verhuurbaar Eenheid**: Een Verhuurbare Eenheid (VHE) is een eenheid die individueel verhuurbaar is. Verhuurbaar komt voort uit 'exploitatie'
-* **Werkbon**: Document waarin een heoveelheid werk is beschreven
+* **Werkbon**: Document waarin een hoeveelheid werk is beschreven
 * **WOZ-Belang**: 
 > hetgeen waaraan een persoon waarde hecht; zaak die of vorderingsrecht dat op geld waardeerbaar is, aan gevaar onderhevig en bij de wet niet uitgezonderd.
 > De (rechts-)persoon die door de gemeente is aangewezen als "belanghebbende eigenaar", "belanghebbende gebruiker" of eventueel "medebelanghebbende" van het WOZ-object.
@@ -354,7 +354,7 @@ Attributen van objecttype Huurder
 ### Inspectie
 > **Definitie Inspectie:** 
 >
-> het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.
+> Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een vastgoedobject vast te stellen.
 
 ??? info "Kenmerken Model Inspectie"
 
@@ -368,7 +368,7 @@ Attributen van objecttype Huurder
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-29 17:01:01 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_A31C3B5D\_EAC5\_482d\_8816\_8B858EC4BE01 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -550,7 +550,7 @@ Attributen van objecttype Locatieonroerendezaak
 ### MJOP
 > **Definitie MJOP:** 
 >
-> Meerjaren Onderhoudsplanning
+> Een meerjarenonderhoudsplanning: de planning van het onderhoud aan een vastgoedobject over meerdere jaren. Een MJOP bestaat uit items met de geplande werkzaamheden, volgt uit inspecties en wordt uitgevoerd met werkbonnen.
 
 ??? info "Kenmerken Model MJOP"
 
@@ -564,7 +564,7 @@ Attributen van objecttype Locatieonroerendezaak
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:53:05 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_A110896B\_0CAD\_46cf\_9226\_840DEE3328F0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1050,7 +1050,7 @@ Attributen van objecttype Verhuurbaar Eenheid
 ### Werkbon
 > **Definitie Werkbon:** 
 >
-> Document waarin een heoveelheid werk is beschreven
+> Document waarin een hoeveelheid werk is beschreven
 
 ??? info "Kenmerken Model Werkbon"
 
@@ -1064,7 +1064,7 @@ Attributen van objecttype Verhuurbaar Eenheid
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:54:47 |
-    | modified | 2025-12-22 15:26:58 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_C5AA8835\_219D\_4bfa\_85EF\_8BA45F732BCD |
     | domein_iv3 |  |
     | domein_dcat |  |

@@ -31,7 +31,7 @@ Het model 'Model VTH' kent de volgende objecttypen:
 * **Heffinggrondslag**: De maatstaf waarop een belasting is gebaseerd, het bedrag op basis waarvan een bepaalde belasting wordt geheven of de premie voor sociale zekerheid wordt vastgesteld.
 * **Heffingsverordening**: Een *heffingsverordening* is een door de gemeenteraad vastgestelde verordening die de **heffing en invordering van gemeentelijke belastingen en rechten** regelt, zoals afvalstoffenheffing, precariobelasting of marktgelden.
 * **Indiener**: Persoon die meldiing of aanvraag doet
-* **Inspectie**: het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.
+* **Inspectie**: Het inwinnen, verwerken en interpreteren van informatie met het doel vast te stellen of een object of activiteit voldoet aan de regels en voorschriften, als onderdeel van toezicht en handhaving.
 * **Ligplaatsontheffing**: Tijdelijke toestemming voor het innemen van een ligplaats op een locatie in een gebied met een verbod op ligplaatsen.
 * **MORAanvraagOfMelding**: *MORAanvraagOfMelding* is een aanvraag of melding die een burger of organisatie doet bij de gemeente om een **situatie in de openbare ruimte te melden of te laten beoordelen**, zoals schade, overlast, gevaarlijke situaties of onderhoudsproblemen.
 * **OpenbareActiviteit**: Activiteit in het publieke domein
@@ -411,7 +411,7 @@ Attributen van objecttype Indiener
 ### Inspectie
 > **Definitie Inspectie:** 
 >
-> het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.
+> Het inwinnen, verwerken en interpreteren van informatie met het doel vast te stellen of een object of activiteit voldoet aan de regels en voorschriften, als onderdeel van toezicht en handhaving.
 
 ??? info "Kenmerken Model Inspectie"
 
@@ -425,7 +425,7 @@ Attributen van objecttype Indiener
     | author | Ashkan Ashkpour |
     | version | 1.11.0 |
     | created | 2022-08-08 14:30:16 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_F73901FC\_A78E\_486f\_B6C6\_74CFCBE26CAB |
     | domein_iv3 |  |
     | domein_dcat |  |

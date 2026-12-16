@@ -240,12 +240,13 @@
         owl:Class ;
     rdfs:label "Gebied"@nl ;
     mim:attribuut <https://lod.gemeentelijkgegevensmodel.nl/kern/generiek/gebied/gebiedsaanduiding> ;
-    mim:definitie "Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen."@nl ;
+    mim:definitie "Een begrensd deel van het aardoppervlak, vastgelegd met een vlakgeometrie, dat als locatie dient. Gebieden kunnen samen een gebiedengroep vormen."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/kern/generiek/gebied"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Gebied"@nl ;
     dcterms:identifier "EAID_0303A7A4_EF51_4262_AEE0_642FA5064807" ;
-    rdfs:comment "Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen."@nl ;
+    rdfs:comment "Een begrensd deel van het aardoppervlak, vastgelegd met een vlakgeometrie, dat als locatie dient. Gebieden kunnen samen een gebiedengroep vormen."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/kern/generiek/> ;
     rdfs:subClassOf <https://lod.gemeentelijkgegevensmodel.nl/kern/generiek/locatie> .
 

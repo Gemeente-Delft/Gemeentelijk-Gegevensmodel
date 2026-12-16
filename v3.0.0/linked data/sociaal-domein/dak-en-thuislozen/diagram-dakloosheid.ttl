@@ -244,12 +244,13 @@
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/dak-en-thuislozen/dakloosheid/gemeenteoorsprong>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/dak-en-thuislozen/dakloosheid/toestemminggemeentelijkbriefadres>,
         <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/dak-en-thuislozen/dakloosheid/toestemmingnachtopvang> ;
-    mim:definitie "Informatie met betrekking tot dakloosheid"@nl ;
+    mim:definitie "De periode waarin een cliënt dakloos is: geen eigen woonruimte heeft en buiten, in de nachtopvang of tijdelijk bij anderen slaapt."@nl ;
+    mim:herkomstDefinitie "GGM" ;
     mim:identificatie "https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/dak-en-thuislozen/dakloosheid"^^xsd:anyURI ;
     mim:indicatieAbstractObject false ;
     mim:naam "Dakloosheid"@nl ;
     dcterms:identifier "EAID_A0F8E790_518A_4717_88C2_1143DE9F944A" ;
-    rdfs:comment "Informatie met betrekking tot dakloosheid"@nl ;
+    rdfs:comment "De periode waarin een cliënt dakloos is: geen eigen woonruimte heeft en buiten, in de nachtopvang of tijdelijk bij anderen slaapt."@nl ;
     rdfs:isDefinedBy <https://lod.gemeentelijkgegevensmodel.nl/sociaal-domein/dak-en-thuislozen/> ;
     skos:exactMatch <http://www.wikidata.org/entity/Q131327> .
 
