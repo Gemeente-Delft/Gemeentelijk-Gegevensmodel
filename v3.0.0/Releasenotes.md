@@ -226,6 +226,13 @@ Elk objecttype, attribuut en elke waarde heeft een eigen IRI die je kunt opvrage
 [lod.gemeentelijkgegevensmodel.nl](https://lod.gemeentelijkgegevensmodel.nl) bekijk je het model in de browser en
 bevraag je het met SPARQL.
 
+**Koppelingen met andere linked data.** 116 objecttypen verwijzen naar hetzelfde begrip elders, met 126
+koppelingen: met `owl:equivalentClass` naar klassen in de BAG, de BRK, NEN 3610 en de Stelselcatalogus, en met
+`skos:exactMatch` naar begrippen in Wikidata, de Omgevingswet en de thesauri van de Rijksdienst voor het
+Cultureel Erfgoed. De objecttypen en enumeraties uit IMBOR verwijzen bovendien naar hun tegenhanger in IMBOR 2025
+van CROW. De koppelingen staan als tag in het EA-model en komen zo in de ontologie en in de deelmodellen. De
+LOD-browser toont ze bij elk objecttype onder *Zelfde begrip in*.
+
 ## Documentatie
 
 - De definitiepagina's zijn opnieuw gegenereerd uit het model. Elke enumeratie staat er precies één keer in, ook
@@ -245,7 +252,7 @@ controleer ze voordat je ze gebruikt. Codes en getallen, zoals de codes van enum
 ## Pijplijn
 
 De documentatie, de Excel-specificatie, de Linked Data en de vertalingen komen nu rechtstreeks uit het EA-bestand
-(.qea), met [crunch_uml](https://github.com/brienen/crunch_uml) 0.8.11. De XMI is alleen nog een download. Twee runs
+(.qea), met [crunch_uml](https://github.com/brienen/crunch_uml) 0.8.12. De XMI is alleen nog een download. Twee runs
 na elkaar geven dezelfde uitvoer, dus de verschillen tussen versies zijn echte wijzigingen. Alle wijzigingen ten
 opzichte van v2.5.1, tot op het niveau van attributen en enumeratiewaarden, staan in
 [`GGM_Changes.md`](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v3.0.0/GGM_Changes.md).
