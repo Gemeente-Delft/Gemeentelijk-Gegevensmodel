@@ -32,7 +32,7 @@ The supplied templates are extensions to the standard templates of [Enterprise A
 
 ### Installing the code-generation templates
 
-1. Download the file [CodegeneratieTemplates.xml](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v2.5.0/CodegeneratieTemplates.xml).
+1. Download the file [CodegeneratieTemplates.xml](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v3.0.0/CodegeneratieTemplates.xml).
 2. Start Enterprise Architect.
 3. (Optional) Create a new project.
 4. Choose *Import Reference Data*.
