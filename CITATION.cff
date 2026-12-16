@@ -13,6 +13,14 @@ authors:
     affiliation: "Gemeente Delft"
     orcid: "https://orcid.org/0009-0001-3614-1345"
 version: "3.0.0"
+doi: "10.5281/zenodo.25305085"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25305085"
+    description: "Concept-DOI: alle versies, wijst naar de nieuwste"
+  - type: doi
+    value: "10.5281/zenodo.25305086"
+    description: "DOI van versie 3.0.0"
 date-released: "2026-12-16"
 license:
   - EUPL-1.2

@@ -1,5 +1,7 @@
 # Gemeentelijk Gegevensmodel
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305085.svg)](https://doi.org/10.5281/zenodo.25305085)
+
 Het Gemeentelijk Gegevensmodel (GGM) is een logisch gegevensmodel met daarin vertegenwoordigd alle beleidsterreinen van de gemeente. Het GGM is ontwikkeld in opdracht van de Gemeente Delft ter ondersteuning van de visie op het gebied van informatiegestuurd werken. Onder andere wordt het GGM gebruikt als centraal datamodel in het datawarehouse. Hiertoe is een generator beschikbaar om het GGM te vertalen naar fysieke databasetabellen.
 
 Het GGM omvat alle beleidsterreinen die onder de verantwoordelijkheid van de gemeente vallen. Dit ongeacht de organisatorische inrichting, zoals de afdelingen die de bijbehorende taken uitvoeren en uitbesteding aan derde partijen. Deze beleidsterreinen zijn afgeleid van de [IV3-taakvelden](https://www.rijksoverheid.nl/onderwerpen/financien-gemeenten-en-provincies/uitwisseling-financiele-gegevens-met-sisa-en-iv3/informatie-voor-derden-iv3).
@@ -198,7 +200,9 @@ Als je verwijst naar het Gemeentelijk Gegevensmodel (GGM) in wetenschappelijke p
 
 ### APA 7-stijl
 
-> Brienen, A., & Ashkpour, A. (2019). *Gemeentelijk Gegevensmodel (GGM)*. Gemeente Delft. https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel
+> Brienen, A., & Ashkpour, A. (2019). *Gemeentelijk Gegevensmodel (GGM)*. Gemeente Delft. https://doi.org/10.5281/zenodo.25305085
+
+Deze DOI wijst altijd naar de nieuwste versie. Wil je naar een bepaalde versie verwijzen, gebruik dan de DOI van die versie; voor v3.0.0 is dat [10.5281/zenodo.25305086](https://doi.org/10.5281/zenodo.25305086).
 
 ### BibTeX
 
@@ -210,6 +214,7 @@ Gebruik bij wetenschappelijke of technische verwijzingen bij voorkeur de volgend
   title        = {Gemeentelijk Gegevensmodel (GGM)},
   year         = {2019},
   url          = {https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel},
+  doi          = {10.5281/zenodo.25305085},
   note         = {Beschikbaar onder de EUPL v1.2 en CC-BY 4.0 licentie},
   institution  = {Gemeente Delft},
   howpublished = {\url{https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel}},
