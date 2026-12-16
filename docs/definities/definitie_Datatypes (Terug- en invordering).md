@@ -67,7 +67,8 @@ De enumeratie Brontype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CategorieAnderInkomen
@@ -108,7 +109,8 @@ De enumeratie CategorieAnderInkomen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CategorieVorderingCBS
@@ -156,7 +158,8 @@ De enumeratie CategorieVorderingCBS heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdPeriode
@@ -207,7 +210,8 @@ De enumeratie CdPeriode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdPeriodiciteitStatusformulier
@@ -251,7 +255,8 @@ De enumeratie CdPeriodiciteitStatusformulier heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagReden
@@ -290,7 +295,8 @@ De enumeratie CdRedenAanvraagReden heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeSoortDebiteur
@@ -326,7 +332,8 @@ De enumeratie CodeSoortDebiteur heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeSoortInterventie
@@ -364,7 +371,8 @@ De enumeratie CodeSoortInterventie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeTypeInvorderingsmogelijkheid
@@ -403,7 +411,8 @@ De enumeratie CodeTypeInvorderingsmogelijkheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### DefaultEnumeratie
@@ -437,7 +446,8 @@ De enumeratie DefaultEnumeratie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### OnderdeelDienstGevalsrubriek
@@ -472,7 +482,8 @@ De enumeratie OnderdeelDienstGevalsrubriek heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### OrganisatieSoort
@@ -511,7 +522,8 @@ De enumeratie OrganisatieSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Regeling
@@ -549,7 +561,8 @@ De enumeratie Regeling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Rekeningtype
@@ -585,7 +598,8 @@ De enumeratie Rekeningtype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SubCategorieVordering
@@ -661,7 +675,8 @@ De enumeratie SubCategorieVordering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Verwerkingsstatus
@@ -698,6 +713,7 @@ De enumeratie Verwerkingsstatus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

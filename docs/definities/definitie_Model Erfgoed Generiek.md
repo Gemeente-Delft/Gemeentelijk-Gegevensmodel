@@ -57,7 +57,8 @@ Het model 'Model Erfgoed Generiek' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-9d218c7e-64e5-45e1-9bac-ec9f27d50fe3](https://gemmaonline.nl/index.php/GEMMA/id-9d218c7e-64e5-45e1-9bac-ec9f27d50fe3) |
     | gemma_definitie | Uit het verleden geërfde materiële en immateriële objecten |
     | gemma_toelichting | In de loop van de tijd tot stand gebracht door de mens of ontstaan uit de wisselwerking tussen mens en omgeving, die mensen, onafhankelijk van het bezit ervan, identificeren als een weerspiegeling en uitdrukking van zich voortdurend ontwikkelende waarden, overtuigingen, kennis en tradities, en die aan hen en toekomstige generaties een referentiekader bieden. |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Erfgoed Object
 
@@ -96,7 +97,8 @@ Attributen van objecttype Erfgoed Object
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-36e81522-45dc-4859-a86a-92f9d1d879ba](https://gemmaonline.nl/index.php/GEMMA/id-36e81522-45dc-4859-a86a-92f9d1d879ba) |
     | gemma_definitie | Natuurlijk persoon waarvan informatie beschikbaar is uit het verleden. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Historisch Persoon
 
@@ -138,7 +140,8 @@ Attributen van objecttype Historisch Persoon
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-03179e7a-0179-461d-8028-bdb5a34d8f1d](https://gemmaonline.nl/index.php/GEMMA/id-03179e7a-0179-461d-8028-bdb5a34d8f1d) |
     | gemma_definitie | Rol waarvan informatie beschikbaar is uit het verleden. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Historische Rol
 
@@ -175,7 +178,8 @@ Attributen van objecttype Historische Rol
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Objectclassificatie
 

@@ -59,7 +59,8 @@ Het model 'Model Monumenten' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bb9de7ad-7e7e-4b87-9968-046d9bedd6ef](https://gemmaonline.nl/index.php/GEMMA/id-bb9de7ad-7e7e-4b87-9968-046d9bedd6ef) |
     | gemma_definitie | Beroep waarbij een handwerker met gereedschap eindproducten maakt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2207288](http://www.wikidata.org/entity/Q2207288) |
 
 Attributen van objecttype Ambacht
 
@@ -97,7 +98,8 @@ Attributen van objecttype Ambacht
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4ebf7f05-0ff1-4d2e-aa62-879be7565dd7](https://gemmaonline.nl/index.php/GEMMA/id-4ebf7f05-0ff1-4d2e-aa62-879be7565dd7) |
     | gemma_definitie | Status van de bescherming van een monument. Een monument / erfgoed is een overblijfsel van kunst, cultuur, architectuur of nijverheid dat van algemeen belang wordt geacht vanwege de historische, volkskundige, artistieke, wetenschappelijke, industrieel-archeologische of andere sociaal-culturele waarde. Vormen van monument / erfgoed met de status rijks- provinciaal- of gemeentelijke monument / erfgoed zijn beschermd op grond van een besluit van respectievelijk het Ministerie OCW, de provincie of de gemeente, |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Beschermde Status
 
@@ -142,7 +144,8 @@ Attributen van objecttype Beschermde Status
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-2b2319c1-d5b9-43c6-87cb-43bb194c65c6](https://gemmaonline.nl/index.php/GEMMA/id-2b2319c1-d5b9-43c6-87cb-43bb194c65c6) |
     | gemma_definitie | Het bouwen van een bouwwerk. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bouwactiviteit
 
@@ -182,7 +185,8 @@ Attributen van objecttype Bouwactiviteit
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b46a0ac4-5d5a-430a-be26-9b40cc3bb7af](https://gemmaonline.nl/index.php/GEMMA/id-b46a0ac4-5d5a-430a-be26-9b40cc3bb7af) |
     | gemma_definitie | Trant van bouwen met bepaalde kenmerken in een bepaalde periode. In de betrokken tijdperken waren het geen levende voorstellingen; het zijn later geformuleerde (generaliserende) geschiedkundige constructies. Doelbewust komt deze tendens op sedert c. 1830. (Haslinghuis) |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q32880](http://www.wikidata.org/entity/Q32880)<br>[https://data.cultureelerfgoed.nl/term/id/cht/f6cfd2c0-d452-4de8-985a-e67887b71c35](https://data.cultureelerfgoed.nl/term/id/cht/f6cfd2c0-d452-4de8-985a-e67887b71c35) |
 
 Attributen van objecttype Bouwstijl
 
@@ -221,7 +225,8 @@ Attributen van objecttype Bouwstijl
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bouwtype
 
@@ -259,7 +264,8 @@ Attributen van objecttype Bouwtype
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OorspronkelijkeFunctie
 
@@ -313,6 +319,7 @@ De enumeratie TypeMonument heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

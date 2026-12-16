@@ -78,7 +78,8 @@ Het model 'Referentielijsten' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c5346a86-b511-420a-be6b-f431668f28fc](https://gemmaonline.nl/index.php/GEMMA/id-c5346a86-b511-420a-be6b-f431668f28fc) |
     | gemma_definitie | Aanduiding in verband met het verblijfsrecht van de vreemdeling. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AanduidingVerblijfsrecht
 
@@ -117,7 +118,8 @@ Attributen van objecttype AanduidingVerblijfsrecht
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-18d19806-b210-4a85-ad89-52c9925008d6](https://gemmaonline.nl/index.php/GEMMA/id-18d19806-b210-4a85-ad89-52c9925008d6) |
     | gemma_definitie | Een opsomming van de diverse coderingen van de autoriteiten die een Nederlands reisdocument kunnen afgegeven |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AutoriteitAfgifteNederlandsReisdocument
 
@@ -156,7 +158,8 @@ Attributen van objecttype AutoriteitAfgifteNederlandsReisdocument
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verblijfstitel
 
@@ -195,7 +198,8 @@ Attributen van objecttype Verblijfstitel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AardAantekening
 
@@ -234,7 +238,8 @@ Attributen van objecttype AardAantekening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AardZakelijkRecht
 
@@ -273,7 +278,8 @@ Attributen van objecttype AardZakelijkRecht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AardFiliatie
 
@@ -312,7 +318,8 @@ Attributen van objecttype AardFiliatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AcademischeTitel
 
@@ -352,7 +359,8 @@ Attributen van objecttype AcademischeTitel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5bac73d2-8cbf-454b-8d23-692128387418](https://gemmaonline.nl/index.php/GEMMA/id-5bac73d2-8cbf-454b-8d23-692128387418) |
     | gemma_definitie | De door de Dienst Kadaster onderkende AKR codes voor kadastrale gemeenten |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AkrKadastraleGemeentecode
 
@@ -391,7 +399,8 @@ Attributen van objecttype AkrKadastraleGemeentecode
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f9738db5-aa1b-47a8-9c4c-d3ee0a9fef4c](https://gemmaonline.nl/index.php/GEMMA/id-f9738db5-aa1b-47a8-9c4c-d3ee0a9fef4c) |
     | gemma_definitie | De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype CultuurcodeBebouwd
 
@@ -430,7 +439,8 @@ Attributen van objecttype CultuurcodeBebouwd
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a4a3eb70-32b8-4b20-abbc-a3849b1fcfd1](https://gemmaonline.nl/index.php/GEMMA/id-a4a3eb70-32b8-4b20-abbc-a3849b1fcfd1) |
     | gemma_definitie | De mogelijke cultuurcodes bebouwd conform de waardelijst Cultuurcode Bebouwd van het Kadaster |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype CultuurcodeOnbebouwd
 
@@ -469,7 +479,8 @@ Attributen van objecttype CultuurcodeOnbebouwd
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype WOZ-Deelobjectcode
 
@@ -508,7 +519,8 @@ Attributen van objecttype WOZ-Deelobjectcode
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c7c60998-7075-40c7-b9d0-14febabaad96](https://gemmaonline.nl/index.php/GEMMA/id-c7c60998-7075-40c7-b9d0-14febabaad96) |
     | gemma_definitie | De mogelijke onderscheiden gedeeltes van het grondgebied van Nederland, volgens de Dienst Kadaster en de Openbare Registers, zoals nader omschreven in het Kadasterbesluit |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KadastraleGemeente
 
@@ -547,7 +559,8 @@ Attributen van objecttype KadastraleGemeente
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-36cbdfbe-4b70-489c-9668-f42f9c1dbfaf](https://gemmaonline.nl/index.php/GEMMA/id-36cbdfbe-4b70-489c-9668-f42f9c1dbfaf) |
     | gemma_definitie | Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype LandOfgebied
 
@@ -587,7 +600,8 @@ Attributen van objecttype LandOfgebied
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3d323476-1d44-4b8f-87bf-a6157bf888e5](https://gemmaonline.nl/index.php/GEMMA/id-3d323476-1d44-4b8f-87bf-a6157bf888e5) |
     | gemma_definitie | Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Provincie
 
@@ -629,7 +643,8 @@ Attributen van objecttype Provincie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-fb3651d2-9fe0-4da5-ae5b-3e07bbfa498d](https://gemmaonline.nl/index.php/GEMMA/id-fb3651d2-9fe0-4da5-ae5b-3e07bbfa498d) |
     | gemma_definitie | Een PARTIJ die bij de centrale voorzieningen van de BRP bekend is. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Partij
 
@@ -670,7 +685,8 @@ Attributen van objecttype Partij
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bf1e6259-da1b-4781-8b19-77b8b7dbe884](https://gemmaonline.nl/index.php/GEMMA/id-bf1e6259-da1b-4781-8b19-77b8b7dbe884) |
     | gemma_definitie | Tabel waarin de redenen staan voor opname van de Nederlandse nationaliteit. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype RedenVerkrijgingNationaliteit
 
@@ -709,7 +725,8 @@ Attributen van objecttype RedenVerkrijgingNationaliteit
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-33943627-02e9-4022-8fd1-5b0b5b17138b](https://gemmaonline.nl/index.php/GEMMA/id-33943627-02e9-4022-8fd1-5b0b5b17138b) |
     | gemma_definitie | Tabel waarin de redenen staan voor beëindiging van de Nederlandse nationaliteit. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype RedenVerliesNationaliteit
 
@@ -748,7 +765,8 @@ Attributen van objecttype RedenVerliesNationaliteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reisdocumentsoort
 
@@ -787,7 +805,8 @@ Attributen van objecttype Reisdocumentsoort
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SBIActiviteit
 
@@ -830,7 +849,8 @@ Attributen van objecttype SBIActiviteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SoortGrootte
 
@@ -869,7 +889,8 @@ Attributen van objecttype SoortGrootte
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SoortWOZObject
 
@@ -909,7 +930,8 @@ Attributen van objecttype SoortWOZObject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Valutasoort
 
@@ -948,7 +970,8 @@ Attributen van objecttype Valutasoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a039d1c4-86b3-4d98-a564-1690f14759cd](https://gemmaonline.nl/index.php/GEMMA/id-a039d1c4-86b3-4d98-a564-1690f14759cd) |
     | gemma_definitie | Een gedeelte van de wereld met een eigen bestuur, waarvan de soevereiniteit in ieder geval door Nederland is erkend. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Land
 
@@ -990,7 +1013,8 @@ Attributen van objecttype Land
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-307ed7bc-827c-4151-8ea3-df45444862f8](https://gemmaonline.nl/index.php/GEMMA/id-307ed7bc-827c-4151-8ea3-df45444862f8) |
     | gemma_definitie | De hoedanigheid van tot een bepaalde natie te behoren. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Nationaliteit
 
@@ -1029,7 +1053,8 @@ Attributen van objecttype Nationaliteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Valuta
 

@@ -54,7 +54,8 @@ Het model 'Model' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-fd2221c7-0cf4-47e1-a313-ec476a6592da](https://gemmaonline.nl/index.php/GEMMA/id-fd2221c7-0cf4-47e1-a313-ec476a6592da) |
     | gemma_definitie | bepaalde tijdsduur. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Periode
 

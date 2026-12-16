@@ -71,7 +71,8 @@ Het model 'Model Kern RSGB' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-403c547f-8d7e-4235-99d9-d155063c6085](https://gemmaonline.nl/index.php/GEMMA/id-403c547f-8d7e-4235-99d9-d155063c6085) |
     | gemma_definitie | Een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een VERBLIJFSOBJECT, een STANDPLAATS of een LIGPLAATS. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Nummeraanduiding
 
@@ -117,7 +118,8 @@ Attributen van objecttype Nummeraanduiding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-13ad6d22-52ce-4439-9eed-200245c3a498](https://gemmaonline.nl/index.php/GEMMA/id-13ad6d22-52ce-4439-9eed-200245c3a498) |
     | gemma_definitie | Een GEBOUWD OBJECT of een BENOEMD TERREIN |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype BenoemdObject
 
@@ -157,7 +159,8 @@ Attributen van objecttype BenoemdObject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c0361a4b-968e-477e-b81c-ee26a5aa0543](https://gemmaonline.nl/index.php/GEMMA/id-c0361a4b-968e-477e-b81c-ee26a5aa0543) |
     | gemma_definitie | Een STANDPLAATS, LIGPLAATS, of een OVERIG BENOEMD TERREIN. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype BenoemdTerrein
 
@@ -193,7 +196,8 @@ Attributen van objecttype BenoemdTerrein
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-8772e7a6-24c8-454f-ab54-7d12c1849e97](https://gemmaonline.nl/index.php/GEMMA/id-8772e7a6-24c8-454f-ab54-7d12c1849e97) |
     | gemma_definitie | Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Buurt
 
@@ -235,7 +239,8 @@ Attributen van objecttype Buurt
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f048185d-8eb4-447b-ade2-6160df1dedb3](https://gemmaonline.nl/index.php/GEMMA/id-f048185d-8eb4-447b-ade2-6160df1dedb3) |
     | gemma_definitie | Een VERBLIJFSOBJECT of een OVERIG GEBOUWD OBJECT |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype GebouwdObject
 
@@ -277,7 +282,8 @@ Attributen van objecttype GebouwdObject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-9f1ea854-eb45-47a0-98f4-4043b4a69be0](https://gemmaonline.nl/index.php/GEMMA/id-9f1ea854-eb45-47a0-98f4-4043b4a69be0) |
     | gemma_definitie | Een gedeelte van het grondgebied van Nederland, ingesteld op basis van artikel 123 van de Grondwet. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gemeente
 
@@ -323,7 +329,8 @@ Attributen van objecttype Gemeente
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ligplaats
 
@@ -364,7 +371,8 @@ Attributen van objecttype Ligplaats
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-cc3c2d8f-cb2f-4e39-a220-bff533892688](https://gemmaonline.nl/index.php/GEMMA/id-cc3c2d8f-cb2f-4e39-a220-bff533892688) |
     | gemma_definitie | Een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een VERBLIJFSOBJECT, een STANDPLAATS of een LIGPLAATS. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AdresseerbaarObjectAanduiding
 
@@ -400,7 +408,8 @@ Attributen van objecttype AdresseerbaarObjectAanduiding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bb6b6dd2-7b6a-4146-afc0-c5647256ef11](https://gemmaonline.nl/index.php/GEMMA/id-bb6b6dd2-7b6a-4146-afc0-c5647256ef11) |
     | gemma_definitie | Een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorziene buitenruimte die binnen één woonplaats is gelegen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OpenbareRuimte
 
@@ -451,7 +460,8 @@ Attributen van objecttype OpenbareRuimte
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1affb298-091d-452a-83bd-29638650afb5](https://gemmaonline.nl/index.php/GEMMA/id-1affb298-091d-452a-83bd-29638650afb5) |
     | gemma_definitie | De kleinste bij de totstandkoming functioneel en bouwkundig-constructief zelfstandige eenheid die direct en duurzaam met de aarde is verbonden en betreedbaar en afsluitbaar is. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Pand
 
@@ -509,7 +519,8 @@ Attributen van objecttype Pand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Standplaats
 
@@ -547,7 +558,8 @@ Attributen van objecttype Standplaats
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-67a1d348-4663-4a34-8b6a-06b3ea888a9d](https://gemmaonline.nl/index.php/GEMMA/id-67a1d348-4663-4a34-8b6a-06b3ea888a9d) |
     | gemma_definitie | De kleinste binnen één of meer panden gelegen en voor woon -, bedrijfsmatige, of recreatieve doeleinden geschikte eenheid van gebruik die ontsloten wordt via een eigen afsluitbare toegang vanaf de openbare weg, een erf of een gedeelde verkeersruimte, onderwerp kan zijn van goederenrechtelijke rechtshandelingen en in functioneel opzicht zelfstandig is. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verblijfsobject
 
@@ -592,7 +604,8 @@ Attributen van objecttype Verblijfsobject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-fd33a9fa-9c73-43a1-8e22-8cff15dc84d9](https://gemmaonline.nl/index.php/GEMMA/id-fd33a9fa-9c73-43a1-8e22-8cff15dc84d9) |
     | gemma_definitie | Een aaneengesloten gedeelte van het grondgebied van een gemeente, waarvan de grenzen zo veel mogelijk zijn gebaseerd op sociaal-geografische kenmerken. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wijk
 
@@ -634,7 +647,8 @@ Attributen van objecttype Wijk
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c063970e-27f6-45a2-88e8-0105dbbce716](https://gemmaonline.nl/index.php/GEMMA/id-c063970e-27f6-45a2-88e8-0105dbbce716) |
     | gemma_definitie | Een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorzien gedeelte van het grondgebied van de gemeente. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Woonplaats
 

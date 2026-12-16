@@ -84,7 +84,8 @@ Het model 'Model Financien' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e83e86ad-4769-41ce-91c7-675e93441074](https://gemmaonline.nl/index.php/GEMMA/id-e83e86ad-4769-41ce-91c7-675e93441074) |
     | gemma_definitie | Bezittingen van een onderneming op een boekhoudkundige balans |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q46737](http://www.wikidata.org/entity/Q46737) |
 
 Attributen van objecttype Activa
 
@@ -121,7 +122,8 @@ Attributen van objecttype Activa
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Activasoort
 
@@ -158,7 +160,8 @@ Attributen van objecttype Activasoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-61b2020b-9264-4277-8aac-d888eeece350](https://gemmaonline.nl/index.php/GEMMA/id-61b2020b-9264-4277-8aac-d888eeece350) |
     | gemma_definitie | Overzicht van de bij- en afschrijvingen van een rekening |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1413339](http://www.wikidata.org/entity/Q1413339) |
 
 Attributen van objecttype Bankafschrift
 
@@ -195,7 +198,8 @@ Attributen van objecttype Bankafschrift
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bankafschriftregel
 
@@ -234,7 +238,8 @@ Attributen van objecttype Bankafschriftregel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a353735d-326c-48fd-9f74-0192ba6e414a](https://gemmaonline.nl/index.php/GEMMA/id-a353735d-326c-48fd-9f74-0192ba6e414a) |
     | gemma_definitie | Een rekening-courant bij een bank |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q676459](http://www.wikidata.org/entity/Q676459) |
 
 Attributen van objecttype Bankrekening
 
@@ -272,7 +277,8 @@ Attributen van objecttype Bankrekening
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4499a4ec-1e22-4a1c-968a-ad3dbb7be6a1](https://gemmaonline.nl/index.php/GEMMA/id-4499a4ec-1e22-4a1c-968a-ad3dbb7be6a1) |
     | gemma_definitie | Verzameling van posten die in het kader van automatische verwerking een logisch geheel vormen. |
     | gemma_toelichting | Bijvoorbeeld alle betalingen die op een dag ter verwerking in de computers aangeboden worden. |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Batch
 
@@ -310,7 +316,8 @@ Attributen van objecttype Batch
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4abf6a6b-2045-4961-b70f-c6f664e9261c](https://gemmaonline.nl/index.php/GEMMA/id-4abf6a6b-2045-4961-b70f-c6f664e9261c) |
     | gemma_definitie | Een item uit een batch |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Batchregel
 
@@ -350,7 +357,8 @@ Attributen van objecttype Batchregel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-87fdbae1-7e9e-46a4-8043-3d77bd5903ac](https://gemmaonline.nl/index.php/GEMMA/id-87fdbae1-7e9e-46a4-8043-3d77bd5903ac) |
     | gemma_definitie | Een overzicht van de verwachte ontvangsten en voorziene uitgaven voor een bepaalde (meestal toekomstige) periode zodat hier een afstemming tussen plaats kan vinden om eventuele tekorten en overschotten vroegtijdig in kaart te kunnen brengen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q41263](http://www.wikidata.org/entity/Q41263) |
 
 Attributen van objecttype Begroting
 
@@ -388,7 +396,8 @@ Attributen van objecttype Begroting
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ecb0f96e-e66d-48fb-ade1-416366d1b18e](https://gemmaonline.nl/index.php/GEMMA/id-ecb0f96e-e66d-48fb-ade1-416366d1b18e) |
     | gemma_definitie | Een item op de begroting |
     | gemma_toelichting | Een begrotingsregel betreft #. een combinatie van hoofdstuk met optioneel doelstelling met optioneel product of #. een kostenplaats met 1 of meer hoofdrekeningen |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Begrotingregel
 
@@ -426,7 +435,8 @@ Attributen van objecttype Begrotingregel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e21e51ee-3a32-444b-80c7-b6694ff37253](https://gemmaonline.nl/index.php/GEMMA/id-e21e51ee-3a32-444b-80c7-b6694ff37253) |
     | gemma_definitie | Iemand aan wie een dienst of product geleverd is waardoor recht op een vergoeding is ontstaan |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Debiteur
 
@@ -461,7 +471,8 @@ Attributen van objecttype Debiteur
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-2bd07fb4-4cfb-4d89-ac99-cb2377decd2d](https://gemmaonline.nl/index.php/GEMMA/id-2bd07fb4-4cfb-4d89-ac99-cb2377decd2d) |
     | gemma_definitie | Een op korte of middellange termijn nagestreefde situatie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doelstelling
 
@@ -499,7 +510,8 @@ Attributen van objecttype Doelstelling
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e3c92496-53d2-473e-9643-9774cdda2891](https://gemmaonline.nl/index.php/GEMMA/id-e3c92496-53d2-473e-9643-9774cdda2891) |
     | gemma_definitie | Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q190581](http://www.wikidata.org/entity/Q190581) |
 
 Attributen van objecttype Factuur
 
@@ -544,7 +556,8 @@ Attributen van objecttype Factuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Factuurregel
 
@@ -585,7 +598,8 @@ Attributen van objecttype Factuurregel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-126b246a-a292-49cb-a609-3ffa5898210e](https://gemmaonline.nl/index.php/GEMMA/id-126b246a-a292-49cb-a609-3ffa5898210e) |
     | gemma_definitie | is kostensoort |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hoofdrekening
 
@@ -627,7 +641,8 @@ Attributen van objecttype Hoofdrekening
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-24693ea2-5032-4c71-a9c7-945b3ac90530](https://gemmaonline.nl/index.php/GEMMA/id-24693ea2-5032-4c71-a9c7-945b3ac90530) |
     | gemma_definitie | Onderdeel van een langere tekst. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hoofdstuk
 
@@ -665,7 +680,8 @@ Attributen van objecttype Hoofdstuk
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ede48ca8-4854-44b2-b549-0827bebf56ab](https://gemmaonline.nl/index.php/GEMMA/id-ede48ca8-4854-44b2-b549-0827bebf56ab) |
     | gemma_definitie | Een opdracht (gezien vanuit de klant) voor één of meer leveringen door de leverancier aan die klant van een bepaalde hoeveelheid gespecificeerde goederen en/of diensten onder overeengekomen leveringsvoorwaarden en prijzen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q643327](http://www.wikidata.org/entity/Q643327) |
 
 Attributen van objecttype Inkooporder
 
@@ -712,7 +728,8 @@ Attributen van objecttype Inkooporder
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-126c564a-16fa-4e61-b52d-3af4968904d8](https://gemmaonline.nl/index.php/GEMMA/id-126c564a-16fa-4e61-b52d-3af4968904d8) |
     | gemma_definitie | Rekening waaraan boekingen in een financiële administratie samen worden toegeschreven. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1785269](http://www.wikidata.org/entity/Q1785269) |
 
 Attributen van objecttype Kostenplaats
 
@@ -756,7 +773,8 @@ Attributen van objecttype Kostenplaats
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ab96da46-ed16-412b-8022-4233ce20e311](https://gemmaonline.nl/index.php/GEMMA/id-ab96da46-ed16-412b-8022-4233ce20e311) |
     | gemma_definitie | Wijziging van een situatie |
     | gemma_toelichting | Dit kan naast getoonde mutaties nog diverse andere soorten mutaties betreffen, die handmatig worden ingevoerd, of via batches of facturen lopen: \* Verkoop tot ontvangst \* Inkoop tot betaling \* BTW-compensatie \* Vaste activa \* Urenadministratie uit TIM |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Mutatie
 
@@ -793,7 +811,8 @@ Attributen van objecttype Mutatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7979016d-19cb-493e-904e-c7363a7930aa](https://gemmaonline.nl/index.php/GEMMA/id-7979016d-19cb-493e-904e-c7363a7930aa) |
     | gemma_definitie | Persoon die een opdracht verstrekt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opdrachtgever
 
@@ -833,7 +852,8 @@ Attributen van objecttype Opdrachtgever
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-be336327-21c4-4d8a-9088-e04b4411204a](https://gemmaonline.nl/index.php/GEMMA/id-be336327-21c4-4d8a-9088-e04b4411204a) |
     | gemma_definitie | Partij die een opdracht aanvaardt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opdrachtnemer
 
@@ -873,7 +893,8 @@ Attributen van objecttype Opdrachtnemer
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d7ab242e-b050-4af7-a400-d87ce1eceb43](https://gemmaonline.nl/index.php/GEMMA/id-d7ab242e-b050-4af7-a400-d87ce1eceb43) |
     | gemma_definitie | Het resultaat van een proces dat in het economisch verkeer een waarde bezit. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Product
 
@@ -911,7 +932,8 @@ Attributen van objecttype Product
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subrekening
 
@@ -949,7 +971,8 @@ Attributen van objecttype Subrekening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Taakveld
 
@@ -992,7 +1015,8 @@ Attributen van objecttype Taakveld
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5029f2d1-bad6-4813-8f59-d3f7981849e3](https://gemmaonline.nl/index.php/GEMMA/id-5029f2d1-bad6-4813-8f59-d3f7981849e3) |
     | gemma_definitie | Opdracht voor de uitvoering van een activiteit of een stap in een proces. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q960289](http://www.wikidata.org/entity/Q960289) |
 
 Attributen van objecttype Werkorder
 
@@ -1032,7 +1056,8 @@ Attributen van objecttype Werkorder
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verbijzonderingsoort
 
@@ -1071,7 +1096,8 @@ Attributen van objecttype Verbijzonderingsoort
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verbijzondering
 
@@ -1108,7 +1134,8 @@ Attributen van objecttype Verbijzondering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verdeelsleutel
 
@@ -1146,7 +1173,8 @@ Attributen van objecttype Verdeelsleutel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verdeelkenmerk
 
@@ -1184,7 +1212,8 @@ Attributen van objecttype Verdeelkenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verdeelregel
 
@@ -1222,7 +1251,8 @@ Attributen van objecttype Verdeelregel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Referentiegrootboekrekening
 
@@ -1263,7 +1293,8 @@ Attributen van objecttype Referentiegrootboekrekening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inkooporderregel
 

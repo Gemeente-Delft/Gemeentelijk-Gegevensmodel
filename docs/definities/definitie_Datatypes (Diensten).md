@@ -128,7 +128,8 @@ De enumeratie CdSrtKostenBijzBijstand heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdTypeVerstrekkingsvorm
@@ -165,7 +166,8 @@ De enumeratie CdTypeVerstrekkingsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeSTORKbetrouwbaarheid
@@ -202,7 +204,8 @@ De enumeratie CodeSTORKbetrouwbaarheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### OnderdeelDienstTypeRubriek
@@ -432,7 +435,8 @@ De enumeratie OnderdeelDienstTypeRubriek heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Referteperiodebepalingtype
@@ -469,7 +473,8 @@ De enumeratie Referteperiodebepalingtype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SoortAanvraag
@@ -504,7 +509,8 @@ De enumeratie SoortAanvraag heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SoortBetaling
@@ -542,6 +548,7 @@ De enumeratie SoortBetaling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

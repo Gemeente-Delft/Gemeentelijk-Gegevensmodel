@@ -65,7 +65,8 @@ De enumeratie AdresType heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdSrtVermogenscomponent
@@ -119,7 +120,8 @@ De enumeratie CdSrtVermogenscomponent heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdSrtVoertuig
@@ -158,7 +160,8 @@ De enumeratie CdSrtVoertuig heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdSrtWaardeVermogenscomponent
@@ -197,6 +200,7 @@ De enumeratie CdSrtWaardeVermogenscomponent heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

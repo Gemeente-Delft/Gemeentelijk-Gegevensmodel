@@ -64,7 +64,8 @@ Het model 'Model Inkomen' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Component
 
@@ -111,7 +112,8 @@ Attributen van objecttype Component
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ComponentSoort
 
@@ -152,7 +154,8 @@ Attributen van objecttype ComponentSoort
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Huisvestingsoort
 
@@ -191,7 +194,8 @@ Attributen van objecttype Huisvestingsoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-9f48e45c-d6d8-4208-b4ea-d1b8317d79f2](https://gemmaonline.nl/index.php/GEMMA/id-9f48e45c-d6d8-4208-b4ea-d1b8317d79f2) |
     | gemma_definitie | Een regeling die zorg draag voor een inkomen confom de landelijke wetgeving |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inkomensvoorziening
 
@@ -243,7 +247,8 @@ Attributen van objecttype Inkomensvoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inkomensvoorzieningsoort
 
@@ -286,7 +291,8 @@ Attributen van objecttype Inkomensvoorzieningsoort
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype RedenBlokkering
 
@@ -325,7 +331,8 @@ Attributen van objecttype RedenBlokkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype RedenInstroom
 
@@ -366,7 +373,8 @@ Attributen van objecttype RedenInstroom
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype RedenUitstroom
 
@@ -407,7 +415,8 @@ Attributen van objecttype RedenUitstroom
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4613c364-53f2-445d-a392-3b6661533a71](https://gemmaonline.nl/index.php/GEMMA/id-4613c364-53f2-445d-a392-3b6661533a71) |
     | gemma_definitie | Verzamelnaam voor AMvB’s, Ministeriële regelingen, lokale verordeningen, etc. De regeling is de meest concrete uitleg van de wet. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Regeling
 
@@ -446,7 +455,8 @@ Attributen van objecttype Regeling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Regelingsoort
 
@@ -483,7 +493,8 @@ Attributen van objecttype Regelingsoort
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype UitkeringsRun
 

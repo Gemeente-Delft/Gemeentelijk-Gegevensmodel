@@ -66,7 +66,8 @@ De enumeratie Geslachtsaanduiding MEDEWERKER heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Soorten Klantcontact
@@ -104,7 +105,8 @@ De enumeratie Soorten Klantcontact heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Vertrouwelijk aanduiding DOCUMENT
@@ -153,7 +155,8 @@ De enumeratie Vertrouwelijk aanduiding DOCUMENT heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Vervalreden BESLUIT
@@ -189,6 +192,7 @@ De enumeratie Vervalreden BESLUIT heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

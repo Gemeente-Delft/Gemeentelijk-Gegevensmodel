@@ -82,7 +82,8 @@ Het model 'Model Terug- en invordering' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aflossing
 
@@ -121,7 +122,8 @@ Attributen van objecttype Aflossing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aflossingsafspraak
 
@@ -161,7 +163,8 @@ Attributen van objecttype Aflossingsafspraak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aflossingsplan
 
@@ -199,7 +202,8 @@ Attributen van objecttype Aflossingsplan
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afschrijving
 
@@ -236,7 +240,8 @@ Attributen van objecttype Afschrijving
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Betaalcomponent
 
@@ -273,7 +278,8 @@ Attributen van objecttype Betaalcomponent
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Boetevordering
 
@@ -308,7 +314,8 @@ Attributen van objecttype Boetevordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Conservatoir beslag
 
@@ -345,7 +352,8 @@ Attributen van objecttype Conservatoir beslag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Correctie
 
@@ -383,7 +391,8 @@ Attributen van objecttype Correctie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Debiteur
 
@@ -421,7 +430,8 @@ Attributen van objecttype Debiteur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Incassokostenvordering
 
@@ -456,7 +466,8 @@ Attributen van objecttype Incassokostenvordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Interventie
 
@@ -494,7 +505,8 @@ Attributen van objecttype Interventie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Interventieverzoek
 
@@ -530,7 +542,8 @@ Attributen van objecttype Interventieverzoek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Invorderingsbasis
 
@@ -572,7 +585,8 @@ Attributen van objecttype Invorderingsbasis
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Krediethypotheek
 
@@ -609,7 +623,8 @@ Attributen van objecttype Krediethypotheek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Krediethypotheekvordering
 
@@ -644,7 +659,8 @@ Attributen van objecttype Krediethypotheekvordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2161669](http://www.wikidata.org/entity/Q2161669) |
 
 Attributen van objecttype Kwijtschelding
 
@@ -682,7 +698,8 @@ Attributen van objecttype Kwijtschelding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leenbijstand
 
@@ -721,7 +738,8 @@ Attributen van objecttype Leenbijstand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leenbijstandvordering
 
@@ -756,7 +774,8 @@ Attributen van objecttype Leenbijstandvordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Loonbeslagafspraak
 
@@ -791,7 +810,8 @@ Attributen van objecttype Loonbeslagafspraak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rechtmaand
 
@@ -829,7 +849,8 @@ Attributen van objecttype Rechtmaand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rentevordering
 
@@ -864,7 +885,8 @@ Attributen van objecttype Rentevordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Restitutie
 
@@ -902,7 +924,8 @@ Attributen van objecttype Restitutie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Terugvorderingsverzoek
 
@@ -946,7 +969,8 @@ Attributen van objecttype Terugvorderingsverzoek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitstel aflossing
 
@@ -985,7 +1009,8 @@ Attributen van objecttype Uitstel aflossing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vermindering terugvordering
 
@@ -1025,7 +1050,8 @@ Attributen van objecttype Vermindering terugvordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verrekening
 
@@ -1060,7 +1086,8 @@ Attributen van objecttype Verrekening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verwijtbare vordering
 
@@ -1095,7 +1122,8 @@ Attributen van objecttype Verwijtbare vordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vordering
 
@@ -1142,7 +1170,8 @@ Attributen van objecttype Vordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vorderingscomponent
 

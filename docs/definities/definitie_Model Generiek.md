@@ -62,7 +62,8 @@ Het model 'Model Generiek' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b285df90-a239-4757-b78e-a281744f89cb](https://gemmaonline.nl/index.php/GEMMA/id-b285df90-a239-4757-b78e-a281744f89cb) |
     | gemma_definitie | Afbeelding op een plat vlak vervaardigd door middel van fotografie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q125191](http://www.wikidata.org/entity/Q125191) |
 
 Attributen van objecttype Foto
 
@@ -104,7 +105,8 @@ Attributen van objecttype Foto
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebied
 
@@ -140,7 +142,8 @@ Attributen van objecttype Gebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebiedengroep
 
@@ -175,7 +178,8 @@ Attributen van objecttype Gebiedengroep
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lijn
 
@@ -211,7 +215,8 @@ Attributen van objecttype Lijn
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lijnengroep
 
@@ -246,7 +251,8 @@ Attributen van objecttype Lijnengroep
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f1220c91-e576-4a25-9cdb-0a2b991ae362](https://gemmaonline.nl/index.php/GEMMA/id-f1220c91-e576-4a25-9cdb-0a2b991ae362) |
     | gemma_definitie | De locatie beschrijft middels co√∂rdinaten de ruimtelijke dimensie of ruimtelijke afbakening van een regel of van een objecttype die in de regel beschreven wordt. (CIMOW) |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Locatie
 
@@ -284,7 +290,8 @@ Attributen van objecttype Locatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Punt
 
@@ -320,7 +327,8 @@ Attributen van objecttype Punt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Puntengroep
 
@@ -355,7 +363,8 @@ Attributen van objecttype Puntengroep
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1d49cf98-d059-42da-bdd4-d076f8ace453](https://gemmaonline.nl/index.php/GEMMA/id-1d49cf98-d059-42da-bdd4-d076f8ace453) |
     | gemma_definitie | Opnametechniek om bewegende beelden als een elektronisch signaal te registreren en weer te geven. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Video-opname
 

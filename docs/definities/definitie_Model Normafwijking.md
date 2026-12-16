@@ -58,7 +58,8 @@ Het model 'Model Normafwijking' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afwijkende maatregel
 
@@ -97,7 +98,8 @@ Attributen van objecttype Afwijkende maatregel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Boete
 
@@ -136,7 +138,8 @@ Attributen van objecttype Boete
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Maatregel
 
@@ -176,7 +179,8 @@ Attributen van objecttype Maatregel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Maatregel op uitkering
 
@@ -214,7 +218,8 @@ Attributen van objecttype Maatregel op uitkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Normafwijking
 

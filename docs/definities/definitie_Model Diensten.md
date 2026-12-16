@@ -75,7 +75,8 @@ Het model 'Model Diensten' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanvraag
 
@@ -113,7 +114,8 @@ Attributen van objecttype Aanvraag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanvraagtype
 
@@ -153,7 +155,8 @@ Attributen van objecttype Aanvraagtype
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q829512](http://www.wikidata.org/entity/Q829512) |
 
 Attributen van objecttype Beschikking
 
@@ -189,7 +192,8 @@ Attributen van objecttype Beschikking
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Besluit
 
@@ -225,7 +229,8 @@ Attributen van objecttype Besluit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Betalingsblokkade
 
@@ -264,7 +269,8 @@ Attributen van objecttype Betalingsblokkade
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Dienst
 
@@ -305,7 +311,8 @@ Attributen van objecttype Dienst
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Diensttype
 
@@ -348,7 +355,8 @@ Attributen van objecttype Diensttype
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Individuele plicht
 
@@ -383,7 +391,8 @@ Attributen van objecttype Individuele plicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leveringscomponent
 
@@ -425,7 +434,8 @@ Attributen van objecttype Leveringscomponent
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leveringscomponenttype
 
@@ -469,7 +479,8 @@ Attributen van objecttype Leveringscomponenttype
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leveringsopdracht
 
@@ -505,7 +516,8 @@ Attributen van objecttype Leveringsopdracht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leveringsspecificatie
 
@@ -543,7 +555,8 @@ Attributen van objecttype Leveringsspecificatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderdeel beschikking
 
@@ -580,7 +593,8 @@ Attributen van objecttype Onderdeel beschikking
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Periodiek dienst Bijz. bijstand
 
@@ -621,7 +635,8 @@ Attributen van objecttype Periodiek dienst Bijz. bijstand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Recht
 
@@ -661,7 +676,8 @@ Attributen van objecttype Recht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Referteperiode
 
@@ -698,7 +714,8 @@ Attributen van objecttype Referteperiode
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Regeling
 
@@ -737,7 +754,8 @@ Attributen van objecttype Regeling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitsluitingsgrond
 
@@ -774,7 +792,8 @@ Attributen van objecttype Uitsluitingsgrond
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verstrekkingsvorm
 
@@ -811,7 +830,8 @@ Attributen van objecttype Verstrekkingsvorm
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voorliggende voorziening
 
@@ -848,7 +868,8 @@ Attributen van objecttype Voorliggende voorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voorwaarde
 
@@ -887,7 +908,8 @@ Attributen van objecttype Voorwaarde
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voorwaardetype
 

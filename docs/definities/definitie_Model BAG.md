@@ -66,7 +66,8 @@ Het model 'Model BAG' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype BinnenlandsAdres
 
@@ -108,7 +109,8 @@ Attributen van objecttype BinnenlandsAdres
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderzoek
 
@@ -156,7 +158,8 @@ Attributen van objecttype Onderzoek
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f152bdf8-bd60-4c88-b739-e3091afdbf7a](https://gemmaonline.nl/index.php/GEMMA/id-f152bdf8-bd60-4c88-b739-e3091afdbf7a) |
     | gemma_definitie | Een nummeraanduiding is een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een verblijfsobject, een standplaats of een ligplaats. Het is het samenstel van postcode, huisnummer, huisletter en huisnummertoevoeging. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://bag.basisregistraties.overheid.nl/def/bag#Nummeraanduiding](http://bag.basisregistraties.overheid.nl/def/bag#Nummeraanduiding) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Nummeraanduiding
 
@@ -207,7 +210,8 @@ Attributen van objecttype Nummeraanduiding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-55246c30-a3e2-400f-89c4-c5b01f7f7da8](https://gemmaonline.nl/index.php/GEMMA/id-55246c30-a3e2-400f-89c4-c5b01f7f7da8) |
     | gemma_definitie | Een aaneengesloten gedeelte van een wijk, waarvan de grenzen zo veel mogelijk gebaseerd zijn op topografische elementen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Buurt
 
@@ -253,7 +257,8 @@ Attributen van objecttype Buurt
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f830bbc9-38d5-4f61-be23-79091f18282e](https://gemmaonline.nl/index.php/GEMMA/id-f830bbc9-38d5-4f61-be23-79091f18282e) |
     | gemma_definitie | Een gedeelte van het grondgebied van Nederland, ingesteld op basis van artikel 123 van de Grondwet. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2039348](http://www.wikidata.org/entity/Q2039348) |
 
 Attributen van objecttype Gemeente
 
@@ -299,7 +304,8 @@ Attributen van objecttype Gemeente
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://bag.basisregistraties.overheid.nl/def/bag#Ligplaats](http://bag.basisregistraties.overheid.nl/def/bag#Ligplaats) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ligplaats
 
@@ -345,7 +351,8 @@ Attributen van objecttype Ligplaats
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-460ada62-9cdd-478f-9555-4fb161ebc0b3](https://gemmaonline.nl/index.php/GEMMA/id-460ada62-9cdd-478f-9555-4fb161ebc0b3) |
     | gemma_definitie | Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten worden toegekend: een verblijfsobject, standplaats of ligplaats.<br>Toelichting: Een object dat een adres heeft of krijgt. Adresseerbare objecten zijn: een verblijfsobject, een standplaats en een ligplaats. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://bag.basisregistraties.overheid.nl/def/bag#_AdresseerbaarObject](http://bag.basisregistraties.overheid.nl/def/bag#_AdresseerbaarObject) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AdresseerbaarObject
 
@@ -383,7 +390,8 @@ Attributen van objecttype AdresseerbaarObject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d2f8867b-fce6-4932-8b1a-ec8b9392f0d5](https://gemmaonline.nl/index.php/GEMMA/id-d2f8867b-fce6-4932-8b1a-ec8b9392f0d5) |
     | gemma_definitie | Een openbare ruimte is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorziene buitenruimte die binnen één woonplaats is gelegen.<br>Beschrijving: Een buitenruimte die door de gemeente als openbare ruimte is aangewezen en waaraan de gemeente een naam heeft gegeven. Een openbare ruimte ligt binnen 1 woonplaats. De BAG kent 7 soorten openbare ruimten: weg, water, spoorbaan, terrein, kunstwerk, landschappelijk gebied en administratief gebied. Een openbare ruimte is meestal een straat(naam). |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://bag.basisregistraties.overheid.nl/def/bag#OpenbareRuimte](http://bag.basisregistraties.overheid.nl/def/bag#OpenbareRuimte) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OpenbareRuimte
 
@@ -438,7 +446,8 @@ Attributen van objecttype OpenbareRuimte
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bcdc30f3-c919-4d3a-b768-b62da7bc755e](https://gemmaonline.nl/index.php/GEMMA/id-bcdc30f3-c919-4d3a-b768-b62da7bc755e) |
     | gemma_definitie | Een pand is een kleinste bij de totstandkoming functioneel en bouwkundig-constructief zelfstandige eenheid die direct en duurzaam met de aarde is verbonden en betreedbaar en afsluitbaar is.<br>Beschrijving: Een zelfstandig bouwwerk, zowel zelfstandig in de manier hoe het is gebouwd als waarvoor het is bedoeld om te gebruiken. Een pand voldoet ook aan de volgende eisen: een pand is direct en voor lange tijd met de aarde verbonden (een pand is niet makkelijk te verplaatsen) en een pand kun je binnengaan en afsluiten. Een eenheid kan alleen een pand zijn als het voldoet aan alle eisen uit de Catalogus BAG 2018. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://bag.basisregistraties.overheid.nl/def/bag#Pand](http://bag.basisregistraties.overheid.nl/def/bag#Pand)<br>[https://purl.stelselcatalogus.nl/mkg/bag/f31b46a2-b6b3-48d1-bfd3-a624bb2757c6](https://purl.stelselcatalogus.nl/mkg/bag/f31b46a2-b6b3-48d1-bfd3-a624bb2757c6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Pand
 
@@ -493,7 +502,8 @@ Attributen van objecttype Pand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://bag.basisregistraties.overheid.nl/def/bag#Standplaats](http://bag.basisregistraties.overheid.nl/def/bag#Standplaats) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Standplaats
 
@@ -539,7 +549,8 @@ Attributen van objecttype Standplaats
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://bag.basisregistraties.overheid.nl/def/bag#Verblijfsobject](http://bag.basisregistraties.overheid.nl/def/bag#Verblijfsobject)<br>[https://purl.stelselcatalogus.nl/mkg/bag/33203064-b222-4a0b-914d-a41230f3fd53](https://purl.stelselcatalogus.nl/mkg/bag/33203064-b222-4a0b-914d-a41230f3fd53) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verblijfsobject
 
@@ -593,7 +604,8 @@ Attributen van objecttype Verblijfsobject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-938a3b10-79fd-4571-aaed-cb7069369465](https://gemmaonline.nl/index.php/GEMMA/id-938a3b10-79fd-4571-aaed-cb7069369465) |
     | gemma_definitie | Een aaneengesloten gedeelte van het grondgebied van een gemeente, waarvan de grenzen zo veel mogelijk zijn gebaseerd op sociaal-geografische kenmerken. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wijk
 
@@ -639,7 +651,8 @@ Attributen van objecttype Wijk
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bedf86fb-8710-49fc-addb-e48a11b551ed](https://gemmaonline.nl/index.php/GEMMA/id-bedf86fb-8710-49fc-addb-e48a11b551ed) |
     | gemma_definitie | Een woonplaats is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorzien gedeelte van het grondgebied van de gemeente<br>Beschrijving: Een stuk grond binnen de gemeente dat als woonplaats is aangewezen en waaraan de gemeente ook een naam heeft gegeven. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://bag.basisregistraties.overheid.nl/def/bag#Woonplaats](http://bag.basisregistraties.overheid.nl/def/bag#Woonplaats) |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1852859](http://www.wikidata.org/entity/Q1852859) |
 
 Attributen van objecttype Woonplaats
 
@@ -705,7 +718,8 @@ De enumeratie Boolean heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### TypeAdresseerbaarObject
@@ -741,7 +755,8 @@ De enumeratie TypeAdresseerbaarObject heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### gebruiksdoel
@@ -787,7 +802,8 @@ De enumeratie gebruiksdoel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### ontsluitingswijzeVerdieping
@@ -825,7 +841,8 @@ De enumeratie ontsluitingswijzeVerdieping heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### soortWoonobject
@@ -865,7 +882,8 @@ De enumeratie soortWoonobject heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusLigplaats
@@ -902,7 +920,8 @@ De enumeratie statusLigplaats heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusStandplaats
@@ -939,7 +958,8 @@ De enumeratie statusStandplaats heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusNummeraanduiding
@@ -976,7 +996,8 @@ De enumeratie statusNummeraanduiding heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusOpenbareRuimte
@@ -1013,7 +1034,8 @@ De enumeratie statusOpenbareRuimte heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusPand
@@ -1070,7 +1092,8 @@ De enumeratie statusPand heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusVerblijfsobject
@@ -1117,7 +1140,8 @@ De enumeratie statusVerblijfsobject heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusVoortgangBouw
@@ -1164,7 +1188,8 @@ De enumeratie statusVoortgangBouw heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusWoonplaats
@@ -1201,7 +1226,8 @@ De enumeratie statusWoonplaats heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringOpenbareRuimte
@@ -1255,6 +1281,7 @@ De enumeratie typeringOpenbareRuimte heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

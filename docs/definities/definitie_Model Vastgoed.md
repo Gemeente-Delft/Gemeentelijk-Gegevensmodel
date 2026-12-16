@@ -82,7 +82,8 @@ Het model 'Model Vastgoed' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3907c387-dc68-4c15-a98c-edd640042495](https://gemmaonline.nl/index.php/GEMMA/id-3907c387-dc68-4c15-a98c-edd640042495) |
     | gemma_definitie | Een procedure waarbij een opdrachtgever bekendmaakt dat hij een opdracht of concessie wil laten uitvoeren en bedrijven uitnodigt om een offerte in te dienen. Dit in het kader van werkzaamheden rondom vastgoed. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanbesteding Vastgoed
 
@@ -117,7 +118,8 @@ Attributen van objecttype Aanbesteding Vastgoed
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Adresaanduiding
 
@@ -153,7 +155,8 @@ Attributen van objecttype Adresaanduiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bouwdeel
 
@@ -190,7 +193,8 @@ Attributen van objecttype Bouwdeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bouwdeelelement
 
@@ -227,7 +231,8 @@ Attributen van objecttype Bouwdeelelement
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-178c47cb-24e6-4e2d-a4a7-7da62997b0e6](https://gemmaonline.nl/index.php/GEMMA/id-178c47cb-24e6-4e2d-a4a7-7da62997b0e6) |
     | gemma_definitie | Een aanduiding voor de soort cultuur van het onbebouwde gedeelte van de onroerende zaak. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype CultuurOnbebouwd
 
@@ -263,7 +268,8 @@ Attributen van objecttype CultuurOnbebouwd
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-06ee795e-36b8-4e13-991d-02a5d91ef015](https://gemmaonline.nl/index.php/GEMMA/id-06ee795e-36b8-4e13-991d-02a5d91ef015) |
     | gemma_definitie | Eigenaar is een persoon die de eigenaar is van een gebouw of stuk grond en ook alle rechten daarvan bezit. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Eigenaar
 
@@ -298,7 +304,8 @@ Attributen van objecttype Eigenaar
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-507292ba-1a0c-4ebf-b696-fc2c5ce1910e](https://gemmaonline.nl/index.php/GEMMA/id-507292ba-1a0c-4ebf-b696-fc2c5ce1910e) |
     | gemma_definitie | Een aanduiding va alle waarden waarmee het gebruiksdoel van een object kan worden verbijzonderd. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebruiksdoel
 
@@ -334,7 +341,8 @@ Attributen van objecttype Gebruiksdoel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b64affbe-e43f-4f32-acce-8900b6f409e8](https://gemmaonline.nl/index.php/GEMMA/id-b64affbe-e43f-4f32-acce-8900b6f409e8) |
     | gemma_definitie | Een partij die een zaak of een gedeelte daarvan in gebruik verstrekt heeft gekregen en zich heeft verbonden tot een tegenprestatie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q25505059](http://www.wikidata.org/entity/Q25505059) |
 
 Attributen van objecttype Huurder
 
@@ -369,7 +377,8 @@ Attributen van objecttype Huurder
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-441803f5-7428-4554-bcb1-7fdf750e7afd](https://gemmaonline.nl/index.php/GEMMA/id-441803f5-7428-4554-bcb1-7fdf750e7afd) |
     | gemma_definitie | het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inspectie
 
@@ -406,7 +415,8 @@ Attributen van objecttype Inspectie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KpBetrokkenBij
 
@@ -443,7 +453,8 @@ Attributen van objecttype KpBetrokkenBij
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KpOnstaanUit
 
@@ -480,7 +491,8 @@ Attributen van objecttype KpOnstaanUit
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-9155e64f-138f-4269-bd68-46f217cb33c3](https://gemmaonline.nl/index.php/GEMMA/id-9155e64f-138f-4269-bd68-46f217cb33c3) |
     | gemma_definitie | Nadere aanduiding van het WOZ-object |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype LocatieaanduidingWozObject
 
@@ -519,7 +531,8 @@ Attributen van objecttype LocatieaanduidingWozObject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Locatieonroerendezaak
 
@@ -560,7 +573,8 @@ Attributen van objecttype Locatieonroerendezaak
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e1be07bf-e9fb-488e-9b03-785b44167e43](https://gemmaonline.nl/index.php/GEMMA/id-e1be07bf-e9fb-488e-9b03-785b44167e43) |
     | gemma_definitie | Meerjaren Onderhoudsplanning |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q4681438](http://www.wikidata.org/entity/Q4681438) |
 
 Attributen van objecttype MJOP
 
@@ -597,7 +611,8 @@ Attributen van objecttype MJOP
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MJOP-Item
 
@@ -641,7 +656,8 @@ Attributen van objecttype MJOP-Item
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype NADAanvullingBRP
 
@@ -677,7 +693,8 @@ Attributen van objecttype NADAanvullingBRP
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Objectrelatie
 
@@ -713,7 +730,8 @@ Attributen van objecttype Objectrelatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Offerte
 
@@ -748,7 +766,8 @@ Attributen van objecttype Offerte
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-eb838412-7041-4a22-a50d-fdd255391bc1](https://gemmaonline.nl/index.php/GEMMA/id-eb838412-7041-4a22-a50d-fdd255391bc1) |
     | gemma_definitie | Een persoon die een pachtovereenkomst heeft met de eigenaar van een perceel voor het gebruik als landbouwgrond. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Pachter
 
@@ -783,7 +802,8 @@ Attributen van objecttype Pachter
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Prijzenboekitem
 
@@ -822,7 +842,8 @@ Attributen van objecttype Prijzenboekitem
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-44e5cb64-556a-4b36-9b4e-a2c8e61345ed](https://gemmaonline.nl/index.php/GEMMA/id-44e5cb64-556a-4b36-9b4e-a2c8e61345ed) |
     | gemma_definitie | Een contract is een afspraak tussen 2 of meer partijen. Sluit u een contract, dan moet u een bepaalde prestatie leveren of u heeft recht op een prestatie. Een ander woord voor een contract is een overeenkomst. Daarnaast komt de term overeenkomst van opdracht ook voor. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vastgoed Contract
 
@@ -865,7 +886,8 @@ Attributen van objecttype Vastgoed Contract
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vastgoedcontractregel
 
@@ -908,7 +930,8 @@ Attributen van objecttype Vastgoedcontractregel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ac9bd49c-9861-44f3-adff-ffa256a08111](https://gemmaonline.nl/index.php/GEMMA/id-ac9bd49c-9861-44f3-adff-ffa256a08111) |
     | gemma_definitie | Perceel of vastgoed waar de gemeente een zakelijk recht heeft, en optioneel verhuurd, verpacht of anderzinds aan een derde partij. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vastgoedobject
 
@@ -1000,7 +1023,8 @@ Attributen van objecttype Vastgoedobject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-31dcb0af-e9f1-44e1-8d5a-278f887fa9e7](https://gemmaonline.nl/index.php/GEMMA/id-31dcb0af-e9f1-44e1-8d5a-278f887fa9e7) |
     | gemma_definitie | Een Verhuurbare Eenheid (VHE) is een eenheid die individueel verhuurbaar is. Verhuurbaar komt voort uit 'exploitatie' |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verhuurbaar Eenheid
 
@@ -1049,7 +1073,8 @@ Attributen van objecttype Verhuurbaar Eenheid
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a13ea500-9135-4985-a718-c56240860c46](https://gemmaonline.nl/index.php/GEMMA/id-a13ea500-9135-4985-a718-c56240860c46) |
     | gemma_definitie | Document waarin een heoveelheid werk is beschreven |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werkbon
 
@@ -1086,7 +1111,8 @@ Attributen van objecttype Werkbon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype WOZ-Belang
 
@@ -1124,7 +1150,8 @@ Attributen van objecttype WOZ-Belang
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a6741440-a70f-4d05-b164-6a21b867b4d3](https://gemmaonline.nl/index.php/GEMMA/id-a6741440-a70f-4d05-b164-6a21b867b4d3) |
     | gemma_definitie | Geeft een recht op een goed, zoals een onroerende zaak of een roerende zaak. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zakelijk Recht
 
@@ -1184,7 +1211,8 @@ De enumeratie Energielabel Gebouwen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Monumenttypering
@@ -1226,7 +1254,8 @@ De enumeratie Monumenttypering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### NEN2767 Conditiescore
@@ -1267,7 +1296,8 @@ De enumeratie NEN2767 Conditiescore heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Objectrelatierol
@@ -1306,7 +1336,8 @@ De enumeratie Objectrelatierol heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### TypeAdresseerbaarObject
@@ -1345,7 +1376,8 @@ De enumeratie TypeAdresseerbaarObject heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Zakelijkrecht
@@ -1384,6 +1416,7 @@ De enumeratie Zakelijkrecht heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

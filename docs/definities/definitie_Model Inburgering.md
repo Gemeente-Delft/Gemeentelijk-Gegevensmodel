@@ -90,7 +90,8 @@ Het model 'Model Inburgering' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aandachtspunt
 
@@ -128,7 +129,8 @@ Attributen van objecttype Aandachtspunt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanvraag verlenging Inburgeringstermijn
 
@@ -165,7 +167,8 @@ Attributen van objecttype Aanvraag verlenging Inburgeringstermijn
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3991c605-2abb-4185-b7ce-1adf5966e3c7](https://gemmaonline.nl/index.php/GEMMA/id-3991c605-2abb-4185-b7ce-1adf5966e3c7) |
     | gemma_definitie | De Inburgeringsplichtige die rechtmatig verblijf heeft |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Asielstatushouder
 
@@ -206,7 +209,8 @@ Attributen van objecttype Asielstatushouder
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype B1-route
 
@@ -246,7 +250,8 @@ Attributen van objecttype B1-route
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-2d7f4231-96e8-4424-a656-c52473ea36dc](https://gemmaonline.nl/index.php/GEMMA/id-2d7f4231-96e8-4424-a656-c52473ea36dc) |
     | gemma_definitie | De Brede Intake in het sociaal domein is een gestructureerd proces waarbij een hulpverlener samen met een inwoner diens situatie, behoeften, en problemen in kaart brengt om tot een integraal beeld te komen van wat nodig is om passende ondersteuning te bieden. Hierbij wordt niet alleen gekeken naar specifieke hulpvragen, zoals schulden of werkloosheid, maar ook naar onderliggende factoren, zoals gezondheidsproblemen, woonsituatie, en sociaal netwerk. Het doel is om vanuit een holistisch perspectief samenhangende oplossingen te vinden en de inwoner te ondersteunen bij het versterken van zelfredzaamheid en participatie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Brede Intake
 
@@ -288,7 +293,8 @@ Attributen van objecttype Brede Intake
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Diplomawaardering
 
@@ -328,7 +334,8 @@ Attributen van objecttype Diplomawaardering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Educatie
 
@@ -369,7 +376,8 @@ Attributen van objecttype Educatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ccce5500-2140-4928-9716-0132a31e9686](https://gemmaonline.nl/index.php/GEMMA/id-ccce5500-2140-4928-9716-0132a31e9686) |
     | gemma_definitie | Een Examen in de context van onderwijs is een formele toetsingsactiviteit waarmee de kennis, vaardigheden en competenties van een leerling of student worden beoordeeld ten opzichte van vooraf vastgestelde leerdoelen of eindtermen. Het examen kan schriftelijk, mondeling, digitaal of praktijkgericht zijn en vormt doorgaans een afsluiting van een cursus, module of opleiding. Het behalen van een examen kan leiden tot het verkrijgen van een diploma, certificaat of overgangsbewijs en is bedoeld om de voortgang en geschiktheid voor verdere studie of beroep te waarborgen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1355298](http://www.wikidata.org/entity/Q1355298) |
 
 Attributen van objecttype Examen
 
@@ -405,7 +413,8 @@ Attributen van objecttype Examen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Examenonderdeel
 
@@ -448,7 +457,8 @@ Attributen van objecttype Examenonderdeel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-61601c33-5b61-4bab-9191-e7eb1b1bca07](https://gemmaonline.nl/index.php/GEMMA/id-61601c33-5b61-4bab-9191-e7eb1b1bca07) |
     | gemma_definitie | Object Inburgeraar is gespecialiseerd in Asielstatushouder en Gezinsmigrant en Overige Migrant.<br>Gezinsmigrant en Overige Migrant heeft geen kenmerken en is bedoeld om relaties te leggen met objecten die alleen van toepassing zijn voor Gezinsmigrant en Overige Migrant zoals bijvoorbeeld: object Aanvraag Sociale Lening. Hetzelfde geldt ook voor object Asielstatushouder, deze heeft overigens wel kenmerken. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gezinsmigrant en Overige migrant
 
@@ -483,7 +493,8 @@ Attributen van objecttype Gezinsmigrant en Overige migrant
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hoofddoel
 
@@ -521,7 +532,8 @@ Attributen van objecttype Hoofddoel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ICT-Vaardigheid
 
@@ -558,7 +570,8 @@ Attributen van objecttype ICT-Vaardigheid
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b0cd75ba-28f2-4950-bb79-6ceb662eb6fa](https://gemmaonline.nl/index.php/GEMMA/id-b0cd75ba-28f2-4950-bb79-6ceb662eb6fa) |
     | gemma_definitie | De gemeente gaat inburgeringsplichtige nieuwkomers begeleiden bij hun inburgering. Voor asielstatushouders doen zij dit vanaf het moment van koppeling aan een gemeente |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inburgeraar
 
@@ -595,7 +608,8 @@ Attributen van objecttype Inburgeraar
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype InburgeringsAanbod
 
@@ -639,7 +653,8 @@ Attributen van objecttype InburgeringsAanbod
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inburgeringsplicht
 
@@ -685,7 +700,8 @@ Attributen van objecttype Inburgeringsplicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inburgeringstermijn
 
@@ -725,7 +741,8 @@ Attributen van objecttype Inburgeringstermijn
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e1620918-61a7-4cef-b0e2-6b8e206608c8](https://gemmaonline.nl/index.php/GEMMA/id-e1620918-61a7-4cef-b0e2-6b8e206608c8) |
     | gemma_definitie | Een Inburgeringstraject in de context van inburgering bij gemeenten is een persoonlijk begeleidingstraject dat nieuwkomers ondersteunt bij het leren van de Nederlandse taal, het begrijpen van de samenleving, en het ontwikkelen van vaardigheden om zelfstandig te participeren in de Nederlandse maatschappij. Het traject omvat doorgaans onderdelen zoals taallessen (NT2), kennis van de Nederlandse maatschappij (KNM), en participatieactiviteiten, zoals vrijwilligerswerk of een werkstage. Het inburgeringstraject wordt afgestemd op de behoeften, achtergrond en mogelijkheden van de nieuwkomer en heeft als doel hen te begeleiden naar maatschappelijke zelfredzaamheid en een actieve rol in de samenleving. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inburgeringstraject
 
@@ -761,7 +778,8 @@ Attributen van objecttype Inburgeringstraject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Introductiemodule
 
@@ -798,7 +816,8 @@ Attributen van objecttype Introductiemodule
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ab441c2e-d5a6-4546-b1b8-a08d3bee1c07](https://gemmaonline.nl/index.php/GEMMA/id-ab441c2e-d5a6-4546-b1b8-a08d3bee1c07) |
     | gemma_definitie | Een Leerroute in het kader van inburgering is een gepersonaliseerd traject dat is afgestemd op de leer- en ontwikkelbehoeften van een inburgeringsplichtige, gericht op het behalen van de inburgeringsdoelen zoals vastgelegd in de Wet inburgering. Er zijn drie hoofdleerroutes: de B1-route, gericht op het leren van de Nederlandse taal op B1-niveau en voorbereiding op werk of opleiding; de Onderwijsroute, die nieuwkomers voorbereidt op vervolgonderwijs door het behalen van taalniveau B1 of hoger; en de Zelfredzaamheidsroute, bedoeld voor nieuwkomers met een grotere afstand tot de arbeidsmarkt, waarbij de nadruk ligt op het ontwikkelen van praktische taalvaardigheden en maatschappelijke zelfredzaamheid. Iedere leerroute combineert taalonderwijs met participatieactiviteiten en begeleiding, passend bij de persoonlijke situatie van de inburgeraar. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leerroute
 
@@ -841,7 +860,8 @@ Attributen van objecttype Leerroute
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-25fe4f05-5edf-451d-9c67-1dd286a162af](https://gemmaonline.nl/index.php/GEMMA/id-25fe4f05-5edf-451d-9c67-1dd286a162af) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MAP
 
@@ -880,7 +900,8 @@ Attributen van objecttype MAP
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ontheffing
 
@@ -917,7 +938,8 @@ Attributen van objecttype Ontheffing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ontwikkelwens
 
@@ -955,7 +977,8 @@ Attributen van objecttype Ontwikkelwens
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a1f148c2-d310-45c0-aee9-33e2c641ce37](https://gemmaonline.nl/index.php/GEMMA/id-a1f148c2-d310-45c0-aee9-33e2c641ce37) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype PIP
 
@@ -995,7 +1018,8 @@ Attributen van objecttype PIP
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b48d2c3e-646e-4858-b98a-b776f949cd8f](https://gemmaonline.nl/index.php/GEMMA/id-b48d2c3e-646e-4858-b98a-b776f949cd8f) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype PVT
 
@@ -1034,7 +1058,8 @@ Attributen van objecttype PVT
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subdoel Aandachtspunt
 
@@ -1072,7 +1097,8 @@ Attributen van objecttype Subdoel Aandachtspunt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subdoel Ontwikkelwens
 
@@ -1110,7 +1136,8 @@ Attributen van objecttype Subdoel Ontwikkelwens
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Taalvaardigheid
 
@@ -1159,7 +1186,8 @@ Attributen van objecttype Taalvaardigheid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Training
 
@@ -1197,7 +1225,8 @@ Attributen van objecttype Training
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3f04329f-7828-4b5e-b983-85a4d2dcd305](https://gemmaonline.nl/index.php/GEMMA/id-3f04329f-7828-4b5e-b983-85a4d2dcd305) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verblijfplaats AZC
 
@@ -1235,7 +1264,8 @@ Attributen van objecttype Verblijfplaats AZC
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verlengingsgrond
 
@@ -1276,7 +1306,8 @@ Attributen van objecttype Verlengingsgrond
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voorbereiding op Inburgering
 
@@ -1314,7 +1345,8 @@ Attributen van objecttype Voorbereiding op Inburgering
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c232f5e4-e589-4c91-9bf2-5649f41a10f0](https://gemmaonline.nl/index.php/GEMMA/id-c232f5e4-e589-4c91-9bf2-5649f41a10f0) |
     | gemma_definitie | Een Vreemdeling is een Natuurlijk Persoon die de Nederlandse Nationaliteit niet bezit en niet op grond van een wettelijke bepaling als Nederlander wordt behandeld. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q473741](http://www.wikidata.org/entity/Q473741) |
 
 Attributen van objecttype Vreemdeling
 
@@ -1351,7 +1383,8 @@ Attributen van objecttype Vreemdeling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vrijstelling
 
@@ -1388,7 +1421,8 @@ Attributen van objecttype Vrijstelling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werk
 
@@ -1434,7 +1468,8 @@ Attributen van objecttype Werk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Z-route
 
@@ -1495,7 +1530,8 @@ De enumeratie EnumAandachtspunt heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### BeoordelingAanvraagVerlenging
@@ -1530,7 +1566,8 @@ De enumeratie BeoordelingAanvraagVerlenging heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### ClassificatieArmTotUitstekend
@@ -1568,7 +1605,8 @@ De enumeratie ClassificatieArmTotUitstekend heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### ClassificatieVoldoendeOnvoldoende
@@ -1603,7 +1641,8 @@ De enumeratie ClassificatieVoldoendeOnvoldoende heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Doel
@@ -1642,7 +1681,8 @@ De enumeratie Doel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Doelgroep
@@ -1728,7 +1768,8 @@ De enumeratie Doelgroep heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EindoordeelVrijstelling
@@ -1765,7 +1806,8 @@ De enumeratie EindoordeelVrijstelling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EnumOntwikkelwens
@@ -1808,7 +1850,8 @@ De enumeratie EnumOntwikkelwens heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Opleidingsniveau
@@ -1848,7 +1891,8 @@ De enumeratie Opleidingsniveau heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### ParticipatieDeelname
@@ -1883,7 +1927,8 @@ De enumeratie ParticipatieDeelname heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### PresentieTaalles
@@ -1919,7 +1964,8 @@ De enumeratie PresentieTaalles heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SETU job category
@@ -1978,7 +2024,8 @@ De enumeratie SETU job category heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SoortWerk
@@ -2016,7 +2063,8 @@ De enumeratie SoortWerk heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel betaald werken
@@ -2055,7 +2103,8 @@ De enumeratie Subdoel betaald werken heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel betaald werken met een opleiding
@@ -2091,7 +2140,8 @@ De enumeratie Subdoel betaald werken met een opleiding heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel betaald werken naar vermogen
@@ -2130,7 +2180,8 @@ De enumeratie Subdoel betaald werken naar vermogen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel digitale vaardigheden
@@ -2165,7 +2216,8 @@ De enumeratie Subdoel digitale vaardigheden heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel eenzaamheid
@@ -2200,7 +2252,8 @@ De enumeratie Subdoel eenzaamheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel Financien
@@ -2237,7 +2290,8 @@ De enumeratie Subdoel Financien heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel Justitie
@@ -2272,7 +2326,8 @@ De enumeratie Subdoel Justitie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel lichamelijke gezondheid
@@ -2310,7 +2365,8 @@ De enumeratie Subdoel lichamelijke gezondheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel ondernemen
@@ -2347,7 +2403,8 @@ De enumeratie Subdoel ondernemen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel opleiding volgen
@@ -2382,7 +2439,8 @@ De enumeratie Subdoel opleiding volgen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel passende dagbesteding hebben (maatschappelijk fit worden)
@@ -2416,7 +2474,8 @@ De enumeratie Subdoel passende dagbesteding hebben (maatschappelijk fit worden) 
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel psychische gezondheid
@@ -2454,7 +2513,8 @@ De enumeratie Subdoel psychische gezondheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel Taal
@@ -2490,7 +2550,8 @@ De enumeratie Subdoel Taal heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel taalvaardigheden opdoen
@@ -2524,7 +2585,8 @@ De enumeratie Subdoel taalvaardigheden opdoen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel verslaving
@@ -2561,7 +2623,8 @@ De enumeratie Subdoel verslaving heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel vrijwilligerswerk doen (maatschappelijk fit worden)
@@ -2595,7 +2658,8 @@ De enumeratie Subdoel vrijwilligerswerk doen (maatschappelijk fit worden) heeft 
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel Werkervaring opdoen (werkfit worden)
@@ -2632,7 +2696,8 @@ De enumeratie Subdoel Werkervaring opdoen (werkfit worden) heeft de volgende ken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel Werknemersvaardigheden ontwikkelen (werkfit worden)
@@ -2670,7 +2735,8 @@ De enumeratie Subdoel Werknemersvaardigheden ontwikkelen (werkfit worden) heeft 
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel woonsituatie
@@ -2705,7 +2771,8 @@ De enumeratie Subdoel woonsituatie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel zorgtaken
@@ -2743,7 +2810,8 @@ De enumeratie Subdoel zorgtaken heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### UitkomstLeerbaarheidstoets
@@ -2779,7 +2847,8 @@ De enumeratie UitkomstLeerbaarheidstoets heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### WordtBehandeldAls
@@ -2815,6 +2884,7 @@ De enumeratie WordtBehandeldAls heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

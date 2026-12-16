@@ -76,7 +76,8 @@ Het model 'Model Omgevingswet' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-8deec5da-a06a-4159-9b20-e9f9ff24674e](https://gemmaonline.nl/index.php/GEMMA/id-8deec5da-a06a-4159-9b20-e9f9ff24674e) |
     | gemma_definitie | Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Activiteit
 
@@ -114,7 +115,8 @@ Attributen van objecttype Activiteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Beperkingsgebied
 
@@ -151,7 +153,8 @@ Attributen van objecttype Beperkingsgebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Functie
 
@@ -188,7 +191,8 @@ Attributen van objecttype Functie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-8ffff080-afa5-43cf-a1dc-1ab2052f20ac](https://gemmaonline.nl/index.php/GEMMA/id-8ffff080-afa5-43cf-a1dc-1ab2052f20ac) |
     | gemma_definitie | Functie of een Beperkingengebied, met een verwijzing naar locatie, veelal een gebied, waarbij aangegeven wordt hoe het gebied beschouwd wordt vanuit de bijbehorende regels. |
     | gemma_toelichting | Voorbeeld: bebouwde kom. In spreektaal: dit gebied is aangewezen als bebouwde kom en dit is de functie van dit gebied. Informatiekundig: een aangewezen gebied met de naam bebouwde kom heeft een locatieaanduiding naar een locatie/gebied. Deze locatieaanduiding is een verwijzing, omdat dezelfde locatie ook in de context van een andere aangewezen gebied, of in de context van andere regels, aangewezen of aangeduid kan worden. |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebiedsaanwijzing
 
@@ -226,7 +230,8 @@ Attributen van objecttype Gebiedsaanwijzing
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-2e1ef581-f4f8-4212-9784-5927c5a8993d](https://gemmaonline.nl/index.php/GEMMA/id-2e1ef581-f4f8-4212-9784-5927c5a8993d) |
     | gemma_definitie | Vastlegging van de manier de begrenzing van Locatie voor deze Juridische regel ge√Ønterpreteerd moet worden en door het bevoegd gezag bedoeld is. |
     | gemma_toelichting | Voorbeeld: exact, indicatief. Indicatief kan gebruikt worden wanneer een grens berekend is en mogelijk niet overal geheel rekening houdt met de fysieke situatie ter plaatse. |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Idealisatie
 
@@ -272,7 +277,8 @@ Attributen van objecttype Idealisatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-367532e8-1d1c-4d6b-8a88-fcae7cae2303](https://gemmaonline.nl/index.php/GEMMA/id-367532e8-1d1c-4d6b-8a88-fcae7cae2303) |
     | gemma_definitie | Objecttype Instructieregel<br>Naam Definitie<br>Toelichting<br>Instructieregel<br>De beschrijving van een juridische regel die een instructie is voor een extern omgevingsdocument of een orgaan.<br>Het betreft hier juridische regel die instructie geeft aan andere overheden, gericht op externe omgevingsdocumenten, of een taakuitoefening.<br>Een ander omgevingsdocument is bijvoorbeeld een Omgevingsplan, Omgevingsverordening en Waterschapsverordening.<br>Een taakuitoefening is voor bijvoorbeeld een gemeentebestuur of een wildbeheereenheid.<br>Een instructieregel is alleen gericht op een Omgevingsnorm of een Gebiedsaanduiding, zoals een Functie of een Beperkingengebied (en eventueel meerdere). |
     | gemma_toelichting | Het betreft hier juridische regel die instructie geeft aan andere overheden, gericht op externe omgevingsdocumenten, of een taakuitoefening. Een ander omgevingsdocument is bijvoorbeeld een Omgevingsplan, Omgevingsverordening en Waterschapsverordening. Een taakuitoefening is voor bijvoorbeeld een gemeentebestuur of een wildbeheereenheid. Een instructieregel is alleen gericht op een Omgevingsnorm of een Gebiedsaanduiding, zoals een Functie of een Beperkingengebied (en eventueel meerdere). |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Instructieregel
 
@@ -309,7 +315,8 @@ Attributen van objecttype Instructieregel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6f20ada6-28e9-4358-9b66-1575021ee431](https://gemmaonline.nl/index.php/GEMMA/id-6f20ada6-28e9-4358-9b66-1575021ee431) |
     | gemma_definitie | De beschrijving van een regel met juridische werkingskracht. Een regel betreft binnen de Omgevingswet veelal activiteiten, en/of normen en/of functies en/of beperkingengebieden. |
     | gemma_toelichting | [https://geonovum.github.io/TPOD/CIMOW/CIMOW\_v2.1.0.pdf](https://geonovum.github.io/TPOD/CIMOW/CIMOW\_v2.1.0.pdf) |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Juridische Regel
 
@@ -351,7 +358,8 @@ Attributen van objecttype Juridische Regel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-71c5f929-bbab-484f-96c0-cc7a57c9dcf1](https://gemmaonline.nl/index.php/GEMMA/id-71c5f929-bbab-484f-96c0-cc7a57c9dcf1) |
     | gemma_definitie | Omgevingswaarde of een omgevingsnorm, met een normatief karakter, die beschreven worden middels normwaarden. Een normwaarde kan kwalitatief of kwantitatief zijn. |
     | gemma_toelichting | Een norm kan bestaan uit meerdere normwaarden, die dan veelal afzonderlijk gelden voor aparte gebieden. Bijvoorbeeld: de norm maximum bouwhoogte bestaat uit twee normwaarden: # maximum bouwhoogte 10 meter geldt voor een aantal locaties; # maximum bouwhoogte 12 meter geldt voor een aantal andere locaties. Een juridische regel geeft de norm als geheel werkingskracht (niet de individuele normwaarden). |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Norm
 
@@ -387,7 +395,8 @@ Attributen van objecttype Norm
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-17f80cfc-0137-4608-9977-eb645ae88729](https://gemmaonline.nl/index.php/GEMMA/id-17f80cfc-0137-4608-9977-eb645ae88729) |
     | gemma_definitie | Een van de kwantitatieve of kwalitatieve waarden van een norm. De normwaarde geeft aan wat de specifieke kwantitatieve of kwalitatieve eisen zijn, inclusief de toewijzing ervan aan de specifieke locatie(s) waar de normwaarde voor geldt. |
     | gemma_toelichting | Een gegevensgroeptype is geen object. Het is een apart type modelelement om een groep van kenmerken in onder te brengen, te weten de beschrijving van de normwaarde, de waarde zelf en de locatie waarvoor deze geldt. |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Normwaarde
 
@@ -425,7 +434,8 @@ Attributen van objecttype Normwaarde
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bbf6bcce-f2dc-4b8d-95a8-561abd7c1d76](https://gemmaonline.nl/index.php/GEMMA/id-bbf6bcce-f2dc-4b8d-95a8-561abd7c1d76) |
     | gemma_definitie | Een norm over de fysieke leefomgeving die in een kwantitatieve of kwalitatieve waarde wordt uitgedrukt en geen omgevingswaarde is. |
     | gemma_toelichting | Bijvoorbeeld: maximum bouwhoogte, maximum aantal parkeerplaatsen, maximum geluidbelasting, maximum aantal bezoekers Alle omgevingsnormen hebben als herkomst omgevingsdocumenten. De Omgevingsnorm is niet de regel zelf. De regel beschrijft wat er juridisch geldt voor dit object. De juridische tekst waarin dit object genoemd is, is te vinden in de juridische regel, en niet in dit object. |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Omgevingsnorm
 
@@ -462,7 +472,8 @@ Attributen van objecttype Omgevingsnorm
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7685ae20-7bed-4f7e-95fd-3499b35a6ef9](https://gemmaonline.nl/index.php/GEMMA/id-7685ae20-7bed-4f7e-95fd-3499b35a6ef9) |
     | gemma_definitie | Een norm die voor (een onderdeel van) de fysieke leefomgeving de gewenste staat of kwaliteit, de toelaatbare belasting door activiteiten en/of de toelaatbare concentratie of depositie van stoffen als beleidsdoel vastlegt. |
     | gemma_toelichting | Bijvoorbeeld: streefwaarden of maximaal toelaatbare waarden voor luchtkwaliteit, kwaliteit van oppervlaktewater, grondwater of zwemwater. Alle omgevingswaarden hebben als herkomst omgevingsdocumenten. Omgevingswaarden worden uitgedrukt in meetbare of berekenbare eenheden of anderszins in objectieve termen. Een omgevingswaarde is bindend voor de overheid die de omgevingswaarde heeft vastgesteld en heeft geen rechtstreekse werking voor anderen. Omgevingswaarden zijn een concretisering van de maatschappelijke doelen die met de Omgevingswet worden nagestreefd. Zij hebben betrekking op de hoedanigheid en eigenschappen van de fysieke leefomgeving (de staat, kwaliteit of inrichting van de omgeving). Omgevingswaarden dienen als referentiekader bij de inzet van instrumenten en bevoegdheden van de overheid. De Omgevingswaarde is niet de regel zelf. De regel beschrijft wat er juridisch geldt voor dit object. De juridische tekst waarin dit object genoemd is, is te vinden in de juridische regel, en niet in dit object. |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://wetgeving.omgevingswet.overheid.nl/wetgeving/id/concept/Omgevingswaarde](http://wetgeving.omgevingswet.overheid.nl/wetgeving/id/concept/Omgevingswaarde) |
 
 Attributen van objecttype Omgevingswaarde
 
@@ -499,7 +510,8 @@ Attributen van objecttype Omgevingswaarde
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6ab6802e-9485-43d1-be15-46db4b9c8a0d](https://gemmaonline.nl/index.php/GEMMA/id-6ab6802e-9485-43d1-be15-46db4b9c8a0d) |
     | gemma_definitie | De beschrijving van een juridische regel gericht op een gestelde omgevingswaarde. Het betreft hier een juridische regel die verplichtingen oplegt aan het bevoegd gezag dat deze regel opstelt. Een omgevingswaarderegel is alleen gericht op een Omgevingswaarde (eventueel meerdere). |
     | gemma_toelichting | Het betreft hier een algemeen geldende regel met directe werking voor eenieder. Anders gezegd, deze regels gelden voor eenieder in Nederland, inclusief voor de bevoegde gezagen zelf. |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Omgevingswaarderegel
 
@@ -536,7 +548,8 @@ Attributen van objecttype Omgevingswaarderegel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1c3ee208-9d74-45ba-9836-3f3ea165cd74](https://gemmaonline.nl/index.php/GEMMA/id-1c3ee208-9d74-45ba-9836-3f3ea165cd74) |
     | gemma_definitie | Een Juridische regel die voor eenieder werking heeft |
     | gemma_toelichting | Het betreft hier een algemeen geldende regel met directe werking voor eenieder. Anders gezegd, deze regels gelden voor eenieder in Nederland, inclusief voor de bevoegde gezagen zelf. |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Regel voor Iedereen
 
@@ -572,7 +585,8 @@ Attributen van objecttype Regel voor Iedereen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Thema
 

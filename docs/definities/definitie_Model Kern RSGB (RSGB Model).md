@@ -113,7 +113,8 @@ Het model 'Model Kern RSGB' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aantekening
 
@@ -155,7 +156,8 @@ Attributen van objecttype Aantekening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AdresBuitenland
 
@@ -200,7 +202,8 @@ Attributen van objecttype AdresBuitenland
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-af282ab4-d6c4-4a5f-8126-db9b70cff048](https://gemmaonline.nl/index.php/GEMMA/id-af282ab4-d6c4-4a5f-8126-db9b70cff048) |
     | gemma_definitie | Een briefadres is een adres waar door de overheid verzonden stukken voor een persoon in ontvangst wordt genomen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Briefadres
 
@@ -243,7 +246,8 @@ Attributen van objecttype Briefadres
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5f589328-3e58-4117-99c2-8ef7f020c0df](https://gemmaonline.nl/index.php/GEMMA/id-5f589328-3e58-4117-99c2-8ef7f020c0df) |
     | gemma_definitie | De hoedanigheid van tot een bepaalde natie te behoren.<br>Het wettelijk onderdaan zijn van een bepaalde staat (staatsburgerschap).<br>Nationale oorsprong.<br>De rechtsverhouding tussen de betrokkene en de staat. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://purl.stelselcatalogus.nl/mkg/brp/630c5f8f-7714-4cfa-b8e8-6c04a06a15ee](https://purl.stelselcatalogus.nl/mkg/brp/630c5f8f-7714-4cfa-b8e8-6c04a06a15ee) |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q231002](http://www.wikidata.org/entity/Q231002) |
 
 Attributen van objecttype Nationaliteit
 
@@ -287,7 +291,8 @@ Attributen van objecttype Nationaliteit
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ced72a4a-9aa5-485a-8535-206b97fd494f](https://gemmaonline.nl/index.php/GEMMA/id-ced72a4a-9aa5-485a-8535-206b97fd494f) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onbestemd Adres
 
@@ -330,7 +335,8 @@ Attributen van objecttype Onbestemd Adres
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b84fbae7-cecd-4c24-96cb-427a00d862c6](https://gemmaonline.nl/index.php/GEMMA/id-b84fbae7-cecd-4c24-96cb-427a00d862c6) |
     | gemma_definitie | Een KADASTRALE ONROERENDE ZAAK dat een aandeel is in de<br>goederen die in de splitsing zijn betrokken, dat de bevoegdheid omvat tot het uitsluitend gebruik van bepaalde gedeelten van het gebouw die blijkens hun inrichting bestemd zijn of worden om als afzonderlijk geheel te worden<br>gebruikt (art. 5:106 lid 4 BW). |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Appartementsrecht
 
@@ -365,7 +371,8 @@ Attributen van objecttype Appartementsrecht
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1b771d9e-6208-4916-86ed-a88a79cac648](https://gemmaonline.nl/index.php/GEMMA/id-1b771d9e-6208-4916-86ed-a88a79cac648) |
     | gemma_definitie | Het recht op een stuk grond of op een gebouw met toebehoren op de daarbij behorende grond met toebehoren is gesplitst in appartementsrechten. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Appartementsrechtsplitsing
 
@@ -402,7 +409,8 @@ Attributen van objecttype Appartementsrechtsplitsing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype BegroeidTerreindeel
 
@@ -448,7 +456,8 @@ Attributen van objecttype BegroeidTerreindeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebied
 
@@ -490,7 +499,8 @@ Attributen van objecttype Gebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype FunctioneelGebied
 
@@ -531,7 +541,8 @@ Attributen van objecttype FunctioneelGebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebouwinstallatie
 
@@ -574,7 +585,8 @@ Attributen van objecttype Gebouwinstallatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-2515abf4-dea2-44eb-8886-c90c1ab42069](https://gemmaonline.nl/index.php/GEMMA/id-2515abf4-dea2-44eb-8886-c90c1ab42069) |
     | gemma_definitie | Een duurzame samenlevingsvorm van een of meer natuurlijke personen binnen een VERBLIJFSOBJECT, STANDPLAATS of LIGPLAATS. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q259059](http://www.wikidata.org/entity/Q259059) |
 
 Attributen van objecttype Huishouden
 
@@ -616,7 +628,8 @@ Attributen van objecttype Huishouden
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inrichtingselement
 
@@ -660,7 +673,8 @@ Attributen van objecttype Inrichtingselement
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0fd3695d-aa71-4f35-a8bf-7886c70e0ed8](https://gemmaonline.nl/index.php/GEMMA/id-0fd3695d-aa71-4f35-a8bf-7886c70e0ed8) |
     | gemma_definitie | Een KADASTRALE ONROERENDE ZAAK dat een kadastraal geïdentificeerd en met kadastrale grenzen begrensd deel van het Nederlands grondgebied betreft (art. 1 lid 1 Kadasterwet). |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://brk.basisregistraties.overheid.nl/def/brk#Perceel](http://brk.basisregistraties.overheid.nl/def/brk#Perceel)<br>[https://purl.stelselcatalogus.nl/mkg/brk/b9fd1c65-1d17-4129-a237-3d00a1667312](https://purl.stelselcatalogus.nl/mkg/brk/b9fd1c65-1d17-4129-a237-3d00a1667312) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KadastraalPerceel
 
@@ -701,7 +715,8 @@ Attributen van objecttype KadastraalPerceel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-8155eb9b-eb9e-4eec-a850-80c185983a9f](https://gemmaonline.nl/index.php/GEMMA/id-8155eb9b-eb9e-4eec-a850-80c185983a9f) |
     | gemma_definitie | Een geregistreerd goed waarvoor bij overdracht of vestiging van rechten inschrijving in de openbare registers van het Kadaster is vereist zijnde een KADASTRAAL PERCEEL of een APPARTEMENTSRECHT. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KadastraleOnroerendeZaak
 
@@ -754,7 +769,8 @@ Attributen van objecttype KadastraleOnroerendeZaak
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e1371e07-969e-4a34-be81-0a23ffd541dd](https://gemmaonline.nl/index.php/GEMMA/id-e1371e07-969e-4a34-be81-0a23ffd541dd) |
     | gemma_definitie | Een INGEZETENE of NIET-INGEZETENE |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype IngeschrevenPersoon
 
@@ -813,7 +829,8 @@ Attributen van objecttype IngeschrevenPersoon
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6c7ed209-0c32-432f-b6cd-32a0a1505a4e](https://gemmaonline.nl/index.php/GEMMA/id-6c7ed209-0c32-432f-b6cd-32a0a1505a4e) |
     | gemma_definitie | Aanduiding van het feit, genoemd in een Stuk, dat betrekking heeft op een onroerende zaak en dat gevolgen kan hebben voor de uitoefening van rechten op de onroerende zaak. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KadastraleOnroerendeZaakAantekening
 
@@ -853,7 +870,8 @@ Attributen van objecttype KadastraleOnroerendeZaakAantekening
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c5e5f4f9-5bb6-4a9f-816b-e41abc770e86](https://gemmaonline.nl/index.php/GEMMA/id-c5e5f4f9-5bb6-4a9f-816b-e41abc770e86) |
     | gemma_definitie | Een individueel menselijk wezen, ingeschreven in het Nederlands Bevolkingsregister. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ingezetene
 
@@ -895,7 +913,8 @@ Attributen van objecttype Ingezetene
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kunstwerkdeel
 
@@ -940,7 +959,8 @@ Attributen van objecttype Kunstwerkdeel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-82773f8d-3aa1-4e1f-b6de-9284a1851960](https://gemmaonline.nl/index.php/GEMMA/id-82773f8d-3aa1-4e1f-b6de-9284a1851960) |
     | gemma_definitie | Een verband tussen één of meer personen met voldoende mate van zelfstandigheid, inbreng van arbeid of middelen, winstoogmerk en extern optreden (i.g.v. een onderneming) dan wel een in een organisatorisch verband, dat toebehoort aan een niet-natuurlijk persoon welke registratieplichtig is, uitgeoefende activiteit die niet valt onder de criteria voor onderneming of bedrijfsmatigheid welke adresseerbaar is middels ofwel een vestiging ofwel het adres van een bepaalde vertegenwoordiger (i.g.v. een niet-ondernemings-activiteit). |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MaatschappelijkeActiviteit
 
@@ -987,7 +1007,8 @@ Attributen van objecttype MaatschappelijkeActiviteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OnbegroeidTerreindeel
 
@@ -1032,7 +1053,8 @@ Attributen van objecttype OnbegroeidTerreindeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OndersteunendWaterdeel
 
@@ -1075,7 +1097,8 @@ Attributen van objecttype OndersteunendWaterdeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OndersteunendWegdeel
 
@@ -1123,7 +1146,8 @@ Attributen van objecttype OndersteunendWegdeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Overbruggingsdeel
 
@@ -1168,7 +1192,8 @@ Attributen van objecttype Overbruggingsdeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OverigBenoemdTerrein
 
@@ -1205,7 +1230,8 @@ Attributen van objecttype OverigBenoemdTerrein
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-cd27cd50-1721-4870-a292-ea0f24d1ada4](https://gemmaonline.nl/index.php/GEMMA/id-cd27cd50-1721-4870-a292-ea0f24d1ada4) |
     | gemma_definitie | Een INGESCHREVEN PERSOON of ANDER NATUURLIJK PERSOON |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q154954](http://www.wikidata.org/entity/Q154954) |
 
 Attributen van objecttype NatuurlijkPersoon
 
@@ -1265,7 +1291,8 @@ Attributen van objecttype NatuurlijkPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OverigBouwwerk
 
@@ -1310,7 +1337,8 @@ Attributen van objecttype OverigBouwwerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OverigGebouwdObject
 
@@ -1348,7 +1376,8 @@ Attributen van objecttype OverigGebouwdObject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6eaed538-bcc5-4648-b0f2-4c5095b9f514](https://gemmaonline.nl/index.php/GEMMA/id-6eaed538-bcc5-4648-b0f2-4c5095b9f514) |
     | gemma_definitie | Een INGESCHREVEN NIET-NATUURLIJK PERSOON of een ANDER BUITENLANDS NIET-NATUURLIJK PERSOON |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype NietNatuurlijkPersoon
 
@@ -1397,7 +1426,8 @@ Attributen van objecttype NietNatuurlijkPersoon
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-900a1db0-0009-453f-a000-4d382bcc367d](https://gemmaonline.nl/index.php/GEMMA/id-900a1db0-0009-453f-a000-4d382bcc367d) |
     | gemma_definitie | Een door de gemeenteraad als zodanig toegekende aanduiding van een overig gebouwd object of een overig benoemd terrein. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OverigeAdresseerbaarObjectAanduiding
 
@@ -1433,7 +1463,8 @@ Attributen van objecttype OverigeAdresseerbaarObjectAanduiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OverigeScheiding
 
@@ -1479,7 +1510,8 @@ Attributen van objecttype OverigeScheiding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bd460a48-7720-465d-b12b-c15097ec620c](https://gemmaonline.nl/index.php/GEMMA/id-bd460a48-7720-465d-b12b-c15097ec620c) |
     | gemma_definitie | Een document dat vereist is voor reizen naar het buitenland |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2616578](http://www.wikidata.org/entity/Q2616578) |
 
 Attributen van objecttype Reisdocument
 
@@ -1522,7 +1554,8 @@ Attributen van objecttype Reisdocument
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Scheiding
 
@@ -1567,7 +1600,8 @@ Attributen van objecttype Scheiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Spoor
 
@@ -1609,7 +1643,8 @@ Attributen van objecttype Spoor
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-cad45b80-14d3-4a0c-a906-0c1614dc9570](https://gemmaonline.nl/index.php/GEMMA/id-cad45b80-14d3-4a0c-a906-0c1614dc9570) |
     | gemma_definitie | Een NATUURLIJK PERSOON of een NIET-NATUURLIJK PERSOON |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q3778211](http://www.wikidata.org/entity/Q3778211) |
 
 Attributen van objecttype Rechtspersoon
 
@@ -1655,7 +1690,8 @@ Attributen van objecttype Rechtspersoon
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-429cbd2f-a86d-49d9-9c8a-0de67a7e7d3e](https://gemmaonline.nl/index.php/GEMMA/id-429cbd2f-a86d-49d9-9c8a-0de67a7e7d3e) |
     | gemma_definitie | Een TENAAMSTELLING vormt de relatie tussen een Recht en een Persoon en geeft aan welk recht, met uitzondering van hypotheek en beslag, door een Persoon wordt uitgeoefend op een Kadastraal object. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Tenaamstelling
 
@@ -1698,7 +1734,8 @@ Attributen van objecttype Tenaamstelling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Tunneldeel
 
@@ -1740,7 +1777,8 @@ Attributen van objecttype Tunneldeel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b403d1ab-a0ee-4ca0-befa-01bbc54bf403](https://gemmaonline.nl/index.php/GEMMA/id-b403d1ab-a0ee-4ca0-befa-01bbc54bf403) |
     | gemma_definitie | Een gebouw of complex van gebouwen waar duurzame uitoefening van de activiteiten van een onderneming of rechtspersoon plaatsvindt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://purl.stelselcatalogus.nl/mkg/hr/0ab1a445-74b5-464b-821b-f2b3048c5a31](https://purl.stelselcatalogus.nl/mkg/hr/0ab1a445-74b5-464b-821b-f2b3048c5a31) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vestiging
 
@@ -1788,7 +1826,8 @@ Attributen van objecttype Vestiging
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vegetatieobject
 
@@ -1831,7 +1870,8 @@ Attributen van objecttype Vegetatieobject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waterdeel
 
@@ -1874,7 +1914,8 @@ Attributen van objecttype Waterdeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wegdeel
 
@@ -1926,7 +1967,8 @@ Attributen van objecttype Wegdeel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-fd0e38fd-ce78-454e-9d27-268a9e15ca40](https://gemmaonline.nl/index.php/GEMMA/id-fd0e38fd-ce78-454e-9d27-268a9e15ca40) |
     | gemma_definitie | Rechtsgrond op basis waarvan men bevoegd is in een land te verblijven.<br>Opmerkingen obv Key2Burgerzaken:<br>De verblijfstitel heeft een ingangs- en vervaldatum, datum geldig en een opname datum<br>RSGB3.0 onderkent alleen Datum einde en Datum ingang. Dat is onvoldoende om volgorde en geldigheid in tijd correct te bepalen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verblijfstitel
 
@@ -1967,7 +2009,8 @@ Attributen van objecttype Verblijfstitel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-8047febd-3ee4-4a35-83ce-5f538c607446](https://gemmaonline.nl/index.php/GEMMA/id-8047febd-3ee4-4a35-83ce-5f538c607446) |
     | gemma_definitie | Aanduiding van afzonderlijke elementen (delen van het object, bijzondere waarderelevante factoren) die voor de onderbouwing van de vastgestelde waarde van belang zijn. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype WOZ-deelobject
 
@@ -2007,7 +2050,8 @@ Attributen van objecttype WOZ-deelobject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3f1aeea3-a5a8-4df6-af1e-51d5ef4ad32f](https://gemmaonline.nl/index.php/GEMMA/id-3f1aeea3-a5a8-4df6-af1e-51d5ef4ad32f) |
     | gemma_definitie | De onroerende zaak waarvan op grond van de Wet WOZ de waarde moet worden bepaald en vastgesteld. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://purl.stelselcatalogus.nl/mkg/woz/0266491b-bfa6-41a7-ae08-e2b637d44fd6](https://purl.stelselcatalogus.nl/mkg/woz/0266491b-bfa6-41a7-ae08-e2b637d44fd6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype WOZ-object
 
@@ -2052,7 +2096,8 @@ Attributen van objecttype WOZ-object
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype WOZ-Waarde
 
@@ -2091,7 +2136,8 @@ Attributen van objecttype WOZ-Waarde
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-671ec5bd-e8ac-44d7-8a01-cc9b439c6c5f](https://gemmaonline.nl/index.php/GEMMA/id-671ec5bd-e8ac-44d7-8a01-cc9b439c6c5f) |
     | gemma_definitie | Het eigendom van, of een beperkt recht van een natuurlijk of niet-natuurlijk persoon (PERSOON) op, een onroerende zaak (met uitzondering van hypotheken en beslagen). |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ZakelijkRecht
 
@@ -2131,7 +2177,8 @@ Attributen van objecttype ZakelijkRecht
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0f33d06b-3e1f-4693-87af-2a5a9b739219](https://gemmaonline.nl/index.php/GEMMA/id-0f33d06b-3e1f-4693-87af-2a5a9b739219) |
     | gemma_definitie | Een zekerheidsrecht is een beperkt recht (hypotheek) of een beperking (beslag). |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zekerheidsrecht
 

@@ -77,7 +77,8 @@ Het model 'Reden aanvraag' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Andere reden afwijkende startdatum
 
@@ -113,7 +114,8 @@ Attributen van objecttype Andere reden afwijkende startdatum
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Andere reden verzoek
 
@@ -150,7 +152,8 @@ Attributen van objecttype Andere reden verzoek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Diensten::Aanvraag
 
@@ -185,7 +188,8 @@ Attributen van objecttype Diensten::Aanvraag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Diensten::Aanvraag levensonderhoud
 
@@ -220,7 +224,8 @@ Attributen van objecttype Diensten::Aanvraag levensonderhoud
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopt betaald werk
 
@@ -269,7 +274,8 @@ Attributen van objecttype Gestopt betaald werk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopt of verkocht eigen bedrijf
 
@@ -309,7 +315,8 @@ Attributen van objecttype Gestopt of verkocht eigen bedrijf
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopte bijstanduitkering
 
@@ -348,7 +355,8 @@ Attributen van objecttype Gestopte bijstanduitkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopte detentie
 
@@ -388,7 +396,8 @@ Attributen van objecttype Gestopte detentie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopte of verlaagde alimentatie
 
@@ -428,7 +437,8 @@ Attributen van objecttype Gestopte of verlaagde alimentatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopte studiefinanciering
 
@@ -465,7 +475,8 @@ Attributen van objecttype Gestopte studiefinanciering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopte uitkering
 
@@ -514,7 +525,8 @@ Attributen van objecttype Gestopte uitkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ingang bijstandsuitkering
 
@@ -553,7 +565,8 @@ Attributen van objecttype Ingang bijstandsuitkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Levenssituatie::Levenssituatie
 
@@ -588,7 +601,8 @@ Attributen van objecttype Levenssituatie::Levenssituatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opname instelling
 
@@ -625,7 +639,8 @@ Attributen van objecttype Opname instelling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Overleden partner
 
@@ -663,7 +678,8 @@ Attributen van objecttype Overleden partner
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reden aanvraag
 
@@ -700,7 +716,8 @@ Attributen van objecttype Reden aanvraag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reden aanvraag Levensonderhoud
 
@@ -740,7 +757,8 @@ Attributen van objecttype Reden aanvraag Levensonderhoud
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reden afwijkende startdatum
 
@@ -778,7 +796,8 @@ Attributen van objecttype Reden afwijkende startdatum
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verbroken relatie
 
@@ -817,7 +836,8 @@ Attributen van objecttype Verbroken relatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vertrek uit asielzoekerscentrum
 
@@ -857,7 +877,8 @@ Attributen van objecttype Vertrek uit asielzoekerscentrum
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wachten beslissing instantie
 
@@ -893,7 +914,8 @@ Attributen van objecttype Wachten beslissing instantie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wachten DigiD
 

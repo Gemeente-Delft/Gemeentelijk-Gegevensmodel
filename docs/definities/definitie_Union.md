@@ -54,7 +54,8 @@ Het model 'Union' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MultiPuntLijn(Multi)Vlak
 

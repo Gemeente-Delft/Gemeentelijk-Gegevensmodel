@@ -67,7 +67,8 @@ De enumeratie Boolean heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Gezinsrelatie
@@ -110,7 +111,8 @@ De enumeratie Gezinsrelatie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Huishoudensoort
@@ -149,7 +151,8 @@ De enumeratie Huishoudensoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### aanduidingEigenaarGebruiker
@@ -188,7 +191,8 @@ De enumeratie aanduidingEigenaarGebruiker heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### aanduidingInhoudingVermissingReisdocument
@@ -225,7 +229,8 @@ De enumeratie aanduidingInhoudingVermissingReisdocument heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### aangever
@@ -266,7 +271,8 @@ De enumeratie aangever heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### burgelijkeStaat
@@ -307,7 +313,8 @@ De enumeratie burgelijkeStaat heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### adelijkeTitel
@@ -353,7 +360,8 @@ De enumeratie adelijkeTitel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### bouwkundigeBestemming
@@ -474,7 +482,8 @@ De enumeratie bouwkundigeBestemming heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### bronAdresBuitenland
@@ -509,7 +518,8 @@ De enumeratie bronAdresBuitenland heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### codeExploitant
@@ -552,7 +562,8 @@ De enumeratie codeExploitant heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### functieOndersteunendWegdeel
@@ -587,7 +598,8 @@ De enumeratie functieOndersteunendWegdeel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### functieSpoor
@@ -624,7 +636,8 @@ De enumeratie functieSpoor heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### functieWeg
@@ -679,7 +692,8 @@ De enumeratie functieWeg heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### functieWegPlus
@@ -727,7 +741,8 @@ De enumeratie functieWegPlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### fysiekVoorkomenBegroeidTerrein
@@ -786,7 +801,8 @@ De enumeratie fysiekVoorkomenBegroeidTerrein heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### fysiekVoorkomenBegroeidTerreinPlus
@@ -864,7 +880,8 @@ De enumeratie fysiekVoorkomenBegroeidTerreinPlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### fysiekVoorkomenOnbegroeidTerrein
@@ -907,7 +924,8 @@ De enumeratie fysiekVoorkomenOnbegroeidTerrein heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### fysiekVoorkomenOnbegroeidTerreinPlus
@@ -968,7 +986,8 @@ De enumeratie fysiekVoorkomenOnbegroeidTerreinPlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### fysiekVoorkomenOndersteunendWegdeel
@@ -1009,7 +1028,8 @@ De enumeratie fysiekVoorkomenOndersteunendWegdeel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### fysiekVoorkomenOndersteunendWegdeelPlus
@@ -1113,7 +1133,8 @@ De enumeratie fysiekVoorkomenOndersteunendWegdeelPlus heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### fysiekVoorkomenWeg
@@ -1154,7 +1175,8 @@ De enumeratie fysiekVoorkomenWeg heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### fysiekVoorkomenWegPlus
@@ -1226,7 +1248,8 @@ De enumeratie fysiekVoorkomenWegPlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### gebruiksdoel
@@ -1272,7 +1295,8 @@ De enumeratie gebruiksdoel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### geslacht
@@ -1309,7 +1333,8 @@ De enumeratie geslacht heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### inwinningsmethodeOppervlakte
@@ -1350,7 +1375,8 @@ De enumeratie inwinningsmethodeOppervlakte heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### inwinningsmethodeGeometrie
@@ -1396,7 +1422,8 @@ De enumeratie inwinningsmethodeGeometrie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### naamgebruik
@@ -1433,7 +1460,8 @@ De enumeratie naamgebruik heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### ontsluitingswijzeVerdieping
@@ -1471,7 +1499,8 @@ De enumeratie ontsluitingswijzeVerdieping heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### predicaat
@@ -1510,7 +1539,8 @@ De enumeratie predicaat heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### redenEindeRelatie
@@ -1551,7 +1581,8 @@ De enumeratie redenEindeRelatie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### redenWijzigingAdres
@@ -1590,7 +1621,8 @@ De enumeratie redenWijzigingAdres heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### soortBewind
@@ -1625,7 +1657,8 @@ De enumeratie soortBewind heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### soortBijzondereRechtstoestandNatuurlijkPersoon
@@ -1661,7 +1694,8 @@ De enumeratie soortBijzondereRechtstoestandNatuurlijkPersoon heeft de volgende k
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### soortBijzondereRechtstoestandNietNatuurlijkPersoon
@@ -1696,7 +1730,8 @@ De enumeratie soortBijzondereRechtstoestandNietNatuurlijkPersoon heeft de volgen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### soortGebruik
@@ -1739,7 +1774,8 @@ De enumeratie soortGebruik heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### soortMigratie
@@ -1774,7 +1810,8 @@ De enumeratie soortMigratie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### soortPubliekrechtelijkRechtsvorm
@@ -1827,7 +1864,8 @@ De enumeratie soortPubliekrechtelijkRechtsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### soortRechtsvorm
@@ -1889,7 +1927,8 @@ De enumeratie soortRechtsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### soortWoonobject
@@ -1929,7 +1968,8 @@ De enumeratie soortWoonobject heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusWOZ-Beschikking
@@ -1980,7 +2020,8 @@ De enumeratie statusWOZ-Beschikking heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusGeoObject
@@ -2016,7 +2057,8 @@ De enumeratie statusGeoObject heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### StatLigplaatsStandplaats
@@ -2053,7 +2095,8 @@ De enumeratie StatLigplaatsStandplaats heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusNummeraanduiding
@@ -2090,7 +2133,8 @@ De enumeratie statusNummeraanduiding heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusOpenbareRuimte
@@ -2127,7 +2171,8 @@ De enumeratie statusOpenbareRuimte heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusPand
@@ -2184,7 +2229,8 @@ De enumeratie statusPand heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusVerblijfsobject
@@ -2230,7 +2276,8 @@ De enumeratie statusVerblijfsobject heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusVoortgangBouw
@@ -2277,7 +2324,8 @@ De enumeratie statusVoortgangBouw heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusWoonplaats
@@ -2314,7 +2362,8 @@ De enumeratie statusWoonplaats heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### statusWOZ(Deel)Object
@@ -2351,7 +2400,8 @@ De enumeratie statusWOZ(Deel)Object heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeOverbrugging
@@ -2391,7 +2441,8 @@ De enumeratie typeOverbrugging heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringAppartementsrechtsplitsing
@@ -2429,7 +2480,8 @@ De enumeratie typeringAppartementsrechtsplitsing heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringFunctie
@@ -2518,7 +2570,8 @@ De enumeratie typeringFunctie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringFunctionaris
@@ -2561,7 +2614,8 @@ De enumeratie typeringFunctionaris heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringFunctioneelGebied
@@ -2632,7 +2686,8 @@ De enumeratie typeringFunctioneelGebied heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringGebouwinstallatie
@@ -2668,7 +2723,8 @@ De enumeratie typeringGebouwinstallatie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringIngeschrevenNietNatuurlijkPersoon
@@ -2708,7 +2764,8 @@ De enumeratie typeringIngeschrevenNietNatuurlijkPersoon heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringInrichtingselement
@@ -2762,7 +2819,8 @@ De enumeratie typeringInrichtingselement heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringKunstwerk
@@ -2814,7 +2872,8 @@ De enumeratie typeringKunstwerk heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringInrichtingselementPlus
@@ -2962,7 +3021,8 @@ De enumeratie typeringInrichtingselementPlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeObjectcode
@@ -3004,7 +3064,8 @@ De enumeratie typeObjectcode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringOndersteunendWater
@@ -3041,7 +3102,8 @@ De enumeratie typeringOndersteunendWater heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringOpenbareRuimte
@@ -3095,7 +3157,8 @@ De enumeratie typeringOpenbareRuimte heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringOverbruggingsdeel
@@ -3133,7 +3196,8 @@ De enumeratie typeringOverbruggingsdeel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringOverigBouwwerk
@@ -3178,7 +3242,8 @@ De enumeratie typeringOverigBouwwerk heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringOverigeScheiding
@@ -3213,7 +3278,8 @@ De enumeratie typeringOverigeScheiding heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringScheiding
@@ -3252,7 +3318,8 @@ De enumeratie typeringScheiding heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringVegetatieobject
@@ -3289,7 +3356,8 @@ De enumeratie typeringVegetatieobject heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringWater
@@ -3326,7 +3394,8 @@ De enumeratie typeringWater heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringWaterPlus
@@ -3382,7 +3451,8 @@ De enumeratie typeringWaterPlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### typeringZekerheidsrecht
@@ -3417,7 +3487,8 @@ De enumeratie typeringZekerheidsrecht heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### INDIC
@@ -3452,6 +3523,7 @@ De enumeratie INDIC heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

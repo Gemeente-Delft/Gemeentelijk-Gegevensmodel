@@ -65,7 +65,8 @@ De enumeratie BrutoNettoInkomsten heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdSrtInkomstenverhouding
@@ -146,7 +147,8 @@ De enumeratie CdSrtInkomstenverhouding heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdSzWet
@@ -231,7 +233,8 @@ De enumeratie CdSzWet heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdUitkeringsperiode
@@ -274,7 +277,8 @@ De enumeratie CdUitkeringsperiode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeSoortVrijlating
@@ -310,7 +314,8 @@ De enumeratie CodeSoortVrijlating heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Inkomstencomponenttype
@@ -355,7 +360,8 @@ De enumeratie Inkomstencomponenttype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### InkomstensoortAlimentatie
@@ -392,7 +398,8 @@ De enumeratie InkomstensoortAlimentatie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### InkomstensoortBetaaldWerk
@@ -427,7 +434,8 @@ De enumeratie InkomstensoortBetaaldWerk heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### InkomstensoortPensioen
@@ -466,7 +474,8 @@ De enumeratie InkomstensoortPensioen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### InkomstensoortStudiefinanciering
@@ -501,7 +510,8 @@ De enumeratie InkomstensoortStudiefinanciering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### JsonRuledGroupType
@@ -537,7 +547,8 @@ De enumeratie JsonRuledGroupType heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Onderhoudsplichttype
@@ -572,7 +583,8 @@ De enumeratie Onderhoudsplichttype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SoortContract
@@ -610,6 +622,7 @@ De enumeratie SoortContract heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

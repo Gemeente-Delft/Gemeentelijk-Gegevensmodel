@@ -618,7 +618,8 @@ Het model 'Model IMBOR' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Aansluitput](http://data.gwsw.nl/1.6/totaal/Aansluitput) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aansluitput
 
@@ -653,7 +654,8 @@ Attributen van objecttype Aansluitput
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/58ef1415-6acb-412b-9c3e-e390bb2ae3b3](https://data.crow.nl/imbor/def/58ef1415-6acb-412b-9c3e-e390bb2ae3b3) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afvalbak
 
@@ -693,7 +695,8 @@ Attributen van objecttype Afvalbak
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-10c774ed-95dc-4186-b425-c19c187b90ff](https://gemmaonline.nl/index.php/GEMMA/id-10c774ed-95dc-4186-b425-c19c187b90ff) |
     | gemma_definitie | Object met een permanent karakter dat dient om iets in te bergen of te verzamelen. (bron: definities.geostandaarden.nl)<br>Synoniemen: Bak |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6b54fe2f-9897-47da-863c-5a931e89b2de](https://data.crow.nl/imbor/def/6b54fe2f-9897-47da-863c-5a931e89b2de) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bak
 
@@ -747,7 +750,8 @@ Attributen van objecttype Bak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b472a288-49f0-4c25-8895-ca6928326ac4](https://data.crow.nl/imbor/def/b472a288-49f0-4c25-8895-ca6928326ac4) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bank
 
@@ -783,7 +787,8 @@ Attributen van objecttype Bank
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7866576d-8cb5-495b-a2f4-2b56393ee7b5](https://gemmaonline.nl/index.php/GEMMA/id-7866576d-8cb5-495b-a2f4-2b56393ee7b5) |
     | gemma_definitie | Verzamelobject - niveau 1 |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Beheerobject
 
@@ -852,7 +857,8 @@ Attributen van objecttype Beheerobject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Bemalingsgebied](http://data.gwsw.nl/1.6/totaal/Bemalingsgebied) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bemalingsgebied
 
@@ -887,7 +893,8 @@ Attributen van objecttype Bemalingsgebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Bergingsbassin](http://data.gwsw.nl/1.6/totaal/Bergingsbassin) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bergingsbassin
 
@@ -923,7 +930,8 @@ Attributen van objecttype Bergingsbassin
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/83a942f7-5291-42f0-afb1-9a57d0fb2f15](https://data.crow.nl/imbor/def/83a942f7-5291-42f0-afb1-9a57d0fb2f15) |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q10884](http://www.wikidata.org/entity/Q10884) |
 
 Attributen van objecttype Boom
 
@@ -984,7 +992,8 @@ Attributen van objecttype Boom
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4cf7e8b5-f178-409c-859e-d7ce7a04e222](https://gemmaonline.nl/index.php/GEMMA/id-4cf7e8b5-f178-409c-859e-d7ce7a04e222) |
     | gemma_definitie | Paneel waarop (statische) informatie wordt afgebeeld, verwoord in tekst, pictogram of code. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/40bd01ed-180a-4644-ab10-4c94c891a452](https://data.crow.nl/imbor/def/40bd01ed-180a-4644-ab10-4c94c891a452) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bord
 
@@ -1035,7 +1044,8 @@ Attributen van objecttype Bord
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-07e99170-0c7d-414a-b64e-85375a9e1c9b](https://gemmaonline.nl/index.php/GEMMA/id-07e99170-0c7d-414a-b64e-85375a9e1c9b) |
     | gemma_definitie | Met de aarde verbonden duurzaam bouwwerk, dat niet valt onder de definities van een pand of kunstwerk (bron: definities.geostandaarden.nl) |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ffa16bb2-fa5a-49f1-b3e8-794499b02785](https://data.crow.nl/imbor/def/ffa16bb2-fa5a-49f1-b3e8-794499b02785) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bouwwerk
 
@@ -1081,7 +1091,8 @@ Attributen van objecttype Bouwwerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Brug
 
@@ -1128,7 +1139,8 @@ Attributen van objecttype Brug
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Drainageput](http://data.gwsw.nl/1.6/totaal/Drainageput) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Drainageput
 
@@ -1165,7 +1177,8 @@ Attributen van objecttype Drainageput
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a3aaec95-5131-4128-acd8-85ab714c6aec](https://data.crow.nl/imbor/def/a3aaec95-5131-4128-acd8-85ab714c6aec) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ecoduct
 
@@ -1209,7 +1222,8 @@ Attributen van objecttype Ecoduct
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ca558cca-4df7-458a-b8bf-aea0e4284894](https://data.crow.nl/imbor/def/ca558cca-4df7-458a-b8bf-aea0e4284894) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Fietsparkeervoorziening
 
@@ -1248,7 +1262,8 @@ Attributen van objecttype Fietsparkeervoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Filterput](http://data.gwsw.nl/1.6/totaal/Filterput) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Filterput
 
@@ -1283,7 +1298,8 @@ Attributen van objecttype Filterput
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b2b0b46e-cc1f-45ae-a22a-f6d0b8b04ae9](https://data.crow.nl/imbor/def/b2b0b46e-cc1f-45ae-a22a-f6d0b8b04ae9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Flyover
 
@@ -1328,7 +1344,8 @@ Attributen van objecttype Flyover
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b47ab76c-8207-47ee-a1fa-eac8a16b1960](https://gemmaonline.nl/index.php/GEMMA/id-b47ab76c-8207-47ee-a1fa-eac8a16b1960) |
     | gemma_definitie | Begrensd en benoemd gebied dat door een functionele eenheid beschreven wordt. (bron: definities.geostandaarden.nl) |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype FunctioneelGebied
 
@@ -1365,7 +1382,8 @@ Attributen van objecttype FunctioneelGebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/dd64f32c-3273-4e23-9a61-fcc8ec93977f](https://data.crow.nl/imbor/def/dd64f32c-3273-4e23-9a61-fcc8ec93977f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Geluidsscherm
 
@@ -1402,7 +1420,8 @@ Attributen van objecttype Geluidsscherm
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Gemaal](http://data.gwsw.nl/1.6/totaal/Gemaal) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gemaal
 
@@ -1451,7 +1470,8 @@ Attributen van objecttype Gemaal
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-360b8000-41ce-453f-bed8-b0cc7fa21164](https://gemmaonline.nl/index.php/GEMMA/id-360b8000-41ce-453f-bed8-b0cc7fa21164) |
     | gemma_definitie | Kleinste functioneel onafhankelijk stukje van een terrein dat er binnen het objecttype Terrein van NEN 3610 wordt onderscheiden, met aaneengesloten vegetatie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b4935e75-46ca-414d-949d-30a8b801fd5b](https://data.crow.nl/imbor/def/b4935e75-46ca-414d-949d-30a8b801fd5b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Groenobject
 
@@ -1509,7 +1529,8 @@ Attributen van objecttype Groenobject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Infiltratieput](http://data.gwsw.nl/1.6/totaal/Infiltratieput) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Infiltratieput
 
@@ -1546,7 +1567,8 @@ Attributen van objecttype Infiltratieput
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d5b79e05-a743-4c1f-8a37-5e6911701aab](https://gemmaonline.nl/index.php/GEMMA/id-d5b79e05-a743-4c1f-8a37-5e6911701aab) |
     | gemma_definitie | Samenhangend systeem dat een bepaald doel dient. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/54a69715-c34a-4303-9682-eb51e8887f36](https://data.crow.nl/imbor/def/54a69715-c34a-4303-9682-eb51e8887f36) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Installatie
 
@@ -1593,7 +1615,8 @@ Attributen van objecttype Installatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/22c76a86-d969-464e-87cd-53466bd75fc4](https://data.crow.nl/imbor/def/22c76a86-d969-464e-87cd-53466bd75fc4) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kademuur
 
@@ -1639,7 +1662,8 @@ Attributen van objecttype Kademuur
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-33174f30-4409-42ef-9167-7288d8474e6e](https://gemmaonline.nl/index.php/GEMMA/id-33174f30-4409-42ef-9167-7288d8474e6e) |
     | gemma_definitie | Object met een permanent karakter dat dient om iets in te bergen en te beschermen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/05878201-c7a6-4b1a-9d7c-e3791cfff024](https://data.crow.nl/imbor/def/05878201-c7a6-4b1a-9d7c-e3791cfff024) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kast
 
@@ -1701,7 +1725,8 @@ Attributen van objecttype Kast
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0ea72070-d542-4399-bad5-f6e0d1174c87](https://data.crow.nl/imbor/def/0ea72070-d542-4399-bad5-f6e0d1174c87) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Keermuur
 
@@ -1738,7 +1763,8 @@ Attributen van objecttype Keermuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/abb1e33a-c934-4123-98b0-2d52349e456c](https://data.crow.nl/imbor/def/abb1e33a-c934-4123-98b0-2d52349e456c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Klimplant
 
@@ -1779,7 +1805,8 @@ Attributen van objecttype Klimplant
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Kolk](http://data.gwsw.nl/1.6/totaal/Kolk) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kolk
 
@@ -1818,7 +1845,8 @@ Attributen van objecttype Kolk
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0e1bf1cd-7cce-4904-8470-40cb9d6a5bb6](https://gemmaonline.nl/index.php/GEMMA/id-0e1bf1cd-7cce-4904-8470-40cb9d6a5bb6) |
     | gemma_definitie | Civiel-technisch werk voor de infrastructuur van wegen, water, spoorbanen, waterkeringen en/of leidingen en niet bedoeld voor permanent menselijk verblijf. https://definities.geostandaarden.nl |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610#Kunstwerk](http://modellen.geostandaarden.nl/def/nen3610#Kunstwerk) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kunstwerk
 
@@ -1880,7 +1908,8 @@ Attributen van objecttype Kunstwerk
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b2bdb817-4007-4c1b-ad24-43929884e0eb](https://gemmaonline.nl/index.php/GEMMA/id-b2bdb817-4007-4c1b-ad24-43929884e0eb) |
     | gemma_definitie | Een geheel van geleiders welke voorzien zijn van één ommanteling en bestemd is voor transport van materie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#Leiding](http://modellen.geostandaarden.nl/def/nen3610-2022#Leiding) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leiding
 
@@ -1926,7 +1955,8 @@ Attributen van objecttype Leiding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-41acc666-99e4-4b10-ab75-a3a24550354e](https://gemmaonline.nl/index.php/GEMMA/id-41acc666-99e4-4b10-ab75-a3a24550354e) |
     | gemma_definitie | Een object dat bij een leiding behoort. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leidingelement
 
@@ -1967,7 +1997,8 @@ Attributen van objecttype Leidingelement
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b3edfde2-4da1-47f8-96a0-54bc77c9900f](https://gemmaonline.nl/index.php/GEMMA/id-b3edfde2-4da1-47f8-96a0-54bc77c9900f) |
     | gemma_definitie | Draagconstructie, bestaande uit een verticale buispaal, die wordt gebruikt om iets op hoogte te brengen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/55ff100d-4b17-4807-a700-a1954151efec](https://data.crow.nl/imbor/def/55ff100d-4b17-4807-a700-a1954151efec) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Mast
 
@@ -2014,7 +2045,8 @@ Attributen van objecttype Mast
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7b309467-9314-472e-a8ec-f4d44da63412](https://gemmaonline.nl/index.php/GEMMA/id-7b309467-9314-472e-a8ec-f4d44da63412) |
     | gemma_definitie | De verzameling van ruimtelijke objecten ter inrichting van de openbare ruimte of terreinen.<br>Een ruimtelijk object ter inrichting van de openbare ruimte. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q13397636](http://www.wikidata.org/entity/Q13397636) |
 
 Attributen van objecttype Meubilair
 
@@ -2065,7 +2097,8 @@ Attributen van objecttype Meubilair
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e292e9aa-974b-4299-b814-ed5bb50925ef](https://gemmaonline.nl/index.php/GEMMA/id-e292e9aa-974b-4299-b814-ed5bb50925ef) |
     | gemma_definitie | Onderdeel van een beweegbare of vaste verbinding tussen twee punten, die door water, een weg of anderszins gescheiden zijn, dat essentieel is voor de constructie . |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/990a55c9-8181-47ed-b1c3-e01446792adc](https://data.crow.nl/imbor/def/990a55c9-8181-47ed-b1c3-e01446792adc) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Overbrugging
 
@@ -2108,7 +2141,8 @@ Attributen van objecttype Overbrugging
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Overstortconstructie](http://data.gwsw.nl/1.6/totaal/Overstortconstructie) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Overstortconstructie
 
@@ -2145,7 +2179,8 @@ Attributen van objecttype Overstortconstructie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-cd399834-5112-4db5-9f37-9af4f8b3ed4e](https://gemmaonline.nl/index.php/GEMMA/id-cd399834-5112-4db5-9f37-9af4f8b3ed4e) |
     | gemma_definitie | Langwerpig stuk hout, ijzer, steen enz., dat in de grond staat. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f6a897de-0abe-4fe0-95ed-96cf58c84ae8](https://data.crow.nl/imbor/def/f6a897de-0abe-4fe0-95ed-96cf58c84ae8) |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2180428](http://www.wikidata.org/entity/Q2180428) |
 
 Attributen van objecttype Paal
 
@@ -2190,7 +2225,8 @@ Attributen van objecttype Paal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Pomp](http://data.gwsw.nl/1.6/totaal/Pomp) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Pomp
 
@@ -2241,7 +2277,8 @@ Attributen van objecttype Pomp
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1208ebe7-a18a-40fc-bb6e-87dd2dd7de2a](https://gemmaonline.nl/index.php/GEMMA/id-1208ebe7-a18a-40fc-bb6e-87dd2dd7de2a) |
     | gemma_definitie | Verticale waterdichte constructie, toegepast om leidingen aan te sluiten, van richting of niveau te veranderen, om toegang te verschaffen aan personeel en/of apparatuur voor inspectie en onderhoud, en om beluchting en ventilatie mogelijk te maken |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b7168388-9eb9-4c95-b35e-1ba2660849e8](https://data.crow.nl/imbor/def/b7168388-9eb9-4c95-b35e-1ba2660849e8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Put
 
@@ -2291,7 +2328,8 @@ Attributen van objecttype Put
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Putdeksel](http://data.gwsw.nl/1.6/totaal/Putdeksel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Putdeksel
 
@@ -2326,7 +2364,8 @@ Attributen van objecttype Putdeksel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Rioleringsgebied](http://data.gwsw.nl/1.6/totaal/Rioleringsgebied) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rioleringsgebied
 
@@ -2361,7 +2400,8 @@ Attributen van objecttype Rioleringsgebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Rioolput](http://data.gwsw.nl/1.6/totaal/Rioolput) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rioolput
 
@@ -2411,7 +2451,8 @@ Attributen van objecttype Rioolput
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0fedc485-b963-412d-b695-9642921b0933](https://gemmaonline.nl/index.php/GEMMA/id-0fedc485-b963-412d-b695-9642921b0933) |
     | gemma_definitie | Kunstmatig, meestal lineair obstakel met een werende functie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c538c222-0fa4-43ee-bf06-9512a484a57b](https://data.crow.nl/imbor/def/c538c222-0fa4-43ee-bf06-9512a484a57b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Scheiding
 
@@ -2456,7 +2497,8 @@ Attributen van objecttype Scheiding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1e352a4f-20de-4ef8-9f84-3f237cfe424e](https://gemmaonline.nl/index.php/GEMMA/id-1e352a4f-20de-4ef8-9f84-3f237cfe424e) |
     | gemma_definitie | Apparaat voor de meting van een fysieke grootheid (bijv. temperatuur, licht, druk, elektriciteit). |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f15d86c3-ef9c-4a31-a43e-de3b3f70fbbe](https://data.crow.nl/imbor/def/f15d86c3-ef9c-4a31-a43e-de3b3f70fbbe) |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q167676](http://www.wikidata.org/entity/Q167676) |
 
 Attributen van objecttype Sensor
 
@@ -2503,7 +2545,8 @@ Attributen van objecttype Sensor
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f349d291-f25b-4258-a008-00082f932be9](https://data.crow.nl/imbor/def/f349d291-f25b-4258-a008-00082f932be9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Solitaire plant
 
@@ -2540,7 +2583,8 @@ Attributen van objecttype Solitaire plant
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/941a17c1-a2b2-4cd1-8991-08b0ebcf0c2a](https://data.crow.nl/imbor/def/941a17c1-a2b2-4cd1-8991-08b0ebcf0c2a) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Speelterrein
 
@@ -2580,7 +2624,8 @@ Attributen van objecttype Speelterrein
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4efb3a19-e491-469f-aa96-debed9c1be4d](https://data.crow.nl/imbor/def/4efb3a19-e491-469f-aa96-debed9c1be4d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Speeltoestel
 
@@ -2630,7 +2675,8 @@ Attributen van objecttype Speeltoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ed3c635d-72f1-40e1-a019-7e92baee20b6](https://data.crow.nl/imbor/def/ed3c635d-72f1-40e1-a019-7e92baee20b6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sportterrein
 
@@ -2667,7 +2713,8 @@ Attributen van objecttype Sportterrein
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2caf194b-1701-45a7-9849-5e5a6cca0c7d](https://data.crow.nl/imbor/def/2caf194b-1701-45a7-9849-5e5a6cca0c7d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stuwgebied
 
@@ -2702,7 +2749,8 @@ Attributen van objecttype Stuwgebied
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-9f85d08b-b58f-45eb-ac71-73c808847702](https://gemmaonline.nl/index.php/GEMMA/id-9f85d08b-b58f-45eb-ac71-73c808847702) |
     | gemma_definitie | Kleinste functioneel onafhankelijk stukje van een terrein, dat er binnen het objecttype Terrein van NEN 3610 wordt onderscheiden, met of zonder aaneengesloten vegetatie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Terreindeel
 
@@ -2748,7 +2796,8 @@ Attributen van objecttype Terreindeel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1759a15a-e759-4abc-9fbb-1bd85bea382c](https://gemmaonline.nl/index.php/GEMMA/id-1759a15a-e759-4abc-9fbb-1bd85bea382c) |
     | gemma_definitie | Onderdeel van een kunstmatig aangelegde, kokervormige onderdoorgang dat essentieel is voor de constructie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Tunnelobject
 
@@ -2797,7 +2846,8 @@ Attributen van objecttype Tunnelobject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Uitlaatconstructie](http://data.gwsw.nl/1.6/totaal/Uitlaatconstructie) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitlaatconstructie
 
@@ -2835,7 +2885,8 @@ Attributen van objecttype Uitlaatconstructie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0f538a2f-8478-4b4f-a2f8-50ab28f54ea6](https://gemmaonline.nl/index.php/GEMMA/id-0f538a2f-8478-4b4f-a2f8-50ab28f54ea6) |
     | gemma_definitie | Verzamelobject van alle vegetatieobjecten - niveau 2 |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/761406d1-87bc-4dc1-b1b7-bd3bb7ab54a7](https://data.crow.nl/imbor/def/761406d1-87bc-4dc1-b1b7-bd3bb7ab54a7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vegetatieobject
 
@@ -2876,7 +2927,8 @@ Attributen van objecttype Vegetatieobject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a1a1d3ab-366d-4395-be52-b8d918614585](https://gemmaonline.nl/index.php/GEMMA/id-a1a1d3ab-366d-4395-be52-b8d918614585) |
     | gemma_definitie | Verharde lagen van een weglichaam, speel- en sportondergronden en onbegroeid terreindelen inclusief de fundering. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verhardingsobject
 
@@ -2966,7 +3018,8 @@ Attributen van objecttype Verhardingsobject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d20f86ee-c4b5-497d-bed0-34b7509121e5](https://data.crow.nl/imbor/def/d20f86ee-c4b5-497d-bed0-34b7509121e5) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verkeersdrempel
 
@@ -3005,7 +3058,8 @@ Attributen van objecttype Verkeersdrempel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-95a78138-3227-48e1-8499-4bcbba4ab13c](https://gemmaonline.nl/index.php/GEMMA/id-95a78138-3227-48e1-8499-4bcbba4ab13c) |
     | gemma_definitie | Paal of mast waaraan openbare verlichting is bevestigd. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verlichtingsobject
 
@@ -3040,7 +3094,8 @@ Attributen van objecttype Verlichtingsobject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e13e2867-bc61-462a-bcba-a8570c863a75](https://data.crow.nl/imbor/def/e13e2867-bc61-462a-bcba-a8570c863a75) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Viaduct
 
@@ -3086,7 +3141,8 @@ Attributen van objecttype Viaduct
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-9d9f7000-98f8-4b97-96f5-6d09edebddd2](https://gemmaonline.nl/index.php/GEMMA/id-9d9f7000-98f8-4b97-96f5-6d09edebddd2) |
     | gemma_definitie | Een ruimtelijk object ter inrichting van het water. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0dcee6c7-87bc-498c-a02a-25271db1bc9a](https://data.crow.nl/imbor/def/0dcee6c7-87bc-498c-a02a-25271db1bc9a) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waterinrichtingsobject
 
@@ -3133,7 +3189,8 @@ Attributen van objecttype Waterinrichtingsobject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3be27f41-71be-42dd-8af2-51c724238dc3](https://gemmaonline.nl/index.php/GEMMA/id-3be27f41-71be-42dd-8af2-51c724238dc3) |
     | gemma_definitie | Kleinste functioneel onafhankelijk stukje water met gelijkblijvende, homogene eigenschappen en relaties dat er binnen het objecttype Water van NEN 3610 wordt onderscheiden en dat permanent met water bedekt is. (imgeo.geostandaarden.nl) |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waterobject
 
@@ -3190,7 +3247,8 @@ Attributen van objecttype Waterobject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f9482bc9-5b10-4075-98cb-4cb895262494](https://gemmaonline.nl/index.php/GEMMA/id-f9482bc9-5b10-4075-98cb-4cb895262494) |
     | gemma_definitie | Een ruimtelijk object dat dient voor de inrichting van de openbare weg. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7f3202b1-9a3b-4e02-b4f4-31ebce6b8def](https://data.crow.nl/imbor/def/7f3202b1-9a3b-4e02-b4f4-31ebce6b8def) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Weginrichtingsobject
 
@@ -3237,7 +3295,8 @@ Attributen van objecttype Weginrichtingsobject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b8388823-3d75-4463-9c19-62e7b4869a9b](https://data.crow.nl/imbor/def/b8388823-3d75-4463-9c19-62e7b4869a9b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zwembadgebouw
 
@@ -3272,7 +3331,8 @@ Attributen van objecttype Zwembadgebouw
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d92e6993-5546-4b29-8cc5-25414e83c042](https://data.crow.nl/imbor/def/d92e6993-5546-4b29-8cc5-25414e83c042) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanleginrichting
 
@@ -3308,7 +3368,8 @@ Attributen van objecttype Aanleginrichting
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Aansluiting](http://data.gwsw.nl/1.6/totaal/Aansluiting) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aansluiting
 
@@ -3345,7 +3406,8 @@ Attributen van objecttype Aansluiting
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/28f47317-7dd0-4210-9165-e1ef902ae66d](https://data.crow.nl/imbor/def/28f47317-7dd0-4210-9165-e1ef902ae66d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aansluitvoorziening
 
@@ -3385,7 +3447,8 @@ Attributen van objecttype Aansluitvoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3d8a5e4f-8e61-4a32-87a3-a6bd000619c8](https://data.crow.nl/imbor/def/3d8a5e4f-8e61-4a32-87a3-a6bd000619c8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aardingskabel
 
@@ -3421,7 +3484,8 @@ Attributen van objecttype Aardingskabel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c4522e75-7f0b-4bbe-a3c7-e93f34cc8b31](https://data.crow.nl/imbor/def/c4522e75-7f0b-4bbe-a3c7-e93f34cc8b31) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Abri
 
@@ -3458,7 +3522,8 @@ Attributen van objecttype Abri
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/AbsoluutRioolstelsel](http://data.gwsw.nl/1.6/totaal/AbsoluutRioolstelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Absoluut rioolstelsel
 
@@ -3493,7 +3558,8 @@ Attributen van objecttype Absoluut rioolstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/446f570a-cd78-47e6-ba3d-e15cd1f0fa40](https://data.crow.nl/imbor/def/446f570a-cd78-47e6-ba3d-e15cd1f0fa40) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Accentverlichting
 
@@ -3529,7 +3595,8 @@ Attributen van objecttype Accentverlichting
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0b25b106-78bf-484d-a888-e915d092d352](https://data.crow.nl/imbor/def/0b25b106-78bf-484d-a888-e915d092d352) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Achtergrondschild
 
@@ -3565,7 +3632,8 @@ Attributen van objecttype Achtergrondschild
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b4facaf3-2941-4462-b0aa-8e13b28d9443](https://data.crow.nl/imbor/def/b4facaf3-2941-4462-b0aa-8e13b28d9443) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Actieve wegmarkering
 
@@ -3601,7 +3669,8 @@ Attributen van objecttype Actieve wegmarkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/951fae64-b636-4961-b2b2-387834433540](https://data.crow.nl/imbor/def/951fae64-b636-4961-b2b2-387834433540) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afsluiter
 
@@ -3637,7 +3706,8 @@ Attributen van objecttype Afsluiter
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Afsluiteraandrijving](http://data.gwsw.nl/1.6/totaal/Afsluiteraandrijving) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afsluiteraandrijving
 
@@ -3674,7 +3744,8 @@ Attributen van objecttype Afsluiteraandrijving
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d3bf7f42-b972-4aa3-ba33-732755e997db](https://data.crow.nl/imbor/def/d3bf7f42-b972-4aa3-ba33-732755e997db) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afsluitpaal
 
@@ -3712,7 +3783,8 @@ Attributen van objecttype Afsluitpaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/31fca0df-0ec5-427b-b46e-de9f6f901688](https://data.crow.nl/imbor/def/31fca0df-0ec5-427b-b46e-de9f6f901688) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afvalsensor
 
@@ -3749,7 +3821,8 @@ Attributen van objecttype Afvalsensor
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Afvalwatersysteem](http://data.gwsw.nl/1.6/totaal/Afvalwatersysteem) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afvalwatersysteem
 
@@ -3784,7 +3857,8 @@ Attributen van objecttype Afvalwatersysteem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3e066f93-2790-4707-9aa9-c958ae2adfd8](https://data.crow.nl/imbor/def/3e066f93-2790-4707-9aa9-c958ae2adfd8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afwateringsysteem
 
@@ -3819,7 +3893,8 @@ Attributen van objecttype Afwateringsysteem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/90d2b2ce-3dcd-4fee-a9ad-feac85f73ce6](https://data.crow.nl/imbor/def/90d2b2ce-3dcd-4fee-a9ad-feac85f73ce6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Agrarisch grasland
 
@@ -3859,7 +3934,8 @@ Attributen van objecttype Agrarisch grasland
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9c2f2688-ed17-4336-bace-0790adb1c8c6](https://data.crow.nl/imbor/def/9c2f2688-ed17-4336-bace-0790adb1c8c6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Akoestische signaalgever
 
@@ -3895,7 +3971,8 @@ Attributen van objecttype Akoestische signaalgever
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5569c65a-3a18-4051-9112-ce50f353f6d7](https://data.crow.nl/imbor/def/5569c65a-3a18-4051-9112-ce50f353f6d7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Antenne
 
@@ -3931,7 +4008,8 @@ Attributen van objecttype Antenne
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8a955bf5-0944-46d7-9dc1-f1fdfa0c1be9](https://data.crow.nl/imbor/def/8a955bf5-0944-46d7-9dc1-f1fdfa0c1be9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Apparaat
 
@@ -3983,7 +4061,8 @@ Attributen van objecttype Apparaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/69d56930-9d78-473d-9c02-9b0a7e346a5c](https://data.crow.nl/imbor/def/69d56930-9d78-473d-9c02-9b0a7e346a5c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype APV-bord
 
@@ -4021,7 +4100,8 @@ Attributen van objecttype APV-bord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/eadcb28a-2436-40d0-b5a3-2358642d0575](https://data.crow.nl/imbor/def/eadcb28a-2436-40d0-b5a3-2358642d0575) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aquaduct
 
@@ -4064,7 +4144,8 @@ Attributen van objecttype Aquaduct
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/38a36b34-a593-499d-b210-0c48fb40ca3b](https://data.crow.nl/imbor/def/38a36b34-a593-499d-b210-0c48fb40ca3b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Armatuur
 
@@ -4110,7 +4191,8 @@ Attributen van objecttype Armatuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4503dbe4-9541-4ac8-ba3b-49d64fcab842](https://data.crow.nl/imbor/def/4503dbe4-9541-4ac8-ba3b-49d64fcab842) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Armatuur in object
 
@@ -4146,7 +4228,8 @@ Attributen van objecttype Armatuur in object
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/79b90a90-2529-4d0c-91a6-95fe35b59061](https://data.crow.nl/imbor/def/79b90a90-2529-4d0c-91a6-95fe35b59061) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Asbak
 
@@ -4182,7 +4265,8 @@ Attributen van objecttype Asbak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5e38db74-2c1b-4caa-bd62-c7008cb022c6](https://data.crow.nl/imbor/def/5e38db74-2c1b-4caa-bd62-c7008cb022c6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Asfaltverharding
 
@@ -4228,7 +4312,8 @@ Attributen van objecttype Asfaltverharding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b4f2c964-6738-499c-88aa-f2e5f3ad2331](https://data.crow.nl/imbor/def/b4f2c964-6738-499c-88aa-f2e5f3ad2331) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Atletiekbaanonderdeel
 
@@ -4264,7 +4349,8 @@ Attributen van objecttype Atletiekbaanonderdeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/735e515e-8a94-4c49-81f3-58878c5c9777](https://data.crow.nl/imbor/def/735e515e-8a94-4c49-81f3-58878c5c9777) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Atletiekvoorziening
 
@@ -4300,7 +4386,8 @@ Attributen van objecttype Atletiekvoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/96041409-4bc2-4c94-b5de-2795b97eece8](https://data.crow.nl/imbor/def/96041409-4bc2-4c94-b5de-2795b97eece8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ballenvanger
 
@@ -4336,7 +4423,8 @@ Attributen van objecttype Ballenvanger
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/17036cd0-5b49-4923-a3f7-856ce8275dc2](https://data.crow.nl/imbor/def/17036cd0-5b49-4923-a3f7-856ce8275dc2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Band
 
@@ -4376,7 +4464,8 @@ Attributen van objecttype Band
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c8f1cc9c-858b-430a-8b73-90ab1fbdc646](https://data.crow.nl/imbor/def/c8f1cc9c-858b-430a-8b73-90ab1fbdc646) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bebouwde kombord
 
@@ -4414,7 +4503,8 @@ Attributen van objecttype Bebouwde kombord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1cdcc6aa-16ce-4acc-a6c3-991ed1202ab0](https://data.crow.nl/imbor/def/1cdcc6aa-16ce-4acc-a6c3-991ed1202ab0) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bebouwingskern
 
@@ -4451,7 +4541,8 @@ Attributen van objecttype Bebouwingskern
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Bedrijfslocatie](http://data.gwsw.nl/1.6/totaal/Bedrijfslocatie) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bedrijfslocatie
 
@@ -4487,7 +4578,8 @@ Attributen van objecttype Bedrijfslocatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#Begroeiing](http://modellen.geostandaarden.nl/def/nen3610-2022#Begroeiing) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Begroeiing
 
@@ -4522,7 +4614,8 @@ Attributen van objecttype Begroeiing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f0068216-16ef-4015-9fb4-3537f46563e7](https://data.crow.nl/imbor/def/f0068216-16ef-4015-9fb4-3537f46563e7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Behendigheidstoestel
 
@@ -4558,7 +4651,8 @@ Attributen van objecttype Behendigheidstoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Beluchter](http://data.gwsw.nl/1.6/totaal/Beluchter) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Beluchter
 
@@ -4594,7 +4688,8 @@ Attributen van objecttype Beluchter
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3dbb68ba-3aef-4227-abcf-4c64146d3ea9](https://data.crow.nl/imbor/def/3dbb68ba-3aef-4227-abcf-4c64146d3ea9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Benoemde plaats
 
@@ -4630,7 +4725,8 @@ Attributen van objecttype Benoemde plaats
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9afaf493-40da-4072-a0b2-852508c5272c](https://data.crow.nl/imbor/def/9afaf493-40da-4072-a0b2-852508c5272c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Beregeningsinstallatie
 
@@ -4666,7 +4762,8 @@ Attributen van objecttype Beregeningsinstallatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Bergbezinkbassin](http://data.gwsw.nl/1.6/totaal/Bergbezinkbassin) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bergbezinkbassin
 
@@ -4702,7 +4799,8 @@ Attributen van objecttype Bergbezinkbassin
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c0ec1b1e-d26f-40a7-ba5d-35d77127e948](https://data.crow.nl/imbor/def/c0ec1b1e-d26f-40a7-ba5d-35d77127e948) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Beschermd gebied
 
@@ -4738,7 +4836,8 @@ Attributen van objecttype Beschermd gebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/83dc8dbc-9b35-4c80-aad1-890d5972478e](https://data.crow.nl/imbor/def/83dc8dbc-9b35-4c80-aad1-890d5972478e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Beschoeiing
 
@@ -4787,7 +4886,8 @@ Attributen van objecttype Beschoeiing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/13768641-088c-4520-9aa3-30e2cb5f1d34](https://data.crow.nl/imbor/def/13768641-088c-4520-9aa3-30e2cb5f1d34) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Betaalautomaat
 
@@ -4823,7 +4923,8 @@ Attributen van objecttype Betaalautomaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6b1aba20-c8b4-4fcb-b1b8-4b8428da30cb](https://data.crow.nl/imbor/def/6b1aba20-c8b4-4fcb-b1b8-4b8428da30cb) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Betonverharding
 
@@ -4866,7 +4967,8 @@ Attributen van objecttype Betonverharding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/366207df-0b72-46a6-8e10-000085d60151](https://data.crow.nl/imbor/def/366207df-0b72-46a6-8e10-000085d60151) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Beweegbare brug
 
@@ -4919,7 +5021,8 @@ Attributen van objecttype Beweegbare brug
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/aabc0d14-0365-4b7e-9330-fcc4a907b707](https://data.crow.nl/imbor/def/aabc0d14-0365-4b7e-9330-fcc4a907b707) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bewegwijzeringsbord
 
@@ -4960,7 +5063,8 @@ Attributen van objecttype Bewegwijzeringsbord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5ae7f87e-46b2-4cea-a409-1ccd12423945](https://data.crow.nl/imbor/def/5ae7f87e-46b2-4cea-a409-1ccd12423945) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bijzondere tegel
 
@@ -4996,7 +5100,8 @@ Attributen van objecttype Bijzondere tegel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/18e4e325-d70f-4d29-a62b-89cc46bbb83b](https://data.crow.nl/imbor/def/18e4e325-d70f-4d29-a62b-89cc46bbb83b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bliksemafleidingskabel
 
@@ -5032,7 +5137,8 @@ Attributen van objecttype Bliksemafleidingskabel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3b5f3069-8e69-4bd4-afec-96f25ce59c94](https://data.crow.nl/imbor/def/3b5f3069-8e69-4bd4-afec-96f25ce59c94) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Blikvanger
 
@@ -5070,7 +5176,8 @@ Attributen van objecttype Blikvanger
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/31b6eecd-e16c-47ca-bf9d-4dcd7fc76ac8](https://data.crow.nl/imbor/def/31b6eecd-e16c-47ca-bf9d-4dcd7fc76ac8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Blok
 
@@ -5106,7 +5213,8 @@ Attributen van objecttype Blok
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#Bodem](http://modellen.geostandaarden.nl/def/nen3610-2022#Bodem) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bodem
 
@@ -5143,7 +5251,8 @@ Attributen van objecttype Bodem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/02aafb2a-b18a-495c-9c94-e245d15d4d37](https://data.crow.nl/imbor/def/02aafb2a-b18a-495c-9c94-e245d15d4d37) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bodembedekkers
 
@@ -5181,7 +5290,8 @@ Attributen van objecttype Bodembedekkers
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5a7eb1dc-669a-4375-a616-6b3ef574bbaa](https://data.crow.nl/imbor/def/5a7eb1dc-669a-4375-a616-6b3ef574bbaa) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bolder
 
@@ -5218,7 +5328,8 @@ Attributen van objecttype Bolder
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/43e9998f-f2c3-425b-9f4e-4ce0a650ff99](https://data.crow.nl/imbor/def/43e9998f-f2c3-425b-9f4e-4ce0a650ff99) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bolderarmatuur
 
@@ -5254,7 +5365,8 @@ Attributen van objecttype Bolderarmatuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1d5e6e90-d251-45cf-8bdd-314a9766f506](https://data.crow.nl/imbor/def/1d5e6e90-d251-45cf-8bdd-314a9766f506) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Boombeschermer
 
@@ -5290,7 +5402,8 @@ Attributen van objecttype Boombeschermer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6b021f79-ad6c-431e-a205-9eb4b9dc3b3c](https://data.crow.nl/imbor/def/6b021f79-ad6c-431e-a205-9eb4b9dc3b3c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Boomrooster
 
@@ -5328,7 +5441,8 @@ Attributen van objecttype Boomrooster
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/91faabc2-3ed6-462b-bd68-e65719eeccfd](https://data.crow.nl/imbor/def/91faabc2-3ed6-462b-bd68-e65719eeccfd) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Boomstam
 
@@ -5364,7 +5478,8 @@ Attributen van objecttype Boomstam
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f70e96c9-638e-4cb2-b797-81950c7fd9ba](https://data.crow.nl/imbor/def/f70e96c9-638e-4cb2-b797-81950c7fd9ba) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bos
 
@@ -5405,7 +5520,8 @@ Attributen van objecttype Bos
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/74f35552-7109-4dc2-9afa-91f0d8ff1d09](https://data.crow.nl/imbor/def/74f35552-7109-4dc2-9afa-91f0d8ff1d09) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bosplantsoen
 
@@ -5448,7 +5564,8 @@ Attributen van objecttype Bosplantsoen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Bouwblokdrainage](http://data.gwsw.nl/1.6/totaal/Bouwblokdrainage) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bouwblokdrainage
 
@@ -5483,7 +5600,8 @@ Attributen van objecttype Bouwblokdrainage
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1aa10611-505b-463b-9ae4-3d8af867e845](https://data.crow.nl/imbor/def/1aa10611-505b-463b-9ae4-3d8af867e845) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bouwlaag
 
@@ -5519,7 +5637,8 @@ Attributen van objecttype Bouwlaag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f16f8ffe-4069-41ba-a8c0-3321dd85cabe](https://data.crow.nl/imbor/def/f16f8ffe-4069-41ba-a8c0-3321dd85cabe) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bouwland
 
@@ -5556,7 +5675,8 @@ Attributen van objecttype Bouwland
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8100d1e8-a91e-411f-8155-13038a224147](https://data.crow.nl/imbor/def/8100d1e8-a91e-411f-8155-13038a224147) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Brievenbus
 
@@ -5592,7 +5712,8 @@ Attributen van objecttype Brievenbus
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Buisdeel](http://data.gwsw.nl/1.6/totaal/Buisdeel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Buisdeel
 
@@ -5629,7 +5750,8 @@ Attributen van objecttype Buisdeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e27995f4-4464-4b72-b593-14ec62dde8b7](https://data.crow.nl/imbor/def/e27995f4-4464-4b72-b593-14ec62dde8b7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Buishek
 
@@ -5665,7 +5787,8 @@ Attributen van objecttype Buishek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b9a75704-f874-4157-a163-73cb6ee51c6e](https://data.crow.nl/imbor/def/b9a75704-f874-4157-a163-73cb6ee51c6e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Buitenfitnessterrein
 
@@ -5701,7 +5824,8 @@ Attributen van objecttype Buitenfitnessterrein
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e6acaa1d-e5ab-4138-bc92-006e639c3f13](https://data.crow.nl/imbor/def/e6acaa1d-e5ab-4138-bc92-006e639c3f13) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Buurtbatterij
 
@@ -5737,7 +5861,8 @@ Attributen van objecttype Buurtbatterij
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1fbdb0f0-060c-4eae-a462-ed5190ed2879](https://data.crow.nl/imbor/def/1fbdb0f0-060c-4eae-a462-ed5190ed2879) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Buurtbord
 
@@ -5773,7 +5898,8 @@ Attributen van objecttype Buurtbord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/21dee333-bee2-4003-a4b1-0aa9e4ae3eb6](https://data.crow.nl/imbor/def/21dee333-bee2-4003-a4b1-0aa9e4ae3eb6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Camera
 
@@ -5810,7 +5936,8 @@ Attributen van objecttype Camera
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e6ea8de2-d555-4eb5-81e5-ce62ddfb838f](https://data.crow.nl/imbor/def/e6ea8de2-d555-4eb5-81e5-ce62ddfb838f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Combikabel
 
@@ -5847,7 +5974,8 @@ Attributen van objecttype Combikabel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e4e4af39-7f47-4546-9502-2c24c9b31a14](https://data.crow.nl/imbor/def/e4e4af39-7f47-4546-9502-2c24c9b31a14) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Combimast
 
@@ -5883,7 +6011,8 @@ Attributen van objecttype Combimast
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ed3ecce5-adb0-420a-a01d-5803fddc667d](https://data.crow.nl/imbor/def/ed3ecce5-adb0-420a-a01d-5803fddc667d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Combinatiebord
 
@@ -5922,7 +6051,8 @@ Attributen van objecttype Combinatiebord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/10945654-72b1-4f2e-acd1-838fb6109710](https://data.crow.nl/imbor/def/10945654-72b1-4f2e-acd1-838fb6109710) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Combinatietoestel
 
@@ -5958,7 +6088,8 @@ Attributen van objecttype Combinatietoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6b356ed5-1bfe-4852-8592-5e90ad03d4c4](https://data.crow.nl/imbor/def/6b356ed5-1bfe-4852-8592-5e90ad03d4c4) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Communicatiemodule
 
@@ -6006,7 +6137,8 @@ Attributen van objecttype Communicatiemodule
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Compartiment](http://data.gwsw.nl/1.6/totaal/Compartiment) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Compartiment
 
@@ -6053,7 +6185,8 @@ Attributen van objecttype Compartiment
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/68f01933-d970-4b97-9b7f-9fbc46c34bb6](https://data.crow.nl/imbor/def/68f01933-d970-4b97-9b7f-9fbc46c34bb6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Conische mast
 
@@ -6089,7 +6222,8 @@ Attributen van objecttype Conische mast
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#Constructie](http://modellen.geostandaarden.nl/def/nen3610-2022#Constructie) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Constructie
 
@@ -6127,7 +6261,8 @@ Attributen van objecttype Constructie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f9dec4a8-3b9b-4ac7-8128-6c3c78cbb736](https://data.crow.nl/imbor/def/f9dec4a8-3b9b-4ac7-8128-6c3c78cbb736) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Constructielaag
 
@@ -6174,7 +6309,8 @@ Attributen van objecttype Constructielaag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7f573337-00f1-41a0-98e0-1936837802fa](https://data.crow.nl/imbor/def/7f573337-00f1-41a0-98e0-1936837802fa) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Constructieonderdeel
 
@@ -6216,7 +6352,8 @@ Attributen van objecttype Constructieonderdeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7ef2cd18-75c4-46f2-abf9-b6b34544953a](https://data.crow.nl/imbor/def/7ef2cd18-75c4-46f2-abf9-b6b34544953a) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Contact
 
@@ -6252,7 +6389,8 @@ Attributen van objecttype Contact
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/df3a7cac-4653-49b9-be3a-7fece9bf7a69](https://data.crow.nl/imbor/def/df3a7cac-4653-49b9-be3a-7fece9bf7a69) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Container
 
@@ -6292,7 +6430,8 @@ Attributen van objecttype Container
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d420ec4c-5aa2-4e09-af6f-0dcc31cf6c7e](https://data.crow.nl/imbor/def/d420ec4c-5aa2-4e09-af6f-0dcc31cf6c7e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Contourverlichting
 
@@ -6328,7 +6467,8 @@ Attributen van objecttype Contourverlichting
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/516d7924-8850-44e7-9b47-5027381f075e](https://data.crow.nl/imbor/def/516d7924-8850-44e7-9b47-5027381f075e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Coupure
 
@@ -6364,7 +6504,8 @@ Attributen van objecttype Coupure
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Cunetdrainage](http://data.gwsw.nl/1.6/totaal/Cunetdrainage) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Cunetdrainage
 
@@ -6399,7 +6540,8 @@ Attributen van objecttype Cunetdrainage
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8298e24e-2d79-48c5-a80c-74503dfdc588](https://data.crow.nl/imbor/def/8298e24e-2d79-48c5-a80c-74503dfdc588) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Damwand
 
@@ -6444,7 +6586,8 @@ Attributen van objecttype Damwand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/bc6f8c37-6121-49db-af4d-7d805f1e82f6](https://data.crow.nl/imbor/def/bc6f8c37-6121-49db-af4d-7d805f1e82f6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Datakabel
 
@@ -6481,7 +6624,8 @@ Attributen van objecttype Datakabel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Debietmeter](http://data.gwsw.nl/1.6/totaal/Debietmeter) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Debietmeter
 
@@ -6519,7 +6663,8 @@ Attributen van objecttype Debietmeter
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Deksel](http://data.gwsw.nl/1.6/totaal/Deksel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Deksel
 
@@ -6558,7 +6703,8 @@ Attributen van objecttype Deksel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d57334c7-987d-4b4e-a2e4-7274b37d622b](https://data.crow.nl/imbor/def/d57334c7-987d-4b4e-a2e4-7274b37d622b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Detectielus
 
@@ -6596,7 +6742,8 @@ Attributen van objecttype Detectielus
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e9940b8e-129e-4591-bfe6-d9846a0024e0](https://data.crow.nl/imbor/def/e9940b8e-129e-4591-bfe6-d9846a0024e0) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Detector
 
@@ -6633,7 +6780,8 @@ Attributen van objecttype Detector
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8e7f1ab9-8453-45c1-b7f3-1a56df928086](https://data.crow.nl/imbor/def/8e7f1ab9-8453-45c1-b7f3-1a56df928086) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Deur
 
@@ -6670,7 +6818,8 @@ Attributen van objecttype Deur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1b1ce55a-15d0-43bb-be51-8f14793d1a8a](https://data.crow.nl/imbor/def/1b1ce55a-15d0-43bb-be51-8f14793d1a8a) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Dispenser hondenpoepzakjes
 
@@ -6706,7 +6855,8 @@ Attributen van objecttype Dispenser hondenpoepzakjes
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/feb52e59-0056-4505-aa82-da1ea0f03609](https://data.crow.nl/imbor/def/feb52e59-0056-4505-aa82-da1ea0f03609) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Dobbe
 
@@ -6742,7 +6892,8 @@ Attributen van objecttype Dobbe
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8673830c-f373-46e1-89c9-de5b24835452](https://data.crow.nl/imbor/def/8673830c-f373-46e1-89c9-de5b24835452) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doel
 
@@ -6778,7 +6929,8 @@ Attributen van objecttype Doel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ea7d1439-cd73-4d32-9861-a1c0b7b1a3b2](https://data.crow.nl/imbor/def/ea7d1439-cd73-4d32-9861-a1c0b7b1a3b2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doelwand
 
@@ -6814,7 +6966,8 @@ Attributen van objecttype Doelwand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fe1e7222-f48a-46ff-b643-c45873fe2bb8](https://data.crow.nl/imbor/def/fe1e7222-f48a-46ff-b643-c45873fe2bb8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Dok
 
@@ -6851,7 +7004,8 @@ Attributen van objecttype Dok
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Doorlaat](http://data.gwsw.nl/1.6/totaal/Doorlaat) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doorlaat
 
@@ -6894,7 +7048,8 @@ Attributen van objecttype Doorlaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e65d2042-f093-4d5d-b61a-4ede488aba18](https://data.crow.nl/imbor/def/e65d2042-f093-4d5d-b61a-4ede488aba18) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Draaitoestel
 
@@ -6930,7 +7085,8 @@ Attributen van objecttype Draaitoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Drain](http://data.gwsw.nl/1.6/totaal/Drain) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Drain
 
@@ -6968,7 +7124,8 @@ Attributen van objecttype Drain
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/DrainageTransportStelsel](http://data.gwsw.nl/1.6/totaal/DrainageTransportStelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Drainage transportstelsel
 
@@ -7003,7 +7160,8 @@ Attributen van objecttype Drainage transportstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/DrainageInfiltratieTransportStelsel](http://data.gwsw.nl/1.6/totaal/DrainageInfiltratieTransportStelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Drainage/infiltratie transportstelsel
 
@@ -7038,7 +7196,8 @@ Attributen van objecttype Drainage/infiltratie transportstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Drainagestelsel](http://data.gwsw.nl/1.6/totaal/Drainagestelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Drainagestelsel
 
@@ -7073,7 +7232,8 @@ Attributen van objecttype Drainagestelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c6a37db7-8406-4c5b-9e44-0aae7c7c5d3e](https://data.crow.nl/imbor/def/c6a37db7-8406-4c5b-9e44-0aae7c7c5d3e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Drijvend groen
 
@@ -7109,7 +7269,8 @@ Attributen van objecttype Drijvend groen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7e4bd993-5e52-4e61-87bc-6e51ba944168](https://data.crow.nl/imbor/def/7e4bd993-5e52-4e61-87bc-6e51ba944168) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Drinkwaterinlaat
 
@@ -7145,7 +7306,8 @@ Attributen van objecttype Drinkwaterinlaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/89dcff7f-9d07-4d15-8b00-42d30473b160](https://data.crow.nl/imbor/def/89dcff7f-9d07-4d15-8b00-42d30473b160) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Drinkwaterpunt
 
@@ -7181,7 +7343,8 @@ Attributen van objecttype Drinkwaterpunt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Drukmeter](http://data.gwsw.nl/1.6/totaal/Drukmeter) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Drukmeter
 
@@ -7218,7 +7381,8 @@ Attributen van objecttype Drukmeter
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Drukriolering](http://data.gwsw.nl/1.6/totaal/Drukriolering) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Drukriolering
 
@@ -7253,7 +7417,8 @@ Attributen van objecttype Drukriolering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/17dd808d-c2cd-400f-92eb-b8961c4fe39e](https://data.crow.nl/imbor/def/17dd808d-c2cd-400f-92eb-b8961c4fe39e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Duikelrek
 
@@ -7289,7 +7454,8 @@ Attributen van objecttype Duikelrek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Duiker](http://data.gwsw.nl/1.6/totaal/Duiker) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Duiker
 
@@ -7340,7 +7506,8 @@ Attributen van objecttype Duiker
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Duikerstelsel](http://data.gwsw.nl/1.6/totaal/Duikerstelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Duikerstelsel
 
@@ -7375,7 +7542,8 @@ Attributen van objecttype Duikerstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e67193cb-2051-4527-91c8-cc59bb0cebfb](https://data.crow.nl/imbor/def/e67193cb-2051-4527-91c8-cc59bb0cebfb) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Duin
 
@@ -7411,7 +7579,8 @@ Attributen van objecttype Duin
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/88933d38-725b-4d33-aa77-08ef4a264717](https://data.crow.nl/imbor/def/88933d38-725b-4d33-aa77-08ef4a264717) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Duinmeer
 
@@ -7447,7 +7616,8 @@ Attributen van objecttype Duinmeer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/29393373-00f5-4a7c-831a-fe20a6a8bfd2](https://data.crow.nl/imbor/def/29393373-00f5-4a7c-831a-fe20a6a8bfd2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Dwarsbuis
 
@@ -7483,7 +7653,8 @@ Attributen van objecttype Dwarsbuis
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e05366b9-a690-4893-8107-12ef1f63cee0](https://data.crow.nl/imbor/def/e05366b9-a690-4893-8107-12ef1f63cee0) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Educatietoestel
 
@@ -7519,7 +7690,8 @@ Attributen van objecttype Educatietoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ce738f23-2622-45f9-82fd-259e62bf4daf](https://data.crow.nl/imbor/def/ce738f23-2622-45f9-82fd-259e62bf4daf) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Elektriciteitskast
 
@@ -7563,7 +7735,8 @@ Attributen van objecttype Elektriciteitskast
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5447e14e-468f-4b21-924a-b2dabbb46281](https://data.crow.nl/imbor/def/5447e14e-468f-4b21-924a-b2dabbb46281) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Elektronisch toestel
 
@@ -7599,7 +7772,8 @@ Attributen van objecttype Elektronisch toestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/21e19973-ba96-4711-a92f-32c57989aa37](https://data.crow.nl/imbor/def/21e19973-ba96-4711-a92f-32c57989aa37) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Elementenverharding
 
@@ -7647,7 +7821,8 @@ Attributen van objecttype Elementenverharding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/ExterneOverstortconstructie](http://data.gwsw.nl/1.6/totaal/ExterneOverstortconstructie) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Externe overstortconstructie
 
@@ -7683,7 +7858,8 @@ Attributen van objecttype Externe overstortconstructie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/ExterneOverstortput](http://data.gwsw.nl/1.6/totaal/ExterneOverstortput) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Externe overstortput
 
@@ -7720,7 +7896,8 @@ Attributen van objecttype Externe overstortput
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/85faa98a-d1b9-4756-8078-e357d8528da3](https://data.crow.nl/imbor/def/85faa98a-d1b9-4756-8078-e357d8528da3) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Fauna-uittreedplaats
 
@@ -7756,7 +7933,8 @@ Attributen van objecttype Fauna-uittreedplaats
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e5a41390-7245-494f-90a8-21d03d26f0af](https://data.crow.nl/imbor/def/e5a41390-7245-494f-90a8-21d03d26f0af) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Faunameubilair
 
@@ -7793,7 +7971,8 @@ Attributen van objecttype Faunameubilair
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/718dd737-ac6c-45d5-acc4-dc74562adece](https://data.crow.nl/imbor/def/718dd737-ac6c-45d5-acc4-dc74562adece) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Faunaraster
 
@@ -7829,7 +8008,8 @@ Attributen van objecttype Faunaraster
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d2d8ccdd-24c8-4d08-aa2a-f539692ae62c](https://data.crow.nl/imbor/def/d2d8ccdd-24c8-4d08-aa2a-f539692ae62c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Faunatunnel
 
@@ -7865,7 +8045,8 @@ Attributen van objecttype Faunatunnel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5b2a28aa-220d-4ef7-a294-edabced776a9](https://data.crow.nl/imbor/def/5b2a28aa-220d-4ef7-a294-edabced776a9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Faunaverblijfplaats
 
@@ -7905,7 +8086,8 @@ Attributen van objecttype Faunaverblijfplaats
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ab90731d-e8c8-43cc-a465-bf9094c5a921](https://data.crow.nl/imbor/def/ab90731d-e8c8-43cc-a465-bf9094c5a921) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Faunavoorziening
 
@@ -7944,7 +8126,8 @@ Attributen van objecttype Faunavoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d14fe879-40fe-414b-9fe3-89ad7d9b907b](https://data.crow.nl/imbor/def/d14fe879-40fe-414b-9fe3-89ad7d9b907b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Fietspad
 
@@ -7985,7 +8168,8 @@ Attributen van objecttype Fietspad
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9cdecff7-59f6-4cfb-9415-4023eca162c9](https://data.crow.nl/imbor/def/9cdecff7-59f6-4cfb-9415-4023eca162c9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Fietspomp
 
@@ -8021,7 +8205,8 @@ Attributen van objecttype Fietspomp
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c7c62dd5-9a66-478c-8c56-07ac285bee42](https://data.crow.nl/imbor/def/c7c62dd5-9a66-478c-8c56-07ac285bee42) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Fijnstofsensor
 
@@ -8058,7 +8243,8 @@ Attributen van objecttype Fijnstofsensor
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e35bc861-a03f-4afa-8f8b-119ab955c5b3](https://data.crow.nl/imbor/def/e35bc861-a03f-4afa-8f8b-119ab955c5b3) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Fitnesstoestel
 
@@ -8094,7 +8280,8 @@ Attributen van objecttype Fitnesstoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8a10e8b9-f3c5-42e3-b08d-ae5b4d16b9e8](https://data.crow.nl/imbor/def/8a10e8b9-f3c5-42e3-b08d-ae5b4d16b9e8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Fontein
 
@@ -8131,7 +8318,8 @@ Attributen van objecttype Fontein
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/18e0be86-1fcf-446e-837a-6a7196914372](https://data.crow.nl/imbor/def/18e0be86-1fcf-446e-837a-6a7196914372) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Fruitkwekerij
 
@@ -8167,7 +8355,8 @@ Attributen van objecttype Fruitkwekerij
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d79aa48e-c167-42d1-8417-edb72d877c74](https://data.crow.nl/imbor/def/d79aa48e-c167-42d1-8417-edb72d877c74) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Functionele zonering
 
@@ -8204,7 +8393,8 @@ Attributen van objecttype Functionele zonering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9ee5bd00-c5a8-4d8b-871a-cd3b4eddd9df](https://data.crow.nl/imbor/def/9ee5bd00-c5a8-4d8b-871a-cd3b4eddd9df) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Fundering
 
@@ -8242,7 +8432,8 @@ Attributen van objecttype Fundering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://w3id.org/nen2660/def#PhysicalObject](https://w3id.org/nen2660/def#PhysicalObject) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype FysiekObject
 
@@ -8279,7 +8470,8 @@ Attributen van objecttype FysiekObject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9e026bb2-3153-4e89-93c8-b08867329b3e](https://data.crow.nl/imbor/def/9e026bb2-3153-4e89-93c8-b08867329b3e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gasleiding
 
@@ -8315,7 +8507,8 @@ Attributen van objecttype Gasleiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ed631002-c641-4dbc-9a4f-dbfebcfecd0a](https://data.crow.nl/imbor/def/ed631002-c641-4dbc-9a4f-dbfebcfecd0a) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gasontvangststation
 
@@ -8351,7 +8544,8 @@ Attributen van objecttype Gasontvangststation
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#Gebouw](http://modellen.geostandaarden.nl/def/nen3610-2022#Gebouw) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebouw
 
@@ -8405,7 +8599,8 @@ Attributen van objecttype Gebouw
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8ccf65b9-cfc3-4d9f-8de8-864c9b123925](https://data.crow.nl/imbor/def/8ccf65b9-cfc3-4d9f-8de8-864c9b123925) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebouwcomponent
 
@@ -8448,7 +8643,8 @@ Attributen van objecttype Gebouwcomponent
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1bb25a2a-8008-4523-aac5-936cd7f08f2f](https://data.crow.nl/imbor/def/1bb25a2a-8008-4523-aac5-936cd7f08f2f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebouwzone
 
@@ -8487,7 +8683,8 @@ Attributen van objecttype Gebouwzone
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/bfdac6fa-90a2-4c43-8d28-744164cb7a97](https://data.crow.nl/imbor/def/bfdac6fa-90a2-4c43-8d28-744164cb7a97) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Geleideconstructie
 
@@ -8525,7 +8722,8 @@ Attributen van objecttype Geleideconstructie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0461f2f0-5d43-4152-bde7-ea1a38e448c2](https://data.crow.nl/imbor/def/0461f2f0-5d43-4152-bde7-ea1a38e448c2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Geluidssensor
 
@@ -8562,7 +8760,8 @@ Attributen van objecttype Geluidssensor
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8b9d6f6f-524d-45ca-8a1a-996414bfd04b](https://data.crow.nl/imbor/def/8b9d6f6f-524d-45ca-8a1a-996414bfd04b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gemeentegrens
 
@@ -8598,7 +8797,8 @@ Attributen van objecttype Gemeentegrens
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/GemengdRiool](http://data.gwsw.nl/1.6/totaal/GemengdRiool) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gemengd riool
 
@@ -8639,7 +8839,8 @@ Attributen van objecttype Gemengd riool
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/GemengdStelsel](http://data.gwsw.nl/1.6/totaal/GemengdStelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gemengd rioolstelsel
 
@@ -8674,7 +8875,8 @@ Attributen van objecttype Gemengd rioolstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#GeoObject](http://modellen.geostandaarden.nl/def/nen3610-2022#GeoObject) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Geo-object
 
@@ -8714,7 +8916,8 @@ Attributen van objecttype Geo-object
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/GescheidenSysteem](http://data.gwsw.nl/1.6/totaal/GescheidenSysteem) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gescheiden systeem
 
@@ -8749,7 +8952,8 @@ Attributen van objecttype Gescheiden systeem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/GestuwdStelsel](http://data.gwsw.nl/1.6/totaal/GestuwdStelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestuwd rioolstelsel
 
@@ -8784,7 +8988,8 @@ Attributen van objecttype Gestuwd rioolstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b66eb875-ddca-46ab-8e74-7e0564a3fae5](https://data.crow.nl/imbor/def/b66eb875-ddca-46ab-8e74-7e0564a3fae5) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gevaarlijke stoffendetectiesysteem
 
@@ -8821,7 +9026,8 @@ Attributen van objecttype Gevaarlijke stoffendetectiesysteem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a5fabae1-a814-42b1-9aae-81440985c367](https://data.crow.nl/imbor/def/a5fabae1-a814-42b1-9aae-81440985c367) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gevelgroen
 
@@ -8860,7 +9066,8 @@ Attributen van objecttype Gevelgroen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7f8cb48a-5027-4ac8-8e12-9e3d7f6bab1b](https://data.crow.nl/imbor/def/7f8cb48a-5027-4ac8-8e12-9e3d7f6bab1b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gistingstank
 
@@ -8896,7 +9103,8 @@ Attributen van objecttype Gistingstank
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f3dede79-426d-434c-9bf8-dc2b8aa10b5c](https://data.crow.nl/imbor/def/f3dede79-426d-434c-9bf8-dc2b8aa10b5c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Glijbaan
 
@@ -8932,7 +9140,8 @@ Attributen van objecttype Glijbaan
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c8aba154-1e76-41b8-b2ad-402d44a65b0d](https://data.crow.nl/imbor/def/c8aba154-1e76-41b8-b2ad-402d44a65b0d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Glooiing
 
@@ -8975,7 +9184,8 @@ Attributen van objecttype Glooiing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ad60b1f6-9e91-4590-8e8a-b8675e61742d](https://data.crow.nl/imbor/def/ad60b1f6-9e91-4590-8e8a-b8675e61742d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype GMS-sensor
 
@@ -9012,7 +9222,8 @@ Attributen van objecttype GMS-sensor
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f8d1f294-a62c-46f1-86df-e6ed82034646](https://data.crow.nl/imbor/def/f8d1f294-a62c-46f1-86df-e6ed82034646) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Golfbaan
 
@@ -9048,7 +9259,8 @@ Attributen van objecttype Golfbaan
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8b331bb2-a43d-4aa5-912d-a8e3dd21b8b1](https://data.crow.nl/imbor/def/8b331bb2-a43d-4aa5-912d-a8e3dd21b8b1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Golfbaanonderdeel
 
@@ -9084,7 +9296,8 @@ Attributen van objecttype Golfbaanonderdeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b470dacc-acba-436c-b1d1-fb4f07860d21](https://data.crow.nl/imbor/def/b470dacc-acba-436c-b1d1-fb4f07860d21) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Golfterrein
 
@@ -9120,7 +9333,8 @@ Attributen van objecttype Golfterrein
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/64ee922b-f628-45a8-83e9-ba281678fca9](https://data.crow.nl/imbor/def/64ee922b-f628-45a8-83e9-ba281678fca9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Graf
 
@@ -9157,7 +9371,8 @@ Attributen van objecttype Graf
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b4c44e57-5f1d-4a81-a9dd-325763643bd0](https://data.crow.nl/imbor/def/b4c44e57-5f1d-4a81-a9dd-325763643bd0) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gras- en kruidachtigen
 
@@ -9203,7 +9418,8 @@ Attributen van objecttype Gras- en kruidachtigen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/acb230e4-46da-4cf1-806e-01d4753debf7](https://data.crow.nl/imbor/def/acb230e4-46da-4cf1-806e-01d4753debf7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Greppel
 
@@ -9247,7 +9463,8 @@ Attributen van objecttype Greppel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Grindkoffer](http://data.gwsw.nl/1.6/totaal/Grindkoffer) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Grindkoffer
 
@@ -9284,7 +9501,8 @@ Attributen van objecttype Grindkoffer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9d932904-c4b1-44e0-b151-b6df78f44a92](https://data.crow.nl/imbor/def/9d932904-c4b1-44e0-b151-b6df78f44a92) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Groeiplaats
 
@@ -9332,7 +9550,8 @@ Attributen van objecttype Groeiplaats
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c5eaac3c-a50e-44e7-9b16-328bfed00463](https://data.crow.nl/imbor/def/c5eaac3c-a50e-44e7-9b16-328bfed00463) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Groene golfsignaalgever
 
@@ -9368,7 +9587,8 @@ Attributen van objecttype Groene golfsignaalgever
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/cb70ee2d-a1c9-4eff-8f3f-165f40b9d5c0](https://data.crow.nl/imbor/def/cb70ee2d-a1c9-4eff-8f3f-165f40b9d5c0) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Groep
 
@@ -9404,7 +9624,8 @@ Attributen van objecttype Groep
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/220b6cfb-9737-451b-a353-974ff6a6929f](https://data.crow.nl/imbor/def/220b6cfb-9737-451b-a353-974ff6a6929f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Grondsoort
 
@@ -9440,7 +9661,8 @@ Attributen van objecttype Grondsoort
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/86d765dc-52cb-495e-b0b5-eb172b76bc0b](https://data.crow.nl/imbor/def/86d765dc-52cb-495e-b0b5-eb172b76bc0b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Grondspot
 
@@ -9476,7 +9698,8 @@ Attributen van objecttype Grondspot
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/77f04a27-6738-4d05-8e38-8f478dd8407e](https://data.crow.nl/imbor/def/77f04a27-6738-4d05-8e38-8f478dd8407e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Grondwatermeetnet
 
@@ -9511,7 +9734,8 @@ Attributen van objecttype Grondwatermeetnet
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Grondwatersysteem](http://data.gwsw.nl/1.6/totaal/Grondwatersysteem) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Grondwatersysteem
 
@@ -9546,7 +9770,8 @@ Attributen van objecttype Grondwatersysteem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a15450e3-dcbb-4471-8211-443117a85964](https://data.crow.nl/imbor/def/a15450e3-dcbb-4471-8211-443117a85964) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Haag
 
@@ -9590,7 +9815,8 @@ Attributen van objecttype Haag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/06ecc047-725e-466f-869f-8edc0ae33b86](https://data.crow.nl/imbor/def/06ecc047-725e-466f-869f-8edc0ae33b86) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Halfverharding
 
@@ -9626,7 +9852,8 @@ Attributen van objecttype Halfverharding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5ed4ab8d-9f7d-4134-80b1-f4e9456b6672](https://data.crow.nl/imbor/def/5ed4ab8d-9f7d-4134-80b1-f4e9456b6672) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Halteplaats
 
@@ -9663,7 +9890,8 @@ Attributen van objecttype Halteplaats
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c6b2dd5e-54c7-4ce0-84d9-3752e0892888](https://data.crow.nl/imbor/def/c6b2dd5e-54c7-4ce0-84d9-3752e0892888) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Handhavingssysteem
 
@@ -9699,7 +9927,8 @@ Attributen van objecttype Handhavingssysteem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b95696e1-4b25-45ec-be6d-e4b1e280c637](https://data.crow.nl/imbor/def/b95696e1-4b25-45ec-be6d-e4b1e280c637) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Heesters
 
@@ -9737,7 +9966,8 @@ Attributen van objecttype Heesters
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/17edbfed-deb2-45a9-bc19-9b22be980ce6](https://data.crow.nl/imbor/def/17edbfed-deb2-45a9-bc19-9b22be980ce6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Heide
 
@@ -9773,7 +10003,8 @@ Attributen van objecttype Heide
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d61e45b1-3651-4c01-9c63-b9bfadf25a16](https://data.crow.nl/imbor/def/d61e45b1-3651-4c01-9c63-b9bfadf25a16) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hek
 
@@ -9817,7 +10048,8 @@ Attributen van objecttype Hek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Hemelwaterriool](http://data.gwsw.nl/1.6/totaal/Hemelwaterriool) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hemelwaterriool
 
@@ -9855,7 +10087,8 @@ Attributen van objecttype Hemelwaterriool
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Hemelwaterstelsel](http://data.gwsw.nl/1.6/totaal/Hemelwaterstelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hemelwaterstelsel
 
@@ -9890,7 +10123,8 @@ Attributen van objecttype Hemelwaterstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d1938335-8882-4d14-8db9-477e1734aaf2](https://data.crow.nl/imbor/def/d1938335-8882-4d14-8db9-477e1734aaf2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hevel
 
@@ -9929,7 +10163,8 @@ Attributen van objecttype Hevel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a57c92d8-2139-45c8-b96f-471106f6af2e](https://data.crow.nl/imbor/def/a57c92d8-2139-45c8-b96f-471106f6af2e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Holle leiding
 
@@ -9971,7 +10206,8 @@ Attributen van objecttype Holle leiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/36e78384-cc34-4e1f-bbc8-57f1abc9cac5](https://data.crow.nl/imbor/def/36e78384-cc34-4e1f-bbc8-57f1abc9cac5) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hondenbeleidsgebied
 
@@ -10008,7 +10244,8 @@ Attributen van objecttype Hondenbeleidsgebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/34c76f0a-5c30-46eb-8ba8-622b8b2fb45a](https://data.crow.nl/imbor/def/34c76f0a-5c30-46eb-8ba8-622b8b2fb45a) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hondenbeleidspaal
 
@@ -10044,7 +10281,8 @@ Attributen van objecttype Hondenbeleidspaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/15730c65-a0d1-4d7a-afdb-2c1581ffbdf0](https://data.crow.nl/imbor/def/15730c65-a0d1-4d7a-afdb-2c1581ffbdf0) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hoogspanningskabel
 
@@ -10080,7 +10318,8 @@ Attributen van objecttype Hoogspanningskabel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7c9f5dcb-f5b5-41aa-a534-a84817fa617a](https://data.crow.nl/imbor/def/7c9f5dcb-f5b5-41aa-a534-a84817fa617a) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hoogtebegrenzer
 
@@ -10116,7 +10355,8 @@ Attributen van objecttype Hoogtebegrenzer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/HorizontaleDrainage](http://data.gwsw.nl/1.6/totaal/HorizontaleDrainage) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Horizontale drainage
 
@@ -10151,7 +10391,8 @@ Attributen van objecttype Horizontale drainage
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e95c6640-75f1-4a8a-9c93-41ee8d620613](https://data.crow.nl/imbor/def/e95c6640-75f1-4a8a-9c93-41ee8d620613) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Houtwal
 
@@ -10187,7 +10428,8 @@ Attributen van objecttype Houtwal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5ee48f1f-e261-4d34-af04-42502294dda7](https://data.crow.nl/imbor/def/5ee48f1f-e261-4d34-af04-42502294dda7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Huisnummerbord
 
@@ -10224,7 +10466,8 @@ Attributen van objecttype Huisnummerbord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/HybrideSysteem](http://data.gwsw.nl/1.6/totaal/HybrideSysteem) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hybride drukriolering
 
@@ -10259,7 +10502,8 @@ Attributen van objecttype Hybride drukriolering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a8ea7275-3396-49e9-aeb0-a1a1aafad66b](https://data.crow.nl/imbor/def/a8ea7275-3396-49e9-aeb0-a1a1aafad66b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype IJsvogelwand
 
@@ -10295,7 +10539,8 @@ Attributen van objecttype IJsvogelwand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Infiltratiebassin](http://data.gwsw.nl/1.6/totaal/Infiltratiebassin) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Infiltratiebassin
 
@@ -10331,7 +10576,8 @@ Attributen van objecttype Infiltratiebassin
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2f0a4378-f45c-4ee2-a9a2-ed3db968fbab](https://data.crow.nl/imbor/def/2f0a4378-f45c-4ee2-a9a2-ed3db968fbab) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Infiltratiegreppel
 
@@ -10369,7 +10615,8 @@ Attributen van objecttype Infiltratiegreppel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Infiltratiekolk](http://data.gwsw.nl/1.6/totaal/Infiltratiekolk) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Infiltratiekolk
 
@@ -10406,7 +10653,8 @@ Attributen van objecttype Infiltratiekolk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Infiltratiereservoir](http://data.gwsw.nl/1.6/totaal/Infiltratiereservoir) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Infiltratiereservoir
 
@@ -10448,7 +10696,8 @@ Attributen van objecttype Infiltratiereservoir
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Infiltratieriool](http://data.gwsw.nl/1.6/totaal/Infiltratieriool) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Infiltratieriool
 
@@ -10484,7 +10733,8 @@ Attributen van objecttype Infiltratieriool
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Infiltratiestelsel](http://data.gwsw.nl/1.6/totaal/Infiltratiestelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Infiltratiestelsel
 
@@ -10519,7 +10769,8 @@ Attributen van objecttype Infiltratiestelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/350a05bd-f83b-49ae-bb19-d158a54d7838](https://data.crow.nl/imbor/def/350a05bd-f83b-49ae-bb19-d158a54d7838) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Informatiebord
 
@@ -10556,7 +10807,8 @@ Attributen van objecttype Informatiebord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d8c45d1a-08e0-454a-942f-aa374ce030a3](https://data.crow.nl/imbor/def/d8c45d1a-08e0-454a-942f-aa374ce030a3) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Informatiepaneel
 
@@ -10593,7 +10845,8 @@ Attributen van objecttype Informatiepaneel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/56f82f74-0093-414e-903b-53e8d5fca9dd](https://data.crow.nl/imbor/def/56f82f74-0093-414e-903b-53e8d5fca9dd) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Informatiezuil
 
@@ -10629,7 +10882,8 @@ Attributen van objecttype Informatiezuil
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Inlaat](http://data.gwsw.nl/1.6/totaal/Inlaat) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inlaat
 
@@ -10670,7 +10924,8 @@ Attributen van objecttype Inlaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a80162d3-4544-4ab6-af8a-4f5cdc698e92](https://data.crow.nl/imbor/def/a80162d3-4544-4ab6-af8a-4f5cdc698e92) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kaartlezer
 
@@ -10706,7 +10961,8 @@ Attributen van objecttype Kaartlezer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/80f7db6c-0e53-4f15-91c1-88c69455d150](https://data.crow.nl/imbor/def/80f7db6c-0e53-4f15-91c1-88c69455d150) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kabel
 
@@ -10745,7 +11001,8 @@ Attributen van objecttype Kabel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d3e3bf7a-bfeb-400b-ad7f-f87a05c748b2](https://data.crow.nl/imbor/def/d3e3bf7a-bfeb-400b-ad7f-f87a05c748b2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kabelarmatuur
 
@@ -10782,7 +11039,8 @@ Attributen van objecttype Kabelarmatuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ee0e2118-18e9-4e08-90dc-04b34eaafa5c](https://data.crow.nl/imbor/def/ee0e2118-18e9-4e08-90dc-04b34eaafa5c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kabelbaan
 
@@ -10818,7 +11076,8 @@ Attributen van objecttype Kabelbaan
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ce836332-2f25-4521-b5b0-693f38155304](https://data.crow.nl/imbor/def/ce836332-2f25-4521-b5b0-693f38155304) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kabelbundel
 
@@ -10854,7 +11113,8 @@ Attributen van objecttype Kabelbundel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8ae00a4e-3ed0-47e8-8775-88d695cf7aca](https://data.crow.nl/imbor/def/8ae00a4e-3ed0-47e8-8775-88d695cf7aca) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kabeldraagsysteem
 
@@ -10890,7 +11150,8 @@ Attributen van objecttype Kabeldraagsysteem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a70bda2d-a47e-4c30-b273-586240d4a801](https://data.crow.nl/imbor/def/a70bda2d-a47e-4c30-b273-586240d4a801) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kabels- en leidingenbord
 
@@ -10926,7 +11187,8 @@ Attributen van objecttype Kabels- en leidingenbord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3c6051b1-6ff7-4783-a306-63739bdf36bb](https://data.crow.nl/imbor/def/3c6051b1-6ff7-4783-a306-63739bdf36bb) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kastombouw
 
@@ -10963,7 +11225,8 @@ Attributen van objecttype Kastombouw
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/131ade14-11c8-4370-936b-4090c8230035](https://data.crow.nl/imbor/def/131ade14-11c8-4370-936b-4090c8230035) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kegelarmatuur
 
@@ -11003,7 +11266,8 @@ Attributen van objecttype Kegelarmatuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/641be0b4-b0da-43b1-81b6-193a860053db](https://data.crow.nl/imbor/def/641be0b4-b0da-43b1-81b6-193a860053db) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kelder
 
@@ -11040,7 +11304,8 @@ Attributen van objecttype Kelder
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d33398f1-2609-4018-865c-0f3d2def3c87](https://data.crow.nl/imbor/def/d33398f1-2609-4018-865c-0f3d2def3c87) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Klimtoestel
 
@@ -11076,7 +11341,8 @@ Attributen van objecttype Klimtoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a3a10c80-4b70-42ef-a81f-786c3ac2245f](https://data.crow.nl/imbor/def/a3a10c80-4b70-42ef-a81f-786c3ac2245f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Klok
 
@@ -11112,7 +11378,8 @@ Attributen van objecttype Klok
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/827a6b86-63a1-42fc-9b80-48bf4c4932a1](https://data.crow.nl/imbor/def/827a6b86-63a1-42fc-9b80-48bf4c4932a1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kofferarmatuur
 
@@ -11152,7 +11419,8 @@ Attributen van objecttype Kofferarmatuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/95216980-0559-4fc6-8b92-1d9be59d6ad0](https://data.crow.nl/imbor/def/95216980-0559-4fc6-8b92-1d9be59d6ad0) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Komgrens
 
@@ -11188,7 +11456,8 @@ Attributen van objecttype Komgrens
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c78d122a-edbe-490a-8ae6-583997b6d261](https://data.crow.nl/imbor/def/c78d122a-edbe-490a-8ae6-583997b6d261) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kruispunt
 
@@ -11226,7 +11495,8 @@ Attributen van objecttype Kruispunt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/31eb954f-cefd-4886-8b74-8a46f1eb7e52](https://data.crow.nl/imbor/def/31eb954f-cefd-4886-8b74-8a46f1eb7e52) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kunstobject
 
@@ -11264,7 +11534,8 @@ Attributen van objecttype Kunstobject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a1b84712-3a73-420d-b3be-22bacae949bc](https://data.crow.nl/imbor/def/a1b84712-3a73-420d-b3be-22bacae949bc) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kunststofverharding
 
@@ -11303,7 +11574,8 @@ Attributen van objecttype Kunststofverharding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2c9f194d-2ea6-494d-89eb-33b1743fe4af](https://data.crow.nl/imbor/def/2c9f194d-2ea6-494d-89eb-33b1743fe4af) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kunstwerkdeel
 
@@ -11350,7 +11622,8 @@ Attributen van objecttype Kunstwerkdeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5140ca37-2b48-4b3a-a28a-bd210a6a0d57](https://data.crow.nl/imbor/def/5140ca37-2b48-4b3a-a28a-bd210a6a0d57) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kwaliteitsniveau
 
@@ -11386,7 +11659,8 @@ Attributen van objecttype Kwaliteitsniveau
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Kwaliteitssensor](http://data.gwsw.nl/1.6/totaal/Kwaliteitssensor) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kwaliteitssensor
 
@@ -11423,7 +11697,8 @@ Attributen van objecttype Kwaliteitssensor
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/291befdf-b96c-4871-9fdb-22b131ecefd2](https://data.crow.nl/imbor/def/291befdf-b96c-4871-9fdb-22b131ecefd2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Laadplein
 
@@ -11460,7 +11735,8 @@ Attributen van objecttype Laadplein
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/213552c0-5854-4569-9076-22bb2b2eabee](https://data.crow.nl/imbor/def/213552c0-5854-4569-9076-22bb2b2eabee) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Laadportaal
 
@@ -11496,7 +11772,8 @@ Attributen van objecttype Laadportaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c4f0175a-3e6e-484f-81db-8c6cb2324f91](https://data.crow.nl/imbor/def/c4f0175a-3e6e-484f-81db-8c6cb2324f91) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Laadpunt
 
@@ -11538,7 +11815,8 @@ Attributen van objecttype Laadpunt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a53f1181-5ea1-48b1-9d87-6d7669984a2c](https://data.crow.nl/imbor/def/a53f1181-5ea1-48b1-9d87-6d7669984a2c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Laagspanningskabel
 
@@ -11574,7 +11852,8 @@ Attributen van objecttype Laagspanningskabel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Lanceerpunt](http://data.gwsw.nl/1.6/totaal/Lanceerpunt) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lanceerpunt
 
@@ -11610,7 +11889,8 @@ Attributen van objecttype Lanceerpunt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f1bd4ce7-58f5-480f-bd1e-09e2388b1211](https://data.crow.nl/imbor/def/f1bd4ce7-58f5-480f-bd1e-09e2388b1211) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Landschappelijk gebied
 
@@ -11647,7 +11927,8 @@ Attributen van objecttype Landschappelijk gebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Lavakoffer](http://data.gwsw.nl/1.6/totaal/Lavakoffer) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lavakoffer
 
@@ -11684,7 +11965,8 @@ Attributen van objecttype Lavakoffer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b85705df-e508-4ebc-98be-afe55c0326fb](https://data.crow.nl/imbor/def/b85705df-e508-4ebc-98be-afe55c0326fb) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leuning
 
@@ -11721,7 +12003,8 @@ Attributen van objecttype Leuning
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/53929f41-9240-4a61-9abe-5ade04a679b8](https://data.crow.nl/imbor/def/53929f41-9240-4a61-9abe-5ade04a679b8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lichtbron
 
@@ -11778,7 +12061,8 @@ Attributen van objecttype Lichtbron
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/14cfc2d7-24b7-4de8-8304-04c561573eb8](https://data.crow.nl/imbor/def/14cfc2d7-24b7-4de8-8304-04c561573eb8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lichtsensor
 
@@ -11815,7 +12099,8 @@ Attributen van objecttype Lichtsensor
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c595a3e5-c3f2-4882-9f39-69e46e40de78](https://data.crow.nl/imbor/def/c595a3e5-c3f2-4882-9f39-69e46e40de78) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lichtsturing
 
@@ -11858,7 +12143,8 @@ Attributen van objecttype Lichtsturing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f143a9f8-5c27-4008-9d62-012a13a57962](https://data.crow.nl/imbor/def/f143a9f8-5c27-4008-9d62-012a13a57962) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lijnmarkering
 
@@ -11901,7 +12187,8 @@ Attributen van objecttype Lijnmarkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/065cc5d2-0f83-4a42-8745-2c5d2074edc7](https://data.crow.nl/imbor/def/065cc5d2-0f83-4a42-8745-2c5d2074edc7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lijnverlichting
 
@@ -11938,7 +12225,8 @@ Attributen van objecttype Lijnverlichting
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Lining](http://data.gwsw.nl/1.6/totaal/Lining) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lining
 
@@ -11975,7 +12263,8 @@ Attributen van objecttype Lining
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4f04c667-2190-44c5-8e4b-a4dc4f985ad8](https://data.crow.nl/imbor/def/4f04c667-2190-44c5-8e4b-a4dc4f985ad8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Loofbos
 
@@ -12011,7 +12300,8 @@ Attributen van objecttype Loofbos
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/379c2bc2-c6e7-46ea-a6d2-85f670cd1723](https://data.crow.nl/imbor/def/379c2bc2-c6e7-46ea-a6d2-85f670cd1723) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Luchtkwaliteitssensor
 
@@ -12048,7 +12338,8 @@ Attributen van objecttype Luchtkwaliteitssensor
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Luchtpersriolering](http://data.gwsw.nl/1.6/totaal/Luchtpersriolering) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Luchtpersriolering
 
@@ -12083,7 +12374,8 @@ Attributen van objecttype Luchtpersriolering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f70b7735-d56a-414b-92ab-a83f4a767757](https://data.crow.nl/imbor/def/f70b7735-d56a-414b-92ab-a83f4a767757) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Markering
 
@@ -12122,7 +12414,8 @@ Attributen van objecttype Markering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/668f15a4-7990-439b-9411-669b0f015556](https://data.crow.nl/imbor/def/668f15a4-7990-439b-9411-669b0f015556) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Markeringspaal
 
@@ -12159,7 +12452,8 @@ Attributen van objecttype Markeringspaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d7e2b43e-70b9-4496-875f-8f43ef781b56](https://data.crow.nl/imbor/def/d7e2b43e-70b9-4496-875f-8f43ef781b56) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Matrixbord
 
@@ -12195,7 +12489,8 @@ Attributen van objecttype Matrixbord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/MechanischDrainagestelsel](http://data.gwsw.nl/1.6/totaal/MechanischDrainagestelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Mechanisch drainagestelsel
 
@@ -12230,7 +12525,8 @@ Attributen van objecttype Mechanisch drainagestelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/MechanischRioolstelsel](http://data.gwsw.nl/1.6/totaal/MechanischRioolstelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Mechanisch rioolstelsel
 
@@ -12265,7 +12561,8 @@ Attributen van objecttype Mechanisch rioolstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/MechanischeAfsluiter](http://data.gwsw.nl/1.6/totaal/MechanischeAfsluiter) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Mechanische afsluiter
 
@@ -12310,7 +12607,8 @@ Attributen van objecttype Mechanische afsluiter
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3d8ea203-57dd-40ec-acef-e02b7b2cb1d9](https://data.crow.nl/imbor/def/3d8ea203-57dd-40ec-acef-e02b7b2cb1d9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Meetbuis
 
@@ -12346,7 +12644,8 @@ Attributen van objecttype Meetbuis
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Meetinrichting](http://data.gwsw.nl/1.6/totaal/Meetinrichting) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Meetinrichting
 
@@ -12381,7 +12680,8 @@ Attributen van objecttype Meetinrichting
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ae706fe2-9b2a-43bc-8f91-201036a3bab1](https://data.crow.nl/imbor/def/ae706fe2-9b2a-43bc-8f91-201036a3bab1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Meldpaal
 
@@ -12418,7 +12718,8 @@ Attributen van objecttype Meldpaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/71dee2eb-3777-424b-8034-3c3ee8808419](https://data.crow.nl/imbor/def/71dee2eb-3777-424b-8034-3c3ee8808419) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Middenspanningskabel
 
@@ -12454,7 +12755,8 @@ Attributen van objecttype Middenspanningskabel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/618ef498-efa9-4e02-b74c-09a266503937](https://data.crow.nl/imbor/def/618ef498-efa9-4e02-b74c-09a266503937) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Moeras
 
@@ -12490,7 +12792,8 @@ Attributen van objecttype Moeras
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Molgoot](http://data.gwsw.nl/1.6/totaal/Molgoot) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Molgoot
 
@@ -12526,7 +12829,8 @@ Attributen van objecttype Molgoot
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9cbafabd-ef5f-4121-a63a-57da752300e5](https://data.crow.nl/imbor/def/9cbafabd-ef5f-4121-a63a-57da752300e5) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Muur
 
@@ -12567,7 +12871,8 @@ Attributen van objecttype Muur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/40e5bfd4-f071-466b-a8a7-c1a0ac092ba9](https://data.crow.nl/imbor/def/40e5bfd4-f071-466b-a8a7-c1a0ac092ba9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Natuurgebied
 
@@ -12603,7 +12908,8 @@ Attributen van objecttype Natuurgebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7289763b-7aa2-402c-ae67-3a3caf8bafaf](https://data.crow.nl/imbor/def/7289763b-7aa2-402c-ae67-3a3caf8bafaf) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Natuurlijk grasland
 
@@ -12643,7 +12949,8 @@ Attributen van objecttype Natuurlijk grasland
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3a094c69-5193-4ebb-a432-7788f08159d0](https://data.crow.nl/imbor/def/3a094c69-5193-4ebb-a432-7788f08159d0) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Natuurlijk speeltoestel
 
@@ -12679,7 +12986,8 @@ Attributen van objecttype Natuurlijk speeltoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e29a80ad-3743-4386-b5b6-f8011a026c73](https://data.crow.nl/imbor/def/e29a80ad-3743-4386-b5b6-f8011a026c73) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Nestkast
 
@@ -12715,7 +13023,8 @@ Attributen van objecttype Nestkast
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9c591d90-3066-4ae5-9a37-e6da2078263b](https://data.crow.nl/imbor/def/9c591d90-3066-4ae5-9a37-e6da2078263b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Nummeraanduiding
 
@@ -12755,7 +13064,8 @@ Attributen van objecttype Nummeraanduiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6a473f55-68a2-444a-9561-41bee956d76c](https://data.crow.nl/imbor/def/6a473f55-68a2-444a-9561-41bee956d76c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Nutsaansluiting
 
@@ -12794,7 +13104,8 @@ Attributen van objecttype Nutsaansluiting
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://w3id.org/nen2660/def#Object](https://w3id.org/nen2660/def#Object) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Object
 
@@ -12831,7 +13142,8 @@ Attributen van objecttype Object
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1d5691f0-e94a-473f-88d8-7986ff8e3223](https://data.crow.nl/imbor/def/1d5691f0-e94a-473f-88d8-7986ff8e3223) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Obstakelbeveiliger
 
@@ -12867,7 +13179,8 @@ Attributen van objecttype Obstakelbeveiliger
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e7182788-f573-425f-8620-19fb562ca87b](https://data.crow.nl/imbor/def/e7182788-f573-425f-8620-19fb562ca87b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Oeverzone
 
@@ -12904,7 +13217,8 @@ Attributen van objecttype Oeverzone
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/92af35e0-4d99-43ef-add9-503d10a80685](https://data.crow.nl/imbor/def/92af35e0-4d99-43ef-add9-503d10a80685) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Oeverzwaluwwand
 
@@ -12940,7 +13254,8 @@ Attributen van objecttype Oeverzwaluwwand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Olie__benzineafscheider](http://data.gwsw.nl/1.6/totaal/Olie__benzineafscheider) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Olie-/benzineafscheider
 
@@ -12976,7 +13291,8 @@ Attributen van objecttype Olie-/benzineafscheider
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c2b9234a-769b-492b-b9b3-9003d181ed73](https://data.crow.nl/imbor/def/c2b9234a-769b-492b-b9b3-9003d181ed73) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onbegroeid terreindeel
 
@@ -13018,7 +13334,8 @@ Attributen van objecttype Onbegroeid terreindeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f2f5d7fc-8705-4352-869b-fe3971166fd9](https://data.crow.nl/imbor/def/f2f5d7fc-8705-4352-869b-fe3971166fd9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onbepaald terrein
 
@@ -13054,7 +13371,8 @@ Attributen van objecttype Onbepaald terrein
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Onderbemaling](http://data.gwsw.nl/1.6/totaal/Onderbemaling) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderbemaling
 
@@ -13089,7 +13407,8 @@ Attributen van objecttype Onderbemaling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/914127ef-670f-44ff-b64f-883596e3244b](https://data.crow.nl/imbor/def/914127ef-670f-44ff-b64f-883596e3244b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderdoorgang
 
@@ -13128,7 +13447,8 @@ Attributen van objecttype Onderdoorgang
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/660c6e49-8fd2-4584-aad4-0c9bc536e7ca](https://data.crow.nl/imbor/def/660c6e49-8fd2-4584-aad4-0c9bc536e7ca) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderlicht
 
@@ -13165,7 +13485,8 @@ Attributen van objecttype Onderlicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c193006f-9ca5-41b6-a591-89a706285845](https://data.crow.nl/imbor/def/c193006f-9ca5-41b6-a591-89a706285845) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ondertunneling
 
@@ -13202,7 +13523,8 @@ Attributen van objecttype Ondertunneling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/513748ec-9e66-4f0d-bc03-a4a404cd5fe0](https://data.crow.nl/imbor/def/513748ec-9e66-4f0d-bc03-a4a404cd5fe0) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ontlastvloer
 
@@ -13238,7 +13560,8 @@ Attributen van objecttype Ontlastvloer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Ontluchter](http://data.gwsw.nl/1.6/totaal/Ontluchter) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ontluchter
 
@@ -13274,7 +13597,8 @@ Attributen van objecttype Ontluchter
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Ontspanningsventiel](http://data.gwsw.nl/1.6/totaal/Ontspanningsventiel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ontspanningsventiel
 
@@ -13311,7 +13635,8 @@ Attributen van objecttype Ontspanningsventiel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2328d9b8-0aed-453a-864b-df830407ca34](https://data.crow.nl/imbor/def/2328d9b8-0aed-453a-864b-df830407ca34) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onverhard
 
@@ -13348,7 +13673,8 @@ Attributen van objecttype Onverhard
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/787f9137-1951-412b-bf92-08994a354820](https://data.crow.nl/imbor/def/787f9137-1951-412b-bf92-08994a354820) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Open bouwwerk
 
@@ -13386,7 +13712,8 @@ Attributen van objecttype Open bouwwerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/OpenLeiding](http://data.gwsw.nl/1.6/totaal/OpenLeiding) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Open leiding
 
@@ -13424,7 +13751,8 @@ Attributen van objecttype Open leiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/207777f2-c8e1-4852-82b3-339ba4cd1402](https://data.crow.nl/imbor/def/207777f2-c8e1-4852-82b3-339ba4cd1402) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Open tunnelbak
 
@@ -13460,7 +13788,8 @@ Attributen van objecttype Open tunnelbak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c0cc175f-e46a-4a58-adb8-aedef9eb2b70](https://data.crow.nl/imbor/def/c0cc175f-e46a-4a58-adb8-aedef9eb2b70) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Openbaar hemelwaterstelsel
 
@@ -13495,7 +13824,8 @@ Attributen van objecttype Openbaar hemelwaterstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/80bcbc27-c6fe-4255-acf1-6dd792a242c7](https://data.crow.nl/imbor/def/80bcbc27-c6fe-4255-acf1-6dd792a242c7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Openbaar ontwateringsstelsel
 
@@ -13530,7 +13860,8 @@ Attributen van objecttype Openbaar ontwateringsstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7df5aca6-8734-49ce-9e86-bffbc01280e6](https://data.crow.nl/imbor/def/7df5aca6-8734-49ce-9e86-bffbc01280e6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Openbaar vuilwaterstelsel
 
@@ -13565,7 +13896,8 @@ Attributen van objecttype Openbaar vuilwaterstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3374442d-c17c-4066-8812-019e1d85b635](https://data.crow.nl/imbor/def/3374442d-c17c-4066-8812-019e1d85b635) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Openbare ruimtegrens
 
@@ -13602,7 +13934,8 @@ Attributen van objecttype Openbare ruimtegrens
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/aec3aef0-3613-49b9-b011-adee2e8ce89f](https://data.crow.nl/imbor/def/aec3aef0-3613-49b9-b011-adee2e8ce89f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Oplaadpaal
 
@@ -13645,7 +13978,8 @@ Attributen van objecttype Oplaadpaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#Oppervlaktewater](http://modellen.geostandaarden.nl/def/nen3610-2022#Oppervlaktewater) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Oppervlaktewater
 
@@ -13684,7 +14018,8 @@ Attributen van objecttype Oppervlaktewater
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Oppervlaktewatersysteem](http://data.gwsw.nl/1.6/totaal/Oppervlaktewatersysteem) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Oppervlaktewatersysteem
 
@@ -13719,7 +14054,8 @@ Attributen van objecttype Oppervlaktewatersysteem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5492fd6a-3760-452d-8259-d0a89d0253de](https://data.crow.nl/imbor/def/5492fd6a-3760-452d-8259-d0a89d0253de) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opschuifarmatuur
 
@@ -13759,7 +14095,8 @@ Attributen van objecttype Opschuifarmatuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/67352924-7d4c-4164-a3e1-48eccd82cef9](https://data.crow.nl/imbor/def/67352924-7d4c-4164-a3e1-48eccd82cef9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opslagcontainer
 
@@ -13795,7 +14132,8 @@ Attributen van objecttype Opslagcontainer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/27edba14-b463-4444-908b-467a0c5229e1](https://data.crow.nl/imbor/def/27edba14-b463-4444-908b-467a0c5229e1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opslagtank
 
@@ -13832,7 +14170,8 @@ Attributen van objecttype Opslagtank
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5f90074c-99a9-4e0d-a022-2164e905e377](https://data.crow.nl/imbor/def/5f90074c-99a9-4e0d-a022-2164e905e377) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opstelplaats
 
@@ -13868,7 +14207,8 @@ Attributen van objecttype Opstelplaats
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/36226f51-4a22-43db-8a51-33c346e309dd](https://data.crow.nl/imbor/def/36226f51-4a22-43db-8a51-33c346e309dd) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opzetstuk
 
@@ -13905,7 +14245,8 @@ Attributen van objecttype Opzetstuk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/39b17be9-0781-4d2f-957f-62db1b606f9b](https://data.crow.nl/imbor/def/39b17be9-0781-4d2f-957f-62db1b606f9b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Oud vervoersmiddel
 
@@ -13941,7 +14282,8 @@ Attributen van objecttype Oud vervoersmiddel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/191a8011-ba51-4802-9cb8-b46e019a8ea8](https://data.crow.nl/imbor/def/191a8011-ba51-4802-9cb8-b46e019a8ea8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OV-voorziening
 
@@ -13979,7 +14321,8 @@ Attributen van objecttype OV-voorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/79b51472-2686-4468-a17c-d7ceb4276387](https://data.crow.nl/imbor/def/79b51472-2686-4468-a17c-d7ceb4276387) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Overkluizing
 
@@ -14022,7 +14365,8 @@ Attributen van objecttype Overkluizing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Overstortdrempel](http://data.gwsw.nl/1.6/totaal/Overstortdrempel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Overstortdrempel
 
@@ -14064,7 +14408,8 @@ Attributen van objecttype Overstortdrempel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9da972d3-03dd-4ccf-ae66-fb712a2a6908](https://data.crow.nl/imbor/def/9da972d3-03dd-4ccf-ae66-fb712a2a6908) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Paalconstructie
 
@@ -14110,7 +14455,8 @@ Attributen van objecttype Paalconstructie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/91484875-ba8a-443e-bb2a-2c5c89f24769](https://data.crow.nl/imbor/def/91484875-ba8a-443e-bb2a-2c5c89f24769) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Paaltoparmatuur
 
@@ -14150,7 +14496,8 @@ Attributen van objecttype Paaltoparmatuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/89045a4e-8c09-40c5-8521-b4ca45bab064](https://data.crow.nl/imbor/def/89045a4e-8c09-40c5-8521-b4ca45bab064) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Paddenstoel
 
@@ -14186,7 +14533,8 @@ Attributen van objecttype Paddenstoel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e7609ae3-4f73-46ea-8060-1f0f47c2c3ff](https://data.crow.nl/imbor/def/e7609ae3-4f73-46ea-8060-1f0f47c2c3ff) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Parkeerautomaat
 
@@ -14222,7 +14570,8 @@ Attributen van objecttype Parkeerautomaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/70f86f5b-7e80-4d25-85de-ab7814461bef](https://data.crow.nl/imbor/def/70f86f5b-7e80-4d25-85de-ab7814461bef) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Parkeerbeheersensor
 
@@ -14259,7 +14608,8 @@ Attributen van objecttype Parkeerbeheersensor
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e52b26cc-4489-42ae-be39-a14afbed1c21](https://data.crow.nl/imbor/def/e52b26cc-4489-42ae-be39-a14afbed1c21) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Parkeervak
 
@@ -14299,7 +14649,8 @@ Attributen van objecttype Parkeervak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Peilbuis](http://data.gwsw.nl/1.6/totaal/Peilbuis) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Peilbuis
 
@@ -14337,7 +14688,8 @@ Attributen van objecttype Peilbuis
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/566aee6a-3070-4052-b6e8-16884a0a1e70](https://data.crow.nl/imbor/def/566aee6a-3070-4052-b6e8-16884a0a1e70) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Peilgebied
 
@@ -14373,7 +14725,8 @@ Attributen van objecttype Peilgebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6899bb54-3be5-4629-af5b-b1d0cb731569](https://data.crow.nl/imbor/def/6899bb54-3be5-4629-af5b-b1d0cb731569) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Permanent water
 
@@ -14415,7 +14768,8 @@ Attributen van objecttype Permanent water
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Persleidingsysteem](http://data.gwsw.nl/1.6/totaal/Persleidingsysteem) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Persleidingstelsel
 
@@ -14450,7 +14804,8 @@ Attributen van objecttype Persleidingstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9d1a9fd7-5c36-4467-b463-c31fd853fc2b](https://data.crow.nl/imbor/def/9d1a9fd7-5c36-4467-b463-c31fd853fc2b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Picknicktafel
 
@@ -14487,7 +14842,8 @@ Attributen van objecttype Picknicktafel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/46dc198e-966f-4944-a51d-a365b5e2e5a2](https://data.crow.nl/imbor/def/46dc198e-966f-4944-a51d-a365b5e2e5a2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Plaat
 
@@ -14523,7 +14879,8 @@ Attributen van objecttype Plaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2839384d-35f9-438a-8934-b46c5468b48f](https://data.crow.nl/imbor/def/2839384d-35f9-438a-8934-b46c5468b48f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Plafondarmatuur
 
@@ -14562,7 +14919,8 @@ Attributen van objecttype Plafondarmatuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/40d30de7-5f7e-4a16-8f2e-85f305be18fb](https://data.crow.nl/imbor/def/40d30de7-5f7e-4a16-8f2e-85f305be18fb) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Planten
 
@@ -14605,7 +14963,8 @@ Attributen van objecttype Planten
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ff65feb0-5166-4ed7-a353-54b4199be96f](https://data.crow.nl/imbor/def/ff65feb0-5166-4ed7-a353-54b4199be96f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Plantenbak
 
@@ -14643,7 +15002,8 @@ Attributen van objecttype Plantenbak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3cc08da3-fe89-4be0-9770-a5d27fce794e](https://data.crow.nl/imbor/def/3cc08da3-fe89-4be0-9770-a5d27fce794e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Plantensoortlocatie
 
@@ -14679,7 +15039,8 @@ Attributen van objecttype Plantensoortlocatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9dec68ae-2367-46b6-91af-9452f86b96c4](https://data.crow.nl/imbor/def/9dec68ae-2367-46b6-91af-9452f86b96c4) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Plas
 
@@ -14715,7 +15076,8 @@ Attributen van objecttype Plas
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8378e0f4-ebea-4676-92d9-8e58bf6c2c4b](https://data.crow.nl/imbor/def/8378e0f4-ebea-4676-92d9-8e58bf6c2c4b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Poel
 
@@ -14752,7 +15114,8 @@ Attributen van objecttype Poel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/eacea88d-dcb5-4b9e-bf5d-c5a0beee3fee](https://data.crow.nl/imbor/def/eacea88d-dcb5-4b9e-bf5d-c5a0beee3fee) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Poller
 
@@ -14789,7 +15152,8 @@ Attributen van objecttype Poller
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Pompput](http://data.gwsw.nl/1.6/totaal/Pompput) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Pompput
 
@@ -14825,7 +15189,8 @@ Attributen van objecttype Pompput
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/07d5ee08-67aa-4dd5-a411-0d3bb248e911](https://data.crow.nl/imbor/def/07d5ee08-67aa-4dd5-a411-0d3bb248e911) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Portaal
 
@@ -14863,7 +15228,8 @@ Attributen van objecttype Portaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Privedrainage](http://data.gwsw.nl/1.6/totaal/Privedrainage) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Privédrainage
 
@@ -14898,7 +15264,8 @@ Attributen van objecttype Privédrainage
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5edad64e-5fd7-4692-bc5c-b7b12fecfbb7](https://data.crow.nl/imbor/def/5edad64e-5fd7-4692-bc5c-b7b12fecfbb7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Project
 
@@ -14937,7 +15304,8 @@ Attributen van objecttype Project
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/df1bdd0b-1058-42e7-b72d-acd3d0e6b4da](https://data.crow.nl/imbor/def/df1bdd0b-1058-42e7-b72d-acd3d0e6b4da) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Punaise
 
@@ -14973,7 +15341,8 @@ Attributen van objecttype Punaise
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/dac3475e-ee02-4947-b2cc-7d48d799f0b9](https://data.crow.nl/imbor/def/dac3475e-ee02-4947-b2cc-7d48d799f0b9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Raaipaal
 
@@ -15009,7 +15378,8 @@ Attributen van objecttype Raaipaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/854d4da9-8e58-4c18-a93d-34d55e157a3e](https://data.crow.nl/imbor/def/854d4da9-8e58-4c18-a93d-34d55e157a3e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rak
 
@@ -15045,7 +15415,8 @@ Attributen van objecttype Rak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/668ebe59-1e36-4b84-a83c-c72a7a6633c6](https://data.crow.nl/imbor/def/668ebe59-1e36-4b84-a83c-c72a7a6633c6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reclamebord
 
@@ -15082,7 +15453,8 @@ Attributen van objecttype Reclamebord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fdd8a10c-7e79-43e4-9d43-3f783c4a619a](https://data.crow.nl/imbor/def/fdd8a10c-7e79-43e4-9d43-3f783c4a619a) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reclamezuil
 
@@ -15118,7 +15490,8 @@ Attributen van objecttype Reclamezuil
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Recreatiebedrijf](http://data.gwsw.nl/1.6/totaal/Recreatiebedrijf) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Recreatiebedrijf
 
@@ -15154,7 +15527,8 @@ Attributen van objecttype Recreatiebedrijf
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/417e2ae3-1952-4377-a7a5-c31ab98e5828](https://data.crow.nl/imbor/def/417e2ae3-1952-4377-a7a5-c31ab98e5828) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reducering
 
@@ -15190,7 +15564,8 @@ Attributen van objecttype Reducering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Regelinrichting](http://data.gwsw.nl/1.6/totaal/Regelinrichting) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Regelinrichting
 
@@ -15225,7 +15600,8 @@ Attributen van objecttype Regelinrichting
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9d233559-4783-424f-843b-9a387482f6f1](https://data.crow.nl/imbor/def/9d233559-4783-424f-843b-9a387482f6f1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reliëfzone
 
@@ -15262,7 +15638,8 @@ Attributen van objecttype Reliëfzone
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Reparatie](http://data.gwsw.nl/1.6/totaal/Reparatie) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reparatie
 
@@ -15298,7 +15675,8 @@ Attributen van objecttype Reparatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Reservoir](http://data.gwsw.nl/1.6/totaal/Reservoir) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reservoir
 
@@ -15335,7 +15713,8 @@ Attributen van objecttype Reservoir
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://w3id.org/nen2660/def#RealObject](https://w3id.org/nen2660/def#RealObject) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ReëelObject
 
@@ -15373,7 +15752,8 @@ Attributen van objecttype ReëelObject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/424e3b6a-5c0a-43bf-b9ac-1f6b4184816d](https://data.crow.nl/imbor/def/424e3b6a-5c0a-43bf-b9ac-1f6b4184816d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rietland
 
@@ -15409,7 +15789,8 @@ Attributen van objecttype Rietland
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/48f6fa03-08be-4db7-bc2f-a0d6e3b68f14](https://data.crow.nl/imbor/def/48f6fa03-08be-4db7-bc2f-a0d6e3b68f14) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rijbaan
 
@@ -15449,7 +15830,8 @@ Attributen van objecttype Rijbaan
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fe15219c-2889-4483-be21-943c0a2c8c07](https://data.crow.nl/imbor/def/fe15219c-2889-4483-be21-943c0a2c8c07) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rijstrooklicht
 
@@ -15485,7 +15867,8 @@ Attributen van objecttype Rijstrooklicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Riooldrainage](http://data.gwsw.nl/1.6/totaal/Riooldrainage) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Riooldrainage
 
@@ -15520,7 +15903,8 @@ Attributen van objecttype Riooldrainage
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Rioolleiding](http://data.gwsw.nl/1.6/totaal/Rioolleiding) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rioolleiding
 
@@ -15558,7 +15942,8 @@ Attributen van objecttype Rioolleiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/InlaatRioolput](http://data.gwsw.nl/1.6/totaal/InlaatRioolput) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rioolputinlaat
 
@@ -15594,7 +15979,8 @@ Attributen van objecttype Rioolputinlaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Rioolstelsel](http://data.gwsw.nl/1.6/totaal/Rioolstelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rioolstelsel
 
@@ -15629,7 +16015,8 @@ Attributen van objecttype Rioolstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1500b954-a577-44c2-a074-e3a9d90f5c7f](https://data.crow.nl/imbor/def/1500b954-a577-44c2-a074-e3a9d90f5c7f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rioolwaterzuiveringsleiding
 
@@ -15665,7 +16052,8 @@ Attributen van objecttype Rioolwaterzuiveringsleiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2314047a-2da7-4d87-b3cb-3d9df33a0702](https://data.crow.nl/imbor/def/2314047a-2da7-4d87-b3cb-3d9df33a0702) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rolcontainer
 
@@ -15701,7 +16089,8 @@ Attributen van objecttype Rolcontainer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3b3b3b72-85b1-4f98-8169-01eae4022a51](https://data.crow.nl/imbor/def/3b3b3b72-85b1-4f98-8169-01eae4022a51) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rookpaal
 
@@ -15737,7 +16126,8 @@ Attributen van objecttype Rookpaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4e8d3195-7824-4559-8d6b-1b92062d1a34](https://data.crow.nl/imbor/def/4e8d3195-7824-4559-8d6b-1b92062d1a34) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rooster
 
@@ -15773,7 +16163,8 @@ Attributen van objecttype Rooster
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/75e39eb9-5778-46d5-8ca3-3983e7c90556](https://data.crow.nl/imbor/def/75e39eb9-5778-46d5-8ca3-3983e7c90556) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rotatiepaneel
 
@@ -15809,7 +16200,8 @@ Attributen van objecttype Rotatiepaneel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e9e77cc5-5173-407b-8ae1-51ff9bdcf023](https://data.crow.nl/imbor/def/e9e77cc5-5173-407b-8ae1-51ff9bdcf023) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rotondedoseerlicht
 
@@ -15845,7 +16237,8 @@ Attributen van objecttype Rotondedoseerlicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1bda1e91-863b-4747-bfa4-6cbaec2271d3](https://data.crow.nl/imbor/def/1bda1e91-863b-4747-bfa4-6cbaec2271d3) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Routepaal
 
@@ -15881,7 +16274,8 @@ Attributen van objecttype Routepaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/RTC_sturing](http://data.gwsw.nl/1.6/totaal/RTC_sturing) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype RTC-sturing
 
@@ -15916,7 +16310,8 @@ Attributen van objecttype RTC-sturing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f05b9a7e-1dfe-4f73-b530-36b600d66d13](https://data.crow.nl/imbor/def/f05b9a7e-1dfe-4f73-b530-36b600d66d13) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ruimte
 
@@ -15953,7 +16348,8 @@ Attributen van objecttype Ruimte
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://w3id.org/nen2660/def#SpatialRegion](https://w3id.org/nen2660/def#SpatialRegion) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype RuimtelijkGebied
 
@@ -15990,7 +16386,8 @@ Attributen van objecttype RuimtelijkGebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/RWZI](http://data.gwsw.nl/1.6/totaal/RWZI) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype RWZI
 
@@ -16026,7 +16423,8 @@ Attributen van objecttype RWZI
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/23b83e52-ee57-4846-9757-4420933ae935](https://data.crow.nl/imbor/def/23b83e52-ee57-4846-9757-4420933ae935) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Scheepvaartbord
 
@@ -16063,7 +16461,8 @@ Attributen van objecttype Scheepvaartbord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/489f1063-2f75-4a2f-ab65-8cf5aef7d436](https://data.crow.nl/imbor/def/489f1063-2f75-4a2f-ab65-8cf5aef7d436) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Scheepvaartsein
 
@@ -16099,7 +16498,8 @@ Attributen van objecttype Scheepvaartsein
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0bd54918-2636-4f18-9611-a4c3b73380fc](https://data.crow.nl/imbor/def/0bd54918-2636-4f18-9611-a4c3b73380fc) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Schijnwerper
 
@@ -16139,7 +16539,8 @@ Attributen van objecttype Schijnwerper
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/cd312444-b28d-4c71-8e05-66db210acd3e](https://data.crow.nl/imbor/def/cd312444-b28d-4c71-8e05-66db210acd3e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Schommel
 
@@ -16175,7 +16576,8 @@ Attributen van objecttype Schommel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9ffb6458-19ca-4f64-bc9d-49f764a7b5ce](https://data.crow.nl/imbor/def/9ffb6458-19ca-4f64-bc9d-49f764a7b5ce) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Schoolzonepaal
 
@@ -16211,7 +16613,8 @@ Attributen van objecttype Schoolzonepaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/24002dfe-aa27-47f7-9e12-bd2678677c2b](https://data.crow.nl/imbor/def/24002dfe-aa27-47f7-9e12-bd2678677c2b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Schot
 
@@ -16247,7 +16650,8 @@ Attributen van objecttype Schot
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/beddb3f0-8dbf-487f-a469-d36802497468](https://data.crow.nl/imbor/def/beddb3f0-8dbf-487f-a469-d36802497468) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Schutkolk
 
@@ -16283,7 +16687,8 @@ Attributen van objecttype Schutkolk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a13b6696-dd50-4fcf-bab5-0d9e3d5f40b7](https://data.crow.nl/imbor/def/a13b6696-dd50-4fcf-bab5-0d9e3d5f40b7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sifon
 
@@ -16324,7 +16729,8 @@ Attributen van objecttype Sifon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/858fc8c9-1e41-4663-b547-f19f83d40efa](https://data.crow.nl/imbor/def/858fc8c9-1e41-4663-b547-f19f83d40efa) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Skatevoorziening
 
@@ -16360,7 +16766,8 @@ Attributen van objecttype Skatevoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d62f423b-292c-4b1d-bd02-ecb74f11d4fd](https://data.crow.nl/imbor/def/d62f423b-292c-4b1d-bd02-ecb74f11d4fd) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Slagboominstallatie
 
@@ -16396,7 +16803,8 @@ Attributen van objecttype Slagboominstallatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Slibafscheider](http://data.gwsw.nl/1.6/totaal/Slibafscheider) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Slibafscheider
 
@@ -16432,7 +16840,8 @@ Attributen van objecttype Slibafscheider
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d5fdbb37-c2aa-48da-aef3-429628007780](https://data.crow.nl/imbor/def/d5fdbb37-c2aa-48da-aef3-429628007780) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sloot
 
@@ -16468,7 +16877,8 @@ Attributen van objecttype Sloot
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4a8a4b11-e7a2-40c7-a208-86190ff6812c](https://data.crow.nl/imbor/def/4a8a4b11-e7a2-40c7-a208-86190ff6812c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Slot
 
@@ -16505,7 +16915,8 @@ Attributen van objecttype Slot
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b193d52e-0243-4e0e-9f90-236edb35c624](https://data.crow.nl/imbor/def/b193d52e-0243-4e0e-9f90-236edb35c624) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sluis
 
@@ -16546,7 +16957,8 @@ Attributen van objecttype Sluis
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f11a7883-e5fe-40c2-92a7-c63372e4a962](https://data.crow.nl/imbor/def/f11a7883-e5fe-40c2-92a7-c63372e4a962) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sluisdeur
 
@@ -16582,7 +16994,8 @@ Attributen van objecttype Sluisdeur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/38495920-4ef1-47f8-8aa4-c965bcc0c2a8](https://data.crow.nl/imbor/def/38495920-4ef1-47f8-8aa4-c965bcc0c2a8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sociaal spel
 
@@ -16618,7 +17031,8 @@ Attributen van objecttype Sociaal spel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0dbf9ff8-f3ae-4bb5-a0db-3bcdf2256ca2](https://data.crow.nl/imbor/def/0dbf9ff8-f3ae-4bb5-a0db-3bcdf2256ca2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Speelhuis
 
@@ -16654,7 +17068,8 @@ Attributen van objecttype Speelhuis
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2c3c32a9-b616-4fa9-b24a-2d0b42827eaa](https://data.crow.nl/imbor/def/2c3c32a9-b616-4fa9-b24a-2d0b42827eaa) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Spoorberm
 
@@ -16691,7 +17106,8 @@ Attributen van objecttype Spoorberm
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#Spoorverkeerruimte](http://modellen.geostandaarden.nl/def/nen3610-2022#Spoorverkeerruimte) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Spoorverkeerruimte
 
@@ -16728,7 +17144,8 @@ Attributen van objecttype Spoorverkeerruimte
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/032720c5-8a72-492b-8918-d3e9b477b4f1](https://data.crow.nl/imbor/def/032720c5-8a72-492b-8918-d3e9b477b4f1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sport- en spelbord
 
@@ -16764,7 +17181,8 @@ Attributen van objecttype Sport- en spelbord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Sport_EnSpeldrainage](http://data.gwsw.nl/1.6/totaal/Sport_EnSpeldrainage) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sport- en speldrainage
 
@@ -16799,7 +17217,8 @@ Attributen van objecttype Sport- en speldrainage
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/277d2e5f-893a-42b0-b493-b7531eca18e1](https://data.crow.nl/imbor/def/277d2e5f-893a-42b0-b493-b7531eca18e1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sportcombinatietoestel
 
@@ -16835,7 +17254,8 @@ Attributen van objecttype Sportcombinatietoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e7f7062b-5233-4534-a184-bf672e92b699](https://data.crow.nl/imbor/def/e7f7062b-5233-4534-a184-bf672e92b699) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sporttoestel
 
@@ -16875,7 +17295,8 @@ Attributen van objecttype Sporttoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a5a43927-9633-4584-865b-78ae4486e5b6](https://data.crow.nl/imbor/def/a5a43927-9633-4584-865b-78ae4486e5b6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sportveld
 
@@ -16917,7 +17338,8 @@ Attributen van objecttype Sportveld
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5c3d9dbc-eea6-42b4-b967-256383f33dd1](https://data.crow.nl/imbor/def/5c3d9dbc-eea6-42b4-b967-256383f33dd1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sportvoorziening
 
@@ -16954,7 +17376,8 @@ Attributen van objecttype Sportvoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/aedd6339-8a36-4dce-a93e-a34d661ac25b](https://data.crow.nl/imbor/def/aedd6339-8a36-4dce-a93e-a34d661ac25b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Springtoestel
 
@@ -16990,7 +17413,8 @@ Attributen van objecttype Springtoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9d083c2b-ad9c-44b7-9cce-ad5263359be9](https://data.crow.nl/imbor/def/9d083c2b-ad9c-44b7-9cce-ad5263359be9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sproeikop
 
@@ -17027,7 +17451,8 @@ Attributen van objecttype Sproeikop
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/de32d5bc-601b-4f2c-8638-81ba83cb12af](https://data.crow.nl/imbor/def/de32d5bc-601b-4f2c-8638-81ba83cb12af) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Staafmathek
 
@@ -17063,7 +17488,8 @@ Attributen van objecttype Staafmathek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5bf369eb-6216-4da0-b64c-ea1d9f300c1e](https://data.crow.nl/imbor/def/5bf369eb-6216-4da0-b64c-ea1d9f300c1e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Startbaanlicht
 
@@ -17100,7 +17526,8 @@ Attributen van objecttype Startbaanlicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/25cd7ea1-86d1-4d65-a2bd-c3778eafe032](https://data.crow.nl/imbor/def/25cd7ea1-86d1-4d65-a2bd-c3778eafe032) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stedelijk waterleiding
 
@@ -17141,7 +17568,8 @@ Attributen van objecttype Stedelijk waterleiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Steenwolkoffer](http://data.gwsw.nl/1.6/totaal/Steenwolkoffer) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Steenwolkoffer
 
@@ -17178,7 +17606,8 @@ Attributen van objecttype Steenwolkoffer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4da9735b-97fe-488e-892e-d0729a29afec](https://data.crow.nl/imbor/def/4da9735b-97fe-488e-892e-d0729a29afec) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Steiger
 
@@ -17215,7 +17644,8 @@ Attributen van objecttype Steiger
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Stellaag](http://data.gwsw.nl/1.6/totaal/Stellaag) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stellaag
 
@@ -17251,7 +17681,8 @@ Attributen van objecttype Stellaag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Stelsel](http://data.gwsw.nl/1.6/totaal/Stelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stelsel
 
@@ -17286,7 +17717,8 @@ Attributen van objecttype Stelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7c46522c-87db-47c7-abd0-755893fc3c95](https://data.crow.nl/imbor/def/7c46522c-87db-47c7-abd0-755893fc3c95) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stormanker
 
@@ -17322,7 +17754,8 @@ Attributen van objecttype Stormanker
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/61526934-9d0c-4a07-8c5d-17f60e1a467a](https://data.crow.nl/imbor/def/61526934-9d0c-4a07-8c5d-17f60e1a467a) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Straatmeubilair
 
@@ -17370,7 +17803,8 @@ Attributen van objecttype Straatmeubilair
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/432fdebc-a500-47ca-b981-f53cb8e07084](https://data.crow.nl/imbor/def/432fdebc-a500-47ca-b981-f53cb8e07084) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Straatnaambord
 
@@ -17409,7 +17843,8 @@ Attributen van objecttype Straatnaambord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3bd1bddb-852c-4166-840e-5211a1cc03e3](https://data.crow.nl/imbor/def/3bd1bddb-852c-4166-840e-5211a1cc03e3) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Strandoriëntatiepaal
 
@@ -17445,7 +17880,8 @@ Attributen van objecttype Strandoriëntatiepaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5ae589c1-acc1-4ffd-883c-af7c53d1871f](https://data.crow.nl/imbor/def/5ae589c1-acc1-4ffd-883c-af7c53d1871f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Strandpaal
 
@@ -17481,7 +17917,8 @@ Attributen van objecttype Strandpaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1db7315a-2687-4679-bf09-7cc2b2cd20ad](https://data.crow.nl/imbor/def/1db7315a-2687-4679-bf09-7cc2b2cd20ad) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Streek
 
@@ -17517,7 +17954,8 @@ Attributen van objecttype Streek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/859e06e4-ce87-4baa-8ffd-ff4e73d7cc25](https://data.crow.nl/imbor/def/859e06e4-ce87-4baa-8ffd-ff4e73d7cc25) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Strook
 
@@ -17560,7 +17998,8 @@ Attributen van objecttype Strook
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/10d3883e-b5e4-4a1a-b0b4-471de5e55133](https://data.crow.nl/imbor/def/10d3883e-b5e4-4a1a-b0b4-471de5e55133) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Struiken
 
@@ -17598,7 +18037,8 @@ Attributen van objecttype Struiken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a5274576-cbad-4ada-ad8c-bd0e9b88205e](https://data.crow.nl/imbor/def/a5274576-cbad-4ada-ad8c-bd0e9b88205e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Struikrozen
 
@@ -17636,7 +18076,8 @@ Attributen van objecttype Struikrozen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c20a97e2-ba6d-4955-b470-e43f19659c4c](https://data.crow.nl/imbor/def/c20a97e2-ba6d-4955-b470-e43f19659c4c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stuw
 
@@ -17674,7 +18115,8 @@ Attributen van objecttype Stuw
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Stuwmuur](http://data.gwsw.nl/1.6/totaal/Stuwmuur) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stuwmuur
 
@@ -17716,7 +18158,8 @@ Attributen van objecttype Stuwmuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8d44433b-701c-4838-93d2-695c50f21eaf](https://data.crow.nl/imbor/def/8d44433b-701c-4838-93d2-695c50f21eaf) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Symboolmarkering
 
@@ -17757,7 +18200,8 @@ Attributen van objecttype Symboolmarkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Systeem](http://data.gwsw.nl/1.6/totaal/Systeem) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Systeem
 
@@ -17792,7 +18236,8 @@ Attributen van objecttype Systeem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/443ac52a-c9fc-4bf3-8546-bb8e160da9a2](https://data.crow.nl/imbor/def/443ac52a-c9fc-4bf3-8546-bb8e160da9a2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Tafel
 
@@ -17829,7 +18274,8 @@ Attributen van objecttype Tafel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/204b26a2-4ba6-4693-8a11-e06de3bb7d67](https://data.crow.nl/imbor/def/204b26a2-4ba6-4693-8a11-e06de3bb7d67) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Tafeltennistafel
 
@@ -17865,7 +18311,8 @@ Attributen van objecttype Tafeltennistafel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/cfb098b7-e165-4694-9d39-8fa9dd94f836](https://data.crow.nl/imbor/def/cfb098b7-e165-4694-9d39-8fa9dd94f836) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Tekstmarkering
 
@@ -17907,7 +18354,8 @@ Attributen van objecttype Tekstmarkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/cf32d0aa-d529-41e0-893a-fa56526ae1f7](https://data.crow.nl/imbor/def/cf32d0aa-d529-41e0-893a-fa56526ae1f7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Telpaal
 
@@ -17943,7 +18391,8 @@ Attributen van objecttype Telpaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Terreinriolering](http://data.gwsw.nl/1.6/totaal/Terreinriolering) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Terreinriolering
 
@@ -17978,7 +18427,8 @@ Attributen van objecttype Terreinriolering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1a4971cf-0a9e-49eb-b235-7f2e88471861](https://data.crow.nl/imbor/def/1a4971cf-0a9e-49eb-b235-7f2e88471861) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Thermische pijpleiding
 
@@ -18014,7 +18464,8 @@ Attributen van objecttype Thermische pijpleiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a0d24eca-585f-425a-b3fb-75fb2d86d17c](https://data.crow.nl/imbor/def/a0d24eca-585f-425a-b3fb-75fb2d86d17c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Toegangspoort
 
@@ -18050,7 +18501,8 @@ Attributen van objecttype Toegangspoort
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7b81d41e-fa1d-4565-ae16-d8d904629743](https://data.crow.nl/imbor/def/7b81d41e-fa1d-4565-ae16-d8d904629743) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Toeritdoseringslicht
 
@@ -18086,7 +18538,8 @@ Attributen van objecttype Toeritdoseringslicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/41c7c465-b0ab-4c9d-8e40-3ac09fbede61](https://data.crow.nl/imbor/def/41c7c465-b0ab-4c9d-8e40-3ac09fbede61) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Toiletvoorziening
 
@@ -18123,7 +18576,8 @@ Attributen van objecttype Toiletvoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1dcc2747-6390-46c9-9201-519337b1df31](https://data.crow.nl/imbor/def/1dcc2747-6390-46c9-9201-519337b1df31) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Trafozuil
 
@@ -18159,7 +18613,8 @@ Attributen van objecttype Trafozuil
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Transportleiding](http://data.gwsw.nl/1.6/totaal/Transportleiding) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Transportleiding
 
@@ -18198,7 +18653,8 @@ Attributen van objecttype Transportleiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Transportstelsel](http://data.gwsw.nl/1.6/totaal/Transportstelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Transportstelsel
 
@@ -18233,7 +18689,8 @@ Attributen van objecttype Transportstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Transportsysteem](http://data.gwsw.nl/1.6/totaal/Transportsysteem) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Transportsysteem
 
@@ -18268,7 +18725,8 @@ Attributen van objecttype Transportsysteem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/67c67760-c630-483e-b19b-0cacd881d226](https://data.crow.nl/imbor/def/67c67760-c630-483e-b19b-0cacd881d226) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Trap
 
@@ -18304,7 +18762,8 @@ Attributen van objecttype Trap
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e4c1e5e3-5895-40d9-96ea-3cb840057592](https://data.crow.nl/imbor/def/e4c1e5e3-5895-40d9-96ea-3cb840057592) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Tunnel
 
@@ -18346,7 +18805,8 @@ Attributen van objecttype Tunnel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5e39dabb-0772-45ad-82d9-94265ef69c3b](https://data.crow.nl/imbor/def/5e39dabb-0772-45ad-82d9-94265ef69c3b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Tunnelbak
 
@@ -18382,7 +18842,8 @@ Attributen van objecttype Tunnelbak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2d40b48e-7271-450a-986c-690fe372e708](https://data.crow.nl/imbor/def/2d40b48e-7271-450a-986c-690fe372e708) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Tunnelbuis
 
@@ -18418,7 +18879,8 @@ Attributen van objecttype Tunnelbuis
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/426c0f78-5689-4ec4-9671-6c4bbef2ca25](https://data.crow.nl/imbor/def/426c0f78-5689-4ec4-9671-6c4bbef2ca25) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Tunneldeel
 
@@ -18465,7 +18927,8 @@ Attributen van objecttype Tunneldeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/63b63591-a437-4f1e-b977-cb8dff2d224c](https://data.crow.nl/imbor/def/63b63591-a437-4f1e-b977-cb8dff2d224c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Tunnelgang
 
@@ -18502,7 +18965,8 @@ Attributen van objecttype Tunnelgang
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d8d7d3a3-b6a2-4160-be3f-4a665d44ec6c](https://data.crow.nl/imbor/def/d8d7d3a3-b6a2-4160-be3f-4a665d44ec6c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uithouder
 
@@ -18543,7 +19007,8 @@ Attributen van objecttype Uithouder
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Uitklimvoorziening](http://data.gwsw.nl/1.6/totaal/Uitklimvoorziening) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitklimvoorziening
 
@@ -18579,7 +19044,8 @@ Attributen van objecttype Uitklimvoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9717427e-6f38-4566-ae9f-3434d16e3aed](https://data.crow.nl/imbor/def/9717427e-6f38-4566-ae9f-3434d16e3aed) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Urnengraf
 
@@ -18615,7 +19081,8 @@ Attributen van objecttype Urnengraf
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/66006574-fee6-480d-ab7a-c82024bea994](https://data.crow.nl/imbor/def/66006574-fee6-480d-ab7a-c82024bea994) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Utiliteitsnet
 
@@ -18651,7 +19118,8 @@ Attributen van objecttype Utiliteitsnet
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f568e44a-8c73-4774-9c5c-fc178e4111f1](https://data.crow.nl/imbor/def/f568e44a-8c73-4774-9c5c-fc178e4111f1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Utility duct
 
@@ -18687,7 +19155,8 @@ Attributen van objecttype Utility duct
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Vacuumriolering](http://data.gwsw.nl/1.6/totaal/Vacuumriolering) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vacuümriolering
 
@@ -18722,7 +19191,8 @@ Attributen van objecttype Vacuümriolering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6156ad75-a23c-4b5f-8095-c773cd6ebffe](https://data.crow.nl/imbor/def/6156ad75-a23c-4b5f-8095-c773cd6ebffe) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vaste brug
 
@@ -18770,7 +19240,8 @@ Attributen van objecttype Vaste brug
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/dae40396-22ad-426d-9f20-dcb732fe9a5a](https://data.crow.nl/imbor/def/dae40396-22ad-426d-9f20-dcb732fe9a5a) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Veerverbinding
 
@@ -18806,7 +19277,8 @@ Attributen van objecttype Veerverbinding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5b5f0762-d8ca-4b00-bea0-022aeb187fc6](https://data.crow.nl/imbor/def/5b5f0762-d8ca-4b00-bea0-022aeb187fc6) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vegetatiedak
 
@@ -18848,7 +19320,8 @@ Attributen van objecttype Vegetatiedak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/31a10ac1-3a2a-49c4-a68f-d4a78da6e31f](https://data.crow.nl/imbor/def/31a10ac1-3a2a-49c4-a68f-d4a78da6e31f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Veiligheidsvoorziening
 
@@ -18885,7 +19358,8 @@ Attributen van objecttype Veiligheidsvoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/712eb77c-151c-4fab-a361-cdb00956e0b4](https://data.crow.nl/imbor/def/712eb77c-151c-4fab-a361-cdb00956e0b4) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Veldverlichting
 
@@ -18923,7 +19397,8 @@ Attributen van objecttype Veldverlichting
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/207dd5da-13a2-4f03-b8e0-4162b163f3a7](https://data.crow.nl/imbor/def/207dd5da-13a2-4f03-b8e0-4162b163f3a7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ven
 
@@ -18960,7 +19435,8 @@ Attributen van objecttype Ven
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f1d1b264-b5f0-40b9-989f-bf7e676da9ed](https://data.crow.nl/imbor/def/f1d1b264-b5f0-40b9-989f-bf7e676da9ed) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verankering
 
@@ -18996,7 +19472,8 @@ Attributen van objecttype Verankering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/VerbeterdGemengdRioolstelsel](http://data.gwsw.nl/1.6/totaal/VerbeterdGemengdRioolstelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verbeterd gemengd rioolstelsel
 
@@ -19031,7 +19508,8 @@ Attributen van objecttype Verbeterd gemengd rioolstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/VerbeterdGescheidenStelsel](http://data.gwsw.nl/1.6/totaal/VerbeterdGescheidenStelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verbeterd gescheiden systeem
 
@@ -19066,7 +19544,8 @@ Attributen van objecttype Verbeterd gescheiden systeem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/VerbeterdHemelwaterstelsel](http://data.gwsw.nl/1.6/totaal/VerbeterdHemelwaterstelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verbeterd hemelwaterstelsel
 
@@ -19101,7 +19580,8 @@ Attributen van objecttype Verbeterd hemelwaterstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b2a37a9f-6e19-46fb-94ff-bad5cdcad1d9](https://data.crow.nl/imbor/def/b2a37a9f-6e19-46fb-94ff-bad5cdcad1d9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verbindingszone
 
@@ -19137,7 +19617,8 @@ Attributen van objecttype Verbindingszone
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/adb26a5d-def9-4b7d-857c-9642a9e38ebe](https://data.crow.nl/imbor/def/adb26a5d-def9-4b7d-857c-9642a9e38ebe) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verblijfsobject
 
@@ -19175,7 +19656,8 @@ Attributen van objecttype Verblijfsobject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a870a1f0-59a1-4f42-8062-e6cff87bd73d](https://data.crow.nl/imbor/def/a870a1f0-59a1-4f42-8062-e6cff87bd73d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verblindingswering
 
@@ -19211,7 +19693,8 @@ Attributen van objecttype Verblindingswering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#Verharding](http://modellen.geostandaarden.nl/def/nen3610-2022#Verharding) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verharding
 
@@ -19266,7 +19749,8 @@ Attributen van objecttype Verharding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/93e18816-83f8-4e96-86c2-f2127f399d1c](https://data.crow.nl/imbor/def/93e18816-83f8-4e96-86c2-f2127f399d1c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verkeersaansluiting
 
@@ -19302,7 +19786,8 @@ Attributen van objecttype Verkeersaansluiting
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/26dc09f6-c4aa-4b7e-8d0f-1a8fd4fec85d](https://data.crow.nl/imbor/def/26dc09f6-c4aa-4b7e-8d0f-1a8fd4fec85d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verkeersbord
 
@@ -19343,7 +19828,8 @@ Attributen van objecttype Verkeersbord
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3414e1e7-fd9f-4e93-b44a-e3bf5df08314](https://data.crow.nl/imbor/def/3414e1e7-fd9f-4e93-b44a-e3bf5df08314) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verkeerseiland
 
@@ -19381,7 +19867,8 @@ Attributen van objecttype Verkeerseiland
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/aa359515-53c3-428b-ac68-9a0bf4c19a0f](https://data.crow.nl/imbor/def/aa359515-53c3-428b-ac68-9a0bf4c19a0f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verkeersknooppunt
 
@@ -19417,7 +19904,8 @@ Attributen van objecttype Verkeersknooppunt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9b35059a-e315-4231-bb4a-9e139e1f143a](https://data.crow.nl/imbor/def/9b35059a-e315-4231-bb4a-9e139e1f143a) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verkeerslantaarn
 
@@ -19454,7 +19942,8 @@ Attributen van objecttype Verkeerslantaarn
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1ec08d0a-a4c9-4589-969c-40d5dee3e464](https://data.crow.nl/imbor/def/1ec08d0a-a4c9-4589-969c-40d5dee3e464) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verkeerslicht
 
@@ -19495,7 +19984,8 @@ Attributen van objecttype Verkeerslicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5aabe7f4-ae02-42f4-a836-addc142bcda8](https://data.crow.nl/imbor/def/5aabe7f4-ae02-42f4-a836-addc142bcda8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verkeersteller
 
@@ -19532,7 +20022,8 @@ Attributen van objecttype Verkeersteller
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/cb6104f2-aebe-4ec6-ad5c-9829b8aec985](https://data.crow.nl/imbor/def/cb6104f2-aebe-4ec6-ad5c-9829b8aec985) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verkeerszone
 
@@ -19568,7 +20059,8 @@ Attributen van objecttype Verkeerszone
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fcf83d1f-8cc0-451f-8869-6ce1133b1e06](https://data.crow.nl/imbor/def/fcf83d1f-8cc0-451f-8869-6ce1133b1e06) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verkeerszuil
 
@@ -19604,7 +20096,8 @@ Attributen van objecttype Verkeerszuil
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d75b91b7-aa62-4cfa-929e-001c85e5e608](https://data.crow.nl/imbor/def/d75b91b7-aa62-4cfa-929e-001c85e5e608) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verloopmast
 
@@ -19640,7 +20133,8 @@ Attributen van objecttype Verloopmast
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/VertikaleDrainage](http://data.gwsw.nl/1.6/totaal/VertikaleDrainage) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vertikale drainage
 
@@ -19675,7 +20169,8 @@ Attributen van objecttype Vertikale drainage
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Verzameldrainage](http://data.gwsw.nl/1.6/totaal/Verzameldrainage) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verzameldrainage
 
@@ -19710,7 +20205,8 @@ Attributen van objecttype Verzameldrainage
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fbef10ce-6a89-4c1e-8328-41e5793427bb](https://data.crow.nl/imbor/def/fbef10ce-6a89-4c1e-8328-41e5793427bb) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verzamelplaats
 
@@ -19746,7 +20242,8 @@ Attributen van objecttype Verzamelplaats
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f518f9b4-43b9-4e0c-962b-a1d38b5f3e92](https://data.crow.nl/imbor/def/f518f9b4-43b9-4e0c-962b-a1d38b5f3e92) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verzinkbare piramide
 
@@ -19782,7 +20279,8 @@ Attributen van objecttype Verzinkbare piramide
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Vetvangput](http://data.gwsw.nl/1.6/totaal/Vetvangput) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vetvangput
 
@@ -19818,7 +20316,8 @@ Attributen van objecttype Vetvangput
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e4c74202-06aa-4860-ae0d-9a1059cb5d03](https://data.crow.nl/imbor/def/e4c74202-06aa-4860-ae0d-9a1059cb5d03) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vijver
 
@@ -19857,7 +20356,8 @@ Attributen van objecttype Vijver
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#VirtueleRuimte](http://modellen.geostandaarden.nl/def/nen3610-2022#VirtueleRuimte) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Virtuele ruimte
 
@@ -19895,7 +20395,8 @@ Attributen van objecttype Virtuele ruimte
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ace3aaa9-bf92-430b-8964-e1e187542588](https://data.crow.nl/imbor/def/ace3aaa9-bf92-430b-8964-e1e187542588) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vispassage
 
@@ -19932,7 +20433,8 @@ Attributen van objecttype Vispassage
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e4e72284-ce8c-431e-b44e-a0a0b8eeeef2](https://data.crow.nl/imbor/def/e4e72284-ce8c-431e-b44e-a0a0b8eeeef2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vitrinekast
 
@@ -19968,7 +20470,8 @@ Attributen van objecttype Vitrinekast
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d6806786-8c4e-4154-8680-b0bded5ac62d](https://data.crow.nl/imbor/def/d6806786-8c4e-4154-8680-b0bded5ac62d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vlaggenmast
 
@@ -20005,7 +20508,8 @@ Attributen van objecttype Vlaggenmast
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/742fc02c-5373-4bd4-91c9-2adb715f2ef4](https://data.crow.nl/imbor/def/742fc02c-5373-4bd4-91c9-2adb715f2ef4) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vlakmarkering
 
@@ -20045,7 +20549,8 @@ Attributen van objecttype Vlakmarkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/aced9569-a6af-4b12-a92d-29b2bf833ac5](https://data.crow.nl/imbor/def/aced9569-a6af-4b12-a92d-29b2bf833ac5) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vlonder
 
@@ -20081,7 +20586,8 @@ Attributen van objecttype Vlonder
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/71cd52ae-6864-40e2-9f50-97daa00f74d9](https://data.crow.nl/imbor/def/71cd52ae-6864-40e2-9f50-97daa00f74d9) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voedingskabel
 
@@ -20117,7 +20623,8 @@ Attributen van objecttype Voedingskabel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ac8e3b01-901f-4053-9957-f16b9ca7a28b](https://data.crow.nl/imbor/def/ac8e3b01-901f-4053-9957-f16b9ca7a28b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voegovergang
 
@@ -20154,7 +20661,8 @@ Attributen van objecttype Voegovergang
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/cacda1c2-a0a8-42b2-aed9-7f53ccacc12f](https://data.crow.nl/imbor/def/cacda1c2-a0a8-42b2-aed9-7f53ccacc12f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voetgangerslicht
 
@@ -20191,7 +20699,8 @@ Attributen van objecttype Voetgangerslicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7ffcb522-277d-4a2a-aa2a-fbcc2a68f0a1](https://data.crow.nl/imbor/def/7ffcb522-277d-4a2a-aa2a-fbcc2a68f0a1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voetpad
 
@@ -20230,7 +20739,8 @@ Attributen van objecttype Voetpad
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/bee9e209-bc03-41ec-9b73-8459a53a2215](https://data.crow.nl/imbor/def/bee9e209-bc03-41ec-9b73-8459a53a2215) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vogeltil
 
@@ -20266,7 +20776,8 @@ Attributen van objecttype Vogeltil
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d46ae557-3214-4d99-aa2a-7f8244c73f6c](https://data.crow.nl/imbor/def/d46ae557-3214-4d99-aa2a-7f8244c73f6c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voorschakelapparaat
 
@@ -20308,7 +20819,8 @@ Attributen van objecttype Voorschakelapparaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8eba3770-48ad-496b-8ecd-2b42de0f3c41](https://data.crow.nl/imbor/def/8eba3770-48ad-496b-8ecd-2b42de0f3c41) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voorzieningenpaal
 
@@ -20344,7 +20856,8 @@ Attributen van objecttype Voorzieningenpaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/VrijvervalDrainagestelsel](http://data.gwsw.nl/1.6/totaal/VrijvervalDrainagestelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vrijverval drainagestelsel
 
@@ -20379,7 +20892,8 @@ Attributen van objecttype Vrijverval drainagestelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/VrijvervalRioolleiding](http://data.gwsw.nl/1.6/totaal/VrijvervalRioolleiding) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vrijverval rioolleiding
 
@@ -20416,7 +20930,8 @@ Attributen van objecttype Vrijverval rioolleiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/VrijvervalRioolstelsel](http://data.gwsw.nl/1.6/totaal/VrijvervalRioolstelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vrijverval rioolstelsel
 
@@ -20451,7 +20966,8 @@ Attributen van objecttype Vrijverval rioolstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/VrijvervalTransportstelsel](http://data.gwsw.nl/1.6/totaal/VrijvervalTransportstelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vrijverval transportstelsel
 
@@ -20486,7 +21002,8 @@ Attributen van objecttype Vrijverval transportstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/afcf6548-b47d-4570-bd45-cd3cd3fda512](https://data.crow.nl/imbor/def/afcf6548-b47d-4570-bd45-cd3cd3fda512) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vuilvang
 
@@ -20524,7 +21041,8 @@ Attributen van objecttype Vuilvang
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Vuilvangrooster](http://data.gwsw.nl/1.6/totaal/Vuilvangrooster) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vuilvangrooster
 
@@ -20560,7 +21078,8 @@ Attributen van objecttype Vuilvangrooster
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Vuilwaterriool](http://data.gwsw.nl/1.6/totaal/Vuilwaterriool) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vuilwaterriool
 
@@ -20599,7 +21118,8 @@ Attributen van objecttype Vuilwaterriool
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Vuilwaterstelsel](http://data.gwsw.nl/1.6/totaal/Vuilwaterstelsel) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vuilwaterstelsel
 
@@ -20634,7 +21154,8 @@ Attributen van objecttype Vuilwaterstelsel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3f23e8ad-054b-4961-8235-b15d5ea838e2](https://data.crow.nl/imbor/def/3f23e8ad-054b-4961-8235-b15d5ea838e2) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waarschuwingshek
 
@@ -20672,7 +21193,8 @@ Attributen van objecttype Waarschuwingshek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/85ec98a1-51a4-4dc0-a895-c728818dd984](https://data.crow.nl/imbor/def/85ec98a1-51a4-4dc0-a895-c728818dd984) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waarschuwingslicht
 
@@ -20709,7 +21231,8 @@ Attributen van objecttype Waarschuwingslicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d929e371-b573-4daa-baa8-4d70a416df14](https://data.crow.nl/imbor/def/d929e371-b573-4daa-baa8-4d70a416df14) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wachttijdvoorspeller
 
@@ -20745,7 +21268,8 @@ Attributen van objecttype Wachttijdvoorspeller
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Wadi](http://data.gwsw.nl/1.6/totaal/Wadi) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wadi
 
@@ -20782,7 +21306,8 @@ Attributen van objecttype Wadi
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Wand](http://data.gwsw.nl/1.6/totaal/Wand) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wand
 
@@ -20819,7 +21344,8 @@ Attributen van objecttype Wand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d9dfd43c-de89-4913-8c9d-f0c21dbac2a1](https://data.crow.nl/imbor/def/d9dfd43c-de89-4913-8c9d-f0c21dbac2a1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wandarm
 
@@ -20856,7 +21382,8 @@ Attributen van objecttype Wandarm
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/77b6338e-4168-42d3-98bb-d916eeaf8437](https://data.crow.nl/imbor/def/77b6338e-4168-42d3-98bb-d916eeaf8437) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wandarmatuur
 
@@ -20893,7 +21420,8 @@ Attributen van objecttype Wandarmatuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0e4a95fc-f152-4488-8cd1-b3394e34b09e](https://data.crow.nl/imbor/def/0e4a95fc-f152-4488-8cd1-b3394e34b09e) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Warmtebron
 
@@ -20930,7 +21458,8 @@ Attributen van objecttype Warmtebron
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9f455568-1568-44d6-81bd-454b11b5b8b4](https://data.crow.nl/imbor/def/9f455568-1568-44d6-81bd-454b11b5b8b4) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Warmtepomp
 
@@ -20966,7 +21495,8 @@ Attributen van objecttype Warmtepomp
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Warmtewinningsnet](http://data.gwsw.nl/1.6/totaal/Warmtewinningsnet) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Warmtewinningsnet
 
@@ -21001,7 +21531,8 @@ Attributen van objecttype Warmtewinningsnet
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/117c252e-d4c8-4b41-839c-ef9e758f0f66](https://data.crow.nl/imbor/def/117c252e-d4c8-4b41-839c-ef9e758f0f66) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Warmtewisselaar
 
@@ -21037,7 +21568,8 @@ Attributen van objecttype Warmtewisselaar
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3252585c-4fab-4ec1-9ba6-f51eaff271d1](https://data.crow.nl/imbor/def/3252585c-4fab-4ec1-9ba6-f51eaff271d1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waterbeheergebied
 
@@ -21075,7 +21607,8 @@ Attributen van objecttype Waterbeheergebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/aaad83eb-d568-4cf3-8f76-a26e51cc0714](https://data.crow.nl/imbor/def/aaad83eb-d568-4cf3-8f76-a26e51cc0714) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Watergang
 
@@ -21123,7 +21656,8 @@ Attributen van objecttype Watergang
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/899b3ebd-eb08-4ab3-885c-f7ef4d22820f](https://data.crow.nl/imbor/def/899b3ebd-eb08-4ab3-885c-f7ef4d22820f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waterkering
 
@@ -21159,7 +21693,8 @@ Attributen van objecttype Waterkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0c691bba-fb7b-4977-b3eb-4b20a90c028d](https://data.crow.nl/imbor/def/0c691bba-fb7b-4977-b3eb-4b20a90c028d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waterkwaliteitssensor
 
@@ -21196,7 +21731,8 @@ Attributen van objecttype Waterkwaliteitssensor
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Waterniveaumeter](http://data.gwsw.nl/1.6/totaal/Waterniveaumeter) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waterniveaumeter
 
@@ -21234,7 +21770,8 @@ Attributen van objecttype Waterniveaumeter
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Waterslagvoorziening](http://data.gwsw.nl/1.6/totaal/Waterslagvoorziening) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waterslagvoorziening
 
@@ -21271,7 +21808,8 @@ Attributen van objecttype Waterslagvoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7fc30df9-3932-4d6f-9d26-f21572cc0d5d](https://data.crow.nl/imbor/def/7fc30df9-3932-4d6f-9d26-f21572cc0d5d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waterspeeltoestel
 
@@ -21307,7 +21845,8 @@ Attributen van objecttype Waterspeeltoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/cbfc49a6-eb35-4fc5-a19d-a87f5399b8f8](https://data.crow.nl/imbor/def/cbfc49a6-eb35-4fc5-a19d-a87f5399b8f8) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waterval
 
@@ -21343,7 +21882,8 @@ Attributen van objecttype Waterval
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#Waterverplaatsingsruimte](http://modellen.geostandaarden.nl/def/nen3610-2022#Waterverplaatsingsruimte) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Waterverplaatsingsruimte
 
@@ -21379,7 +21919,8 @@ Attributen van objecttype Waterverplaatsingsruimte
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1ea4ee45-672d-477d-9bb4-6961418fe601](https://data.crow.nl/imbor/def/1ea4ee45-672d-477d-9bb4-6961418fe601) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Weg
 
@@ -21419,7 +21960,8 @@ Attributen van objecttype Weg
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a31c40c7-7f8b-497b-abdb-ec958eafabb7](https://data.crow.nl/imbor/def/a31c40c7-7f8b-497b-abdb-ec958eafabb7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wegberm
 
@@ -21457,7 +21999,8 @@ Attributen van objecttype Wegberm
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c86ce12f-eb68-4fac-be45-261d20cf3c91](https://data.crow.nl/imbor/def/c86ce12f-eb68-4fac-be45-261d20cf3c91) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wegconstructie
 
@@ -21493,7 +22036,8 @@ Attributen van objecttype Wegconstructie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/de05cfe4-8adb-4899-b9d9-d8356d7d9bde](https://data.crow.nl/imbor/def/de05cfe4-8adb-4899-b9d9-d8356d7d9bde) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wegennet
 
@@ -21529,7 +22073,8 @@ Attributen van objecttype Wegennet
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5c42f649-4ddb-49e6-aa6e-c99dde73784f](https://data.crow.nl/imbor/def/5c42f649-4ddb-49e6-aa6e-c99dde73784f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wegknoop
 
@@ -21565,7 +22110,8 @@ Attributen van objecttype Wegknoop
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7c3addd3-7c29-45de-bf66-3fb3ed084750](https://data.crow.nl/imbor/def/7c3addd3-7c29-45de-bf66-3fb3ed084750) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wegvak
 
@@ -21605,7 +22151,8 @@ Attributen van objecttype Wegvak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610-2022#Wegverkeerruimte](http://modellen.geostandaarden.nl/def/nen3610-2022#Wegverkeerruimte) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wegverkeerruimte
 
@@ -21641,7 +22188,8 @@ Attributen van objecttype Wegverkeerruimte
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/304547c0-fa29-4ad0-989a-c62b0d1f5e6d](https://data.crow.nl/imbor/def/304547c0-fa29-4ad0-989a-c62b0d1f5e6d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wiel
 
@@ -21677,7 +22225,8 @@ Attributen van objecttype Wiel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4e544163-04fe-46b6-9248-c0e1aca7094b](https://data.crow.nl/imbor/def/4e544163-04fe-46b6-9248-c0e1aca7094b) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wildplakzuil
 
@@ -21713,7 +22262,8 @@ Attributen van objecttype Wildplakzuil
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2098d29f-b02f-4469-b057-13bec8447adc](https://data.crow.nl/imbor/def/2098d29f-b02f-4469-b057-13bec8447adc) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wildspiegel
 
@@ -21749,7 +22299,8 @@ Attributen van objecttype Wildspiegel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a1a80021-71d1-4ef3-98bc-754464547c33](https://data.crow.nl/imbor/def/a1a80021-71d1-4ef3-98bc-754464547c33) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Windmolen
 
@@ -21787,7 +22338,8 @@ Attributen van objecttype Windmolen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7b932b5c-90dc-4e24-8818-da65eb5618f4](https://data.crow.nl/imbor/def/7b932b5c-90dc-4e24-8818-da65eb5618f4) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Windturbine
 
@@ -21824,7 +22376,8 @@ Attributen van objecttype Windturbine
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7e1cf3f9-1727-4324-861a-340178a433f1](https://data.crow.nl/imbor/def/7e1cf3f9-1727-4324-861a-340178a433f1) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Winterverblijf
 
@@ -21860,7 +22413,8 @@ Attributen van objecttype Winterverblijf
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f86f498c-7b16-4eec-9c19-fdbd4e55f242](https://data.crow.nl/imbor/def/f86f498c-7b16-4eec-9c19-fdbd4e55f242) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wiptoestel
 
@@ -21896,7 +22450,8 @@ Attributen van objecttype Wiptoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8f2bd038-31a2-4933-a20f-5525fed4bd5d](https://data.crow.nl/imbor/def/8f2bd038-31a2-4933-a20f-5525fed4bd5d) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Woonplaatsgrens
 
@@ -21932,7 +22487,8 @@ Attributen van objecttype Woonplaatsgrens
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fbb7ec81-b73c-449a-9694-f35df64afb80](https://data.crow.nl/imbor/def/fbb7ec81-b73c-449a-9694-f35df64afb80) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wrijfgording
 
@@ -21968,7 +22524,8 @@ Attributen van objecttype Wrijfgording
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Zandkoffer](http://data.gwsw.nl/1.6/totaal/Zandkoffer) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zandkoffer
 
@@ -22005,7 +22562,8 @@ Attributen van objecttype Zandkoffer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a9fbde97-17e9-4187-b67a-a042877245b7](https://data.crow.nl/imbor/def/a9fbde97-17e9-4187-b67a-a042877245b7) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zandspeeltoestel
 
@@ -22041,7 +22599,8 @@ Attributen van objecttype Zandspeeltoestel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/Zandvangput](http://data.gwsw.nl/1.6/totaal/Zandvangput) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zandvangput
 
@@ -22077,7 +22636,8 @@ Attributen van objecttype Zandvangput
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/88d44a0f-ec95-453b-8f5a-16fe4e1bdda0](https://data.crow.nl/imbor/def/88d44a0f-ec95-453b-8f5a-16fe4e1bdda0) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zichtmeter
 
@@ -22113,7 +22673,8 @@ Attributen van objecttype Zichtmeter
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/83f95133-4d59-4b1f-b5dd-6055da2c007f](https://data.crow.nl/imbor/def/83f95133-4d59-4b1f-b5dd-6055da2c007f) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zitelement
 
@@ -22152,7 +22713,8 @@ Attributen van objecttype Zitelement
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d44358fa-2057-4a91-aab9-d99e8173d504](https://data.crow.nl/imbor/def/d44358fa-2057-4a91-aab9-d99e8173d504) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zonnepaneel
 
@@ -22189,7 +22751,8 @@ Attributen van objecttype Zonnepaneel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/08ccd303-ba44-4258-ac6d-4f201b2bce8c](https://data.crow.nl/imbor/def/08ccd303-ba44-4258-ac6d-4f201b2bce8c) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zweepmast
 

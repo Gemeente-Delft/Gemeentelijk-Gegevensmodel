@@ -107,7 +107,8 @@ Het model 'Model ICT' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b8b3fe1a-ea07-49a3-8580-4291afa6f26d](https://gemmaonline.nl/index.php/GEMMA/id-b8b3fe1a-ea07-49a3-8580-4291afa6f26d) |
     | gemma_definitie | (officieel) verzoek, iets (officieel) vragen aan een bevoegde macht. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanvraag
 
@@ -142,7 +143,8 @@ Attributen van objecttype Aanvraag
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f5c91145-fba4-47cb-aaf9-bb9c64e19a21](https://gemmaonline.nl/index.php/GEMMA/id-f5c91145-fba4-47cb-aaf9-bb9c64e19a21) |
     | gemma_definitie | Een applicatiecomponent die gericht is op het ondersteunen van eindgebruikers. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q166142](http://www.wikidata.org/entity/Q166142) |
 
 Attributen van objecttype Applicatie
 
@@ -188,7 +190,8 @@ Attributen van objecttype Applicatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Attribuutsoort
 
@@ -241,7 +244,8 @@ Attributen van objecttype Attribuutsoort
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Classificatie
 
@@ -278,7 +282,8 @@ Attributen van objecttype Classificatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f5365fcc-279e-42e5-bde4-e7b10700a8ed](https://gemmaonline.nl/index.php/GEMMA/id-f5365fcc-279e-42e5-bde4-e7b10700a8ed) |
     | gemma_definitie | Item in een Configuratie Management DataBase |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype CMDB-item
 
@@ -315,7 +320,8 @@ Attributen van objecttype CMDB-item
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d548564c-a918-47e4-ae60-697f0ed3e7aa](https://gemmaonline.nl/index.php/GEMMA/id-d548564c-a918-47e4-ae60-697f0ed3e7aa) |
     | gemma_definitie | Een applicatiecomponent die een dataset bevat. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q8513](http://www.wikidata.org/entity/Q8513) |
 
 Attributen van objecttype Database
 
@@ -360,7 +366,8 @@ Attributen van objecttype Database
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Datatype
 
@@ -405,7 +412,8 @@ Attributen van objecttype Datatype
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6cc63d39-c5a3-4d09-8eab-22e56384fe7e](https://gemmaonline.nl/index.php/GEMMA/id-6cc63d39-c5a3-4d09-8eab-22e56384fe7e) |
     | gemma_definitie | Het uitvoeren van werkzaamheden met een continu of periodiek karakter om waarde te realiseren voor een afnemer. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Dienst
 
@@ -440,7 +448,8 @@ Attributen van objecttype Dienst
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a6ea9d59-4ac3-4aca-ba3f-1b52e741b56b](https://gemmaonline.nl/index.php/GEMMA/id-a6ea9d59-4ac3-4aca-ba3f-1b52e741b56b) |
     | gemma_definitie | Kennisgebied of activiteit gekarakteriseerd door een verzameling van concepten, begrippen en/of waarden |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Domein/Taakveld
 
@@ -475,7 +484,8 @@ Attributen van objecttype Domein/Taakveld
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c8645fb0-cd62-4940-9e68-306579d7dfd0](https://gemmaonline.nl/index.php/GEMMA/id-c8645fb0-cd62-4940-9e68-306579d7dfd0) |
     | gemma_definitie | Bron buiten de eigen organisatie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Externe Bron
 
@@ -512,7 +522,8 @@ Attributen van objecttype Externe Bron
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-93bf923a-a97c-463a-9363-6128ea2538b7](https://gemmaonline.nl/index.php/GEMMA/id-93bf923a-a97c-463a-9363-6128ea2538b7) |
     | gemma_definitie | Een samenhangende set van taken, bevoegdheden en verantwoordelijkheden van een gebruiker. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebruikerrol
 
@@ -548,7 +559,8 @@ Attributen van objecttype Gebruikerrol
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-38d8e66f-29f5-4387-b12f-1291ee266080](https://gemmaonline.nl/index.php/GEMMA/id-38d8e66f-29f5-4387-b12f-1291ee266080) |
     | gemma_definitie | bekend feit waaruit je gevolgtrekkingen kunt maken |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gegeven
 
@@ -592,7 +604,8 @@ Attributen van objecttype Gegeven
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Generalisatie
 
@@ -635,7 +648,8 @@ Attributen van objecttype Generalisatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-acbda3e0-9767-49bb-8d4c-2b5ea0160056](https://gemmaonline.nl/index.php/GEMMA/id-acbda3e0-9767-49bb-8d4c-2b5ea0160056) |
     | gemma_definitie | Alle fysieke componenten of onderdelen die in een computer een rol spelen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q3966](http://www.wikidata.org/entity/Q3966) |
 
 Attributen van objecttype Hardware
 
@@ -670,7 +684,8 @@ Attributen van objecttype Hardware
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-41cea01b-de1c-4ee5-92c4-776fe8a17753](https://gemmaonline.nl/index.php/GEMMA/id-41cea01b-de1c-4ee5-92c4-776fe8a17753) |
     | gemma_definitie | Een inboedel of een opsomming van voorwerpen op een bepaalde plaats, gemaakt volgens een vaste procedure. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inventaris
 
@@ -705,7 +720,8 @@ Attributen van objecttype Inventaris
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Koppeling
 
@@ -743,7 +759,8 @@ Attributen van objecttype Koppeling
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-764e6fdf-299f-4867-8257-7532f1e56ebf](https://gemmaonline.nl/index.php/GEMMA/id-764e6fdf-299f-4867-8257-7532f1e56ebf) |
     | gemma_definitie | Een gebruiksrecht en autorisatie om van een product of dienst gebruik te maken binnen bepaalde voorwaarden |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Licentie
 
@@ -778,7 +795,8 @@ Attributen van objecttype Licentie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5003634c-22b1-4f9a-bf73-8cdb4c42a8b4](https://gemmaonline.nl/index.php/GEMMA/id-5003634c-22b1-4f9a-bf73-8cdb4c42a8b4) |
     | gemma_definitie | Niet opnemen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Linkbaar CMDB-item
 
@@ -813,7 +831,8 @@ Attributen van objecttype Linkbaar CMDB-item
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-faf0976b-5000-4eb1-976d-10a3d7edf2c5](https://gemmaonline.nl/index.php/GEMMA/id-faf0976b-5000-4eb1-976d-10a3d7edf2c5) |
     | gemma_definitie | Registratie van gegevens. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Log
 
@@ -851,7 +870,8 @@ Attributen van objecttype Log
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-fadba6bd-b55a-4d68-8136-096db8f3df5e](https://gemmaonline.nl/index.php/GEMMA/id-fadba6bd-b55a-4d68-8136-096db8f3df5e) |
     | gemma_definitie | De betekenisvolle formulering van een waargenomen feit, waaraan een waarde kan worden toegekend |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Melding
 
@@ -886,7 +906,8 @@ Attributen van objecttype Melding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6a2e72c3-94f8-4dfd-a68c-03aab1279c75](https://gemmaonline.nl/index.php/GEMMA/id-6a2e72c3-94f8-4dfd-a68c-03aab1279c75) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Netwerkcomponent
 
@@ -921,7 +942,8 @@ Attributen van objecttype Netwerkcomponent
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ca903c71-96d8-4db2-9aa9-52210dd02c1d](https://gemmaonline.nl/index.php/GEMMA/id-ca903c71-96d8-4db2-9aa9-52210dd02c1d) |
     | gemma_definitie | Korte, zakelijke uiteenzetting op schrift |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Notitie
 
@@ -961,7 +983,8 @@ Attributen van objecttype Notitie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Objecttype
 
@@ -1008,7 +1031,8 @@ Attributen van objecttype Objecttype
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderwerp
 
@@ -1043,7 +1067,8 @@ Attributen van objecttype Onderwerp
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-16727428-b97d-498b-9d5a-91b71dd67dc1](https://gemmaonline.nl/index.php/GEMMA/id-16727428-b97d-498b-9d5a-91b71dd67dc1) |
     | gemma_definitie | Een samengesteld bestand of een directory die een aantal bestanden bevat, maar welke als één bestand aan de gebruiker getoond word |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Package
 
@@ -1083,7 +1108,8 @@ Attributen van objecttype Package
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Prijzenboek
 
@@ -1118,7 +1144,8 @@ Attributen van objecttype Prijzenboek
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3b8b01b0-7870-48fb-b4a7-6a5a593e4ea3](https://gemmaonline.nl/index.php/GEMMA/id-3b8b01b0-7870-48fb-b4a7-6a5a593e4ea3) |
     | gemma_definitie | Het resultaat van een proces dat in het economisch verkeer een waarde bezit. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Product
 
@@ -1158,7 +1185,8 @@ Attributen van objecttype Product
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Relatiesoort
 
@@ -1206,7 +1234,8 @@ Attributen van objecttype Relatiesoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4694a321-36db-4a54-a7ab-6c3895a4e288](https://gemmaonline.nl/index.php/GEMMA/id-4694a321-36db-4a54-a7ab-6c3895a4e288) |
     | gemma_definitie | Computer die in een netwerk een ondersteunende taak vervult. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q44127](http://www.wikidata.org/entity/Q44127) |
 
 Attributen van objecttype Server
 
@@ -1249,7 +1278,8 @@ Attributen van objecttype Server
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d35905fd-2aad-49e6-8ee5-5147c253a478](https://gemmaonline.nl/index.php/GEMMA/id-d35905fd-2aad-49e6-8ee5-5147c253a478) |
     | gemma_definitie | Een geheel van computerprogramma's met bijbehorende data, die bewerkingen en taken uitvoeren |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q7397](http://www.wikidata.org/entity/Q7397) |
 
 Attributen van objecttype Software
 
@@ -1284,7 +1314,8 @@ Attributen van objecttype Software
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ad9da532-d9a3-4c82-858d-e58a61ddf95f](https://gemmaonline.nl/index.php/GEMMA/id-ad9da532-d9a3-4c82-858d-e58a61ddf95f) |
     | gemma_definitie | Verlies van de mogelijkheid om volgens een specificatie te werken of om het vereiste resultaat te leveren. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Storing
 
@@ -1319,7 +1350,8 @@ Attributen van objecttype Storing
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e63e4e3c-ca45-4690-aa55-c38a1bc73d2c](https://gemmaonline.nl/index.php/GEMMA/id-e63e4e3c-ca45-4690-aa55-c38a1bc73d2c) |
     | gemma_definitie | Gegevens die worden bewaard van telefoongesprekken |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Telefoniegegevens
 
@@ -1354,7 +1386,8 @@ Attributen van objecttype Telefoniegegevens
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-55c7fd37-4d03-45f4-b374-69aa690d1477](https://gemmaonline.nl/index.php/GEMMA/id-55c7fd37-4d03-45f4-b374-69aa690d1477) |
     | gemma_definitie | Een middel waarmee men zich toegang tot iets kan verschaffen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Toegangsmiddel
 
@@ -1389,7 +1422,8 @@ Attributen van objecttype Toegangsmiddel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3d765f43-c4e8-4556-850b-bb886c528d5d](https://gemmaonline.nl/index.php/GEMMA/id-3d765f43-c4e8-4556-850b-bb886c528d5d) |
     | gemma_definitie | De versie-aanduiding van een object. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Versie
 
@@ -1430,7 +1464,8 @@ Attributen van objecttype Versie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-92104ecd-beda-441d-b5fd-b6d2296969d0](https://gemmaonline.nl/index.php/GEMMA/id-92104ecd-beda-441d-b5fd-b6d2296969d0) |
     | gemma_definitie | Een voertuig dat zich over het land verplaatst. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vervoersmiddel
 
@@ -1465,7 +1500,8 @@ Attributen van objecttype Vervoersmiddel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3a602b01-9a08-4224-8caf-3cb58130fb30](https://gemmaonline.nl/index.php/GEMMA/id-3a602b01-9a08-4224-8caf-3cb58130fb30) |
     | gemma_definitie | Een aanvraag voor wijziging |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wijzigingsverzoek
 
@@ -1516,7 +1552,8 @@ De enumeratie Applicatiecategorie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Beheerstatus
@@ -1555,7 +1592,8 @@ De enumeratie Beheerstatus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EnumGebruikerrol
@@ -1593,7 +1631,8 @@ De enumeratie EnumGebruikerrol heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Packagingstatus
@@ -1632,7 +1671,8 @@ De enumeratie Packagingstatus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Servertypes
@@ -1667,6 +1707,7 @@ De enumeratie Servertypes heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

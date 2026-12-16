@@ -85,7 +85,8 @@ Het model 'Model Werk' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Arbeidsmarktkwalificaties
 
@@ -125,7 +126,8 @@ Attributen van objecttype Arbeidsmarktkwalificaties
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Arbeidsperiode
 
@@ -168,7 +170,8 @@ Attributen van objecttype Arbeidsperiode
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Arbeidsverhouding
 
@@ -205,7 +208,8 @@ Attributen van objecttype Arbeidsverhouding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Arbeidsvermogen
 
@@ -241,7 +245,8 @@ Attributen van objecttype Arbeidsvermogen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bemiddelingsberoep
 
@@ -277,7 +282,8 @@ Attributen van objecttype Bemiddelingsberoep
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bemiddelingsactiviteit
 
@@ -318,7 +324,8 @@ Attributen van objecttype Bemiddelingsactiviteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype BeschikbaarVoorArbeid
 
@@ -363,7 +370,8 @@ Attributen van objecttype BeschikbaarVoorArbeid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype BeschikbaarVoorBemiddeling
 
@@ -400,7 +408,8 @@ Attributen van objecttype BeschikbaarVoorBemiddeling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doelgroep
 
@@ -437,7 +446,8 @@ Attributen van objecttype Doelgroep
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doelgroepenregister
 
@@ -475,7 +485,8 @@ Attributen van objecttype Doelgroepenregister
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype DoelReintegratievoorziening
 
@@ -511,7 +522,8 @@ Attributen van objecttype DoelReintegratievoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Flexibiliteit
 
@@ -551,7 +563,8 @@ Attributen van objecttype Flexibiliteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Loonkostensubsidie
 
@@ -587,7 +600,8 @@ Attributen van objecttype Loonkostensubsidie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Mobiliteit
 
@@ -627,7 +641,8 @@ Attributen van objecttype Mobiliteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ontheffing
 
@@ -677,7 +692,8 @@ Attributen van objecttype Ontheffing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opleiding
 
@@ -728,7 +744,8 @@ Attributen van objecttype Opleiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opleidingsnaam
 
@@ -764,7 +781,8 @@ Attributen van objecttype Opleidingsnaam
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OpleidingsnaamGecodeerd
 
@@ -803,7 +821,8 @@ Attributen van objecttype OpleidingsnaamGecodeerd
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OpleidingsnaamOngecodeerd
 
@@ -839,7 +858,8 @@ Attributen van objecttype OpleidingsnaamOngecodeerd
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opleidingsniveau
 
@@ -875,7 +895,8 @@ Attributen van objecttype Opleidingsniveau
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reintegratievoorziening
 
@@ -922,7 +943,8 @@ Attributen van objecttype Reintegratievoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rijbewijs /Certificaat
 
@@ -965,7 +987,8 @@ Attributen van objecttype Rijbewijs /Certificaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2390977](http://www.wikidata.org/entity/Q2390977) |
 
 Attributen van objecttype Taalbeheersing
 
@@ -1006,7 +1029,8 @@ Attributen van objecttype Taalbeheersing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype TaalbeheersingNederlands
 
@@ -1047,7 +1071,8 @@ Attributen van objecttype TaalbeheersingNederlands
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vaardigheidsvaststelling
 
@@ -1084,7 +1109,8 @@ Attributen van objecttype Vaardigheidsvaststelling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voorkeur
 
@@ -1129,7 +1155,8 @@ Attributen van objecttype Voorkeur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype VrijstellingArbeidsplicht
 
@@ -1169,7 +1196,8 @@ Attributen van objecttype VrijstellingArbeidsplicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werkervaring
 
@@ -1206,7 +1234,8 @@ Attributen van objecttype Werkervaring
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werkzaamheden als mantelzorger
 
@@ -1250,7 +1279,8 @@ Attributen van objecttype Werkzaamheden als mantelzorger
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werkzaamheden anders dan in arbeidsverhouding
 
@@ -1294,7 +1324,8 @@ Attributen van objecttype Werkzaamheden anders dan in arbeidsverhouding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werkzoekende
 
@@ -1331,7 +1362,8 @@ Attributen van objecttype Werkzoekende
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ZelfredzaamheidScore
 
@@ -1387,7 +1419,8 @@ De enumeratie Code arbeidsvermogen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding
@@ -1426,7 +1459,8 @@ De enumeratie Code maatschappelijke context werkzaamheden anders dan in arbeidsv
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Code opleidingsniveau cliënt
@@ -1467,7 +1501,8 @@ De enumeratie Code opleidingsniveau cliënt heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Code tijdsbeslag opleiding
@@ -1506,7 +1541,8 @@ De enumeratie Code tijdsbeslag opleiding heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeLeerwegMBO
@@ -1544,7 +1580,8 @@ De enumeratie CodeLeerwegMBO heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeNiveauOpleiding
@@ -1583,7 +1620,8 @@ De enumeratie CodeNiveauOpleiding heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeOpleidingsnaam
@@ -1618,7 +1656,8 @@ De enumeratie CodeOpleidingsnaam heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeSoortOpleidingsnaam
@@ -1651,7 +1690,8 @@ De enumeratie CodeSoortOpleidingsnaam heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeStatusOpleiding
@@ -1688,7 +1728,8 @@ De enumeratie CodeStatusOpleiding heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Dag beschikbaarheid
@@ -1728,7 +1769,8 @@ De enumeratie Dag beschikbaarheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Domein van zelfredzaamheid
@@ -1774,7 +1816,8 @@ De enumeratie Domein van zelfredzaamheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Hulp aanwezig
@@ -1810,7 +1853,8 @@ De enumeratie Hulp aanwezig heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Indicatie doelgroepenregister
@@ -1846,7 +1890,8 @@ De enumeratie Indicatie doelgroepenregister heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Indicatie mate van vaardigheid
@@ -1885,7 +1930,8 @@ De enumeratie Indicatie mate van vaardigheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Interval opzegtermijn
@@ -1922,7 +1968,8 @@ De enumeratie Interval opzegtermijn heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Kanaal contactmoment
@@ -1960,7 +2007,8 @@ De enumeratie Kanaal contactmoment heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Ontheffingsverplichting
@@ -1996,7 +2044,8 @@ De enumeratie Ontheffingsverplichting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Opleidingsrichting
@@ -2036,7 +2085,8 @@ De enumeratie Opleidingsrichting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SETU job category
@@ -2095,7 +2145,8 @@ De enumeratie SETU job category heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Soort ontheffing
@@ -2131,7 +2182,8 @@ De enumeratie Soort ontheffing heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SoortWerk
@@ -2169,7 +2221,8 @@ De enumeratie SoortWerk heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Taalvaardigheid
@@ -2207,7 +2260,8 @@ De enumeratie Taalvaardigheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Vervoermiddel
@@ -2250,7 +2304,8 @@ De enumeratie Vervoermiddel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Vervoersmogelijkheden
@@ -2293,7 +2348,8 @@ De enumeratie Vervoersmogelijkheden heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### ZRM-score
@@ -2331,6 +2387,7 @@ De enumeratie ZRM-score heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

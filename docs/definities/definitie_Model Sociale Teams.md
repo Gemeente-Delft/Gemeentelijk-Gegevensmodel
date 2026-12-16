@@ -62,7 +62,8 @@ Het model 'Model Sociale Teams' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-924f174b-0a98-4957-b087-781f548d18bc](https://gemmaonline.nl/index.php/GEMMA/id-924f174b-0a98-4957-b087-781f548d18bc) |
     | gemma_definitie | Een verzameling van interventies om bepaalde behandeldoelen te bewerkstelligen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Behandeling
 
@@ -100,7 +101,8 @@ Attributen van objecttype Behandeling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Behandelsoort
 
@@ -137,7 +139,8 @@ Attributen van objecttype Behandelsoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-47f7a086-43f4-4112-8a82-13d15ab3d12c](https://gemmaonline.nl/index.php/GEMMA/id-47f7a086-43f4-4112-8a82-13d15ab3d12c) |
     | gemma_definitie | Kenmerkende eigenschap |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bijzonderheid
 
@@ -173,7 +176,8 @@ Attributen van objecttype Bijzonderheid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bijzonderheidsoort
 
@@ -210,7 +214,8 @@ Attributen van objecttype Bijzonderheidsoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4615aabe-451f-40ef-87ce-fb4fcd43c859](https://gemmaonline.nl/index.php/GEMMA/id-4615aabe-451f-40ef-87ce-fb4fcd43c859) |
     | gemma_definitie | Verzoek tot toelating |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Caseaanmelding
 
@@ -246,7 +251,8 @@ Attributen van objecttype Caseaanmelding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e348516f-ca14-4d0e-8071-b5c318f9201b](https://gemmaonline.nl/index.php/GEMMA/id-e348516f-ca14-4d0e-8071-b5c318f9201b) |
     | gemma_definitie | Een op korte of middellange termijn nagestreefde situatie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doelstelling
 
@@ -282,7 +288,8 @@ Attributen van objecttype Doelstelling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doelstellingsoort
 
@@ -319,7 +326,8 @@ Attributen van objecttype Doelstellingsoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-276088a8-7dcf-4dd8-9450-bf677c7329ed](https://gemmaonline.nl/index.php/GEMMA/id-276088a8-7dcf-4dd8-9450-bf677c7329ed) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SociaalTeamDossier
 
@@ -359,7 +367,8 @@ Attributen van objecttype SociaalTeamDossier
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SociaalteamDossiersoort
 

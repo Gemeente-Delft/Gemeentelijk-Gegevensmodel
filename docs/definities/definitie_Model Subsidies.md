@@ -62,7 +62,8 @@ Het model 'Model Subsidies' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Betaalmoment
 
@@ -100,7 +101,8 @@ Attributen van objecttype Betaalmoment
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0ae46688-6cc8-4553-adc7-04b2ed7b8b8f](https://gemmaonline.nl/index.php/GEMMA/id-0ae46688-6cc8-4553-adc7-04b2ed7b8b8f) |
     | gemma_definitie | Een vantevoren bepaald tijdstip waarom een gegevensanalyse wordt uitgevoerd |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rapportagemoment
 
@@ -139,7 +141,8 @@ Attributen van objecttype Rapportagemoment
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-60596f8e-1454-4ca8-9a31-64e7fc554815](https://gemmaonline.nl/index.php/GEMMA/id-60596f8e-1454-4ca8-9a31-64e7fc554815) |
     | gemma_definitie | Sector is de verzameling van werkzaamheden, gericht op de productie van bepaalde goederen en diensten. Het gaat hierbij niet alleen om activiteiten van het bedrijfsleven, maar ook om activiteiten van niet op winst gerichte instellingen en de overheid. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sector
 
@@ -176,7 +179,8 @@ Attributen van objecttype Sector
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1fe5c807-e9a7-4f44-a2b6-816341875d6e](https://gemmaonline.nl/index.php/GEMMA/id-1fe5c807-e9a7-4f44-a2b6-816341875d6e) |
     | gemma_definitie | Aan derden toegekende financiele middelen, bestemd voor het uitvoeren van bepaalde activiteiten |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q193219](http://www.wikidata.org/entity/Q193219) |
 
 Attributen van objecttype Subsidie
 
@@ -238,7 +242,8 @@ Attributen van objecttype Subsidie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4e5cd8a8-0110-4038-9b91-1f0562401398](https://gemmaonline.nl/index.php/GEMMA/id-4e5cd8a8-0110-4038-9b91-1f0562401398) |
     | gemma_definitie | Aanvraag voor een subsidie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subsidieaanvraag
 
@@ -278,7 +283,8 @@ Attributen van objecttype Subsidieaanvraag
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0cbc6488-2932-4634-b226-a741ba030a46](https://gemmaonline.nl/index.php/GEMMA/id-0cbc6488-2932-4634-b226-a741ba030a46) |
     | gemma_definitie | Besluit over het al dan niet toekennen van een subsidie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subsidiebeschikking
 
@@ -320,7 +326,8 @@ Attributen van objecttype Subsidiebeschikking
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subsidiecomponent
 
@@ -357,7 +364,8 @@ Attributen van objecttype Subsidiecomponent
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3c8f512f-33ab-4e24-8ea4-820796359003](https://gemmaonline.nl/index.php/GEMMA/id-3c8f512f-33ab-4e24-8ea4-820796359003) |
     | gemma_definitie | Programma waarin meerdere subsidies worden verleend vanuit een bepaalde samenhang |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subsidieprogramma
 
@@ -397,7 +405,8 @@ Attributen van objecttype Subsidieprogramma
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-020a5c18-9065-48d4-9cdd-5500cf5ce9ae](https://gemmaonline.nl/index.php/GEMMA/id-020a5c18-9065-48d4-9cdd-5500cf5ce9ae) |
     | gemma_definitie | Een samenhangende set activiteiten in het kader van een subsidie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Taak
 
@@ -451,6 +460,7 @@ De enumeratie Subsidieniveau heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

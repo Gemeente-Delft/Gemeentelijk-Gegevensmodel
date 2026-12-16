@@ -237,6 +237,8 @@ LOD-browser toont ze bij elk objecttype onder *Zelfde begrip in*.
 
 - De definitiepagina's zijn opnieuw gegenereerd uit het model. Elke enumeratie staat er precies één keer in, ook
   enumeraties in een pakket zonder objecttypen.
+- De kenmerkentabel van elk objecttype en elke enumeratie toont de koppelingen met andere linked data
+  (*owl:equivalentClass* en *skos:exactMatch*), als link naar het begrip bij de bron.
 - Nieuwe of herschreven domeinpagina's: Samenwerkomgeving, Financiën, Werk, Inkomen en de MOR bij Dienstverlening.
 - De installatiepagina heeft een sectie Linked Data.
 - De Excel-specificatie is opnieuw gegenereerd.

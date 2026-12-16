@@ -54,7 +54,8 @@ Het model 'Model Gemeentebegrafenissen' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a0f96391-4935-4c7a-be2b-2fa1b00da57f](https://gemmaonline.nl/index.php/GEMMA/id-a0f96391-4935-4c7a-be2b-2fa1b00da57f) |
     | gemma_definitie | Teraardebestelling onder verantwoordelijjkheid van de gemeente. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gemeentebegrafenis
 

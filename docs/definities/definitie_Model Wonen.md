@@ -60,7 +60,8 @@ Het model 'Model Wonen' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-69e60d64-7165-488f-a392-0e75eb4e99fb](https://gemmaonline.nl/index.php/GEMMA/id-69e60d64-7165-488f-a392-0e75eb4e99fb) |
     | gemma_definitie | Een complex van ruimten uitsluitend bedoeld voor de huisvesting van een afzonderlijk huishouden |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebouw
 
@@ -104,7 +105,8 @@ Attributen van objecttype Gebouw
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q4315279](http://www.wikidata.org/entity/Q4315279) |
 
 Attributen van objecttype Huurwoningen
 
@@ -140,7 +142,8 @@ Attributen van objecttype Huurwoningen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2040169](http://www.wikidata.org/entity/Q2040169) |
 
 Attributen van objecttype Koopwoningen
 
@@ -176,7 +179,8 @@ Attributen van objecttype Koopwoningen
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e5933d4f-02b6-4851-a31e-8bc5b7cbaab6](https://gemmaonline.nl/index.php/GEMMA/id-e5933d4f-02b6-4851-a31e-8bc5b7cbaab6) |
     | gemma_definitie | Project waarin woningen worden gerealiseerd |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Plan
 
@@ -225,7 +229,8 @@ Attributen van objecttype Plan
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-fa52d5b0-b810-4f70-8e27-180b36fec342](https://gemmaonline.nl/index.php/GEMMA/id-fa52d5b0-b810-4f70-8e27-180b36fec342) |
     | gemma_definitie | De persoon die een project aanstuurt |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Projectleider
 
@@ -261,7 +266,8 @@ Attributen van objecttype Projectleider
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-2e6cb8da-90a5-4c57-be64-5a82cfbddb12](https://gemmaonline.nl/index.php/GEMMA/id-2e6cb8da-90a5-4c57-be64-5a82cfbddb12) |
     | gemma_definitie | Een persoon of een firma die een project ontwikkelt voor financieel gewin. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q17487600](http://www.wikidata.org/entity/Q17487600) |
 
 Attributen van objecttype Projectontwikkelaar
 
@@ -298,7 +304,8 @@ Attributen van objecttype Projectontwikkelaar
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Studentenwoningen
 

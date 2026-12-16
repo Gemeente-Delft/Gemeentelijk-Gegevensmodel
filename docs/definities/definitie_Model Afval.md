@@ -73,7 +73,8 @@ Het model 'Model Afval' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Categorie
 
@@ -111,7 +112,8 @@ Attributen van objecttype Categorie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a9b50546-d72d-4e60-8da5-184a27a626c5](https://gemmaonline.nl/index.php/GEMMA/id-a9b50546-d72d-4e60-8da5-184a27a626c5) |
     | gemma_definitie | Container voor het gescheiden inzamelen van huishoudelijke afvalstoffen dwz afvalstoffen afkomstig uit particuliere huishoudens behoudens voor zover het ingezamelde bestanddelen van die afvalstoffen betreft die zijn aangewezen als gevaarlijke afvalstoffen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Container
 
@@ -148,7 +150,8 @@ Attributen van objecttype Container
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Containertype
 
@@ -185,7 +188,8 @@ Attributen van objecttype Containertype
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5b29c1f2-feeb-4e72-9b70-7a0a8bb374cc](https://gemmaonline.nl/index.php/GEMMA/id-5b29c1f2-feeb-4e72-9b70-7a0a8bb374cc) |
     | gemma_definitie | Onderdeel, deeltje |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Fractie
 
@@ -222,7 +226,8 @@ Attributen van objecttype Fractie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-71b8f8f4-9789-4cab-9828-d508607188bf](https://gemmaonline.nl/index.php/GEMMA/id-71b8f8f4-9789-4cab-9828-d508607188bf) |
     | gemma_definitie | Locaties die worden aangedaan tijdens het rijden van een route. Dit kunnen adressen zijn en/of GML-punten met een x- en y-coordinaat. Avalex hanteert op het moment van schrijven alleen adressen, ook voor de containers. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Locatie
 
@@ -260,7 +265,8 @@ Attributen van objecttype Locatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e1029618-919b-4889-9989-e7f6ca9a16ea](https://gemmaonline.nl/index.php/GEMMA/id-e1029618-919b-4889-9989-e7f6ca9a16ea) |
     | gemma_definitie | De betekenisvolle formulering van een waargenomen feit, waaraan een waarde kan worden toegekend |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Melding
 
@@ -300,7 +306,8 @@ Attributen van objecttype Melding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0310645e-6873-4cb3-93ec-734f0ac3323e](https://gemmaonline.nl/index.php/GEMMA/id-0310645e-6873-4cb3-93ec-734f0ac3323e) |
     | gemma_definitie | Een locatie die specifiek bestemd is voor het brengen van gescheiden huishoudelijk afval en grofvuil. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1056327](http://www.wikidata.org/entity/Q1056327) |
 
 Attributen van objecttype Milieustraat
 
@@ -338,7 +345,8 @@ Attributen van objecttype Milieustraat
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-21e043b1-6d0c-4fd0-ac07-fd854ed8b9df](https://gemmaonline.nl/index.php/GEMMA/id-21e043b1-6d0c-4fd0-ac07-fd854ed8b9df) |
     | gemma_definitie | Een stop die een vuilniswagen maakt tijdens het doen van een rit. Bijgehouden wordt de gewichtstoename van de lading |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ophaalmoment
 
@@ -375,7 +383,8 @@ Attributen van objecttype Ophaalmoment
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4f840a95-77ba-47ae-b554-a00db6f905b4](https://gemmaonline.nl/index.php/GEMMA/id-4f840a95-77ba-47ae-b554-a00db6f905b4) |
     | gemma_definitie | klein kaartje met je naam en soms je foto erop, dat je toegang geeft tot bepaalde diensten |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Pas
 
@@ -412,7 +421,8 @@ Attributen van objecttype Pas
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-343e027e-16c9-43d7-8b90-891aaf9c4b70](https://gemmaonline.nl/index.php/GEMMA/id-343e027e-16c9-43d7-8b90-891aaf9c4b70) |
     | gemma_definitie | Overeenkomst tussen concurrenten met betrekking tot de prijs van goederen of diensten. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Prijsafspraak
 
@@ -450,7 +460,8 @@ Attributen van objecttype Prijsafspraak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Prijsregel
 
@@ -487,7 +498,8 @@ Attributen van objecttype Prijsregel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-892c2a19-8066-404b-8a04-268f9497dd1c](https://gemmaonline.nl/index.php/GEMMA/id-892c2a19-8066-404b-8a04-268f9497dd1c) |
     | gemma_definitie | Verplaatsing van een wegvoertuig over een wegpad |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rit
 
@@ -529,7 +541,8 @@ Attributen van objecttype Rit
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-024bb42f-38cf-42ba-859d-184221eff16c](https://gemmaonline.nl/index.php/GEMMA/id-024bb42f-38cf-42ba-859d-184221eff16c) |
     | gemma_definitie | Routes die gereden worden om bepaalde fracties vuilnis op te halen. Routes gaan langs locaties, waar afhankelijk van de routesoort een containers, bepaalde plekken of adressen worden aangedaan.<br>huis-aan-huis: er worden locaties met adressen aangedaan<br>illegale dumping, grofvuil: er worden locaties aangedaan (evt met adres)<br>containters: er worden locaties met containers aangedaan |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Route
 
@@ -567,7 +580,8 @@ Attributen van objecttype Route
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c7dda76d-bcdd-4b63-97dc-9d273b2f9092](https://gemmaonline.nl/index.php/GEMMA/id-c7dda76d-bcdd-4b63-97dc-9d273b2f9092) |
     | gemma_definitie | Activiteit, inhoudende a. het zich ontdoen van stoffen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Storting
 
@@ -604,7 +618,8 @@ Attributen van objecttype Storting
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b8e3111b-1993-4490-bdf4-f8eca8add712](https://gemmaonline.nl/index.php/GEMMA/id-b8e3111b-1993-4490-bdf4-f8eca8add712) |
     | gemma_definitie | Een vrachtwagen die gebruikt wordt om afval in te zamelen bij bedrijven en huishoudens (huisvuil) |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q20463](http://www.wikidata.org/entity/Q20463) |
 
 Attributen van objecttype Vuilniswagen
 
@@ -642,7 +657,8 @@ Attributen van objecttype Vuilniswagen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vulgraadmeting
 
@@ -695,6 +711,7 @@ De enumeratie Routesoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

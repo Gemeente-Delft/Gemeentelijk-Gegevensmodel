@@ -85,7 +85,8 @@ Het model 'Model Musea' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b9283c74-797a-4a79-83a7-ca5619ef8b1d](https://gemmaonline.nl/index.php/GEMMA/id-b9283c74-797a-4a79-83a7-ca5619ef8b1d) |
     | gemma_definitie | Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd. |
     | gemma_toelichting | Bijvoorbeeld: het lozen van afvalwater, het bouwen van hoogbouw, het exploiteren van een jachthaven. Het objecttype activiteit is een typering van alle activiteiten die bijvoorbeeld een initiatiefnemer kan uitvoeren in de leefomgeving. Er wordt geen specifieke activiteit bedoeld die een specifieke initiatiefnemer voornemens is om uit te voeren, maar het type activiteit waarover regels opgesteld zijn. |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Activiteit
 
@@ -123,7 +124,8 @@ Attributen van objecttype Activiteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Activiteitsoort
 
@@ -160,7 +162,8 @@ Attributen van objecttype Activiteitsoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-25088983-e263-4879-8cbb-b699218df32c](https://gemmaonline.nl/index.php/GEMMA/id-25088983-e263-4879-8cbb-b699218df32c) |
     | gemma_definitie | Verkoop aan de balie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Balieverkoop
 
@@ -198,7 +201,8 @@ Attributen van objecttype Balieverkoop
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-06763d17-6faa-4c48-b068-e781b72993e0](https://gemmaonline.nl/index.php/GEMMA/id-06763d17-6faa-4c48-b068-e781b72993e0) |
     | gemma_definitie | Verkoop van een entreekaart aan de balie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Balieverkoop Entreekaart
 
@@ -237,7 +241,8 @@ Attributen van objecttype Balieverkoop Entreekaart
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-02f467d4-ebca-47cc-9a06-ed4d635d4462](https://gemmaonline.nl/index.php/GEMMA/id-02f467d4-ebca-47cc-9a06-ed4d635d4462) |
     | gemma_definitie | Een persoon wiens belang rechtstreeks bij een besluit is betrokken. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Belanghebbende
 
@@ -274,7 +279,8 @@ Attributen van objecttype Belanghebbende
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Belangtype
 
@@ -311,7 +317,8 @@ Attributen van objecttype Belangtype
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d1a889c0-4455-4121-9def-df4004050918](https://gemmaonline.nl/index.php/GEMMA/id-d1a889c0-4455-4121-9def-df4004050918) |
     | gemma_definitie | Lening voor tijdelijk gebruik |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1580844](http://www.wikidata.org/entity/Q1580844) |
 
 Attributen van objecttype Bruikleen
 
@@ -351,7 +358,8 @@ Attributen van objecttype Bruikleen
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-65fad3a5-bce6-4c9f-814e-23e42d0f91fd](https://gemmaonline.nl/index.php/GEMMA/id-65fad3a5-bce6-4c9f-814e-23e42d0f91fd) |
     | gemma_definitie | Een verzameling van verworven voorwerpen die is samengesteld op grond van vastgestelde criteria. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2668072](http://www.wikidata.org/entity/Q2668072)<br>[https://data.cultureelerfgoed.nl/term/id/cht/91b90dd9-2b48-4131-bb43-5c6cdbc6bfa7](https://data.cultureelerfgoed.nl/term/id/cht/91b90dd9-2b48-4131-bb43-5c6cdbc6bfa7) |
 
 Attributen van objecttype Collectie
 
@@ -388,7 +396,8 @@ Attributen van objecttype Collectie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-69fbf6d0-3145-4563-950e-2e2f51d837db](https://gemmaonline.nl/index.php/GEMMA/id-69fbf6d0-3145-4563-950e-2e2f51d837db) |
     | gemma_definitie | Een groep mensen of klanten die een bedrijf of organisatie wil benaderen om een product, dienst of informatie onder de aandacht te brengen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doelgroep
 
@@ -427,7 +436,8 @@ Attributen van objecttype Doelgroep
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f4766721-5a96-40f7-8441-9f21f18a9167](https://gemmaonline.nl/index.php/GEMMA/id-f4766721-5a96-40f7-8441-9f21f18a9167) |
     | gemma_definitie | Bewijs van toegang tot een gebouw of voorstelling |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q551800](http://www.wikidata.org/entity/Q551800) |
 
 Attributen van objecttype Entreekaart
 
@@ -463,7 +473,8 @@ Attributen van objecttype Entreekaart
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e9994c3e-e837-40c2-a589-3e1b021c6017](https://gemmaonline.nl/index.php/GEMMA/id-e9994c3e-e837-40c2-a589-3e1b021c6017) |
     | gemma_definitie | Niet-gepland(e) gebeurtenis die of voorval dat tot schade of verlies leidt |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Incident
 
@@ -502,7 +513,8 @@ Attributen van objecttype Incident
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-40c57f7c-2356-4c05-b22d-a2a8466dfebd](https://gemmaonline.nl/index.php/GEMMA/id-40c57f7c-2356-4c05-b22d-a2a8466dfebd) |
     | gemma_definitie | Iemand die iets te leen krijgt, met name iemand die boeken, digitale bestanden of apparatuur leent bij een museum, bibliotheek, mediatheek of een andere uitleeninstantie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lener
 
@@ -538,7 +550,8 @@ Attributen van objecttype Lener
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e2fc8a77-696d-4f3d-9fe3-9f7611ca70ae](https://gemmaonline.nl/index.php/GEMMA/id-e2fc8a77-696d-4f3d-9fe3-9f7611ca70ae) |
     | gemma_definitie | Per post verstuurde inhoud |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Mailing
 
@@ -576,7 +589,8 @@ Attributen van objecttype Mailing
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e963434a-50be-4619-b041-58689adc00de](https://gemmaonline.nl/index.php/GEMMA/id-e963434a-50be-4619-b041-58689adc00de) |
     | gemma_definitie | Beschrijving van een fenomeen in de werkelijkheid met een zekere cultuurhistorische waarde die deel uitmaakt van de culthuurhistorisch object index. Een museum object kan gedifiniëerd worden als een object met betrekking tot gebouwd, archeologisch, roerend of cultuurlandschappelijk erfgoed. Denk hierbij bijvoorbeeld aan een gebouwd of archeologisch rijksmonument, een schilderij of een beschermd stads- of dorpsgezicht. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Museumobject
 
@@ -616,7 +630,8 @@ Attributen van objecttype Museumobject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-baedc106-49fc-4fdc-9af2-cd5116319468](https://gemmaonline.nl/index.php/GEMMA/id-baedc106-49fc-4fdc-9af2-cd5116319468) |
     | gemma_definitie | Betrekking waarin het museum en personen tot elkaar staan |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Museumrelatie
 
@@ -652,7 +667,8 @@ Attributen van objecttype Museumrelatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Omzetgroep
 
@@ -689,7 +705,8 @@ Attributen van objecttype Omzetgroep
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-eab684dd-ef28-42f6-adcc-f9b513859a0d](https://gemmaonline.nl/index.php/GEMMA/id-eab684dd-ef28-42f6-adcc-f9b513859a0d) |
     | gemma_definitie | De te betalen hoeveelheid geld |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Prijs
 
@@ -727,7 +744,8 @@ Attributen van objecttype Prijs
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-021bf2ce-98b1-4ca5-8785-4cc902b98f10](https://gemmaonline.nl/index.php/GEMMA/id-021bf2ce-98b1-4ca5-8785-4cc902b98f10) |
     | gemma_definitie | Het resultaat van een proces dat in het economisch verkeer een waarde bezit. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2424752](http://www.wikidata.org/entity/Q2424752) |
 
 Attributen van objecttype Product
 
@@ -768,7 +786,8 @@ Attributen van objecttype Product
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Productgroep
 
@@ -805,7 +824,8 @@ Attributen van objecttype Productgroep
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-15fbcddb-67b4-48a7-b2a6-1c11c514130b](https://gemmaonline.nl/index.php/GEMMA/id-15fbcddb-67b4-48a7-b2a6-1c11c514130b) |
     | gemma_definitie | Een (deel van een) productiemiddel, dat zelfstandig (ofwel onafhankelijk van de andere delen van het desbetreffende productiemiddel) kan worden ingezet. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Productie-eenheid
 
@@ -840,7 +860,8 @@ Attributen van objecttype Productie-eenheid
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-04bc18ef-7530-4fd3-82e4-2503e9229bbe](https://gemmaonline.nl/index.php/GEMMA/id-04bc18ef-7530-4fd3-82e4-2503e9229bbe) |
     | gemma_definitie | Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te co√∂rdineren, te sturen en te controleren teneinde te zorgen voor de realisatie van de eindresultaten en benefits die zijn gerelateerd aan de strategische doelstellingen van de organisatie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Programma
 
@@ -884,7 +905,8 @@ Attributen van objecttype Programma
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Programmasoort
 
@@ -921,7 +943,8 @@ Attributen van objecttype Programmasoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-88554f73-87e4-45e5-999e-4b5d029f15a9](https://gemmaonline.nl/index.php/GEMMA/id-88554f73-87e4-45e5-999e-4b5d029f15a9) |
     | gemma_definitie | Het vooraf bespreken van een plaats in een openbare gelegenheid, vervoermiddel, restaurant e.d. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reservering
 
@@ -961,7 +984,8 @@ Attributen van objecttype Reservering
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f67c1bc6-2240-4c34-a008-f42cf551b005](https://gemmaonline.nl/index.php/GEMMA/id-f67c1bc6-2240-4c34-a008-f42cf551b005) |
     | gemma_definitie | Een samenhangende set van taken, bevoegdheden en verantwoordelijkheden van een gebruiker. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rol
 
@@ -998,7 +1022,8 @@ Attributen van objecttype Rol
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3410d2a0-c0ff-4984-a083-a1b27c374178](https://gemmaonline.nl/index.php/GEMMA/id-3410d2a0-c0ff-4984-a083-a1b27c374178) |
     | gemma_definitie | Bezichtiging met toelichting |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1029698](http://www.wikidata.org/entity/Q1029698) |
 
 Attributen van objecttype Rondleiding
 
@@ -1037,7 +1062,8 @@ Attributen van objecttype Rondleiding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-9a4512b0-6081-4f32-bec9-8f2b62e62761](https://gemmaonline.nl/index.php/GEMMA/id-9a4512b0-6081-4f32-bec9-8f2b62e62761) |
     | gemma_definitie | Iemand die stukken informatie samenbrengt in tentoonstelingen, presentaties en naslagwerken. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Samensteller
 
@@ -1073,7 +1099,8 @@ Attributen van objecttype Samensteller
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c9503a2a-eb9b-450f-954d-e374ac65198e](https://gemmaonline.nl/index.php/GEMMA/id-c9503a2a-eb9b-450f-954d-e374ac65198e) |
     | gemma_definitie | vanaf een vaste locatie te koop aanbieden, verkopen of afleveren van goederen of aanbieden van diensten, gebruikmakend van fysieke middelen zoals een kraam, een wagen of een tafel |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Standplaats
 
@@ -1111,7 +1138,8 @@ Attributen van objecttype Standplaats
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7be642b3-e95f-4f1a-9415-d95c38346e9f](https://gemmaonline.nl/index.php/GEMMA/id-7be642b3-e95f-4f1a-9415-d95c38346e9f) |
     | gemma_definitie | Een uitstalling van voorwerpen om door het grote publiek bekeken te worden. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q464980](http://www.wikidata.org/entity/Q464980)<br>[https://data.cultureelerfgoed.nl/term/id/cht/d2863d6a-d0f4-49ca-92bc-6b1ea60f0ee1](https://data.cultureelerfgoed.nl/term/id/cht/d2863d6a-d0f4-49ca-92bc-6b1ea60f0ee1) |
 
 Attributen van objecttype Tentoonstelling
 
@@ -1151,7 +1179,8 @@ Attributen van objecttype Tentoonstelling
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-2e6d875a-61b7-448f-afe5-c579adc7c5ea](https://gemmaonline.nl/index.php/GEMMA/id-2e6d875a-61b7-448f-afe5-c579adc7c5ea) |
     | gemma_definitie | Middel om services/maatregelen in te vullen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voorziening
 
@@ -1189,7 +1218,8 @@ Attributen van objecttype Voorziening
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7cf75737-25b6-486c-8d47-3a0527e0792e](https://gemmaonline.nl/index.php/GEMMA/id-7cf75737-25b6-486c-8d47-3a0527e0792e) |
     | gemma_definitie | Groepering van winkelverkopen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Winkelverkoopgroep
 
@@ -1224,7 +1254,8 @@ Attributen van objecttype Winkelverkoopgroep
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Winkelvoorraaditem
 
@@ -1263,7 +1294,8 @@ Attributen van objecttype Winkelvoorraaditem
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-600049b0-c179-4e7d-ac63-99d5ba393093](https://gemmaonline.nl/index.php/GEMMA/id-600049b0-c179-4e7d-ac63-99d5ba393093) |
     | gemma_definitie | Grote ruimte in een gebouw |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zaal
 

@@ -67,7 +67,8 @@ Het model 'Model Sociaal Domein Generiek' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AanvraagStadspas
 
@@ -102,7 +103,8 @@ Attributen van objecttype AanvraagStadspas
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-2a859087-fe7f-412a-b057-bf1e3f249a4c](https://gemmaonline.nl/index.php/GEMMA/id-2a859087-fe7f-412a-b057-bf1e3f249a4c) |
     | gemma_definitie | Een ingeschreven persoon die gebruik maakt van producten en diensten van de gemeente. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Client
 
@@ -141,7 +143,8 @@ Attributen van objecttype Client
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-17a0d019-c25e-4bba-ae64-f381da597376](https://gemmaonline.nl/index.php/GEMMA/id-17a0d019-c25e-4bba-ae64-f381da597376) |
     | gemma_definitie | De persoon die verantwoordelijk is voor het opstellen en uitvoeren van het ondersteuningsplan in samenwering met de client en personen uit zijn/haar omgeving . |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Clientbegeleider
 
@@ -177,7 +180,8 @@ Attributen van objecttype Clientbegeleider
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ca96f3b1-dc95-4755-be20-c65951ad6f21](https://gemmaonline.nl/index.php/GEMMA/id-ca96f3b1-dc95-4755-be20-c65951ad6f21) |
     | gemma_definitie | Een gerechtelijke uitspraak is een formele beslissing van een rechter of gerechtshof in een juridische procedure. Deze uitspraak bevat de beoordeling van de feiten, de toepassing van het recht en de uiteindelijke beslissing over het geschil dat aan de rechter is voorgelegd. Een gerechtelijke uitspraak kan verschillende vormen aannemen, zoals een vonnis, arrest, beschikking of een kortgedingbeslissing, afhankelijk van de aard van de procedure. Het doel van een gerechtelijke uitspraak is om een bindende oplossing te bieden voor het conflict tussen partijen, en het kan zowel betrekking hebben op civiele, strafrechtelijke, bestuursrechtelijke als andere juridische kwesties. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gerechtelijke uitspraak
 
@@ -212,7 +216,8 @@ Attributen van objecttype Gerechtelijke uitspraak
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-06225120-f05f-4ee7-b7c5-3e3ca208daba](https://gemmaonline.nl/index.php/GEMMA/id-06225120-f05f-4ee7-b7c5-3e3ca208daba) |
     | gemma_definitie | Een gezagsverhouding is een juridische of feitelijke relatie tussen twee partijen, waarbij de ene partij (de gezagsdrager) bevoegd is om instructies of richtlijnen te geven, en de andere partij (de ondergeschikte) verplicht is deze op te volgen. Deze verhouding speelt een belangrijke rol in verschillende contexten, zoals arbeidsrelaties, waarbij een werkgever zeggenschap heeft over een werknemer, of familierecht, waar ouders gezag uitoefenen over hun minderjarige kinderen. Een gezagsverhouding impliceert doorgaans een zekere mate van hiërarchie en verantwoordelijkheid, waarbij de gezagsdrager verplicht is om zijn bevoegdheden zorgvuldig en in het belang van de ondergeschikte uit te oefenen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gezagsverhouding
 
@@ -251,7 +256,8 @@ Attributen van objecttype Gezagsverhouding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ffca91bc-ed2b-4885-9e04-7a459fd67cad](https://gemmaonline.nl/index.php/GEMMA/id-ffca91bc-ed2b-4885-9e04-7a459fd67cad) |
     | gemma_definitie | Persoon of groep personen die een huishouden voert waarbij sprake is van een onderlinge verbondenheid en continuiteit in de samenstelling ervan, die binnen een woning duurzaam gebruik maakt van dezelfde voorzieningen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q259059](http://www.wikidata.org/entity/Q259059) |
 
 Attributen van objecttype Huishouden
 
@@ -287,7 +293,8 @@ Attributen van objecttype Huishouden
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-31a96e2b-cabe-4bb6-9bc7-efa2ab12e674](https://gemmaonline.nl/index.php/GEMMA/id-31a96e2b-cabe-4bb6-9bc7-efa2ab12e674) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Incident
 
@@ -328,7 +335,8 @@ Attributen van objecttype Incident
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a83c4dc2-0e6c-472c-929c-1a2878c2f012](https://gemmaonline.nl/index.php/GEMMA/id-a83c4dc2-0e6c-472c-929c-1a2878c2f012) |
     | gemma_definitie | Een niet-natuurlijk persoon die een product of dienst levert aan de organisatie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1762621](http://www.wikidata.org/entity/Q1762621) |
 
 Attributen van objecttype Leverancier
 
@@ -368,7 +376,8 @@ Attributen van objecttype Leverancier
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-77d6fccd-a702-4c76-a90b-88df92d81d6c](https://gemmaonline.nl/index.php/GEMMA/id-77d6fccd-a702-4c76-a90b-88df92d81d6c) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Profiel
 
@@ -407,7 +416,8 @@ Attributen van objecttype Profiel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5011fe69-8832-47f9-9ba5-c68d53a95ecd](https://gemmaonline.nl/index.php/GEMMA/id-5011fe69-8832-47f9-9ba5-c68d53a95ecd) |
     | gemma_definitie | Betrekking waarin personen, zaken, begrippen of grootheden van nature tot elkaar staan. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Relatie
 
@@ -443,7 +453,8 @@ Attributen van objecttype Relatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Relatiesoort
 
@@ -479,7 +490,8 @@ Attributen van objecttype Relatiesoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f66e8c3b-0492-493a-a087-84bcc834581a](https://gemmaonline.nl/index.php/GEMMA/id-f66e8c3b-0492-493a-a087-84bcc834581a) |
     | gemma_definitie | Een sociale groep is een verzameling van twee of meer individuen die met elkaar interacteren, gemeenschappelijke waarden, normen of doelen delen, en een gevoel van saamhorigheid of identiteit hebben. Sociale groepen kunnen variëren in omvang en structuur, van kleine, informele groepen zoals een gezin of vriendengroep tot grote, formele organisaties zoals verenigingen of professionele netwerken. Het lidmaatschap van een sociale groep beïnvloedt vaak het gedrag en de sociale interacties van de leden en speelt een belangrijke rol in de vorming van persoonlijke en sociale identiteiten. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sociale Groep
 
@@ -519,7 +531,8 @@ Attributen van objecttype Sociale Groep
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-fbd8e696-0ad0-4dfb-883f-c21d24da3579](https://gemmaonline.nl/index.php/GEMMA/id-fbd8e696-0ad0-4dfb-883f-c21d24da3579) |
     | gemma_definitie | Een sociale relatie is een duurzame en wederzijdse verbinding tussen twee of meer individuen, gebaseerd op interactie, communicatie en sociale normen. Sociale relaties kunnen verschillende vormen aannemen, zoals persoonlijke (bijvoorbeeld vriendschappen of familiebanden), professionele (zoals collega’s of werkgever-werknemer) of maatschappelijke relaties (bijvoorbeeld tussen buren of leden van een gemeenschap). Ze worden gekenmerkt door wederzijdse verwachtingen en beïnvloeden vaak het gedrag, de gevoelens en de sociale positie van de betrokken personen. Sociale relaties spelen een cruciale rol in het opbouwen van sociale netwerken en het functioneren van samenlevingen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sociale Relatie
 
@@ -557,7 +570,8 @@ Attributen van objecttype Sociale Relatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stadspas
 

@@ -60,7 +60,8 @@ Het model 'Tekenwijze' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ObjecttypeA
 
@@ -95,7 +96,8 @@ Attributen van objecttype ObjecttypeA
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ObjecttypeB
 
@@ -130,7 +132,8 @@ Attributen van objecttype ObjecttypeB
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ObjecttypeC
 
@@ -165,7 +168,8 @@ Attributen van objecttype ObjecttypeC
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ObjecttypeD
 
@@ -200,7 +204,8 @@ Attributen van objecttype ObjecttypeD
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ObjecttypeE
 
@@ -235,7 +240,8 @@ Attributen van objecttype ObjecttypeE
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ObjecttypeF
 
@@ -270,7 +276,8 @@ Attributen van objecttype ObjecttypeF
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ObjecttypeG
 

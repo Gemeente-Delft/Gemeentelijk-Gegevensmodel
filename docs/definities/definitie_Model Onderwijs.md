@@ -65,7 +65,8 @@ Het model 'Model Onderwijs' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5e8930d4-8f06-4075-bf2b-31f45ee86dbc](https://gemmaonline.nl/index.php/GEMMA/id-5e8930d4-8f06-4075-bf2b-31f45ee86dbc) |
     | gemma_definitie | Deelname van iemand aan een opleiding bij een onderwijsinstelling. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inschrijving
 
@@ -101,7 +102,8 @@ Attributen van objecttype Inschrijving
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-33e656c4-9a9a-4127-a52a-6f804d0a3ce9](https://gemmaonline.nl/index.php/GEMMA/id-33e656c4-9a9a-4127-a52a-6f804d0a3ce9) |
     | gemma_definitie | Is de codering van het jaar of het niveau waarin de leerling onderwijs volgt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q10291405](http://www.wikidata.org/entity/Q10291405) |
 
 Attributen van objecttype Leerjaar
 
@@ -138,7 +140,8 @@ Attributen van objecttype Leerjaar
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e2ea124f-56ce-4614-9e32-0f13371a5ede](https://gemmaonline.nl/index.php/GEMMA/id-e2ea124f-56ce-4614-9e32-0f13371a5ede) |
     | gemma_definitie | Mens die een opleiding volgt, heeft gevolgd of gaat volgen of opgaat of is opgegaan voor een toets. (Bron: KOI) |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leerling
 
@@ -174,7 +177,8 @@ Attributen van objecttype Leerling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Locatie
 
@@ -210,7 +214,8 @@ Attributen van objecttype Locatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a397db5a-35ee-436d-b358-d04415b3d61b](https://gemmaonline.nl/index.php/GEMMA/id-a397db5a-35ee-436d-b358-d04415b3d61b) |
     | gemma_definitie | Een logische en ook uitdagende stap naar een volgende functie binnen dezelfde functiefamilie of een andere, op hetzelfde schaalniveau of op een schaalniveau hoger. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Loopbaanstap
 
@@ -248,7 +253,8 @@ Attributen van objecttype Loopbaanstap
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-153ea543-3a96-4878-b661-f7c3d0f07d20](https://gemmaonline.nl/index.php/GEMMA/id-153ea543-3a96-4878-b661-f7c3d0f07d20) |
     | gemma_definitie | Loopbaan als leerling in het onderwijs; loopbaan als leerling op school; tijd die iemand als leerling heeft doorgebracht op school, vaak met de bijgedachte aan de daarbij opgedane kennis en ervaring; tijd die men schoolgegaan heeft; onderwijscarri√®re; schoolloopbaan; schoolcarri√®re; schooltijd; de schooljaren |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderwijsloopbaan
 
@@ -283,7 +289,8 @@ Attributen van objecttype Onderwijsloopbaan
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bffa3b38-9484-468b-9152-8cc6dac76229](https://gemmaonline.nl/index.php/GEMMA/id-bffa3b38-9484-468b-9152-8cc6dac76229) |
     | gemma_definitie | De hoogte van een soort onderwijs in relatie tot andere soorten onderwijs |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderwijsniveau
 
@@ -318,7 +325,8 @@ Attributen van objecttype Onderwijsniveau
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderwijssoort
 
@@ -355,7 +363,8 @@ Attributen van objecttype Onderwijssoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-91982611-d658-4c52-8869-0bbf87b487d3](https://gemmaonline.nl/index.php/GEMMA/id-91982611-d658-4c52-8869-0bbf87b487d3) |
     | gemma_definitie | Een persoon die wettelijk verantwoordelijk is voor de zorg en opvoeding van een kind. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ouder Of Verzorger
 
@@ -390,7 +399,8 @@ Attributen van objecttype Ouder Of Verzorger
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f2c26bb2-4c76-4b03-8ceb-6397b5a12ae8](https://gemmaonline.nl/index.php/GEMMA/id-f2c26bb2-4c76-4b03-8ceb-6397b5a12ae8) |
     | gemma_definitie | Gebouw in gebruik voor basis, middelbaar of hoger onderwijs. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1244442](http://www.wikidata.org/entity/Q1244442) |
 
 Attributen van objecttype School
 
@@ -426,7 +436,8 @@ Attributen van objecttype School
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7fd9ee36-f8f5-48a1-ba76-b68030cf07c2](https://gemmaonline.nl/index.php/GEMMA/id-7fd9ee36-f8f5-48a1-ba76-b68030cf07c2) |
     | gemma_definitie | Diploma van een opleiding als bedoeld in de WEB of een diploma hoger algemeen voortgezet onderwijs of voorbereidend wetenschappelijk onderwijs als bedoeld in de WVO; |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2315532](http://www.wikidata.org/entity/Q2315532) |
 
 Attributen van objecttype Startkwalificatie
 
@@ -462,7 +473,8 @@ Attributen van objecttype Startkwalificatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b83efc57-9184-4405-8c23-fbcabe7577b4](https://gemmaonline.nl/index.php/GEMMA/id-b83efc57-9184-4405-8c23-fbcabe7577b4) |
     | gemma_definitie | Beeindiging van een inschrijving van een leerling bij een school |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitschrijving
 
@@ -514,6 +526,7 @@ De enumeratie Onderwijstype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

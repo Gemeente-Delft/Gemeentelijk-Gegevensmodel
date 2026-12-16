@@ -65,7 +65,8 @@ De enumeratie enum_AanOfVrijliggend heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_Afmeting
@@ -114,7 +115,8 @@ De enumeratie enum_Afmeting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_Bedienaar
@@ -148,7 +150,8 @@ De enumeratie enum_Bedienaar heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_Beheergebied
@@ -182,7 +185,8 @@ De enumeratie enum_Beheergebied heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectBelasting
@@ -222,7 +226,8 @@ De enumeratie enum_FysiekObjectBelasting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e5d82454-7acb-4fb1-981b-48d1c313cbdb](https://data.crow.nl/imbor/def/e5d82454-7acb-4fb1-981b-48d1c313cbdb) |
+    | skos:exactMatch |  |
 
 
 ### enum_BelastingklasseNieuw
@@ -256,7 +261,8 @@ De enumeratie enum_BelastingklasseNieuw heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BelastingklasseOud
@@ -302,7 +308,8 @@ De enumeratie enum_BelastingklasseOud heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BereikbaarheidKolk
@@ -339,7 +346,8 @@ De enumeratie enum_BereikbaarheidKolk heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomBoomhoogteklasseEindbeeld
@@ -379,7 +387,8 @@ De enumeratie enum_BoomBoomhoogteklasseEindbeeld heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a5957b1d-8ae8-4ad4-b45c-1896e60a6708](https://data.crow.nl/imbor/def/a5957b1d-8ae8-4ad4-b45c-1896e60a6708) |
+    | skos:exactMatch |  |
 
 
 ### enum_Boomveiligheidsklasse
@@ -417,7 +426,8 @@ De enumeratie enum_Boomveiligheidsklasse heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_HaagBreedteklasseHaag
@@ -457,7 +467,8 @@ De enumeratie enum_HaagBreedteklasseHaag heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/88af63b6-d684-400a-9cca-0979124e5cd2](https://data.crow.nl/imbor/def/88af63b6-d684-400a-9cca-0979124e5cd2) |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectConstructietype
@@ -492,7 +503,8 @@ De enumeratie enum_FysiekObjectConstructietype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4c2f378f-837f-44f2-862c-f322473b1a4d](https://data.crow.nl/imbor/def/4c2f378f-837f-44f2-862c-f322473b1a4d) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroenobjectControlefrequentie
@@ -541,7 +553,8 @@ De enumeratie enum_GroenobjectControlefrequentie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c1ce7984-227a-4f2c-a995-604b7437bbde](https://data.crow.nl/imbor/def/c1ce7984-227a-4f2c-a995-604b7437bbde) |
+    | skos:exactMatch |  |
 
 
 ### enum_CultuurhistorischWaardevol
@@ -578,7 +591,8 @@ De enumeratie enum_CultuurhistorischWaardevol heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_WatervlakteDoelsoort
@@ -619,7 +633,8 @@ De enumeratie enum_WatervlakteDoelsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/74b8798d-49ef-4c28-bd96-11a484cea365](https://data.crow.nl/imbor/def/74b8798d-49ef-4c28-bd96-11a484cea365) |
+    | skos:exactMatch |  |
 
 
 ### enum_Fabrikant
@@ -653,7 +668,8 @@ De enumeratie enum_Fabrikant heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_ElementenverhardingFormaat
@@ -706,7 +722,8 @@ De enumeratie enum_ElementenverhardingFormaat heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e21f18cd-7fc2-43c2-a770-3dc7d98ef214](https://data.crow.nl/imbor/def/e21f18cd-7fc2-43c2-a770-3dc7d98ef214) |
+    | skos:exactMatch |  |
 
 
 ### enum_Gebiedstype
@@ -749,7 +766,8 @@ De enumeratie enum_Gebiedstype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BegroeiingGewenstSluitingspercentage
@@ -786,7 +804,8 @@ De enumeratie enum_BegroeiingGewenstSluitingspercentage heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/67c4b735-c5a9-414e-b2ac-7ec48d980dfc](https://data.crow.nl/imbor/def/67c4b735-c5a9-414e-b2ac-7ec48d980dfc) |
+    | skos:exactMatch |  |
 
 
 ### enum_Grondsoort
@@ -826,7 +845,8 @@ De enumeratie enum_Grondsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_GrondsoortPlus
@@ -861,7 +881,8 @@ De enumeratie enum_GrondsoortPlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_HaagHoogteklasseHaag
@@ -900,7 +921,8 @@ De enumeratie enum_HaagHoogteklasseHaag heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/85e855fa-176d-412a-9524-0ef4ed5200e2](https://data.crow.nl/imbor/def/85e855fa-176d-412a-9524-0ef4ed5200e2) |
+    | skos:exactMatch |  |
 
 
 ### enum_IMKLThema
@@ -947,7 +969,8 @@ De enumeratie enum_IMKLThema heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_Installateur
@@ -981,7 +1004,8 @@ De enumeratie enum_Installateur heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieKleur
@@ -1036,7 +1060,8 @@ De enumeratie enum_ConstructieKleur heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2649d908-8f8b-47c0-acd7-98bd8fdcfcd5](https://data.crow.nl/imbor/def/2649d908-8f8b-47c0-acd7-98bd8fdcfcd5) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomBoomkroondiameterklasseEindbeeld
@@ -1078,7 +1103,8 @@ De enumeratie enum_BoomBoomkroondiameterklasseEindbeeld heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/34e3ddf4-fdaa-41c7-b78b-be24dce58b14](https://data.crow.nl/imbor/def/34e3ddf4-fdaa-41c7-b78b-be24dce58b14) |
+    | skos:exactMatch |  |
 
 
 ### enum_KwaliteitsniveauVerschijningsvorm
@@ -1116,7 +1142,8 @@ De enumeratie enum_KwaliteitsniveauVerschijningsvorm heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/18d9ad68-6711-4d75-9b6d-6466670fd2bc](https://data.crow.nl/imbor/def/18d9ad68-6711-4d75-9b6d-6466670fd2bc) |
+    | skos:exactMatch |  |
 
 
 ### enum_KunststofverhardingLengteklasseKunstgras
@@ -1151,7 +1178,8 @@ De enumeratie enum_KunststofverhardingLengteklasseKunstgras heeft de volgende ke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8569aa5d-0072-41fc-b6b3-be34efb79103](https://data.crow.nl/imbor/def/8569aa5d-0072-41fc-b6b3-be34efb79103) |
+    | skos:exactMatch |  |
 
 
 ### enum_Leverancier
@@ -1185,7 +1213,8 @@ De enumeratie enum_Leverancier heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_LiningTypeLining
@@ -1228,7 +1257,8 @@ De enumeratie enum_LiningTypeLining heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7749dbe9-f46f-4b48-aad9-20bbb5b1ee42](https://data.crow.nl/imbor/def/7749dbe9-f46f-4b48-aad9-20bbb5b1ee42) |
+    | skos:exactMatch |  |
 
 
 ### enum_LijnmarkeringMarkeringsbreedte
@@ -1272,7 +1302,8 @@ De enumeratie enum_LijnmarkeringMarkeringsbreedte heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f545bafd-03fe-4a2c-89f8-69e62ff322c4](https://data.crow.nl/imbor/def/f545bafd-03fe-4a2c-89f8-69e62ff322c4) |
+    | skos:exactMatch |  |
 
 
 ### enum_LijnmarkeringDwars-OfLengtemarkering
@@ -1307,7 +1338,8 @@ De enumeratie enum_LijnmarkeringDwars-OfLengtemarkering heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/af78d951-b07d-4796-9634-b14b5421d6a2](https://data.crow.nl/imbor/def/af78d951-b07d-4796-9634-b14b5421d6a2) |
+    | skos:exactMatch |  |
 
 
 ### enum_LijnmarkeringMarkeringspatroon
@@ -1350,7 +1382,8 @@ De enumeratie enum_LijnmarkeringMarkeringspatroon heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/00a74b82-f94c-45d6-b5ec-e79a49464b7c](https://data.crow.nl/imbor/def/00a74b82-f94c-45d6-b5ec-e79a49464b7c) |
+    | skos:exactMatch |  |
 
 
 ### enum_Materiaal
@@ -1546,7 +1579,8 @@ De enumeratie enum_Materiaal heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BegroeiingOndergroei
@@ -1584,7 +1618,8 @@ De enumeratie enum_BegroeiingOndergroei heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fee7a3b8-a2cf-463d-bde5-502b2280ff09](https://data.crow.nl/imbor/def/fee7a3b8-a2cf-463d-bde5-502b2280ff09) |
+    | skos:exactMatch |  |
 
 
 ### enum_Onderhoudsplichtige
@@ -1618,7 +1653,8 @@ De enumeratie enum_Onderhoudsplichtige heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KunstwerkOnderhoudsregime
@@ -1652,7 +1688,8 @@ De enumeratie enum_KunstwerkOnderhoudsregime heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_Ondersteuningsvorm
@@ -1688,7 +1725,8 @@ De enumeratie enum_Ondersteuningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KunstwerkOriëntatie
@@ -1727,7 +1765,8 @@ De enumeratie enum_KunstwerkOriëntatie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/dee45f75-8cc5-4b72-8f03-ae2eb3831709](https://data.crow.nl/imbor/def/dee45f75-8cc5-4b72-8f03-ae2eb3831709) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerhardingPlaatsoriëntatie
@@ -1772,7 +1811,8 @@ De enumeratie enum_VerhardingPlaatsoriëntatie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/13eba790-bec8-42c1-bc55-4deeee1ee7cb](https://data.crow.nl/imbor/def/13eba790-bec8-42c1-bc55-4deeee1ee7cb) |
+    | skos:exactMatch |  |
 
 
 ### enum_ObjectSoortnaam
@@ -1807,7 +1847,8 @@ De enumeratie enum_ObjectSoortnaam heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/49950a27-80a2-45dd-9b81-cf16a72a527a](https://data.crow.nl/imbor/def/49950a27-80a2-45dd-9b81-cf16a72a527a) |
+    | skos:exactMatch |  |
 
 
 ### enum_PlantenbakSoortPlantenbak
@@ -1845,7 +1886,8 @@ De enumeratie enum_PlantenbakSoortPlantenbak heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/799bb4bf-6294-406d-a7db-3a8da9270903](https://data.crow.nl/imbor/def/799bb4bf-6294-406d-a7db-3a8da9270903) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerhardingSoortVoeg
@@ -1880,7 +1922,8 @@ De enumeratie enum_VerhardingSoortVoeg heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ac7f49be-6a22-43ee-8ead-8fe352985dd3](https://data.crow.nl/imbor/def/ac7f49be-6a22-43ee-8ead-8fe352985dd3) |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectLeeftijdDoelgroep
@@ -1919,7 +1962,8 @@ De enumeratie enum_FysiekObjectLeeftijdDoelgroep heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b8244b69-b679-430b-aa59-5ffb6851cd83](https://data.crow.nl/imbor/def/b8244b69-b679-430b-aa59-5ffb6851cd83) |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectTypeSport
@@ -1980,7 +2024,8 @@ De enumeratie enum_FysiekObjectTypeSport heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7b4ac0bb-d1a4-4cb0-af5e-81bed1cf00bb](https://data.crow.nl/imbor/def/7b4ac0bb-d1a4-4cb0-af5e-81bed1cf00bb) |
+    | skos:exactMatch |  |
 
 
 ### enum_Geo-ObjectStatus
@@ -2036,7 +2081,8 @@ De enumeratie enum_Geo-ObjectStatus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c10bd1ff-ad52-4856-9b51-501b4bd77192](https://data.crow.nl/imbor/def/c10bd1ff-ad52-4856-9b51-501b4bd77192) |
+    | skos:exactMatch |  |
 
 
 ### enum_ReëelObjectTaludsteilte
@@ -2075,7 +2121,8 @@ De enumeratie enum_ReëelObjectTaludsteilte heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/734f1332-dbf3-4d69-afa6-b3f13d1bd695](https://data.crow.nl/imbor/def/734f1332-dbf3-4d69-afa6-b3f13d1bd695) |
+    | skos:exactMatch |  |
 
 
 ### enum_SpeeltoestelToestelgroep
@@ -2112,7 +2159,8 @@ De enumeratie enum_SpeeltoestelToestelgroep heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1856f209-e85c-4d0f-8f8e-c684f5cfb963](https://data.crow.nl/imbor/def/1856f209-e85c-4d0f-8f8e-c684f5cfb963) |
+    | skos:exactMatch |  |
 
 
 ### enum_Type
@@ -2552,7 +2600,8 @@ De enumeratie enum_Type heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieAsbesthoudend
@@ -2589,7 +2638,8 @@ De enumeratie enum_ConstructieAsbesthoudend heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ae7bd5ed-7468-4fb0-b3dd-c52f9c17cc31](https://data.crow.nl/imbor/def/ae7bd5ed-7468-4fb0-b3dd-c52f9c17cc31) |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectTypeBediening
@@ -2629,7 +2679,8 @@ De enumeratie enum_FysiekObjectTypeBediening heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ac102ca9-cdb4-4e7a-a5ce-de1f59700b14](https://data.crow.nl/imbor/def/ac102ca9-cdb4-4e7a-a5ce-de1f59700b14) |
+    | skos:exactMatch |  |
 
 
 ### enum_TypeBeheerder
@@ -2671,7 +2722,8 @@ De enumeratie enum_TypeBeheerder heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_TypeBeheerderPlus
@@ -2715,7 +2767,8 @@ De enumeratie enum_TypeBeheerderPlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_TypeBewerking
@@ -2751,7 +2804,8 @@ De enumeratie enum_TypeBewerking heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KademuurTypeBovenkantKademuur
@@ -2786,7 +2840,8 @@ De enumeratie enum_KademuurTypeBovenkantKademuur heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f300c01b-0811-497d-b86e-356c3fdabbe2](https://data.crow.nl/imbor/def/f300c01b-0811-497d-b86e-356c3fdabbe2) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerhardingTypeConstructie
@@ -2823,7 +2878,8 @@ De enumeratie enum_VerhardingTypeConstructie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a35e69fd-857f-44a7-a78d-d84bf15d0b91](https://data.crow.nl/imbor/def/a35e69fd-857f-44a7-a78d-d84bf15d0b91) |
+    | skos:exactMatch |  |
 
 
 ### enum_TypeEigenaar
@@ -2865,7 +2921,8 @@ De enumeratie enum_TypeEigenaar heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_TypeEigenaarPlus
@@ -2907,7 +2964,8 @@ De enumeratie enum_TypeEigenaarPlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_TypeFundering
@@ -2954,7 +3012,8 @@ De enumeratie enum_TypeFundering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_TypeLigging
@@ -2990,7 +3049,8 @@ De enumeratie enum_TypeLigging heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomOmgevingsrisicoklasseVeiligheid
@@ -3029,7 +3089,8 @@ De enumeratie enum_BoomOmgevingsrisicoklasseVeiligheid heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/61133ddb-01f4-47d6-9a6d-71926d2f3317](https://data.crow.nl/imbor/def/61133ddb-01f4-47d6-9a6d-71926d2f3317) |
+    | skos:exactMatch |  |
 
 
 ### enum_TypeOnderdeelMetPomp
@@ -3068,7 +3129,8 @@ De enumeratie enum_TypeOnderdeelMetPomp heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_TypePlus
@@ -3628,7 +3690,8 @@ De enumeratie enum_TypePlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KastTypeSlot
@@ -3664,7 +3727,8 @@ De enumeratie enum_KastTypeSlot heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d3f444f4-8709-406e-955d-338930b75b72](https://data.crow.nl/imbor/def/d3f444f4-8709-406e-955d-338930b75b72) |
+    | skos:exactMatch |  |
 
 
 ### enum_TypeStandplaatsPlus
@@ -3754,7 +3818,8 @@ De enumeratie enum_TypeStandplaatsPlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructielaagTeerhoudend
@@ -3791,7 +3856,8 @@ De enumeratie enum_ConstructielaagTeerhoudend heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/10676fe4-ec24-47b0-b84c-ddd0486f6d15](https://data.crow.nl/imbor/def/10676fe4-ec24-47b0-b84c-ddd0486f6d15) |
+    | skos:exactMatch |  |
 
 
 ### enum_OppervlaktewaterTypeVaarwater
@@ -3828,7 +3894,8 @@ De enumeratie enum_OppervlaktewaterTypeVaarwater heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5f5e5fdf-892d-41da-b0f1-abd86483780a](https://data.crow.nl/imbor/def/5f5e5fdf-892d-41da-b0f1-abd86483780a) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomVermeerderingsvorm(boom)
@@ -3869,7 +3936,8 @@ De enumeratie enum_BoomVermeerderingsvorm(boom) heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/217ac6d6-7c34-4c89-9986-1786dd719c9e](https://data.crow.nl/imbor/def/217ac6d6-7c34-4c89-9986-1786dd719c9e) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerhardingVoeg
@@ -3907,7 +3975,8 @@ De enumeratie enum_VerhardingVoeg heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e17cb56c-bdeb-459b-b55e-0998254282f5](https://data.crow.nl/imbor/def/e17cb56c-bdeb-459b-b55e-0998254282f5) |
+    | skos:exactMatch |  |
 
 
 ### enum_TypeVoegvulling
@@ -3944,7 +4013,8 @@ De enumeratie enum_TypeVoegvulling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_PompTypeWaaier
@@ -3987,7 +4057,8 @@ De enumeratie enum_PompTypeWaaier heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f2758a2b-4f96-46af-be5c-5124810fda75](https://data.crow.nl/imbor/def/f2758a2b-4f96-46af-be5c-5124810fda75) |
+    | skos:exactMatch |  |
 
 
 ### enum_TypeWaterplant
@@ -4022,7 +4093,8 @@ De enumeratie enum_TypeWaterplant heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_Vegen
@@ -4058,7 +4130,8 @@ De enumeratie enum_Vegen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_Vorm
@@ -4102,7 +4175,8 @@ De enumeratie enum_Vorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_VrijeDoorrijhoogte
@@ -4140,7 +4214,8 @@ De enumeratie enum_VrijeDoorrijhoogte heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomVrijeTakval(RAW)
@@ -4176,7 +4251,8 @@ De enumeratie enum_BoomVrijeTakval(RAW) heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1e29b693-f9d4-4a88-ab41-6a741effcd95](https://data.crow.nl/imbor/def/1e29b693-f9d4-4a88-ab41-6a741effcd95) |
+    | skos:exactMatch |  |
 
 
 ### enum_VulmateriaalKunstgras
@@ -4219,7 +4295,8 @@ De enumeratie enum_VulmateriaalKunstgras heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_ElementenverhardingWaterdoorlatendheid
@@ -4256,7 +4333,8 @@ De enumeratie enum_ElementenverhardingWaterdoorlatendheid heeft de volgende kenm
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/12420e78-df8b-4a55-9139-ba53329b384f](https://data.crow.nl/imbor/def/12420e78-df8b-4a55-9139-ba53329b384f) |
+    | skos:exactMatch |  |
 
 
 ### enum_Geo-objectWegcategorieDuurzaamVeilig
@@ -4294,7 +4372,8 @@ De enumeratie enum_Geo-objectWegcategorieDuurzaamVeilig heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/dcc72cc1-97c2-439d-a1ac-bb39ea2cc2e2](https://data.crow.nl/imbor/def/dcc72cc1-97c2-439d-a1ac-bb39ea2cc2e2) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieWegtype
@@ -4335,7 +4414,8 @@ De enumeratie enum_ConstructieWegtype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/86162f06-a57e-46a2-b3e4-0e0a606c3924](https://data.crow.nl/imbor/def/86162f06-a57e-46a2-b3e4-0e0a606c3924) |
+    | skos:exactMatch |  |
 
 
 ### enum_ObjectZettingsgevoeligheid
@@ -4373,7 +4453,8 @@ De enumeratie enum_ObjectZettingsgevoeligheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ee159fdb-b3d5-431c-af86-d4790b0a3201](https://data.crow.nl/imbor/def/ee159fdb-b3d5-431c-af86-d4790b0a3201) |
+    | skos:exactMatch |  |
 
 
 ### enum_ZettingsgevoeligheidPlus
@@ -4409,7 +4490,8 @@ De enumeratie enum_ZettingsgevoeligheidPlus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_AansluitingSoort
@@ -4446,7 +4528,8 @@ De enumeratie enum_AansluitingSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_AansluitvoorzieningTypeOverspanningsbeveiliging
@@ -4485,7 +4568,8 @@ De enumeratie enum_AansluitvoorzieningTypeOverspanningsbeveiliging heeft de volg
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/90937dc8-7213-41b8-b5f2-d1d78ab54106](https://data.crow.nl/imbor/def/90937dc8-7213-41b8-b5f2-d1d78ab54106) |
+    | skos:exactMatch |  |
 
 
 ### enum_AansluitvoorzieningVerschijningsvorm
@@ -4520,7 +4604,8 @@ De enumeratie enum_AansluitvoorzieningVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/bee23476-cf2c-4d8a-b123-580796d8093b](https://data.crow.nl/imbor/def/bee23476-cf2c-4d8a-b123-580796d8093b) |
+    | skos:exactMatch |  |
 
 
 ### enum_AbriVerschijningsvorm
@@ -4555,7 +4640,8 @@ De enumeratie enum_AbriVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fcb024d4-921c-4089-b047-bfd1c0d80cee](https://data.crow.nl/imbor/def/fcb024d4-921c-4089-b047-bfd1c0d80cee) |
+    | skos:exactMatch |  |
 
 
 ### enum_ActieveWegmarkeringVerschijningsvorm
@@ -4590,7 +4676,8 @@ De enumeratie enum_ActieveWegmarkeringVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c696d29d-4d98-4ec9-bae2-fa2e1a23ba1f](https://data.crow.nl/imbor/def/c696d29d-4d98-4ec9-bae2-fa2e1a23ba1f) |
+    | skos:exactMatch |  |
 
 
 ### enum_AfsluiteraandrijvingSoort
@@ -4624,7 +4711,8 @@ De enumeratie enum_AfsluiteraandrijvingSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_AfsluiterVerschijningsvorm
@@ -4661,7 +4749,8 @@ De enumeratie enum_AfsluiterVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/61b51c9b-17e3-427d-a739-f0032282cde6](https://data.crow.nl/imbor/def/61b51c9b-17e3-427d-a739-f0032282cde6) |
+    | skos:exactMatch |  |
 
 
 ### enum_AfsluitpaalVerschijningsvorm
@@ -4699,7 +4788,8 @@ De enumeratie enum_AfsluitpaalVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ee9e70bf-5d21-4bee-a551-a49c6e32b1ee](https://data.crow.nl/imbor/def/ee9e70bf-5d21-4bee-a551-a49c6e32b1ee) |
+    | skos:exactMatch |  |
 
 
 ### enum_AfvalbakTypeAfval
@@ -4741,7 +4831,8 @@ De enumeratie enum_AfvalbakTypeAfval heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/433fdc2a-b781-471c-9150-5f72aea6da30](https://data.crow.nl/imbor/def/433fdc2a-b781-471c-9150-5f72aea6da30) |
+    | skos:exactMatch |  |
 
 
 ### enum_AfvalbakVerschijningsvorm
@@ -4785,7 +4876,8 @@ De enumeratie enum_AfvalbakVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7e4fb64f-00cb-4b3f-b45c-7f261fd41b95](https://data.crow.nl/imbor/def/7e4fb64f-00cb-4b3f-b45c-7f261fd41b95) |
+    | skos:exactMatch |  |
 
 
 ### enum_AgrarischGraslandVerschijningsvorm
@@ -4820,7 +4912,8 @@ De enumeratie enum_AgrarischGraslandVerschijningsvorm heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b9edd26d-5306-4868-be08-2efb84d406fa](https://data.crow.nl/imbor/def/b9edd26d-5306-4868-be08-2efb84d406fa) |
+    | skos:exactMatch |  |
 
 
 ### enum_AkoestischeSignaalgeverVerschijningsvorm
@@ -4857,7 +4950,8 @@ De enumeratie enum_AkoestischeSignaalgeverVerschijningsvorm heeft de volgende ke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7c26e01d-bf5d-4fc4-b278-d32ec32c2b28](https://data.crow.nl/imbor/def/7c26e01d-bf5d-4fc4-b278-d32ec32c2b28) |
+    | skos:exactMatch |  |
 
 
 ### enum_ApparaatFysiekeAansluiting
@@ -4901,7 +4995,8 @@ De enumeratie enum_ApparaatFysiekeAansluiting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/70f00f16-4357-4958-b466-7dab233f7d68](https://data.crow.nl/imbor/def/70f00f16-4357-4958-b466-7dab233f7d68) |
+    | skos:exactMatch |  |
 
 
 ### enum_ApparaatSoort
@@ -4953,7 +5048,8 @@ De enumeratie enum_ApparaatSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_APV-BordVerschijningsvorm
@@ -5015,7 +5111,8 @@ De enumeratie enum_APV-BordVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/edfe8078-c2d9-49d7-ad03-aaacc99aa474](https://data.crow.nl/imbor/def/edfe8078-c2d9-49d7-ad03-aaacc99aa474) |
+    | skos:exactMatch |  |
 
 
 ### enum_AquaductVerschijningsvorm
@@ -5050,7 +5147,8 @@ De enumeratie enum_AquaductVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5b708a6d-0e62-48cb-931f-24180b908d03](https://data.crow.nl/imbor/def/5b708a6d-0e62-48cb-931f-24180b908d03) |
+    | skos:exactMatch |  |
 
 
 ### enum_ArmatuurIK-waarde
@@ -5094,7 +5192,8 @@ De enumeratie enum_ArmatuurIK-waarde heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/bff72530-1d86-44de-91a4-e40a0ccec3c6](https://data.crow.nl/imbor/def/bff72530-1d86-44de-91a4-e40a0ccec3c6) |
+    | skos:exactMatch |  |
 
 
 ### enum_ArmatuurInOfOpbouw
@@ -5129,7 +5228,8 @@ De enumeratie enum_ArmatuurInOfOpbouw heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e3596254-1e8e-47a2-9b99-cffa9ac1ce46](https://data.crow.nl/imbor/def/e3596254-1e8e-47a2-9b99-cffa9ac1ce46) |
+    | skos:exactMatch |  |
 
 
 ### enum_ArmatuurIP-waarde
@@ -5207,7 +5307,8 @@ De enumeratie enum_ArmatuurIP-waarde heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/530c20c3-34a7-4d37-af27-1be3da0bb9dd](https://data.crow.nl/imbor/def/530c20c3-34a7-4d37-af27-1be3da0bb9dd) |
+    | skos:exactMatch |  |
 
 
 ### enum_ArmatuurLichtbeeld
@@ -5242,7 +5343,8 @@ De enumeratie enum_ArmatuurLichtbeeld heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/14162802-d429-4a36-bc47-ec039f67d510](https://data.crow.nl/imbor/def/14162802-d429-4a36-bc47-ec039f67d510) |
+    | skos:exactMatch |  |
 
 
 ### enum_ArmatuurLichtdoorlatendDeelMateriaal
@@ -5280,7 +5382,8 @@ De enumeratie enum_ArmatuurLichtdoorlatendDeelMateriaal heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/157eb94e-b552-436d-a8bc-e9cc63747076](https://data.crow.nl/imbor/def/157eb94e-b552-436d-a8bc-e9cc63747076) |
+    | skos:exactMatch |  |
 
 
 ### enum_ArmatuurLichtdoorlatendDeelStructuur
@@ -5323,7 +5426,8 @@ De enumeratie enum_ArmatuurLichtdoorlatendDeelStructuur heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3bf25677-aa39-4769-826b-ba8f7527b27b](https://data.crow.nl/imbor/def/3bf25677-aa39-4769-826b-ba8f7527b27b) |
+    | skos:exactMatch |  |
 
 
 ### enum_ArmatuurLichtdoorlatendDeelVorm
@@ -5363,7 +5467,8 @@ De enumeratie enum_ArmatuurLichtdoorlatendDeelVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e9ab6af7-a490-4025-9965-a359151f8aaa](https://data.crow.nl/imbor/def/e9ab6af7-a490-4025-9965-a359151f8aaa) |
+    | skos:exactMatch |  |
 
 
 ### enum_ArmatuurSoort
@@ -5405,7 +5510,8 @@ De enumeratie enum_ArmatuurSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_ArmatuurTypeAfscherming
@@ -5445,7 +5551,8 @@ De enumeratie enum_ArmatuurTypeAfscherming heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b9523e5c-3284-461a-816e-b49f286e12dc](https://data.crow.nl/imbor/def/b9523e5c-3284-461a-816e-b49f286e12dc) |
+    | skos:exactMatch |  |
 
 
 ### enum_ArmatuurVeiligheidsklasse
@@ -5482,7 +5589,8 @@ De enumeratie enum_ArmatuurVeiligheidsklasse heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/408d5cf0-b001-4c06-aa79-6059cb5f4673](https://data.crow.nl/imbor/def/408d5cf0-b001-4c06-aa79-6059cb5f4673) |
+    | skos:exactMatch |  |
 
 
 ### enum_AsfaltverhardingVerschijningsvorm
@@ -5532,7 +5640,8 @@ De enumeratie enum_AsfaltverhardingVerschijningsvorm heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fbdc1a13-2e2f-4658-b84b-5f11212e4f0b](https://data.crow.nl/imbor/def/fbdc1a13-2e2f-4658-b84b-5f11212e4f0b) |
+    | skos:exactMatch |  |
 
 
 ### enum_AsfaltverhardingVoegvulling
@@ -5570,7 +5679,8 @@ De enumeratie enum_AsfaltverhardingVoegvulling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a5320f8d-1b57-4448-844f-c5575b9536f7](https://data.crow.nl/imbor/def/a5320f8d-1b57-4448-844f-c5575b9536f7) |
+    | skos:exactMatch |  |
 
 
 ### enum_AtletiekbaanonderdeelVerschijningsvorm
@@ -5608,7 +5718,8 @@ De enumeratie enum_AtletiekbaanonderdeelVerschijningsvorm heeft de volgende kenm
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b665c088-57ed-4277-b0d2-ff03c135d8c5](https://data.crow.nl/imbor/def/b665c088-57ed-4277-b0d2-ff03c135d8c5) |
+    | skos:exactMatch |  |
 
 
 ### enum_AtletiekvoorzieningVerschijningsvorm
@@ -5659,7 +5770,8 @@ De enumeratie enum_AtletiekvoorzieningVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/93c2e29a-ded4-4305-9703-697f1e70b8d7](https://data.crow.nl/imbor/def/93c2e29a-ded4-4305-9703-697f1e70b8d7) |
+    | skos:exactMatch |  |
 
 
 ### enum_BakLedigingsfrequentie
@@ -5701,7 +5813,8 @@ De enumeratie enum_BakLedigingsfrequentie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/eb13d117-604b-496f-83fd-76cbc6d24cfe](https://data.crow.nl/imbor/def/eb13d117-604b-496f-83fd-76cbc6d24cfe) |
+    | skos:exactMatch |  |
 
 
 ### enum_BakSoort
@@ -5740,7 +5853,8 @@ De enumeratie enum_BakSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BakVorm
@@ -5778,7 +5892,8 @@ De enumeratie enum_BakVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/37297460-ea39-443c-b9bf-43b3b2713d5f](https://data.crow.nl/imbor/def/37297460-ea39-443c-b9bf-43b3b2713d5f) |
+    | skos:exactMatch |  |
 
 
 ### enum_BallenvangerVerschijningsvorm
@@ -5823,7 +5938,8 @@ De enumeratie enum_BallenvangerVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0b9923d1-5e68-4f77-8e10-650163979f1f](https://data.crow.nl/imbor/def/0b9923d1-5e68-4f77-8e10-650163979f1f) |
+    | skos:exactMatch |  |
 
 
 ### enum_BandVerschijningsvorm
@@ -5880,7 +5996,8 @@ De enumeratie enum_BandVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/498522dc-feac-4d7b-8d8b-fa79f00e788c](https://data.crow.nl/imbor/def/498522dc-feac-4d7b-8d8b-fa79f00e788c) |
+    | skos:exactMatch |  |
 
 
 ### enum_BandWijzeVanStellen
@@ -5916,7 +6033,8 @@ De enumeratie enum_BandWijzeVanStellen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/601e05e9-1b06-4267-b2ba-8a1cf2acecba](https://data.crow.nl/imbor/def/601e05e9-1b06-4267-b2ba-8a1cf2acecba) |
+    | skos:exactMatch |  |
 
 
 ### enum_BankVerschijningsvorm
@@ -5956,7 +6074,8 @@ De enumeratie enum_BankVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/397b2c51-d1d1-47a0-aaa3-a4138d518fe3](https://data.crow.nl/imbor/def/397b2c51-d1d1-47a0-aaa3-a4138d518fe3) |
+    | skos:exactMatch |  |
 
 
 ### enum_BebouwdeKombordBordcode
@@ -5997,7 +6116,8 @@ De enumeratie enum_BebouwdeKombordBordcode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/61960271-8956-456a-bcca-7736ff16deef](https://data.crow.nl/imbor/def/61960271-8956-456a-bcca-7736ff16deef) |
+    | skos:exactMatch |  |
 
 
 ### enum_BebouwingskernSoort
@@ -6037,7 +6157,8 @@ De enumeratie enum_BebouwingskernSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BehendigheidstoestelVerschijningsvorm
@@ -6118,7 +6239,8 @@ De enumeratie enum_BehendigheidstoestelVerschijningsvorm heeft de volgende kenme
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6c8dd5bf-2c86-4953-9fef-c14cc2c73b6c](https://data.crow.nl/imbor/def/6c8dd5bf-2c86-4953-9fef-c14cc2c73b6c) |
+    | skos:exactMatch |  |
 
 
 ### enum_BenoemdePlaatsVerschijningsvorm
@@ -6154,7 +6276,8 @@ De enumeratie enum_BenoemdePlaatsVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/573a5fd2-3a0f-42ab-a6f9-41347d3bbc32](https://data.crow.nl/imbor/def/573a5fd2-3a0f-42ab-a6f9-41347d3bbc32) |
+    | skos:exactMatch |  |
 
 
 ### enum_BeregeningsinstallatieVerschijningsvorm
@@ -6192,7 +6315,8 @@ De enumeratie enum_BeregeningsinstallatieVerschijningsvorm heeft de volgende ken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a2faabff-c7ea-49df-8930-725b29689eab](https://data.crow.nl/imbor/def/a2faabff-c7ea-49df-8930-725b29689eab) |
+    | skos:exactMatch |  |
 
 
 ### enum_BeschermdGebiedVerschijningsvorm
@@ -6229,7 +6353,8 @@ De enumeratie enum_BeschermdGebiedVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b79c6efb-9fd9-4235-827d-fdf02f80fd2c](https://data.crow.nl/imbor/def/b79c6efb-9fd9-4235-827d-fdf02f80fd2c) |
+    | skos:exactMatch |  |
 
 
 ### enum_BeschoeiingBoven-OfOnderwater
@@ -6264,7 +6389,8 @@ De enumeratie enum_BeschoeiingBoven-OfOnderwater heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/18ccb4b8-e43d-471d-b802-353bdc3713d2](https://data.crow.nl/imbor/def/18ccb4b8-e43d-471d-b802-353bdc3713d2) |
+    | skos:exactMatch |  |
 
 
 ### enum_BeschoeiingVerschijningsvorm
@@ -6302,7 +6428,8 @@ De enumeratie enum_BeschoeiingVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7ac559f8-bc98-4e78-854b-fa5b1aed4fe0](https://data.crow.nl/imbor/def/7ac559f8-bc98-4e78-854b-fa5b1aed4fe0) |
+    | skos:exactMatch |  |
 
 
 ### enum_BetonverhardingVerschijningsvorm
@@ -6342,7 +6469,8 @@ De enumeratie enum_BetonverhardingVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/178b17a3-ae0f-41c5-85f3-7a30ae8ac36a](https://data.crow.nl/imbor/def/178b17a3-ae0f-41c5-85f3-7a30ae8ac36a) |
+    | skos:exactMatch |  |
 
 
 ### enum_BetonverhardingVoegvulling
@@ -6380,7 +6508,8 @@ De enumeratie enum_BetonverhardingVoegvulling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/640ecf4c-ddfe-4ca8-9308-a060fc225298](https://data.crow.nl/imbor/def/640ecf4c-ddfe-4ca8-9308-a060fc225298) |
+    | skos:exactMatch |  |
 
 
 ### enum_BeweegbareBrugVerschijningsvorm
@@ -6423,7 +6552,8 @@ De enumeratie enum_BeweegbareBrugVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/48b46e75-5920-4990-a988-b4d042df0ec8](https://data.crow.nl/imbor/def/48b46e75-5920-4990-a988-b4d042df0ec8) |
+    | skos:exactMatch |  |
 
 
 ### enum_BewegwijzeringsbordBordcode
@@ -6761,7 +6891,8 @@ De enumeratie enum_BewegwijzeringsbordBordcode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2855a4d1-778b-4bae-bafc-38c66dcdaae7](https://data.crow.nl/imbor/def/2855a4d1-778b-4bae-bafc-38c66dcdaae7) |
+    | skos:exactMatch |  |
 
 
 ### enum_BewegwijzeringsbordVerschijningsvorm
@@ -6798,7 +6929,8 @@ De enumeratie enum_BewegwijzeringsbordVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f1c41c3c-d584-4cfa-b84b-11d8919c16b5](https://data.crow.nl/imbor/def/f1c41c3c-d584-4cfa-b84b-11d8919c16b5) |
+    | skos:exactMatch |  |
 
 
 ### enum_BijzondereTegelVerschijningsvorm
@@ -6847,7 +6979,8 @@ De enumeratie enum_BijzondereTegelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f03b1108-fd58-4396-a6f1-914e25baf896](https://data.crow.nl/imbor/def/f03b1108-fd58-4396-a6f1-914e25baf896) |
+    | skos:exactMatch |  |
 
 
 ### enum_BlokVerschijningsvorm
@@ -6883,7 +7016,8 @@ De enumeratie enum_BlokVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fad30380-5176-4a2b-9ab4-6e626b79485e](https://data.crow.nl/imbor/def/fad30380-5176-4a2b-9ab4-6e626b79485e) |
+    | skos:exactMatch |  |
 
 
 ### enum_BodembedekkersVerschijningsvorm
@@ -6919,7 +7053,8 @@ De enumeratie enum_BodembedekkersVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6f8fc0d2-1ad3-43aa-866e-32cdd223f746](https://data.crow.nl/imbor/def/6f8fc0d2-1ad3-43aa-866e-32cdd223f746) |
+    | skos:exactMatch |  |
 
 
 ### enum_BodemVoedselrijkdom
@@ -6956,7 +7091,8 @@ De enumeratie enum_BodemVoedselrijkdom heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/835c0082-6f07-439d-85e4-e57b11967fea](https://data.crow.nl/imbor/def/835c0082-6f07-439d-85e4-e57b11967fea) |
+    | skos:exactMatch |  |
 
 
 ### enum_BolderVorm
@@ -6994,7 +7130,8 @@ De enumeratie enum_BolderVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0ae74ac6-e315-47b8-8ef7-df6d56036281](https://data.crow.nl/imbor/def/0ae74ac6-e315-47b8-8ef7-df6d56036281) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomBeoogdeOmloopBoom(regulier)
@@ -7033,7 +7170,8 @@ De enumeratie enum_BoomBeoogdeOmloopBoom(regulier) heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/dad7447b-d1dc-466d-bbd0-f8065bcaf4ac](https://data.crow.nl/imbor/def/dad7447b-d1dc-466d-bbd0-f8065bcaf4ac) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomBeoogdeOmloopBoom(snelgroeiend)
@@ -7072,7 +7210,8 @@ De enumeratie enum_BoomBeoogdeOmloopBoom(snelgroeiend) heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8deb3371-8b43-4551-a4c2-56c2b09a888f](https://data.crow.nl/imbor/def/8deb3371-8b43-4551-a4c2-56c2b09a888f) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomBeoogdeOpkroonhoogte
@@ -7122,7 +7261,8 @@ De enumeratie enum_BoomBeoogdeOpkroonhoogte heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/43250da4-3bd3-4610-87c4-caf35a24064e](https://data.crow.nl/imbor/def/43250da4-3bd3-4610-87c4-caf35a24064e) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoombeschermerVerschijningsvorm
@@ -7158,7 +7298,8 @@ De enumeratie enum_BoombeschermerVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c8b551af-50a4-4951-a83e-2526709104bd](https://data.crow.nl/imbor/def/c8b551af-50a4-4951-a83e-2526709104bd) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomBoombeleidsstatus
@@ -7197,7 +7338,8 @@ De enumeratie enum_BoomBoombeleidsstatus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/63bfce8e-7f23-4e70-a56d-93ad4cbcf77e](https://data.crow.nl/imbor/def/63bfce8e-7f23-4e70-a56d-93ad4cbcf77e) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomBoomgrootte
@@ -7237,7 +7379,8 @@ De enumeratie enum_BoomBoomgrootte heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a36ffc36-bdaa-409b-b48b-c15d695a5810](https://data.crow.nl/imbor/def/a36ffc36-bdaa-409b-b48b-c15d695a5810) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomBoomkroontype
@@ -7273,7 +7416,8 @@ De enumeratie enum_BoomBoomkroontype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4d9efef9-4151-441c-9713-8dbca149c035](https://data.crow.nl/imbor/def/4d9efef9-4151-441c-9713-8dbca149c035) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomBoomtype
@@ -7318,7 +7462,8 @@ De enumeratie enum_BoomBoomtype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9b37d889-f5ec-453e-b61f-eb96b52f8482](https://data.crow.nl/imbor/def/9b37d889-f5ec-453e-b61f-eb96b52f8482) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomControlefrequentieVeiligheid
@@ -7356,7 +7501,8 @@ De enumeratie enum_BoomControlefrequentieVeiligheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6f9d42cf-dc74-4ddf-8703-7d2f453c797a](https://data.crow.nl/imbor/def/6f9d42cf-dc74-4ddf-8703-7d2f453c797a) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomControlePositieBoom
@@ -7396,7 +7542,8 @@ De enumeratie enum_BoomControlePositieBoom heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e90d466f-5a81-4ab9-89b7-429408b0adcf](https://data.crow.nl/imbor/def/e90d466f-5a81-4ab9-89b7-429408b0adcf) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomGroeiwijze
@@ -7433,7 +7580,8 @@ De enumeratie enum_BoomGroeiwijze heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/00a5ebbf-a615-4993-8e18-a96d4f6c33d4](https://data.crow.nl/imbor/def/00a5ebbf-a615-4993-8e18-a96d4f6c33d4) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomOnderstam
@@ -7467,7 +7615,8 @@ De enumeratie enum_BoomOnderstam heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomSpecifiekBeheertype
@@ -7523,7 +7672,8 @@ De enumeratie enum_BoomSpecifiekBeheertype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4aaed0cd-10b2-4f32-88b6-8af4f1076348](https://data.crow.nl/imbor/def/4aaed0cd-10b2-4f32-88b6-8af4f1076348) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomStabiliteitskluitdiameterEindbeeld
@@ -7568,7 +7718,8 @@ De enumeratie enum_BoomStabiliteitskluitdiameterEindbeeld heeft de volgende kenm
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b44dc579-3b94-42a1-bc1e-ac65a743e7c4](https://data.crow.nl/imbor/def/b44dc579-3b94-42a1-bc1e-ac65a743e7c4) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomStedelijkheidBuurt
@@ -7608,7 +7759,8 @@ De enumeratie enum_BoomStedelijkheidBuurt heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5fe8b4f8-6d8c-4149-8399-bd98c934ce39](https://data.crow.nl/imbor/def/5fe8b4f8-6d8c-4149-8399-bd98c934ce39) |
+    | skos:exactMatch |  |
 
 
 ### enum_BoomVereisteVrijeDoorgang(boom)
@@ -7653,7 +7805,8 @@ De enumeratie enum_BoomVereisteVrijeDoorgang(boom) heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/10767178-80d1-4da8-ace3-9646ebb3914d](https://data.crow.nl/imbor/def/10767178-80d1-4da8-ace3-9646ebb3914d) |
+    | skos:exactMatch |  |
 
 
 ### enum_BordBordafmeting
@@ -7691,7 +7844,8 @@ De enumeratie enum_BordBordafmeting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/89caaa21-1b7e-44b9-ad35-f016ddaa40ba](https://data.crow.nl/imbor/def/89caaa21-1b7e-44b9-ad35-f016ddaa40ba) |
+    | skos:exactMatch |  |
 
 
 ### enum_BordBordInFunctie
@@ -7726,7 +7880,8 @@ De enumeratie enum_BordBordInFunctie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d7d07d5f-20f6-45f4-b89f-4f74cb029510](https://data.crow.nl/imbor/def/d7d07d5f-20f6-45f4-b89f-4f74cb029510) |
+    | skos:exactMatch |  |
 
 
 ### enum_BordBordopbouw
@@ -7766,7 +7921,8 @@ De enumeratie enum_BordBordopbouw heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7d383d9f-8907-47bb-977e-ac58c2b4e396](https://data.crow.nl/imbor/def/7d383d9f-8907-47bb-977e-ac58c2b4e396) |
+    | skos:exactMatch |  |
 
 
 ### enum_BordReflectieklasse
@@ -7806,7 +7962,8 @@ De enumeratie enum_BordReflectieklasse heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2d9fc381-6946-4b47-bcac-dedefb068df1](https://data.crow.nl/imbor/def/2d9fc381-6946-4b47-bcac-dedefb068df1) |
+    | skos:exactMatch |  |
 
 
 ### enum_BordSoort
@@ -7842,7 +7999,8 @@ De enumeratie enum_BordSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BordSymbool
@@ -8131,7 +8289,8 @@ De enumeratie enum_BordSymbool heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e29de60f-1400-41dd-a375-0708b78c11ee](https://data.crow.nl/imbor/def/e29de60f-1400-41dd-a375-0708b78c11ee) |
+    | skos:exactMatch |  |
 
 
 ### enum_BordTypeUitvoering
@@ -8168,7 +8327,8 @@ De enumeratie enum_BordTypeUitvoering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f5e2d677-eed7-4538-a900-48a4f4f3efad](https://data.crow.nl/imbor/def/f5e2d677-eed7-4538-a900-48a4f4f3efad) |
+    | skos:exactMatch |  |
 
 
 ### enum_BordVorm
@@ -8208,7 +8368,8 @@ De enumeratie enum_BordVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/69790e92-8955-4fda-b3a2-6be963f84ecb](https://data.crow.nl/imbor/def/69790e92-8955-4fda-b3a2-6be963f84ecb) |
+    | skos:exactMatch |  |
 
 
 ### enum_BosplantsoenVerschijningsvorm
@@ -8244,7 +8405,8 @@ De enumeratie enum_BosplantsoenVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/364cd903-8513-43bf-bcd3-54e0b84591c5](https://data.crow.nl/imbor/def/364cd903-8513-43bf-bcd3-54e0b84591c5) |
+    | skos:exactMatch |  |
 
 
 ### enum_BosSoort
@@ -8279,7 +8441,8 @@ De enumeratie enum_BosSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BouwlandVerschijningsvorm
@@ -8317,7 +8480,8 @@ De enumeratie enum_BouwlandVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/22575b26-646c-4076-a2f2-17d3bdd020cb](https://data.crow.nl/imbor/def/22575b26-646c-4076-a2f2-17d3bdd020cb) |
+    | skos:exactMatch |  |
 
 
 ### enum_BouwwerkGebouwencomplex
@@ -8351,7 +8515,8 @@ De enumeratie enum_BouwwerkGebouwencomplex heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BouwwerkSoort
@@ -8388,7 +8553,8 @@ De enumeratie enum_BouwwerkSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_BouwwerkVorm
@@ -8424,7 +8590,8 @@ De enumeratie enum_BouwwerkVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fd66cff8-7b38-4016-95f8-3b25af770c40](https://data.crow.nl/imbor/def/fd66cff8-7b38-4016-95f8-3b25af770c40) |
+    | skos:exactMatch |  |
 
 
 ### enum_BuishekVerschijningsvorm
@@ -8459,7 +8626,8 @@ De enumeratie enum_BuishekVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/69d92e32-0754-4853-95ad-dc83f6ede132](https://data.crow.nl/imbor/def/69d92e32-0754-4853-95ad-dc83f6ede132) |
+    | skos:exactMatch |  |
 
 
 ### enum_BuitenfitnessterreinVerschijningsvorm
@@ -8503,7 +8671,8 @@ De enumeratie enum_BuitenfitnessterreinVerschijningsvorm heeft de volgende kenme
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/99ecdf53-b396-45ca-801b-502e9673a4a6](https://data.crow.nl/imbor/def/99ecdf53-b396-45ca-801b-502e9673a4a6) |
+    | skos:exactMatch |  |
 
 
 ### enum_BuurtbordVerschijningsvorm
@@ -8543,7 +8712,8 @@ De enumeratie enum_BuurtbordVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e195cdd0-4f28-4478-bb63-fdb3f62bd227](https://data.crow.nl/imbor/def/e195cdd0-4f28-4478-bb63-fdb3f62bd227) |
+    | skos:exactMatch |  |
 
 
 ### enum_CameraSoort
@@ -8582,7 +8752,8 @@ De enumeratie enum_CameraSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_CombimastVerschijningsvorm
@@ -8619,7 +8790,8 @@ De enumeratie enum_CombimastVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a8bb71d1-c954-4fd1-86ed-1988dd6d8741](https://data.crow.nl/imbor/def/a8bb71d1-c954-4fd1-86ed-1988dd6d8741) |
+    | skos:exactMatch |  |
 
 
 ### enum_CombinatiebordBordcode
@@ -8738,7 +8910,8 @@ De enumeratie enum_CombinatiebordBordcode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/83e51cae-6dfd-4039-84ab-57901d20071f](https://data.crow.nl/imbor/def/83e51cae-6dfd-4039-84ab-57901d20071f) |
+    | skos:exactMatch |  |
 
 
 ### enum_CombinatietoestelVerschijningsvorm
@@ -8773,7 +8946,8 @@ De enumeratie enum_CombinatietoestelVerschijningsvorm heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/22742e8c-224d-49d4-ba76-a8efd4c8f6c4](https://data.crow.nl/imbor/def/22742e8c-224d-49d4-ba76-a8efd4c8f6c4) |
+    | skos:exactMatch |  |
 
 
 ### enum_CommunicatiemoduleBedieningssysteem
@@ -8809,7 +8983,8 @@ De enumeratie enum_CommunicatiemoduleBedieningssysteem heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/be7f8e38-18e7-43d3-a13b-bc7c83f5c9da](https://data.crow.nl/imbor/def/be7f8e38-18e7-43d3-a13b-bc7c83f5c9da) |
+    | skos:exactMatch |  |
 
 
 ### enum_CommunicatiemoduleIntelligentie
@@ -8844,7 +9019,8 @@ De enumeratie enum_CommunicatiemoduleIntelligentie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/107d4395-9e12-4299-86d5-545efe8deec0](https://data.crow.nl/imbor/def/107d4395-9e12-4299-86d5-545efe8deec0) |
+    | skos:exactMatch |  |
 
 
 ### enum_CommunicatiemoduleInterneSensor
@@ -8882,7 +9058,8 @@ De enumeratie enum_CommunicatiemoduleInterneSensor heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/39810d74-a4be-4569-aa14-c7de88b7b2be](https://data.crow.nl/imbor/def/39810d74-a4be-4569-aa14-c7de88b7b2be) |
+    | skos:exactMatch |  |
 
 
 ### enum_CommunicatiemoduleProtocolNaarLichtsturing
@@ -8919,7 +9096,8 @@ De enumeratie enum_CommunicatiemoduleProtocolNaarLichtsturing heeft de volgende 
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5a17a6ea-d1f0-49ab-8d05-342688119882](https://data.crow.nl/imbor/def/5a17a6ea-d1f0-49ab-8d05-342688119882) |
+    | skos:exactMatch |  |
 
 
 ### enum_CommunicatiemoduleTypeCommunicatie
@@ -8954,7 +9132,8 @@ De enumeratie enum_CommunicatiemoduleTypeCommunicatie heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3a2c733c-05e6-4e45-88ae-7b460f70c429](https://data.crow.nl/imbor/def/3a2c733c-05e6-4e45-88ae-7b460f70c429) |
+    | skos:exactMatch |  |
 
 
 ### enum_CompartimentSoort
@@ -8989,7 +9168,8 @@ De enumeratie enum_CompartimentSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_CompartimentVorm
@@ -9025,7 +9205,8 @@ De enumeratie enum_CompartimentVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/081761eb-ca73-4f2d-82c4-aae05f5af3c3](https://data.crow.nl/imbor/def/081761eb-ca73-4f2d-82c4-aae05f5af3c3) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieAansluitingsrol
@@ -9061,7 +9242,8 @@ De enumeratie enum_ConstructieAansluitingsrol heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/61440326-a51d-4f29-a167-1c9cf007c67d](https://data.crow.nl/imbor/def/61440326-a51d-4f29-a167-1c9cf007c67d) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieBelastingklasse
@@ -9125,7 +9307,8 @@ De enumeratie enum_ConstructieBelastingklasse heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/67cbf12e-0ae9-43f2-9908-0ff6420f1b2a](https://data.crow.nl/imbor/def/67cbf12e-0ae9-43f2-9908-0ff6420f1b2a) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieBovenOfOndergronds
@@ -9161,7 +9344,8 @@ De enumeratie enum_ConstructieBovenOfOndergronds heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/463e3ddb-d260-49c5-b86a-0f6f895dc2da](https://data.crow.nl/imbor/def/463e3ddb-d260-49c5-b86a-0f6f895dc2da) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieFase
@@ -9197,7 +9381,8 @@ De enumeratie enum_ConstructieFase heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7d4f46be-8871-423f-823c-678dca1af311](https://data.crow.nl/imbor/def/7d4f46be-8871-423f-823c-678dca1af311) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructielaagConstructielaagsoort
@@ -9248,7 +9433,8 @@ De enumeratie enum_ConstructielaagConstructielaagsoort heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5f49e109-2459-4743-a965-6bdbfc6534b1](https://data.crow.nl/imbor/def/5f49e109-2459-4743-a965-6bdbfc6534b1) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieonderdeelSoort
@@ -9344,7 +9530,8 @@ De enumeratie enum_ConstructieonderdeelSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieonderdeelStromingsrichting
@@ -9381,7 +9568,8 @@ De enumeratie enum_ConstructieonderdeelStromingsrichting heeft de volgende kenme
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/StromingsrichtingColl](http://data.gwsw.nl/1.6/totaal/StromingsrichtingColl) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieOppervlaktebehandeling
@@ -9478,7 +9666,8 @@ De enumeratie enum_ConstructieOppervlaktebehandeling heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5e1f4842-2730-46fc-a4ef-da4dddb97cac](https://data.crow.nl/imbor/def/5e1f4842-2730-46fc-a4ef-da4dddb97cac) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieTypeConservering
@@ -9534,7 +9723,8 @@ De enumeratie enum_ConstructieTypeConservering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b4955ef6-3348-412a-8cc2-6efce1478e04](https://data.crow.nl/imbor/def/b4955ef6-3348-412a-8cc2-6efce1478e04) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieTypeReiniging
@@ -9571,7 +9761,8 @@ De enumeratie enum_ConstructieTypeReiniging heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b3fad910-3185-4da3-9a95-01f357826027](https://data.crow.nl/imbor/def/b3fad910-3185-4da3-9a95-01f357826027) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConstructieTypeWand
@@ -9609,7 +9800,8 @@ De enumeratie enum_ConstructieTypeWand heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/667cf73c-9333-4a8b-86af-08612aba39d2](https://data.crow.nl/imbor/def/667cf73c-9333-4a8b-86af-08612aba39d2) |
+    | skos:exactMatch |  |
 
 
 ### enum_ContactVerschijningsvorm
@@ -9644,7 +9836,8 @@ De enumeratie enum_ContactVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0a0a29bb-bed5-4084-aaa4-c596f50185c7](https://data.crow.nl/imbor/def/0a0a29bb-bed5-4084-aaa4-c596f50185c7) |
+    | skos:exactMatch |  |
 
 
 ### enum_ContainerTypeAfval
@@ -9692,7 +9885,8 @@ De enumeratie enum_ContainerTypeAfval heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fcdf1891-f5bf-4d1b-acb4-55dc0ea5aaa7](https://data.crow.nl/imbor/def/fcdf1891-f5bf-4d1b-acb4-55dc0ea5aaa7) |
+    | skos:exactMatch |  |
 
 
 ### enum_ContainerVerschijningsvorm
@@ -9728,7 +9922,8 @@ De enumeratie enum_ContainerVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b34dad4e-f948-43bc-ba7c-bd6a22c23da7](https://data.crow.nl/imbor/def/b34dad4e-f948-43bc-ba7c-bd6a22c23da7) |
+    | skos:exactMatch |  |
 
 
 ### enum_ConventioneleLampVerschijningsvorm
@@ -9806,7 +10001,8 @@ De enumeratie enum_ConventioneleLampVerschijningsvorm heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/72dc9bf1-1eed-4847-bce9-1c18efcac107](https://data.crow.nl/imbor/def/72dc9bf1-1eed-4847-bce9-1c18efcac107) |
+    | skos:exactMatch |  |
 
 
 ### enum_DamwandSoort
@@ -9840,7 +10036,8 @@ De enumeratie enum_DamwandSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_DebietmeterVerschijningsvorm
@@ -9875,7 +10072,8 @@ De enumeratie enum_DebietmeterVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a848f5a5-c403-4022-8b45-ca99a0fb99fd](https://data.crow.nl/imbor/def/a848f5a5-c403-4022-8b45-ca99a0fb99fd) |
+    | skos:exactMatch |  |
 
 
 ### enum_DekselSoort
@@ -9915,7 +10113,8 @@ De enumeratie enum_DekselSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_DekselVorm
@@ -9950,7 +10149,8 @@ De enumeratie enum_DekselVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/VormDekselColl](http://data.gwsw.nl/1.6/totaal/VormDekselColl) |
+    | skos:exactMatch |  |
 
 
 ### enum_DetectielusVerschijningsvorm
@@ -9989,7 +10189,8 @@ De enumeratie enum_DetectielusVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6f8255af-3b3b-4f45-a30d-f96db99b1b75](https://data.crow.nl/imbor/def/6f8255af-3b3b-4f45-a30d-f96db99b1b75) |
+    | skos:exactMatch |  |
 
 
 ### enum_DetectorRegelprogramma
@@ -10023,7 +10224,8 @@ De enumeratie enum_DetectorRegelprogramma heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_DetectorSoort
@@ -10061,7 +10263,8 @@ De enumeratie enum_DetectorSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_DeurSoort
@@ -10095,7 +10298,8 @@ De enumeratie enum_DeurSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_DeurToegangssoort
@@ -10131,7 +10335,8 @@ De enumeratie enum_DeurToegangssoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7879a650-178c-4ee6-9ab3-26823b8abd88](https://data.crow.nl/imbor/def/7879a650-178c-4ee6-9ab3-26823b8abd88) |
+    | skos:exactMatch |  |
 
 
 ### enum_DoelVerschijningsvorm
@@ -10177,7 +10382,8 @@ De enumeratie enum_DoelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0c4bdf34-35c5-4c1f-8b8e-90a232dee3f3](https://data.crow.nl/imbor/def/0c4bdf34-35c5-4c1f-8b8e-90a232dee3f3) |
+    | skos:exactMatch |  |
 
 
 ### enum_DoelwandVerschijningsvorm
@@ -10212,7 +10418,8 @@ De enumeratie enum_DoelwandVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/80503346-55d3-453f-b977-41df4af6be1b](https://data.crow.nl/imbor/def/80503346-55d3-453f-b977-41df4af6be1b) |
+    | skos:exactMatch |  |
 
 
 ### enum_DoorlaatSoort
@@ -10247,7 +10454,8 @@ De enumeratie enum_DoorlaatSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_DoorlaatVorm
@@ -10283,7 +10491,8 @@ De enumeratie enum_DoorlaatVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/VormOpeningColl](http://data.gwsw.nl/1.6/totaal/VormOpeningColl) |
+    | skos:exactMatch |  |
 
 
 ### enum_DraaitoestelVerschijningsvorm
@@ -10339,7 +10548,8 @@ De enumeratie enum_DraaitoestelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2a307731-762a-4bfe-8c08-d0b9e80ca03e](https://data.crow.nl/imbor/def/2a307731-762a-4bfe-8c08-d0b9e80ca03e) |
+    | skos:exactMatch |  |
 
 
 ### enum_DrainageputSoort
@@ -10373,7 +10583,8 @@ De enumeratie enum_DrainageputSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_DrainVerschijningsvorm
@@ -10408,7 +10619,8 @@ De enumeratie enum_DrainVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/53757c76-ad6f-4fb8-a5fc-7a8837d26fe7](https://data.crow.nl/imbor/def/53757c76-ad6f-4fb8-a5fc-7a8837d26fe7) |
+    | skos:exactMatch |  |
 
 
 ### enum_DrempelVorm
@@ -10444,7 +10656,8 @@ De enumeratie enum_DrempelVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/VormDrempelColl](http://data.gwsw.nl/1.6/totaal/VormDrempelColl) |
+    | skos:exactMatch |  |
 
 
 ### enum_DrijvendeOeverVerschijningsvorm
@@ -10479,7 +10692,8 @@ De enumeratie enum_DrijvendeOeverVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7b9bb602-f1e8-400d-bcf3-643ec058c090](https://data.crow.nl/imbor/def/7b9bb602-f1e8-400d-bcf3-643ec058c090) |
+    | skos:exactMatch |  |
 
 
 ### enum_DrinkwaterpuntVerschijningsvorm
@@ -10516,7 +10730,8 @@ De enumeratie enum_DrinkwaterpuntVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/559f52bb-1416-4e73-8d12-3b96cc15df25](https://data.crow.nl/imbor/def/559f52bb-1416-4e73-8d12-3b96cc15df25) |
+    | skos:exactMatch |  |
 
 
 ### enum_DuikelrekVerschijningsvorm
@@ -10563,7 +10778,8 @@ De enumeratie enum_DuikelrekVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ad3b5ac8-73f1-4012-aa47-9a417b9054f5](https://data.crow.nl/imbor/def/ad3b5ac8-73f1-4012-aa47-9a417b9054f5) |
+    | skos:exactMatch |  |
 
 
 ### enum_DuikerFrequentieUitspuiten
@@ -10614,7 +10830,8 @@ De enumeratie enum_DuikerFrequentieUitspuiten heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/94ddfa15-ed29-4b4e-82c8-010163ebf967](https://data.crow.nl/imbor/def/94ddfa15-ed29-4b4e-82c8-010163ebf967) |
+    | skos:exactMatch |  |
 
 
 ### enum_DuikerOnderhoudsregime
@@ -10648,7 +10865,8 @@ De enumeratie enum_DuikerOnderhoudsregime heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_DuikerVerschijningsvorm
@@ -10684,7 +10902,8 @@ De enumeratie enum_DuikerVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f4939545-b6ee-4c29-9004-4d992aa879f9](https://data.crow.nl/imbor/def/f4939545-b6ee-4c29-9004-4d992aa879f9) |
+    | skos:exactMatch |  |
 
 
 ### enum_DuinVerschijningsvorm
@@ -10719,7 +10938,8 @@ De enumeratie enum_DuinVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fc2c47c3-01f1-447e-a3af-4277034067ab](https://data.crow.nl/imbor/def/fc2c47c3-01f1-447e-a3af-4277034067ab) |
+    | skos:exactMatch |  |
 
 
 ### enum_EducatietoestelVerschijningsvorm
@@ -10758,7 +10978,8 @@ De enumeratie enum_EducatietoestelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4b8fbea8-fc44-4f1d-aa23-253471542d0d](https://data.crow.nl/imbor/def/4b8fbea8-fc44-4f1d-aa23-253471542d0d) |
+    | skos:exactMatch |  |
 
 
 ### enum_ElektriciteitskastSoort
@@ -10793,7 +11014,8 @@ De enumeratie enum_ElektriciteitskastSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_ElektronischToestelVerschijningsvorm
@@ -10828,7 +11050,8 @@ De enumeratie enum_ElektronischToestelVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/be6ab6cd-3828-4342-aae9-15318ce78904](https://data.crow.nl/imbor/def/be6ab6cd-3828-4342-aae9-15318ce78904) |
+    | skos:exactMatch |  |
 
 
 ### enum_ElementenverhardingLegverband
@@ -10870,7 +11093,8 @@ De enumeratie enum_ElementenverhardingLegverband heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c8e65613-cc9d-4a24-9e25-e6f10b0152d2](https://data.crow.nl/imbor/def/c8e65613-cc9d-4a24-9e25-e6f10b0152d2) |
+    | skos:exactMatch |  |
 
 
 ### enum_ElementenverhardingVerschijningsvorm
@@ -10934,7 +11158,8 @@ De enumeratie enum_ElementenverhardingVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7d3ccf39-96c6-4bf4-af2a-b4a7e56b6a77](https://data.crow.nl/imbor/def/7d3ccf39-96c6-4bf4-af2a-b4a7e56b6a77) |
+    | skos:exactMatch |  |
 
 
 ### enum_ElementenverhardingVoegvulling
@@ -10969,7 +11194,8 @@ De enumeratie enum_ElementenverhardingVoegvulling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/86495324-0496-44ca-90ee-3454bd47401c](https://data.crow.nl/imbor/def/86495324-0496-44ca-90ee-3454bd47401c) |
+    | skos:exactMatch |  |
 
 
 ### enum_ExterneoverstortputSoort
@@ -11005,7 +11231,8 @@ De enumeratie enum_ExterneoverstortputSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_FaunameubilairSoort
@@ -11047,7 +11274,8 @@ De enumeratie enum_FaunameubilairSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_FaunarasterVerschijningsvorm
@@ -11082,7 +11310,8 @@ De enumeratie enum_FaunarasterVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6fc45a55-1cd7-4574-b2d0-da09b94cb0b8](https://data.crow.nl/imbor/def/6fc45a55-1cd7-4574-b2d0-da09b94cb0b8) |
+    | skos:exactMatch |  |
 
 
 ### enum_FaunatunnelVerschijningsvorm
@@ -11117,7 +11346,8 @@ De enumeratie enum_FaunatunnelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5646c4c3-2b9f-4bc1-8836-948449f32901](https://data.crow.nl/imbor/def/5646c4c3-2b9f-4bc1-8836-948449f32901) |
+    | skos:exactMatch |  |
 
 
 ### enum_FaunaUittreedplaatsVerschijningsvorm
@@ -11152,7 +11382,8 @@ De enumeratie enum_FaunaUittreedplaatsVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/09843a9c-f315-43d7-8efd-3ca5ffd633b8](https://data.crow.nl/imbor/def/09843a9c-f315-43d7-8efd-3ca5ffd633b8) |
+    | skos:exactMatch |  |
 
 
 ### enum_FaunaverblijfplaatsSoort
@@ -11206,7 +11437,8 @@ De enumeratie enum_FaunaverblijfplaatsSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_FaunavoorzieningSoort
@@ -11249,7 +11481,8 @@ De enumeratie enum_FaunavoorzieningSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_FietspadAan-OfVrijliggend
@@ -11285,7 +11518,8 @@ De enumeratie enum_FietspadAan-OfVrijliggend heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/99bf638b-acf3-43c9-b1a1-15af3c37a14f](https://data.crow.nl/imbor/def/99bf638b-acf3-43c9-b1a1-15af3c37a14f) |
+    | skos:exactMatch |  |
 
 
 ### enum_FietspadVerschijningsvorm
@@ -11323,7 +11557,8 @@ De enumeratie enum_FietspadVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/271b5c44-489e-45b5-9ad4-fb876d3657f4](https://data.crow.nl/imbor/def/271b5c44-489e-45b5-9ad4-fb876d3657f4) |
+    | skos:exactMatch |  |
 
 
 ### enum_FietsparkeervoorzieningSoort
@@ -11366,7 +11601,8 @@ De enumeratie enum_FietsparkeervoorzieningSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_FitnesstoestelVerschijningsvorm
@@ -11465,7 +11701,8 @@ De enumeratie enum_FitnesstoestelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e0f29e17-564d-4f30-8aeb-bf0607d9782b](https://data.crow.nl/imbor/def/e0f29e17-564d-4f30-8aeb-bf0607d9782b) |
+    | skos:exactMatch |  |
 
 
 ### enum_FruitkwekerijVerschijningsvorm
@@ -11502,7 +11739,8 @@ De enumeratie enum_FruitkwekerijVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f75b6a5a-dacd-4d28-986b-d5704d58c3ab](https://data.crow.nl/imbor/def/f75b6a5a-dacd-4d28-986b-d5704d58c3ab) |
+    | skos:exactMatch |  |
 
 
 ### enum_FunctioneleZoneringBeheerindeling
@@ -11536,7 +11774,8 @@ De enumeratie enum_FunctioneleZoneringBeheerindeling heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_FunctionelezoneringSoort
@@ -11695,7 +11934,8 @@ De enumeratie enum_FunctionelezoneringSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_FunderingSoort
@@ -11743,7 +11983,8 @@ De enumeratie enum_FunderingSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_FunderingTypeFunderingsconstructie
@@ -11788,7 +12029,8 @@ De enumeratie enum_FunderingTypeFunderingsconstructie heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ae8456db-ff2a-4e6f-93b8-3bf1c30df93e](https://data.crow.nl/imbor/def/ae8456db-ff2a-4e6f-93b8-3bf1c30df93e) |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectBelastingklasseDIN19580/EN1433
@@ -11827,7 +12069,8 @@ De enumeratie enum_FysiekObjectBelastingklasseDIN19580/EN1433 heeft de volgende 
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d037985e-ba7f-4146-ac41-92ab1a79438c](https://data.crow.nl/imbor/def/d037985e-ba7f-4146-ac41-92ab1a79438c) |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectModelnaam
@@ -11861,7 +12104,8 @@ De enumeratie enum_FysiekObjectModelnaam heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectPompschakeling
@@ -11896,7 +12140,8 @@ De enumeratie enum_FysiekObjectPompschakeling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/PompschakelingColl](http://data.gwsw.nl/1.6/totaal/PompschakelingColl) |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectRijrichting
@@ -11932,7 +12177,8 @@ De enumeratie enum_FysiekObjectRijrichting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/eba62e38-8b23-4742-aa5f-c9e667dc026c](https://data.crow.nl/imbor/def/eba62e38-8b23-4742-aa5f-c9e667dc026c) |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectTypeBevestiging
@@ -11988,7 +12234,8 @@ De enumeratie enum_FysiekObjectTypeBevestiging heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c476e628-04b5-4750-8ca3-1343b1cf3177](https://data.crow.nl/imbor/def/c476e628-04b5-4750-8ca3-1343b1cf3177) |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectVerbindingstype
@@ -12033,7 +12280,8 @@ De enumeratie enum_FysiekObjectVerbindingstype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/94ed4655-6490-4574-ab08-0e330f4005c9](https://data.crow.nl/imbor/def/94ed4655-6490-4574-ab08-0e330f4005c9) |
+    | skos:exactMatch |  |
 
 
 ### enum_FysiekObjectVerkeersrichting
@@ -12069,7 +12317,8 @@ De enumeratie enum_FysiekObjectVerkeersrichting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/800ffc32-1eb2-4fd4-a4b3-5f8066caa1f1](https://data.crow.nl/imbor/def/800ffc32-1eb2-4fd4-a4b3-5f8066caa1f1) |
+    | skos:exactMatch |  |
 
 
 ### enum_GasstationVerschijningsvorm
@@ -12106,7 +12355,8 @@ De enumeratie enum_GasstationVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6fd287c3-d680-4283-821b-dbb08510d8d3](https://data.crow.nl/imbor/def/6fd287c3-d680-4283-821b-dbb08510d8d3) |
+    | skos:exactMatch |  |
 
 
 ### enum_GebouwAard
@@ -12142,7 +12392,8 @@ De enumeratie enum_GebouwAard heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e89b97ee-a292-438d-9a33-222579f1ea03](https://data.crow.nl/imbor/def/e89b97ee-a292-438d-9a33-222579f1ea03) |
+    | skos:exactMatch |  |
 
 
 ### enum_GebouwcomponentSoort
@@ -12189,7 +12440,8 @@ De enumeratie enum_GebouwcomponentSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_GebouwGebruikstatus
@@ -12227,7 +12479,8 @@ De enumeratie enum_GebouwGebruikstatus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/509d943f-1fd2-42ea-b94c-3625208827b0](https://data.crow.nl/imbor/def/509d943f-1fd2-42ea-b94c-3625208827b0) |
+    | skos:exactMatch |  |
 
 
 ### enum_GebouwSoort
@@ -12350,7 +12603,8 @@ De enumeratie enum_GebouwSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_GebouwzoneAard
@@ -12386,7 +12640,8 @@ De enumeratie enum_GebouwzoneAard heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/641ac660-5048-4d9f-adc6-a7657536734f](https://data.crow.nl/imbor/def/641ac660-5048-4d9f-adc6-a7657536734f) |
+    | skos:exactMatch |  |
 
 
 ### enum_GebouwzoneVerschijningsvorm
@@ -12440,7 +12695,8 @@ De enumeratie enum_GebouwzoneVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/01a5e128-8a3d-44d9-83c4-e0bbab2bf6a0](https://data.crow.nl/imbor/def/01a5e128-8a3d-44d9-83c4-e0bbab2bf6a0) |
+    | skos:exactMatch |  |
 
 
 ### enum_GeleideconstructieSoort
@@ -12478,7 +12734,8 @@ De enumeratie enum_GeleideconstructieSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_GemaalSoort
@@ -12529,7 +12786,8 @@ De enumeratie enum_GemaalSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_Geo-objectWegcategorieDuurzaamVeiligGedetailleerd
@@ -12573,7 +12831,8 @@ De enumeratie enum_Geo-objectWegcategorieDuurzaamVeiligGedetailleerd heeft de vo
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0f6095be-09ff-4c89-b7ce-31f6871196e1](https://data.crow.nl/imbor/def/0f6095be-09ff-4c89-b7ce-31f6871196e1) |
+    | skos:exactMatch |  |
 
 
 ### enum_GlijbaanVerschijningsvorm
@@ -12610,7 +12869,8 @@ De enumeratie enum_GlijbaanVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fb452b03-b6af-4b55-a78c-e7e976cfee60](https://data.crow.nl/imbor/def/fb452b03-b6af-4b55-a78c-e7e976cfee60) |
+    | skos:exactMatch |  |
 
 
 ### enum_GlooiingVerschijningsvorm
@@ -12645,7 +12905,8 @@ De enumeratie enum_GlooiingVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/eddaedb9-0774-4e4e-ae40-d88afff129c2](https://data.crow.nl/imbor/def/eddaedb9-0774-4e4e-ae40-d88afff129c2) |
+    | skos:exactMatch |  |
 
 
 ### enum_GolfbaanonderdeelVerschijningsvorm
@@ -12700,7 +12961,8 @@ De enumeratie enum_GolfbaanonderdeelVerschijningsvorm heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e7b2e655-0dce-4e83-b21c-f190c1fb4e4e](https://data.crow.nl/imbor/def/e7b2e655-0dce-4e83-b21c-f190c1fb4e4e) |
+    | skos:exactMatch |  |
 
 
 ### enum_GolfbaanVerschijningsvorm
@@ -12736,7 +12998,8 @@ De enumeratie enum_GolfbaanVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4c39692c-d10b-44ce-b7f6-6fd82afc8ade](https://data.crow.nl/imbor/def/4c39692c-d10b-44ce-b7f6-6fd82afc8ade) |
+    | skos:exactMatch |  |
 
 
 ### enum_GolfterreinVerschijningsvorm
@@ -12775,7 +13038,8 @@ De enumeratie enum_GolfterreinVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ceb3f33c-c04a-45c0-93e9-3cd74e08b24e](https://data.crow.nl/imbor/def/ceb3f33c-c04a-45c0-93e9-3cd74e08b24e) |
+    | skos:exactMatch |  |
 
 
 ### enum_GrafJuridischeStatus
@@ -12810,7 +13074,8 @@ De enumeratie enum_GrafJuridischeStatus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8811a429-7181-458d-be46-90e24d7c2e7c](https://data.crow.nl/imbor/def/8811a429-7181-458d-be46-90e24d7c2e7c) |
+    | skos:exactMatch |  |
 
 
 ### enum_GrafVerschijningsvorm
@@ -12846,7 +13111,8 @@ De enumeratie enum_GrafVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/aebe9f74-f866-4ed5-9247-919339d165d4](https://data.crow.nl/imbor/def/aebe9f74-f866-4ed5-9247-919339d165d4) |
+    | skos:exactMatch |  |
 
 
 ### enum_Gras-EnKruidachtigenVerschijningsvorm
@@ -12893,7 +13159,8 @@ De enumeratie enum_Gras-EnKruidachtigenVerschijningsvorm heeft de volgende kenme
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5fecf31d-0b27-4504-b7fe-455ac28f0b17](https://data.crow.nl/imbor/def/5fecf31d-0b27-4504-b7fe-455ac28f0b17) |
+    | skos:exactMatch |  |
 
 
 ### enum_GreppelSoort
@@ -12927,7 +13194,8 @@ De enumeratie enum_GreppelSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_GroeiplaatsBeoogdeInhoudsklasse
@@ -12971,7 +13239,8 @@ De enumeratie enum_GroeiplaatsBeoogdeInhoudsklasse heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/43beae1c-1f3e-4ec7-af4c-7bc56ce58ac8](https://data.crow.nl/imbor/def/43beae1c-1f3e-4ec7-af4c-7bc56ce58ac8) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroeiplaatsGroeiplaatsinrichting
@@ -13019,7 +13288,8 @@ De enumeratie enum_GroeiplaatsGroeiplaatsinrichting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7fc65dbb-f0ba-4382-9dbb-ae4c3d32a69f](https://data.crow.nl/imbor/def/7fc65dbb-f0ba-4382-9dbb-ae4c3d32a69f) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroeiplaatsGrondwaterprofiel
@@ -13065,7 +13335,8 @@ De enumeratie enum_GroeiplaatsGrondwaterprofiel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e1ca3ef9-f67e-4c05-b597-94d49cde6eb5](https://data.crow.nl/imbor/def/e1ca3ef9-f67e-4c05-b597-94d49cde6eb5) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroeiplaatsInhoudsklasse
@@ -13109,7 +13380,8 @@ De enumeratie enum_GroeiplaatsInhoudsklasse heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3088b2c9-53e8-45a0-bfcd-bdd8cb796d72](https://data.crow.nl/imbor/def/3088b2c9-53e8-45a0-bfcd-bdd8cb796d72) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroeiplaatsVoorzieningAanplant
@@ -13150,7 +13422,8 @@ De enumeratie enum_GroeiplaatsVoorzieningAanplant heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/717c0106-b128-47df-b35e-042777154667](https://data.crow.nl/imbor/def/717c0106-b128-47df-b35e-042777154667) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroeiplaatsVoorzieningGroeiplaats
@@ -13194,7 +13467,8 @@ De enumeratie enum_GroeiplaatsVoorzieningGroeiplaats heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1cdc8b3e-cdec-43b5-862e-b0b44f82d858](https://data.crow.nl/imbor/def/1cdc8b3e-cdec-43b5-862e-b0b44f82d858) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroeneGolfsignaalgeverVerschijningsvorm
@@ -13229,7 +13503,8 @@ De enumeratie enum_GroeneGolfsignaalgeverVerschijningsvorm heeft de volgende ken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/853fed4d-86ed-4461-8a81-c934f3007ac3](https://data.crow.nl/imbor/def/853fed4d-86ed-4461-8a81-c934f3007ac3) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroenobjectBGTObjecttype
@@ -13265,7 +13540,8 @@ De enumeratie enum_GroenobjectBGTObjecttype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3bac6a47-432c-446f-b63e-898e08af36f0](https://data.crow.nl/imbor/def/3bac6a47-432c-446f-b63e-898e08af36f0) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroenobjectGeoFunctie
@@ -13302,7 +13578,8 @@ De enumeratie enum_GroenobjectGeoFunctie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/756c2d28-22a1-4f0a-88cd-844bbda162ea](https://data.crow.nl/imbor/def/756c2d28-22a1-4f0a-88cd-844bbda162ea) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroenobjectGraslandfase
@@ -13345,7 +13622,8 @@ De enumeratie enum_GroenobjectGraslandfase heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c3d75800-a341-458c-86fa-610bcc44fb53](https://data.crow.nl/imbor/def/c3d75800-a341-458c-86fa-610bcc44fb53) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroenobjectGroenstructuur
@@ -13381,7 +13659,8 @@ De enumeratie enum_GroenobjectGroenstructuur heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b667e471-619a-43d1-ab64-5572a922d43f](https://data.crow.nl/imbor/def/b667e471-619a-43d1-ab64-5572a922d43f) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroenobjectOnderhoudsregime
@@ -13415,7 +13694,8 @@ De enumeratie enum_GroenobjectOnderhoudsregime heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_GroenobjectSoort
@@ -13453,7 +13733,8 @@ De enumeratie enum_GroenobjectSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_GroenobjectTypeBeplanting
@@ -13488,7 +13769,8 @@ De enumeratie enum_GroenobjectTypeBeplanting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/55ef69ca-e000-43cd-a7ac-49176350c1df](https://data.crow.nl/imbor/def/55ef69ca-e000-43cd-a7ac-49176350c1df) |
+    | skos:exactMatch |  |
 
 
 ### enum_GroepTypeZekering
@@ -13522,7 +13804,8 @@ De enumeratie enum_GroepTypeZekering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_GrondsoortVerschijningsvorm
@@ -13585,7 +13868,8 @@ De enumeratie enum_GrondsoortVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8bbf2454-f9bc-455e-9dcc-91dbc9e6bd07](https://data.crow.nl/imbor/def/8bbf2454-f9bc-455e-9dcc-91dbc9e6bd07) |
+    | skos:exactMatch |  |
 
 
 ### enum_HaagVerschijningsvorm
@@ -13624,7 +13908,8 @@ De enumeratie enum_HaagVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d1d82c26-ebdf-44fc-8f11-ac0b140c559a](https://data.crow.nl/imbor/def/d1d82c26-ebdf-44fc-8f11-ac0b140c559a) |
+    | skos:exactMatch |  |
 
 
 ### enum_HalfverhardingVerschijningsvorm
@@ -13679,7 +13964,8 @@ De enumeratie enum_HalfverhardingVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d9fe3615-5b28-4a25-b2f8-5e6e5f49f968](https://data.crow.nl/imbor/def/d9fe3615-5b28-4a25-b2f8-5e6e5f49f968) |
+    | skos:exactMatch |  |
 
 
 ### enum_HandhavingssysteemVerschijningsvorm
@@ -13716,7 +14002,8 @@ De enumeratie enum_HandhavingssysteemVerschijningsvorm heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/42c36745-1a82-45f8-882a-055d58906874](https://data.crow.nl/imbor/def/42c36745-1a82-45f8-882a-055d58906874) |
+    | skos:exactMatch |  |
 
 
 ### enum_HeestersVerschijningsvorm
@@ -13754,7 +14041,8 @@ De enumeratie enum_HeestersVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9f2c1bfa-8ec0-4a61-8c48-22338587af62](https://data.crow.nl/imbor/def/9f2c1bfa-8ec0-4a61-8c48-22338587af62) |
+    | skos:exactMatch |  |
 
 
 ### enum_HeideVerschijningsvorm
@@ -13789,7 +14077,8 @@ De enumeratie enum_HeideVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/07dfe908-3dec-451b-82d0-c64a7dda850c](https://data.crow.nl/imbor/def/07dfe908-3dec-451b-82d0-c64a7dda850c) |
+    | skos:exactMatch |  |
 
 
 ### enum_HekHoogteklasseHek
@@ -13830,7 +14119,8 @@ De enumeratie enum_HekHoogteklasseHek heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/cc3d0fc4-b9e7-4af5-9f58-74b9eb7a04d9](https://data.crow.nl/imbor/def/cc3d0fc4-b9e7-4af5-9f58-74b9eb7a04d9) |
+    | skos:exactMatch |  |
 
 
 ### enum_HekSoort
@@ -13877,7 +14167,8 @@ De enumeratie enum_HekSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_HevelOnderhoudsregime
@@ -13911,7 +14202,8 @@ De enumeratie enum_HevelOnderhoudsregime heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_HolleleidingSoort
@@ -13962,7 +14254,8 @@ De enumeratie enum_HolleleidingSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_HolleLeidingToegankelijk
@@ -13999,7 +14292,8 @@ De enumeratie enum_HolleLeidingToegankelijk heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1fdb40da-b6a2-490d-b58c-51862be734a5](https://data.crow.nl/imbor/def/1fdb40da-b6a2-490d-b58c-51862be734a5) |
+    | skos:exactMatch |  |
 
 
 ### enum_HolleLeidingTypeLeiding
@@ -14035,7 +14329,8 @@ De enumeratie enum_HolleLeidingTypeLeiding heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/56abac27-a894-4181-a72b-f0cb16e37056](https://data.crow.nl/imbor/def/56abac27-a894-4181-a72b-f0cb16e37056) |
+    | skos:exactMatch |  |
 
 
 ### enum_HolleLeidingVorm
@@ -14079,7 +14374,8 @@ De enumeratie enum_HolleLeidingVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/16b89904-6eaa-4a6e-9ffa-ca8db51184ba](https://data.crow.nl/imbor/def/16b89904-6eaa-4a6e-9ffa-ca8db51184ba) |
+    | skos:exactMatch |  |
 
 
 ### enum_HondenbeleidsgebiedVerschijningsvorm
@@ -14118,7 +14414,8 @@ De enumeratie enum_HondenbeleidsgebiedVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6faa48ce-e409-474d-b421-d8d20c28ad0f](https://data.crow.nl/imbor/def/6faa48ce-e409-474d-b421-d8d20c28ad0f) |
+    | skos:exactMatch |  |
 
 
 ### enum_HondenbeleidspaalVerschijningsvorm
@@ -14153,7 +14450,8 @@ De enumeratie enum_HondenbeleidspaalVerschijningsvorm heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/df828b43-3ca8-44d2-8cfc-b3ca9cd24049](https://data.crow.nl/imbor/def/df828b43-3ca8-44d2-8cfc-b3ca9cd24049) |
+    | skos:exactMatch |  |
 
 
 ### enum_IJsvogelwandVerschijningsvorm
@@ -14189,7 +14487,8 @@ De enumeratie enum_IJsvogelwandVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/30c6ca30-2c1a-436b-b2c8-0c82fea17953](https://data.crow.nl/imbor/def/30c6ca30-2c1a-436b-b2c8-0c82fea17953) |
+    | skos:exactMatch |  |
 
 
 ### enum_InfiltratiereservoirSoort
@@ -14223,7 +14522,8 @@ De enumeratie enum_InfiltratiereservoirSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_InformatiebordSoort
@@ -14265,7 +14565,8 @@ De enumeratie enum_InformatiebordSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_InformatiepaneelSoort
@@ -14312,7 +14613,8 @@ De enumeratie enum_InformatiepaneelSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_InfrastructureelKunstwerkTypeVerankering
@@ -14352,7 +14654,8 @@ De enumeratie enum_InfrastructureelKunstwerkTypeVerankering heeft de volgende ke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/db0c5c56-1a28-4f83-9a47-cefc0a40d9b5](https://data.crow.nl/imbor/def/db0c5c56-1a28-4f83-9a47-cefc0a40d9b5) |
+    | skos:exactMatch |  |
 
 
 ### enum_InfrastructureelKunstwerkTypeWaterkerendeConstructie
@@ -14389,7 +14692,8 @@ De enumeratie enum_InfrastructureelKunstwerkTypeWaterkerendeConstructie heeft de
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/078906a8-f0d1-4b4c-aba3-65328cd58a76](https://data.crow.nl/imbor/def/078906a8-f0d1-4b4c-aba3-65328cd58a76) |
+    | skos:exactMatch |  |
 
 
 ### enum_InlaatSoort
@@ -14424,7 +14728,8 @@ De enumeratie enum_InlaatSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_InstallatieSoort
@@ -14476,7 +14781,8 @@ De enumeratie enum_InstallatieSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KabelbaanVerschijningsvorm
@@ -14523,7 +14829,8 @@ De enumeratie enum_KabelbaanVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/97f4a9dc-734b-4c90-905a-d4e4bb9b7046](https://data.crow.nl/imbor/def/97f4a9dc-734b-4c90-905a-d4e4bb9b7046) |
+    | skos:exactMatch |  |
 
 
 ### enum_KabeldraagsysteemVerschijningsvorm
@@ -14560,7 +14867,8 @@ De enumeratie enum_KabeldraagsysteemVerschijningsvorm heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a60a4807-2fcb-43e3-982f-ec8742173979](https://data.crow.nl/imbor/def/a60a4807-2fcb-43e3-982f-ec8742173979) |
+    | skos:exactMatch |  |
 
 
 ### enum_KabelKabelfunctie
@@ -14597,7 +14905,8 @@ De enumeratie enum_KabelKabelfunctie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d9c09d41-a485-4e74-ab82-e01bd800f282](https://data.crow.nl/imbor/def/d9c09d41-a485-4e74-ab82-e01bd800f282) |
+    | skos:exactMatch |  |
 
 
 ### enum_Kabels-EnLeidingenbordVerschijningsvorm
@@ -14644,7 +14953,8 @@ De enumeratie enum_Kabels-EnLeidingenbordVerschijningsvorm heeft de volgende ken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2fbc4b58-f791-4824-ab5e-41887c328123](https://data.crow.nl/imbor/def/2fbc4b58-f791-4824-ab5e-41887c328123) |
+    | skos:exactMatch |  |
 
 
 ### enum_KabelSoort
@@ -14681,7 +14991,8 @@ De enumeratie enum_KabelSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KastRichtingen
@@ -14718,7 +15029,8 @@ De enumeratie enum_KastRichtingen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0c8ce30f-d40c-4c18-a76b-bd8f885ea888](https://data.crow.nl/imbor/def/0c8ce30f-d40c-4c18-a76b-bd8f885ea888) |
+    | skos:exactMatch |  |
 
 
 ### enum_KastSoort
@@ -14773,7 +15085,8 @@ De enumeratie enum_KastSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KastTypeAfwerking
@@ -14808,7 +15121,8 @@ De enumeratie enum_KastTypeAfwerking heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c014c790-6125-4e59-8f45-c0ee7fdc5c0b](https://data.crow.nl/imbor/def/c014c790-6125-4e59-8f45-c0ee7fdc5c0b) |
+    | skos:exactMatch |  |
 
 
 ### enum_KastTypeHoofdschakelaar
@@ -14842,7 +15156,8 @@ De enumeratie enum_KastTypeHoofdschakelaar heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KastTypeMagneetschakelaar
@@ -14876,7 +15191,8 @@ De enumeratie enum_KastTypeMagneetschakelaar heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KastTypeSchakeling
@@ -14910,7 +15226,8 @@ De enumeratie enum_KastTypeSchakeling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KastTypeSchakelsysteem
@@ -14944,7 +15261,8 @@ De enumeratie enum_KastTypeSchakelsysteem heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KastTypeZekering
@@ -14978,7 +15296,8 @@ De enumeratie enum_KastTypeZekering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KelderTypeToegang
@@ -15017,7 +15336,8 @@ De enumeratie enum_KelderTypeToegang heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6b614349-60d7-465e-bc2c-6113d7c69f33](https://data.crow.nl/imbor/def/6b614349-60d7-465e-bc2c-6113d7c69f33) |
+    | skos:exactMatch |  |
 
 
 ### enum_KelderVerschijningsvorm
@@ -15054,7 +15374,8 @@ De enumeratie enum_KelderVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/34bb9f47-7075-461b-a244-716607df14f0](https://data.crow.nl/imbor/def/34bb9f47-7075-461b-a244-716607df14f0) |
+    | skos:exactMatch |  |
 
 
 ### enum_KlimplantVerschijningsvorm
@@ -15089,7 +15410,8 @@ De enumeratie enum_KlimplantVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6f14930a-838a-49d2-b050-995621f96889](https://data.crow.nl/imbor/def/6f14930a-838a-49d2-b050-995621f96889) |
+    | skos:exactMatch |  |
 
 
 ### enum_KlimtoestelVerschijningsvorm
@@ -15144,7 +15466,8 @@ De enumeratie enum_KlimtoestelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fda794ce-db5c-4b52-8806-b13c8c5402b9](https://data.crow.nl/imbor/def/fda794ce-db5c-4b52-8806-b13c8c5402b9) |
+    | skos:exactMatch |  |
 
 
 ### enum_KolkAansluitingszijde
@@ -15180,7 +15503,8 @@ De enumeratie enum_KolkAansluitingszijde heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/AansluitingszijdeColl](http://data.gwsw.nl/1.6/totaal/AansluitingszijdeColl) |
+    | skos:exactMatch |  |
 
 
 ### enum_KolkSoort
@@ -15218,7 +15542,8 @@ De enumeratie enum_KolkSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KomgrensVerschijningsvorm
@@ -15253,7 +15578,8 @@ De enumeratie enum_KomgrensVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7bd8eea8-77a9-4007-bd66-a33afeacb8e3](https://data.crow.nl/imbor/def/7bd8eea8-77a9-4007-bd66-a33afeacb8e3) |
+    | skos:exactMatch |  |
 
 
 ### enum_KruispuntVerschijningsvorm
@@ -15307,7 +15633,8 @@ De enumeratie enum_KruispuntVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/77cb88f8-83eb-4e74-94da-6f1587159a76](https://data.crow.nl/imbor/def/77cb88f8-83eb-4e74-94da-6f1587159a76) |
+    | skos:exactMatch |  |
 
 
 ### enum_KunstobjectTypeCollectie
@@ -15345,7 +15672,8 @@ De enumeratie enum_KunstobjectTypeCollectie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/025d94d4-8049-4a79-bc33-27862737d1b3](https://data.crow.nl/imbor/def/025d94d4-8049-4a79-bc33-27862737d1b3) |
+    | skos:exactMatch |  |
 
 
 ### enum_KunstobjectVerschijningsvorm
@@ -15390,7 +15718,8 @@ De enumeratie enum_KunstobjectVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/fe102307-23a7-4f05-9584-908ddb4ebba3](https://data.crow.nl/imbor/def/fe102307-23a7-4f05-9584-908ddb4ebba3) |
+    | skos:exactMatch |  |
 
 
 ### enum_KunststofverhardingVerschijningsvorm
@@ -15436,7 +15765,8 @@ De enumeratie enum_KunststofverhardingVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/25722d20-b4ce-40ac-b7a1-2a5956554c15](https://data.crow.nl/imbor/def/25722d20-b4ce-40ac-b7a1-2a5956554c15) |
+    | skos:exactMatch |  |
 
 
 ### enum_KunststofverhardingVulmateriaalKunstgras
@@ -15475,7 +15805,8 @@ De enumeratie enum_KunststofverhardingVulmateriaalKunstgras heeft de volgende ke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e13b0b5e-6109-40f8-b566-2251c6bf1594](https://data.crow.nl/imbor/def/e13b0b5e-6109-40f8-b566-2251c6bf1594) |
+    | skos:exactMatch |  |
 
 
 ### enum_KunstwerkdeelSoort
@@ -15514,7 +15845,8 @@ De enumeratie enum_KunstwerkdeelSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KunstwerkSoort
@@ -15575,7 +15907,8 @@ De enumeratie enum_KunstwerkSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_KunstwerkTypeAfsluiting
@@ -15617,7 +15950,8 @@ De enumeratie enum_KunstwerkTypeAfsluiting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c5a8e033-73b4-4710-a5dd-137f6cb18d85](https://data.crow.nl/imbor/def/c5a8e033-73b4-4710-a5dd-137f6cb18d85) |
+    | skos:exactMatch |  |
 
 
 ### enum_KunstwerkVorm
@@ -15653,7 +15987,8 @@ De enumeratie enum_KunstwerkVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a3e0f2cc-696b-4070-b3f6-9ef1dc9117fc](https://data.crow.nl/imbor/def/a3e0f2cc-696b-4070-b3f6-9ef1dc9117fc) |
+    | skos:exactMatch |  |
 
 
 ### enum_LaadpleinVerschijningsvorm
@@ -15688,7 +16023,8 @@ De enumeratie enum_LaadpleinVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/27044d53-88e7-46d3-a3cf-24f391906ac9](https://data.crow.nl/imbor/def/27044d53-88e7-46d3-a3cf-24f391906ac9) |
+    | skos:exactMatch |  |
 
 
 ### enum_LaadportaalVerschijningsvorm
@@ -15723,7 +16059,8 @@ De enumeratie enum_LaadportaalVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a73d54cc-d05d-4157-9129-1746ad983794](https://data.crow.nl/imbor/def/a73d54cc-d05d-4157-9129-1746ad983794) |
+    | skos:exactMatch |  |
 
 
 ### enum_LaadpuntTypeLaadinfrastructuur
@@ -15758,7 +16095,8 @@ De enumeratie enum_LaadpuntTypeLaadinfrastructuur heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/325c8bb1-e472-40ff-b474-fb789ce3ca7c](https://data.crow.nl/imbor/def/325c8bb1-e472-40ff-b474-fb789ce3ca7c) |
+    | skos:exactMatch |  |
 
 
 ### enum_LaadpuntTypeLaadpunt
@@ -15794,7 +16132,8 @@ De enumeratie enum_LaadpuntTypeLaadpunt heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c90d631d-a2a4-4e11-a0c8-2d78636236b8](https://data.crow.nl/imbor/def/c90d631d-a2a4-4e11-a0c8-2d78636236b8) |
+    | skos:exactMatch |  |
 
 
 ### enum_LaadpuntVerschijningsvorm
@@ -15833,7 +16172,8 @@ De enumeratie enum_LaadpuntVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c1dd6eb8-58b0-4f4c-8c3f-0a7248bbfdce](https://data.crow.nl/imbor/def/c1dd6eb8-58b0-4f4c-8c3f-0a7248bbfdce) |
+    | skos:exactMatch |  |
 
 
 ### enum_LandschappelijkGebiedVerschijningsvorm
@@ -15875,7 +16215,8 @@ De enumeratie enum_LandschappelijkGebiedVerschijningsvorm heeft de volgende kenm
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0ab7bc3c-da96-41c1-8c0b-dcc6c2d06cb2](https://data.crow.nl/imbor/def/0ab7bc3c-da96-41c1-8c0b-dcc6c2d06cb2) |
+    | skos:exactMatch |  |
 
 
 ### enum_LeidingOntgravingsmethode
@@ -15912,7 +16253,8 @@ De enumeratie enum_LeidingOntgravingsmethode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4997ab88-1846-4af4-b91c-8fb8179e1f49](https://data.crow.nl/imbor/def/4997ab88-1846-4af4-b91c-8fb8179e1f49) |
+    | skos:exactMatch |  |
 
 
 ### enum_LichtbronLampvoettype
@@ -15968,7 +16310,8 @@ De enumeratie enum_LichtbronLampvoettype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e71ccc0f-bd70-4854-9011-2dfc87e962fa](https://data.crow.nl/imbor/def/e71ccc0f-bd70-4854-9011-2dfc87e962fa) |
+    | skos:exactMatch |  |
 
 
 ### enum_LichtbronOptieksoort
@@ -16003,7 +16346,8 @@ De enumeratie enum_LichtbronOptieksoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c8b73ba2-4dec-4ce3-be7b-ea0e65fe2d7b](https://data.crow.nl/imbor/def/c8b73ba2-4dec-4ce3-be7b-ea0e65fe2d7b) |
+    | skos:exactMatch |  |
 
 
 ### enum_LichtbronRemplacegroep
@@ -16037,7 +16381,8 @@ De enumeratie enum_LichtbronRemplacegroep heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_LichtbronSoort
@@ -16072,7 +16417,8 @@ De enumeratie enum_LichtbronSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_LichtsturingAansturingsprotocol
@@ -16110,7 +16456,8 @@ De enumeratie enum_LichtsturingAansturingsprotocol heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f412becf-9cd0-4df4-bdac-e460af916205](https://data.crow.nl/imbor/def/f412becf-9cd0-4df4-bdac-e460af916205) |
+    | skos:exactMatch |  |
 
 
 ### enum_LichtsturingIntelligentie
@@ -16145,7 +16492,8 @@ De enumeratie enum_LichtsturingIntelligentie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b4299645-c8c9-4c3a-a9ef-b81626e13962](https://data.crow.nl/imbor/def/b4299645-c8c9-4c3a-a9ef-b81626e13962) |
+    | skos:exactMatch |  |
 
 
 ### enum_LichtsturingInterneSensor
@@ -16183,7 +16531,8 @@ De enumeratie enum_LichtsturingInterneSensor heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a9eb4b42-41b7-4f3a-9d85-afc9f4106a64](https://data.crow.nl/imbor/def/a9eb4b42-41b7-4f3a-9d85-afc9f4106a64) |
+    | skos:exactMatch |  |
 
 
 ### enum_LichtsturingProtocolNaarCommunicatiemodule
@@ -16220,7 +16569,8 @@ De enumeratie enum_LichtsturingProtocolNaarCommunicatiemodule heeft de volgende 
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2b8600c0-d6c1-4339-9db6-5e5278dc1285](https://data.crow.nl/imbor/def/2b8600c0-d6c1-4339-9db6-5e5278dc1285) |
+    | skos:exactMatch |  |
 
 
 ### enum_LijnmarkeringMarkeringToepassing
@@ -16274,7 +16624,8 @@ De enumeratie enum_LijnmarkeringMarkeringToepassing heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/df60140f-710b-4247-aafd-c84c3e6b39e2](https://data.crow.nl/imbor/def/df60140f-710b-4247-aafd-c84c3e6b39e2) |
+    | skos:exactMatch |  |
 
 
 ### enum_LijnmarkeringVerschijningsvorm
@@ -16311,7 +16662,8 @@ De enumeratie enum_LijnmarkeringVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5e42cbe1-8c13-4848-b5af-eec9dc97eb1f](https://data.crow.nl/imbor/def/5e42cbe1-8c13-4848-b5af-eec9dc97eb1f) |
+    | skos:exactMatch |  |
 
 
 ### enum_LoofbosVerschijningsvorm
@@ -16346,7 +16698,8 @@ De enumeratie enum_LoofbosVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0cad6e67-e052-46e0-890c-834153ddb039](https://data.crow.nl/imbor/def/0cad6e67-e052-46e0-890c-834153ddb039) |
+    | skos:exactMatch |  |
 
 
 ### enum_MarkeringSoort
@@ -16381,7 +16734,8 @@ De enumeratie enum_MarkeringSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_MarkeringspaalSoort
@@ -16428,7 +16782,8 @@ De enumeratie enum_MarkeringspaalSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_MastSoort
@@ -16467,7 +16822,8 @@ De enumeratie enum_MastSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_MatrixbordBordcode
@@ -16507,7 +16863,8 @@ De enumeratie enum_MatrixbordBordcode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/55fc2f78-9879-4512-8030-b8ad663293a8](https://data.crow.nl/imbor/def/55fc2f78-9879-4512-8030-b8ad663293a8) |
+    | skos:exactMatch |  |
 
 
 ### enum_MechanischeafsluiterSoort
@@ -16547,7 +16904,8 @@ De enumeratie enum_MechanischeafsluiterSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_MechanischeAfsluiterStandaardAfsluiterstand
@@ -16582,7 +16940,8 @@ De enumeratie enum_MechanischeAfsluiterStandaardAfsluiterstand heeft de volgende
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/StandaardAfsluiterstandColl](http://data.gwsw.nl/1.6/totaal/StandaardAfsluiterstandColl) |
+    | skos:exactMatch |  |
 
 
 ### enum_MeldpaalSoort
@@ -16621,7 +16980,8 @@ De enumeratie enum_MeldpaalSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_MoerasVerschijningsvorm
@@ -16657,7 +17017,8 @@ De enumeratie enum_MoerasVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/19514662-b72e-42b8-9aad-4b598186831a](https://data.crow.nl/imbor/def/19514662-b72e-42b8-9aad-4b598186831a) |
+    | skos:exactMatch |  |
 
 
 ### enum_MuurSoort
@@ -16695,7 +17056,8 @@ De enumeratie enum_MuurSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_NatuurgebiedVerschijningsvorm
@@ -16736,7 +17098,8 @@ De enumeratie enum_NatuurgebiedVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/483f1e83-0e10-4e94-8d89-641cc41720ca](https://data.crow.nl/imbor/def/483f1e83-0e10-4e94-8d89-641cc41720ca) |
+    | skos:exactMatch |  |
 
 
 ### enum_NatuurlijkGraslandVerschijningsvorm
@@ -16796,7 +17159,8 @@ De enumeratie enum_NatuurlijkGraslandVerschijningsvorm heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5416e0a1-485f-43b4-8b66-76cd4da24d7a](https://data.crow.nl/imbor/def/5416e0a1-485f-43b4-8b66-76cd4da24d7a) |
+    | skos:exactMatch |  |
 
 
 ### enum_NatuurlijkSpeeltoestelVerschijningsvorm
@@ -16833,7 +17197,8 @@ De enumeratie enum_NatuurlijkSpeeltoestelVerschijningsvorm heeft de volgende ken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/49fd77ea-dc35-4d40-865e-545853f581e0](https://data.crow.nl/imbor/def/49fd77ea-dc35-4d40-865e-545853f581e0) |
+    | skos:exactMatch |  |
 
 
 ### enum_NestkastVerschijningsvorm
@@ -16871,7 +17236,8 @@ De enumeratie enum_NestkastVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ecae2880-1d37-4949-b590-d698fd06f034](https://data.crow.nl/imbor/def/ecae2880-1d37-4949-b590-d698fd06f034) |
+    | skos:exactMatch |  |
 
 
 ### enum_NummeraanduidingVerschijningsvorm
@@ -16906,7 +17272,8 @@ De enumeratie enum_NummeraanduidingVerschijningsvorm heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/39066c48-7d44-48de-b95d-d18244c80fba](https://data.crow.nl/imbor/def/39066c48-7d44-48de-b95d-d18244c80fba) |
+    | skos:exactMatch |  |
 
 
 ### enum_NutsaansluitingVerschijningsvorm
@@ -16941,7 +17308,8 @@ De enumeratie enum_NutsaansluitingVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/477145b2-f508-4e07-8696-1c43bdb981b1](https://data.crow.nl/imbor/def/477145b2-f508-4e07-8696-1c43bdb981b1) |
+    | skos:exactMatch |  |
 
 
 ### enum_ObstakelbeveiligerVerschijningsvorm
@@ -16976,7 +17344,8 @@ De enumeratie enum_ObstakelbeveiligerVerschijningsvorm heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/504d8535-f031-4e4a-a4b4-a17b189c8baa](https://data.crow.nl/imbor/def/504d8535-f031-4e4a-a4b4-a17b189c8baa) |
+    | skos:exactMatch |  |
 
 
 ### enum_OeverzwaluwwandVerschijningsvorm
@@ -17011,7 +17380,8 @@ De enumeratie enum_OeverzwaluwwandVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/60d7d58c-4a28-4c29-9adb-fbc28b2927b9](https://data.crow.nl/imbor/def/60d7d58c-4a28-4c29-9adb-fbc28b2927b9) |
+    | skos:exactMatch |  |
 
 
 ### enum_OnbegroeidterreindeelSoort
@@ -17048,7 +17418,8 @@ De enumeratie enum_OnbegroeidterreindeelSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_OnderlichtVerschijningsvorm
@@ -17091,7 +17462,8 @@ De enumeratie enum_OnderlichtVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f4c0d7bc-68df-49e2-a2c6-1082d100d069](https://data.crow.nl/imbor/def/f4c0d7bc-68df-49e2-a2c6-1082d100d069) |
+    | skos:exactMatch |  |
 
 
 ### enum_OntspanningsventielSoort
@@ -17126,7 +17498,8 @@ De enumeratie enum_OntspanningsventielSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_OnverhardVerschijningsvorm
@@ -17163,7 +17536,8 @@ De enumeratie enum_OnverhardVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8220a46f-e5c1-41d3-a0c3-51c9284ea974](https://data.crow.nl/imbor/def/8220a46f-e5c1-41d3-a0c3-51c9284ea974) |
+    | skos:exactMatch |  |
 
 
 ### enum_OpenbareRuimteVerschijningsvorm
@@ -17199,7 +17573,8 @@ De enumeratie enum_OpenbareRuimteVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1fd105e5-240c-4f22-930d-d213df86273c](https://data.crow.nl/imbor/def/1fd105e5-240c-4f22-930d-d213df86273c) |
+    | skos:exactMatch |  |
 
 
 ### enum_OpenbouwwerkSoort
@@ -17237,7 +17612,8 @@ De enumeratie enum_OpenbouwwerkSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_OpenleidingSoort
@@ -17276,7 +17652,8 @@ De enumeratie enum_OpenleidingSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_OplaadpaalTypeSchakeling
@@ -17310,7 +17687,8 @@ De enumeratie enum_OplaadpaalTypeSchakeling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_OplaadpaalVerschijningsvorm
@@ -17345,7 +17723,8 @@ De enumeratie enum_OplaadpaalVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/cd29b202-53de-4274-a647-f5264852084e](https://data.crow.nl/imbor/def/cd29b202-53de-4274-a647-f5264852084e) |
+    | skos:exactMatch |  |
 
 
 ### enum_OppervlaktewaterBevaarbaarheidklasse
@@ -17399,7 +17778,8 @@ De enumeratie enum_OppervlaktewaterBevaarbaarheidklasse heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/96855297-c02b-473d-9307-4a2f23dc60a5](https://data.crow.nl/imbor/def/96855297-c02b-473d-9307-4a2f23dc60a5) |
+    | skos:exactMatch |  |
 
 
 ### enum_OppervlaktewaterSoort
@@ -17437,7 +17817,8 @@ De enumeratie enum_OppervlaktewaterSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_OppervlaktewaterTypeWaterbodem
@@ -17473,7 +17854,8 @@ De enumeratie enum_OppervlaktewaterTypeWaterbodem heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7e38021e-436e-4fa8-ba7c-005d211e34e0](https://data.crow.nl/imbor/def/7e38021e-436e-4fa8-ba7c-005d211e34e0) |
+    | skos:exactMatch |  |
 
 
 ### enum_OpslagtankVerschijningsvorm
@@ -17508,7 +17890,8 @@ De enumeratie enum_OpslagtankVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/53c5fcfc-d1b6-48d4-97c5-bf5a4f77f419](https://data.crow.nl/imbor/def/53c5fcfc-d1b6-48d4-97c5-bf5a4f77f419) |
+    | skos:exactMatch |  |
 
 
 ### enum_OpstelplaatsVerschijningsvorm
@@ -17546,7 +17929,8 @@ De enumeratie enum_OpstelplaatsVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8f4e7126-30a4-4ebe-ab75-9112e516bec7](https://data.crow.nl/imbor/def/8f4e7126-30a4-4ebe-ab75-9112e516bec7) |
+    | skos:exactMatch |  |
 
 
 ### enum_OpzetstukVerschijningsvorm
@@ -17585,7 +17969,8 @@ De enumeratie enum_OpzetstukVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/bcf8738c-b431-4dce-b02f-d4e76278d734](https://data.crow.nl/imbor/def/bcf8738c-b431-4dce-b02f-d4e76278d734) |
+    | skos:exactMatch |  |
 
 
 ### enum_OudVervoersmiddelVerschijningsvorm
@@ -17621,7 +18006,8 @@ De enumeratie enum_OudVervoersmiddelVerschijningsvorm heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8900caee-07dc-4f29-a02d-f8486b1b8f85](https://data.crow.nl/imbor/def/8900caee-07dc-4f29-a02d-f8486b1b8f85) |
+    | skos:exactMatch |  |
 
 
 ### enum_OverkluizingSoort
@@ -17655,7 +18041,8 @@ De enumeratie enum_OverkluizingSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_OVvoorzieningSoort
@@ -17693,7 +18080,8 @@ De enumeratie enum_OVvoorzieningSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_PaalBotsklasse
@@ -17734,7 +18122,8 @@ De enumeratie enum_PaalBotsklasse heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/154d50a8-51a7-4a2b-aaae-26063a1aa17a](https://data.crow.nl/imbor/def/154d50a8-51a7-4a2b-aaae-26063a1aa17a) |
+    | skos:exactMatch |  |
 
 
 ### enum_PaalconstructieVoetconstructie
@@ -17773,7 +18162,8 @@ De enumeratie enum_PaalconstructieVoetconstructie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/f6726b5d-b374-48e2-8088-1c039d80f733](https://data.crow.nl/imbor/def/f6726b5d-b374-48e2-8088-1c039d80f733) |
+    | skos:exactMatch |  |
 
 
 ### enum_PaalconstructieVorm
@@ -17816,7 +18206,8 @@ De enumeratie enum_PaalconstructieVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/cd35b053-71f2-45a2-ab5b-e41c033a56a2](https://data.crow.nl/imbor/def/cd35b053-71f2-45a2-ab5b-e41c033a56a2) |
+    | skos:exactMatch |  |
 
 
 ### enum_PaalSoort
@@ -17859,7 +18250,8 @@ De enumeratie enum_PaalSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_ParkeervakVerschijningsvorm
@@ -17904,7 +18296,8 @@ De enumeratie enum_ParkeervakVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3fbd9f51-ac1e-4a5b-a6b9-46da5e013fd1](https://data.crow.nl/imbor/def/3fbd9f51-ac1e-4a5b-a6b9-46da5e013fd1) |
+    | skos:exactMatch |  |
 
 
 ### enum_PeilbuisVerschijningsvorm
@@ -17939,7 +18332,8 @@ De enumeratie enum_PeilbuisVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/679dade7-82ee-49e3-baf7-8af05783f2f7](https://data.crow.nl/imbor/def/679dade7-82ee-49e3-baf7-8af05783f2f7) |
+    | skos:exactMatch |  |
 
 
 ### enum_PeilgebiedVerschijningsvorm
@@ -17975,7 +18369,8 @@ De enumeratie enum_PeilgebiedVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b434fbdd-5a10-4f44-a185-ef7bd1408dcc](https://data.crow.nl/imbor/def/b434fbdd-5a10-4f44-a185-ef7bd1408dcc) |
+    | skos:exactMatch |  |
 
 
 ### enum_PermanentwaterSoort
@@ -18014,7 +18409,8 @@ De enumeratie enum_PermanentwaterSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_PlantenbakVerschijningsvorm
@@ -18060,7 +18456,8 @@ De enumeratie enum_PlantenbakVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/eebac451-b354-47fa-842c-a6069cf6da85](https://data.crow.nl/imbor/def/eebac451-b354-47fa-842c-a6069cf6da85) |
+    | skos:exactMatch |  |
 
 
 ### enum_PlantenVerschijningsvorm
@@ -18105,7 +18502,8 @@ De enumeratie enum_PlantenVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e47ccd4f-61fa-4054-8ac2-550c57e7416b](https://data.crow.nl/imbor/def/e47ccd4f-61fa-4054-8ac2-550c57e7416b) |
+    | skos:exactMatch |  |
 
 
 ### enum_PompSoort
@@ -18147,7 +18545,8 @@ De enumeratie enum_PompSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_PortaalVerschijningsvorm
@@ -18182,7 +18581,8 @@ De enumeratie enum_PortaalVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/87218732-22b3-43b4-af43-960bdf33c6d0](https://data.crow.nl/imbor/def/87218732-22b3-43b4-af43-960bdf33c6d0) |
+    | skos:exactMatch |  |
 
 
 ### enum_ProjectProjectstatus
@@ -18220,7 +18620,8 @@ De enumeratie enum_ProjectProjectstatus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/12e96e2f-e36b-4143-8252-ff103521f563](https://data.crow.nl/imbor/def/12e96e2f-e36b-4143-8252-ff103521f563) |
+    | skos:exactMatch |  |
 
 
 ### enum_ProjectVerschijningsvorm
@@ -18264,7 +18665,8 @@ De enumeratie enum_ProjectVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d286af7c-8ab3-4246-8c0f-c84efd69ac47](https://data.crow.nl/imbor/def/d286af7c-8ab3-4246-8c0f-c84efd69ac47) |
+    | skos:exactMatch |  |
 
 
 ### enum_PutBodemprofiel
@@ -18301,7 +18703,8 @@ De enumeratie enum_PutBodemprofiel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/BodemprofielColl](http://data.gwsw.nl/1.6/totaal/BodemprofielColl) |
+    | skos:exactMatch |  |
 
 
 ### enum_PutMaaiveldschematisering
@@ -18337,7 +18740,8 @@ De enumeratie enum_PutMaaiveldschematisering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/MaaiveldschematiseringColl](http://data.gwsw.nl/1.6/totaal/MaaiveldschematiseringColl) |
+    | skos:exactMatch |  |
 
 
 ### enum_PutSoort
@@ -18399,7 +18803,8 @@ De enumeratie enum_PutSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_PutVorm
@@ -18435,7 +18840,8 @@ De enumeratie enum_PutVorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/299a0186-0e48-4336-8967-a590bdfa2b5a](https://data.crow.nl/imbor/def/299a0186-0e48-4336-8967-a590bdfa2b5a) |
+    | skos:exactMatch |  |
 
 
 ### enum_RakZijde
@@ -18472,7 +18878,8 @@ De enumeratie enum_RakZijde heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/925161f4-94ad-4148-badd-ee4818260fc4](https://data.crow.nl/imbor/def/925161f4-94ad-4148-badd-ee4818260fc4) |
+    | skos:exactMatch |  |
 
 
 ### enum_ReclamebordVerschijningsvorm
@@ -18510,7 +18917,8 @@ De enumeratie enum_ReclamebordVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/15963a4c-07dd-4b17-94bf-eec2169925c5](https://data.crow.nl/imbor/def/15963a4c-07dd-4b17-94bf-eec2169925c5) |
+    | skos:exactMatch |  |
 
 
 ### enum_ReduceringVerschijningsvorm
@@ -18545,7 +18953,8 @@ De enumeratie enum_ReduceringVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/80122fcc-7387-4254-b789-a1f7babec45a](https://data.crow.nl/imbor/def/80122fcc-7387-4254-b789-a1f7babec45a) |
+    | skos:exactMatch |  |
 
 
 ### enum_ReliëfzoneVerschijningsvorm
@@ -18586,7 +18995,8 @@ De enumeratie enum_ReliëfzoneVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/dae6e516-da00-4060-ad9e-10d499097ddf](https://data.crow.nl/imbor/def/dae6e516-da00-4060-ad9e-10d499097ddf) |
+    | skos:exactMatch |  |
 
 
 ### enum_ReparatieTypeReparatie
@@ -18627,7 +19037,8 @@ De enumeratie enum_ReparatieTypeReparatie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d039d253-cecf-4ccc-a91c-bac42c088535](https://data.crow.nl/imbor/def/d039d253-cecf-4ccc-a91c-bac42c088535) |
+    | skos:exactMatch |  |
 
 
 ### enum_ReservoirSoort
@@ -18672,7 +19083,8 @@ De enumeratie enum_ReservoirSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_ReëelObjectBeheerafspraak
@@ -18706,7 +19118,8 @@ De enumeratie enum_ReëelObjectBeheerafspraak heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_RietlandVerschijningsvorm
@@ -18742,7 +19155,8 @@ De enumeratie enum_RietlandVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e1a12237-cce0-480d-bd88-ec0f23c7dc8f](https://data.crow.nl/imbor/def/e1a12237-cce0-480d-bd88-ec0f23c7dc8f) |
+    | skos:exactMatch |  |
 
 
 ### enum_RijbaanVerschijningsvorm
@@ -18781,7 +19195,8 @@ De enumeratie enum_RijbaanVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/cf55c084-849b-425e-92e9-4ecf8c9c87e7](https://data.crow.nl/imbor/def/cf55c084-849b-425e-92e9-4ecf8c9c87e7) |
+    | skos:exactMatch |  |
 
 
 ### enum_RioolleidingSoort
@@ -18818,7 +19233,8 @@ De enumeratie enum_RioolleidingSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_RioolputSoort
@@ -18869,7 +19285,8 @@ De enumeratie enum_RioolputSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_RioolwaterzuiveringsleidingVerschijningsvorm
@@ -18917,7 +19334,8 @@ De enumeratie enum_RioolwaterzuiveringsleidingVerschijningsvorm heeft de volgend
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8524b785-ab0b-430d-8b87-eb55e967f6a4](https://data.crow.nl/imbor/def/8524b785-ab0b-430d-8b87-eb55e967f6a4) |
+    | skos:exactMatch |  |
 
 
 ### enum_RuimteVerschijningsvorm
@@ -18969,7 +19387,8 @@ De enumeratie enum_RuimteVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/58b64997-0f2b-47ef-86f2-00f497c76659](https://data.crow.nl/imbor/def/58b64997-0f2b-47ef-86f2-00f497c76659) |
+    | skos:exactMatch |  |
 
 
 ### enum_ScheepvaartbordBordcode
@@ -19114,7 +19533,8 @@ De enumeratie enum_ScheepvaartbordBordcode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/52a732f0-574a-4a61-801e-d6c4fb57924b](https://data.crow.nl/imbor/def/52a732f0-574a-4a61-801e-d6c4fb57924b) |
+    | skos:exactMatch |  |
 
 
 ### enum_ScheepvaartbordVerschijningsvorm
@@ -19155,7 +19575,8 @@ De enumeratie enum_ScheepvaartbordVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3e053ca1-30ec-4bf8-910f-232716100631](https://data.crow.nl/imbor/def/3e053ca1-30ec-4bf8-910f-232716100631) |
+    | skos:exactMatch |  |
 
 
 ### enum_ScheepvaartseinVerschijningsvorm
@@ -19191,7 +19612,8 @@ De enumeratie enum_ScheepvaartseinVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7cafd7c4-0dd3-4855-9e50-f66bea7c1e5f](https://data.crow.nl/imbor/def/7cafd7c4-0dd3-4855-9e50-f66bea7c1e5f) |
+    | skos:exactMatch |  |
 
 
 ### enum_ScheidingSoort
@@ -19228,7 +19650,8 @@ De enumeratie enum_ScheidingSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_SchommelVerschijningsvorm
@@ -19275,7 +19698,8 @@ De enumeratie enum_SchommelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/daa9ac05-d8af-4922-a2ee-d447c0869200](https://data.crow.nl/imbor/def/daa9ac05-d8af-4922-a2ee-d447c0869200) |
+    | skos:exactMatch |  |
 
 
 ### enum_SensorMeeteenheid
@@ -19325,7 +19749,8 @@ De enumeratie enum_SensorMeeteenheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/06e691e9-bd30-43b5-939b-199a376e83c4](https://data.crow.nl/imbor/def/06e691e9-bd30-43b5-939b-199a376e83c4) |
+    | skos:exactMatch |  |
 
 
 ### enum_SensorMeetfrequentie
@@ -19365,7 +19790,8 @@ De enumeratie enum_SensorMeetfrequentie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/129e62ce-e4d1-4612-9d6e-6dae7f5bcd6e](https://data.crow.nl/imbor/def/129e62ce-e4d1-4612-9d6e-6dae7f5bcd6e) |
+    | skos:exactMatch |  |
 
 
 ### enum_SensorSoort
@@ -19413,7 +19839,8 @@ De enumeratie enum_SensorSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_SifonOnderhoudsregime
@@ -19447,7 +19874,8 @@ De enumeratie enum_SifonOnderhoudsregime heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_SkatevoorzieningVerschijningsvorm
@@ -19508,7 +19936,8 @@ De enumeratie enum_SkatevoorzieningVerschijningsvorm heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/66b8b156-b8e6-44cd-b167-5dbf01b9a363](https://data.crow.nl/imbor/def/66b8b156-b8e6-44cd-b167-5dbf01b9a363) |
+    | skos:exactMatch |  |
 
 
 ### enum_SlagboominstallatieVerschijningsvorm
@@ -19545,7 +19974,8 @@ De enumeratie enum_SlagboominstallatieVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d7a44503-8616-4960-9415-a2bd07501f28](https://data.crow.nl/imbor/def/d7a44503-8616-4960-9415-a2bd07501f28) |
+    | skos:exactMatch |  |
 
 
 ### enum_SlootVerschijningsvorm
@@ -19596,7 +20026,8 @@ De enumeratie enum_SlootVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5007b34b-3266-4a2c-8283-0d48293eb445](https://data.crow.nl/imbor/def/5007b34b-3266-4a2c-8283-0d48293eb445) |
+    | skos:exactMatch |  |
 
 
 ### enum_SlotVerschijningsvorm
@@ -19632,7 +20063,8 @@ De enumeratie enum_SlotVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b9241f2d-f8d5-4dc9-9ca9-d99e1ee59e4f](https://data.crow.nl/imbor/def/b9241f2d-f8d5-4dc9-9ca9-d99e1ee59e4f) |
+    | skos:exactMatch |  |
 
 
 ### enum_SluisdeurVerschijningsvorm
@@ -19672,7 +20104,8 @@ De enumeratie enum_SluisdeurVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/bca0c890-e1df-4345-a72b-00d1b8fb14a0](https://data.crow.nl/imbor/def/bca0c890-e1df-4345-a72b-00d1b8fb14a0) |
+    | skos:exactMatch |  |
 
 
 ### enum_SluisSoort
@@ -19713,7 +20146,8 @@ De enumeratie enum_SluisSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_SociaalSpelVerschijningsvorm
@@ -19774,7 +20208,8 @@ De enumeratie enum_SociaalSpelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/40ba92bf-bb51-40f9-b9f6-4aec6e97b8bb](https://data.crow.nl/imbor/def/40ba92bf-bb51-40f9-b9f6-4aec6e97b8bb) |
+    | skos:exactMatch |  |
 
 
 ### enum_SolitairePlantVerschijningsvorm
@@ -19809,7 +20244,8 @@ De enumeratie enum_SolitairePlantVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c14fb381-9b79-4012-9e28-2d9fbbdcc9e6](https://data.crow.nl/imbor/def/c14fb381-9b79-4012-9e28-2d9fbbdcc9e6) |
+    | skos:exactMatch |  |
 
 
 ### enum_SpeelhuisVerschijningsvorm
@@ -19861,7 +20297,8 @@ De enumeratie enum_SpeelhuisVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e32eb465-1245-40b9-8aa9-f151aa0ddc6e](https://data.crow.nl/imbor/def/e32eb465-1245-40b9-8aa9-f151aa0ddc6e) |
+    | skos:exactMatch |  |
 
 
 ### enum_SpeelterreinSoort
@@ -19913,7 +20350,8 @@ De enumeratie enum_SpeelterreinSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_SpoorverkeerruimteSoort
@@ -19947,7 +20385,8 @@ De enumeratie enum_SpoorverkeerruimteSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_SportcombinatietoestelVerschijningsvorm
@@ -20003,7 +20442,8 @@ De enumeratie enum_SportcombinatietoestelVerschijningsvorm heeft de volgende ken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/095fd5db-2bb5-43e6-88d2-f5a139419d81](https://data.crow.nl/imbor/def/095fd5db-2bb5-43e6-88d2-f5a139419d81) |
+    | skos:exactMatch |  |
 
 
 ### enum_SportEnSpelregelbordVerschijningsvorm
@@ -20042,7 +20482,8 @@ De enumeratie enum_SportEnSpelregelbordVerschijningsvorm heeft de volgende kenme
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8f883dd1-727b-4dca-891c-e7d38cd32511](https://data.crow.nl/imbor/def/8f883dd1-727b-4dca-891c-e7d38cd32511) |
+    | skos:exactMatch |  |
 
 
 ### enum_SportterreinSoort
@@ -20081,7 +20522,8 @@ De enumeratie enum_SportterreinSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_SporttoestelSoort
@@ -20123,7 +20565,8 @@ De enumeratie enum_SporttoestelSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_SportveldGebruiksvorm
@@ -20162,7 +20605,8 @@ De enumeratie enum_SportveldGebruiksvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9de62880-9c75-4b59-b518-cd3de8d96664](https://data.crow.nl/imbor/def/9de62880-9c75-4b59-b518-cd3de8d96664) |
+    | skos:exactMatch |  |
 
 
 ### enum_SportveldSoort
@@ -20228,7 +20672,8 @@ De enumeratie enum_SportveldSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_SportvoorzieningSoort
@@ -20268,7 +20713,8 @@ De enumeratie enum_SportvoorzieningSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_SpringtoestelVerschijningsvorm
@@ -20307,7 +20753,8 @@ De enumeratie enum_SpringtoestelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d9776413-98fc-4dc7-91ba-aceec9ddcc03](https://data.crow.nl/imbor/def/d9776413-98fc-4dc7-91ba-aceec9ddcc03) |
+    | skos:exactMatch |  |
 
 
 ### enum_StaafmathekVerschijningsvorm
@@ -20342,7 +20789,8 @@ De enumeratie enum_StaafmathekVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b19ab39a-db45-4d70-86fd-3544139a89c1](https://data.crow.nl/imbor/def/b19ab39a-db45-4d70-86fd-3544139a89c1) |
+    | skos:exactMatch |  |
 
 
 ### enum_StedelijkwaterleidingSoort
@@ -20386,7 +20834,8 @@ De enumeratie enum_StedelijkwaterleidingSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_StedelijkWaterleidingVoegmateriaal
@@ -20429,7 +20878,8 @@ De enumeratie enum_StedelijkWaterleidingVoegmateriaal heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/60fa6e1e-7130-476c-86b3-b5806cbde44d](https://data.crow.nl/imbor/def/60fa6e1e-7130-476c-86b3-b5806cbde44d) |
+    | skos:exactMatch |  |
 
 
 ### enum_SteigerVerschijningsvorm
@@ -20464,7 +20914,8 @@ De enumeratie enum_SteigerVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/441629f5-7712-4f22-9af9-382dbe60a97b](https://data.crow.nl/imbor/def/441629f5-7712-4f22-9af9-382dbe60a97b) |
+    | skos:exactMatch |  |
 
 
 ### enum_StormankerVerschijningsvorm
@@ -20499,7 +20950,8 @@ De enumeratie enum_StormankerVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e5d005b2-2c06-426c-abcb-36bf76fccd15](https://data.crow.nl/imbor/def/e5d005b2-2c06-426c-abcb-36bf76fccd15) |
+    | skos:exactMatch |  |
 
 
 ### enum_StraatmeubilairSoort
@@ -20589,7 +21041,8 @@ De enumeratie enum_StraatmeubilairSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_StraatnaambordBordcode
@@ -20672,7 +21125,8 @@ De enumeratie enum_StraatnaambordBordcode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/92886557-a93a-4eff-8f0c-a5cc47fee733](https://data.crow.nl/imbor/def/92886557-a93a-4eff-8f0c-a5cc47fee733) |
+    | skos:exactMatch |  |
 
 
 ### enum_StrookVerschijningsvorm
@@ -20740,7 +21194,8 @@ De enumeratie enum_StrookVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ee61672a-ffb5-42f4-b5b5-f632c5df15b6](https://data.crow.nl/imbor/def/ee61672a-ffb5-42f4-b5b5-f632c5df15b6) |
+    | skos:exactMatch |  |
 
 
 ### enum_StruikrozenVerschijningsvorm
@@ -20776,7 +21231,8 @@ De enumeratie enum_StruikrozenVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1e00cee3-81b7-460d-b63d-88898c9ab924](https://data.crow.nl/imbor/def/1e00cee3-81b7-460d-b63d-88898c9ab924) |
+    | skos:exactMatch |  |
 
 
 ### enum_StuwSoort
@@ -20827,7 +21283,8 @@ De enumeratie enum_StuwSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_SymboolmarkeringVerschijningsvorm
@@ -20914,7 +21371,8 @@ De enumeratie enum_SymboolmarkeringVerschijningsvorm heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9116425e-f7d5-43cd-a3f5-25c407c29a32](https://data.crow.nl/imbor/def/9116425e-f7d5-43cd-a3f5-25c407c29a32) |
+    | skos:exactMatch |  |
 
 
 ### enum_TafeltennistafelVerschijningsvorm
@@ -20949,7 +21407,8 @@ De enumeratie enum_TafeltennistafelVerschijningsvorm heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3bc287f3-fef6-4626-ba2e-ddd2695b5bfe](https://data.crow.nl/imbor/def/3bc287f3-fef6-4626-ba2e-ddd2695b5bfe) |
+    | skos:exactMatch |  |
 
 
 ### enum_TekstmarkeringVerschijningsvorm
@@ -20998,7 +21457,8 @@ De enumeratie enum_TekstmarkeringVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/410ad96a-fa8d-4148-8e4f-c90a259db5a7](https://data.crow.nl/imbor/def/410ad96a-fa8d-4148-8e4f-c90a259db5a7) |
+    | skos:exactMatch |  |
 
 
 ### enum_ThermischePijpleidingVerschijningsvorm
@@ -21036,7 +21496,8 @@ De enumeratie enum_ThermischePijpleidingVerschijningsvorm heeft de volgende kenm
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/709a1003-8128-4c3e-8ae7-d792142544b1](https://data.crow.nl/imbor/def/709a1003-8128-4c3e-8ae7-d792142544b1) |
+    | skos:exactMatch |  |
 
 
 ### enum_ToegangspoortVerschijningsvorm
@@ -21073,7 +21534,8 @@ De enumeratie enum_ToegangspoortVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/154e4d11-dcb5-4391-b417-535f755fe1e7](https://data.crow.nl/imbor/def/154e4d11-dcb5-4391-b417-535f755fe1e7) |
+    | skos:exactMatch |  |
 
 
 ### enum_ToiletvoorzieningSoort
@@ -21111,7 +21573,8 @@ De enumeratie enum_ToiletvoorzieningSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_TransportleidingSoort
@@ -21152,7 +21615,8 @@ De enumeratie enum_TransportleidingSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_TunneldeelSoort
@@ -21186,7 +21650,8 @@ De enumeratie enum_TunneldeelSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_TunnelgangVerschijningsvorm
@@ -21223,7 +21688,8 @@ De enumeratie enum_TunnelgangVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/937c6eb2-287e-49f6-8325-beb0cdba51f0](https://data.crow.nl/imbor/def/937c6eb2-287e-49f6-8325-beb0cdba51f0) |
+    | skos:exactMatch |  |
 
 
 ### enum_TunnelVerschijningsvorm
@@ -21263,7 +21729,8 @@ De enumeratie enum_TunnelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/e07d3598-09fb-4906-9bf6-11ce743bf90f](https://data.crow.nl/imbor/def/e07d3598-09fb-4906-9bf6-11ce743bf90f) |
+    | skos:exactMatch |  |
 
 
 ### enum_UithouderUithouderconstructie
@@ -21298,7 +21765,8 @@ De enumeratie enum_UithouderUithouderconstructie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b7eb4adc-2d4b-4be0-ae4a-6ec3a789dccd](https://data.crow.nl/imbor/def/b7eb4adc-2d4b-4be0-ae4a-6ec3a789dccd) |
+    | skos:exactMatch |  |
 
 
 ### enum_UithouderVerschijningsvorm
@@ -21344,7 +21812,8 @@ De enumeratie enum_UithouderVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/18779e16-6076-4cc4-980f-5af5c26e138e](https://data.crow.nl/imbor/def/18779e16-6076-4cc4-980f-5af5c26e138e) |
+    | skos:exactMatch |  |
 
 
 ### enum_UitklimvoorzieningVerschijningsvorm
@@ -21381,7 +21850,8 @@ De enumeratie enum_UitklimvoorzieningVerschijningsvorm heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/aab3f529-0da5-48a2-ba52-051517c81eab](https://data.crow.nl/imbor/def/aab3f529-0da5-48a2-ba52-051517c81eab) |
+    | skos:exactMatch |  |
 
 
 ### enum_UitlaatconstructieSoort
@@ -21417,7 +21887,8 @@ De enumeratie enum_UitlaatconstructieSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_UtiliteitsnetVerschijningsvorm
@@ -21452,7 +21923,8 @@ De enumeratie enum_UtiliteitsnetVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ac905078-60d6-4cf8-a3d9-fb2be0b70820](https://data.crow.nl/imbor/def/ac905078-60d6-4cf8-a3d9-fb2be0b70820) |
+    | skos:exactMatch |  |
 
 
 ### enum_VasteBrugVerschijningsvorm
@@ -21495,7 +21967,8 @@ De enumeratie enum_VasteBrugVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/985459f8-3dff-46a1-9070-6c8575e25e5f](https://data.crow.nl/imbor/def/985459f8-3dff-46a1-9070-6c8575e25e5f) |
+    | skos:exactMatch |  |
 
 
 ### enum_VeerVerschijningsvorm
@@ -21531,7 +22004,8 @@ De enumeratie enum_VeerVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6a2e91d6-e387-4699-b8dd-080396cfa08f](https://data.crow.nl/imbor/def/6a2e91d6-e387-4699-b8dd-080396cfa08f) |
+    | skos:exactMatch |  |
 
 
 ### enum_VegetatiedakVerschijningsvorm
@@ -21567,7 +22041,8 @@ De enumeratie enum_VegetatiedakVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2dfb7f53-1784-4238-8820-622ff6d444be](https://data.crow.nl/imbor/def/2dfb7f53-1784-4238-8820-622ff6d444be) |
+    | skos:exactMatch |  |
 
 
 ### enum_VegetatieobjectSoort
@@ -21606,7 +22081,8 @@ De enumeratie enum_VegetatieobjectSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_VeiligheidsvoorzieningSoort
@@ -21648,7 +22124,8 @@ De enumeratie enum_VeiligheidsvoorzieningSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_VerankeringVerschijningsvorm
@@ -21687,7 +22164,8 @@ De enumeratie enum_VerankeringVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/98fb9b03-19d8-4ea5-bcdc-af3fb132104a](https://data.crow.nl/imbor/def/98fb9b03-19d8-4ea5-bcdc-af3fb132104a) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerbindingszoneVerschijningsvorm
@@ -21729,7 +22207,8 @@ De enumeratie enum_VerbindingszoneVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5f0dd913-00ea-4965-9670-16c6d595013f](https://data.crow.nl/imbor/def/5f0dd913-00ea-4965-9670-16c6d595013f) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerblijfsobjectFeitelijkGebruik
@@ -21783,7 +22262,8 @@ De enumeratie enum_VerblijfsobjectFeitelijkGebruik heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3e5c8890-dd50-4deb-8421-1a599b5a6b41](https://data.crow.nl/imbor/def/3e5c8890-dd50-4deb-8421-1a599b5a6b41) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerblijfsobjectFeitelijkGebruikGedetailleerd
@@ -21837,7 +22317,8 @@ De enumeratie enum_VerblijfsobjectFeitelijkGebruikGedetailleerd heeft de volgend
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/bfe6e719-b83c-47f7-bfb9-1db9cf51bc29](https://data.crow.nl/imbor/def/bfe6e719-b83c-47f7-bfb9-1db9cf51bc29) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerblijfsobjectGebruiksdoel
@@ -21881,7 +22362,8 @@ De enumeratie enum_VerblijfsobjectGebruiksdoel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/46239e16-5048-473b-b958-564167256b4a](https://data.crow.nl/imbor/def/46239e16-5048-473b-b958-564167256b4a) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerblindingsweringVerschijningsvorm
@@ -21916,7 +22398,8 @@ De enumeratie enum_VerblindingsweringVerschijningsvorm heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/2afe55f6-c933-4139-9975-e6555f757bf2](https://data.crow.nl/imbor/def/2afe55f6-c933-4139-9975-e6555f757bf2) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerhardingBGTObjecttype
@@ -21952,7 +22435,8 @@ De enumeratie enum_VerhardingBGTObjecttype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3fbc42fc-9136-4528-b3a3-a52c056c3047](https://data.crow.nl/imbor/def/3fbc42fc-9136-4528-b3a3-a52c056c3047) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerhardingGeoFunctie
@@ -22012,7 +22496,8 @@ De enumeratie enum_VerhardingGeoFunctie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/799bcebc-2eee-4591-9d46-cf73988046f9](https://data.crow.nl/imbor/def/799bcebc-2eee-4591-9d46-cf73988046f9) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerhardingTypeRijstrook
@@ -22075,7 +22560,8 @@ De enumeratie enum_VerhardingTypeRijstrook heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/d4b0e2a3-48d2-426c-b489-ad7991384c58](https://data.crow.nl/imbor/def/d4b0e2a3-48d2-426c-b489-ad7991384c58) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerkeersaansluitingVerschijningsvorm
@@ -22112,7 +22598,8 @@ De enumeratie enum_VerkeersaansluitingVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/50fb67a7-fdff-46b3-93ee-8c23c7902967](https://data.crow.nl/imbor/def/50fb67a7-fdff-46b3-93ee-8c23c7902967) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerkeersbordBordcode
@@ -23079,7 +23566,8 @@ De enumeratie enum_VerkeersbordBordcode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b94246d0-c583-49c3-b7f8-994793329b87](https://data.crow.nl/imbor/def/b94246d0-c583-49c3-b7f8-994793329b87) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerkeersbordVerschijningsvorm
@@ -23125,7 +23613,8 @@ De enumeratie enum_VerkeersbordVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c06d08e7-945a-4cb5-b228-62152f8bf3c3](https://data.crow.nl/imbor/def/c06d08e7-945a-4cb5-b228-62152f8bf3c3) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerkeersdrempelOntwerpsnelheidsklasse
@@ -23162,7 +23651,8 @@ De enumeratie enum_VerkeersdrempelOntwerpsnelheidsklasse heeft de volgende kenme
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3055ff73-2be3-4d46-876d-cba62b3e69f7](https://data.crow.nl/imbor/def/3055ff73-2be3-4d46-876d-cba62b3e69f7) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerkeersdrempelVerschijningsvorm
@@ -23200,7 +23690,8 @@ De enumeratie enum_VerkeersdrempelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4f1b03f1-3f52-4a0c-9efe-744a7361bfc3](https://data.crow.nl/imbor/def/4f1b03f1-3f52-4a0c-9efe-744a7361bfc3) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerkeerseilandVerschijningsvorm
@@ -23235,7 +23726,8 @@ De enumeratie enum_VerkeerseilandVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1b2a2e03-dc8f-4412-b10d-87bf01ab2954](https://data.crow.nl/imbor/def/1b2a2e03-dc8f-4412-b10d-87bf01ab2954) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerkeersknooppuntVerschijningsvorm
@@ -23270,7 +23762,8 @@ De enumeratie enum_VerkeersknooppuntVerschijningsvorm heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c1133309-2013-4581-ab1e-9741c3af6d95](https://data.crow.nl/imbor/def/c1133309-2013-4581-ab1e-9741c3af6d95) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerkeerslantaarnVerschijningsvorm
@@ -23307,7 +23800,8 @@ De enumeratie enum_VerkeerslantaarnVerschijningsvorm heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c28dc59c-6ec0-4abc-a3f7-710443b1ac40](https://data.crow.nl/imbor/def/c28dc59c-6ec0-4abc-a3f7-710443b1ac40) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerkeerslichtSoort
@@ -23348,7 +23842,8 @@ De enumeratie enum_VerkeerslichtSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_VerkeerszoneVerschijningsvorm
@@ -23394,7 +23889,8 @@ De enumeratie enum_VerkeerszoneVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b87e39bb-b1c4-4193-9485-9ba197e51fc2](https://data.crow.nl/imbor/def/b87e39bb-b1c4-4193-9485-9ba197e51fc2) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerkeerszuilBordcode
@@ -23430,7 +23926,8 @@ De enumeratie enum_VerkeerszuilBordcode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1d57ffb4-0ecd-488a-b091-7924a777f739](https://data.crow.nl/imbor/def/1d57ffb4-0ecd-488a-b091-7924a777f739) |
+    | skos:exactMatch |  |
 
 
 ### enum_VerzamelplaatsVerschijningsvorm
@@ -23467,7 +23964,8 @@ De enumeratie enum_VerzamelplaatsVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/7d868431-9bc7-4409-9d2f-d27f86b734ff](https://data.crow.nl/imbor/def/7d868431-9bc7-4409-9d2f-d27f86b734ff) |
+    | skos:exactMatch |  |
 
 
 ### enum_ViaductVerschijningsvorm
@@ -23502,7 +24000,8 @@ De enumeratie enum_ViaductVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/06d5a7ff-e7d0-4c38-867a-a1749133048e](https://data.crow.nl/imbor/def/06d5a7ff-e7d0-4c38-867a-a1749133048e) |
+    | skos:exactMatch |  |
 
 
 ### enum_VijverVerschijningsvorm
@@ -23539,7 +24038,8 @@ De enumeratie enum_VijverVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/9eb8c3ae-4e9c-425b-a472-2b62608b5031](https://data.crow.nl/imbor/def/9eb8c3ae-4e9c-425b-a472-2b62608b5031) |
+    | skos:exactMatch |  |
 
 
 ### enum_VirtueleruimteSoort
@@ -23614,7 +24114,8 @@ De enumeratie enum_VirtueleruimteSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_VispassageSoort
@@ -23653,7 +24154,8 @@ De enumeratie enum_VispassageSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_VlakmarkeringMarkeringToepassing
@@ -23694,7 +24196,8 @@ De enumeratie enum_VlakmarkeringMarkeringToepassing heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c39d6cd5-9627-4c8d-8b63-4ccf2de8b372](https://data.crow.nl/imbor/def/c39d6cd5-9627-4c8d-8b63-4ccf2de8b372) |
+    | skos:exactMatch |  |
 
 
 ### enum_VlakmarkeringVerschijningsvorm
@@ -23734,7 +24237,8 @@ De enumeratie enum_VlakmarkeringVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ffb1e0c0-7bb2-4147-aabb-2a09923e4073](https://data.crow.nl/imbor/def/ffb1e0c0-7bb2-4147-aabb-2a09923e4073) |
+    | skos:exactMatch |  |
 
 
 ### enum_VoegovergangVerschijningsvorm
@@ -23779,7 +24283,8 @@ De enumeratie enum_VoegovergangVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4a373865-33c4-414f-ba76-64cc3d2e1117](https://data.crow.nl/imbor/def/4a373865-33c4-414f-ba76-64cc3d2e1117) |
+    | skos:exactMatch |  |
 
 
 ### enum_VoetgangerslichtVerschijningsvorm
@@ -23815,7 +24320,8 @@ De enumeratie enum_VoetgangerslichtVerschijningsvorm heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6acd5626-119f-4353-943f-207c10c83a25](https://data.crow.nl/imbor/def/6acd5626-119f-4353-943f-207c10c83a25) |
+    | skos:exactMatch |  |
 
 
 ### enum_VoetpadAan-OfVrijliggend
@@ -23850,7 +24356,8 @@ De enumeratie enum_VoetpadAan-OfVrijliggend heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/1863535c-e24b-4ac0-bb3a-b3ab10d2f1ad](https://data.crow.nl/imbor/def/1863535c-e24b-4ac0-bb3a-b3ab10d2f1ad) |
+    | skos:exactMatch |  |
 
 
 ### enum_VoetpadVerschijningsvorm
@@ -23888,7 +24395,8 @@ De enumeratie enum_VoetpadVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/8e2a1a6b-b9f2-4d9e-84e4-26ea69d00318](https://data.crow.nl/imbor/def/8e2a1a6b-b9f2-4d9e-84e4-26ea69d00318) |
+    | skos:exactMatch |  |
 
 
 ### enum_VogeltilVerschijningsvorm
@@ -23923,7 +24431,8 @@ De enumeratie enum_VogeltilVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b8549207-380b-4073-ab3c-26156ab592de](https://data.crow.nl/imbor/def/b8549207-380b-4073-ab3c-26156ab592de) |
+    | skos:exactMatch |  |
 
 
 ### enum_VoorschakelapparaatDimaansturing
@@ -23970,7 +24479,8 @@ De enumeratie enum_VoorschakelapparaatDimaansturing heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/25c00047-d34f-4aba-a2dd-dd5edf14c8e7](https://data.crow.nl/imbor/def/25c00047-d34f-4aba-a2dd-dd5edf14c8e7) |
+    | skos:exactMatch |  |
 
 
 ### enum_VoorschakelapparaatVerschijningsvorm
@@ -24006,7 +24516,8 @@ De enumeratie enum_VoorschakelapparaatVerschijningsvorm heeft de volgende kenmer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6ffac9c3-f3ff-40c0-ac10-0fdca4385f42](https://data.crow.nl/imbor/def/6ffac9c3-f3ff-40c0-ac10-0fdca4385f42) |
+    | skos:exactMatch |  |
 
 
 ### enum_VrijvervalrioolleidingSoort
@@ -24049,7 +24560,8 @@ De enumeratie enum_VrijvervalrioolleidingSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_VuilvangReinigingsfrequentie
@@ -24090,7 +24602,8 @@ De enumeratie enum_VuilvangReinigingsfrequentie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/487b138f-9e14-4d0b-b7c6-b8f08c79f176](https://data.crow.nl/imbor/def/487b138f-9e14-4d0b-b7c6-b8f08c79f176) |
+    | skos:exactMatch |  |
 
 
 ### enum_VuilvangroosterTypeVervuiling
@@ -24137,7 +24650,8 @@ De enumeratie enum_VuilvangroosterTypeVervuiling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [http://data.gwsw.nl/1.6/totaal/TypeVervuilingColl](http://data.gwsw.nl/1.6/totaal/TypeVervuilingColl) |
+    | skos:exactMatch |  |
 
 
 ### enum_VuilvangVerschijningsvorm
@@ -24173,7 +24687,8 @@ De enumeratie enum_VuilvangVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3778611a-f6b4-44e5-9da8-7040804479d6](https://data.crow.nl/imbor/def/3778611a-f6b4-44e5-9da8-7040804479d6) |
+    | skos:exactMatch |  |
 
 
 ### enum_WaarschuwingshekBordcode
@@ -24218,7 +24733,8 @@ De enumeratie enum_WaarschuwingshekBordcode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/673b4208-70f2-4ed0-be0c-987800d1987a](https://data.crow.nl/imbor/def/673b4208-70f2-4ed0-be0c-987800d1987a) |
+    | skos:exactMatch |  |
 
 
 ### enum_WaarschuwingslichtVerschijningsvorm
@@ -24256,7 +24772,8 @@ De enumeratie enum_WaarschuwingslichtVerschijningsvorm heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/5cdea67a-dca7-4cb0-b3bc-5547bf3e5892](https://data.crow.nl/imbor/def/5cdea67a-dca7-4cb0-b3bc-5547bf3e5892) |
+    | skos:exactMatch |  |
 
 
 ### enum_WandSoort
@@ -24290,7 +24807,8 @@ De enumeratie enum_WandSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_WarmtebronTypeGeothermie
@@ -24326,7 +24844,8 @@ De enumeratie enum_WarmtebronTypeGeothermie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/912d3985-44bb-4630-9df9-2badf585fcfc](https://data.crow.nl/imbor/def/912d3985-44bb-4630-9df9-2badf585fcfc) |
+    | skos:exactMatch |  |
 
 
 ### enum_WarmtebronVerschijningsvorm
@@ -24363,7 +24882,8 @@ De enumeratie enum_WarmtebronVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/93c309c8-ef97-4d63-ae1c-68244515096d](https://data.crow.nl/imbor/def/93c309c8-ef97-4d63-ae1c-68244515096d) |
+    | skos:exactMatch |  |
 
 
 ### enum_WarmtepompVerschijningsvorm
@@ -24398,7 +24918,8 @@ De enumeratie enum_WarmtepompVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/a9ffb343-bc7d-4879-a578-9c87c48735fd](https://data.crow.nl/imbor/def/a9ffb343-bc7d-4879-a578-9c87c48735fd) |
+    | skos:exactMatch |  |
 
 
 ### enum_WarmtewisselaarVerschijningsvorm
@@ -24433,7 +24954,8 @@ De enumeratie enum_WarmtewisselaarVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/94b108c6-5a4d-4206-8a33-06c2d29b4e9f](https://data.crow.nl/imbor/def/94b108c6-5a4d-4206-8a33-06c2d29b4e9f) |
+    | skos:exactMatch |  |
 
 
 ### enum_WaterbeheergebiedSoort
@@ -24481,7 +25003,8 @@ De enumeratie enum_WaterbeheergebiedSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_WatergangBreedteklasseWatergang
@@ -24518,7 +25041,8 @@ De enumeratie enum_WatergangBreedteklasseWatergang heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c42427f3-40c0-4c79-a031-f6ed5a1510e8](https://data.crow.nl/imbor/def/c42427f3-40c0-4c79-a031-f6ed5a1510e8) |
+    | skos:exactMatch |  |
 
 
 ### enum_WatergangDimensioneringWerkbreedte
@@ -24556,7 +25080,8 @@ De enumeratie enum_WatergangDimensioneringWerkbreedte heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c5f3ff18-315b-4d02-b7de-784dd82ff645](https://data.crow.nl/imbor/def/c5f3ff18-315b-4d02-b7de-784dd82ff645) |
+    | skos:exactMatch |  |
 
 
 ### enum_WatergangSchouwwijze
@@ -24591,7 +25116,8 @@ De enumeratie enum_WatergangSchouwwijze heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/30e5aee9-7834-4589-87ae-c7f94e7a274b](https://data.crow.nl/imbor/def/30e5aee9-7834-4589-87ae-c7f94e7a274b) |
+    | skos:exactMatch |  |
 
 
 ### enum_WatergangSoort
@@ -24631,7 +25157,8 @@ De enumeratie enum_WatergangSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_WatergangTypeWatergang
@@ -24667,7 +25194,8 @@ De enumeratie enum_WatergangTypeWatergang heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/21d6932c-5022-4e82-9f2e-08627c4bfacb](https://data.crow.nl/imbor/def/21d6932c-5022-4e82-9f2e-08627c4bfacb) |
+    | skos:exactMatch |  |
 
 
 ### enum_WaterinrichtingsobjectSoort
@@ -24716,7 +25244,8 @@ De enumeratie enum_WaterinrichtingsobjectSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_WaterkeringVerschijningsvorm
@@ -24755,7 +25284,8 @@ De enumeratie enum_WaterkeringVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/45a4aef9-a185-4652-ab7f-da9148a42f6d](https://data.crow.nl/imbor/def/45a4aef9-a185-4652-ab7f-da9148a42f6d) |
+    | skos:exactMatch |  |
 
 
 ### enum_WaterniveaumeterVerschijningsvorm
@@ -24790,7 +25320,8 @@ De enumeratie enum_WaterniveaumeterVerschijningsvorm heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/ff09d757-289e-4dc3-8681-a6bdbb64f3e0](https://data.crow.nl/imbor/def/ff09d757-289e-4dc3-8681-a6bdbb64f3e0) |
+    | skos:exactMatch |  |
 
 
 ### enum_WaterslagvoorzieningSoort
@@ -24825,7 +25356,8 @@ De enumeratie enum_WaterslagvoorzieningSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_WaterspeeltoestelVerschijningsvorm
@@ -24885,7 +25417,8 @@ De enumeratie enum_WaterspeeltoestelVerschijningsvorm heeft de volgende kenmerke
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/3064ac88-a86e-4cd5-a87e-b43120dae45b](https://data.crow.nl/imbor/def/3064ac88-a86e-4cd5-a87e-b43120dae45b) |
+    | skos:exactMatch |  |
 
 
 ### enum_WaterZoutgehalte
@@ -24924,7 +25457,8 @@ De enumeratie enum_WaterZoutgehalte heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/4632088b-6c85-4426-a89f-aa8f23b40fee](https://data.crow.nl/imbor/def/4632088b-6c85-4426-a89f-aa8f23b40fee) |
+    | skos:exactMatch |  |
 
 
 ### enum_WegbermVerschijningsvorm
@@ -24960,7 +25494,8 @@ De enumeratie enum_WegbermVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b8d517fc-c458-4b59-afe0-0f231d342a3a](https://data.crow.nl/imbor/def/b8d517fc-c458-4b59-afe0-0f231d342a3a) |
+    | skos:exactMatch |  |
 
 
 ### enum_WegennetVerschijningsvorm
@@ -24999,7 +25534,8 @@ De enumeratie enum_WegennetVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/725ef42d-84c8-4fc2-9d0a-969bb506d26a](https://data.crow.nl/imbor/def/725ef42d-84c8-4fc2-9d0a-969bb506d26a) |
+    | skos:exactMatch |  |
 
 
 ### enum_WeginrichtingsobjectSoort
@@ -25049,7 +25585,8 @@ De enumeratie enum_WeginrichtingsobjectSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_WegknoopVerschijningsvorm
@@ -25088,7 +25625,8 @@ De enumeratie enum_WegknoopVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/349193c3-e37a-4450-8b66-6439974dd1ac](https://data.crow.nl/imbor/def/349193c3-e37a-4450-8b66-6439974dd1ac) |
+    | skos:exactMatch |  |
 
 
 ### enum_WegSoort
@@ -25128,7 +25666,8 @@ De enumeratie enum_WegSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_WegVerschijningsvorm
@@ -25179,7 +25718,8 @@ De enumeratie enum_WegVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/bf86855c-e30b-4005-bacf-7e5683b531dd](https://data.crow.nl/imbor/def/bf86855c-e30b-4005-bacf-7e5683b531dd) |
+    | skos:exactMatch |  |
 
 
 ### enum_WegWegindeling
@@ -25219,7 +25759,8 @@ De enumeratie enum_WegWegindeling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/0f846c5c-4bf6-4236-8550-3104c98f9fd1](https://data.crow.nl/imbor/def/0f846c5c-4bf6-4236-8550-3104c98f9fd1) |
+    | skos:exactMatch |  |
 
 
 ### enum_WildspiegelVerschijningsvorm
@@ -25256,7 +25797,8 @@ De enumeratie enum_WildspiegelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/6254895f-89d9-4ffc-8722-0520c6f0bcaf](https://data.crow.nl/imbor/def/6254895f-89d9-4ffc-8722-0520c6f0bcaf) |
+    | skos:exactMatch |  |
 
 
 ### enum_WinterverblijfVerschijningsvorm
@@ -25291,7 +25833,8 @@ De enumeratie enum_WinterverblijfVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/375460e9-46f0-4506-a764-81b7d273db5a](https://data.crow.nl/imbor/def/375460e9-46f0-4506-a764-81b7d273db5a) |
+    | skos:exactMatch |  |
 
 
 ### enum_WiptoestelVerschijningsvorm
@@ -25348,7 +25891,8 @@ De enumeratie enum_WiptoestelVerschijningsvorm heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/aad89fa6-9a76-474c-b973-264f7fb923da](https://data.crow.nl/imbor/def/aad89fa6-9a76-474c-b973-264f7fb923da) |
+    | skos:exactMatch |  |
 
 
 ### enum_ZandspeeltoestelVerschijningsvorm
@@ -25401,7 +25945,8 @@ De enumeratie enum_ZandspeeltoestelVerschijningsvorm heeft de volgende kenmerken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/c35c6dbf-b211-43c4-8011-c74576b462ff](https://data.crow.nl/imbor/def/c35c6dbf-b211-43c4-8011-c74576b462ff) |
+    | skos:exactMatch |  |
 
 
 ### enum_ZitelementSoort
@@ -25440,7 +25985,8 @@ De enumeratie enum_ZitelementSoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### enum_Bereikbaarheid-InformatieBereikbaarheidGedetailleerd
@@ -25514,7 +26060,8 @@ De enumeratie enum_Bereikbaarheid-InformatieBereikbaarheidGedetailleerd heeft de
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/29a8096e-91dc-4056-afff-d56df4d52ae7](https://data.crow.nl/imbor/def/29a8096e-91dc-4056-afff-d56df4d52ae7) |
+    | skos:exactMatch |  |
 
 
 ### enum_ModaliteitInformatieModaliteit
@@ -25570,7 +26117,8 @@ De enumeratie enum_ModaliteitInformatieModaliteit heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/b7321883-e796-4aec-afd0-b67c4664a295](https://data.crow.nl/imbor/def/b7321883-e796-4aec-afd0-b67c4664a295) |
+    | skos:exactMatch |  |
 
 
 ### enum_Monument-InformatieTypeMonument
@@ -25608,6 +26156,7 @@ De enumeratie enum_Monument-InformatieTypeMonument heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass | [https://data.crow.nl/imbor/def/84dcd71c-3cef-4e26-8057-54a3d5c19924](https://data.crow.nl/imbor/def/84dcd71c-3cef-4e26-8057-54a3d5c19924) |
+    | skos:exactMatch |  |
 
 

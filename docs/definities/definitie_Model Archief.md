@@ -71,7 +71,8 @@ Het model 'Model Archief' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6c992a39-ca0b-4d4c-b749-fe8167af540d](https://gemmaonline.nl/index.php/GEMMA/id-6c992a39-ca0b-4d4c-b749-fe8167af540d) |
     | gemma_definitie | (officieel) verzoek, iets (officieel) vragen aan een bevoegde macht. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanvraag
 
@@ -107,7 +108,8 @@ Attributen van objecttype Aanvraag
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6b072b67-e13f-422e-9e5c-068deb532aad](https://gemmaonline.nl/index.php/GEMMA/id-6b072b67-e13f-422e-9e5c-068deb532aad) |
     | gemma_definitie | De bewaarplaats van belangrijke gegevens die zijn vastgelegd in documentvorm alsook de verzameling van documenten die voor een bepaald doel vervaardigd zijn. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Archief
 
@@ -146,7 +148,8 @@ Attributen van objecttype Archief
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Archiefcategorie
 
@@ -184,7 +187,8 @@ Attributen van objecttype Archiefcategorie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7b7d7585-b081-4bcc-a39e-cf6b3803799a](https://gemmaonline.nl/index.php/GEMMA/id-7b7d7585-b081-4bcc-a39e-cf6b3803799a) |
     | gemma_definitie | Bijeengebrachte informatie, ongeacht het medium, die wordt gecreëerd, ontvangen en gearchiveerd door een bureau, een instelling, een organisatie of een individu met het oog op het nakomen van wettelijke verplichtingen of het uitvoeren van zakelijke transacties.(AAT) |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q3494271](http://www.wikidata.org/entity/Q3494271) |
 
 Attributen van objecttype Archiefstuk
 
@@ -225,7 +229,8 @@ Attributen van objecttype Archiefstuk
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3335a028-e7f5-44a7-9afc-a80ba0214eb6](https://gemmaonline.nl/index.php/GEMMA/id-3335a028-e7f5-44a7-9afc-a80ba0214eb6) |
     | gemma_definitie | De persoon die verantwoordelijk is voor de inhoud van een (digitaal) document |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Auteur
 
@@ -262,7 +267,8 @@ Attributen van objecttype Auteur
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b8e4973e-2137-4bc5-8dc0-60041201a8aa](https://gemmaonline.nl/index.php/GEMMA/id-b8e4973e-2137-4bc5-8dc0-60041201a8aa) |
     | gemma_definitie | Een persoon die iemand of iets bezoekt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bezoeker
 
@@ -297,7 +303,8 @@ Attributen van objecttype Bezoeker
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-28b74cdd-2459-4a6e-ba6d-813ac7b9b811](https://gemmaonline.nl/index.php/GEMMA/id-28b74cdd-2459-4a6e-ba6d-813ac7b9b811) |
     | gemma_definitie | Plaats waar iets bewaard wordt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q9158768](http://www.wikidata.org/entity/Q9158768) |
 
 Attributen van objecttype Depot
 
@@ -334,7 +341,8 @@ Attributen van objecttype Depot
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype DigitaalBestand
 
@@ -373,7 +381,8 @@ Attributen van objecttype DigitaalBestand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Indeling
 
@@ -412,7 +421,8 @@ Attributen van objecttype Indeling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Index
 
@@ -449,7 +459,8 @@ Attributen van objecttype Index
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kast
 
@@ -485,7 +496,8 @@ Attributen van objecttype Kast
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b4652813-e293-416c-9ff0-c254fcd6fd83](https://gemmaonline.nl/index.php/GEMMA/id-b4652813-e293-416c-9ff0-c254fcd6fd83) |
     | gemma_definitie | De bevoegdheid om gegevens te raadplegen, bepaalde plaatsen te betreden of een bepaalde taak uit te oefenen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Nadere Toegang
 
@@ -520,7 +532,8 @@ Attributen van objecttype Nadere Toegang
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ordeningsschema
 
@@ -557,7 +570,8 @@ Attributen van objecttype Ordeningsschema
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Plank
 
@@ -593,7 +607,8 @@ Attributen van objecttype Plank
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-be17bc1c-f653-4b92-8f97-9e9219502be5](https://gemmaonline.nl/index.php/GEMMA/id-be17bc1c-f653-4b92-8f97-9e9219502be5) |
     | gemma_definitie | Een rechthebbende is iemand die rechten heeft op een goed. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rechthebbende
 
@@ -628,7 +643,8 @@ Attributen van objecttype Rechthebbende
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stelling
 
@@ -664,7 +680,8 @@ Attributen van objecttype Stelling
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0d7e9bb5-b865-4599-aa6d-6cac9fd2185b](https://gemmaonline.nl/index.php/GEMMA/id-0d7e9bb5-b865-4599-aa6d-6cac9fd2185b) |
     | gemma_definitie | Iemand die iets op de markt brengt; iemand die iets uitgeeft |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitgever
 
@@ -699,7 +716,8 @@ Attributen van objecttype Uitgever
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1291195](http://www.wikidata.org/entity/Q1291195) |
 
 Attributen van objecttype Vindplaats
 

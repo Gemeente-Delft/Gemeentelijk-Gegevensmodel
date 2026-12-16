@@ -69,7 +69,8 @@ Het model 'Model Samenwerkomgeving' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Samenwerkomgeving
 
@@ -111,7 +112,8 @@ Attributen van objecttype Samenwerkomgeving
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Team
 
@@ -149,7 +151,8 @@ Attributen van objecttype Team
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kanaal
 
@@ -186,7 +189,8 @@ Attributen van objecttype Kanaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Chatbericht
 
@@ -224,7 +228,8 @@ Attributen van objecttype Chatbericht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Teamlid
 
@@ -262,7 +267,8 @@ Attributen van objecttype Teamlid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Teamlidmaatschap
 
@@ -299,7 +305,8 @@ Attributen van objecttype Teamlidmaatschap
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Mailbox
 
@@ -335,7 +342,8 @@ Attributen van objecttype Mailbox
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Emailbericht
 
@@ -373,7 +381,8 @@ Attributen van objecttype Emailbericht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AgendaItem
 
@@ -412,7 +421,8 @@ Attributen van objecttype AgendaItem
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Teamtaak
 
@@ -450,7 +460,8 @@ Attributen van objecttype Teamtaak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bibliotheek
 
@@ -486,7 +497,8 @@ Attributen van objecttype Bibliotheek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bestand
 
@@ -526,7 +538,8 @@ Attributen van objecttype Bestand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lijst
 
@@ -562,7 +575,8 @@ Attributen van objecttype Lijst
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inhoudstype
 
@@ -598,7 +612,8 @@ Attributen van objecttype Inhoudstype
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kolom
 
@@ -635,7 +650,8 @@ Attributen van objecttype Kolom
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Lijstitem
 
@@ -684,6 +700,7 @@ De enumeratie Teamrol heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

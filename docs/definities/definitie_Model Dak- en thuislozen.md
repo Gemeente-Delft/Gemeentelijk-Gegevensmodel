@@ -54,7 +54,8 @@ Het model 'Model Dak- en thuislozen' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q131327](http://www.wikidata.org/entity/Q131327) |
 
 Attributen van objecttype Dakloosheid
 

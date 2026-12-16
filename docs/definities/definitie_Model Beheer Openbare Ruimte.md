@@ -75,7 +75,8 @@ Het model 'Model Beheer Openbare Ruimte' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Actie
 
@@ -110,7 +111,8 @@ Attributen van objecttype Actie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1dc502a7-f60b-4950-92b1-9a7f8cdc471f](https://gemmaonline.nl/index.php/GEMMA/id-1dc502a7-f60b-4950-92b1-9a7f8cdc471f) |
     | gemma_definitie | Het verspreidingsgebied van een een soort, een levensgemeenschap of een biotooptype. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Areaal
 
@@ -146,7 +148,8 @@ Attributen van objecttype Areaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype CROW-Melding
 
@@ -182,7 +185,8 @@ Attributen van objecttype CROW-Melding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f5de1e41-5207-4d9e-a4f8-7889b5c1e2b1](https://gemmaonline.nl/index.php/GEMMA/id-f5de1e41-5207-4d9e-a4f8-7889b5c1e2b1) |
     | gemma_definitie | Abstractie van een fenomeen in de werkelijkheid, dat direct of indirect is geassocieerd met een locatie relatief ten opzichte van de aarde. [NEN 3610:2011] |
     | gemma_toelichting | Bevat een aantal basisgegevens die in alle geo-objecten terugkomen. |
-    
+    | owl:equivalentClass | [http://modellen.geostandaarden.nl/def/nen3610#GeoObject](http://modellen.geostandaarden.nl/def/nen3610#GeoObject) |
+    | skos:exactMatch |  |
 
 Attributen van objecttype IMGeo-object
 
@@ -221,7 +225,8 @@ Attributen van objecttype IMGeo-object
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-cd7b6b9c-3bf7-4c3a-bbde-e72f38d76fe0](https://gemmaonline.nl/index.php/GEMMA/id-cd7b6b9c-3bf7-4c3a-bbde-e72f38d76fe0) |
     | gemma_definitie | Beheerder van grondgrondbeheer., oplossing voor duurzaam landbeheer en voedselproductie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Grondbeheerder
 
@@ -256,7 +261,8 @@ Attributen van objecttype Grondbeheerder
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inspectie
 
@@ -291,7 +297,8 @@ Attributen van objecttype Inspectie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4c80e4c9-5e35-43d8-8438-2860c18949f0](https://gemmaonline.nl/index.php/GEMMA/id-4c80e4c9-5e35-43d8-8438-2860c18949f0) |
     | gemma_definitie | Wijziging in de kadatrale registratie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KadastraleMutatie
 
@@ -326,7 +333,8 @@ Attributen van objecttype KadastraleMutatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d9f93ca7-e915-4c2d-93b8-821e8e2bcae2](https://gemmaonline.nl/index.php/GEMMA/id-d9f93ca7-e915-4c2d-93b8-821e8e2bcae2) |
     | gemma_definitie | zie https://www.raw.nl/zoeken?tag=kwaliteitscatalogus%20openbare%20ruimte |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kwaliteitscatalogus Openbare Ruimte
 
@@ -361,7 +369,8 @@ Attributen van objecttype Kwaliteitscatalogus Openbare Ruimte
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5547cc2e-c193-4d41-a6e2-8f04b5e3cd92](https://gemmaonline.nl/index.php/GEMMA/id-5547cc2e-c193-4d41-a6e2-8f04b5e3cd92) |
     | gemma_definitie | Registratie waarin gebeurtenissen worden bijgehouden. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Logboek
 
@@ -396,7 +405,8 @@ Attributen van objecttype Logboek
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1a89112a-e13c-4c87-a862-e8ec66c01588](https://gemmaonline.nl/index.php/GEMMA/id-1a89112a-e13c-4c87-a862-e8ec66c01588) |
     | gemma_definitie | De betekenisvolle formulering van een waargenomen feit, waaraan een waarde kan worden toegekend |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Melding
 
@@ -442,7 +452,8 @@ Attributen van objecttype Melding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MeldingOngeval
 
@@ -477,7 +488,8 @@ Attributen van objecttype MeldingOngeval
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4e149a77-4fcc-4f4a-ac18-b6655848b5c1](https://gemmaonline.nl/index.php/GEMMA/id-4e149a77-4fcc-4f4a-ac18-b6655848b5c1) |
     | gemma_definitie | Meldingsproces rondom werkzaamheden aan kabels en leidingen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MOOR-melding
 
@@ -522,7 +534,8 @@ Attributen van objecttype MOOR-melding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5bd99108-61d6-4b8f-ab84-dd16011d10db](https://gemmaonline.nl/index.php/GEMMA/id-5bd99108-61d6-4b8f-ab84-dd16011d10db) |
     | gemma_definitie | Vergunning als bedoeld in afdeling 5.1 van de Omgevingswet |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://wetgeving.omgevingswet.overheid.nl/wetgeving/id/concept/Omgevingsvergunning](http://wetgeving.omgevingswet.overheid.nl/wetgeving/id/concept/Omgevingsvergunning) |
 
 Attributen van objecttype Omgevingsvergunning
 
@@ -557,7 +570,8 @@ Attributen van objecttype Omgevingsvergunning
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5b02590d-3c1e-416c-ad2b-9edbef005ba5](https://gemmaonline.nl/index.php/GEMMA/id-5b02590d-3c1e-416c-ad2b-9edbef005ba5) |
     | gemma_definitie | Vorm van wegwerkzaamheid |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opbreking
 
@@ -592,7 +606,8 @@ Attributen van objecttype Opbreking
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-48bc7e60-2a17-4909-b475-b18938e79048](https://gemmaonline.nl/index.php/GEMMA/id-48bc7e60-2a17-4909-b475-b18938e79048) |
     | gemma_definitie | Officieel op papier gesteld verslag met betrekking tot heen MOOR-melding |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Proces-verbaal-MOOR-melding
 
@@ -630,7 +645,8 @@ Attributen van objecttype Proces-verbaal-MOOR-melding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0a945e86-b4f2-45b2-855f-ed9fd0b4dca1](https://gemmaonline.nl/index.php/GEMMA/id-0a945e86-b4f2-45b2-855f-ed9fd0b4dca1) |
     | gemma_definitie | Activiteit om te controleren of de opdrachtnemer aan de afspraken voldoet. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Schouwronde
 
@@ -665,7 +681,8 @@ Attributen van objecttype Schouwronde
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q19977811](http://www.wikidata.org/entity/Q19977811) |
 
 Attributen van objecttype Storing
 
@@ -700,7 +717,8 @@ Attributen van objecttype Storing
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6f57464b-d011-4a75-afe8-a69b543c042b](https://gemmaonline.nl/index.php/GEMMA/id-6f57464b-d011-4a75-afe8-a69b543c042b) |
     | gemma_definitie | Degene die op de bouwlocatie van een project de leiding heeft met betrekking tot de graafwerkzaamheden |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitvoerder Graafwerkzaamheden
 
@@ -750,7 +768,8 @@ De enumeratie CROW-Kwaliteitsniveaus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Energielabel
@@ -789,7 +808,8 @@ De enumeratie Energielabel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Oppervlakte Woning
@@ -829,6 +849,7 @@ De enumeratie Oppervlakte Woning heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

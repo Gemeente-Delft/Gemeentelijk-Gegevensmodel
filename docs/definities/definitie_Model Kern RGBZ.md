@@ -80,7 +80,8 @@ Het model 'Model Kern RGBZ' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7e054df1-48a3-46c3-91a5-5ce10e326f9b](https://gemmaonline.nl/index.php/GEMMA/id-7e054df1-48a3-46c3-91a5-5ce10e326f9b) |
     | gemma_definitie | Reeks opeenvolgend uit te voeren activiteiten die bijdraagt aan een specifiek resultaat, zoals de levering van een product of product of dienst. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q851587](http://www.wikidata.org/entity/Q851587) |
 
 Attributen van objecttype Bedrijfsproces
 
@@ -120,7 +121,8 @@ Attributen van objecttype Bedrijfsproces
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bedrijfsprocestype
 
@@ -156,7 +158,8 @@ Attributen van objecttype Bedrijfsprocestype
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-10d36920-683f-4cb4-84bf-b00ac045674f](https://gemmaonline.nl/index.php/GEMMA/id-10d36920-683f-4cb4-84bf-b00ac045674f) |
     | gemma_definitie | Een na overweging of beraadslaging vastgestelde beslissing voor een individueel of concreet geval. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Besluit
 
@@ -201,7 +204,8 @@ Attributen van objecttype Besluit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Besluittype
 
@@ -245,7 +249,8 @@ Attributen van objecttype Besluittype
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-8cec89b8-6174-42ac-937f-9500bfb8901b](https://gemmaonline.nl/index.php/GEMMA/id-8cec89b8-6174-42ac-937f-9500bfb8901b) |
     | gemma_definitie | het onderhandigen of overboeken van geld in ruil voor goed of dienst |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1148747](http://www.wikidata.org/entity/Q1148747) |
 
 Attributen van objecttype Betaling
 
@@ -284,7 +289,8 @@ Attributen van objecttype Betaling
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-62c91622-cc32-4560-8427-d00101f4847e](https://gemmaonline.nl/index.php/GEMMA/id-62c91622-cc32-4560-8427-d00101f4847e) |
     | gemma_definitie | Een SUBJECT, zijnde een NATUURLIJK PERSOON, NIET-NATUURLIJK PERSOON of VESTIGING, ORGANISATORISCHE EENHEID (binnen een vestiging van de zaak-behandelende niet-natuurlijk persoon), of MEDEWERKER (van die organisatorische eenheid) die een rol kan spelen bij een ZAAK. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Betrokkene
 
@@ -323,7 +329,8 @@ Attributen van objecttype Betrokkene
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Deelproces
 
@@ -360,7 +367,8 @@ Attributen van objecttype Deelproces
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Deelprocestype
 
@@ -396,7 +404,8 @@ Attributen van objecttype Deelprocestype
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-10eaa33f-03bf-42b4-9310-56add2cb5a7b](https://gemmaonline.nl/index.php/GEMMA/id-10eaa33f-03bf-42b4-9310-56add2cb5a7b) |
     | gemma_definitie | Geheel van gegevens met een eigen identiteit ongeacht zijn vorm, met de bijbehorende metadata ontvangen of opgemaakt door een natuurlijke en/of rechtspersoon bij de uitvoering van taken, zijnde een ENKELVOUDIG DOCUMENT of een SAMENGESTELD DOCUMENT. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Document
 
@@ -439,7 +448,8 @@ Attributen van objecttype Document
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Documenttype
 
@@ -480,7 +490,8 @@ Attributen van objecttype Documenttype
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype EnkelvoudigDocument
 
@@ -522,7 +533,8 @@ Attributen van objecttype EnkelvoudigDocument
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ff9366e3-dd65-48ce-9051-9d6b01b2c6db](https://gemmaonline.nl/index.php/GEMMA/id-ff9366e3-dd65-48ce-9051-9d6b01b2c6db) |
     | gemma_definitie | Een door de overheid opgelegde verplichting tot betaling |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Heffing
 
@@ -567,7 +579,8 @@ Attributen van objecttype Heffing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Identificatiekenmerk
 
@@ -605,7 +618,8 @@ Attributen van objecttype Identificatiekenmerk
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a9cb919f-a224-4ab5-9825-40d54104f90d](https://gemmaonline.nl/index.php/GEMMA/id-a9cb919f-a224-4ab5-9825-40d54104f90d) |
     | gemma_definitie | Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden.<br>Hetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, dat zijn alle telefoontjes die werkelijk met een medewerker (of een gedelegeerde) hebben plaatsgevonden (soms zelfs meerdere binnen 1 telefoontje). |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Klantcontact
 
@@ -648,7 +662,8 @@ Attributen van objecttype Klantcontact
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6cc6afe6-e4c6-4e2b-a359-f278b23700db](https://gemmaonline.nl/index.php/GEMMA/id-6cc6afe6-e4c6-4e2b-a359-f278b23700db) |
     | gemma_definitie | Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Medewerker
 
@@ -696,7 +711,8 @@ Attributen van objecttype Medewerker
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f08625cc-cc49-4664-91fa-823b217d333f](https://gemmaonline.nl/index.php/GEMMA/id-f08625cc-cc49-4664-91fa-823b217d333f) |
     | gemma_definitie | Het OBJECT waarop een ZAAK betrekking kan hebben zijnde één of meer voorkomens van de in het RSGB en het RGBZ onderscheiden objecttypen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Object
 
@@ -741,7 +757,8 @@ Attributen van objecttype Object
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5d23eb2c-f115-4526-a1f7-5f2378666ffa](https://gemmaonline.nl/index.php/GEMMA/id-5d23eb2c-f115-4526-a1f7-5f2378666ffa) |
     | gemma_definitie | Aanbod, aanbieding of voorstel van goederen of diensten waarin opgave is gedaan van de prijs. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Offerte
 
@@ -776,7 +793,8 @@ Attributen van objecttype Offerte
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-02f66265-00ae-418d-8d0e-dcbaf36652bb](https://gemmaonline.nl/index.php/GEMMA/id-02f66265-00ae-418d-8d0e-dcbaf36652bb) |
     | gemma_definitie | Het deel van een functioneel afgebakend onderdeel binnen de organisatie dat haar activiteiten uitvoert binnen een VESTIGING VAN ZAAKBEHANDELENDE ORGANISATIE en die verantwoordelijk is voor de behandeling van zaken. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OrganisatorischeEenheid
 
@@ -822,7 +840,8 @@ Attributen van objecttype OrganisatorischeEenheid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SamengesteldDocument
 
@@ -857,7 +876,8 @@ Attributen van objecttype SamengesteldDocument
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-138f7a81-f370-4e0c-9254-d6c7727a338c](https://gemmaonline.nl/index.php/GEMMA/id-138f7a81-f370-4e0c-9254-d6c7727a338c) |
     | gemma_definitie | Een aanduiding van de stand van zaken van een zaak op basis van betekenisvol behaald resultaat voor de initiator van de zaak. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Status
 
@@ -895,7 +915,8 @@ Attributen van objecttype Status
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Statustype
 
@@ -936,7 +957,8 @@ Attributen van objecttype Statustype
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bb257165-3229-4e5f-a24c-524966c748f5](https://gemmaonline.nl/index.php/GEMMA/id-bb257165-3229-4e5f-a24c-524966c748f5) |
     | gemma_definitie | Een VESTIGING van een onderneming of rechtspersoon zijnde de zaakbehandelende organisatie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype VestigingVanZaakbehandelendeOrganisatie
 
@@ -971,7 +993,8 @@ Attributen van objecttype VestigingVanZaakbehandelendeOrganisatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7d5124d4-f23d-432d-ad5a-dc7c1b0fac44](https://gemmaonline.nl/index.php/GEMMA/id-7d5124d4-f23d-432d-ad5a-dc7c1b0fac44) |
     | gemma_definitie | Een samenhangende hoeveelheid werk met een welgedefinieerde aanleiding en een welgedefinieerd eindresultaat, waarvan kwaliteit en doorlooptijd bewaakt moeten worden. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zaak
 
@@ -1029,7 +1052,8 @@ Attributen van objecttype Zaak
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ce925d18-fde7-4bd6-9865-a7030a276a3c](https://gemmaonline.nl/index.php/GEMMA/id-ce925d18-fde7-4bd6-9865-a7030a276a3c) |
     | gemma_definitie | Een samenhangende hoeveelheid werk met een welgedefinieerde aanleiding en een welgedefinieerd eindresultaat, waarvan kwaliteit en doorlooptijd bewaakt moeten worden. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ZAAK - Origineel
 
@@ -1085,7 +1109,8 @@ Attributen van objecttype ZAAK - Origineel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zaaktype
 

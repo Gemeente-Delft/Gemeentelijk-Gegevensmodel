@@ -75,7 +75,8 @@ Het model 'Model Inkoop' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bc6f065d-05c9-454d-a18d-1c0c2a2dfe15](https://gemmaonline.nl/index.php/GEMMA/id-bc6f065d-05c9-454d-a18d-1c0c2a2dfe15) |
     | gemma_definitie | Kan een (enkel of meervoudige) onderhandse aanbesteding, of een nationale of Europese aanbesteding |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q837379](http://www.wikidata.org/entity/Q837379) |
 
 Attributen van objecttype Aanbesteding
 
@@ -121,7 +122,8 @@ Attributen van objecttype Aanbesteding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-686c0af1-67b2-42a4-8690-060705617c13](https://gemmaonline.nl/index.php/GEMMA/id-686c0af1-67b2-42a4-8690-060705617c13) |
     | gemma_definitie | Aanbesteding voor inhuur van personen of diensten |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanbesteding Inhuur
 
@@ -175,7 +177,8 @@ Attributen van objecttype Aanbesteding Inhuur
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-11a5fd2d-0237-4e70-b859-d1e26456553b](https://gemmaonline.nl/index.php/GEMMA/id-11a5fd2d-0237-4e70-b859-d1e26456553b) |
     | gemma_definitie | Aankondiging van een Nationale of Europese aanbesteding |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aankondiging
 
@@ -215,7 +218,8 @@ Attributen van objecttype Aankondiging
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-8d9233d7-dfb9-4b87-bab2-61631a632f95](https://gemmaonline.nl/index.php/GEMMA/id-8d9233d7-dfb9-4b87-bab2-61631a632f95) |
     | gemma_definitie | het betreft hier het formulier 'Aanvraag Inkooporder' |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanvraag Inkooporder
 
@@ -260,7 +264,8 @@ Attributen van objecttype Aanvraag Inkooporder
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Categorie
 
@@ -297,7 +302,8 @@ Attributen van objecttype Categorie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f96af00f-2933-42d0-aacf-58ccb4a0ef52](https://gemmaonline.nl/index.php/GEMMA/id-f96af00f-2933-42d0-aacf-58ccb4a0ef52) |
     | gemma_definitie | Bindende overeenkomst |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q93288](http://www.wikidata.org/entity/Q93288) |
 
 Attributen van objecttype Contract
 
@@ -348,7 +354,8 @@ Attributen van objecttype Contract
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b6c26d6b-c773-4b50-ba03-a8463f23889a](https://gemmaonline.nl/index.php/GEMMA/id-b6c26d6b-c773-4b50-ba03-a8463f23889a) |
     | gemma_definitie | De Common Procurement Vocabulary (CPV-codes) is een gemeenschappelijke woordenlijst van de EU, alle mogelijke soorten overheidsopdrachten voor diensten, leveringen en werken hebben een eigen code gekregen. Aanbestedende diensten moeten bij Europese aanbestedingen dit classificatiesysteem toepassen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype CPV-code
 
@@ -385,7 +392,8 @@ Attributen van objecttype CPV-code
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype FormulierInhuur
 
@@ -424,7 +432,8 @@ Attributen van objecttype FormulierInhuur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype FormulierVerlengingInhuur
 
@@ -465,7 +474,8 @@ Attributen van objecttype FormulierVerlengingInhuur
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-70e40543-6a99-433d-8a01-f4273e308410](https://gemmaonline.nl/index.php/GEMMA/id-70e40543-6a99-433d-8a01-f4273e308410) |
     | gemma_definitie | Gunning van een (enkel of meervoudige) onderhandse aanbesteding, of een nationale of Europese aanbesteding<br>Of voor levering personeel |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2305201](http://www.wikidata.org/entity/Q2305201) |
 
 Attributen van objecttype Gunning
 
@@ -505,7 +515,8 @@ Attributen van objecttype Gunning
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inkooppakket
 
@@ -543,7 +554,8 @@ Attributen van objecttype Inkooppakket
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e1c425c1-a3fe-4144-907d-13da8d9fb5cc](https://gemmaonline.nl/index.php/GEMMA/id-e1c425c1-a3fe-4144-907d-13da8d9fb5cc) |
     | gemma_definitie | Inschrijving op een nationale of Europese aanbesteding |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inschrijving
 
@@ -581,7 +593,8 @@ Attributen van objecttype Inschrijving
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-dc97ebf4-61ee-47f6-a108-af6bb4a276f7](https://gemmaonline.nl/index.php/GEMMA/id-dc97ebf4-61ee-47f6-a108-af6bb4a276f7) |
     | gemma_definitie | Iemand die een bepaalde baan of functie wil |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kandidaat
 
@@ -617,7 +630,8 @@ Attributen van objecttype Kandidaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kwalificatie
 
@@ -654,7 +668,8 @@ Attributen van objecttype Kwalificatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-113af80a-7e3e-41f6-8f79-8d0d48c4c257](https://gemmaonline.nl/index.php/GEMMA/id-113af80a-7e3e-41f6-8f79-8d0d48c4c257) |
     | gemma_definitie | Een niet-natuurlijk persoon die een product of dienst levert aan de organisatie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1762621](http://www.wikidata.org/entity/Q1762621) |
 
 Attributen van objecttype Leverancier
 
@@ -691,7 +706,8 @@ Attributen van objecttype Leverancier
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6d31df7d-b7f9-4f50-be9f-eaf05c697f6e](https://gemmaonline.nl/index.php/GEMMA/id-6d31df7d-b7f9-4f50-be9f-eaf05c697f6e) |
     | gemma_definitie | Aanbod, aanbieding of voorstel van goederen of diensten waarin opgave is gedaan van de prijs. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q6501319](http://www.wikidata.org/entity/Q6501319) |
 
 Attributen van objecttype Offerte
 
@@ -730,7 +746,8 @@ Attributen van objecttype Offerte
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1b3c3c06-c7e9-40c0-8fa1-dbbc3c23152f](https://gemmaonline.nl/index.php/GEMMA/id-1b3c3c06-c7e9-40c0-8fa1-dbbc3c23152f) |
     | gemma_definitie | Aanbesteding bij inschrijving |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Offerteaanvraag
 
@@ -769,7 +786,8 @@ Attributen van objecttype Offerteaanvraag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SelectietabelAanbesteding
 
@@ -809,7 +827,8 @@ Attributen van objecttype SelectietabelAanbesteding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype StartformulierAanbesteden
 
@@ -858,7 +877,8 @@ Attributen van objecttype StartformulierAanbesteden
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-16b98915-5c5e-4933-bfc0-9db634c47acb](https://gemmaonline.nl/index.php/GEMMA/id-16b98915-5c5e-4933-bfc0-9db634c47acb) |
     | gemma_definitie | Een verzoek om iets bij te wonen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitnodiging
 
@@ -910,7 +930,8 @@ De enumeratie Aanbestedingsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Inkooprol
@@ -946,7 +967,8 @@ De enumeratie Inkooprol heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Opdrachtcategorie
@@ -983,7 +1005,8 @@ De enumeratie Opdrachtcategorie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Opdrachtsoort
@@ -1019,6 +1042,7 @@ De enumeratie Opdrachtsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

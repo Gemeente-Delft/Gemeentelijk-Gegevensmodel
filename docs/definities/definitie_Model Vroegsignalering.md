@@ -63,7 +63,8 @@ Het model 'Model Vroegsignalering' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AanleverendeOrganisatie
 
@@ -100,7 +101,8 @@ Attributen van objecttype AanleverendeOrganisatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Contactpersoon
 
@@ -139,7 +141,8 @@ Attributen van objecttype Contactpersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Contactpoging
 
@@ -180,7 +183,8 @@ Attributen van objecttype Contactpoging
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Signaalpartner
 
@@ -218,7 +222,8 @@ Attributen van objecttype Signaalpartner
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vroegsignaal
 
@@ -259,7 +264,8 @@ Attributen van objecttype Vroegsignaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vroegsignaalzaak
 
@@ -317,7 +323,8 @@ De enumeratie EnumContactsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EnumDagdeel
@@ -353,7 +360,8 @@ De enumeratie EnumDagdeel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EnumEindresultaat
@@ -463,7 +471,8 @@ De enumeratie EnumEindresultaat heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EnumSignaalpartner
@@ -512,7 +521,8 @@ De enumeratie EnumSignaalpartner heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EnumSignaalstatus
@@ -576,6 +586,7 @@ De enumeratie EnumSignaalstatus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

@@ -59,7 +59,8 @@ Het model 'Model Economie' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Contact
 
@@ -97,7 +98,8 @@ Attributen van objecttype Contact
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4b2cc303-de99-49c4-968f-836a71825814](https://gemmaonline.nl/index.php/GEMMA/id-4b2cc303-de99-49c4-968f-836a71825814) |
     | gemma_definitie | Gebouw waar je tegen betaling kunt logeren. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hotel
 
@@ -133,7 +135,8 @@ Attributen van objecttype Hotel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b8e61a1f-ed19-4cd3-b873-0fe7d85beb9b](https://gemmaonline.nl/index.php/GEMMA/id-b8e61a1f-ed19-4cd3-b873-0fe7d85beb9b) |
     | gemma_definitie | Verblijf in een hotel |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hotelbezoek
 
@@ -170,7 +173,8 @@ Attributen van objecttype Hotelbezoek
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-9f1dd63c-3407-460d-aef7-56cb6c3c20ad](https://gemmaonline.nl/index.php/GEMMA/id-9f1dd63c-3407-460d-aef7-56cb6c3c20ad) |
     | gemma_definitie | Locatie waar iets wordt verkocht |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verkooppunt
 
@@ -206,7 +210,8 @@ Attributen van objecttype Verkooppunt
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-21343647-4fed-40b8-8a9e-4672592d2aa8](https://gemmaonline.nl/index.php/GEMMA/id-21343647-4fed-40b8-8a9e-4672592d2aa8) |
     | gemma_definitie | De vraag naar arbeid, te berekenen door de totale productie te delen door de arbeidsproductiviteit per persoon. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werkgelegenheid
 
@@ -246,7 +251,8 @@ Attributen van objecttype Werkgelegenheid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Winkelvloeroppervlak
 

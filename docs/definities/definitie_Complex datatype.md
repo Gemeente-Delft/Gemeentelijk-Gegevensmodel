@@ -66,7 +66,8 @@ Het model 'Complex datatype' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype BAGObjectnummering
 
@@ -106,7 +107,8 @@ Attributen van objecttype BAGObjectnummering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype CompositeID
 
@@ -144,7 +146,8 @@ Attributen van objecttype CompositeID
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype TypeBedrag
 
@@ -181,7 +184,8 @@ Attributen van objecttype TypeBedrag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype TypeBreuk
 
@@ -218,7 +222,8 @@ Attributen van objecttype TypeBreuk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype TypeKadastraleAanduiding
 
@@ -257,7 +262,8 @@ Attributen van objecttype TypeKadastraleAanduiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype TypeKoopsom
 
@@ -295,7 +301,8 @@ Attributen van objecttype TypeKoopsom
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype TypeLabel
 
@@ -332,7 +339,8 @@ Attributen van objecttype TypeLabel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype TypeLabelpositie
 
@@ -371,7 +379,8 @@ Attributen van objecttype TypeLabelpositie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype TypeLandinrichtingsrente
 

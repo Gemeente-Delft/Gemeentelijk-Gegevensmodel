@@ -66,7 +66,8 @@ Het model 'Model Griffie' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ccf78bc5-8d4a-440f-a642-abcf60149628](https://gemmaonline.nl/index.php/GEMMA/id-ccf78bc5-8d4a-440f-a642-abcf60149628) |
     | gemma_definitie | iemand die meedoet aan eencollege- of raadsvergadering |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanwezige Deelnemer
 
@@ -106,7 +107,8 @@ Attributen van objecttype Aanwezige Deelnemer
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-34b2e5f9-63ab-42e8-bfa9-85e12ff6e417](https://gemmaonline.nl/index.php/GEMMA/id-34b2e5f9-63ab-42e8-bfa9-85e12ff6e417) |
     | gemma_definitie | Een onderwerp dat in de vergadering wordt behandeld. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Agendapunt
 
@@ -144,7 +146,8 @@ Attributen van objecttype Agendapunt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Categorie
 
@@ -180,7 +183,8 @@ Attributen van objecttype Categorie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d0eb8d8b-25c9-4eef-9dc6-4a773d8899a7](https://gemmaonline.nl/index.php/GEMMA/id-d0eb8d8b-25c9-4eef-9dc6-4a773d8899a7) |
     | gemma_definitie | Iemand die behoort het college van burgemeester en wethouders |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Collegelid
 
@@ -222,7 +226,8 @@ Attributen van objecttype Collegelid
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1364056c-dc25-4855-a75f-eb523f012b02](https://gemmaonline.nl/index.php/GEMMA/id-1364056c-dc25-4855-a75f-eb523f012b02) |
     | gemma_definitie | Samenhangende set gegevens en informatie voor een specifiek doel |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q19515368](http://www.wikidata.org/entity/Q19515368) |
 
 Attributen van objecttype Dossier
 
@@ -258,7 +263,8 @@ Attributen van objecttype Dossier
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6e591734-ef9a-4858-bca1-f924c1aef7b0](https://gemmaonline.nl/index.php/GEMMA/id-6e591734-ef9a-4858-bca1-f924c1aef7b0) |
     | gemma_definitie | Persoon die meldiing of aanvraag doet |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Indiener
 
@@ -295,7 +301,8 @@ Attributen van objecttype Indiener
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Programma
 
@@ -331,7 +338,8 @@ Attributen van objecttype Programma
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-62126697-6498-4c0a-a84e-2275138c2eaa](https://gemmaonline.nl/index.php/GEMMA/id-62126697-6498-4c0a-a84e-2275138c2eaa) |
     | gemma_definitie | Een raadscommissie binnen de Nederlandse gemeenteraad is een groep raadsleden die zich buigt over specifieke thema's of beleidsonderwerpen om de besluitvorming in de volledige raad voor te bereiden en te ondersteunen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Raadscommissie
 
@@ -367,7 +375,8 @@ Attributen van objecttype Raadscommissie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-db373678-134a-4333-9d49-e86faf5ce531](https://gemmaonline.nl/index.php/GEMMA/id-db373678-134a-4333-9d49-e86faf5ce531) |
     | gemma_definitie | Iemand die behoort de gemeenteraad |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q708492](http://www.wikidata.org/entity/Q708492) |
 
 Attributen van objecttype Raadslid
 
@@ -408,7 +417,8 @@ Attributen van objecttype Raadslid
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-378dab8d-1135-40b8-9ed5-3591a89c75c2](https://gemmaonline.nl/index.php/GEMMA/id-378dab8d-1135-40b8-9ed5-3591a89c75c2) |
     | gemma_definitie | Stuk dat door de gemeenteraad wordt behandeld |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Raadsstuk
 
@@ -448,7 +458,8 @@ Attributen van objecttype Raadsstuk
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-857327b0-3ab3-4578-869d-7b390aa1e3d3](https://gemmaonline.nl/index.php/GEMMA/id-857327b0-3ab3-4578-869d-7b390aa1e3d3) |
     | gemma_definitie | Stem (openbaring van iemands mening (voor of tegen)), uitbrengen bij verkiezingen of bij een vergadering |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stemming
 
@@ -485,7 +496,8 @@ Attributen van objecttype Stemming
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Taakveld
 
@@ -521,7 +533,8 @@ Attributen van objecttype Taakveld
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ea768404-3043-48bc-b0dc-143abc8806d6](https://gemmaonline.nl/index.php/GEMMA/id-ea768404-3043-48bc-b0dc-143abc8806d6) |
     | gemma_definitie | Een bijeenkomst van meerdere mensen (meestal van eenzelfde organisatie) die met elkaar spreken en/of afspraken maken over de gemeenschappelijke toekomst. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2761147](http://www.wikidata.org/entity/Q2761147) |
 
 Attributen van objecttype Vergadering
 
@@ -577,7 +590,8 @@ De enumeratie Deelnemersrol heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Stemmingsresultaattype
@@ -613,7 +627,8 @@ De enumeratie Stemmingsresultaattype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Stemmingstype
@@ -649,6 +664,7 @@ De enumeratie Stemmingstype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

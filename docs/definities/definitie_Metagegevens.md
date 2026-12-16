@@ -58,7 +58,8 @@ Het model 'Metagegevens' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Brondocumenten
 
@@ -98,7 +99,8 @@ Attributen van objecttype Brondocumenten
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype FormeleHistorie
 
@@ -134,7 +136,8 @@ Attributen van objecttype FormeleHistorie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype InOnderzoek
 
@@ -170,7 +173,8 @@ Attributen van objecttype InOnderzoek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MaterieleHistorie
 
@@ -207,7 +211,8 @@ Attributen van objecttype MaterieleHistorie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype StrijdigheidOfNietigheid
 

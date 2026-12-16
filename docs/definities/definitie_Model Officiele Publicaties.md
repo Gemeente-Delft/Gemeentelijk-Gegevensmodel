@@ -55,7 +55,8 @@ Het model 'Model Officiele Publicaties' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c1559848-25e3-4bd0-bb39-286d0c4f5687](https://gemmaonline.nl/index.php/GEMMA/id-c1559848-25e3-4bd0-bb39-286d0c4f5687) |
     | gemma_definitie | In artikel 16.2 van de Omgevingswet aangemerkt instrument te weten: Omgevingsvisie, programma, omgevingsplan, waterschapsverordening, omgevingsverordening, projectbesluit of bij Algemene Maatregel van Bestuur (Omgevingsbesluit) aangewezen ander besluit of ander rechtsfiguur. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Omgevingsdocument
 
@@ -90,7 +91,8 @@ Attributen van objecttype Omgevingsdocument
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Regeltekst
 

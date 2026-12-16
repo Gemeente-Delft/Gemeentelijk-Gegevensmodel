@@ -60,7 +60,8 @@ Het model 'Groepattribuutsoort' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AfwijkendBuitenlandsCorrespondentieadresRol
 
@@ -99,7 +100,8 @@ Attributen van objecttype AfwijkendBuitenlandsCorrespondentieadresRol
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AfwijkendCorrespondentiePostadresRol
 
@@ -137,7 +139,8 @@ Attributen van objecttype AfwijkendCorrespondentiePostadresRol
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AnderZaakobjectZaak
 
@@ -176,7 +179,8 @@ Attributen van objecttype AnderZaakobjectZaak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ContactpersoonRol
 
@@ -215,7 +219,8 @@ Attributen van objecttype ContactpersoonRol
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KenmerkenZaak
 
@@ -252,7 +257,8 @@ Attributen van objecttype KenmerkenZaak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OpschortingZaak
 
@@ -289,7 +295,8 @@ Attributen van objecttype OpschortingZaak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype VerlengingZaak
 

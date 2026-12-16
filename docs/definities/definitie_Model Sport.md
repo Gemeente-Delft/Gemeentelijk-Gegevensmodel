@@ -70,7 +70,8 @@ Het model 'Model Sport' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aantal
 
@@ -106,7 +107,8 @@ Attributen van objecttype Aantal
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-28c55e98-3c0d-4314-9eb0-d0985b1ba564](https://gemmaonline.nl/index.php/GEMMA/id-28c55e98-3c0d-4314-9eb0-d0985b1ba564) |
     | gemma_definitie | Op of in het oppervlak van de verharding aangebrachte tekens ter geleiding, waarschuwing, regeling of informatie van het verkeer |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Belijning
 
@@ -142,7 +144,8 @@ Attributen van objecttype Belijning
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f79e21a0-261c-4897-822c-d376a4cc0629](https://gemmaonline.nl/index.php/GEMMA/id-f79e21a0-261c-4897-822c-d376a4cc0629) |
     | gemma_definitie | Aantal deelnemers aan een activiteit |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bezetting
 
@@ -178,7 +181,8 @@ Attributen van objecttype Bezetting
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-cda4149f-f0a0-44d9-b893-25bcce04d20d](https://gemmaonline.nl/index.php/GEMMA/id-cda4149f-f0a0-44d9-b893-25bcce04d20d) |
     | gemma_definitie | Locatie binnen een gebouw |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Binnenlocatie
 
@@ -225,7 +229,8 @@ Attributen van objecttype Binnenlocatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d7fc4b3b-d61d-4fd3-a9dc-15adcb54f861](https://gemmaonline.nl/index.php/GEMMA/id-d7fc4b3b-d61d-4fd3-a9dc-15adcb54f861) |
     | gemma_definitie | Kosten voor het onderhoud van iemand of iets, hetzij om te voorzien in de levensbehoeften van personen, hetzij voor de instandhouding en verzorging van zaken. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderhoudskosten
 
@@ -261,7 +266,8 @@ Attributen van objecttype Onderhoudskosten
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d20f1f99-a50d-4b75-9e9e-072e84b10270](https://gemmaonline.nl/index.php/GEMMA/id-d20f1f99-a50d-4b75-9e9e-072e84b10270) |
     | gemma_definitie | Een fysieke bezigheid met vaste regels en waarbij vaak sprake is van competitieverband. Sporten kunnen ook recreatief beoefend worden. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q349](http://www.wikidata.org/entity/Q349) |
 
 Attributen van objecttype Sport
 
@@ -297,7 +303,8 @@ Attributen van objecttype Sport
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a7a350a2-a9aa-4437-b67b-016fec0d048d](https://gemmaonline.nl/index.php/GEMMA/id-a7a350a2-a9aa-4437-b67b-016fec0d048d) |
     | gemma_definitie | Locatie waar de betreffende sport plaatsvindt |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sportlocatie
 
@@ -333,7 +340,8 @@ Attributen van objecttype Sportlocatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-488958ee-08fd-4818-af8b-2d7ebb73c01f](https://gemmaonline.nl/index.php/GEMMA/id-488958ee-08fd-4818-af8b-2d7ebb73c01f) |
     | gemma_definitie | Materieel om sport mee te beoefenen of ter odnersteuning van de sportuitvoering. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sportmateriaal
 
@@ -369,7 +377,8 @@ Attributen van objecttype Sportmateriaal
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ca9df4ee-92e1-4c24-ace3-467d146a320e](https://gemmaonline.nl/index.php/GEMMA/id-ca9df4ee-92e1-4c24-ace3-467d146a320e) |
     | gemma_definitie | Geheel van terreinen, gebouwen en voorzieningen voor verschillende takken van sport. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q16363669](http://www.wikidata.org/entity/Q16363669) |
 
 Attributen van objecttype Sportpark
 
@@ -404,7 +413,8 @@ Attributen van objecttype Sportpark
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-59d3efaa-a05f-477a-a271-49bac323939f](https://gemmaonline.nl/index.php/GEMMA/id-59d3efaa-a05f-477a-a271-49bac323939f) |
     | gemma_definitie | Organisatievorm waarin sport bedreven kan worden |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q847017](http://www.wikidata.org/entity/Q847017) |
 
 Attributen van objecttype Sportvereniging
 
@@ -447,7 +457,8 @@ Attributen van objecttype Sportvereniging
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0f53081c-01f9-4c0a-b049-77d310a0ea33](https://gemmaonline.nl/index.php/GEMMA/id-0f53081c-01f9-4c0a-b049-77d310a0ea33) |
     | gemma_definitie | Een stuk land dat speciaal voor het bedrijven van een veldsport gereedgemaakt is |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2310214](http://www.wikidata.org/entity/Q2310214) |
 
 Attributen van objecttype Veld
 
@@ -483,7 +494,8 @@ Attributen van objecttype Veld
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Roosteractiviteit
 
@@ -526,7 +538,8 @@ Attributen van objecttype Roosteractiviteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afnemer
 
@@ -563,7 +576,8 @@ Attributen van objecttype Afnemer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebruik
 
@@ -600,7 +614,8 @@ Attributen van objecttype Gebruik
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebruikstype
 
@@ -638,7 +653,8 @@ Attributen van objecttype Gebruikstype
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rooster
 
@@ -678,7 +694,8 @@ Attributen van objecttype Rooster
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zwembad
 

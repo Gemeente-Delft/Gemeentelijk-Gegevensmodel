@@ -87,7 +87,8 @@ Het model 'Model HR' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-2f8612e6-df55-40f2-a8d1-e51b22b5cf9d](https://gemmaonline.nl/index.php/GEMMA/id-2f8612e6-df55-40f2-a8d1-e51b22b5cf9d) |
     | gemma_definitie | Beoordeling is het oordeel van de professional over het functioneren van een leerling |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Beoordeling
 
@@ -125,7 +126,8 @@ Attributen van objecttype Beoordeling
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-93ffe408-fc04-407e-ad78-1afb51b5229e](https://gemmaonline.nl/index.php/GEMMA/id-93ffe408-fc04-407e-ad78-1afb51b5229e) |
     | gemma_definitie | Een opgave van te vergoeden kosten. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Declaratie
 
@@ -165,7 +167,8 @@ Attributen van objecttype Declaratie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Declaratiesoort
 
@@ -202,7 +205,8 @@ Attributen van objecttype Declaratiesoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a3e45dca-c075-4ba9-9df2-d286b47f73ab](https://gemmaonline.nl/index.php/GEMMA/id-a3e45dca-c075-4ba9-9df2-d286b47f73ab) |
     | gemma_definitie | De rechtsbetrekking tussen werkgever en werknemer zoals vastgelegd in een arbeidsovereenkomst. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Arbeidsovereenkomst
 
@@ -244,7 +248,8 @@ Attributen van objecttype Arbeidsovereenkomst
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-fd61984f-002e-465f-90c7-6a68cc692094](https://gemmaonline.nl/index.php/GEMMA/id-fd61984f-002e-465f-90c7-6a68cc692094) |
     | gemma_definitie | Een besluit dat wordt opgelegd wanneer een persoon zijn verplichtingen niet of niet op de juiste wijze nakomt, of zich op andere wijze misdraagt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Disciplinaire Maatregel
 
@@ -283,7 +288,8 @@ Attributen van objecttype Disciplinaire Maatregel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bd504191-10c0-436a-b0e0-fd4858a7b67d](https://gemmaonline.nl/index.php/GEMMA/id-bd504191-10c0-436a-b0e0-fd4858a7b67d) |
     | gemma_definitie | Uitgangspunt is het vastgestelde formatieplan, dus niet de werkelijke bezetting. Het gaat hier om de toegestane formatie in fte van het ambtelijk apparaat van uw organisatie voor het begrotingsjaar |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Formatieplaats
 
@@ -321,7 +327,8 @@ Attributen van objecttype Formatieplaats
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1f07a048-a6c6-4f10-be33-49327c1d37ec](https://gemmaonline.nl/index.php/GEMMA/id-1f07a048-a6c6-4f10-be33-49327c1d37ec) |
     | gemma_definitie | Een samenhangende verzameling van rollen. Een functie kan worden gedefinieerd als het samenstel van feitelijk opgedragen taken en werkzaamheden |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Functie
 
@@ -363,7 +370,8 @@ Attributen van objecttype Functie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b7ad73b1-bea5-48e8-acaa-d6031c3078ce](https://gemmaonline.nl/index.php/GEMMA/id-b7ad73b1-bea5-48e8-acaa-d6031c3078ce) |
     | gemma_definitie | Model waarin functies van een organisatie worden beschreven. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Functiehuis
 
@@ -400,7 +408,8 @@ Attributen van objecttype Functiehuis
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype GenotenOpleiding
 
@@ -440,7 +449,8 @@ Attributen van objecttype GenotenOpleiding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-fddeb5c4-571e-45ec-8bde-86cc9702ff18](https://gemmaonline.nl/index.php/GEMMA/id-fddeb5c4-571e-45ec-8bde-86cc9702ff18) |
     | gemma_definitie | Een gebeurtenis met betrekking tot agressie en omvat het veroorzaken van verwondingen of schade bij mensen, dieren, of voorwerpen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Geweldsincident
 
@@ -479,7 +489,8 @@ Attributen van objecttype Geweldsincident
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3272f8ca-9302-4da5-810b-7b8c4d02d79b](https://gemmaonline.nl/index.php/GEMMA/id-3272f8ca-9302-4da5-810b-7b8c4d02d79b) |
     | gemma_definitie | Bedrag dat feitelijk beschikbaar gesteld wordt voor een individu om een bepaalde keus te kunnen maken |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Individueel Keuzebudget
 
@@ -518,7 +529,8 @@ Attributen van objecttype Individueel Keuzebudget
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inzet
 
@@ -559,7 +571,8 @@ Attributen van objecttype Inzet
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KeuzebudgetBesteding
 
@@ -596,7 +609,8 @@ Attributen van objecttype KeuzebudgetBesteding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KeuzebudgetBestedingsoort
 
@@ -633,7 +647,8 @@ Attributen van objecttype KeuzebudgetBestedingsoort
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype NormProfiel
 
@@ -671,7 +686,8 @@ Attributen van objecttype NormProfiel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-85452d63-8236-431f-9dde-cebfc88112b0](https://gemmaonline.nl/index.php/GEMMA/id-85452d63-8236-431f-9dde-cebfc88112b0) |
     | gemma_definitie | Een instituut waar onderwijs wordt gegeven. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2385804](http://www.wikidata.org/entity/Q2385804) |
 
 Attributen van objecttype Onderwijsinstituut
 
@@ -706,7 +722,8 @@ Attributen van objecttype Onderwijsinstituut
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-affa85b2-1e80-4642-bb30-335dd9677094](https://gemmaonline.nl/index.php/GEMMA/id-affa85b2-1e80-4642-bb30-335dd9677094) |
     | gemma_definitie | Een samenhangend geheel van vakken, gericht op de verwezenlijking van welomschreven doelstellingen op het gebied van kennis, inzicht en vaardigheden. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opleiding
 
@@ -745,7 +762,8 @@ Attributen van objecttype Opleiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OrganisatorischeEenheidHR
 
@@ -782,7 +800,8 @@ Attributen van objecttype OrganisatorischeEenheidHR
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-24e40e1f-4e7b-47ad-a1b3-4050e365f68a](https://gemmaonline.nl/index.php/GEMMA/id-24e40e1f-4e7b-47ad-a1b3-4050e365f68a) |
     | gemma_definitie | Betrekking waarin personen, zaken, begrippen of grootheden van nature tot elkaar staan. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Relatie
 
@@ -817,7 +836,8 @@ Attributen van objecttype Relatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4adcc34d-9843-4735-9abb-48d9d58eab0c](https://gemmaonline.nl/index.php/GEMMA/id-4adcc34d-9843-4735-9abb-48d9d58eab0c) |
     | gemma_definitie | De rol van de medewerker, zoals afdelingshoofd of manager |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rol
 
@@ -856,7 +876,8 @@ Attributen van objecttype Rol
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ddefe4a6-d89c-432d-b27a-b96cb575b16a](https://gemmaonline.nl/index.php/GEMMA/id-ddefe4a6-d89c-432d-b27a-b96cb575b16a) |
     | gemma_definitie | Persoon die werk zoekt |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q15712646](http://www.wikidata.org/entity/Q15712646) |
 
 Attributen van objecttype Sollicitant
 
@@ -891,7 +912,8 @@ Attributen van objecttype Sollicitant
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3dbc7681-e73c-46c5-80bc-434afc971eef](https://gemmaonline.nl/index.php/GEMMA/id-3dbc7681-e73c-46c5-80bc-434afc971eef) |
     | gemma_definitie | Verzoek om in een functie te worden aangesteld. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q676108](http://www.wikidata.org/entity/Q676108) |
 
 Attributen van objecttype Sollicitatie
 
@@ -927,7 +949,8 @@ Attributen van objecttype Sollicitatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-565033f9-9a69-4d65-ad37-f1d17ea3e937](https://gemmaonline.nl/index.php/GEMMA/id-565033f9-9a69-4d65-ad37-f1d17ea3e937) |
     | gemma_definitie | Onderhoud tussen sollicitant en werkgever met betrekking tot een sollicatie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q850171](http://www.wikidata.org/entity/Q850171) |
 
 Attributen van objecttype Sollicitatiegesprek
 
@@ -966,7 +989,8 @@ Attributen van objecttype Sollicitatiegesprek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SoortDisciplinaireMaatregel
 
@@ -1003,7 +1027,8 @@ Attributen van objecttype SoortDisciplinaireMaatregel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uren
 
@@ -1039,7 +1064,8 @@ Attributen van objecttype Uren
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bd6c1561-9387-409b-a16b-99e79492ad3d](https://gemmaonline.nl/index.php/GEMMA/id-bd6c1561-9387-409b-a16b-99e79492ad3d) |
     | gemma_definitie | Een arbeidsplaats binnen een bedrijf of organisatie die nog gevuld dient te worden door werkzoekenden. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q4102597](http://www.wikidata.org/entity/Q4102597) |
 
 Attributen van objecttype Vacature
 
@@ -1080,7 +1106,8 @@ Attributen van objecttype Vacature
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-9ba143bc-5214-4998-9041-b3dc1c22fe77](https://gemmaonline.nl/index.php/GEMMA/id-9ba143bc-5214-4998-9041-b3dc1c22fe77) |
     | gemma_definitie | Een periode waarin iemand toestemming heeft om iets te doen, in het bijzonder om afwezig te zijn. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q13561011](http://www.wikidata.org/entity/Q13561011) |
 
 Attributen van objecttype Verlof
 
@@ -1121,7 +1148,8 @@ Attributen van objecttype Verlof
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c024eb06-53f7-4793-91d6-6e249ee119dc](https://gemmaonline.nl/index.php/GEMMA/id-c024eb06-53f7-4793-91d6-6e249ee119dc) |
     | gemma_definitie | Een afwezigheid van een werknemer van werk. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verzuim
 
@@ -1161,7 +1189,8 @@ Attributen van objecttype Verzuim
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-8c200706-b80b-44f7-9928-bec39e0db21f](https://gemmaonline.nl/index.php/GEMMA/id-8c200706-b80b-44f7-9928-bec39e0db21f) |
     | gemma_definitie | De contractuele wederpartij van de werkgever bij de arbeidsovereenkomst. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q703534](http://www.wikidata.org/entity/Q703534) |
 
 Attributen van objecttype Werknemer
 
@@ -1200,7 +1229,8 @@ Attributen van objecttype Werknemer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanstellingscontract
 
@@ -1239,7 +1269,8 @@ Attributen van objecttype Aanstellingscontract
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inhuurovereenkomst
 
@@ -1275,7 +1306,8 @@ Attributen van objecttype Inhuurovereenkomst
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OverigeAanstelling
 
@@ -1310,7 +1342,8 @@ Attributen van objecttype OverigeAanstelling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Looncomponent
 
@@ -1348,7 +1381,8 @@ Attributen van objecttype Looncomponent
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opleidingsbudget
 
@@ -1405,7 +1439,8 @@ De enumeratie Aanstellingssoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Contractsoort
@@ -1440,7 +1475,8 @@ De enumeratie Contractsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Cao
@@ -1478,7 +1514,8 @@ De enumeratie Cao heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### RedenEindeArbeidsovereenkomst
@@ -1519,7 +1556,8 @@ De enumeratie RedenEindeArbeidsovereenkomst heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### BestemmingInzet
@@ -1554,7 +1592,8 @@ De enumeratie BestemmingInzet heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Rolsoort
@@ -1590,7 +1629,8 @@ De enumeratie Rolsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Werkomgeving
@@ -1626,7 +1666,8 @@ De enumeratie Werkomgeving heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### OrganisatorischeEenheidsoort
@@ -1665,7 +1706,8 @@ De enumeratie OrganisatorischeEenheidsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### RedenEindeVerzuim
@@ -1703,7 +1745,8 @@ De enumeratie RedenEindeVerzuim heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Verzuimsoort
@@ -1741,7 +1784,8 @@ De enumeratie Verzuimsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Verlofsoort
@@ -1785,7 +1829,8 @@ De enumeratie Verlofsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Agressiesoort
@@ -1823,7 +1868,8 @@ De enumeratie Agressiesoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### AgressieVeroorzaker
@@ -1860,7 +1906,8 @@ De enumeratie AgressieVeroorzaker heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Looncomponentsoort
@@ -1899,6 +1946,7 @@ De enumeratie Looncomponentsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

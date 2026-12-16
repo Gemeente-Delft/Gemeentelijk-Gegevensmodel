@@ -67,7 +67,8 @@ De enumeratie CdRedenAanvraagANWaangevraagd heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagANWafgewezenReden
@@ -102,7 +103,8 @@ De enumeratie CdRedenAanvraagANWafgewezenReden heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagContractperiode
@@ -137,7 +139,8 @@ De enumeratie CdRedenAanvraagContractperiode heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagEindeBijstand
@@ -173,7 +176,8 @@ De enumeratie CdRedenAanvraagEindeBijstand heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagEindeEigenBedrijf
@@ -212,7 +216,8 @@ De enumeratie CdRedenAanvraagEindeEigenBedrijf heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagEindeUitkering
@@ -250,7 +255,8 @@ De enumeratie CdRedenAanvraagEindeUitkering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagEindeUitkeringReden
@@ -288,7 +294,8 @@ De enumeratie CdRedenAanvraagEindeUitkeringReden heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagEindeWerk
@@ -328,7 +335,8 @@ De enumeratie CdRedenAanvraagEindeWerk heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagOnvoldoendeInkomen
@@ -370,7 +378,8 @@ De enumeratie CdRedenAanvraagOnvoldoendeInkomen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagVerblijfstatus
@@ -405,7 +414,8 @@ De enumeratie CdRedenAanvraagVerblijfstatus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagWijzigingGezin
@@ -441,7 +451,8 @@ De enumeratie CdRedenAanvraagWijzigingGezin heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagWwafgewezen
@@ -478,7 +489,8 @@ De enumeratie CdRedenAanvraagWwafgewezen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagWWgevraagd
@@ -515,7 +527,8 @@ De enumeratie CdRedenAanvraagWWgevraagd heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CdRedenAanvraagZelfstandige
@@ -550,7 +563,8 @@ De enumeratie CdRedenAanvraagZelfstandige heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeRedenAfwijkendeStartdatum
@@ -587,7 +601,8 @@ De enumeratie CodeRedenAfwijkendeStartdatum heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### RedenKwijtscheldingVordering
@@ -624,6 +639,7 @@ De enumeratie RedenKwijtscheldingVordering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

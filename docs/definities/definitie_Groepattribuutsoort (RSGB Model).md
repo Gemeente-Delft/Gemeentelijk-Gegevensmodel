@@ -87,7 +87,8 @@ Het model 'Groepattribuutsoort' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Adresaanduiding
 
@@ -129,7 +130,8 @@ Attributen van objecttype Adresaanduiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype CorrespondentieadresBuitenland
 
@@ -171,7 +173,8 @@ Attributen van objecttype CorrespondentieadresBuitenland
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype GeboorteIngeschrevenNatuurlijkPersoon
 
@@ -212,7 +215,8 @@ Attributen van objecttype GeboorteIngeschrevenNatuurlijkPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype GeboorteIngeschrevenPersoon
 
@@ -250,7 +254,8 @@ Attributen van objecttype GeboorteIngeschrevenPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype HandelsnamenMaatschappelijkeActiviteit
 
@@ -288,7 +293,8 @@ Attributen van objecttype HandelsnamenMaatschappelijkeActiviteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype HandelsnamenVestiging
 
@@ -326,7 +332,8 @@ Attributen van objecttype HandelsnamenVestiging
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KoopsomKadastraleOnroerendeZaak
 
@@ -363,7 +370,8 @@ Attributen van objecttype KoopsomKadastraleOnroerendeZaak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype LocatieKadastraleOnroerendeZaak
 
@@ -400,7 +408,8 @@ Attributen van objecttype LocatieKadastraleOnroerendeZaak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MigratieIngeschrevenNatuurlijkPersoon
 
@@ -438,7 +447,8 @@ Attributen van objecttype MigratieIngeschrevenNatuurlijkPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype NaamAanschrijvingNatuurlijkPersoon
 
@@ -477,7 +487,8 @@ Attributen van objecttype NaamAanschrijvingNatuurlijkPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype NaamgebruikNatuurlijkPersoon
 
@@ -515,7 +526,8 @@ Attributen van objecttype NaamgebruikNatuurlijkPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype NaamNatuurlijkPersoon
 
@@ -554,7 +566,8 @@ Attributen van objecttype NaamNatuurlijkPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype NationaliteitIngeschrevenNatuurlijkPersoon
 
@@ -593,7 +606,8 @@ Attributen van objecttype NationaliteitIngeschrevenNatuurlijkPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype NederlandseNationaliteitIngeschrevenPersoon
 
@@ -632,7 +646,8 @@ Attributen van objecttype NederlandseNationaliteitIngeschrevenPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OntbindingHuwelijk/geregistreerdPartnerschap
 
@@ -674,7 +689,8 @@ Attributen van objecttype OntbindingHuwelijk/geregistreerdPartnerschap
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OverlijdenIngeschrevenNatuurlijkPersoon
 
@@ -715,7 +731,8 @@ Attributen van objecttype OverlijdenIngeschrevenNatuurlijkPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OverlijdenIngeschrevenPersoon
 
@@ -753,7 +770,8 @@ Attributen van objecttype OverlijdenIngeschrevenPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Postadres
 
@@ -791,7 +809,8 @@ Attributen van objecttype Postadres
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rekeningnummer
 
@@ -828,7 +847,8 @@ Attributen van objecttype Rekeningnummer
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SamengesteldeNaamNatuurlijkPersoon
 
@@ -870,7 +890,8 @@ Attributen van objecttype SamengesteldeNaamNatuurlijkPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SBIActiviteitVestiging
 
@@ -907,7 +928,8 @@ Attributen van objecttype SBIActiviteitVestiging
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SluitingOfAangaanHuwelijkOfGeregistreerdPartnerschap
 
@@ -948,7 +970,8 @@ Attributen van objecttype SluitingOfAangaanHuwelijkOfGeregistreerdPartnerschap
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SoortFunctioneelGebied
 
@@ -985,7 +1008,8 @@ Attributen van objecttype SoortFunctioneelGebied
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SoortKunstwerk
 
@@ -1022,7 +1046,8 @@ Attributen van objecttype SoortKunstwerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SoortOverigBouwwerk
 
@@ -1059,7 +1084,8 @@ Attributen van objecttype SoortOverigBouwwerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SoortScheiding
 
@@ -1096,7 +1122,8 @@ Attributen van objecttype SoortScheiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SoortSpoor
 
@@ -1133,7 +1160,8 @@ Attributen van objecttype SoortSpoor
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SplitsingstekeningReferentie
 
@@ -1172,7 +1200,8 @@ Attributen van objecttype SplitsingstekeningReferentie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype VerblijfadresIngeschrevenNatuurlijkPersoon
 
@@ -1209,7 +1238,8 @@ Attributen van objecttype VerblijfadresIngeschrevenNatuurlijkPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype VerblijfadresIngeschrevenPersoon
 
@@ -1246,7 +1276,8 @@ Attributen van objecttype VerblijfadresIngeschrevenPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype VerblijfBuitenland
 
@@ -1288,7 +1319,8 @@ Attributen van objecttype VerblijfBuitenland
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype VerblijfBuitenlandSubject
 
@@ -1327,7 +1359,8 @@ Attributen van objecttype VerblijfBuitenlandSubject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype VerblijfsrechtIngeschrevenNatuurlijkPersoon
 
@@ -1366,7 +1399,8 @@ Attributen van objecttype VerblijfsrechtIngeschrevenNatuurlijkPersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype VerstrekkingsbeperkingPartieelIngeschrevenNatuurlijkPersoon
 
