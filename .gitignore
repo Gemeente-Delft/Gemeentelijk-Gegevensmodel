@@ -16,3 +16,8 @@ tools/termbanken/IATE_export.tbx
 
 # Lokale back-ups van de EA-repository (bv. voor scriptmatige correcties); nooit committen.
 *.qea.backup-*
+.cspell
+cspell.json
+.venv
+tools/.venv-gemma
+*.qea.bak

@@ -221,12 +221,22 @@ bevraag je het met SPARQL.
 - Nieuwe of herschreven domeinpagina's: Samenwerkomgeving, Financiën, Werk, Inkomen en de MOR bij Dienstverlening.
 - De installatiepagina heeft een sectie Linked Data.
 - De Excel-specificatie is opnieuw gegenereerd.
+- De pagina over generatie verwijst weer naar de juiste map met DDL's.
+
+## Vertalingen
+
+Het model is vertaald naar het Engels, Frans, Duits, Noors (Bokmål), Pools en, nieuw, Zweeds. De vertalingen staan
+in [`translations/ggm.i18n.json`](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/tree/master/v3.0.0/translations),
+en per taal is er een vertaald EA-bestand. Het zijn machinale vertalingen (Microsoft Translator, via crunch_uml), dus
+controleer ze voordat je ze gebruikt. Codes en getallen, zoals de codes van enumeratiewaarden, blijven onvertaald.
 
 ## Pijplijn
 
-De documentatie, de Excel-specificatie en de Linked Data komen nu rechtstreeks uit het EA-bestand (.qea), met
-[crunch_uml](https://github.com/brienen/crunch_uml) 0.8.6. De XMI is alleen nog een download. Twee runs na elkaar
-geven dezelfde uitvoer, dus de verschillen tussen versies zijn echte wijzigingen.
+De documentatie, de Excel-specificatie, de Linked Data en de vertalingen komen nu rechtstreeks uit het EA-bestand
+(.qea), met [crunch_uml](https://github.com/brienen/crunch_uml) 0.8.11. De XMI is alleen nog een download. Twee runs
+na elkaar geven dezelfde uitvoer, dus de verschillen tussen versies zijn echte wijzigingen. Alle wijzigingen ten
+opzichte van v2.5.1, tot op het niveau van attributen en enumeratiewaarden, staan in
+[`GGM_Changes.md`](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v3.0.0/GGM_Changes.md).
 
 ## Bekende beperkingen
 
