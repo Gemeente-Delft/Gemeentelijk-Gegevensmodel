@@ -242,7 +242,9 @@ LOD-browser toont ze bij elk objecttype onder *Zelfde begrip in*.
 - Nieuwe of herschreven domeinpagina's: Samenwerkomgeving, Financiën, Werk, Inkomen en de MOR bij Dienstverlening.
 - De installatiepagina heeft een sectie Linked Data.
 - De Excel-specificatie is opnieuw gegenereerd.
-- De pagina over generatie verwijst weer naar de juiste map met DDL's.
+- De pagina over generatie verwijst weer naar de juiste map met DDL's en noemt de JSON-schema's.
+- De DDL's zijn opnieuw gegenereerd: 584 bestanden, per diagram (146) voor MySQL, MSSQL, Oracle en PostgreSQL. Per diagram
+  is er nu ook een JSON Schema, in een eigen map `jsonschema`.
 
 ## Vertalingen
 

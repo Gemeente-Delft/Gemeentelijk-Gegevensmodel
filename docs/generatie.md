@@ -2,7 +2,7 @@
 
 ## Kant-en-klare databaseschema's
 
-Vanaf release v2.4.0 van het Gemeentelijk Gegevensmodel is er ook een volledige set [DDL-bestanden (Data Definition Language)](https://nl.wikipedia.org/wiki/Data_definition_language) beschikbaar. Het gaat om in totaal 488 DDL's,  die automatisch zijn gegenereerd met behulp van een batchversie van de UML Database Generator, die binnenkort beschikbaar zal zijn voor een breder publiek. Deze batchgenerator verwerkt alle relevante diagrammen en exporteert per diagram de bijbehorende DDL-scripts in meerdere databaseformaten, waaronder: 
+Vanaf release v2.4.0 van het Gemeentelijk Gegevensmodel is er ook een volledige set [DDL-bestanden (Data Definition Language)](https://nl.wikipedia.org/wiki/Data_definition_language) beschikbaar. In v3.0.0 gaat het om 584 DDL's (146 diagrammen in vier formaten), die automatisch zijn gegenereerd met behulp van een batchversie van de UML Database Generator, die binnenkort beschikbaar zal zijn voor een breder publiek. Deze batchgenerator verwerkt alle relevante diagrammen en exporteert per diagram de bijbehorende DDL-scripts in meerdere databaseformaten, waaronder: 
 
 * MySQL 
 * MSSQL
@@ -13,6 +13,8 @@ Zo heb je voor deze gangbare databases direct de schema's beschikbaar om jouw da
 Let op: dit is een vroege versie van de generator. Er kunnen nog onvolkomenheden voorkomen in de gegenereerde bestanden. Feedback is welkom.
 
 Je vindt de DDL's voor de genoemde databases in de directory  ['ddl' in de release-directory](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/tree/master/v3.0.0/ddl).  
+
+Per diagram is er ook een [JSON Schema](https://json-schema.org/), in de directory ['jsonschema' in de release-directory](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/tree/master/v3.0.0/jsonschema).
 
 ## Code genereren op basis van het Gemeentelijk Gegevensmodel
 
