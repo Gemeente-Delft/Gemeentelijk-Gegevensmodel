@@ -275,6 +275,10 @@ opzichte van v2.5.1, tot op het niveau van attributen en enumeratiewaarden, staa
   type fundering van een kast.
 - **IMBOR 2025: geen definities bij de relaties.** IMBOR 2025 geeft zijn relaties geen definitie, dus de
   associaties hebben die ook niet.
+- **LOD-browser: alleen wat op een diagram staat.** De LOD-browser toont de deelmodellen, één per diagram. Een
+  objecttype of enumeratie die op geen enkel diagram staat, heeft daar (nog) geen pagina: dat geldt voor 582 van de
+  1.412 objecttypen en 475 van de 838 enumeraties, vooral in IMBOR 2025. Ze staan wel in de documentatie en in het
+  Turtle-bestand met de hele ontologie, net als hun koppelingen met IMBOR en GWSW.
 - **Open issues.** Nog niet opgelost:
   [#19](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/issues/19) (plaats van Omgevingswet),
   [#38](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/issues/38) (dubbele objecttypen in Archief en
