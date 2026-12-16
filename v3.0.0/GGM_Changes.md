@@ -9,7 +9,7 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 | Element | + (struct.) | − (struct.) | ~ (struct.) | ~ (beschr.) |
 | --- | ---: | ---: | ---: | ---: |
-| Classes | 541 | 16 | 10 | 531 |
+| Classes | 541 | 16 | 10 | 429 |
 | Datatypes | 0 | 0 | 0 | 0 |
 | Enumeraties | 483 | 33 | 61 | 166 |
 | Attributen | 1654 | 336 | 4006 | 215 |
@@ -148,7 +148,7 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/BAG** — [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernbag)
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/BAG/Model BAG** — [structureel](#structureel-delfts-gemeentelijk-gegevensmodel99-kernbagmodel-bag) · [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernbagmodel-bag)
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/Dimensies/Model** — [structureel](#structureel-delfts-gemeentelijk-gegevensmodel99-kerndimensiesmodel)
-- **Delfts Gemeentelijk Gegevensmodel/99 Kern/Generiek/Model Generiek** — [structureel](#structureel-delfts-gemeentelijk-gegevensmodel99-kerngeneriekmodel-generiek) · [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kerngeneriekmodel-generiek)
+- **Delfts Gemeentelijk Gegevensmodel/99 Kern/Generiek/Model Generiek** — [structureel](#structureel-delfts-gemeentelijk-gegevensmodel99-kerngeneriekmodel-generiek)
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/RGBZPlus** — [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernrgbzplus)
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/RGBZPlus/Diagram** — [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernrgbzplusdiagram)
 - **Delfts Gemeentelijk Gegevensmodel/99 Kern/RGBZPlus/Model RGBZ** — [beschrijvend](#beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernrgbzplusmodel-rgbz)
@@ -38087,7 +38087,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `BOA` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-7aae6aa2-cf47-491b-a0c0-a311729edcbf` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-7aae6aa2-cf47-491b-a0c0-a311729edcbf`
 
 ##### `Combibon` — 🟡 Gewijzigd
 
@@ -38100,7 +38099,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Heffinggrondslag` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-654000c4-9d8b-4453-b3e8-4f77fb1b15a2` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-654000c4-9d8b-4453-b3e8-4f77fb1b15a2`
 
 **Attributen:**
 
@@ -38110,39 +38108,30 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Heffingsverordening` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-f94b299a-c9eb-4bdb-82e7-5752360494cd` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-f94b299a-c9eb-4bdb-82e7-5752360494cd`
-- **gemma_definitie**: `Een vastgestelde regeling waarin de grondslagen, tarieven en voorwaarden voor belastingen en heffingen zijn vastgelegd.` → _(leeg)_
 
 ##### `Indiener` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-d4b0a5ba-7c38-44eb-8856-e3cb971dca37` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-d4b0a5ba-7c38-44eb-8856-e3cb971dca37`
 
 ##### `Inspectie` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-8922cc29-6d1c-4a9c-abd6-6a53dda41cdf` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-8922cc29-6d1c-4a9c-abd6-6a53dda41cdf`
 
 ##### `Ligplaatsontheffing` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-8bdfd1d2-6e07-40d4-9696-881968048f6f` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-8bdfd1d2-6e07-40d4-9696-881968048f6f`
 
 ##### `MORAanvraagOfMelding` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-51d717fc-7e1e-466e-92eb-58c3d8b225d7` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-51d717fc-7e1e-466e-92eb-58c3d8b225d7`
-- **gemma_definitie**: `Een door een burger of organisatie ingediend verzoek een besluit te nemen of om informatie te verstrekken, of een ingediende melding betreffende een waargenomen probleem, gebrek of gevaar in de openbare ruimte, die valt onder de verantwo…` → _(leeg)_
 
 ##### `OpenbareActiviteit` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-9ffbd7f6-a815-4edd-9252-5ed7e873c6a0` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-9ffbd7f6-a815-4edd-9252-5ed7e873c6a0`
 
 ##### `Precario` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-01e036d1-b350-4782-b31b-7ac54ea39339` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-01e036d1-b350-4782-b31b-7ac54ea39339`
 
 ##### `Producttype` — 🟡 Gewijzigd
 
@@ -38155,17 +38144,14 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Vaartuig` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-3d86eebe-43ff-498e-9f8c-7c77a35f8730` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-3d86eebe-43ff-498e-9f8c-7c77a35f8730`
 
 ##### `VOMAanvraagOfMelding` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-f10ba880-2051-4fd8-8495-f34f1a617dc0` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-f10ba880-2051-4fd8-8495-f34f1a617dc0`
 
 ##### `VTH-Melding` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-44f31c7d-6347-4e52-a809-c48563f4b7f1` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-44f31c7d-6347-4e52-a809-c48563f4b7f1`
 
 ##### `VTHAanvraagOfMelding` — 🟡 Gewijzigd
 
@@ -38174,7 +38160,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `VTHzaak` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-0080f5e8-d0d2-4a34-816d-24c8ec6b185a` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-0080f5e8-d0d2-4a34-816d-24c8ec6b185a`
 
 ##### `Waarneming` — 🟡 Gewijzigd
 
@@ -38187,12 +38172,10 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `WoonfraudeAanvraagOfMelding` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-2856ae2a-1424-41ad-ab9c-0e166972fb2f` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-2856ae2a-1424-41ad-ab9c-0e166972fb2f`
 
 ##### `WoonoverlastAanvraagOfMelding` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-ee5a2678-e98b-44af-ae3f-f0c620a66681` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-ee5a2678-e98b-44af-ae3f-f0c620a66681`
 
 #### Enumeraties
 
@@ -38242,14 +38225,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.12.0` → `1.14.0`
 
-##### `Afspraakstatus` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `de toestand van de afspraak` → _(leeg)_
-
-##### `Balieafspraak` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Balieafspraken zijn afspraken voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden of gaat plaatsvinden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog…` → `Balieafspraken zijn afspraken voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden of gaat plaatsvinden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog…`
-
 ##### `Formuliersoort` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
@@ -38262,17 +38237,9 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.12.0` → `1.14.0`
 
-##### `Telefoononderwerp` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Onderwerp waarover het telefooncontact gaat` → _(leeg)_
-
 ##### `Telefoonstatus` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-
-##### `Telefoontje` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `De telefoontgesprekken zijn alle keren dat iemand naar de gemeente belt en het telefoonsysteem neemt deze telefoongesprekken aan. Ongeacht of iemand daarna ophangt, door het systeem uit de wachtrij wordt gezet, doorverbonden wordt met ee…` → `De telefoontjes zijn alle keren dat iemand naar de gemeente belt en het telefoonsysteem neemt deze telefoontjes aan. Ongeacht of iemand daarna ophangt, door het systeem uit de wachtrij wordt gezet, doorverbonden wordt met een derde parti…`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel2-verkeer-vervoer-en-waterstaat"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/2 Verkeer, Vervoer en Waterstaat
@@ -38315,12 +38282,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.9.0` → `1.1`
 - **definitie**: _(leeg)_ → `Het informatiedomein dat gegevens omvat over het stilstaan van voertuigen op een daarvoor bestemde plaats, met als doel het reguleren van parkeerruimte en het bevorderen van leefbaarheid, bereikbaarheid en mobiliteit binnen de gemeente.`
-
-#### Classes
-
-##### `Parkeerzone` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Een afgebakend gebied binnen een gemeente  waar specifieke parkeerregels en -voorwaarden van toepassing zijn.` → _(leeg)_
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel3-economie"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/3 Economie
@@ -38374,46 +38335,9 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 #### Classes
 
-##### `Aanvraag Leerlingenvervoer` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Aanvraag Leerlingenvervoer` → `AanvraagLeerlingenvervoer`
-
-##### `AanvraagOfMelding` — 🟡 Gewijzigd
-
-- **gemma_toelichting**: `Via het Omgevingsloket kunnen initiatiefnemers een vergunningaanvraag of een melding indienen in het Digitaal Stelsel Omgevingswet (DSO). Duidelijke stappen en vragen leiden hen door dit proces. De overheid vertaalt hiervoor indieningsve…` → `Via het Omgevingsloket kunnen initiatiefnemers een vergunningaanvraag of een melding indienen in het Digitaal Stelsel Omgevingswet (DSO). Duidelijke stappen en vragen leiden hen door dit proces. De overheid vertaalt hiervoor indieningsve…`
-
-##### `Beschikking Leerlingenvervoer` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Beschikking Leerlingenvervoer` → `BeschikkingLeerlingenvervoer`
-- **gemma_definitie**: `Een formeel besluit dat genomen wordt door een bevoegde instantie over het al dan niet toekennen van leerlingenvervoer aan een bepaalde leerling.` → _(leeg)_
-
-##### `Doorgeleiding OM` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Doorgeleiding OM` → `DoorgeleidingOM`
-- **gemma_definitie**: `De overdracht van een leerplichtzaak aan het Openbaar Ministerie voor juridische vervolging.` → _(leeg)_
-
 ##### `HALT-verwijzing` — 🟡 Gewijzigd
 
 - **toelichting**: `Halt heeft de wettelijke taak om strafbaar gedrag onder jongeren van 12 tot 23 jaar aan te pakken, zonder dat jongere een strafblad krijgt. Halt legt een maatregel op aan jongeren die een strafbaar licht vergrijp hebben gepleegd. Dit is …` → `Halt heeft de wettelijke taak om strafbaar gedrag onder jongeren van 12 tot 23 jaar aan te pakken, zonder dat jongere een strafblad krijgt. Halt legt een maatregel op aan jongeren die een strafbaar licht vergrijp hebben gepleegd. Dit is …`
-- **gemma_naam**: `HALT-verwijzing` → `HALTVerwijzing`
-- **gemma_toelichting**: `Halt heeft de wettelijke taak om strafbaar gedrag onder jongeren van 12 tot 23 jaar aan te pakken, zonder dat jongere een strafblad krijgt. Halt legt een maatregel op aan jongeren die een strafbaar licht vergrijp hebben gepleegd. Dit is …` → `Halt heeft de wettelijke taak om strafbaar gedrag onder jongeren van 12 tot 23 jaar aan te pakken, zonder dat jongere een strafblad krijgt. Halt legt een maatregel op aan jongeren die een strafbaar licht vergrijp hebben gepleegd. Dit is …`
-
-##### `Klacht Leerlingenvervoer` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Klacht Leerlingenvervoer` → `KlachtLeerlingenvervoer`
-
-##### `Procesverbaal Onderwijs` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Procesverbaal Onderwijs` → `ProcesverbaalOnderwijs`
-- **gemma_definitie**: `Een officieel document dat een overtreding van de leerplichtwet vastlegt.` → _(leeg)_
-
-##### `Vrijstelling` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Een formeel besluit waarbij een leerling wordt ontheven van de leerplicht.` → _(leeg)_
-
-##### `Ziekmelding Leerlingenvervoer` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Ziekmelding Leerlingenvervoer` → `ZiekmeldingLeerlingenvervoer`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel4-onderwijsonderwijs"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/4 Onderwijs/Onderwijs
@@ -38438,17 +38362,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.12.0` → `1.5`
 - **definitie**: _(leeg)_ → `Het informatiedomein dat gegevens omvat over onderwijsvoorzieningen, leerlingenstromen, taken in het onderwijsveld  en educatieve ondersteuning.`
-
-#### Classes
-
-##### `Onderwijsloopbaan` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Loopbaan als leerling in het onderwijs; loopbaan als leerling op school; tijd die iemand als leerling heeft doorgebracht op school, vaak met de bijgedachte aan de daarbij opgedane kennis en ervaring; tijd die men schoolgegaan heeft; onde…` → `Loopbaan als leerling in het onderwijs; loopbaan als leerling op school; tijd die iemand als leerling heeft doorgebracht op school, vaak met de bijgedachte aan de daarbij opgedane kennis en ervaring; tijd die men schoolgegaan heeft; onde…`
-
-##### `Ouder Of Verzorger` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Ouder Of Verzorger` → `OuderOfVerzorger`
-- **gemma_definitie**: `Een persoon die wettelijk verantwoordelijk is voor de zorg en opvoeding van een kind.` → _(leeg)_
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel5-sport-cultuur-en-recreatie"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/5 Sport, Cultuur en Recreatie
@@ -38489,21 +38402,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `boring` — 🟡 Gewijzigd
 
 - **versie**: `1.14.0` → `1.16.0`
-- **gemma_naam**: `boring` → `Boring`
-- **gemma_definitie**: `Een verticale grondmonstername binnen een project De gegevens over het geheel van activiteiten, voor zover relevant voor het onderzoek, dat tot doel heeft door boren een gat in de ondergrond te maken om monsters uit de ondergrond te neme…` → _(leeg)_
-
-##### `locatie` — 🟡 Gewijzigd
-
-- **gemma_naam**: `locatie` → `Locatie`
-- **gemma_definitie**: `Een specifieke plaats` → _(leeg)_
-
-##### `Magazijnplaatsing` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Magazijnplaatsing` → `MagazijnPlaatsing`
-
-##### `Vlak` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Plat, oneindig oppervlak of variëteit zonder enige kromming.` → `Plat, oneindig oppervlak of vari√´teit zonder enige kromming.`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel5-sport-cultuur-en-recreatieerfgoedarchief"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/5 Sport, Cultuur en Recreatie/Erfgoed/Archief
@@ -38521,16 +38419,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.9.0` → `1.1`
 - **definitie**: _(leeg)_ → `Het informatiedomein dat gegevens omvat over de vorming, het beheer, de toegankelijkheid en de duurzame bewaring van archieven, inclusief documenten en collecties van cultuurhistorische waarde.`
-
-#### Classes
-
-##### `Archiefstuk` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Bijeengebrachte informatie, ongeacht het medium, die wordt gecreëerd, ontvangen en gearchiveerd door een bureau, een instelling, een organisatie of een individu met het oog op het nakomen van wettelijke verplichtingen of het uitvoeren va…` → `Bijeengebrachte informatie, ongeacht het medium, die wordt gecreëerd, ontvangen en gearchiveerd door een bureau, een instelling, een organisatie of een individu met het oog op het nakomen van wettelijke verplichtingen of het uitvoeren va…`
-
-##### `Nadere Toegang` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Nadere Toegang` → `NadereToegang`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel5-sport-cultuur-en-recreatieerfgoedgenerieke-entiteiten-erfgoed"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/5 Sport, Cultuur en Recreatie/Erfgoed/Generieke Entiteiten Erfgoed
@@ -38556,17 +38444,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **versie**: `1.9.0` → `1.3.0`
 - **definitie**: _(leeg)_ → `Alle generieke objecttypen die door de subdomeinen van Erfgoed worden gebruikt.`
 
-#### Classes
-
-##### `Erfgoed Object` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Erfgoed Object` → `ErfgoedObject`
-- **gemma_toelichting**: `In de loop van de tijd tot stand gebracht door de mens of ontstaan uit de wisselwerking tussen mens en omgeving, die mensen, onafhankelijk van het bezit ervan, identificeren als een weerspiegeling en uitdrukking van zich voortdurend ontw…` → `In de loop van de tijd tot stand gebracht door de mens of ontstaan uit de wisselwerking tussen mens en omgeving, die mensen, onafhankelijk van het bezit ervan, identificeren als een weerspiegeling en uitdrukking van zich voortdurend ontw…`
-
-##### `Historisch Persoon` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Historisch Persoon` → `HistorischPersoon`
-
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel5-sport-cultuur-en-recreatieerfgoedmonumenten"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/5 Sport, Cultuur en Recreatie/Erfgoed/Monumenten
 
@@ -38581,17 +38458,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.9.0` → `1.1`
 - **definitie**: _(leeg)_ → `Het informatiedomein dat gegevens omvat over de aanwijzing, bescherming en instandhouding van monumenten, inclusief gebouwen, objecten en landschappen, die van cultuurhistorische, wetenschappelijke of esthetische waarde zijn.`
-
-#### Classes
-
-##### `Beschermde Status` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Beschermde Status` → `BeschermdeStatus`
-- **gemma_definitie**: `Status van de bescherming van een monument. Een monument / erfgoed is een overblijfsel van kunst, cultuur, architectuur of nijverheid dat van algemeen belang wordt geacht vanwege de historische, volkskundige, artistieke, wetenschappelijk…` → `Status van de bescherming van een monument. Een monument / erfgoed is een overblijfsel van kunst, cultuur, architectuur of nijverheid dat van algemeen belang wordt geacht vanwege de historische, volkskundige, artistieke, wetenschappelijk…`
-
-##### `Bouwstijl` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Trant van bouwen met bepaalde kenmerken in een bepaalde periode. In de betrokken tijdperken waren het geen levende voorstellingen; het zijn later geformuleerde (generaliserende) geschiedkundige constructies. Doelbewust komt deze tendens …` → `Trant van bouwen met bepaalde kenmerken in een bepaalde periode. In de betrokken tijdperken waren het geen levende voorstellingen; het zijn later geformuleerde (generaliserende) geschiedkundige constructies. Doelbewust komt deze tendens …`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel5-sport-cultuur-en-recreatiemusea"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/5 Sport, Cultuur en Recreatie/Musea
@@ -38615,24 +38481,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.10.0` → `1.2`
 - **definitie**: _(leeg)_ → `Het informatiedomein dat gegevens omvat over de verwerving, het beheer, het onderzoek en de presentatie van museale collecties en tentoonstellingen binnen een overheidsorganisatie.`
-
-#### Classes
-
-##### `Activiteit` — 🟡 Gewijzigd
-
-- **gemma_toelichting**: `Bijvoorbeeld: het lozen van afvalwater, het bouwen van hoogbouw, het exploiteren van een jachthaven. Het objecttype activiteit is een typering van alle activiteiten die bijvoorbeeld een initiatiefnemer kan uitvoeren in de leefomgeving. E…` → `Bijvoorbeeld: het lozen van afvalwater, het bouwen van hoogbouw, het exploiteren van een jachthaven. Het objecttype activiteit is een typering van alle activiteiten die bijvoorbeeld een initiatiefnemer kan uitvoeren in de leefomgeving. E…`
-
-##### `Balieverkoop Entreekaart` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Balieverkoop Entreekaart` → `BalieverkoopEntreekaart`
-
-##### `Museumobject` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Beschrijving van een fenomeen in de werkelijkheid met een zekere cultuurhistorische waarde die deel uitmaakt van de culthuurhistorisch object index. Een museum object kan gedifiniëerd worden als een object met betrekking tot gebouwd, arc…` → `Beschrijving van een fenomeen in de werkelijkheid met een zekere cultuurhistorische waarde die deel uitmaakt van de culthuurhistorisch object index. Een museum object kan gedifiniëerd worden als een object met betrekking tot gebouwd, arc…`
-
-##### `Programma` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te co√∂rdineren, te sturen en te controleren teneinde te zorgen voor de realisatie …` → `Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te co√∂rdineren, te sturen en te controleren teneinde te zorgen voor de realisatie …`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel5-sport-cultuur-en-recreatiesport"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/5 Sport, Cultuur en Recreatie/Sport
@@ -38736,15 +38584,10 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `AOM_AanvraagWmoJeugd` — 🟡 Gewijzigd
 
 - **versie**: `1.10.0` → `1.12.0`
-- **gemma_naam**: `AOM_AanvraagWmoJeugd` → `AOMAanvraagWMOJeugd`
 
 ##### `AOMMeldingWmoJeugd` — 🟡 Gewijzigd
 
 - **versie**: `1.10.0` → `1.12.0`
-
-##### `Beschikte Voorziening` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Beschikte Voorziening` → `BeschikteVoorziening`
 
 ##### `Declaratieregel` — 🟡 Gewijzigd
 
@@ -38754,14 +38597,9 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.12.0` → `1.14.0`
 
-##### `Melding Eigen bijdrage` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Melding Eigen bijdrage` → `MeldingEigenBijdrage`
-
 ##### `PGB-Toekenning` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_naam**: `PGB-Toekenning` → `PGBToekenning`
 
 ##### `Verplichting Wmo Jeugd` — 🟡 Gewijzigd
 
@@ -38770,11 +38608,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Verzoek om Toewijzing` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_naam**: `Verzoek om Toewijzing` → `VerzoekOmToewijzing`
-
-##### `Zelfredzaamheidmatrix` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Zelfredzaamheidmatrix` → `ZelfredzaamheidMatrix`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel6-sociaal-domeininburgering"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/6 Sociaal Domein/Inburgering
@@ -38818,7 +38651,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Brede Intake` — 🟡 Gewijzigd
 
 - **versie**: `1.3.0` → `1.5.0`
-- **gemma_definitie**: `De Brede Intake in het sociaal domein is een gestructureerd proces waarbij een hulpverlener samen met een inwoner diens situatie, behoeften, en problemen in kaart brengt om tot een integraal beeld te komen van wat nodig is om passende on…` → _(leeg)_
 
 ##### `Diplomawaardering` — 🟡 Gewijzigd
 
@@ -38833,7 +38665,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Examen` — 🟡 Gewijzigd
 
 - **versie**: `1.3.0` → `1.5.0`
-- **gemma_definitie**: `Een Examen in de context van onderwijs is een formele toetsingsactiviteit waarmee de kennis, vaardigheden en competenties van een leerling of student worden beoordeeld ten opzichte van vooraf vastgestelde leerdoelen of eindtermen. Het ex…` → _(leeg)_
 
 ##### `Examenonderdeel` — 🟡 Gewijzigd
 
@@ -38842,7 +38673,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Gezinsmigrant en Overige migrant` — 🟡 Gewijzigd
 
 - **versie**: `1.3.0` → `1.5.0`
-- **gemma_definitie**: `Object Inburgeraar is gespecialiseerd in Asielstatushouder en Gezinsmigrant en Overige Migrant.  Gezinsmigrant en Overige Migrant heeft geen kenmerken en is bedoeld om relaties te leggen met objecten die alleen van toepassing zijn voor G…` → `Object Inburgeraar is gespecialiseerd in Asielstatushouder en Gezinsmigrant en Overige Migrant.  Gezinsmigrant en Overige Migrant heeft geen kenmerken en is bedoeld om relaties te leggen met objecten die alleen van toepassing zijn voor G…`
 
 ##### `Hoofddoel` — 🟡 Gewijzigd
 
@@ -38875,7 +38705,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Inburgeringstraject` — 🟡 Gewijzigd
 
 - **versie**: `1.3.0` → `1.5.0`
-- **gemma_definitie**: `Een Inburgeringstraject in de context van inburgering bij gemeenten is een persoonlijk begeleidingstraject dat nieuwkomers ondersteunt bij het leren van de Nederlandse taal, het begrijpen van de samenleving, en het ontwikkelen van vaardi…` → _(leeg)_
 
 ##### `Introductiemodule` — 🟡 Gewijzigd
 
@@ -38885,8 +38714,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Leerroute` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-ab441c2e-d5a6-4546-b1b8-a08d3bee1c07` → `https://gemmaonline.nl/index.php/GEMMA2/0.9/id-ab441c2e-d5a6-4546-b1b8-a08d3bee1c07`
-- **gemma_definitie**: `Een Leerroute in het kader van inburgering is een gepersonaliseerd traject dat is afgestemd op de leer- en ontwikkelbehoeften van een inburgeringsplichtige, gericht op het behalen van de inburgeringsdoelen zoals vastgelegd in de Wet inbu…` → _(leeg)_
 
 ##### `MAP` — 🟡 Gewijzigd
 
@@ -39226,10 +39053,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.10.0` → `1.12.0`
 - **definitie**: `Een regeling die zorg draag voor een inkomen confom de landelijke wetgeving` → `Een voorziening die voorziet in inkomen conform landelijke wetgeving, zoals bijstand, bijzondere bijstand, IOAW of IOAZ. Een inkomensvoorziening is opgebouwd uit componenten en gekoppeld aan een cli&#235;nt via een regeling.`
-- **gemma_naam**: `Inkomensvoorziening` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-9f48e45c-d6d8-4208-b4ea-d1b8317d79f2` → _(leeg)_
-- **gemma_definitie**: `Een regeling die zorg draag voor een inkomen confom de landelijke wetgeving` → _(leeg)_
 
 ##### `Inkomensvoorzieningsoort` — 🟡 Gewijzigd
 
@@ -39253,10 +39076,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Regeling` — 🟡 Gewijzigd
 
 - **versie**: `1.10.0` → `1.12.0`
-- **gemma_naam**: `Regeling` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-4613c364-53f2-445d-a392-3b6661533a71` → _(leeg)_
-- **gemma_definitie**: `Verzamelnaam voor AMvB’s, Ministeriële regelingen, lokale verordeningen, etc. De regeling is de meest concrete uitleg van de wet.` → _(leeg)_
 
 ##### `Regelingsoort` — 🟡 Gewijzigd
 
@@ -39626,35 +39445,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **versie**: `1.9.0` → `1.2`
 - **definitie**: _(leeg)_ → `Dit informatiedomein bevat data over inburgeringsplichtigen, zoals persoonlijke gegevens, voortgang in het inburgeringstraject, behaalde resultaten en ondersteuning door gemeenten. Het domein faciliteert de samenwerking en gegevensuitwis…`
 
-#### Classes
-
-##### `Informering` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Informering` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-cd806c22-f210-4ae3-a5e4-0414880fdc6d` → _(leeg)_
-
-##### `Leefgebied` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Leefgebied` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-e5637add-0642-4480-b6bb-2b0fb8889dcc` → _(leeg)_
-- **gemma_definitie**: `Een Leefgebied in het kader van jeugdbescherming verwijst naar een specifiek domein binnen het leven van een kind of jongere waarin factoren van invloed zijn op diens veiligheid, welzijn en ontwikkeling. Voorbeelden van leefgebieden zijn…` → _(leeg)_
-
-##### `Zorgelijke Situatie` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Zorgelijke Situatie` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-4c68d9ec-214b-4e9b-a467-512037e425be` → _(leeg)_
-- **gemma_definitie**: `Een zorgelijke situatie in de context van jeugdbescherming is een omstandigheid waarin de veiligheid, gezondheid, of ontwikkeling van een kind of jongere in het geding is door bijvoorbeeld verwaarlozing, mishandeling, huiselijk geweld, o…` → _(leeg)_
-
-##### `Zorgmelding` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Zorgmelding` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-7c60668d-cd5a-4d46-8fa1-6c472ae013ce` → _(leeg)_
-- **gemma_definitie**: `Een Zorgmelding is een officiële melding bij een gemeente of jeugdhulporganisatie waarin zorgen worden geuit over de veiligheid, gezondheid, of ontwikkeling van een kind of jongere. Deze melding kan worden gedaan door professionals, zoal…` → _(leeg)_
-
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel6-sociaal-domeinschulden"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/6 Sociaal Domein/Schulden
 
@@ -39684,18 +39474,10 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Aanmelding` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Aanmelding` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-f97aa7c4-dcb8-4965-9a15-e83a46aaeb03` → _(leeg)_
-- **gemma_definitie**: `Moment dat een persoon met een hulpvraag komt rondom (dreigende) schulden. Dit kan een persoonlijke, schriftelijke, digitale of telefonische vraag zijn.` → _(leeg)_
 
 ##### `Begeleiding` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Begeleiding` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-a023e4d1-100a-45e9-a8c8-2f30e4692738` → _(leeg)_
-- **gemma_definitie**: `Begeleiding voor clienten in het kader van schuldhulpdienstverlening, die kan bestaan uit: 1. budgetbeheer 2. beschermingsbewind 3. budgetcoaching` → _(leeg)_
 
 ##### `Begeleidingssoort` — 🟡 Gewijzigd
 
@@ -39704,82 +39486,43 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Contactpersoon` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Contactpersoon` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-c5b61ad3-a1e4-479f-9a91-9197c67ae07f` → _(leeg)_
-- **gemma_definitie**: `Contactpersoon van een organisatie` → _(leeg)_
 
 ##### `Crisisinterventie` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Crisisinterventie` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-51f30421-e6f3-4a40-ae96-5bf68287dbd0` → _(leeg)_
-- **gemma_definitie**: `Het afwenden van een crisis- of dreigende situatie om zo de mogelijkheid te cre&#235;ren om de klant te helpen via de reguliere schuldhulpverlening. Volgens de Wgs gaat het in elk geval om de volgende situaties: ■ gedwongen woningontruim…` → _(leeg)_
 
 ##### `InformatieEnAdvies` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
 - **herkomst**: `https://www.nvvk.nl/kennisbank-detail/2022/04/20/Module-Informatie--Advies?originNode=1401#NOTES#Description: De registratie of het informatiemodel waaraan het modelelement ontleend is dan wel de eigen organisatie indien het door de eige…` → `https://www.nvvk.nl/kennisbank-detail/2022/04/20/Module-Informatie--Advies?originNode=1401`
-- **gemma_naam**: `InformatieEnAdvies` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-fa48cf8d-0b1d-4be2-8003-9b905d9eafde` → _(leeg)_
 
 ##### `Inkomen` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Inkomen` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-bcd66a92-7fc3-4957-bccb-41acfbc8ea73` → _(leeg)_
-- **gemma_definitie**: `Inkomen dat door een persoon wordt verworven uit verschillende mogelijke inkomstenbronnen: inkomen uit arbeid, inkomen uit eigen onderneming, uitkering inkomensverzekeringen en uitkering sociale voorzieningen (m.u.v. kinderbijslag en kin…` → _(leeg)_
 
 ##### `Intake` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Intake` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-7b29c26c-3fd0-478f-9715-f8f3d42a11e0` → _(leeg)_
-- **gemma_definitie**: `Dit is de fase tussen het eerste gesprek en het Plan van Aanpak. Tijdens de intakefase wordt geinventariseerd welke instrumenten, ondersteuning, activiteiten en gegevens nodig zijn om een duurzaam financieel evenwicht te bereiken.` → _(leeg)_
 
 ##### `Leefsituatie` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Leefsituatie` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-fd84565d-63d3-44a1-84e0-cd0f580cb2ad` → _(leeg)_
-- **gemma_definitie**: `Leefsituatie is de combinatie van factoren zoals schulden, ondernemerschap, aanwezigheid van een partner, en inkomen, die samen de sociale en economische omstandigheden van een individu bepalen. Deze wordt in het kader van schuldhulpverl…` → _(leeg)_
 
 ##### `Moratorium` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Moratorium` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-2a311135-75e3-4a0e-a73a-4b79c14c4a85` → _(leeg)_
-- **gemma_definitie**: `Het gaat hier om de datum waarop een verzoek tot een moratorium (ex art. 287 b Fw) is ingediend bij de rechter.  Er kan een verzoek tot een moratorium bij de rechter worden gedaan om te voorkomen dat een schuldeiser zijn specifieke innin…` → _(leeg)_
 
 ##### `Nazorg` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Nazorg` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-1bc6ead2-f8ee-40e9-9dc4-297be3546b4e` → _(leeg)_
-- **gemma_definitie**: `Ondersteuning die een persoon ontvangt n&#225; een schuldhulptraject, om zo bij de start van een schuldenvrij leven zelfredzaamheid verder te bevorderen &#233;n recidive (terugval) te voorkomen.` → _(leeg)_
 
 ##### `Ondernemer` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Ondernemer` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-348721fc-a795-4292-8d90-f4951d252c5a` → _(leeg)_
-- **gemma_definitie**: `Een ondernemer is een individu die die goederen of diensten levert aan anderen om winst te maken.` → _(leeg)_
 
 ##### `Oplossing` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Oplossing` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-9b4aa5f0-e7f3-46c1-b0c5-fabfd2b215e4` → _(leeg)_
-- **gemma_definitie**: `De Oplossing beschrijft in 5 submodules wat de schuldhulpverlener doet om een oplossing te realiseren, en kent de volgende submodules:  - submodule Herfinanciering; - submodule Betalingsregeling; - submodule Saneringskrediet; - submodule…` → _(leeg)_
 
 ##### `Oplossingssoort` — 🟡 Gewijzigd
 
@@ -39788,106 +39531,54 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Partner` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Partner` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-00235c33-37bf-44d9-a511-91ab8a5256f1` → _(leeg)_
-- **gemma_definitie**: `Een partner is een persoon met wie iemand een romantische en vaak langdurige relatie heeft, gebaseerd op wederzijdse liefde, steun en commitment.` → _(leeg)_
 
 ##### `PlanVanAanpak` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `PlanVanAanpak` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-c88738dc-57a8-4da0-9364-89596483740e` → _(leeg)_
-- **gemma_definitie**: `Een document waarin in elk geval het volgende staat: ■ de hulpvraag van de persoon; ■ de voorgestelde ondersteuning; ■ eventueel de organisatie(s) waarnaar je hebt doorverwezen; ■ de voorwaarden voor schuldhulpverlening (bijvoorbeeld dat…` → _(leeg)_
 
 ##### `Schuld` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Schuld` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-1255cd88-29f9-41e2-8b27-5baae5b4cef1` → _(leeg)_
-- **gemma_definitie**: `Een schuld is een financi&#235;le verplichting waarbij een persoon nu of in de toekomst een bedrag moet betalen aan een derde. In het kader van schuldhulpverlening wordt over een schuld gesproken als de persoon niet aan deze verplichting…` → _(leeg)_
 
 ##### `Schuldeiser` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Schuldeiser` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-8f1471e4-efcb-45e9-bc31-4ebf39e6abff` → _(leeg)_
-- **gemma_definitie**: `Een schuldeiser is bedrijf of persoon die recht heeft op een prestatie van een ander, de schuldenaar. In de meeste gevallen is de prestatie het betalen van geld. Dit geldbedrag is dan de schuld die de schuldenaar aan de schuldeiser moet …` → _(leeg)_
 
 ##### `Schuldhulporganisatie` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Schuldhulporganisatie` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-25eb4ce3-0e90-4313-be1b-f5bee162f788` → _(leeg)_
-- **gemma_definitie**: `Een schuldhulporganisatie is een instantie die individuen en gezinnen helpt met het beheren, verminderen en oplossen van hun schulden door middel van advies, begeleiding en bemiddeling. Het betreft een gemeenten of een SHV-organisatie di…` → _(leeg)_
 
 ##### `Schuldhulptraject` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Schuldhulptraject` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-a639deb6-a955-4f22-b6db-2c64f3abe044` → _(leeg)_
-- **gemma_definitie**: `Samenstel van achtereenvolgens uit te voeren en onderling samenhangende deelhandelingen of van opeenvolgende stadia in een proces, voorgesteld als een route die via opeenvolgende bestemmingen naar de eindbestemming voert.` → _(leeg)_
 
 ##### `Schuldregeling` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Schuldregeling` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-a5527ada-f26c-4fe6-8f8b-adba3920f398` → _(leeg)_
-- **gemma_definitie**: `De schuldregeling heeft als doel een overeenkomst te sluiten tussen iemand met problematische schulden en zijn schuldeisers. Op basis van eventueel ingezet vermogen en de berekende afloscapaciteit (of op andere wijze vastgestelde minimal…` → _(leeg)_
 
 ##### `Stabilisatie` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Stabilisatie` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-862c6b72-864b-44d0-8ad7-1b5271a1787a` → _(leeg)_
-- **gemma_definitie**: `Fase van het schuldhulpverleningstraject met als doel de inkomsten en uitgaven van een persoon in evenwicht te brengen. De stabilisatie van inkomen en uitgaven is een resultaat van werkzaamheden uit het integrale plan van aanpak. Als sta…` → _(leeg)_
 
 ##### `Uitstroom` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Uitstroom` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-310e7b8f-87b6-4493-8b66-1b222428dea4` → _(leeg)_
-- **gemma_definitie**: `Motivatie voor uitstroom` → _(leeg)_
 
 ##### `VoorlopigeVoorziening` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `VoorlopigeVoorziening` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-c4244bc1-5e09-4f2d-be8d-79b71b84af5f` → _(leeg)_
-- **gemma_definitie**: `Een voorlopige voorziening in het kader van schuldhulpverlening door gemeenten is een tijdelijke maatregel die wordt getroffen om acute financiële problemen of crises van een inwoner direct te verlichten terwijl een duurzaam schuldhulpve…` → _(leeg)_
 
 ##### `Woningbezit` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Woningbezit` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-b9c3890e-3a79-4073-a697-d604a289cd79` → _(leeg)_
-- **gemma_definitie**: `Een koopwoning is een woning die eigendom is van een individu of een entiteit, die het heeft gekocht en waarvoor meestal een hypotheek is afgesloten.` → _(leeg)_
 
 ##### `WSNP-traject` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `WSNP-traject` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-8d2857b1-033b-4f3c-ac2a-0a3b8037369a` → _(leeg)_
-- **gemma_definitie**: `Een WSNP-traject (Wet schuldsanering natuurlijke personen) is een wettelijk regeling in Nederland waarmee individuen met problematische schulden via een saneringsplan onder toezicht van een bewindvoerder hun schulden kunnen aflossen en n…` → _(leeg)_
 
 ##### `WSNP-verklaring` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `WSNP-verklaring` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-2218e2b5-dd67-41d8-bae4-4f2031991466` → _(leeg)_
-- **gemma_definitie**: `Een WSNP-verklaring is een officieel document dat bevestigt dat een persoon toegelaten is tot de Wet Schuldsanering Natuurlijke Personen (WSNP) om hun schulden onder toezicht van een bewindvoerder af te lossen.` → _(leeg)_
 
 #### Enumeraties
 
@@ -40017,57 +39708,9 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 #### Classes
 
-##### `Gerechtelijke uitspraak` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Gerechtelijke uitspraak` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-ca96f3b1-dc95-4755-be20-c65951ad6f21` → _(leeg)_
-- **gemma_definitie**: `Een gerechtelijke uitspraak is een formele beslissing van een rechter of gerechtshof in een juridische procedure. Deze uitspraak bevat de beoordeling van de feiten, de toepassing van het recht en de uiteindelijke beslissing over het gesc…` → _(leeg)_
-
-##### `Gezagsverhouding` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Gezagsverhouding` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-06225120-f05f-4ee7-b7c5-3e3ca208daba` → _(leeg)_
-- **gemma_definitie**: `Een gezagsverhouding is een juridische of feitelijke relatie tussen twee partijen, waarbij de ene partij (de gezagsdrager) bevoegd is om instructies of richtlijnen te geven, en de andere partij (de ondergeschikte) verplicht is deze op te…` → _(leeg)_
-
-##### `Huishouden` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Persoon of groep personen die een huishouden voert waarbij sprake is van een onderlinge verbondenheid en continuiteit in de samenstelling ervan, die binnen een woning duurzaam gebruik maakt van dezelfde voorzieningen.` → `persoon of groep personen die een huishouden voert waarbij sprake is van een onderlinge verbondenheid en continu√Øteit in de samenstelling ervan, die binnen een woning gebruik maakt van dezelfde voorzieningen`
-
 ##### `Incident` — 🟡 Gewijzigd
 
 - **versie**: `1.9.0` → `1.11.0`
-- **gemma_naam**: `Incident` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-31a96e2b-cabe-4bb6-9bc7-efa2ab12e674` → _(leeg)_
-
-##### `Leverancier` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Leverancier` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-a83c4dc2-0e6c-472c-929c-1a2878c2f012` → _(leeg)_
-- **gemma_definitie**: `Een niet-natuurlijk persoon die een product of dienst levert aan de organisatie` → _(leeg)_
-
-##### `Profiel` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Profiel` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-77d6fccd-a702-4c76-a90b-88df92d81d6c` → _(leeg)_
-
-##### `Sociale Groep` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Sociale Groep` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-f66e8c3b-0492-493a-a087-84bcc834581a` → _(leeg)_
-- **gemma_definitie**: `Een sociale groep is een verzameling van twee of meer individuen die met elkaar interacteren, gemeenschappelijke waarden, normen of doelen delen, en een gevoel van saamhorigheid of identiteit hebben. Sociale groepen kunnen variëren in om…` → _(leeg)_
-
-##### `Sociale Relatie` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Sociale Relatie` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-fbd8e696-0ad0-4dfb-883f-c21d24da3579` → _(leeg)_
-- **gemma_definitie**: `Een sociale relatie is een duurzame en wederzijdse verbinding tussen twee of meer individuen, gebaseerd op interactie, communicatie en sociale normen. Sociale relaties kunnen verschillende vormen aannemen, zoals persoonlijke (bijvoorbeel…` → _(leeg)_
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel6-sociaal-domeinsociaal-domein-generiekmodel-sociaal-domein-generiekinkomsten"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/6 Sociaal Domein/Sociaal Domein Generiek/Model Sociaal Domein Generiek/Inkomsten
@@ -40141,141 +39784,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **versie**: `1.1` → `1.2.0`
 - **definitie**: _(leeg)_ → `Alle objecttypen overgenomen uit het GBI (Generieke Basisprocessen Inkomen) die de Inkomsten van clienten in het sociaal domein betreffen.`
 
-#### Classes
-
-##### `Alimentatie` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Alimentatie` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-95db9453-8775-42c2-98c0-63c2c43049dc` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit alimentatie.` → _(leeg)_
-
-##### `Ander inkomen` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Ander inkomen` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-4bf4c8ef-3d44-45db-a6d9-bd2f418f06d9` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit ander inkomen.` → _(leeg)_
-
-##### `Betaald werk` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Betaald werk` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-4f60f29e-6db1-476c-846c-1795ca4b880c` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit betaald werk.` → _(leeg)_
-
-##### `Dertiende maand - eindejaarsuitkering` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Dertiende maand - eindejaarsuitkering` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-984043fe-9c64-4eae-a238-8980da3b8b0c` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit dertiende maand/eindejaarsuitkering.` → _(leeg)_
-
-##### `Eigen bedrijf` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Eigen bedrijf` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-bb0e24e1-cbe2-4ceb-b8b1-ec7e2b87ceb1` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit eigen bedrijf.` → _(leeg)_
-
-##### `Heffingskorting` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Heffingskorting` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-94191fd7-9c25-4fea-b5c4-06389ae6cf31` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit heffingskorting.` → _(leeg)_
-
-##### `Hobby` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Hobby` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-5d86ab84-8792-49bc-834c-3d1c13855de6` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit hobbies.` → _(leeg)_
-
-##### `Inkomstencomponent` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Inkomstencomponent` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-1260e613-448c-415b-87a6-58486bdded32` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van e…` → _(leeg)_
-
-##### `Inkomstenverhouding` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Inkomstenverhouding` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-10e2e536-26cb-4934-b6bb-7c88cee5841f` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. Er zijn nu twee gegevensbehoeften:Enerzijds het kunnen vastleggen …` → _(leeg)_
-
-##### `Inkomstenvermindering` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Inkomstenvermindering` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-c6836894-f033-450c-9a96-5c2db8e68b42` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan vermindering van inkomsten hebben.` → _(leeg)_
-
-##### `Kostencomponent` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Kostencomponent` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-7172e91b-152c-4d7d-889e-2dba101dcb3e` → _(leeg)_
-- **gemma_definitie**: `Noodzakelijke kosten voor het bestaan welke leiden tot een lager (berekend) inkomen.` → _(leeg)_
-
-##### `Pensioen` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Pensioen` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-78c663af-21a2-41b8-8f17-d350ddb4efb8` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit pensioen.` → _(leeg)_
-
-##### `Primair inkomstencomponent` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Primair inkomstencomponent` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-f10a3726-8305-4f9f-bdf0-cb297eb26a54` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van e…` → _(leeg)_
-
-##### `Secundair inkomstencomponent` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Secundair inkomstencomponent` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-fa30449f-d0e6-41d3-bf48-e7de10e7dada` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van e…` → _(leeg)_
-
-##### `Stage` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Stage` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-a45c83b0-e0c2-405e-8a7e-56e774be3019` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit stage.` → _(leeg)_
-
-##### `Studiefinanciering` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Studiefinanciering` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-41b27c27-c186-4027-9d9a-8d8c7a211997` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit studiefinanciering.` → _(leeg)_
-
-##### `Uitkering` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Uitkering` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-51e61a31-37b2-43e1-b5c0-e909bc568761` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit uitkering.` → _(leeg)_
-
-##### `Vakantiegeld` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Vakantiegeld` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-0692f33f-39d7-4cbc-b655-96e2e0ea0c56` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit vakantiegeld.` → _(leeg)_
-
-##### `Vergoeding` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Vergoeding` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-41df2323-da4d-457e-bdd4-d0e8a4cbf351` → _(leeg)_
-- **gemma_definitie**: `Een persoon kan inkomsten hebben uit vergoedingen als voor maaltijden, onkosten of reizen` → _(leeg)_
-
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel6-sociaal-domeinsociaal-domein-generiekmodel-sociaal-domein-generiekvermogen"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/6 Sociaal Domein/Sociaal Domein Generiek/Model Sociaal Domein Generiek/Vermogen
 
@@ -40314,47 +39822,13 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 #### Classes
 
-##### `Bankrekening` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Bankrekening` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-7afada33-db86-4f1b-9ad9-b61b65d6f5f5` → _(leeg)_
-- **gemma_definitie**: `De gegevens die betrekking hebben op een bankrekening van een PERSOON of een RECHTSPERSOON.Bron: SGR 16.0We kiezen er voor om bankrekening als zelfstandig concept op te nemen, omdat het mogelijk is dat eenzelfde bankrekening gekoppeld ka…` → _(leeg)_
-
-##### `Hypotheek` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Hypotheek` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-58ef9445-7e2a-45cc-89c3-926d7702ac69` → _(leeg)_
-- **gemma_definitie**: `Een hypotheek is een lening waarbij een onroerend goed, zoals een woning, dient als onderpand voor de schuld. Het wordt doorgaans verstrekt door een financiële instelling, zoals een bank, en stelt de lener in staat om een woning te kopen…` → _(leeg)_
-
-##### `Motorvoertuig` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Motorvoertuig` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-aa204066-990d-44c0-adfd-e95bd3ef9cf5` → _(leeg)_
-- **gemma_definitie**: `Een motorvoertuig is een voertuig dat is uitgerust met een motor als krachtbron en bedoeld is voor het vervoer van personen, goederen of het uitvoeren van specifieke taken. Het kan zich zelfstandig voortbewegen zonder de directe fysieke …` → _(leeg)_
-
-##### `Onroerend goed` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Onroerend goed` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-4dda171a-92e0-46c4-bf32-16d930e97118` → _(leeg)_
-- **gemma_definitie**: `Onroerend goed is een juridische term die verwijst naar fysieke objecten die duurzaam met de grond zijn verbonden en niet zonder schade kunnen worden verplaatst. Dit omvat gronden, gebouwen, woningen en andere constructies die vast met d…` → _(leeg)_
-
 ##### `Vermogenscomponent` — 🟡 Gewijzigd
 
 - **versie**: `1.10.0` → `1.12.0`
-- **gemma_naam**: `Vermogenscomponent` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-f7635b68-9821-40ae-b5e9-dbb6e941499f` → _(leeg)_
 
 ##### `Waardepeiling` — 🟡 Gewijzigd
 
 - **versie**: `1.10.0` → `1.12.0`
-- **gemma_naam**: `Waardepeiling` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-dd963202-c501-4bb9-86aa-acb9f0e0095b` → _(leeg)_
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel6-sociaal-domeinsociale-teams"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/6 Sociaal Domein/Sociale Teams
@@ -40378,7 +39852,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `SociaalTeamDossier` — 🟡 Gewijzigd
 
 - **versie**: `1.10.0` → `1.12.0`
-- **gemma_naam**: `SociaalTeamDossier` → `SociaalteamDossier`
 
 ##### `SociaalteamDossiersoort` — 🟡 Gewijzigd
 
@@ -40707,10 +40180,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 #### Classes
 
-##### `Pas` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `klein kaartje met je naam en soms je foto erop, dat je toegang geeft tot bepaalde diensten` → _(leeg)_
-
 ##### `Prijsregel` — 🟡 Gewijzigd
 
 - **versie**: `1.10.0` → `1.12.0`
@@ -40718,7 +40187,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Route` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_definitie**: `Routes die gereden worden om bepaalde fracties vuilnis op te halen. Routes gaan langs locaties, waar afhankelijk van de routesoort een containers, bepaalde plekken of adressen worden aangedaan.   huis-aan-huis: er worden locaties met adr…` → `Routes die gereden worden om bepaalde fracties vuilnis op te halen. Routes gaan langs locaties, waar afhankelijk van de routesoort een containers, bepaalde plekken of adressen worden aangedaan.   huis-aan-huis: er worden locaties met adr…`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel8-volkshuisvesting-leefomgeving-en-stedelijke-vernieuwing"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/8 Volkshuisvesting, Leefomgeving en Stedelijke Vernieuwing
@@ -41368,7 +40836,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **definitie**: `Civiel-technisch werk voor de infrastructuur van wegen, water, spoorbanen, waterkeringen en/of leidingen en niet bedoeld voor permanent menselijk verblijf. http://definities.geostandaarden.nl` → `Civiel-technische constructie voor de infrastructuur van wegen, water, spoorbanen, waterkeringen en/of leidingen.`
 - **herkomst**: _(leeg)_ → `IMBOR 2025 (CROW)`
 - **herkomst definitie**: _(leeg)_ → `IMBOR 2025 (CROW)`
-- **gemma_definitie**: `Civiel-technisch werk voor de infrastructuur van wegen, water, spoorbanen, waterkeringen en/of leidingen en niet bedoeld voor permanent menselijk verblijf. https://definities.geostandaarden.nl` → `Civiel-technisch werk voor de infrastructuur van wegen, water, spoorbanen, waterkeringen en/of leidingen en niet bedoeld voor permanent menselijk verblijf. https://definities.geostandaarden.nl/nl/`
 
 **Attributen:**
 
@@ -42001,31 +41468,10 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 #### Classes
 
-##### `IMGeo-object` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Geo-Object` → `GEOObject`
-
-##### `KadastraleMutatie` — 🟡 Gewijzigd
-
-- **gemma_naam**: `KadastraleMutatie` → `Kadastralemutatie`
-
 ##### `Kwaliteitscatalogus Openbare Ruimte` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
 - **definitie**: `zie https://www.crow.nl/publicaties/kwaliteitscatalogus-openbare-ruimte-2018` → `Catalogus van CROW met landelijke standaard kwaliteitsniveaus voor het beheer en onderhoud van de openbare ruimte, vastgelegd in beeldmeetlatten met foto's, beschrijvingen en prestatie-eisen. Zie https://www.crow.nl/kennisproducten/kwali…`
-- **gemma_naam**: `Kwaliteitscatalogus Openbare Ruimte` → `KwaliteitscatalogusOpenbareRuimte`
-
-##### `MOOR-melding` — 🟡 Gewijzigd
-
-- **gemma_naam**: `MOOR-melding` → `MOORMelding`
-
-##### `Proces-verbaal-MOOR-melding` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Proces-verbaal-MOOR-melding` → `ProcesVerbaalMoorMelding`
-
-##### `Uitvoerder Graafwerkzaamheden` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Uitvoerder Graafwerkzaamheden` → `UitvoerderGraafwerkzaamheden`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel8-volkshuisvesting-leefomgeving-en-stedelijke-vernieuwingbouwen-en-wonen"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/8 Volkshuisvesting, Leefomgeving en Stedelijke Vernieuwing/Bouwen en Wonen
@@ -42092,16 +41538,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **versie**: `1.0` → `1.1.0`
 - **definitie**: _(leeg)_ → `Het informatiedomein waarbinnen alle aanvragen en meldingen worden gedefinieerd als onderdeel van het model Dienstverlening`
 
-#### Classes
-
-##### `Bevoegd Gezag` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Bevoegd Gezag` → `BevoegdGezag`
-
-##### `Uitvoerende instantie` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Uitvoerende instantie` → `UitvoerendeInstantie`
-
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel8-volkshuisvesting-leefomgeving-en-stedelijke-vernieuwingomgevingswetmodel-omgevingswetmodel-officiele-publicaties"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/8 Volkshuisvesting, Leefomgeving en Stedelijke Vernieuwing/Omgevingswet/Model Omgevingswet/Model Officiele Publicaties
 
@@ -42109,12 +41545,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.0` → `1.1.0`
 - **definitie**: _(leeg)_ → `Het informatiemodel met de officiele publicaties in het kader van de omgevingswet`
-
-#### Classes
-
-##### `Omgevingsdocument` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `In artikel 16.2 van de Omgevingswet aangemerkt instrument te weten: Omgevingsvisie, programma, omgevingsplan, waterschapsverordening, omgevingsverordening, projectbesluit of bij Algemene Maatregel van Bestuur (Omgevingsbesluit) aangeweze…` → `In artikel 16.2 van de Omgevingswet aangemerkt instrument te weten: Omgevingsvisie, programma, omgevingsplan, waterschapsverordening, omgevingsverordening, projectbesluit of bij Algemene Maatregel van Bestuur (Omgevingsbesluit) aangeweze…`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel8-volkshuisvesting-leefomgeving-en-stedelijke-vernieuwingomgevingswetmodel-omgevingswetmodel-omgevingswet"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/8 Volkshuisvesting, Leefomgeving en Stedelijke Vernieuwing/Omgevingswet/Model Omgevingswet/Model Omgevingswet
@@ -42126,54 +41556,18 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 #### Classes
 
-##### `Gebiedsaanwijzing` — 🟡 Gewijzigd
-
-- **gemma_toelichting**: `Voorbeeld: bebouwde kom. In spreektaal: dit gebied is aangewezen als bebouwde kom en dit is de functie van dit gebied. Informatiekundig: een aangewezen gebied met de naam bebouwde kom heeft een locatieaanduiding naar een locatie/gebied. …` → `Voorbeeld: bebouwde kom. In spreektaal: dit gebied is aangewezen als bebouwde kom en dit is de functie van dit gebied. Informatiekundig: een aangewezen gebied met de naam bebouwde kom heeft een locatieaanduiding naar een locatie/gebied. …`
-
 ##### `Instructieregel` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_definitie**: `Objecttype Instructieregel Naam Definitie Toelichting Instructieregel De beschrijving van een juridische regel die een instructie is voor een extern omgevingsdocument of een orgaan. Het betreft hier juridische regel die instructie geeft …` → `Objecttype Instructieregel Naam Definitie Toelichting Instructieregel De beschrijving van een juridische regel die een instructie is voor een extern omgevingsdocument of een orgaan. Het betreft hier juridische regel die instructie geeft …`
-- **gemma_toelichting**: `Het betreft hier juridische regel die instructie geeft aan andere overheden, gericht op externe omgevingsdocumenten, of een taakuitoefening. Een ander omgevingsdocument is bijvoorbeeld een Omgevingsplan, Omgevingsverordening en Waterscha…` → `Het betreft hier juridische regel die instructie geeft aan andere overheden, gericht op externe omgevingsdocumenten, of een taakuitoefening. Een ander omgevingsdocument is bijvoorbeeld een Omgevingsplan, Omgevingsverordening en Waterscha…`
-
-##### `Juridische Regel` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Juridische Regel` → `JuridischeRegel`
-
-##### `Norm` — 🟡 Gewijzigd
-
-- **gemma_toelichting**: `Een norm kan bestaan uit meerdere normwaarden, die dan veelal afzonderlijk gelden voor aparte gebieden. Bijvoorbeeld: de norm maximum bouwhoogte bestaat uit twee normwaarden: # maximum bouwhoogte 10 meter geldt voor een aantal locaties; …` → `Een norm kan bestaan uit meerdere normwaarden, die dan veelal afzonderlijk gelden voor aparte gebieden. Bijvoorbeeld: de norm maximum bouwhoogte bestaat uit twee normwaarden: # maximum bouwhoogte 10 meter geldt voor een aantal locaties; …`
-
-##### `Omgevingsnorm` — 🟡 Gewijzigd
-
-- **gemma_toelichting**: `Bijvoorbeeld: maximum bouwhoogte, maximum aantal parkeerplaatsen, maximum geluidbelasting, maximum aantal bezoekers Alle omgevingsnormen hebben als herkomst omgevingsdocumenten. De Omgevingsnorm is niet de regel zelf. De regel beschrijft…` → `Bijvoorbeeld: maximum bouwhoogte, maximum aantal parkeerplaatsen, maximum geluidbelasting, maximum aantal bezoekers Alle omgevingsnormen hebben als herkomst omgevingsdocumenten. De Omgevingsnorm is niet de regel zelf. De regel beschrijft…`
-
-##### `Omgevingswaarde` — 🟡 Gewijzigd
-
-- **gemma_toelichting**: `Bijvoorbeeld: streefwaarden of maximaal toelaatbare waarden voor luchtkwaliteit, kwaliteit van oppervlaktewater, grondwater of zwemwater. Alle omgevingswaarden hebben als herkomst omgevingsdocumenten. Omgevingswaarden worden uitgedrukt i…` → `Bijvoorbeeld: streefwaarden of maximaal toelaatbare waarden voor luchtkwaliteit, kwaliteit van oppervlaktewater, grondwater of zwemwater. Alle omgevingswaarden hebben als herkomst omgevingsdocumenten. Omgevingswaarden worden uitgedrukt i…`
-
-##### `Omgevingswaarderegel` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `De beschrijving van een juridische regel gericht op een gestelde omgevingswaarde. Het betreft hier een juridische regel die verplichtingen oplegt aan het bevoegd gezag dat deze regel opstelt. Een omgevingswaarderegel is alleen gericht op…` → `De beschrijving van een juridische regel gericht op een gestelde omgevingswaarde. Het betreft hier een juridische regel die verplichtingen oplegt aan het bevoegd gezag dat deze regel opstelt. Een omgevingswaarderegel is alleen gericht op…`
-
-##### `Regel voor Iedereen` — 🟡 Gewijzigd
-
-- **gemma_naam**: `RegelVoorIedereen` → `Regel voor Iedereen`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel8-volkshuisvesting-leefomgeving-en-stedelijke-vernieuwingomgevingswetmodel-omgevingswetmodel-toepasbare-regels"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/8 Volkshuisvesting, Leefomgeving en Stedelijke Vernieuwing/Omgevingswet/Model Omgevingswet/Model Toepasbare Regels
 
 #### Classes
 
-##### `Indieningsvereisten` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Dat wat de initiatiefnemer moet aanleveren om het bevoegd gezag een aanvraag te kunnen laten beoordelen. De indieningsvereisten is de set aan informatie (gegevens en / of bijlagen) die aan een aanvraag moet worden toegevoegd voor een bep…` → `Dat wat de initiatiefnemer moet aanleveren om het bevoegd gezag een aanvraag te kunnen laten beoordelen. De indieningsvereisten is de set aan informatie (gegevens en / of bijlagen) die aan een aanvraag moet worden toegevoegd voor een bep…`
-
 ##### `Toepasbare Regel` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_naam**: `Toepasbare Regel` → `ToepasbareRegel`
-- **gemma_definitie**: `Vanwege de leesbaarheid wordt gewerkt met de term Toepasbare regel ipv regelbeheersobject  Een regelbeheerobject heeft een koppeling met een samenhangende set met regels om een afleiding te kunnen doen. Het regelbeheerobject ‘conclusie g…` → `Vanwege de leesbaarheid wordt gewerkt met de term Toepasbare regel ipv regelbeheersobject  Een regelbeheerobject heeft een koppeling met een samenhangende set met regels om een afleiding te kunnen doen. Het regelbeheerobject ‘conclusie g…`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel9-interne-organisatie"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/9 Interne Organisatie
@@ -42251,10 +41645,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
     - **definitie**: _(leeg)_ → `De salarisschaal waarin de werknemer is ingedeeld.`
     - **toelichting**: _(leeg)_ → `Het waardebereik volgt uit de cao; voor gemeenten 1 tot en met 20.`
 
-##### `Disciplinaire Maatregel` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Disciplinaire Maatregel` → `DisciplinaireMaatregel`
-
 ##### `Formatieplaats` — 🟡 Gewijzigd
 
 - **versie**: `1.11.0` → `1.13.0`
@@ -42302,10 +41692,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - 🟡 `omschrijving` — Gewijzigd
     - **definitie**: _(leeg)_ → `Een beschrijving van het incident.`
     - **toelichting**: _(leeg)_ → `Optioneel gemaakt.`
-
-##### `Individueel Keuzebudget` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Individueel Keuzebudget` → `IndividueelKeuzebudget`
 
 ##### `Inzet` — 🟡 Gewijzigd
 
@@ -42481,25 +41867,9 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.11.0` → `1.13.0`
 
-##### `CMDB-item` — 🟡 Gewijzigd
-
-- **gemma_naam**: `CMDB-item` → `CMDBItem`
-
 ##### `Datatype` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-
-##### `Domein/Taakveld` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Domein/Taakveld` → `DomeinOfTaakveld`
-
-##### `Externe Bron` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Externe Bron` → `ExterneBron`
-
-##### `Gegeven` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `bekend feit waaruit je gevolgtrekkingen kunt maken` → _(leeg)_
 
 ##### `Generalisatie` — 🟡 Gewijzigd
 
@@ -42508,7 +41878,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Linkbaar CMDB-item` — 🟡 Gewijzigd
 
 - **definitie**: `Niet opnemen` → `CMDB-item dat via een koppeling met andere CMDB-items verbonden kan worden, zoals een server, database of applicatie.`
-- **gemma_naam**: `Linkbaar CMDB-item` → `LinkbaarCMDBItem`
 
 ##### `Netwerkcomponent` — 🟡 Gewijzigd
 
@@ -42548,19 +41917,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 #### Classes
 
-##### `Aanbesteding Inhuur` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Aanbesteding Inhuur` → `AanbestedingInhuur`
-
-##### `Aanvraag Inkooporder` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Aanvraag Inkooporder` → `AanvraagInkooporder`
-
-##### `CPV-code` — 🟡 Gewijzigd
-
-- **gemma_naam**: `CPV-code` → `CPVCode`
-- **gemma_definitie**: `De Common Procurement Vocabulary (CPV-codes) is een gemeenschappelijke woordenlijst van de EU, alle mogelijke soorten overheidsopdrachten voor diensten, leveringen en werken hebben een eigen code gekregen. Aanbestedende diensten moeten b…` → `De Common Procurement Vocabulary (CPV-codes) is een gemeenschappelijke woordenlijst van de EU, alle mogelijke soorten overheidsopdrachten voor diensten, leveringen en werken hebben een eigen code gekregen. Aanbestedende diensten moeten b…`
-
 ##### `Gunning` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
@@ -42584,12 +41940,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.12.0` → `1.4`
 - **definitie**: _(leeg)_ → `Het informatiedomein dat gegevens omvat over de structuur en indeling van een organisatie, inclusief de inrichting en uitvoering van programma’s en projecten.`
-
-#### Classes
-
-##### `Programma` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te co√∂rdineren, te sturen en te controleren teneinde te zorgen voor de realisatie …` → `Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te co√∂rdineren, te sturen en te controleren teneinde te zorgen voor de realisatie …`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel9-interne-organisatiesubsidies"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/9 Interne Organisatie/Subsidies
@@ -42634,26 +41984,9 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 #### Classes
 
-##### `LocatieaanduidingWozObject` — 🟡 Gewijzigd
-
-- **gemma_naam**: `LocatieaanduidingWozObject` → `LocatieaanduidingWOZObject`
-
-##### `Vastgoed Contract` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Vastgoed Contract` → `Vastgoedcontract`
-- **gemma_definitie**: `Een contract is een afspraak tussen 2 of meer partijen. Sluit u een contract, dan moet u een bepaalde prestatie leveren of u heeft recht op een prestatie. Een ander woord voor een contract is een overeenkomst. Daarnaast komt de term over…` → _(leeg)_
-
-##### `Verhuurbaar Eenheid` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Verhuurbaar Eenheid` → `VerhuurbaarEenheid`
-
 ##### `WOZ-Belang` — 🟡 Gewijzigd
 
 - **versie**: `1.13.0` → `1.15.0`
-
-##### `Zakelijk Recht` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Zakelijk Recht` → `ZakelijkRecht`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel99-kern"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/99 Kern
@@ -42685,13 +42018,11 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `AdresseerbaarObject` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_naam**: `AdresseerbaarObject` → `ADRESSEERBAAR OBJECT`
 
 ##### `Buurt` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
 - **toelichting**: `Het betreft hier de in overleg met het CBS bepaalde indeling van wijken in buurten.#NOTES#Het betreft hier de in overleg met het CBS bepaalde indeling van wijken in buurten.#NOTES#Het betreft hier de in overleg met het CBS bepaalde indel…` → `Het betreft hier de in overleg met het CBS bepaalde indeling van wijken in buurten.`
-- **gemma_naam**: `Buurt` → `BUURT`
 - **populatie**: `<memo>#NOTES#Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onderdeel uit van de populatie.  #NOTES#Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onde…` → `<memo>#NOTES#Alleen bestaande buurten maken deel uit van de populatie BUURT. Plantopografie maakt geen onderdeel uit van de populatie.`
 
 ##### `Gemeente` — 🟡 Gewijzigd
@@ -42699,7 +42030,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **versie**: `1.12.0` → `1.14.0`
 - **toelichting**: _(leeg)_ → `De gemeente fungeert in het model als geo-object. Door de relatie van gemeente met andere objecttypen kan achterhaald worden welke gemeente verantwoordelijk is voor het beheer van de hieraan gerelateerde objecten en gegevens.`
 - **herkomst**: `Door KING toegevoegd objecttype,ontleend aan het GFO BG (maakt geen deel uit van enige basisregistratie).#NOTES#Description: De basisregistratie in wiens catalogus het objecttype is gespecificeerd (oftewel de basisregistratie waar het ob…` → `Door KING toegevoegd objecttype,ontleend aan het GFO BG (maakt geen deel uit van enige basisregistratie).`
-- **gemma_naam**: `Gemeente` → `GEMEENTE`
 
 ##### `Ligplaats` — 🟡 Gewijzigd
 
@@ -42708,7 +42038,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Nummeraanduiding` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_naam**: `Nummeraanduiding` → `NUMMERAANDUIDING`
 
 ##### `Onderzoek` — 🟡 Gewijzigd
 
@@ -42717,7 +42046,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `OpenbareRuimte` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_naam**: `OpenbareRuimte` → `OPENBARE RUIMTE`
 
 **Attributen:**
 
@@ -42727,7 +42055,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Pand` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_naam**: `Pand` → `PAND`
 
 ##### `Standplaats` — 🟡 Gewijzigd
 
@@ -42741,13 +42068,11 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.12.0` → `1.14.0`
 - **toelichting**: `Het betreft hier de in overleg met het CBS bepaalde indeling van de gemeente in wijken. #NOTES#Het betreft hier de in overleg met het CBS bepaalde indeling van de gemeente in wijken. #NOTES#Het betreft hier de in overleg met het CBS bepa…` → `Het betreft hier de in overleg met het CBS bepaalde indeling van de gemeente in wijken.`
-- **gemma_naam**: `Wijk` → `WIJK`
 - **populatie**: `<memo>#NOTES#Alleen bestaande wijken maken deel uit van de populatie WIJK. Plantopografie maakt geen onderdeel uit van de populatie.#NOTES#Alleen bestaande wijken maken deel uit van de populatie WIJK. Plantopografie maakt geen onderdeel …` → `<memo>#NOTES#Alleen bestaande wijken maken deel uit van de populatie WIJK. Plantopografie maakt geen onderdeel uit van de populatie.`
 
 ##### `Woonplaats` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_naam**: `Woonplaats` → `WOONPLAATS`
 
 #### Enumeraties
 
@@ -42803,15 +42128,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.11.0` → `1.13.0`
 
-<a id="beschrijvend-delfts-gemeentelijk-gegevensmodel99-kerngeneriekmodel-generiek"></a>
-### Package: Delfts Gemeentelijk Gegevensmodel/99 Kern/Generiek/Model Generiek
-
-#### Classes
-
-##### `Video-opname` — 🟡 Gewijzigd
-
-- **gemma_naam**: `Video-opname` → `VideoOpname`
-
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernrgbzplus"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/99 Kern/RGBZPlus
 
@@ -42845,18 +42161,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 #### Classes
 
-##### `Bedrijfsproces` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Reeks opeenvolgend uit te voeren activiteiten die bijdraagt aan een specifiek resultaat, zoals de levering van een product of product of dienst.` → _(leeg)_
-
-##### `Betaling` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `het onderhandigen of overboeken van geld in ruil voor goed of dienst` → _(leeg)_
-
-##### `Betrokkene` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Een SUBJECT, zijnde een NATUURLIJK PERSOON, NIET-NATUURLIJK PERSOON of VESTIGING, ORGANISATORISCHE EENHEID (binnen een vestiging van de zaak-behandelende niet-natuurlijk persoon), of MEDEWERKER (van die organisatorische eenheid) die een …` → `Een SUBJECT, zijnde een NATUURLIJK PERSOON, NIET-NATUURLIJK PERSOON of VESTIGING, ORGANISATORISCHE EENHEID (binnen een vestiging van de zaak-behandelende niet-natuurlijk persoon), of MEDEWERKER (van die organisatorische eenheid) die een …`
-
 ##### `Document` — 🟡 Gewijzigd
 
 - **versie**: `1.11.0` → `1.13.0`
@@ -42865,7 +42169,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Heffing` — 🟡 Gewijzigd
 
 - **definitie**: `Een door de overheid opgelegde verplichting tot betaling` → `Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor &#233;&#233;n zaak, op basis van een heffinggrondslag.`
-- **gemma_definitie**: `Een door de overheid opgelegde verplichting tot betaling` → _(leeg)_
 
 **Attributen:**
 
@@ -42875,11 +42178,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Klantcontact` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_definitie**: `Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet …` → `Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet …`
-
-##### `ZAAK - Origineel` — 🟡 Gewijzigd
-
-- **gemma_naam**: `ZAAK - Origineel` → `ZaakOrigineel`
 
 <a id="beschrijvend-delfts-gemeentelijk-gegevensmodel99-kernrsgbplus"></a>
 ### Package: Delfts Gemeentelijk Gegevensmodel/99 Kern/RSGBPlus
@@ -43086,7 +42384,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.12.0` → `1.14.0`
 - **toelichting**: `Een aandeel in een recht op een gebouw en daarmee onlosmakelijk verbonden het uitsluitend gebruiksrecht van een bepaald privé-gedeelte in dat gebouw. Dat kan ook een garage of een parkeerplaats zijn. De privé-gedeelten zijn dus niet alti…` → `Een aandeel in een recht op een gebouw en daarmee onlosmakelijk verbonden het uitsluitend gebruiksrecht van een bepaald privé-gedeelte in dat gebouw. Dat kan ook een garage of een parkeerplaats zijn. De privé-gedeelten zijn dus niet alti…`
-- **gemma_definitie**: `Een KADASTRALE ONROERENDE ZAAK dat een aandeel is in de  goederen die in de splitsing zijn betrokken, dat de bevoegdheid omvat tot het uitsluitend gebruik van bepaalde gedeelten van het gebouw die blijkens hun inrichting bestemd zijn of …` → `Een KADASTRALE ONROERENDE ZAAK dat een aandeel is in de  goederen die in de splitsing zijn betrokken, dat de bevoegdheid omvat tot het uitsluitend gebruik van bepaalde gedeelten van het gebouw die blijkens hun inrichting bestemd zijn of …`
 
 ##### `Appartementsrechtsplitsing` — 🟡 Gewijzigd
 
@@ -43098,10 +42395,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **versie**: `1.12.0` → `1.14.0`
 - **toelichting**: _(leeg)_ → `Naast het bestaande object kan tegelijkertijd ook een geplande geometriewijziging van hetzelfde bestaande object zijn vastgelegd. De plantopografie is dan als apart object opgenomen met een eigen identificatie. Via de geometrische relati…`
 - **populatie**: `<memo>#NOTES#Begroeid terreindeel objecten met status plan en een einddatum maken geen deel uit van de verzameling begroeide terreindelen.   Zie verder BGT en IMGeo #NOTES#Begroeid terreindeel objecten met status plan en een einddatum ma…` → `<memo>#NOTES#Begroeid terreindeel objecten met status plan en een einddatum maken geen deel uit van de verzameling begroeide terreindelen.   Zie verder BGT en IMGeo  Begroeid terreindeel objecten met status plan en een einddatum maken ge…`
-
-##### `Briefadres` — 🟡 Gewijzigd
-
-- **gemma_definitie**: `Een briefadres is een adres waar door de overheid verzonden stukken voor een persoon in ontvangst wordt genomen.` → _(leeg)_
 
 ##### `FunctioneelGebied` — 🟡 Gewijzigd
 
@@ -43156,16 +42449,10 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **versie**: `1.12.0` → `1.14.0`
 - **toelichting**: _(leeg)_ → `De maatschappelijke activiteit is het totaal van alle activiteiten uitgeoefend door een natuurlijk persoon of een niet-natuurlijk persoon. Een maatschappelijke activiteit kan ook als onderneming voorkomen.`
 - **herkomst definitie**: `KING o.b.v NHR#NOTES#Description: Voor objecttypen die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegd objecttype b…` → `KING o.b.v NHR`
-- **gemma_naam**: `MaatschappelijkeActiviteit` → `MAATSCHAPPELIJKE ACTIVITEIT`
-- **gemma_definitie**: `Een verband tussen één of meer personen met voldoende mate van zelfstandigheid, inbreng van arbeid of middelen, winstoogmerk en extern optreden (i.g.v. een onderneming) dan wel een in een organisatorisch verband, dat toebehoort aan een n…` → `Een verband tussen één of meer personen met voldoende mate van zelfstandigheid, inbreng van arbeid of middelen, winstoogmerk en extern optreden (i.g.v. een onderneming) dan wel een in een organisatorisch verband, dat toebehoort aan een n…`
 
 ##### `Nationaliteit` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_naam**: `Nationaliteit` → _(leeg)_
-- **gemma_type**: `business-object` → _(leeg)_
-- **gemma_url**: `https://gemmaonline.nl/index.php/GEMMA/id-5f589328-3e58-4117-99c2-8ef7f020c0df` → _(leeg)_
-- **gemma_definitie**: `De hoedanigheid van tot een bepaalde natie te behoren. Het wettelijk onderdaan zijn van een bepaalde staat (staatsburgerschap). Nationale oorsprong. De rechtsverhouding tussen de betrokkene en de staat.` → _(leeg)_
 
 ##### `OnbegroeidTerreindeel` — 🟡 Gewijzigd
 
@@ -43176,7 +42463,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Onbestemd Adres` — 🟡 Gewijzigd
 
 - **versie**: `1.10.0` → `1.12.0`
-- **gemma_naam**: `Onbestemd Adres` → `OnbestemdAdres`
 
 ##### `OndersteunendWaterdeel` — 🟡 Gewijzigd
 
@@ -43270,7 +42556,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 ##### `Verblijfstitel` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
-- **gemma_definitie**: `Rechtsgrond op basis waarvan men bevoegd is in een land te verblijven. Opmerkingen obv Key2Burgerzaken: De verblijfstitel heeft een ingangs- en vervaldatum, datum geldig en een opname datum RSGB3.0 onderkent alleen Datum einde en Datum i…` → `Rechtsgrond op basis waarvan men bevoegd is in een land te verblijven. Opmerkingen obv Key2Burgerzaken: De verblijfstitel heeft een ingangs- en vervaldatum, datum geldig en een opname datum RSGB3.0 onderkent alleen Datum einde en Datum i…`
 
 ##### `Vestiging` — 🟡 Gewijzigd
 
@@ -43295,13 +42580,11 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 - **toelichting**: `Het betreft zowel (delen van) gebouwde objecten, benoemde terreinen en panden als (delen van) andersoortige objecten. Het is vooral bedoeld om de doorsnede van WOZ-OBJECTen met VERBLIJFSOBJECTen en PANDen te kunnen maken. WOZDEELOBJECT- …` → `Het betreft zowel (delen van) gebouwde objecten, benoemde terreinen en panden als (delen van) andersoortige objecten. Het is vooral bedoeld om de doorsnede van WOZ-OBJECTen met VERBLIJFSOBJECTen en PANDen te kunnen maken. WOZDEELOBJECT- …`
 - **herkomst**: `Gegevenswoordenboek WOZ#NOTES#Description: De basisregistratie in wiens catalogus het objecttype is gespecificeerd (oftewel de basisregistratie waar het objecttype deel van uitmaakt). #NOTES#Description: De basisregistratie in wiens cata…` → `Gegevenswoordenboek WOZ`
 - **herkomst definitie**: `Gegevenswoordenboek WOZ#NOTES#Description: Voor objecttypen die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegd obj…` → `Gegevenswoordenboek WOZ`
-- **gemma_naam**: `WOZ-deelobject` → `WOZDeelobject`
 
 ##### `WOZ-object` — 🟡 Gewijzigd
 
 - **versie**: `1.12.0` → `1.14.0`
 - **toelichting**: `Dit objecttype komt voort uit de objectafbakeningsvoorschriften van artikel 16 van de Wet WOZ. De unieke identificatie van het WOZ-object is het WOZ-objectnummer. De WOZ-object-aanduiding, een secundaire identificatie, wordt samengesteld…` → `Dit objecttype komt voort uit de objectafbakeningsvoorschriften van artikel 16 van de Wet WOZ. De unieke identificatie van het WOZ-object is het WOZ-objectnummer. De WOZ-object-aanduiding, een secundaire identificatie, wordt samengesteld…`
-- **gemma_naam**: `WOZ-object` → `WOZObject`
 - **populatie**: `<memo>#NOTES#De BR WOZ bevat die onroerende zaken als bedoeld in artikel 16 van de wet WOZ waarvoor op grond van artikel 7  Uitvoeringsbesluit kostenverrekening en gegevensuitwisseling Wet waardering onroerende zaken gegevens worden gere…` → `<memo>#NOTES#De BR WOZ bevat die onroerende zaken als bedoeld in artikel 16 van de wet WOZ waarvoor op grond van artikel 7  Uitvoeringsbesluit kostenverrekening en gegevensuitwisseling Wet waardering onroerende zaken gegevens worden gere…`
 
 ##### `WOZ-Waarde` — 🟡 Gewijzigd
@@ -43368,7 +42651,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.12.0` → `1.14.0`
 - **herkomst definitie**: `GFO BG#NOTES#Description: Voor referentielijsten die deel uitmaken van een basisregistratie is de definitie hieruit overgenomen. De herkomst van de definitie wordt dan ook alleen vermeld indien het een door KING toegevoegde referentielij…` → `GFO BG`
-- **gemma_naam**: `LandOfgebied` → `LandOfGebied`
 
 ##### `Partij` — 🟡 Gewijzigd
 
@@ -43513,7 +42795,6 @@ Entiteiten worden vergeleken op naam (gekwalificeerd met pakketpad), zodat een n
 
 - **versie**: `1.12.0` → `1.14.0`
 - **toelichting**: `Zie de catalogus BAG. #NOTES#Zie de catalogus BAG. #NOTES#Zie de catalogus BAG. #NOTES#Zie de catalogus BAG. #NOTES#Zie de catalogus BAG. #NOTES#Zie de catalogus BAG. #NOTES#Zie de catalogus BAG.` → `Zie de catalogus BAG.`
-- **gemma_definitie**: `De kleinste binnen één of meer panden gelegen en voor woon -, bedrijfsmatige, of recreatieve doeleinden geschikte eenheid van gebruik die ontsloten wordt via een eigen afsluitbare toegang vanaf de openbare weg, een erf of een gedeelde ve…` → `De kleinste binnen één of meer panden gelegen en voor woon -, bedrijfsmatige, of recreatieve doeleinden geschikte eenheid van gebruik die ontsloten wordt via een eigen afsluitbare toegang vanaf de openbare weg, een erf of een gedeelde ve…`
 
 ##### `Wijk` — 🟡 Gewijzigd
 

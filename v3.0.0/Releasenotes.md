@@ -203,6 +203,9 @@ volgen nu ook MIM.
   het inlezen van de XMI, bijvoorbeeld in BiZZdesign. De GUID's zijn hersteld en elk attribuut heeft er nu een.
 - **Lege klassen.** *Kwaliteitskenmerken*, *Onderhoud*, *Taak* en *Verkeerslicht* in Model Beheer Openbare Ruimte
   hadden geen attributen, relaties of diagrammen. Ze zijn vervallen.
+- **GEMMA.** De GEMMA-gegevens bij objecttypen en relaties (naam, type, definitie, URL) komen uit de
+  GEMMA-GGM-uitwisseling van VNG, stand 16 december 2026: 491 objecttypen en 743 relaties. Daarbij zijn 1.365
+  lege waarden ('nan') uit een eerdere uitwisseling opgeruimd.
 - **Enumeraties.** 40 dubbele waarden in zes enumeraties zijn samengevoegd.
 - **Tekens.** 154 teksten met verkeerd gecodeerde tekens (zoals Ã© in plaats van é) zijn hersteld.
 - **Tagged values.** In 1.960 tagged values stonden resten van eerdere exports (*#NOTES#*) en tot dertien keer

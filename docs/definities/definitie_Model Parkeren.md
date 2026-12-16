@@ -406,7 +406,7 @@ Attributen van objecttype Parkeervlak
     | gemma_naam | Perkeerzone |
     | gemma_type | business-object |
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e5293eea-47b8-4091-8ac3-b28139a17c9f](https://gemmaonline.nl/index.php/GEMMA/id-e5293eea-47b8-4091-8ac3-b28139a17c9f) |
-    | gemma_definitie |  |
+    | gemma_definitie | Een afgebakend gebied binnen een gemeente waar specifieke parkeerregels en -voorwaarden van toepassing zijn. |
     | gemma_toelichting |  |
     
 
