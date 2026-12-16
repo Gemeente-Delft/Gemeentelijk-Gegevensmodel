@@ -10,9 +10,11 @@ name: Notify search engines
 # eigenaarschap kan verifiëren. Daarom hardcoden we de key hier in de
 # workflow; hij hoeft niet als repo-secret opgeslagen te worden.
 
+# Trigger: page_build. Een push naar gh-pages start deze workflow niet, want GitHub zoekt de
+# workflow dan op de gh-pages-branch zelf, en daar staat hij niet. page_build draait wel met de
+# workflow van de standaardbranch, na elke build van GitHub Pages.
 on:
-  push:
-    branches: [gh-pages]
+  page_build:
   workflow_dispatch:
 
 permissions:
@@ -25,7 +27,7 @@ env:
 jobs:
   indexnow:
     runs-on: ubuntu-latest
-    if: ${{ github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/gh-pages' }}
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event_name == 'page_build' && github.event.build.status == 'built') }}
     steps:
       - name: Ping IndexNow (Bing, Yandex, DuckDuckGo, Seznam)
         run: |

@@ -9,7 +9,8 @@
 # Dit script verwijdert al die losse pre-mike pagina's en assets, maar
 # laat de structuur die `mike` beheert ongemoeid:
 #
-#   bewaard:  latest/  v*/  versions.json  CNAME  .nojekyll  404.html
+#   bewaard:  latest/  v*/  versions.json  CNAME  .nojekyll  404.html  index.html
+#             robots.txt  en het IndexNow-sleutelbestand (<key>.txt)
 #             (404.html wordt door GitHub Pages gebruikt voor 404-respons)
 #
 # Daarnaast:
@@ -45,7 +46,9 @@ cd "$ROOT"
 
 # Whitelist van entries die we behouden. Alles wat niet matcht en niet
 # een v*-map of een dotfile is, wordt verwijderd.
-KEEP=( ".nojekyll" "CNAME" "404.html" "latest" "versions.json" "robots.txt" )
+# index.html is de doorverwijzing van mike naar latest/; het .txt-bestand is de IndexNow-sleutel
+# (zie .github/workflows/reindex.yml). Zonder die twee breekt de startpagina en weigert IndexNow.
+KEEP=( ".nojekyll" "CNAME" "404.html" "index.html" "latest" "versions.json" "robots.txt" "33090353e09448e88b3854cf57edc839.txt" )
 
 is_kept() {
     local entry="$1"
