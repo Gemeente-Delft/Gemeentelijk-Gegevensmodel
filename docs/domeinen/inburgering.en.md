@@ -38,4 +38,19 @@ Enumerations are used to record standard values such as learning-route categorie
 
 The diagram shows how the object types interrelate, so municipalities can record structured information across all phases of integration — from preparation to completion — and use it for monitoring, steering and accountability.
 
+## Learning route
+
+The next figure shows the *Leerroute* (learning route) in detail, with the *PIP* in which the learning route is agreed and the *B1-route*.
+
+![Learning route][leerroute]
+
+<em>Diagram (in Dutch): the learning route with the personal plan (PIP) and the B1 route.</em>
+
+A *Leerroute* is the trajectory, set by the municipality, that a person obliged to integrate follows to meet the integration obligation, consisting of language lessons, participation activities and additional modules. For the learning route, the model records among other things the type of learning route, the level, the estimated intensity of the B1 route, the literacy indicator and the permission for the A2 exam, and whether the learnability test was not taken because of a sensory impairment.
+
+A *Leerroute* is agreed in exactly one *PIP* (*Persoonlijk Plan Inburgering en Participatie*, Personal Integration and Participation Plan); a *PIP* contains at most one learning route. For the *PIP*, the model records the date of the initial PIP and that of the PIP, the name and email address of the contact person, and whether the person obliged to integrate may complete a course of study.
+
+The *B1-route* is one of the three learning routes. In it, the person obliged to integrate prepares for the civic integration exam at language level B1. A *B1-route* is part of exactly one *Leerroute*; a learning route has at most one B1 route. For the *B1-route*, the model records the exam date, the result or the reason why there is no result, the number of free exam attempts still available, and the number of hours of participation and language lessons followed. In the model, the *Z-route*, the *MAP* and the *PVT* are also part of a *Leerroute*; these are not shown in this figure.
+
 [inburgering]: image/EAID_96927C60_9F7B_4e67_806A_02EE0191983D.jpg "Civic Integration"
+[leerroute]: image/EAID_1B629406_49FC_4622_9F65_EF0B8F33CCF8.jpg "Learning route"

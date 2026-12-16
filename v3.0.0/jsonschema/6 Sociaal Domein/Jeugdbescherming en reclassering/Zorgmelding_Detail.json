@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zorgmelding Detail",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Zorgmelding Detail",
+  "$defs": {
+    "ZorgelijkeSituatie": {
+      "title": "ZorgelijkeSituatie",
+      "description": "Een zorgelijke situatie in de context van jeugdbescherming is een omstandigheid waarin de veiligheid, gezondheid, of ontwikkeling van een kind of jongere in het geding is door bijvoorbeeld verwaarlozing, mishandeling, huiselijk geweld, of andere risicofactoren. Deze situaties worden gekenmerkt door signalen van fysieke, emotionele of sociale schade of het ontbreken van een veilige en stabiele omgeving. Een zorgelijke situatie kan leiden tot interventie door jeugdbeschermingsorganisaties om de risico’s te verminderen en het kind of de jongere te beschermen en ondersteunen bij een gezonde en veilige ontwikkeling.",
+      "type": "object",
+      "properties": {
+        "sitiuatieschets": {
+          "type": "string"
+        },
+        "nadereOmschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Zorgmelding": {
+      "title": "Zorgmelding",
+      "description": "Een Zorgmelding is een officiële melding bij een gemeente of jeugdhulporganisatie waarin zorgen worden geuit over de veiligheid, gezondheid, of ontwikkeling van een kind of jongere. Deze melding kan worden gedaan door professionals, zoals leraren, huisartsen of politie, maar ook door burgers of familieleden. Een zorgmelding bevat signalen of concrete aanwijzingen van mogelijke risico’s, zoals mishandeling, verwaarlozing, huiselijk geweld, of een onveilige thuissituatie. Het doel van een zorgmelding is om de situatie te laten beoordelen en, indien nodig, passende hulp of bescherming te organiseren om het welzijn van het kind of de jongere te waarborgen.",
+      "type": "object",
+      "properties": {
+        "zorgmeldingsoort": {
+          "type": "integer"
+        },
+        "terugkoppelingGewenst": {
+          "type": "boolean"
+        },
+        "verzoek": {
+          "type": "string"
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "nadereOmschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Incident": {
+      "title": "Incident",
+      "description": "Een *incident* is een afzonderlijke gebeurtenis of voorval dat plaatsvindt en kan afwijken van de normale gang van zaken, vaak onverwacht of onvoorzien.",
+      "type": "object",
+      "properties": {
+        "datumtijdVanaf": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "datumTijdTot": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "toelichting": {
+          "type": "string"
+        },
+        "soort": {
+          "type": "string"
+        },
+        "locatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        }
+      }
+    },
+    "AanvraagOfMelding": {
+      "title": "AanvraagOfMelding",
+      "description": "Komt overeen met een VJV\n\nBron: GEM_VJV (Distinct op REQ_ID)\nID: REQ_ID",
+      "type": "object",
+      "properties": {
+        "afgehandeld": {
+          "type": "boolean"
+        },
+        "kanaal": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "soort": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Sluit aan op soorten uit Suite4Omgevingsdiensten: aanvraag, melding...."
+        },
+        "datumAfhandeling": {
+          "type": "string",
+          "format": "date"
+        },
+        "categorie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "onderwerp": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "subcategorie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "datumAanmaak": {
+          "type": "string",
+          "format": "date"
+        },
+        "categoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumBeginStatus": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeStatus": {
+          "type": "string",
+          "format": "date"
+        },
+        "hoofdcategorie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "hoofdcategoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "onderwerpcode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "statuscode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "statusVolgorde": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "subcategoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumEersteReactie": {
+          "type": "string",
+          "format": "date-time",
+          "description": "De datum en tijd waarop een behandelaar een eerste reactie op de aanvraag of melding heeft gegeven."
+        },
+        "indicatieHogePrioriteit": {
+          "type": "boolean",
+          "description": "Indicatie of de aanvraag of melding met spoed opgepakt dient te worden."
+        },
+        "datumNormAfhandeling": {
+          "type": "string",
+          "format": "date-time",
+          "description": "De datum en tijd waarop volgens de geldende servicenorm redelijkerwijs verwacht mag worden dat de aanvraag of melding is behandeld (normtijd)."
+        },
+        "resultaat": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Het uiteindelijke resultaat van de aanvraag of melding, zoals opgelost of buiten behandeling gelaten."
+        }
+      }
+    }
+  }
+}

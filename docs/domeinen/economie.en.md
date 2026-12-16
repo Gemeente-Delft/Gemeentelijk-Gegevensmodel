@@ -22,5 +22,16 @@ For a *Built Object*, the *Retail Floor Area* is tracked. This information comes
 
 Within an *Area*, multiple *Addressable Objects* lie. An *Area* has different kinds, such as *retail area* and *project-development area*. *Areas* may also correspond to a *Neighbourhood* which together form a *District*. *Area* is an extension of the RSGB because there is no clear way to link *Neighbourhood* (and hence *District*, *Place* and *Municipality*) to *Addressable Objects*.
 
+The next figure shows the object types with which the data from the Trade Register of the Chamber of Commerce (KVK) are modelled: the business activity, the branches and the persons involved.
+
+![KVK][kvk]
+
+<em>Diagram (in Dutch): Trade Register data — MaatschappelijkeActiviteit, Vestiging, Rechtspersoon, SBI activities and BAG addresses.</em>
+
+A *MaatschappelijkeActiviteit* (business activity) has exactly one *Rechtspersoon* (legal entity) as owner: a *NatuurlijkPersoon* (natural person) or a *NietNatuurlijkPersoon* (non-natural person). Natural persons can be officers of a business activity as its representative. A *Vestiging* (branch) belongs to exactly one *MaatschappelijkeActiviteit* and can be its head branch. A *NietNatuurlijkPersoon* has zero or more branches and can have natural persons as contact persons.
+
+For each *Vestiging*, one or more SBI activities are recorded in *SBIActiviteitVestiging*: the designation of the activities of a branch according to the Standard Industrial Classification (SBI), with the SBI code and an indication of whether it is the main activity. The hierarchical SBI classification itself is held in the reference list *SBIActiviteit*. For its address, a *Vestiging* has a location address (*Nummeraanduiding*), and at most one main location and at most one secondary location in or on an *AdresseerbaarObject* (addressable object) from the BAG.
+
 [economie]: image/EAID_21D78104_E6EA_4d5c_9DBE_AB71F7DC99E7.jpg "Economy data model"
 [economieLocaties]: image/EAID_50085E67_46AC_4f54_B204_436786266EE2.jpg "Economy and locations"
+[kvk]: image/EAID_FC491653_1FBF_412a_A939_A705D501AE48.jpg "KVK"

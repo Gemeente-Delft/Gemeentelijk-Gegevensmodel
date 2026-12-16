@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.1.0 |
     | created | 2019-10-23 14:40:55 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAPK\_DD661A2E\_8CE9\_4686\_B9C7\_B13EF5367803 |
     
 
@@ -46,7 +46,7 @@ Het model 'Model Officiele Publicaties' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-23 17:01:05 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAID\_F5434F00\_CC0F\_4d7b\_91AE\_20CBD3C60DFC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -55,7 +55,8 @@ Het model 'Model Officiele Publicaties' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c1559848-25e3-4bd0-bb39-286d0c4f5687](https://gemmaonline.nl/index.php/GEMMA/id-c1559848-25e3-4bd0-bb39-286d0c4f5687) |
     | gemma_definitie | In artikel 16.2 van de Omgevingswet aangemerkt instrument te weten: Omgevingsvisie, programma, omgevingsplan, waterschapsverordening, omgevingsverordening, projectbesluit of bij Algemene Maatregel van Bestuur (Omgevingsbesluit) aangewezen ander besluit of ander rechtsfiguur. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Omgevingsdocument
 
@@ -81,7 +82,7 @@ Attributen van objecttype Omgevingsdocument
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-23 17:00:53 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A744FAF8\_16B7\_4e5d\_9C10\_203AA8E7C440 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -90,15 +91,16 @@ Attributen van objecttype Omgevingsdocument
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Regeltekst
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| tekst | text |  |
-| identificatie | AN200 |  |
-| omschrijving | text |  |
+| tekst | CharacterString |  |
+| identificatie | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 

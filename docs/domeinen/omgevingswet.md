@@ -20,7 +20,7 @@ Er worden 6 soorten ‘Locatie’ onderkend: een ‘Punt’, een ‘Lijn’ een 
 
 Ruimtelijke plannen worden opgesteld en gecommuniceerd aan de DSO-LV conform de Standaard voor Officiële Publicaties (verder: STOP). Voor de Omgevingswet is een specificatie/verbijzondering van STOP vastgelegd in het Conceptueel InformatieModel Omgevingswet (verder: CIMOW). 
 
-In Figuur 5 is de relatie weergegeven tussen de ‘Regelteksten’ uit STOP, het ‘Omgevingsdocument’ en de ‘Juridische Regel’, de ‘Locatie’ en ‘Thema’s’.
+In de volgende figuur is de relatie weergegeven tussen de ‘Regelteksten’ uit STOP, het ‘Omgevingsdocument’ en de ‘Juridische Regel’, de ‘Locatie’ en ‘Thema’s’.
 
 ![Omgevingswet STOP TPOD][stop]
 
@@ -41,6 +41,14 @@ Een ‘Juridische Regel’ heeft als werkingsgebied één of meer ‘Locaties’
 Een ‘Gebiedsaanwijzing’ is een door regels of beleid aangewezen gebied, waarbij aangegeven wordt hoe het gebied beschouwd wordt vanuit deze bijbehorende regels of beleid. Specifieke gebiedsaanwijzingen zijn Functie en Beperkingengebied. Een ‘Functie’ is het gebruiksdoel of de bijzondere eigenschap die een onderdeel van de fysieke leefomgeving op een bepaalde locatie heeft. Bijvoorbeeld: centrumgebied, bedrijventerrein. Een ‘Beperkingengebied’ is een bij of krachtens de wet aangewezen gebied, waar vanwege de aanwezigheid van een werk of object regels gelden, ten aanzien van het beperken van activiteiten die gevolgen hebben of kunnen hebben voor dat werk of object. Bijvoorbeeld: een luchthaven, een spoorweg of een snelweg, een waterstaatswerk. Op de weg geldt bijvoorbeeld een snelheidsbeperking of een inhaalverbod. De regels hieromtrent zijn vaak landelijk vastgesteld, maar de gebieden waarvoor deze regels gelden worden lokaal aangewezen. 
 ‘Omgevingswaarde’ is de norm die de gewenste staat of kwaliteit van (een onderdeel van) de fysieke leefomgeving, de toelaatbare belasting door activiteiten en/of de toelaatbare concentratie of depositie van stoffen als beleidsdoel vastlegt. Een ‘Omgevingsnorm’ is de in een meetbare waarde uit te drukken norm (anders dan een omgevingswaarde) die het bevoegd gezag op verschillende locaties verschillende waarden wil geven die het inzichtelijk wil weergeven. Bijvoorbeeld: maximum bouwhoogte, maximum aantal parkeerplaatsen, maximum geluidbelasting, maximum aantal bezoekers
 Een ‘Norm” is een omgevingswaarde of een omgevingsnorm, met een normatief karakter, die beschreven worden middels normwaarden. Een normwaarde kan kwalitatief of kwantitatief zijn. Een norm kan bestaan uit meerdere normwaarden, die dan veelal afzonderlijk gelden voor aparte gebieden. Bijvoorbeeld: de norm maximum bouwhoogte bestaat uit twee normwaarden: maximum bouwhoogte 10 meter geldt voor een aantal locaties.
+
+### Idealisatie en thema
+
+In de volgende figuur is weergegeven hoe juridische regels en regelteksten worden voorzien van een idealisatie en een thema.
+
+![Omgevingswet Juridische regels, Idealisatie en Thema (CIMOW)][idealisatie]
+
+Een ‘Idealisatie’ legt vast hoe de begrenzing van de ‘Locatie’ voor een juridische regel geïnterpreteerd moet worden en door het bevoegd gezag bedoeld is. Een ‘Thema’ is een kernachtige weergave van de grondgedachte achter een regel. Beide hebben een naam en een omschrijving. Zowel een ‘Juridische Regel’ als een ‘Regeltekst’ kan nul of meer idealisaties en nul of meer thema’s hebben. Een ‘Thema’ kan subthema’s hebben. Net als in de figuur over STOP is een ‘Juridische Regel’ opgenomen in precies één ‘Regeltekst’, en bevat een ‘Regeltekst’ één of meer juridische regels.
 
 ## Toepasbareregels onderhouden en publiceren
 
@@ -69,7 +77,7 @@ Als basis voor het IMTR is de [DMN (Decision Model and Notation)](https://www.om
 
 Centraal in het model staat het ‘Verzoek’. Een (ingediend) Verzoek is een aanvraag voor een vergunning of een melding, een aanvulling op een vergunningsaanvraag, of een intrekking van een vergunningsaanvraag.  Om een aanvulling of een intrekking te kunnen relateren aan het originele verzoek (of een eerdere aanvulling) heeft Verzoek een relatie met zichzelf (heeft betrekking op).
 
-Een Verzoek is afkomstig van een ‘Initiatiefnemer’: deze is verantwoordelijk voor het indienen van het Verzoek. Daadwerkelijk indienen van het verzoek kan gebeuren door hem of haar zelf, maar ook door een ‘Gemachtigde’. Deze Gemachtigde is hiertoe gemachtigd door de Initiatiefnemer. Er bestaat geen recursieve relatie tussen Gemachtigde en zichzelf, d.w.z. een Gemachtigde kan niet iemand anders machtigen: iemand machtigen tot indienen is voorbehouden aan de Initiatiefnemer. Merk op dat een Gemachtigde is gebonden aan een Verzoek, d.w.z. voor het indienen van een
+Een Verzoek is afkomstig van een ‘Initiatiefnemer’: deze is verantwoordelijk voor het indienen van het Verzoek. Daadwerkelijk indienen van het verzoek kan gebeuren door hem of haar zelf, maar ook door een ‘Gemachtigde’. Deze Gemachtigde is hiertoe gemachtigd door de Initiatiefnemer. Er bestaat geen recursieve relatie tussen Gemachtigde en zichzelf, d.w.z. een Gemachtigde kan niet iemand anders machtigen: iemand machtigen tot indienen is voorbehouden aan de Initiatiefnemer. Merk op dat een Gemachtigde is gebonden aan een Verzoek: een machtiging geldt per verzoek.
 
 ![Meldingen, aanvragen en zaakafhandeling][aanvraag]
 
@@ -77,7 +85,17 @@ Aan een Verzoek kunnen één of meerdere Documenten worden toegevoegd. Een ‘Do
 
 Een Verzoek wordt altijd toegekend aan exact één ’Bevoegd gezag’, dat verantwoordelijk is voor de behandeling van het Verzoek. Dit geldt ook in geval dat niet alle Project Activiteiten die in het Verzoek worden genoemd onder dat Bevoegd gezag “vallen”, bijvoorbeeld omdat het een type activiteit betreft waarvoor dat Bevoegd gezag niet verantwoordelijk is, of omdat de activiteit buiten het werkingsgebied valt waarvoor het Bevoegd gezag verantwoordelijk is. In een dergelijke situatie wordt het Bevoegd gezag geacht te coördineren met het Bevoegd gezag dat wél verantwoordelijk is voor de betreffende activiteit op de betreffende locatie.
 
-Uit het ‘Verzoek’ kan een ‘ZAAK’ voortkomen waarbinnen door een ‘MEDEWERKER’ van de ‘Uitvoerende Instantie’ verdere afhandeling plaatsvindt.
+Uit het ‘Verzoek’ kan een ‘Zaak’ voortkomen waarbinnen door een ‘Medewerker’ van de ‘Uitvoerende Instantie’ verdere afhandeling plaatsvindt.
+
+### Verzoek met project
+
+In de volgende figuur is uitgewerkt hoe een ‘Verzoek’ samenhangt met het ‘Project’ waarvoor het wordt ingediend, en met de activiteiten binnen dat project.
+
+![Omgevingswet Verzoek met Project (IMAM)][verzoekProject]
+
+Een ‘Project’ is een geheel van activiteiten, uitgevoerd in een tijdelijk samenwerkingsverband, gericht op het binnen bepaalde randvoorwaarden (bijvoorbeeld tijd en geld) bereiken van een vooraf gedefinieerd resultaat. Een ‘Project’ heeft nul of meer projectactiviteiten en nul of meer projectlocaties. Een ‘Projectactiviteit’ is een activiteit binnen het project en wordt uitgevoerd op precies één ‘Projectlocatie’: de fysieke locatie waarop een project betrekking heeft of waar het wordt uitgevoerd. Van een ‘Projectlocatie’ worden het adres en de kadastrale aanduiding (kadastrale gemeente, sectie en perceel) vastgelegd.
+
+Een ‘Verzoek’ betreft een ‘Project’, en daarnaast nul of meer projectactiviteiten en projectlocaties. Een ‘Verzoek’ bevat nul of meer specificaties. Een ‘Specificatie’ is een gesplitste opgave: de vermelding van de afzonderlijke onderdelen waaruit een verzameling of een totaal bestaat. In een ‘Specificatie’ worden de gestelde vraag en het antwoord vastgelegd. De vraagclassificatie geeft aan of de vraag gaat over het project, een activiteit, het verzoek, een gevraagde bijlage of de aanvrager. Een ‘Specificatie’ kan zijn gedefinieerd door een ‘Projectactiviteit’. Documenten (‘Document’ uit het RGBZ) zijn als bijlage aan het ‘Verzoek’ gekoppeld, en kunnen ook aan een ‘Projectactiviteit’ zijn gekoppeld.
 
 ## Samenhang
 
@@ -95,3 +113,5 @@ Om voor de indiener begrijpelijke vraagbomen te kunnen maken worden voor activit
 [cimow]: image/EAID_0AC65EDC_5C77_4fd6_8548_98FCF09F72D0.jpg "Conceptueel Informatiemodel Omgevingswet (CIMOW)"
 [locatie]: image/EAID_8DBF3226_FD39_4d9b_8101_633FF36CA47E.jpg "Generieke Locatie"
 [stop]: image/EAID_0A914AB1_6EA7_4087_BEB1_DB786FB5D810.jpg "Omgevingswet STOP TPOD"
+[idealisatie]: image/EAID_BC0AA5E1_51A9_4e23_918C_FFABECCFE304.jpg "Omgevingswet Juridische regels, Idealisatie en Thema (CIMOW)"
+[verzoekProject]: image/EAID_69CF9191_D8DF_4825_8923_8CB0A0194A61.jpg "Omgevingswet Verzoek met Project (IMAM)"

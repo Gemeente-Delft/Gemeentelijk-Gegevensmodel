@@ -1,0 +1,82 @@
+{%- set generieke_kenmerken = ['name', 'toelichting', 'synoniemen', 'uri', 'bron', 'author', 'version', 'created', 'modified', 'id'] -%}
+{%- set package_kenmerken = generieke_kenmerken + [] -%}
+{%- set object_kenmerken = generieke_kenmerken + ['domein_iv3', 'domein_dcat', 'gemma_naam', 'gemma_type', 'gemma_url', 'gemma_definitie', 'gemma_toelichting'] -%}
+{#- Koppelingen naar andere linked data (koppeltags in EA, crunch_uml >= 0.8.12): per tagnaam één rij,
+    de IRI's als link onder elkaar. owl:equivalentClass en skos:exactMatch staan er altijd. -#}
+{%- macro koppelrijen(element) -%}
+{%- set rijen = [] -%}
+{%- set koppelingen = element.get_koppelingen() -%}
+{%- for koppeltag in ['owl:equivalentClass', 'skos:exactMatch', 'skos:closeMatch', 'skos:broadMatch', 'skos:narrowMatch', 'skos:relatedMatch', 'rdfs:subClassOf', 'rdfs:seeAlso'] -%}
+{%- set iris = [] -%}
+{%- for tag, iri in koppelingen if tag == koppeltag -%}{%- if iris.append(iri|set_url()) -%}{%- endif -%}{%- endfor -%}
+{%- if iris or koppeltag in ['owl:equivalentClass', 'skos:exactMatch'] -%}{%- if rijen.append('| ' ~ koppeltag ~ ' | ' ~ iris|join('<br>') ~ ' |') -%}{%- endif -%}{%- endif -%}
+{%- endfor -%}
+{{- rijen|join('\n    ') -}}
+{%- endmacro -%}
+# {{ package.name }}
+## Inleiding
+> **Definitie {{ package.name }}:** 
+>
+> {{ package.definitie|default("Geen definitie", true)|fix_and_format()|set_url() }}
+
+??? info "Kenmerken Model {{ package.name }}"
+
+    | Kenmerk | Waarde |
+    | :--- | :------ |
+    {% for kenmerk in package_kenmerken %}| {{ kenmerk }} | {{ package.to_dict().get(kenmerk,'')|default("", true)|set_url()|fix_and_format_table() }} |
+    {% endfor %}
+
+Het model '{{ package.name }}' kent de volgende objecttypen:
+
+{% for class in package.classes %}* **{{ class.name }}**: {{ class.definitie|default("<Geen Definities>", true)|fix_and_format()|set_url()  }}
+{% endfor %}
+
+## Objecttypen {{ package.name }}
+{# Classes #}
+{% for class in package.classes %}
+### {{ class.name }}
+> **Definitie {{ class.name }}:** 
+>
+> {{ class.definitie|default("Geen Definitie", true)|fix_and_format()|set_url() }}
+
+??? info "Kenmerken Model {{ class.name }}"
+
+    | Eigenschap | Waarde |
+    | :--- | :------ |
+    {% for kenmerk in object_kenmerken %}| {{ kenmerk }} | {{ class.to_dict().get(kenmerk,'')|default("", true)|set_url()|fix_and_format_table() }} |
+    {% endfor %}{{ koppelrijen(class) }}
+
+Attributen van objecttype {{ class.name }}
+
+| Attribute | Datatype | Description |
+| :--- | :--- | :--- |
+{% for attribute in class.attributes if attribute.name -%}
+| {{ attribute.name }} | {{ attribute.getDatatype()|default("", true) }} | {{ attribute.definitie|default("", true)|set_url()|fix_and_format_table() }} |
+{% endfor %}
+
+{% endfor %}
+{# Enumerations #}
+{% if package.enumerations|length > 0 %}
+
+## Enumeraties {{ package.name }}
+
+{% for enumeration in package.enumerations %}
+### {{ enumeration.name }}
+{{ enumeration.definitie|default("Geen Definitie", true)|fix_and_format()|set_url() }}
+
+Het enumeratie {{ enumeration.name }} kent de volgende waarden:
+
+{% for literal in enumeration.literals %}{% if literal.name is not none %}* **{{ literal.name }}**: {{ literal.definitie|default("<Geen Definities>", true)|fix_and_format()|set_url() }}{% endif %}
+{% endfor %}
+
+De enumeratie {{ enumeration.name }} heeft de volgende kenmerken:
+
+??? info "Kenmerken Model {{ enumeration.name }}"
+
+    | Kenmerk | Waarde |
+    | :--- | :------ |
+    {% for kenmerk in object_kenmerken %}| {{ kenmerk }} | {{ enumeration.to_dict().get(kenmerk,'')|set_url()|fix_and_format_table() }} |
+    {% endfor %}{{ koppelrijen(enumeration) }}
+
+{% endfor %}
+{% endif %}

@@ -22,7 +22,7 @@ You can also import it into another tool that supports UML. We have no experienc
 
 The steps to import it into a new or existing Enterprise Architect project are:
 
-1. Download the [GGM XMI file (compatible with Enterprise Architect 15, 16 and 17)](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v2.5.0/Gemeentelijk%20Gegevensmodel%20XMI2.1.xml) and save it locally.
+1. Download the [GGM XMI file (compatible with Enterprise Architect 15, 16 and 17)](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v3.0.0/Gemeentelijk%20Gegevensmodel%20XMI2.1.xml) and save it locally.
 2. Start Enterprise Architect (or another XMI-compatible tool).
 3. (Optional) Create a new project.
 4. Choose *"Import Package from XMI"*.
@@ -60,7 +60,7 @@ The GGM can be imported in [XMI format](https://www.omg.org/spec/XMI/About-XMI/)
 
 The steps to import it into a new Bizzdesign project are:
 
-1\. Download the file [Gemeentelijk Gegevensmodel XMI2.1](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v2.5.0/Gemeentelijk%20Gegevensmodel%20XMI2.1.xml).
+1\. Download the file [Gemeentelijk Gegevensmodel XMI2.1](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v3.0.0/Gemeentelijk%20Gegevensmodel%20XMI2.1.xml).
 
 2\. Start Bizzdesign.
 
@@ -91,6 +91,18 @@ Below are the steps to load the AMEFF file into Blue Dolphin. For questions, con
 2\. As a Blue Dolphin user with the Administrator role, you can upload AMEFF files. See the [manual: importing AMEFF files](https://support.valueblue.nl/hc/nl/articles/360013407860-AMEFF-bestanden-importeren-naar-BlueDolphin) (Dutch).
 
 3\. Done!
+
+## Linked Data
+
+The GGM is also available as Linked Data, in [Turtle](https://www.w3.org/TR/turtle/). You do not need Enterprise Architect for it. All files are in the [`linked data`](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/tree/master/v3.0.0/linked%20data) directory of each version:
+
+| File | Contents |
+|------|----------|
+| [Gemeentelijk Gegevensmodel Linked Data.ttl](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v3.0.0/linked%20data/Gemeentelijk%20Gegevensmodel%20Linked%20Data.ttl) | The whole model as an ontology (RDFS/OWL), with the metadata according to [MIM 1.2](https://docs.geostandaarden.nl/mim/mim/). Enumeration values are also SKOS concepts. |
+| [Gemeentelijk Gegevensmodel Linked Data-shapes.ttl](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v3.0.0/linked%20data/Gemeentelijk%20Gegevensmodel%20Linked%20Data-shapes.ttl) | The [SHACL](https://www.w3.org/TR/shacl/) shapes to validate data against the model. They import the ontology. |
+| `<domain>/.../<diagram>.ttl` | A submodel per diagram, for example `kern/bag/onderzoek.ttl`: the classes on that diagram with their attributes, relations and enumerations. |
+
+You can also browse the model online at [lod.gemeentelijkgegevensmodel.nl](https://lod.gemeentelijkgegevensmodel.nl). Every class, attribute and value has its own IRI that you can request directly, for example <https://lod.gemeentelijkgegevensmodel.nl/kern/bag/pand>. The submodels are named graphs under `https://lod.gemeentelijkgegevensmodel.nl/v3.0.0/`. You can query them with SPARQL at <https://lod.gemeentelijkgegevensmodel.nl/sparql>.
 
 
 [Bizzdesign_stap1]: image/Bizzdesign_stap1.png "Open a new model package"

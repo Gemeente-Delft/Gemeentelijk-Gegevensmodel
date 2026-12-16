@@ -52,6 +52,16 @@ An *Area Designation* is an area designated by rules or policy, indicating how t
 
 A *Norm* is an environmental value or an environmental norm, of a normative nature, described by means of norm values. A norm value may be qualitative or quantitative. A norm may consist of multiple norm values, each applying to separate areas — for example: the norm *maximum building height* consists of two norm values: maximum 10 metres applying to a number of locations.
 
+### Idealisation and theme
+
+The next figure shows how legal rules and regulation texts are given an idealisation and a theme.
+
+![Environment Act legal rules, Idealisation and Theme (CIMOW)][idealisatie]
+
+<em>Diagram (in Dutch): Juridische Regel and Regeltekst with their idealisations and themes.</em>
+
+An *Idealisatie* (idealisation) records how the boundary of the *Locatie* (location) for a legal rule is to be interpreted and is intended by the competent authority. A *Thema* (theme) is a concise representation of the rationale behind a rule. Both have a name and a description. Both a *Juridische Regel* (legal rule) and a *Regeltekst* (regulation text) can have zero or more idealisations and zero or more themes. A *Thema* can have sub-themes. As in the STOP figure, a *Juridische Regel* is included in exactly one *Regeltekst*, and a *Regeltekst* contains one or more legal rules.
+
 ## Maintaining and publishing applicable rules
 
 Applicable rules are held in an *Applicable Rules file*, containing multiple *Execution Rules*. An *Execution Rule* contains a part of the interaction with an end-user as they are led through the question tree.
@@ -92,7 +102,19 @@ One or more *Documents* may be added to a Request. A *Document* fills in one or 
 
 A Request is always assigned to exactly one *Competent Authority* responsible for handling it. This also applies when not all Project Activities in the Request fall under that Competent Authority — for example, because the activity type is not under that authority's responsibility, or the activity falls outside the area of responsibility. In such cases the authority is expected to coordinate with the authority that *is* responsible for the activity on that location.
 
-From a *Request*, a *CASE* may result, within which a *STAFF MEMBER* of the *Executing Organisation* carries out further handling.
+From a *Request*, a *Case* may result, within which a *Staff member* of the *Executing Organisation* carries out further handling.
+
+### Request with project
+
+The next figure shows how a *Verzoek* (request) relates to the *Project* for which it is submitted, and to the activities within that project.
+
+![Environment Act Request with Project (IMAM)][verzoekProject]
+
+<em>Diagram (in Dutch): Verzoek, Project, Projectactiviteit, Projectlocatie, Specificatie and Document.</em>
+
+A *Project* is a set of activities carried out in a temporary collaboration, aimed at achieving a predefined result within certain constraints (for example time and money). A *Project* has zero or more project activities and zero or more project locations. A *Projectactiviteit* (project activity) is an activity within the project and is carried out on exactly one *Projectlocatie* (project location): the physical location that a project concerns or where it is carried out. For a *Projectlocatie* the address and the cadastral designation (cadastral municipality, section and parcel) are recorded.
+
+A *Verzoek* concerns a *Project*, and in addition zero or more project activities and project locations. A *Verzoek* contains zero or more specifications. A *Specificatie* (specification) is an itemised statement: the listing of the separate parts of which a collection or a total consists. A *Specificatie* records the question asked and the answer. The question classification indicates whether the question concerns the project, an activity, the request, a requested attachment or the applicant. A *Specificatie* can be defined by a *Projectactiviteit*. Documents (*Document* from the RGBZ) are linked to the *Verzoek* as attachments, and can also be linked to a *Projectactiviteit*.
 
 ## Coherence
 
@@ -112,3 +134,5 @@ To build understandable question trees for applicants, applicable rules are draw
 [cimow]: image/EAID_0AC65EDC_5C77_4fd6_8548_98FCF09F72D0.jpg "CIMOW"
 [locatie]: image/EAID_8DBF3226_FD39_4d9b_8101_633FF36CA47E.jpg "Generic Location"
 [stop]: image/EAID_0A914AB1_6EA7_4087_BEB1_DB786FB5D810.jpg "Environment Act STOP/TPOD"
+[idealisatie]: image/EAID_BC0AA5E1_51A9_4e23_918C_FFABECCFE304.jpg "Environment Act legal rules, Idealisation and Theme (CIMOW)"
+[verzoekProject]: image/EAID_69CF9191_D8DF_4825_8923_8CB0A0194A61.jpg "Environment Act Request with Project (IMAM)"

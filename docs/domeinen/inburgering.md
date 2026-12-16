@@ -36,4 +36,17 @@ Enumeraties worden gebruikt om standaardwaarden vast te leggen, zoals leerroutec
 
 De afbeelding laat zien hoe de objecttypen onderling samenhangen, zodat gemeenten over alle fasen van de inburgering – van voorbereiding tot afronding – gestructureerde informatie kunnen vastleggen en gebruiken voor monitoring, sturing en verantwoording.
 
+## Leerroute
+
+In de volgende figuur is de ‘Leerroute’ in detail uitgewerkt, met het ‘PIP’ waarin de leerroute is afgesproken en de ‘B1-route’.
+
+![Leerroute][leerroute]
+
+Een ‘Leerroute’ is het door de gemeente vastgestelde traject dat een inburgeringsplichtige volgt om te voldoen aan de inburgeringsplicht, bestaande uit taallessen, participatieactiviteiten en aanvullende modules. Bij de leerroute worden onder meer het type leerroute, het niveau, de geschatte intensiteit van de B1-route, de indicatie alfabetisering en de toestemming voor het examen A2 vastgelegd, en of de leerbaarheidstoets niet is afgenomen vanwege een zintuiglijke beperking.
+
+Een ‘Leerroute’ is afgesproken in precies één ‘PIP’ (Persoonlijk Plan Inburgering en Participatie); een ‘PIP’ bevat ten hoogste één leerroute. Bij het ‘PIP’ worden de dagtekening van het initiële PIP en die van het PIP vastgelegd, de naam en het e-mailadres van de contactpersoon, en of de inburgeringsplichtige een opleiding mag afmaken.
+
+De ‘B1-route’ is een van de drie leerroutes. Hierin bereidt de inburgeringsplichtige zich voor op het inburgeringsexamen op taalniveau B1. Een ‘B1-route’ is onderdeel van precies één ‘Leerroute’; een leerroute heeft ten hoogste één B1-route. Bij de ‘B1-route’ worden de examendatum, het resultaat of de reden waarom er geen resultaat is, het aantal gratis examenpogingen dat nog tegoed is en het aantal gevolgde uren participatie en taalles vastgelegd. In het model zijn ook de ‘Z-route’, de ‘MAP’ en het ‘PVT’ onderdeel van een ‘Leerroute’; deze staan niet in deze figuur.
+
 [inburgering]: image/EAID_96927C60_9F7B_4e67_806A_02EE0191983D.jpg "Inburgering"
+[leerroute]: image/EAID_1B629406_49FC_4622_9F65_EF0B8F33CCF8.jpg "Leerroute"

@@ -1,10 +1,12 @@
 # Deployment
 
-Deze handleiding beschrijft hoe je op basis van een XMI-bestand een nieuwe versie van het GGM (Gemeentelijk Gegevensmodel) publiceert. Dit proces genereert automatisch:
+Deze handleiding beschrijft hoe je op basis van het EA-bestand (`.qea`) een nieuwe versie van het GGM (Gemeentelijk Gegevensmodel) publiceert. Dit proces genereert automatisch:
 
 - een nieuwe Excel-specificatie,
 - een set vertaalde `.qea`-bestanden (voor Enterprise Architect),
+- de Linked Data in `<versie>/linked data`: het hele model als ontologie, de SHACL-shapes en per diagram een deelmodel,
 - een volledige set Markdown-documentatie,
+- een overzicht van de wijzigingen ten opzichte van de vorige versie (`GGM_Changes.md`),
 - en een gepubliceerde versie van de documentatie op GitHub Pages.
 
 > Dit proces wordt geautomatiseerd met behulp van [Taskfile](https://taskfile.dev/), `crunch_uml`, `mkdocs`, `mike` en andere tools.
@@ -15,58 +17,70 @@ Hiernaast zijn er utils die gebruikt kunnen worden om geautomatiseerd aanpassing
 
 ## Wat doet deze deployment?
 
-Zodra je een nieuwe versie van het model in XMI-formaat hebt, wil je daaruit automatisch alle benodigde output genereren voor publicatie en gebruik:
+Zodra het model in Enterprise Architect klaar is, wil je daaruit automatisch alle benodigde output genereren voor publicatie en gebruik:
 
 1. **Validatie**: Zijn alle tools en instellingen correct?
-2. **Import**: Het XMI-bestand wordt geïmporteerd in een lokale Crunch UML-database.
+2. **Import**: Het EA-bestand (`.qea`) wordt rechtstreeks ingelezen in een lokale Crunch UML-database. De XMI is alleen nog een download voor andere tools.
 3. **Documentatie**: Markdown-bestanden worden gegenereerd uit het model.
 4. **Excel**: Een Excel-specificatie wordt automatisch aangemaakt.
-5. **Vertalingen**: Voor elke taal in het i18n-bestand wordt een `.qea` gemaakt.
-6. **Publicatie**: De documentatie wordt gepubliceerd via GitHub Pages met versiebeheer via `mike`.
+5. **Vertalingen**: Het i18n-bestand wordt bijgewerkt via de vertaalpijplijn van `crunch_uml` (zie [Vertalingen](#vertalingen)) en vervolgens wordt per taal een `.qea` gemaakt. Het i18n-bestand werk je bij met `util:generate-i18n`; `full-deploy` maakt de vertaalde `.qea`'s uit het bestaande i18n-bestand.
+6. **Linked Data**: `generate:lod` zet in `<versie>/linked data` het hele model als ontologie (`Gemeentelijk Gegevensmodel Linked Data.ttl`), de SHACL-shapes (`Gemeentelijk Gegevensmodel Linked Data-shapes.ttl`) en per diagram een deelmodel (bijvoorbeeld `kern/bag/onderzoek.ttl`). Met `publish:lod` gaan de deelmodellen als named graphs naar [lod.gemeentelijkgegevensmodel.nl](https://lod.gemeentelijkgegevensmodel.nl).
+7. **Wijzigingen**: `generate:diff` schrijft alle wijzigingen ten opzichte van de vorige versie (`PREVIOUS_VERSION`) naar `GGM_Changes.md`.
+8. **Publicatie**: De documentatie wordt gepubliceerd via GitHub Pages met versiebeheer via `mike`.
 
 ---
 
 ## Randvoorwaarden
 
-Om de deployment automatisch te kunnen uitvoeren moet je [Taskfile](https://taskfile.dev/) geïnstalleerd hebben en ook mkdocs met een aantal extensies. Mkdocs met de benodigde extensies kun je met het volgende commando installeren. 
-
-En wanneer je dat in je `.md` bestand plaatst, zal het eruitzien als:
+Om de deployment automatisch te kunnen uitvoeren moet je [Taskfile](https://taskfile.dev/) geïnstalleerd hebben en ook mkdocs met een aantal extensies. Mkdocs met de benodigde extensies kun je met het volgende commando installeren:
 
 ```bash
 pip install mkdocs mkdocs-material mike \
     pymdown-extensions \
     markdown-include \
-    mkdocs-git-revision-date-plugin \
-    mkdocs-git-authors-plugin \
     mkdocs-glightbox \
-    mkdocs-minify-plugin \
-    typing_extensions \
-    mkdocs-glightbox
+    mkdocs-static-i18n
 ```
+
+`crunch_uml` hoef je niet zelf te installeren: de taken maken een eigen omgeving (`tools/.venv-crunch`) met de versie die in de TaskFile vastligt (`CRUNCH_UML_VERSION`).
+
+### Vertalingen
+
+De vertalingen lopen via de vertaalpijplijn van `crunch_uml`, ingesteld met de `CRUNCH_UML_*`-variabelen in `.env`:
+
+- `CRUNCH_UML_TRANSLATE_BACKEND=pipeline` (de standaard in `.env.example`): termbanken en lokale taalmodellen via [Ollama](https://ollama.com/), zonder dat tekst naar publieke diensten gaat. Ollama moet draaien op `CRUNCH_UML_OLLAMA_URL`; de modellen staan in `CRUNCH_UML_LLM_WORKHORSES` en `CRUNCH_UML_LLM_HEAVY`.
+- `CRUNCH_UML_TRANSLATE_BACKEND=translators`: publieke vertaaldiensten, in de volgorde van `CRUNCH_UML_TRANSLATE_CHAIN`, bijvoorbeeld `bing,alibaba,google`. Met `CRUNCH_UML_TRANSLATE_ON_FAIL=skip` blijft een tekst die bij geen enkele dienst lukt onvertaald. Zo zijn de vertalingen van v3.0.0 gemaakt.
+
+`task util:generate-i18n` controleert vooraf of Ollama bereikbaar is. Codes en getallen zonder letters, zoals de codes van enumeratiewaarden, worden niet vertaald.
 
 ### Benodigde bestanden onder de versie-directory
 
 | Bestand               | Verplicht? | Beschrijving                                                     |
 |------------------------|------------|------------------------------------------------------------------|
-| `model.xmi`            | ✅         | Het informatiemodel in XMI-formaat                              |
-| `model.qea`            | ✅         | De `.qea`-versie van het model, gebruikt voor het maken van vertalingen |
-| `translations.json`    | ✅         | Een i18n-bestand met vertalingen per taal                        |
+| `Gemeentelijk Gegevensmodel.qea` (`GGM_FILE`) | ✅ | Het model, rechtstreeks uit Enterprise Architect. Alle uitvoer komt hieruit. |
+| `translations/ggm.i18n.json` (`i18N_FILE`) | ✅ voor vertalingen | Een i18n-bestand met vertalingen per taal |
+| `Gemeentelijk Gegevensmodel XMI2.1.xml` (`XMI_FILE`) | – | Download voor andere tools, zoals Bizzdesign; de deployment gebruikt hem niet |
 
-In het geval van het voorbeeld `.env`-bestand moet er dus een directory zijn genaamd `v1.0.0` met bovengenoemde bestanden erin.
+Voor `generate:diff` moet ook het model van de vorige versie er zijn, in de directory van `PREVIOUS_VERSION`. In het geval van het voorbeeld `.env`-bestand moet er dus een directory zijn genaamd `v3.0.0` met bovengenoemde bestanden erin, en een directory `v2.5.1` met het vorige model.
 
 ## Stap 1 – Stel de `.env` goed in
 
-Voor elke nieuwe versie pas je het bestaande `.env`-bestand aan, zodat duidelijk is voor welke nieuwe versie het deployment is. Dit bestand bepaalt ook welke bestanden en directories gebruikt worden. Het is belangrijk dat `VERSION` exact overeenkomt met de directory van de versie die je gaat deployen.
+Voor elke nieuwe versie pas je het bestaande `.env`-bestand aan, zodat duidelijk is voor welke nieuwe versie het deployment is. Dit bestand bepaalt ook welke bestanden en directories gebruikt worden. Het is belangrijk dat `VERSION` exact overeenkomt met de directory van de versie die je gaat deployen. Alle variabelen staan in `.env.example`.
 
 ### 📄 Voorbeeld `.env`-bestand:
 
 ```env
-VERSION=v1.0.0
-XMI_FILE=ggm_model.xmi
-GGM_FILE=ggm_model.qea
-EXCEL_FILE=ggm_model.xlsx
-TRANSLATIONS_DIR=translations
-i18N_FILE=translations.json
+VERSION=v3.0.0
+PREVIOUS_VERSION=v2.5.1
+XMI_FILE="Gemeentelijk Gegevensmodel XMI2.1.xml"
+GGM_FILE="Gemeentelijk Gegevensmodel.qea"
+EXCEL_FILE="Gemeentelijk Gegevensmodel.xlsx"
+LOD_FILE="Gemeentelijk Gegevensmodel Linked Data.ttl"
+CHANGES_MD_FILE="GGM_Changes.md"
+TRANSLATIONS_DIR="translations"
+i18N_FILE="ggm.i18n.json"
+LANGUAGES=en,fr,de,nb,pl,sv
+CRUNCH_UML_TRANSLATE_BACKEND=pipeline
 ...
 ```
 
@@ -78,15 +92,28 @@ Gebruik onderstaand overzicht om losse taken uit te voeren en zo delen van de de
 
 | Taaknaam                | Wat het doet                                                               |
 |-------------------------|----------------------------------------------------------------------------|
-| `check-tools`           | Controleert of benodigde tools zijn geïnstalleerd (`crunch_uml`, `mkdocs`, etc.) |
-| `check-vars`            | Controleert of `.env` juist is geconfigureerd en of paden kloppen          |
-| `import-xmi`            | Importeert het XMI-bestand en maakt een lokale database. (kan meerdere minuten duren) |
-| `generate-docs`         | Genereert Markdown-bestanden vanuit het model                              |
-| `generate-excel`        | Maakt een Excel-specificatie                                               |
-| `generate-translations` | Maakt per taal een vertaalde `.qea`-versie (o.b.v. `translations.json`)    |
-| `deploy-docs`           | Bouwt de documentatie lokaal met MkDocs en mike zodat deze lokaal gestest kunnen worden, en later gepubliceerd. |
-| `publish-docs`          | Publiceert de documentatie naar GitHub Pages (`gh-pages` branch)           |
-| `full-deploy`           | Voert alles hierboven in één keer uit. Publicatie via `publish-docs` op GitHub pages zit hier niet in. |
+| `prepare:check-tools`   | Controleert of benodigde tools zijn geïnstalleerd (`mkdocs`, `mike`, Python, etc.) |
+| `prepare:check-vars`    | Controleert of `VERSION` juist is ingesteld en of de directory van de versie bestaat |
+| `prepare:venv-crunch`   | Maakt een eigen omgeving met de vastgezette versie van `crunch_uml`        |
+| `import:model`          | Leest het EA-bestand (`.qea`) in en maakt een lokale database              |
+| `import:previous`       | Leest het model van de vorige versie in, voor `generate:diff`              |
+| `generate:docs`         | Genereert de definitiepagina's vanuit het model en maakt `index.md`, `installatie.md` en `generatie.md` uit hun `.template` |
+| `generate:excel`        | Maakt een Excel-specificatie                                               |
+| `util:generate-i18n`    | Werkt het i18n-bestand bij voor de talen in `LANGUAGES` (zie [Vertalingen](#vertalingen)). Standaard worden alleen ontbrekende vertalingen aangevuld; met `task util:generate-i18n UPDATE_I18N=False` wordt alles opnieuw vertaald. |
+| `generate:translations` | Maakt per taal in het i18n-bestand een vertaalde `.qea`-versie             |
+| `generate:lod`          | Maakt de Linked Data in `<versie>/linked data`: het hele model als ontologie, de SHACL-shapes en per diagram een deelmodel. |
+| `generate:diff`         | Schrijft de wijzigingen ten opzichte van `PREVIOUS_VERSION` naar `GGM_Changes.md` |
+| `generate:gemma`        | Maakt de GEMMA-export (objecten, relaties en subdomeinen) in `<versie>/gemma`. Draait eerst `import:gemma`. |
+| `import:gemma`          | Leest de door GEMMA gepubliceerde gegevens in als tags in de `.qea`. Wijzigt het model; maakt eerst een back-up. |
+| `publish:local`         | Bouwt de documentatie en zet de versie op de lokale `gh-pages`-branch (`mike deploy`); de alias `latest` verschuift niet |
+| `publish:release`       | Maakt de versie de standaardversie van de documentatie: alias `latest` en de startpagina verschuiven (lokaal) |
+| `publish:github`        | Draait `publish:release` en pusht de `gh-pages`-branch naar GitHub (na bevestiging) |
+| `publish:test`          | Publiceert de documentatie op de testlocatie                               |
+| `publish:lod`           | Zet de deelmodellen als named graphs op de LOD-server (via SSH, na bevestiging). Zit niet in `full-deploy`. Werking: `tools/README-lod.md`. |
+| `publish:lod-list`      | Toont welke named graphs nu live op de LOD-server staan                    |
+| `verify:seo`            | Controleert de sitemap, de canonicals en `noindex` op oudere versies       |
+| `cleanup:ghpages`       | Ruimt inhoud van vóór `mike` op uit een `gh-pages`-werkmap                 |
+| `full-deploy`           | Maakt de Excel, de vertaalde `.qea`'s (uit het bestaande i18n-bestand), de documentatie (`publish:local`), de Linked Data en `GGM_Changes.md` in één keer. Het i18n-bestand werk je vooraf bij met `util:generate-i18n`. Publicatie op GitHub Pages (`publish:github`) en op de LOD-server (`publish:lod`) zit hier niet in. |
 
 ### Taken uitvoeren
 
@@ -99,7 +126,7 @@ task --list
 Start één enkele taak (taken die randvoorwaardelijk zijn worden eerst uitgevoerd):
 
 ```bash
-task generate-excel
+task generate:excel
 ```
 
 Voer alle taken uit:
@@ -110,34 +137,32 @@ task full-deploy
 
 ## Stap 3 – lokaal testen
 
-Voordat je publiceert, kun je de gegenereerde documentatie lokaal testen. Gebruik deze opdracht om de documentatie te bouwen en te bekijken:
+Voordat je publiceert, kun je de gegenereerde documentatie lokaal testen. Gebruik deze opdracht om de documentatie te bouwen en te bekijken, met de versiekeuze:
 
 ```bash
-task deploy-docs
+task publish:local
 mike serve
 ```
 
-Je kunt de documentatie dan bekijken op http://localhost:8000 
+Je kunt de documentatie dan bekijken op http://localhost:8000. Snel kijken zonder versiekeuze kan ook met `mkdocs serve`.
 
 ## Stap 4 – publiceren
 
-### Test lokaal
-
-Als alles goed werkt kun je de documentatie publiceren op GitHub pages. Deze stap werkt alleen als je toegang hebt tot de GitHub repository van het GGM:
+Als alles goed werkt kun je de documentatie publiceren op GitHub Pages. Deze stap werkt alleen als je toegang hebt tot de GitHub repository van het GGM:
 
 ```bash
-task publish-docs
+task publish:github
 ```
 
-Let op: dit publiceert direct naar de gh-pages branch van de GitHub-repository. Je wordt gevraagd om bevestiging voordat de site echt live gaat.
+Let op: dit maakt de versie de standaardversie (`latest`) en publiceert direct naar de gh-pages branch van de GitHub-repository. Je wordt gevraagd om bevestiging voordat de site echt live gaat.
 
 ## Utils
 
-De utils maken geen gebruik van een eerder ingelezen XMI, maar lezen de benodigde informatie steeds opnieuw in.  
+De utils maken geen gebruik van de eerder ingelezen database, maar lezen de benodigde informatie steeds opnieuw in.  
 
 ### 📋 Overzicht beschikbare utils
 
 | Taaknaam                | Wat het doet                                                               |
 |-------------------------|----------------------------------------------------------------------------|
-| `util-import-xlsx`      | Importeert het excel-bestand in dat in `.env` staat aangegeven en leest alle waarden naar de EA repository, en update alles wat in de Excel-file is aangepast. Gebruik voor de excel-file het formaat zoals die wordt gegenereerd in `generate-excel`. Er mogen tabbladen en kolommen worden verwijderd (behalve de `id`-kolommen), zolang de kolomnamen maar overeenkomen.|
-
+| `util:import-xlsx`      | Importeert het excel-bestand in dat in `.env` staat aangegeven en leest alle waarden naar de EA repository, en update alles wat in de Excel-file is aangepast. Gebruik voor de excel-file het formaat zoals die wordt gegenereerd in `generate:excel`. Er mogen tabbladen en kolommen worden verwijderd (behalve de `id`-kolommen), zolang de kolomnamen maar overeenkomen.|
+| `util:generate-i18n`    | Werkt het i18n-bestand bij; zie de takentabel hierboven.                   |

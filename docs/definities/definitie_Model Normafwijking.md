@@ -16,7 +16,7 @@
     | author | janbr |
     | version | 1.1 |
     | created | 2024-06-27 21:51:28 |
-    | modified | 2025-03-27 15:33:40 |
+    | modified | 2025-12-22 15:26:49 |
     | id | EAPK\_2D091BA6\_1407\_C3BE\_D193\_3743D37AB694 |
     
 
@@ -47,9 +47,9 @@ Het model 'Model Normafwijking' kent de volgende objecttypen:
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1BD0DD3A\_888E\_945B\_4A20\_276CADAE4D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -58,12 +58,17 @@ Het model 'Model Normafwijking' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afwijkende maatregel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Bedrag | Bedrag |  |
+| Code reden afwijking maatregel | CharacterString |  |
+| Motivatie afwijking maatregel | CharacterString |  |
+| Percentage | Decimal |  |
 
 
 
@@ -82,9 +87,9 @@ Attributen van objecttype Afwijkende maatregel
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_05E49616\_803F\_4C1B\_9663\_262C4A191DF9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -93,12 +98,17 @@ Attributen van objecttype Afwijkende maatregel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Boete
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Bedrag boete | Bedrag |  |
+| Boetevorm | CharacterString |  |
+| Reden boete | CharacterString |  |
+| Voorwaarde boete | CharacterString |  |
 
 
 
@@ -117,9 +127,9 @@ Attributen van objecttype Boete
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0B63B508\_9F69\_A5D7\_4387\_2632D2C24782 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -128,12 +138,18 @@ Attributen van objecttype Boete
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Maatregel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Datum aanvang maatregel | Date |  |
+| Datum einde maatregel | Date |  |
+| Datum vaststelling maatregel | Date |  |
+| identificatie | CharacterString |  |
+| Type maatregel | TypeMaatregel |  |
 
 
 
@@ -152,9 +168,9 @@ Attributen van objecttype Maatregel
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_032C6459\_3922\_4AEF\_0D73\_262C4A138E25 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -163,12 +179,16 @@ Attributen van objecttype Maatregel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Maatregel op uitkering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Code reden maatregel | CodeRedenMaatregel |  |
+| Motivatie vermindering maatregel | CharacterString |  |
+| Percentage maatregel | Decimal |  |
 
 
 
@@ -187,9 +207,9 @@ Attributen van objecttype Maatregel op uitkering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_167FF4C9\_6B66\_EEDA\_5189\_262C4A139258 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -198,12 +218,20 @@ Attributen van objecttype Maatregel op uitkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Normafwijking
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Datum vaststelling normafwijking | Date |  |
+| Datum vaststelling verwijtbaarheid | Date |  |
+| identificatie | CharacterString |  |
+| Motivatie verwijtbaarheid | CharacterString |  |
+| Recidive | StdIndJN |  |
+| Type normafwijking | TypeNormafwijking |  |
+| Verwijtbaarheid | StdIndJN |  |
 
 
 

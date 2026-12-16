@@ -1,0 +1,395 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "View Samenwerkomgeving",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: View Samenwerkomgeving",
+  "$defs": {
+    "Medewerker": {
+      "title": "Medewerker",
+      "description": "Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID.",
+      "type": "object",
+      "properties": {
+        "medewerkerIdentificatie": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "<font color=\"#610e6a\">Een korte unieke aanduiding van de medewerker.</font>"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De achternaam zoals de medewerker die in het dagelijkse verkeer gebruikt.</font>"
+        },
+        "datumUitDienst": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een aanduiding van de datum waarop de arbeidsplaatsvervulling eindigt.</font>"
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "<font color=\"#610e6a\">Elektronisch postadres waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "functie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De aanduiding van de taken, rechten en plichten die de medewerker heeft of heeft gehad binnen de zaakbehandelende organisatie.</font>"
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Een aanduiding die aangeeft of de persoon een man of een vrouw is, of dat het geslacht nog onbekend is.</font>"
+        },
+        "medewerkerToelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij en/of over de medewerker.</font>"
+        },
+        "roepnaam": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "<font color=\"#610e6a\">Naam waarmee de werknemer wordt aangesproken.</font>"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Telefoonnummer waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "voorletters": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">De verzameling letters die gevormd wordt door de eerste letter van alle in volgorde voorkomende voornamen.</font>"
+        },
+        "voorvoegselAchternaam": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "<font color=\"#610e6a\">Dat deel van de geslachtsnaam dat voorkomt in Tabel 36 (GBA), voorvoegseltabel, en door een spatie van de geslachtsnaam is</font>\n<font color=\"#610e6a\">gescheiden.</font>"
+        },
+        "extern": {
+          "type": "string",
+          "description": "Medewerker is een externe?"
+        },
+        "datumInDienst": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Samenwerkomgeving": {
+      "title": "Samenwerkomgeving",
+      "description": "Digitale werkomgeving van een team waarin de leden samenwerken aan bestanden, lijsten en gesprekken, zoals een site in Microsoft Teams of SharePoint. Als in een team een privékanaal wordt aangemaakt, ontstaat een nieuwe samenwerkomgeving met eigen leden en een eigen kanaal.",
+      "type": "object",
+      "properties": {
+        "titel": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Titel van de samenwerkomgeving."
+        },
+        "beschrijving": {
+          "type": "string",
+          "description": "Beschrijving van de samenwerkomgeving."
+        },
+        "URL": {
+          "type": "string",
+          "format": "uri",
+          "description": "Locatie van en link naar de samenwerkomgeving."
+        },
+        "datumCreatie": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Datum en tijd waarop de samenwerkomgeving is aangemaakt."
+        },
+        "datumLaatstGebruikt": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop de samenwerkomgeving voor het laatst is gebruikt."
+        },
+        "grootte": {
+          "type": "number",
+          "description": "Opslagruimte die de totale samenwerkomgeving inneemt, in MB."
+        },
+        "soort": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Soort samenwerkomgeving, zoals hubsite, teamsite of communicatiesite."
+        }
+      }
+    },
+    "Team": {
+      "title": "Team",
+      "description": "Groep personen die binnen een samenwerkomgeving samenwerkt, met eigen leden en rollen, kanalen en een gezamenlijke mailbox.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Naam van het team."
+        },
+        "indicatieHoofdteam": {
+          "type": "boolean",
+          "description": "Indicatie of dit het hoofdteam is waaruit privékanalen zijn afgesplitst."
+        },
+        "omschrijving": {
+          "type": "string",
+          "description": "Omschrijving van het team."
+        }
+      }
+    },
+    "Kanaal": {
+      "title": "Kanaal",
+      "description": "Kanaal binnen een samenwerkomgeving, gewijd aan een onderwerp of deelgroep, waarin teamleden chatberichten uitwisselen.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Naam van het kanaal."
+        },
+        "omschrijving": {
+          "type": "string",
+          "description": "Omschrijving van het kanaal."
+        }
+      }
+    },
+    "Chatbericht": {
+      "title": "Chatbericht",
+      "description": "Bericht van een teamlid in een kanaal van de samenwerkomgeving.",
+      "type": "object",
+      "properties": {
+        "datumCreatie": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Datum en tijd waarop het bericht is aangemaakt."
+        },
+        "datumLaatsteWijziging": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Datum en tijd waarop het bericht voor het laatst is gewijzigd."
+        },
+        "inhoud": {
+          "type": "string",
+          "description": "Het bericht zelf."
+        }
+      }
+    },
+    "Teamlid": {
+      "title": "Teamlid",
+      "description": "Interne medewerker of externe persoon die lid is van een team en daarmee rechten heeft in de samenwerkomgeving.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Naam die wordt getoond."
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "E-mailadres van het teamlid; identificeert interne en externe leden uniform."
+        },
+        "organisatorischeEenheid": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Organisatorische eenheid waartoe het teamlid behoort."
+        }
+      }
+    },
+    "Teamlidmaatschap": {
+      "title": "Teamlidmaatschap",
+      "description": "Het lidmaatschap van een teamlid van een team, met de rol die het teamlid in dat team heeft.",
+      "type": "object",
+      "properties": {
+        "datumToetreding": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het teamlid tot het team is toegetreden."
+        },
+        "rol": {
+          "type": "string",
+          "enum": [
+            "eigenaar",
+            "gast",
+            "lid"
+          ],
+          "description": "Enumeratie: Teamrol"
+        }
+      }
+    },
+    "Mailbox": {
+      "title": "Mailbox",
+      "description": "Mailbox van het team waarin teammails, de teamagenda en teamtaken worden vastgelegd.",
+      "type": "object",
+      "properties": {
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "E-mailadres van het team."
+        }
+      }
+    },
+    "Emailbericht": {
+      "title": "Emailbericht",
+      "description": "E-mailbericht dat via de mailbox van het team is ontvangen of verzonden.",
+      "type": "object",
+      "properties": {
+        "onderwerp": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Onderwerp van het e-mailbericht."
+        },
+        "datumVerzonden": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Datum en tijd waarop het e-mailbericht is verzonden."
+        },
+        "afzender": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "E-mailadres van de afzender."
+        }
+      }
+    },
+    "AgendaItem": {
+      "title": "AgendaItem",
+      "description": "Afspraak of gebeurtenis in de gezamenlijke agenda van het team.",
+      "type": "object",
+      "properties": {
+        "onderwerp": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Onderwerp van het agenda-item."
+        },
+        "datumTijdBegin": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Datum en tijd waarop het agenda-item begint."
+        },
+        "datumTijdEinde": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Datum en tijd waarop het agenda-item eindigt."
+        },
+        "locatie": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Locatie van het agenda-item."
+        }
+      }
+    },
+    "Teamtaak": {
+      "title": "Teamtaak",
+      "description": "Taak in de gezamenlijke takenlijst van het team, die aan een teamlid kan zijn toegewezen.",
+      "type": "object",
+      "properties": {
+        "titel": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Titel van de taak."
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Status van de taak, zoals niet gestart, bezig of afgerond."
+        },
+        "datumGereed": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop de taak gereed moet zijn."
+        }
+      }
+    },
+    "Bibliotheek": {
+      "title": "Bibliotheek",
+      "description": "Logische groepering van bestanden binnen een samenwerkomgeving.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Naam van de bibliotheek."
+        }
+      }
+    },
+    "Bestand": {
+      "title": "Bestand",
+      "description": "Bestand dat in een bibliotheek van de samenwerkomgeving is opgeslagen.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 255,
+          "description": "Naam van het bestand."
+        },
+        "bestandstype": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Bestandsformaat (mimetype)."
+        },
+        "grootte": {
+          "type": "number",
+          "description": "Grootte van het bestand in MB."
+        },
+        "datumCreatie": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Datum en tijd waarop het bestand is aangemaakt."
+        },
+        "datumLaatsteWijziging": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Datum en tijd waarop het bestand voor het laatst is gewijzigd."
+        }
+      }
+    },
+    "Lijst": {
+      "title": "Lijst",
+      "description": "Lijst met een groep eigenschappen (kolommen) waarin gegevens binnen de samenwerkomgeving worden vastgelegd.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Naam van de lijst."
+        }
+      }
+    },
+    "Inhoudstype": {
+      "title": "Inhoudstype",
+      "description": "Groep van kenmerken (kolommen) die samen een soort inhoud in een lijst beschrijft.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Naam van het inhoudstype."
+        }
+      }
+    },
+    "Kolom": {
+      "title": "Kolom",
+      "description": "Kenmerk (veld) van een inhoudstype in een lijst.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Naam van de kolom."
+        },
+        "datatype": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Datatype van de kolom."
+        }
+      }
+    },
+    "Lijstitem": {
+      "title": "Lijstitem",
+      "description": "Waarde van een kenmerk voor een item in een lijst.",
+      "type": "object",
+      "properties": {
+        "waarde": {
+          "type": "string",
+          "description": "Waarde van een veld in een lijst."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,288 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bezetting en Formatie",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Bezetting en Formatie",
+  "$defs": {
+    "Formatieplaats": {
+      "title": "Formatieplaats",
+      "description": "Een in het formatieplan vastgestelde arbeidsplaats bij een organisatorische eenheid.",
+      "type": "object",
+      "properties": {
+        "urenPerWeek": {
+          "type": "number",
+          "description": "De omvang van de formatieplaats in uren per week."
+        },
+        "datumBegin": {
+          "type": "string",
+          "format": "date",
+          "description": "De eerste dag waarop de formatieplaats geldig is."
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De laatste dag waarop de formatieplaats geldig is."
+        }
+      }
+    },
+    "Functie": {
+      "title": "Functie",
+      "description": "Het samenstel van taken en werkzaamheden dat aan een werknemer kan worden opgedragen.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De naam van de functie."
+        },
+        "omschrijving": {
+          "type": "string",
+          "description": "Een beschrijving van de functie."
+        },
+        "taken": {
+          "type": "string",
+          "description": "De taken die bij de functie horen."
+        },
+        "schaal": {
+          "type": "integer",
+          "description": "De salarisschaal waarin de functie is gewaardeerd."
+        },
+        "code": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De code waarmee de functie in de organisatie wordt aangeduid."
+        },
+        "leidinggevend": {
+          "type": "boolean",
+          "description": "Aanduiding dat aan de functie leidinggevende taken en personele verantwoordelijkheid zijn verbonden."
+        },
+        "werkomgeving": {
+          "type": "string",
+          "description": "De omgeving waarin het werk van de functie zich hoofdzakelijk afspeelt."
+        }
+      }
+    },
+    "Functiehuis": {
+      "title": "Functiehuis",
+      "description": "Model waarin functies van een organisatie worden beschreven.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Inzet": {
+      "title": "Inzet",
+      "description": "De inzet van een werknemer voor een functie bij een organisatorische eenheid in een bepaalde periode, op grond van een aanstellingscontract.",
+      "type": "object",
+      "properties": {
+        "datumBegin": {
+          "type": "string",
+          "format": "date",
+          "description": "De eerste dag van de inzet."
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De laatste dag van de inzet."
+        },
+        "percentage": {
+          "type": "number",
+          "description": "Het deel van de uren van de inzet dat daadwerkelijk wordt uitgevoerd, als percentage."
+        },
+        "uren": {
+          "type": "number",
+          "description": "Het aantal uren per week van de inzet."
+        },
+        "bestemming": {
+          "type": "string",
+          "description": "Aanduiding of de inzet voor de eigen organisatie is of voor derden."
+        },
+        "schaal": {
+          "type": "integer",
+          "description": "De salarisschaal waarin de werknemer voor deze inzet is ingedeeld."
+        }
+      }
+    },
+    "NormProfiel": {
+      "title": "NormProfiel",
+      "description": "Een generieke functie uit een landelijk functiewaarderingssysteem, waarop functies van de organisatie zijn gebaseerd.",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "De code van het normprofiel in het functiewaarderingssysteem."
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "De naam of omschrijving van het normprofiel."
+        },
+        "schaal": {
+          "type": "integer",
+          "description": "De salarisschaal die bij het normprofiel hoort."
+        }
+      }
+    },
+    "OrganisatorischeEenheidHR": {
+      "title": "OrganisatorischeEenheidHR",
+      "description": "Een organisatorische eenheid zoals vastgelegd in de personeelsadministratie.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De naam van de eenheid in de personeelsadministratie."
+        },
+        "type": {
+          "type": "string",
+          "description": "Het niveau van de eenheid in de indeling van de organisatie."
+        }
+      }
+    },
+    "Rol": {
+      "title": "Rol",
+      "description": "Een taak of bevoegdheid die een werknemer in een bepaalde periode vervult binnen een organisatorische eenheid, naast of als onderdeel van zijn functie.",
+      "type": "object",
+      "properties": {
+        "datumBegin": {
+          "type": "string",
+          "format": "date",
+          "description": "De eerste dag waarop de werknemer de rol vervult."
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De laatste dag waarop de werknemer de rol vervult."
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Een vrije omschrijving van de rol."
+        },
+        "rolsoort": {
+          "type": "string",
+          "description": "De soort rol."
+        }
+      }
+    },
+    "Werknemer": {
+      "title": "Werknemer",
+      "description": "Een persoon die op grond van een aanstellingscontract werkzaamheden verricht voor de organisatie.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De achternaam van de werknemer."
+        },
+        "voornaam": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "De voornaam of roepnaam van de werknemer."
+        },
+        "geboortedatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de werknemer is geboren."
+        },
+        "woonplaats": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De plaats waar de werknemer woont."
+        }
+      }
+    },
+    "OrganisatorischeEenheid": {
+      "title": "OrganisatorischeEenheid",
+      "description": "Het deel van een functioneel afgebakend onderdeel binnen de organisatie dat haar activiteiten uitvoert binnen een VESTIGING VAN ZAAKBEHANDELENDE ORGANISATIE en die verantwoordelijk is voor de behandeling van zaken.",
+      "type": "object",
+      "properties": {
+        "organisatieIdentificatie": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "<font color=\"#610e6a\">Een korte identificatie van de organisatorische eenheid.</font>"
+        },
+        "datumOntstaan": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de organisatorische eenheid is ontstaan.</font>"
+        },
+        "datumOpheffing": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de organisatorische eenheid is opgeheven.</font>"
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "<font color=\"#610e6a\">Elektronisch postadres waaronder de organisatorische eenheid in de regel bereikbaar is.</font>"
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Faxnummer waaronder de organisatorische eenheid in de regel bereikbaar is.</font>"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De feitelijke naam van de organisatorische eenheid.</font>"
+        },
+        "naamVerkort": {
+          "type": "string",
+          "maxLength": 25,
+          "description": "<font color=\"#610e6a\">Een verkorte naam voor de organisatorische eenheid.</font>"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een omschrijving van de organisatorische eenheid.</font>"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Telefoonnummer waaronder de organisatorische eenheid in de regel bereikbaar is.</font>"
+        },
+        "toelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij de organisatorische eenheid.</font>"
+        },
+        "formatie": {
+          "type": "string",
+          "maxLength": 255
+        }
+      }
+    },
+    "Aanstellingscontract": {
+      "title": "Aanstellingscontract",
+      "description": "Een overeenkomst op grond waarvan een werknemer werkzaamheden verricht voor de organisatie.",
+      "type": "object",
+      "properties": {
+        "datumStart": {
+          "type": "string",
+          "format": "date",
+          "description": "De eerste dag waarop het contract geldt."
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De laatste dag waarop het contract geldt."
+        },
+        "urenPerWeek": {
+          "type": "number",
+          "description": "Het aantal uren per week dat volgens het contract wordt gewerkt."
+        },
+        "aanstellingssoort": {
+          "type": "string",
+          "description": "De soort aanstelling."
+        }
+      }
+    }
+  }
+}

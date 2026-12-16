@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.1 |
     | created | 2019-02-13 13:34:38 |
-    | modified | 2025-03-27 15:28:35 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAPK\_13EDB396\_DEDA\_41f8\_B4D8\_68EBB2D5EF64 |
     
 
@@ -57,7 +57,7 @@ Het model 'Model Parkeren' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 15:52:28 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6C283ABA\_C1A3\_465b\_B267\_39E75D06E41F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -66,13 +66,14 @@ Het model 'Model Parkeren' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-59bf814b-1020-4906-978b-ca22af2eecc0](https://gemmaonline.nl/index.php/GEMMA/id-59bf814b-1020-4906-978b-ca22af2eecc0) |
     | gemma_definitie | Leverancier of dienstverlener van modiele beldiensten |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Belprovider
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
+| code | CharacterString |  |
 
 
 
@@ -93,7 +94,7 @@ Attributen van objecttype Belprovider
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-02-18 14:18:39 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_4EA4D754\_FAD7\_4caf\_8060\_342689EC16FE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -102,16 +103,17 @@ Attributen van objecttype Belprovider
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MulderFeit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| bonnummer | int |  |
-| overtreding | AN80 |  |
-| vorderingnummer | int |  |
-| dienstCD | AN40 |  |
+| bonnummer | Integer |  |
+| overtreding | CharacterString |  |
+| vorderingnummer | Integer |  |
+| dienstCD | CharacterString |  |
 | bedrag | Bedrag |  |
 | parkeertarief | Bedrag |  |
 | datumBezwaar | Date |  |
@@ -121,8 +123,8 @@ Attributen van objecttype MulderFeit
 | datumGeseponeerd | Date |  |
 | datumBetaling | Date |  |
 | datumIndiening | Date |  |
-| redenSeponeren | AN300 |  |
-| organisatie | AN200 |  |
+| redenSeponeren | CharacterString |  |
+| organisatie | CharacterString |  |
 
 
 
@@ -143,7 +145,7 @@ Attributen van objecttype MulderFeit
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2019-02-13 16:05:29 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_4957AC99\_3F36\_4959\_A210\_9EC6759B87F8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -152,17 +154,18 @@ Attributen van objecttype MulderFeit
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d10d2101-2e16-4f56-bcce-43783fd256be](https://gemmaonline.nl/index.php/GEMMA/id-d10d2101-2e16-4f56-bcce-43783fd256be) |
     | gemma_definitie | Het achteraf vorderen van te weinig betaalde belasting |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Naheffing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| bonnummer | int |  |
-| overtreding | AN80 |  |
-| vorderingnummer | int |  |
-| dienstCD | AN40 |  |
-| fiscaal | boolean |  |
+| bonnummer | Integer |  |
+| overtreding | CharacterString |  |
+| vorderingnummer | Integer |  |
+| dienstCD | CharacterString |  |
+| fiscaal | Boolean |  |
 | bedrag | Bedrag |  |
 | parkeertarief | Bedrag |  |
 | datumBezwaar | Date |  |
@@ -172,8 +175,8 @@ Attributen van objecttype Naheffing
 | datumGeseponeerd | Date |  |
 | datumBetaling | Date |  |
 | datumIndiening | Date |  |
-| redenSeponeren | AN300 |  |
-| organisatie | AN200 |  |
+| redenSeponeren | CharacterString |  |
+| organisatie | CharacterString |  |
 
 
 
@@ -194,7 +197,7 @@ Attributen van objecttype Naheffing
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-14 16:11:43 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_8F492648\_6EF2\_4f8a\_87C9\_2440230D4137 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -203,7 +206,8 @@ Attributen van objecttype Naheffing
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3aed2196-8ba9-4441-a27f-15a1f76d3fda](https://gemmaonline.nl/index.php/GEMMA/id-3aed2196-8ba9-4441-a27f-15a1f76d3fda) |
     | gemma_definitie | Open constructie die geheel of gedeeltelijk in gebruik is als voorziening voor het parkeren van voertuigen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q13218805](http://www.wikidata.org/entity/Q13218805) |
 
 Attributen van objecttype Parkeergarage
 
@@ -229,7 +233,7 @@ Attributen van objecttype Parkeergarage
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 14:32:45 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_9E0936E5\_6B50\_4205\_BA5D\_FEB80486D6F1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -238,7 +242,8 @@ Attributen van objecttype Parkeergarage
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ae658af8-46be-4d41-ba95-c5e24cec7598](https://gemmaonline.nl/index.php/GEMMA/id-ae658af8-46be-4d41-ba95-c5e24cec7598) |
     | gemma_definitie | Het onder bepaalde voorwaarden (zoals betaling parkeerbelasting of parkeergeld) ontstane recht om een voertuig gedurende een bepaalde of onbepaalde periode op een daartoe benoemde parkeerplaats of in/op een daartoe benoemde parkeervoorziening te parkeren. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Parkeerrecht
 
@@ -247,8 +252,8 @@ Attributen van objecttype Parkeerrecht
 | datumtijdStart | DateTime |  |
 | datumtijdEinde | DateTime |  |
 | aanmaaktijd | DateTime |  |
-| productnaam | AN80 |  |
-| productomschrijving | Text |  |
+| productnaam | CharacterString |  |
+| productomschrijving | CharacterString |  |
 | bedragAankoop | Bedrag | Bedrag incl. BTW |
 | bedragBTW | Bedrag |  |
 
@@ -271,7 +276,7 @@ Attributen van objecttype Parkeerrecht
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 14:50:52 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_653EEEA7\_ED82\_427d\_BD72\_86C847793AD6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -280,20 +285,21 @@ Attributen van objecttype Parkeerrecht
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-078d57f3-e8a0-485e-a175-c1b3de49eee0](https://gemmaonline.nl/index.php/GEMMA/id-078d57f3-e8a0-485e-a175-c1b3de49eee0) |
     | gemma_definitie | Waarneming van een parkeeractie door een scanauto |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Parkeerscan
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| transactieID | AN40 |  |
-| codeScanvoertuig | AN40 |  |
-| codeGebruiker | AN40 |  |
-| kenteken | AN12 |  |
-| coordinaten | Point |  |
-| parkeerrecht | boolean |  |
+| transactieID | CharacterString |  |
+| codeScanvoertuig | CharacterString |  |
+| codeGebruiker | CharacterString |  |
+| kenteken | CharacterString |  |
+| coordinaten | GM_Point |  |
+| parkeerrecht | Boolean |  |
 | tijdstip | DateTime |  |
-| foto | BLOB |  |
+| foto | Blob |  |
 
 
 
@@ -314,7 +320,7 @@ Attributen van objecttype Parkeerscan
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-03-21 11:47:02 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_FF448272\_AB9D\_4ec9\_B4BE\_E60E2552817A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -323,21 +329,22 @@ Attributen van objecttype Parkeerscan
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1486de79-ad71-4dce-8473-f23f1e9c436c](https://gemmaonline.nl/index.php/GEMMA/id-1486de79-ad71-4dce-8473-f23f1e9c436c) |
     | gemma_definitie | Officiele toestemming dat je op een bepaalde plek mag parkeren |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q134532814](http://www.wikidata.org/entity/Q134532814) |
 
 Attributen van objecttype Parkeervergunning
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| nummer | int |  |
-| type | AN40 |  |
+| nummer | Integer |  |
+| type | CharacterString |  |
 | datumStart | DateTime |  |
 | datumEindeGeldigheid | DateTime |  |
 | datumReservering | Date |  |
-| minutenAfgeschreven | int |  |
-| minutenGeldig | int |  |
-| minutenResterend | int |  |
-| kenteken | AN12 |  |
+| minutenAfgeschreven | Integer |  |
+| minutenGeldig | Integer |  |
+| minutenResterend | Integer |  |
+| kenteken | CharacterString |  |
 
 
 
@@ -358,7 +365,7 @@ Attributen van objecttype Parkeervergunning
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 14:43:35 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5E5C58AD\_1634\_4656\_A183\_EBA00F18F30E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -367,18 +374,19 @@ Attributen van objecttype Parkeervergunning
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-30d7e3ac-081c-4ef6-a09e-90437b5a4349](https://gemmaonline.nl/index.php/GEMMA/id-30d7e3ac-081c-4ef6-a09e-90437b5a4349) |
     | gemma_definitie | Parkeergelegenheid bestemd voor het parkeren van een of meerdere voertuigen direct langs de doorgaande weg gelegen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Parkeervlak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| vlakID | AN40 |  |
+| vlakID | CharacterString |  |
 | doelgroep | Doelgroepenplaatsen |  |
-| plaats | AN200 |  |
-| coordinaten | Point |  |
-| fiscaal | boolean |  |
-| aantal | int |  |
+| plaats | CharacterString |  |
+| coordinaten | GM_Point |  |
+| fiscaal | Boolean |  |
+| aantal | Integer |  |
 
 
 
@@ -399,7 +407,7 @@ Attributen van objecttype Parkeervlak
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-02-13 14:33:20 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_27219A32\_3B52\_4f54\_AA67\_A972F4B7D9D0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -408,30 +416,31 @@ Attributen van objecttype Parkeervlak
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e5293eea-47b8-4091-8ac3-b28139a17c9f](https://gemmaonline.nl/index.php/GEMMA/id-e5293eea-47b8-4091-8ac3-b28139a17c9f) |
     | gemma_definitie | Een afgebakend gebied binnen een gemeente waar specifieke parkeerregels en -voorwaarden van toepassing zijn. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Parkeerzone
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| geometrie | MultiSurface |  |
-| naam | AN250 |  |
-| sectorcode | AN40 |  |
-| typeCode | AN40 |  |
-| typeNaam | AN250 |  |
-| soortCode | An40 |  |
-| IPMCode | AN40 |  |
-| IPMNaam | AN250 |  |
-| gebruik | AN250 |  |
-| aantalParkeervlakken | int |  |
-| alleenDagtarief | boolean |  |
+| geometrie | GM_MultiSurface |  |
+| naam | CharacterString |  |
+| sectorcode | CharacterString |  |
+| typeCode | CharacterString |  |
+| typeNaam | CharacterString |  |
+| soortCode | CharacterString |  |
+| IPMCode | CharacterString |  |
+| IPMNaam | CharacterString |  |
+| gebruik | CharacterString |  |
+| aantalParkeervlakken | Integer |  |
+| alleenDagtarief | Boolean |  |
 | uurtarief | Bedrag |  |
 | dagtarief | Bedrag |  |
 | starttarief | Bedrag |  |
-| startdag | AN20 |  |
-| eindedag | AN20 |  |
-| starttijd | int |  |
-| eindtijd | int |  |
+| startdag | CharacterString |  |
+| eindedag | CharacterString |  |
+| starttijd | Integer |  |
+| eindtijd | Integer |  |
 | isParkeergarage | Boolean |  |
 
 
@@ -453,7 +462,7 @@ Attributen van objecttype Parkeerzone
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-14 14:26:09 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_209ACADD\_34C7\_4dc8\_90AD\_C6B3E092FBFD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -462,15 +471,16 @@ Attributen van objecttype Parkeerzone
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Productgroep
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN250 |  |
-| beslisboom | AN250 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
+| beslisboom | CharacterString |  |
 
 
 
@@ -491,7 +501,7 @@ Attributen van objecttype Productgroep
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-14 15:08:29 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1CB4051D\_B78A\_48f0\_AE3E\_A98D997A5612 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -500,16 +510,17 @@ Attributen van objecttype Productgroep
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Productsoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN250 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
 | tarief | Bedrag |  |
-| tariefperiode | AN20 |  |
+| tariefperiode | CharacterString |  |
 
 
 
@@ -530,7 +541,7 @@ Attributen van objecttype Productsoort
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 14:46:01 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_339ACCD5\_1D13\_4a48\_83DE\_05A0A4A54C43 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -539,14 +550,15 @@ Attributen van objecttype Productsoort
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Straatsectie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN500 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
 | zoneCode | Zonesoort |  |
 
 
@@ -568,7 +580,7 @@ Attributen van objecttype Straatsectie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-02-13 14:31:44 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6AD98160\_FFE6\_4105\_A724\_5D5733C87CD8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -577,17 +589,18 @@ Attributen van objecttype Straatsectie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b083bd60-0137-40b0-ad72-4602b3c1d754](https://gemmaonline.nl/index.php/GEMMA/id-b083bd60-0137-40b0-ad72-4602b3c1d754) |
     | gemma_definitie | Vervoermiddel bestemd voor het verkeer over wegen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voertuig
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| kenteken | AN12 |  |
-| merk | AN200 |  |
-| kleur | AN200 |  |
-| type | AN200 |  |
-| land | AN200 |  |
+| kenteken | CharacterString |  |
+| merk | CharacterString |  |
+| kleur | CharacterString |  |
+| type | CharacterString |  |
+| land | CharacterString |  |
 
 
 
@@ -595,43 +608,6 @@ Attributen van objecttype Voertuig
 
 
 ## Enumeraties Model Parkeren
-
-
-### Boolean
-Geen Definitie
-
-Het enumeratie Boolean kent de volgende waarden:
-
-* **Ja**: 
-* **Nee**: 
-* **Onbekend**: 
-* **Leeg**: 
-
-
-De enumeratie Boolean heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Boolean"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Boolean |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author |  |
-    | version | 1.10.0 |
-    | created | 2025-03-26 11:13:35 |
-    | modified | 2025-12-16 10:28:45 |
-    | id | EAID\_b754516c\_21b7\_41e9\_b104\_daf65826f25b |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
 
 
 ### Doelgroepenplaatsen
@@ -661,7 +637,7 @@ De enumeratie Doelgroepenplaatsen heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:12:43 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_F8ADD9AF\_76C0\_425c\_B059\_18BB0AA20D28 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -670,7 +646,8 @@ De enumeratie Doelgroepenplaatsen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Zonesoort
@@ -696,7 +673,7 @@ De enumeratie Zonesoort heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:12:43 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_5DD4AE03\_667C\_45b9\_A46A\_320077AC2926 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -705,6 +682,7 @@ De enumeratie Zonesoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

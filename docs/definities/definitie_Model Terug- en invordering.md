@@ -16,7 +16,7 @@
     | author | janbr |
     | version | 1.1 |
     | created | 2024-06-27 21:51:28 |
-    | modified | 2025-03-27 15:34:24 |
+    | modified | 2025-12-22 15:26:50 |
     | id | EAPK\_2D0F3F05\_1407\_C3BE\_D193\_374C10D6B694 |
     
 
@@ -71,9 +71,9 @@ Het model 'Model Terug- en invordering' kent de volgende objecttypen:
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_196161F4\_8372\_6334\_AF08\_263C236F7A38 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -82,12 +82,17 @@ Het model 'Model Terug- en invordering' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aflossing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Aflossingskenmerk | CharacterString |  |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
+| Ontvangstdatum | Date |  |
 
 
 
@@ -106,9 +111,9 @@ Attributen van objecttype Aflossing
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0F06241B\_EBEF\_4053\_33E4\_263C236F76FC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -117,12 +122,18 @@ Attributen van objecttype Aflossing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aflossingsafspraak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Bedrag | Bedrag |  |
+| Einddatum | Date |  |
+| Indicatie inclusief vakantiegeld | StdIndJN |  |
+| Periodiek | CdPeriode |  |
+| Startdatum | Date |  |
 
 
 
@@ -141,9 +152,9 @@ Attributen van objecttype Aflossingsafspraak
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_234EB82E\_9EC6\_5904\_2634\_263C0A957ADF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -152,12 +163,16 @@ Attributen van objecttype Aflossingsafspraak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aflossingsplan
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Aflossingskenmerk | CharacterString |  |
+| Einddatum | Date |  |
+| Startdatum | Date |  |
 
 
 
@@ -176,9 +191,9 @@ Attributen van objecttype Aflossingsplan
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_c0026057\_03ab\_4e5b\_a021\_aa9175c4078c |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -187,12 +202,15 @@ Attributen van objecttype Aflossingsplan
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Afschrijving
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Aanmaakdatum | Date |  |
+| Reden afschrijving | CharacterString |  |
 
 
 
@@ -211,9 +229,9 @@ Attributen van objecttype Afschrijving
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1D10018E\_888E\_945B\_4A20\_293102BE4D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -222,12 +240,15 @@ Attributen van objecttype Afschrijving
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Betaalcomponent
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
 
 
 
@@ -246,9 +267,9 @@ Attributen van objecttype Betaalcomponent
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_173D0C11\_3C5E\_8344\_BE5E\_293122950DAC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -257,7 +278,8 @@ Attributen van objecttype Betaalcomponent
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Boetevordering
 
@@ -281,9 +303,9 @@ Attributen van objecttype Boetevordering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1CE90960\_888E\_945B\_4A20\_28F9C71E4D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -292,12 +314,15 @@ Attributen van objecttype Boetevordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Conservatoir beslag
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Aanvraagdatum | Date |  |
+| Toestemmingsdatum | Date |  |
 
 
 
@@ -316,9 +341,9 @@ Attributen van objecttype Conservatoir beslag
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1B73F18A\_888E\_945B\_4A20\_26E8FA774D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -327,12 +352,16 @@ Attributen van objecttype Conservatoir beslag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Correctie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
+| Reden | CdRedenAanvraagReden |  |
 
 
 
@@ -351,9 +380,9 @@ Attributen van objecttype Correctie
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_107E216A\_17F2\_DFCA\_EAFE\_263C7FFC912E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -362,12 +391,16 @@ Attributen van objecttype Correctie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Debiteur
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Eigen kenmerk | CharacterString |  |
+| Opvoerdatum | Date |  |
+| Soort debiteur | CodeSoortDebiteur |  |
 
 
 
@@ -386,9 +419,9 @@ Attributen van objecttype Debiteur
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_a19a36c3\_66e1\_44c2\_b674\_6f3a3d98c5ea |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -397,7 +430,8 @@ Attributen van objecttype Debiteur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Incassokostenvordering
 
@@ -421,9 +455,9 @@ Attributen van objecttype Incassokostenvordering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1BCE2533\_656D\_D59B\_6ECD\_28FC06D8D601 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -432,12 +466,16 @@ Attributen van objecttype Incassokostenvordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Interventie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Beslisdatum | Date |  |
+| Ingangsdatum | Date |  |
+| Interventietype | CodeSoortInterventie |  |
 
 
 
@@ -456,9 +494,9 @@ Attributen van objecttype Interventie
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0897E8F8\_77FF\_DE35\_D40E\_28FC069F6910 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -467,12 +505,14 @@ Attributen van objecttype Interventie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Interventieverzoek
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Verzoekdatum | Date |  |
 
 
 
@@ -491,9 +531,9 @@ Attributen van objecttype Interventieverzoek
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0A9D7FDF\_4271\_2DBE\_58D2\_28F9CE6C00A4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -502,12 +542,20 @@ Attributen van objecttype Interventieverzoek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Invorderingsbasis
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Aflossingscapaciteit | Bedrag |  |
+| Beslagvrije voet | Bedrag |  |
+| Invorderingsmogelijkheid | StdIndJN |  |
+| Type invorderingsmogelijkheid | CodeTypeInvorderingsmogelijkheid |  |
+| Vaststeldatum aflossingscapaciteit | Date |  |
+| Vaststeldatum beslagvrije voet | Date |  |
+| Vaststeldatum invorderingsmogelijkheid | Date |  |
 
 
 
@@ -526,9 +574,9 @@ Attributen van objecttype Invorderingsbasis
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_d3335b08\_9b4b\_4e55\_b507\_0e1d481f1409 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -537,12 +585,15 @@ Attributen van objecttype Invorderingsbasis
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Krediethypotheek
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Bedrag | Bedrag |  |
+| Vestigingsdatum | Date |  |
 
 
 
@@ -561,9 +612,9 @@ Attributen van objecttype Krediethypotheek
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_0238113B\_1577\_D45C\_C5E9\_293122B2568D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -572,7 +623,8 @@ Attributen van objecttype Krediethypotheek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Krediethypotheekvordering
 
@@ -596,9 +648,9 @@ Attributen van objecttype Krediethypotheekvordering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1127D07A\_473D\_2912\_29AE\_2ABDF0E8A586 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -607,12 +659,16 @@ Attributen van objecttype Krediethypotheekvordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2161669](http://www.wikidata.org/entity/Q2161669) |
 
 Attributen van objecttype Kwijtschelding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
+| Reden | RedenKwijtscheldingVordering |  |
 
 
 
@@ -631,9 +687,9 @@ Attributen van objecttype Kwijtschelding
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_18090A2C\_CED1\_0A51\_0DFD\_294370D99076 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -642,12 +698,17 @@ Attributen van objecttype Kwijtschelding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leenbijstand
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Aflossingskenmerk | CharacterString |  |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
+| Ontvangstdatum | Date |  |
 
 
 
@@ -666,9 +727,9 @@ Attributen van objecttype Leenbijstand
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_ed7f7a0f\_bef9\_4532\_94ad\_f36418629141 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -677,7 +738,8 @@ Attributen van objecttype Leenbijstand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leenbijstandvordering
 
@@ -701,9 +763,9 @@ Attributen van objecttype Leenbijstandvordering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_1a6b9a31\_c4c7\_4b46\_92ef\_0dd7e31613ed |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -712,7 +774,8 @@ Attributen van objecttype Leenbijstandvordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Loonbeslagafspraak
 
@@ -736,9 +799,9 @@ Attributen van objecttype Loonbeslagafspraak
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0DF4970C\_7D69\_27D9\_7976\_263C0A6C41DC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -747,12 +810,16 @@ Attributen van objecttype Loonbeslagafspraak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rechtmaand
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Boekjaar | Integer |  |
+| Jaar | Integer |  |
+| Maand | Integer |  |
 
 
 
@@ -771,9 +838,9 @@ Attributen van objecttype Rechtmaand
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_170B4422\_37F6\_8893\_2627\_293122D74F28 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -782,7 +849,8 @@ Attributen van objecttype Rechtmaand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rentevordering
 
@@ -806,9 +874,9 @@ Attributen van objecttype Rentevordering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_167B47ED\_CED1\_0A51\_0DFD\_2698932A9076 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -817,12 +885,16 @@ Attributen van objecttype Rentevordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Restitutie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Bedrag | Bedrag |  |
+| Betaaldatum | Date |  |
+| Boekingsdatum | Date |  |
 
 
 
@@ -841,9 +913,9 @@ Attributen van objecttype Restitutie
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_101157F7\_7852\_102E\_7547\_2698B55B6FF8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -852,12 +924,22 @@ Attributen van objecttype Restitutie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Terugvorderingsverzoek
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Aanmaakdatum | Date |  |
+| Behandelstatus verzoek | Verwerkingsstatus |  |
+| Categorie | CategorieVorderingCBS |  |
+| Fiscaal | StdIndJN |  |
+| Periode einddatum | Date |  |
+| Periode startdatum | Date |  |
+| Priotype | CharacterString |  |
+| Regeling | Regeling |  |
+| Subcategorie | SubCategorieVordering |  |
 
 
 
@@ -876,9 +958,9 @@ Attributen van objecttype Terugvorderingsverzoek
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_74e47f85\_a936\_43c0\_8ef2\_1605bdb5efed |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -887,12 +969,17 @@ Attributen van objecttype Terugvorderingsverzoek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitstel aflossing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Aanmaakdatum | Date |  |
+| Periode einddatum | Date |  |
+| Periode startdatum | Date |  |
+| Reden uitstel | DefaultEnumeratie |  |
 
 
 
@@ -911,9 +998,9 @@ Attributen van objecttype Uitstel aflossing
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1A6E0A2E\_9431\_0F7A\_1EAA\_263C1D239DF6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -922,12 +1009,18 @@ Attributen van objecttype Uitstel aflossing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vermindering terugvordering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Bedrag | Bedrag |  |
+| Boekingsdatum | Date |  |
+| Motivatie vermindering | CharacterString |  |
+| Vaststeldatum | Date |  |
+| Verminderingtype | CharacterString |  |
 
 
 
@@ -946,9 +1039,9 @@ Attributen van objecttype Vermindering terugvordering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_1EA8771B\_DB7F\_17D8\_8AB8\_26A1BD8F6A56 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -957,7 +1050,8 @@ Attributen van objecttype Vermindering terugvordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verrekening
 
@@ -981,9 +1075,9 @@ Attributen van objecttype Verrekening
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_11F2FF40\_D317\_92C3\_C4DB\_2931225D4B40 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -992,7 +1086,8 @@ Attributen van objecttype Verrekening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verwijtbare vordering
 
@@ -1016,9 +1111,9 @@ Attributen van objecttype Verwijtbare vordering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_14116EEA\_C461\_0DB2\_97AB\_263C0A4777FC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1027,12 +1122,25 @@ Attributen van objecttype Verwijtbare vordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vordering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Categorie | CategorieAnderInkomen |  |
+| Fiscaal | StdIndJN |  |
+| Periode einddatum | Date |  |
+| Periode startdatum | Date |  |
+| Priotype | CharacterString |  |
+| Regeling | Regeling |  |
+| Stuitingsvoortgangsindicator | CharacterString |  |
+| Subcategorie | SubCategorieVordering |  |
+| Titel | StdIndJN |  |
+| Vaststeldatum terugvordering | Date |  |
+| Verjaringsdatum | Date |  |
+| Verwerkingsstatus | Verwerkingsstatus |  |
 
 
 
@@ -1051,9 +1159,9 @@ Attributen van objecttype Vordering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1A979E6B\_841E\_392B\_952F\_29311D13BF9F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1062,52 +1170,17 @@ Attributen van objecttype Vordering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vorderingscomponent
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Priotype | Verwerkingsstatus |  |
+| Periode einddatum | Date |  |
+| Periode startdatum | Date |  |
+| Priotype | CharacterString |  |
 
 
-
-
-
-
-## Enumeraties Model Terug- en invordering
-
-
-### Verwerkingsstatus
-Geen Definitie
-
-Het enumeratie Verwerkingsstatus kent de volgende waarden:
-
-
-
-De enumeratie Verwerkingsstatus heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Verwerkingsstatus"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Verwerkingsstatus |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-08-06 14:19:42 |
-    | id | EAID\_93aad4ab\_ad9e\_4613\_b133\_e9707cacf864 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
 
 

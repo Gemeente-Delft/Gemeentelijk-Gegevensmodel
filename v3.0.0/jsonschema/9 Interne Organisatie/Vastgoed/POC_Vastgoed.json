@@ -1,0 +1,460 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "POC Vastgoed",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: POC Vastgoed",
+  "$defs": {
+    "Adresaanduiding": {
+      "title": "Adresaanduiding",
+      "description": "De adresaanduiding van het WOZ-OBJECT",
+      "type": "object",
+      "properties": {
+        "adres": {
+          "type": "integer"
+        }
+      }
+    },
+    "Vastgoedobject": {
+      "title": "Vastgoedobject",
+      "description": "Perceel of vastgoed waar de gemeente een zakelijk recht heeft, en optioneel verhuurd, verpacht of anderzinds aan een derde partij.",
+      "type": "object",
+      "properties": {
+        "adresaanduiding": {
+          "type": "string"
+        },
+        "WOZWaarde": {
+          "type": "number"
+        },
+        "marktwaarde": {
+          "type": "number"
+        },
+        "boekwaarde": {
+          "type": "number"
+        },
+        "verzekerdeWaarde": {
+          "type": "number"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "portefeuille": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "bedragAankoop": {
+          "type": "number"
+        },
+        "aantalEtages": {
+          "type": "integer"
+        },
+        "afgekochteErfpacht": {
+          "type": "boolean"
+        },
+        "afkoopwaarde": {
+          "type": "number"
+        },
+        "asbestrapportageAanwezig": {
+          "type": "boolean"
+        },
+        "datumAfstoten": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumBerekeningOppervlak": {
+          "type": "string",
+          "format": "date"
+        },
+        "deelportefeuille": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "objecttype": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "fiscaleWaarde": {
+          "type": "number"
+        },
+        "gearchiveerd": {
+          "type": "boolean"
+        },
+        "herbouwwaarde": {
+          "type": "number"
+        },
+        "onderhoudscategorie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "provincie": {
+          "type": "string"
+        },
+        "verkoopbedrag": {
+          "type": "number"
+        },
+        "waardeGrond": {
+          "type": "number"
+        },
+        "waardeOpstal": {
+          "type": "number"
+        },
+        "wijk": {
+          "type": "string"
+        },
+        "energielabel": {
+          "type": "string"
+        },
+        "energieverbruik": {
+          "type": "integer",
+          "description": "jaarlijks energieverbruik in Kwh"
+        },
+        "energiekosten": {
+          "type": "number",
+          "description": "Jaarlijkse energiekosten"
+        },
+        "CO2Uitstoot": {
+          "type": "integer",
+          "description": "Jaarlijkse CO2 uitstoot in ton CO2-e"
+        },
+        "jaarLaatsteRenovatie": {
+          "type": "integer"
+        },
+        "aantalRioleringen": {
+          "type": "integer"
+        },
+        "oppervlakteKantoor": {
+          "type": "integer"
+        },
+        "conditiescore": {
+          "type": "string"
+        },
+        "aantalParkeerplaatsen": {
+          "type": "integer"
+        },
+        "verkoopbaarheid": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "afgesprokenConditiescore": {
+          "type": "string"
+        },
+        "kostenplaats": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "bovenliggendNiveau": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "bestemmingsplan": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "locatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "bouwjaar": {
+          "type": "integer"
+        },
+        "objectstatuscode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "objectstatus": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "objecttypecode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "portefeuillecode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "bovenliggendNiveaucode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "hoofdstuk": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "foto": {
+          "type": "string",
+          "contentEncoding": "base64"
+        },
+        "toelichting": {
+          "type": "string"
+        },
+        "datumEigendom": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumVerkoop": {
+          "type": "string",
+          "format": "date"
+        },
+        "bouwwerk": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "brutoVloeroppervlakte": {
+          "type": "integer"
+        },
+        "verhuurbaarVloeroppervlak": {
+          "type": "integer"
+        },
+        "monument": {
+          "type": "string",
+          "enum": [
+            "Beschermd Stadsgezicht",
+            "Deels rijksmonument",
+            "Geen monument",
+            "Gemeentelijk monument",
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend",
+            "Rijksmonument"
+          ],
+          "description": "Enumeratie: Monumenttypering"
+        }
+      }
+    },
+    "VerhuurbaarEenheid": {
+      "title": "VerhuurbaarEenheid",
+      "description": "Een Verhuurbare Eenheid (VHE) is een eenheid die individueel verhuurbaar is. Verhuurbaar komt voort uit 'exploitatie'",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumWerkelijkBegin": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumWerkelijkEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "type": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "adres": {
+          "type": "string",
+          "maxLength": 350
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "afmeting": {
+          "type": "integer"
+        },
+        "opmerkingen": {
+          "type": "string"
+        },
+        "nettoOppervlak": {
+          "type": "integer"
+        },
+        "nettoOmtrek": {
+          "type": "integer"
+        },
+        "bezetting": {
+          "type": "integer"
+        },
+        "huurprijs": {
+          "type": "number"
+        }
+      }
+    },
+    "KadastraleOnroerendeZaak": {
+      "title": "KadastraleOnroerendeZaak",
+      "description": "Een geregistreerd goed waarvoor bij overdracht of vestiging van rechten inschrijving in de openbare registers van het Kadaster is vereist zijnde een KADASTRAAL PERCEEL of een APPARTEMENTSRECHT.",
+      "type": "object",
+      "properties": {
+        "kadastraleGemeentecode": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "AKR code voor de kadastrale gemeente."
+        },
+        "landInrichtingRenteBedrag": {
+          "type": "number",
+          "description": "Het bedrag waarmee de Onroerende zaak is belast in het kader van de landinrichtingswet."
+        },
+        "landInrichtingRenteEindejaar": {
+          "type": "integer"
+        },
+        "perceelnummer": {
+          "type": "integer",
+          "description": "Het perceelnummer dat een geheel perceel of een complex uniek identificeert binnen de sectie."
+        },
+        "kadastraleGemeente": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "De   KADASTRALE   GEMEENTE   waarin   de   KADASTRALE\nONROERENDE ZAAK gelegen is."
+        },
+        "sectie": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "De sectie die de sectie binnen de kadastrale gemeente uniek identificeert."
+        },
+        "appartementsrechtvolgnummer": {
+          "type": "integer",
+          "description": "Nummer dat het kadastraal object uniek identificeert als een appartementsrecht binnen het complex."
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gegevens van de kadastrale onroerende zaak voor het eerst geldig zijn geworden."
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gegevens van de kadastrale onroerende zaak voor het laatst geldig zijn geweest."
+        },
+        "oppervlakte": {
+          "type": "integer"
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 250
+        },
+        "locatieOmschrijving": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "koopsom": {
+          "type": "number"
+        },
+        "koopjaar": {
+          "type": "integer"
+        },
+        "cultuurcodeOnbebouwd": {
+          "type": "string"
+        },
+        "ligging": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "valutacode": {
+          "type": "string"
+        },
+        "begrenzing": {
+          "type": "string",
+          "description": "Geometrie (GM_Surface) als WKT of GeoJSON"
+        }
+      }
+    },
+    "Rechtspersoon": {
+      "title": "Rechtspersoon",
+      "description": "Een NATUURLIJK PERSOON of een NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "adresBinnenland": {
+          "type": "string",
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is."
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 149,
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is in het buitenland."
+        },
+        "rekeningnummer": {
+          "type": "string",
+          "maxLength": 34,
+          "pattern": "^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$",
+          "description": "Het nummer van een Nederlandse bank/girorekening, zoals dat door een bankinstelling als identificator aan een overeenkomst tussen de bank en een of meer subjecten wordt toegekend, op basis waarvan het SUBJECT in de regel financieel communiceert."
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Elektronisch postadres waaronder het subject in de regel bereikbaar is."
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 17,
+          "description": "De unieke identificatie van het SUBJECT"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De benaming van het SUBJECT"
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Bron: Handelsregister"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Telefoonnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "adresCorrespondentie": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "postbus of antwoordnummer"
+        }
+      }
+    },
+    "ZakelijkRecht": {
+      "title": "ZakelijkRecht",
+      "description": "Het eigendom van, of een beperkt recht van een natuurlijk of niet-natuurlijk persoon (PERSOON) op, een onroerende zaak (met uitzondering van hypotheken en beslagen).",
+      "type": "object",
+      "properties": {
+        "identificatieZakelijkRecht": {
+          "type": "string",
+          "description": "Een door het Kadaster toegekende landelijk uniek nummer aan een recht."
+        },
+        "aardZakelijkRecht": {
+          "type": "string",
+          "description": "Een aanduiding voor de aard van het recht."
+        },
+        "datumIngangRecht": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de notariële akte is ingeschreven of anderszins een brondocument waar het zakelijk recht op berust is ingeschreven."
+        },
+        "datumEindeRecht": {
+          "type": "string",
+          "format": "date",
+          "description": "De laatste dag waarop het recht volgens het brondocument, op grond waarvan het recht is opgevoerd, nog van toepassing zal zijn."
+        },
+        "toelichtingBewaarder": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "ToelichtingBewaarder is een toelichtende tekst die de bewaarder vermeld wil hebben bij de onroerende zaak."
+        }
+      }
+    }
+  }
+}

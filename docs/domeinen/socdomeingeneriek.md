@@ -1,6 +1,10 @@
 # Generieke definities Sociaal Domein
 
-Binnen het Sociaal Domein is één objecttype ‘Client’ waaraan alle dienstverlening is gekoppeld. Zo is het sociaal domein losgekoppeld van de andere domeinen en kan persoonsgebonden informatie apart toegankelijk gemaakt worden. 
+Binnen het Sociaal Domein is één objecttype ‘Client’ waaraan alle dienstverlening is gekoppeld. Zo is het sociaal domein losgekoppeld van de andere domeinen en kan persoonsgebonden informatie apart toegankelijk gemaakt worden.
+
+In de volgende figuur is te zien hoe de generieke objecttypen van het sociaal domein zijn afgeleid van de Kern. Een ‘Client’ is een ‘IngeschrevenPersoon’ uit het RSGB, en daarmee een ‘NatuurlijkPersoon’ en een ‘Rechtspersoon’. Een ‘Relatie’ van een client is een ‘NatuurlijkPersoon’. Een ‘Leverancier’ is een ‘Rechtspersoon’, en een ‘Clientbegeleider’ is een ‘Medewerker’ uit het RGBZ die een client ondersteunt en deel uitmaakt van een ‘Team’. Ook de ‘Inburgeraar’ uit [Inburgering](inburgering.md) is in deze figuur opgenomen.
+
+![Relaties Sociaal Domein tot Kern][sockern]
 
 ## Huishouden
 
@@ -47,8 +51,50 @@ Bij meerderjarigen in Nederland wordt niet gesproken over gezag, maar over mento
 
 Deze maatregelen moeten door de rechter worden ingesteld, en het is mogelijk dat een natuurlijke persoon of een professionele instantie (zoals een stichting) de rol van mentor, bewindvoerder, of curator op zich neemt. Het doel van deze maatregelen is om de belangen van de meerderjarige te beschermen en te bevorderen.
 
+## Inkomsten en Vermogen
+
+Vanuit het GBI (Generieke Basisprocessen Inkomen) zijn de deelmodellen *Inkomsten* en *Vermogen* als generieke profielen aan het objecttype Client gekoppeld. Deze deelmodellen bevatten objecttypen die breder toepasbaar zijn dan alleen het inkomensdomein en zijn daarom in het Sociaal Domein Generiek opgenomen.
+
+In de volgende figuur is te zien hoe de inkomsten en het vermogen via het ‘Profiel’ aan de ‘Client’ zijn gekoppeld.
+
+![Profiel][socprofiel]
+
+Een ‘Client’ heeft een of meer profielen, en een ‘Profiel’ hoort bij precies één ‘Client’. Een ‘Profiel’ heeft een type en een begin- en einddatum, en bevat de inkomstenverhoudingen en de vermogenscomponenten van de client. Een ‘Vermogenscomponent’ hoort bij een of twee profielen. Een ‘Client’ kan daarnaast bankrekeningen bezitten; een ‘Bankrekening’ hoort bij een of twee clients.
+
+Een ‘Inkomstenverhouding’, bijvoorbeeld een arbeidsverhouding, geeft per inkomstensoort aan welke partij de inkomsten verstrekt, in welke periode de verhouding bestond en met welke periodiciteit wordt uitbetaald. Omdat de inkomstenverhouding in het profiel van de client is opgenomen, is de ontvanger van de inkomsten niet apart vastgelegd: dat is de client. Een ‘Inkomstenverhouding’ bevat primaire inkomstencomponenten, die in het deelmodel *Inkomsten* zijn uitgewerkt.
+
+### Inkomsten
+
+Het deelmodel *Inkomsten* omvat objecttypen voor de verschillende inkomstenbronnen van een cliënt, zoals alimentatie, betaald werk, uitkeringen en overige inkomsten, inclusief de draagkrachtberekening. In de volgende figuur is dit deelmodel uitgewerkt.
+
+![Inkomsten][socinkomsten]
+
+Bovenaan staat het ‘Inkomstencomponent’: een deel van de totale inkomsten van een persoon. Hiermee worden onder meer het type inkomsten, het bedrag, de periode waarover het bedrag is ontvangen en de boekingsdatum vastgelegd. De boekingsdatum is nodig om onderscheid te maken tussen loon-in (loon toegerekend aan het tijdvak waarin het is betaald) en loon-over (loon toegerekend aan een verstreken loontijdvak). Er zijn twee soorten inkomstencomponenten:
+
+* ‘Primair inkomstencomponent’, met als specialisaties ‘Alimentatie’, ‘Ander inkomen’, ‘Betaald werk’, ‘Eigen bedrijf’, ‘Hobby’, ‘Pensioen’, ‘Stage’, ‘Studiefinanciering’ en ‘Uitkering’.
+* ‘Secundair inkomstencomponent’, met als specialisaties ‘Dertiende maand - eindejaarsuitkering’, ‘Heffingskorting’, ‘Vakantiegeld’, ‘Vergoeding’ en ‘Inkomstenvermindering’. Een ‘Vergoeding’ is een ‘Maaltijdvergoeding’, ‘Onkostenvergoeding’, ‘Reiskostenvergoeding’ of ‘Vergoeding in natura’. Een ‘Inkomstenvermindering’ is een ‘Loonbeslag’, een ‘Verlaging door boete’ of een ‘Verlaging door maatregel’.
+
+Secundaire inkomstencomponenten zijn gekoppeld aan de primaire inkomstencomponent waar ze bij horen. ‘Betaald werk’ kan een maaltijd-, onkosten- en reiskostenvergoeding, een dertiende maand of eindejaarsuitkering, heffingskorting, vakantiegeld en loonbeslag hebben. ‘Stage’ kan een maaltijd-, onkosten- en reiskostenvergoeding en een vergoeding in natura hebben. ‘Uitkering’ kan vakantiegeld, loonbeslag en een verlaging door boete of door maatregel hebben, en ‘Pensioen’ kan vakantiegeld en loonbeslag hebben.
+
+Rechtsboven in de figuur staan objecttypen die geen inkomstencomponent zijn:
+
+* ‘Kostencomponent’: noodzakelijke kosten voor het bestaan die leiden tot een lager (berekend) inkomen. Specialisaties zijn ‘Beslag op inkomen’, ‘Eigen bijdrage’ (bijvoorbeeld voor het CAK of kinderopvang), ‘Reiskosten naar het werk’ en ‘Te betalen alimentatie’.
+* ‘Onderhoudsplicht’: de wettelijke verplichting van iemand om een ander te onderhouden, zoals tussen echtgenoten of geregistreerde partners, of van ouders voor hun kinderen. In de ‘Onderhoudsverhouding’ wordt vastgelegd wie de onderhoudsplicht heeft; de client is de onderhoudsgerechtigde. Onderhoudsplicht en onderhoudsverhouding worden vastgelegd als de onderhoudsplichtige de onderhoudsplicht (na verhaal) aan de gemeente voldoet. Betaalt de onderhoudsplichtige rechtstreeks aan de onderhoudsgerechtigde, dan gaat het om ‘Alimentatie’, een primair inkomstencomponent.
+* ‘Draagkracht’: het deel van het inkomen of vermogen dat iemand zelf kan bijdragen. De draagkracht wordt voor een jaar vastgesteld en heeft een ‘Draagkrachtregime’, met de initiële en de resterende draagkracht op een peildatum.
+* ‘Vrijlating inkomsten’: het deel van de inkomsten uit werk dat niet met de uitkering wordt verrekend, met de soort vrijlating, de periode en het vrijgelaten bedrag.
+
+### Vermogen
+
+Het deelmodel *Vermogen* omvat objecttypen voor de vermogensbestanddelen van een cliënt, zoals bankrekeningen, onroerend goed, motorvoertuigen en hypotheken, aangevuld met waardepeilingen. In de volgende figuur is dit deelmodel uitgewerkt.
+
+![Vermogen][socvermogen]
+
+Een ‘Vermogenscomponent’ is een onderdeel van het totale vermogen van een persoon of huishouden dat afzonderlijk wordt weergegeven, zoals spaargeld, beleggingen, eigen woning netto of pensioenvermogen. Specialisaties zijn ‘Bankrekening’, ‘Hypotheek’, ‘Motorvoertuig’ en ‘Onroerend goed’. Een ‘Hypotheek’ is een lening waarbij een onroerend goed als onderpand dient, en rust op ‘Onroerend goed’. De waarde van een vermogenscomponent wordt vastgelegd met een ‘Waardepeiling’: een bepaling of schatting van de waarde, met de waarde zelf, het peilmoment, de bron en eventueel een bewijs.
+
 [sockern]: image/EAID_D7287848_8118_4aab_8823_D555A599063C.jpg "Gegevensmodel Generieke entiteit Relaties tot kern"
-[socclient]: image/EAID_FD6966FF_E4FC_437d_983E_71B33445A62C.jpg "Gegevensmodel Generieke entiteit Client, huishouden en relaties"
 [huishouden]: image/EAID_CABB9F3F_A6ED_479a_A175_6F61BE2BE8F8.jpg "Gegevensmodel Huishouden"
 [gezagsverhouding]: image/EAID_227EBDFE_6FD0_4a47_85A4_FAC4AEFE003E.jpg "Gegevensmodel Gezagsverhouding"
 [socialerelaties]: image/EAID_69607C8F_8048_4516_BE75_80C681DFEAC0.jpg "Gegevensmodel Sociale relaties"
+[socprofiel]: image/EAID_60B49988_60E9_4fa6_A70B_990FA6C64BC2.jpg "Profiel"
+[socinkomsten]: image/EAID_7683FAC9_3F9C_4e21_8D02_5B9FDEBC7D1F.jpg "Inkomsten"
+[socvermogen]: image/EAID_8B78D87D_33A0_48bc_B883_C6C956FB5C6D.jpg "Vermogen"

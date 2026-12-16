@@ -16,13 +16,13 @@
     | author | Arjen Brienen |
     | version | 1.2 |
     | created | 2024-09-03 08:13:14 |
-    | modified | 2025-03-27 15:28:35 |
+    | modified | 2025-12-22 15:26:48 |
     | id | EAPK\_95AB6823\_A14D\_461c\_A034\_C5060BD659E0 |
     
 
 Het model 'Model Dak- en thuislozen' kent de volgende objecttypen:
 
-* **Dakloosheid**: Informatie met betrekking tot dakloosheid
+* **Dakloosheid**: De periode waarin een cliënt dakloos is: geen eigen woonruimte heeft en buiten, in de nachtopvang of tijdelijk bij anderen slaapt.
 
 
 ## Objecttypen Model Dak- en thuislozen
@@ -31,21 +31,21 @@ Het model 'Model Dak- en thuislozen' kent de volgende objecttypen:
 ### Dakloosheid
 > **Definitie Dakloosheid:** 
 >
-> Informatie met betrekking tot dakloosheid
+> De periode waarin een cliënt dakloos is: geen eigen woonruimte heeft en buiten, in de nachtopvang of tijdelijk bij anderen slaapt.
 
 ??? info "Kenmerken Model Dakloosheid"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Dakloosheid |
-    | toelichting | #NOTES#Een inhoudelijke toelichting op de toepassing van het informatie-element. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2019-09-10 15:28:20 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_A0F8E790\_518A\_4717\_88C2\_1143DE9F944A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -54,7 +54,8 @@ Het model 'Model Dak- en thuislozen' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q131327](http://www.wikidata.org/entity/Q131327) |
 
 Attributen van objecttype Dakloosheid
 
@@ -62,9 +63,9 @@ Attributen van objecttype Dakloosheid
 | :--- | :--- | :--- |
 | datumStart | Date | Startdatum dat een persoon als dakloze is geregistreerd |
 | datumEind | Date | Einddatum dat een persoon als dakloze is geregistreerd |
-| toestemmingGemeentelijkBriefadres | boolean | Heeft de dakloze toestemming om een gemeentelijk briefadres te gebruiken |
-| toestemmingNachtopvang | boolean | Heeft de dakloze toestemming om gebruik te maken van de gemeentelijke nachtopvang |
-| gemeenteOorsprong | AN200 |  |
+| toestemmingGemeentelijkBriefadres | Boolean | Heeft de dakloze toestemming om een gemeentelijk briefadres te gebruiken |
+| toestemmingNachtopvang | Boolean | Heeft de dakloze toestemming om gebruik te maken van de gemeentelijke nachtopvang |
+| gemeenteOorsprong | CharacterString |  |
 
 
 

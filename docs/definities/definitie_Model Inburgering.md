@@ -16,13 +16,13 @@
     | author | mkampen |
     | version | 1.1 |
     | created | 2022-11-22 11:46:08 |
-    | modified | 2025-03-27 15:28:35 |
+    | modified | 2025-12-22 15:26:49 |
     | id | EAPK\_1A306FCA\_5794\_4a29\_A5FA\_EAE2DBD07DA6 |
     
 
 Het model 'Model Inburgering' kent de volgende objecttypen:
 
-* **Aandachtspunt **: Een Aandachtspunt is een bijzonder aspect of omstandigheid in de persoonlijke situatie van de inburgeraar, dat extra aandacht vereist bij de begeleiding of dienstverlening in het kader van inburgering.
+* **Aandachtspunt**: Een Aandachtspunt is een bijzonder aspect of omstandigheid in de persoonlijke situatie van de inburgeraar, dat extra aandacht vereist bij de begeleiding of dienstverlening in het kader van inburgering.
 * **Aanvraag verlenging Inburgeringstermijn**: Een Aanvraag verlenging inburgeringstermijn is een verzoek van een inburgeringsplichtige aan het college van burgemeester en wethouders tot verlenging van de inburgeringstermijn op grond van persoonlijke omstandigheden als bedoeld in artikel 7.3, tweede lid, van de Wet inburgering 2021.
 * **Asielstatushouder**: De Inburgeringsplichtige die rechtmatig verblijf heeft
 * **B1-route**: De B1-route is één van de drie leerroutes in het inburgeringsstelsel, waarbij de inburgeringsplichtige zich voorbereidt op het afleggen van het inburgeringsexamen op taalniveau B1, gericht op brede participatie in de Nederlandse samenleving en toeleiding naar arbeid.
@@ -31,22 +31,21 @@ Het model 'Model Inburgering' kent de volgende objecttypen:
 * **Educatie**: Educatie betreft het formele en non-formele onderwijsaanbod dat gericht is op het vergroten van basisvaardigheden, zoals taalvaardigheid, rekenen en digitale vaardigheden, ter ondersteuning van participatie en zelfredzaamheid van (laagopgeleide) volwassenen, waaronder inburgeringsplichtigen.
 * **Examen**: Een Examen in de context van onderwijs is een formele toetsingsactiviteit waarmee de kennis, vaardigheden en competenties van een leerling of student worden beoordeeld ten opzichte van vooraf vastgestelde leerdoelen of eindtermen. Het examen kan schriftelijk, mondeling, digitaal of praktijkgericht zijn en vormt doorgaans een afsluiting van een cursus, module of opleiding. Het behalen van een examen kan leiden tot het verkrijgen van een diploma, certificaat of overgangsbewijs en is bedoeld om de voortgang en geschiktheid voor verdere studie of beroep te waarborgen.
 * **Examenonderdeel**: Een Examenonderdeel in de context van onderwijs is een specifieke, afgebakende component van een examen waarin een deelaspect van de leerdoelen of eindtermen wordt getoetst. Het kan betrekking hebben op een specifiek vak, thema of vaardigheid en kan bestaan uit verschillende toetsvormen, zoals meerkeuzevragen, essays, praktijkopdrachten of mondelinge presentaties. Het examenonderdeel draagt bij aan de totaalscore of het eindresultaat van het examen en kan afzonderlijk beoordeeld en gewaardeerd worden.
-* **Gezinsmigrant en Overige migrant
-**: 
+* **Gezinsmigrant en Overige migrant**: 
 > Object Inburgeraar is gespecialiseerd in Asielstatushouder en Gezinsmigrant en Overige Migrant.
 > Gezinsmigrant en Overige Migrant heeft geen kenmerken en is bedoeld om relaties te leggen met objecten die alleen van toepassing zijn voor Gezinsmigrant en Overige Migrant zoals bijvoorbeeld: object Aanvraag Sociale Lening. Hetzelfde geldt ook voor object Asielstatushouder, deze heeft overigens wel kenmerken.
 * **Hoofddoel**: Het Hoofddoel is de door de gemeente vastgestelde eindbestemming van het inburgeringstraject, waarin wordt vastgelegd of de inburgeringsplichtige wordt begeleid richting werk, onderwijs of (maatschappelijke) participatie, op basis van de brede intake en het leerrouteadvies.
 * **ICT-Vaardigheid**: ICT-vaardigheid betreft het vermogen van de inburgeringsplichtige om digitale middelen en toepassingen zelfstandig en doelgericht te gebruiken voor communicatie, informatieverwerking en deelname aan de samenleving.
 * **Inburgeraar**: De gemeente gaat inburgeringsplichtige nieuwkomers begeleiden bij hun inburgering. Voor asielstatushouders doen zij dit vanaf het moment van koppeling  aan een gemeente
 * **InburgeringsAanbod**: Het Inburgeringsaanbod is het geheel van activiteiten, voorzieningen en ondersteuning dat door de gemeente wordt aangeboden aan de inburgeringsplichtige om de inburgeringsdoelen te behalen, zoals vastgelegd in het persoonlijk plan inburgering en participatie (PIP).
-* **Inburgeringsplicht**: Bevat de uitkomst Leerbaarheidstoets dat een groot deel van de leerroutes bepaalt. Bevat mogelijk ook de Examenresultaten (nog toe te voegen als Ja). Dit zijn DUO berichten (Opvragen en per API beschikbaar stellen aan deze Entiteit/Attributen.
+* **Inburgeringsplicht**: De wettelijke verplichting voor een nieuwkomer om in te burgeren op grond van de Wet inburgering 2021. DUO stelt vast of iemand inburgeringsplichtig is; de gemeente begeleidt de inburgeraar binnen de inburgeringstermijn.
 * **Inburgeringstermijn**: De Inburgeringstermijn is de wettelijke periode waarbinnen een inburgeringsplichtige moet voldoen aan de inburgeringsplicht, gerekend vanaf de startdatum van de verplichting zoals vastgesteld door DUO of de gemeente.
 * **Inburgeringstraject**: Een Inburgeringstraject in de context van inburgering bij gemeenten is een persoonlijk begeleidingstraject dat nieuwkomers ondersteunt bij het leren van de Nederlandse taal, het begrijpen van de samenleving, en het ontwikkelen van vaardigheden om zelfstandig te participeren in de Nederlandse maatschappij. Het traject omvat doorgaans onderdelen zoals taallessen (NT2), kennis van de Nederlandse maatschappij (KNM), en participatieactiviteiten, zoals vrijwilligerswerk of een werkstage. Het inburgeringstraject wordt afgestemd op de behoeften, achtergrond en mogelijkheden van de nieuwkomer en heeft als doel hen te begeleiden naar maatschappelijke zelfredzaamheid en een actieve rol in de samenleving.
 * **Introductiemodule**: De Introductiemodule is een verplicht onderdeel van het inburgeringstraject waarin de inburgeringsplichtige basisinformatie ontvangt over de Nederlandse samenleving, de inburgeringsplicht en het lokale voorzieningenaanbod, direct na de brede intake.
 * **Leerroute**: Een Leerroute is het door de gemeente vastgestelde traject dat een inburgeringsplichtige volgt om te voldoen aan de inburgeringsplicht, bestaande uit taallessen, participatieactiviteiten en aanvullende modules, afgestemd op het leervermogen en het hoofddoel van de inburgeraar.
 * **MAP**: De Module Arbeidsmarkt en Participatie (MAP) is een verplicht onderdeel van het inburgeringstraject waarin de inburgeringsplichtige wordt voorbereid op deelname aan de Nederlandse arbeidsmarkt, door middel van voorlichting, oriëntatie en arbeidsmarktgerichte activiteiten.
 * **Ontheffing**: Een Ontheffing is een formeel besluit van de gemeente of van DUO waarbij een inburgeringsplichtige geheel of gedeeltelijk wordt vrijgesteld van onderdelen van de inburgeringsplicht, op grond van persoonlijke omstandigheden zoals medische beperkingen, psychische problematiek of aantoonbare inspanning.
-* **Ontwikkelwens **: Een Ontwikkelwens is een door de inburgeringsplichtige geuite persoonlijke ambitie of leerdoel die richting kan geven aan het inburgeringstraject, en wordt meegenomen bij het opstellen van het Persoonlijk Plan Inburgering en Participatie (PIP).
+* **Ontwikkelwens**: Een Ontwikkelwens is een door de inburgeringsplichtige geuite persoonlijke ambitie of leerdoel die richting kan geven aan het inburgeringstraject, en wordt meegenomen bij het opstellen van het Persoonlijk Plan Inburgering en Participatie (PIP).
 * **PIP**: Het Persoonlijk Plan Inburgering en Participatie (PIP) is een individueel plan dat door de gemeente wordt vastgesteld in overleg met de inburgeringsplichtige, waarin het leerrouteadvies, het inburgeringsaanbod, het hoofddoel en de begeleidingsafspraken zijn vastgelegd, met als doel het succesvol afronden van de inburgering binnen de gestelde termijn.
 * **PVT**: Het Participatieverklaringstraject (PVT) is een verplicht onderdeel van het inburgeringstraject waarin de inburgeringsplichtige kennismaakt met de basiswaarden van de Nederlandse samenleving, en deze onderschrijft door het ondertekenen van de participatieverklaring.
 * **Subdoel Aandachtspunt**: Een Subdoel aandachtspunt is een concreet, afgebakend leer- of begeleidingsdoel dat voortvloeit uit een gesignaleerd aandachtspunt in de persoonlijke situatie van de inburgeringsplichtige, en dat bijdraagt aan het wegnemen van belemmeringen voor het volgen van de leerroute of het behalen van het PIP-doel.
@@ -65,24 +64,24 @@ Het model 'Model Inburgering' kent de volgende objecttypen:
 ## Objecttypen Model Inburgering
 
 
-### Aandachtspunt 
-> **Definitie Aandachtspunt :** 
+### Aandachtspunt
+> **Definitie Aandachtspunt:** 
 >
 > Een Aandachtspunt is een bijzonder aspect of omstandigheid in de persoonlijke situatie van de inburgeraar, dat extra aandacht vereist bij de begeleiding of dienstverlening in het kader van inburgering.
 
-??? info "Kenmerken Model Aandachtspunt "
+??? info "Kenmerken Model Aandachtspunt"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Aandachtspunt |
-    | toelichting | • Het betreft hier signalen of omstandigheden die invloed kunnen hebben op de voortgang, begeleiding of ondersteuning.<br>• In het model wordt Aandachtspunt gekoppeld aan onder meer de objecttypen Traject en Ondersteuningsactiviteit.<br>• Mogelijke voorbeelden (zie onderliggende attributen of enumeraties in het model) zijn: psychische kwetsbaarheid, verslaving, schulden, of laaggeletterdheid.#NOTES# • Het betreft hier signalen of omstandigheden die invloed kunnen hebben op de voortgang, begeleiding of ondersteuning.<br>• In het model wordt Aandachtspunt gekoppeld aan onder meer de objecttypen Traject en Ondersteuningsactiviteit.<br>• Mogelijke voorbeelden (zie onderliggende attributen of enumeraties in het model) zijn: psychische kwetsbaarheid, verslaving, schulden, of laaggeletterdheid.#NOTES# • Het betreft hier signalen of omstandigheden die invloed kunnen hebben op de voortgang, begeleiding of ondersteuning.<br>• In het model wordt Aandachtspunt gekoppeld aan onder meer de objecttypen Traject en Ondersteuningsactiviteit.<br>• Mogelijke voorbeelden (zie onderliggende attributen of enumeraties in het model) zijn: psychische kwetsbaarheid, verslaving, schulden, of laaggeletterdheid.#NOTES# • Het betreft hier signalen of omstandigheden die invloed kunnen hebben op de voortgang, begeleiding of ondersteuning.<br>• In het model wordt Aandachtspunt gekoppeld aan onder meer de objecttypen Traject en Ondersteuningsactiviteit.<br>• Mogelijke voorbeelden (zie onderliggende attributen of enumeraties in het model) zijn: psychische kwetsbaarheid, verslaving, schulden, of laaggeletterdheid.#NOTES# • Het betreft hier signalen of omstandigheden die invloed kunnen hebben op de voortgang, begeleiding of ondersteuning.<br>• In het model wordt Aandachtspunt gekoppeld aan onder meer de objecttypen Traject en Ondersteuningsactiviteit.<br>• Mogelijke voorbeelden (zie onderliggende attributen of enumeraties in het model) zijn: psychische kwetsbaarheid, verslaving, schulden, of laaggeletterdheid.#NOTES# • Het betreft hier signalen of omstandigheden die invloed kunnen hebben op de voortgang, begeleiding of ondersteuning.<br>• In het model wordt Aandachtspunt gekoppeld aan onder meer de objecttypen Traject en Ondersteuningsactiviteit.<br>• Mogelijke voorbeelden (zie onderliggende attributen of enumeraties in het model) zijn: psychische kwetsbaarheid, verslaving, schulden, of laaggeletterdheid.#NOTES# • Het betreft hier signalen of omstandigheden die invloed kunnen hebben op de voortgang, begeleiding of ondersteuning.<br>• In het model wordt Aandachtspunt gekoppeld aan onder meer de objecttypen Traject en Ondersteuningsactiviteit.<br>• Mogelijke voorbeelden (zie onderliggende attributen of enumeraties in het model) zijn: psychische kwetsbaarheid, verslaving, schulden, of laaggeletterdheid.#NOTES# • Het betreft hier signalen of omstandigheden die invloed kunnen hebben op de voortgang, begeleiding of ondersteuning.<br>• In het model wordt Aandachtspunt gekoppeld aan onder meer de objecttypen Traject en Ondersteuningsactiviteit.<br>• Mogelijke voorbeelden (zie onderliggende attributen of enumeraties in het model) zijn: psychische kwetsbaarheid, verslaving, schulden, of laaggeletterdheid. |
+    | toelichting | • Het betreft hier signalen of omstandigheden die invloed kunnen hebben op de voortgang, begeleiding of ondersteuning.<br>• In het model wordt Aandachtspunt gekoppeld aan onder meer de objecttypen Traject en Ondersteuningsactiviteit.<br>• Mogelijke voorbeelden (zie onderliggende attributen of enumeraties in het model) zijn: psychische kwetsbaarheid, verslaving, schulden, of laaggeletterdheid. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-02-26 16:13:54 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F188F63C\_0033\_4164\_9F73\_413AE6943497 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -91,15 +90,16 @@ Het model 'Model Inburgering' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
-Attributen van objecttype Aandachtspunt 
+Attributen van objecttype Aandachtspunt
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aandachtspuntOmschrijving | Aandachtspunt |  |
-| StartDatum | date |  |
-| EindDatum | date |  |
+| aandachtspuntOmschrijving | EnumAandachtspunt |  |
+| StartDatum | Date |  |
+| EindDatum | Date |  |
 
 
 
@@ -113,14 +113,14 @@ Attributen van objecttype Aandachtspunt
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Aanvraag verlenging Inburgeringstermijn |
-    | toelichting | • De aanvraag wordt ingediend bij de gemeente waarin de inburgeringsplichtige woont.<br>• Redenen voor verlenging kunnen onder andere zijn: medische beperkingen, zwangerschap, mantelzorg, psychische problematiek of detentie.<br>• De verlenging kan alleen worden verleend als er sprake is van aantoonbare belemmeringen die het afronden van het inburgeringstraject binnen de standaardtermijn (drie jaar) onmogelijk maken.<br>• De gemeente besluit op de aanvraag, eventueel na het inwinnen van advies of aanvullende informatie.#NOTES# • De aanvraag wordt ingediend bij de gemeente waarin de inburgeringsplichtige woont.<br>• Redenen voor verlenging kunnen onder andere zijn: medische beperkingen, zwangerschap, mantelzorg, psychische problematiek of detentie.<br>• De verlenging kan alleen worden verleend als er sprake is van aantoonbare belemmeringen die het afronden van het inburgeringstraject binnen de standaardtermijn (drie jaar) onmogelijk maken.<br>• De gemeente besluit op de aanvraag, eventueel na het inwinnen van advies of aanvullende informatie.#NOTES# • De aanvraag wordt ingediend bij de gemeente waarin de inburgeringsplichtige woont.<br>• Redenen voor verlenging kunnen onder andere zijn: medische beperkingen, zwangerschap, mantelzorg, psychische problematiek of detentie.<br>• De verlenging kan alleen worden verleend als er sprake is van aantoonbare belemmeringen die het afronden van het inburgeringstraject binnen de standaardtermijn (drie jaar) onmogelijk maken.<br>• De gemeente besluit op de aanvraag, eventueel na het inwinnen van advies of aanvullende informatie.#NOTES# • De aanvraag wordt ingediend bij de gemeente waarin de inburgeringsplichtige woont.<br>• Redenen voor verlenging kunnen onder andere zijn: medische beperkingen, zwangerschap, mantelzorg, psychische problematiek of detentie.<br>• De verlenging kan alleen worden verleend als er sprake is van aantoonbare belemmeringen die het afronden van het inburgeringstraject binnen de standaardtermijn (drie jaar) onmogelijk maken.<br>• De gemeente besluit op de aanvraag, eventueel na het inwinnen van advies of aanvullende informatie.#NOTES# • De aanvraag wordt ingediend bij de gemeente waarin de inburgeringsplichtige woont.<br>• Redenen voor verlenging kunnen onder andere zijn: medische beperkingen, zwangerschap, mantelzorg, psychische problematiek of detentie.<br>• De verlenging kan alleen worden verleend als er sprake is van aantoonbare belemmeringen die het afronden van het inburgeringstraject binnen de standaardtermijn (drie jaar) onmogelijk maken.<br>• De gemeente besluit op de aanvraag, eventueel na het inwinnen van advies of aanvullende informatie.#NOTES# • De aanvraag wordt ingediend bij de gemeente waarin de inburgeringsplichtige woont.<br>• Redenen voor verlenging kunnen onder andere zijn: medische beperkingen, zwangerschap, mantelzorg, psychische problematiek of detentie.<br>• De verlenging kan alleen worden verleend als er sprake is van aantoonbare belemmeringen die het afronden van het inburgeringstraject binnen de standaardtermijn (drie jaar) onmogelijk maken.<br>• De gemeente besluit op de aanvraag, eventueel na het inwinnen van advies of aanvullende informatie.#NOTES# • De aanvraag wordt ingediend bij de gemeente waarin de inburgeringsplichtige woont.<br>• Redenen voor verlenging kunnen onder andere zijn: medische beperkingen, zwangerschap, mantelzorg, psychische problematiek of detentie.<br>• De verlenging kan alleen worden verleend als er sprake is van aantoonbare belemmeringen die het afronden van het inburgeringstraject binnen de standaardtermijn (drie jaar) onmogelijk maken.<br>• De gemeente besluit op de aanvraag, eventueel na het inwinnen van advies of aanvullende informatie.#NOTES# • De aanvraag wordt ingediend bij de gemeente waarin de inburgeringsplichtige woont.<br>• Redenen voor verlenging kunnen onder andere zijn: medische beperkingen, zwangerschap, mantelzorg, psychische problematiek of detentie.<br>• De verlenging kan alleen worden verleend als er sprake is van aantoonbare belemmeringen die het afronden van het inburgeringstraject binnen de standaardtermijn (drie jaar) onmogelijk maken.<br>• De gemeente besluit op de aanvraag, eventueel na het inwinnen van advies of aanvullende informatie. |
+    | toelichting | • De aanvraag wordt ingediend bij de gemeente waarin de inburgeringsplichtige woont.<br>• Redenen voor verlenging kunnen onder andere zijn: medische beperkingen, zwangerschap, mantelzorg, psychische problematiek of detentie.<br>• De verlenging kan alleen worden verleend als er sprake is van aantoonbare belemmeringen die het afronden van het inburgeringstraject binnen de standaardtermijn (drie jaar) onmogelijk maken.<br>• De gemeente besluit op de aanvraag, eventueel na het inwinnen van advies of aanvullende informatie. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 13:06:14 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_63D30089\_AD78\_4c29\_9D17\_160FE4A242E8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -129,14 +129,15 @@ Attributen van objecttype Aandachtspunt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanvraag verlenging Inburgeringstermijn
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | BeoordelingAanvraagVerlenging | BeoordelingAanvraagVerlenging |  |
-| VerlengingsGrond | string |  |
+| VerlengingsGrond | CharacterString |  |
 
 
 
@@ -157,7 +158,7 @@ Attributen van objecttype Aanvraag verlenging Inburgeringstermijn
     | author | Ashkan Ashkpour |
     | version | 1.11.0 |
     | created | 2022-11-21 13:47:46 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_598F7015\_C6B5\_4eed\_80A6\_139B62324678 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -166,18 +167,19 @@ Attributen van objecttype Aanvraag verlenging Inburgeringstermijn
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3991c605-2abb-4185-b7ce-1adf5966e3c7](https://gemmaonline.nl/index.php/GEMMA/id-3991c605-2abb-4185-b7ce-1adf5966e3c7) |
     | gemma_definitie | De Inburgeringsplichtige die rechtmatig verblijf heeft |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Asielstatushouder
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Telefoonnummer verblijf AZC | AN10 | Het telefoonummer van Asielstatushouder tijdens het verblijf in het AZC.<br>Dit gegeven wordt door COA bijgewerkt totdat Asielstatushouder het AZV verlaat. |
-| Emailadres verblijf AZC | AN40 | Het emailadres van Asielstatushouder tijdens verblijf in het AZC.<br>Dit gegeven wordt door COA bijgewerkt totdat Asielstatushouder het AZC verlaat. |
+| Telefoonnummer verblijf AZC | CharacterString | Het telefoonummer van Asielstatushouder tijdens het verblijf in het AZC.<br>Dit gegeven wordt door COA bijgewerkt totdat Asielstatushouder het AZV verlaat. |
+| Emailadres verblijf AZC | CharacterString | Het emailadres van Asielstatushouder tijdens verblijf in het AZC.<br>Dit gegeven wordt door COA bijgewerkt totdat Asielstatushouder het AZC verlaat. |
 | DigiD aangevraagd | Boolean | Heeft de Asielstatushouder een DigiD aangevraagd?<br>Mogelijke waarden: ja, nee of onbekend. |
 | Rijbewijs | Boolean | Is de Asielstatushouder in het bezit van een rijbewijs?<br>Mogelijke waarden: ja, nee of onbekend |
-| Land Rijbewijs | AN50 | Het land waar het rijbewijs is gehaald door Asielstatushouder. |
-| Is gekoppeld aan | AN40 | Is de naam van de Gemeente waar de Asielstatushouder aan is gekoppeld voor huisvesting en verdere inburgering. |
+| Land Rijbewijs | CharacterString | Het land waar het rijbewijs is gehaald door Asielstatushouder. |
+| Is gekoppeld aan | CharacterString | Is de naam van de Gemeente waar de Asielstatushouder aan is gekoppeld voor huisvesting en verdere inburgering. |
 
 
 
@@ -191,14 +193,14 @@ Attributen van objecttype Asielstatushouder
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | B1-route |
-    | toelichting | • De B1-route is bedoeld voor inburgeringsplichtigen die voldoende leervermogen hebben om Nederlands op B1-niveau te leren (Europees Referentiekader).<br>• De route omvat onder andere taallessen, KNM (Kennis van de Nederlandse Maatschappij), en participatieactiviteiten.<br>• De gemeente stelt de leerroute vast op basis van de brede intake en de leerbaarheidstoets (zie artikelen 15 en 16 van de Wet inburgering 2021).<br>• Binnen deze route is ook ruimte voor duale trajecten waarin taalverwerving en praktijkervaring worden gecombineerd (zoals werken of vrijwilligerswerk).#NOTES# • De B1-route is bedoeld voor inburgeringsplichtigen die voldoende leervermogen hebben om Nederlands op B1-niveau te leren (Europees Referentiekader).<br>• De route omvat onder andere taallessen, KNM (Kennis van de Nederlandse Maatschappij), en participatieactiviteiten.<br>• De gemeente stelt de leerroute vast op basis van de brede intake en de leerbaarheidstoets (zie artikelen 15 en 16 van de Wet inburgering 2021).<br>• Binnen deze route is ook ruimte voor duale trajecten waarin taalverwerving en praktijkervaring worden gecombineerd (zoals werken of vrijwilligerswerk).#NOTES# • De B1-route is bedoeld voor inburgeringsplichtigen die voldoende leervermogen hebben om Nederlands op B1-niveau te leren (Europees Referentiekader).<br>• De route omvat onder andere taallessen, KNM (Kennis van de Nederlandse Maatschappij), en participatieactiviteiten.<br>• De gemeente stelt de leerroute vast op basis van de brede intake en de leerbaarheidstoets (zie artikelen 15 en 16 van de Wet inburgering 2021).<br>• Binnen deze route is ook ruimte voor duale trajecten waarin taalverwerving en praktijkervaring worden gecombineerd (zoals werken of vrijwilligerswerk).#NOTES# • De B1-route is bedoeld voor inburgeringsplichtigen die voldoende leervermogen hebben om Nederlands op B1-niveau te leren (Europees Referentiekader).<br>• De route omvat onder andere taallessen, KNM (Kennis van de Nederlandse Maatschappij), en participatieactiviteiten.<br>• De gemeente stelt de leerroute vast op basis van de brede intake en de leerbaarheidstoets (zie artikelen 15 en 16 van de Wet inburgering 2021).<br>• Binnen deze route is ook ruimte voor duale trajecten waarin taalverwerving en praktijkervaring worden gecombineerd (zoals werken of vrijwilligerswerk).#NOTES# • De B1-route is bedoeld voor inburgeringsplichtigen die voldoende leervermogen hebben om Nederlands op B1-niveau te leren (Europees Referentiekader).<br>• De route omvat onder andere taallessen, KNM (Kennis van de Nederlandse Maatschappij), en participatieactiviteiten.<br>• De gemeente stelt de leerroute vast op basis van de brede intake en de leerbaarheidstoets (zie artikelen 15 en 16 van de Wet inburgering 2021).<br>• Binnen deze route is ook ruimte voor duale trajecten waarin taalverwerving en praktijkervaring worden gecombineerd (zoals werken of vrijwilligerswerk).#NOTES# • De B1-route is bedoeld voor inburgeringsplichtigen die voldoende leervermogen hebben om Nederlands op B1-niveau te leren (Europees Referentiekader).<br>• De route omvat onder andere taallessen, KNM (Kennis van de Nederlandse Maatschappij), en participatieactiviteiten.<br>• De gemeente stelt de leerroute vast op basis van de brede intake en de leerbaarheidstoets (zie artikelen 15 en 16 van de Wet inburgering 2021).<br>• Binnen deze route is ook ruimte voor duale trajecten waarin taalverwerving en praktijkervaring worden gecombineerd (zoals werken of vrijwilligerswerk).#NOTES# • De B1-route is bedoeld voor inburgeringsplichtigen die voldoende leervermogen hebben om Nederlands op B1-niveau te leren (Europees Referentiekader).<br>• De route omvat onder andere taallessen, KNM (Kennis van de Nederlandse Maatschappij), en participatieactiviteiten.<br>• De gemeente stelt de leerroute vast op basis van de brede intake en de leerbaarheidstoets (zie artikelen 15 en 16 van de Wet inburgering 2021).<br>• Binnen deze route is ook ruimte voor duale trajecten waarin taalverwerving en praktijkervaring worden gecombineerd (zoals werken of vrijwilligerswerk).#NOTES# • De B1-route is bedoeld voor inburgeringsplichtigen die voldoende leervermogen hebben om Nederlands op B1-niveau te leren (Europees Referentiekader).<br>• De route omvat onder andere taallessen, KNM (Kennis van de Nederlandse Maatschappij), en participatieactiviteiten.<br>• De gemeente stelt de leerroute vast op basis van de brede intake en de leerbaarheidstoets (zie artikelen 15 en 16 van de Wet inburgering 2021).<br>• Binnen deze route is ook ruimte voor duale trajecten waarin taalverwerving en praktijkervaring worden gecombineerd (zoals werken of vrijwilligerswerk). |
+    | toelichting | • De B1-route is bedoeld voor inburgeringsplichtigen die voldoende leervermogen hebben om Nederlands op B1-niveau te leren (Europees Referentiekader).<br>• De route omvat onder andere taallessen, KNM (Kennis van de Nederlandse Maatschappij), en participatieactiviteiten.<br>• De gemeente stelt de leerroute vast op basis van de brede intake en de leerbaarheidstoets (zie artikelen 15 en 16 van de Wet inburgering 2021).<br>• Binnen deze route is ook ruimte voor duale trajecten waarin taalverwerving en praktijkervaring worden gecombineerd (zoals werken of vrijwilligerswerk). |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-03-25 14:30:41 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_09D462A9\_94C8\_4803\_A0A0\_B7DB4363B45D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -207,17 +209,18 @@ Attributen van objecttype Asielstatushouder
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype B1-route
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| ExamenDatum | date |  |
-| Resultaat | int |  |
-| RedenGeenResultaat | string |  |
-| AantalGratisExamenpogingenTegoed | int |  |
-| GevolgdeUrenParticipatieTaalles | int |  |
+| ExamenDatum | Date |  |
+| Resultaat | Integer |  |
+| RedenGeenResultaat | CharacterString |  |
+| AantalGratisExamenpogingenTegoed | Integer |  |
+| GevolgdeUrenParticipatieTaalles | Integer |  |
 
 
 
@@ -236,9 +239,9 @@ Attributen van objecttype B1-route
     | uri |  |
     | bron |  |
     | author | mkampen |
-    | version | 1.3.0 |
+    | version | 1.5.0 |
     | created | 2022-11-28 16:48:20 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8B394DCE\_C3C4\_4262\_9460\_8EF130E90D83 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -247,17 +250,18 @@ Attributen van objecttype B1-route
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-2d7f4231-96e8-4424-a656-c52473ea36dc](https://gemmaonline.nl/index.php/GEMMA/id-2d7f4231-96e8-4424-a656-c52473ea36dc) |
     | gemma_definitie | De Brede Intake in het sociaal domein is een gestructureerd proces waarbij een hulpverlener samen met een inwoner diens situatie, behoeften, en problemen in kaart brengt om tot een integraal beeld te komen van wat nodig is om passende ondersteuning te bieden. Hierbij wordt niet alleen gekeken naar specifieke hulpvragen, zoals schulden of werkloosheid, maar ook naar onderliggende factoren, zoals gezondheidsproblemen, woonsituatie, en sociaal netwerk. Het doel is om vanuit een holistisch perspectief samenhangende oplossingen te vinden en de inwoner te ondersteunen bij het versterken van zelfredzaamheid en participatie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Brede Intake
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| GevolgdeUrenKNMenTaalles | int |  |
-| UrenGeoorloofdVerzuim | int |  |
-| UrenOngeoorloofdVerzuim | int |  |
+| GevolgdeUrenKNMenTaalles | Integer |  |
+| UrenGeoorloofdVerzuim | Integer |  |
+| UrenOngeoorloofdVerzuim | Integer |  |
 | DatumTot(Peildatum) | Date |  |
-| AantalUrenAlfabetiseringsOnderwijs | int |  |
+| AantalUrenAlfabetiseringsOnderwijs | Integer |  |
 | startdatum | Date |  |
 | einddatum | Date |  |
 
@@ -273,14 +277,14 @@ Attributen van objecttype Brede Intake
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Diplomawaardering |
-    | toelichting | #NOTES# • In het kader van de Wet inburgering 2021 maakt diplomawaardering deel uit van de brede intake (artikel 15 en 16), waarmee het college van B&W bepaalt welke leerroute passend is.<br>• De diplomawaardering helpt bij het inzichtelijk maken van de onderwijsachtergrond van de inburgeringsplichtige en ondersteunt toeleiding naar werk of vervolgonderwijs.<br>• De waardering wordt uitgevoerd door Nuffic via het IDW en resulteert in een waarderingsrapport.<br>• Niet elk diploma hoeft gewaardeerd te worden; het gebeurt alleen als het relevant is voor de bepaling van de route of voor participatie richting arbeid of onderwijs. |
+    | toelichting | • In het kader van de Wet inburgering 2021 maakt diplomawaardering deel uit van de brede intake (artikel 15 en 16), waarmee het college van B&W bepaalt welke leerroute passend is.<br>• De diplomawaardering helpt bij het inzichtelijk maken van de onderwijsachtergrond van de inburgeringsplichtige en ondersteunt toeleiding naar werk of vervolgonderwijs.<br>• De waardering wordt uitgevoerd door Nuffic via het IDW en resulteert in een waarderingsrapport.<br>• Niet elk diploma hoeft gewaardeerd te worden; het gebeurt alleen als het relevant is voor de bepaling van de route of voor participatie richting arbeid of onderwijs. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 11:55:15 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_950DD620\_01C0\_4594\_875F\_AE23C9154826 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -289,16 +293,17 @@ Attributen van objecttype Brede Intake
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Diplomawaardering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | NiveauCompetentie | ClassificatieArmTotUitstekend |  |
-| WaarderingAangevraagd | Bool |  |
+| WaarderingAangevraagd | Boolean |  |
 | DiplomaWaarderingVoor | Opleidingsniveau |  |
-| DiplomaWaarderingNederlandsNiveau | boolean |  |
+| DiplomaWaarderingNederlandsNiveau | Boolean |  |
 | DiplomaWaarderingRichting | Opleidingsniveau |  |
 
 
@@ -313,14 +318,14 @@ Attributen van objecttype Diplomawaardering
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Educatie |
-    | toelichting | #NOTES# Binnen de context van de Wet inburgering 2021 kan educatie onderdeel zijn van een Z-route, maar ook aanvullend worden ingezet in de B1-route, met name wanneer extra ondersteuning nodig is op het gebied van basisvaardigheden.<br>• Educatie valt onder de verantwoordelijkheid van de gemeente, die op basis van de brede intake en het leerrouteadvies bepaalt of educatie passend en noodzakelijk is.<br>• Het educatieaanbod wordt veelal gefinancierd via de WEB-gelden (Wet educatie en beroepsonderwijs), en is bedoeld voor volwassenen vanaf 18 jaar die hun vaardigheden willen verbeteren om beter te kunnen functioneren in de samenleving. |
+    | toelichting | Binnen de context van de Wet inburgering 2021 kan educatie onderdeel zijn van een Z-route, maar ook aanvullend worden ingezet in de B1-route, met name wanneer extra ondersteuning nodig is op het gebied van basisvaardigheden.<br>• Educatie valt onder de verantwoordelijkheid van de gemeente, die op basis van de brede intake en het leerrouteadvies bepaalt of educatie passend en noodzakelijk is.<br>• Het educatieaanbod wordt veelal gefinancierd via de WEB-gelden (Wet educatie en beroepsonderwijs), en is bedoeld voor volwassenen vanaf 18 jaar die hun vaardigheden willen verbeteren om beter te kunnen functioneren in de samenleving. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 11:59:33 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8C5FEEDF\_1AE5\_44a6\_8A13\_53A70F06DBBC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -329,7 +334,8 @@ Attributen van objecttype Diplomawaardering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Educatie
 
@@ -337,10 +343,10 @@ Attributen van objecttype Educatie
 | :--- | :--- | :--- |
 | Opleiding | CodeNiveauOpleiding |  |
 | EducatieVan | Date |  |
-| EducatieTot | date |  |
+| EducatieTot | Date |  |
 | EducatieLand | Land |  |
 | EducatieDiploma | Opleidingsniveau |  |
-| EducatieInBezit | boolean |  |
+| EducatieInBezit | Boolean |  |
 
 
 
@@ -359,9 +365,9 @@ Attributen van objecttype Educatie
     | uri |  |
     | bron |  |
     | author | mkampen |
-    | version | 1.3.0 |
+    | version | 1.5.0 |
     | created | 2022-11-28 16:59:53 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DCE46ABA\_613D\_4204\_86F4\_35F517FF680F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -370,13 +376,14 @@ Attributen van objecttype Educatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ccce5500-2140-4928-9716-0132a31e9686](https://gemmaonline.nl/index.php/GEMMA/id-ccce5500-2140-4928-9716-0132a31e9686) |
     | gemma_definitie | Een Examen in de context van onderwijs is een formele toetsingsactiviteit waarmee de kennis, vaardigheden en competenties van een leerling of student worden beoordeeld ten opzichte van vooraf vastgestelde leerdoelen of eindtermen. Het examen kan schriftelijk, mondeling, digitaal of praktijkgericht zijn en vormt doorgaans een afsluiting van een cursus, module of opleiding. Het behalen van een examen kan leiden tot het verkrijgen van een diploma, certificaat of overgangsbewijs en is bedoeld om de voortgang en geschiktheid voor verdere studie of beroep te waarborgen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1355298](http://www.wikidata.org/entity/Q1355298) |
 
 Attributen van objecttype Examen
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| ExamenResultaat | AN200 |  |
+| ExamenResultaat | CharacterString |  |
 
 
 
@@ -395,9 +402,9 @@ Attributen van objecttype Examen
     | uri |  |
     | bron |  |
     | author | mkampen |
-    | version | 1.3.0 |
+    | version | 1.5.0 |
     | created | 2022-11-28 17:00:52 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D41DCE2D\_4AD5\_45b8\_9527\_EC416F4A4CC7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -406,32 +413,30 @@ Attributen van objecttype Examen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Examenonderdeel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| ExamenOnderdeelSpecificatie | String |  |
-| Resultaat | int |  |
-| Ontheffing | boolean |  |
-| RedenVrijstelling | AN200 |  |
+| ExamenOnderdeelSpecificatie | CharacterString |  |
+| Resultaat | Integer |  |
+| Ontheffing | Boolean |  |
+| RedenVrijstelling | CharacterString |  |
 | DatumRegistratieUitslag | Date |  |
-| BehaaldeScore | int |  |
+| BehaaldeScore | Integer |  |
 
 
 
 ### Gezinsmigrant en Overige migrant
-
-> **Definitie Gezinsmigrant en Overige migrant
-:** 
+> **Definitie Gezinsmigrant en Overige migrant:** 
 >
 > 
 > Object Inburgeraar is gespecialiseerd in Asielstatushouder en Gezinsmigrant en Overige Migrant.
 > Gezinsmigrant en Overige Migrant heeft geen kenmerken en is bedoeld om relaties te leggen met objecten die alleen van toepassing zijn voor Gezinsmigrant en Overige Migrant zoals bijvoorbeeld: object Aanvraag Sociale Lening. Hetzelfde geldt ook voor object Asielstatushouder, deze heeft overigens wel kenmerken.
 
-??? info "Kenmerken Model Gezinsmigrant en Overige migrant
-"
+??? info "Kenmerken Model Gezinsmigrant en Overige migrant"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
@@ -441,9 +446,9 @@ Attributen van objecttype Examenonderdeel
     | uri |  |
     | bron |  |
     | author | Ashkan Ashkpour |
-    | version | 1.3.0 |
+    | version | 1.5.0 |
     | created | 2022-11-21 13:45:07 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_526489DC\_4D57\_4e6d\_8338\_5F7C898162F6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -452,10 +457,10 @@ Attributen van objecttype Examenonderdeel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-61601c33-5b61-4bab-9191-e7eb1b1bca07](https://gemmaonline.nl/index.php/GEMMA/id-61601c33-5b61-4bab-9191-e7eb1b1bca07) |
     | gemma_definitie | Object Inburgeraar is gespecialiseerd in Asielstatushouder en Gezinsmigrant en Overige Migrant.<br>Gezinsmigrant en Overige Migrant heeft geen kenmerken en is bedoeld om relaties te leggen met objecten die alleen van toepassing zijn voor Gezinsmigrant en Overige Migrant zoals bijvoorbeeld: object Aanvraag Sociale Lening. Hetzelfde geldt ook voor object Asielstatushouder, deze heeft overigens wel kenmerken. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gezinsmigrant en Overige migrant
-
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
@@ -472,14 +477,14 @@ Attributen van objecttype Gezinsmigrant en Overige migrant
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Hoofddoel |
-    | toelichting | • Het hoofddoel geeft richting aan de inrichting van het persoonlijk plan inburgering en participatie (PIP), zoals bedoeld in artikel 17 van de Wet inburgering 2021.<br>• De gemeente stelt het hoofddoel vast in samenspraak met de inburgeringsplichtige en op basis van onder meer de leerbaarheidstoets, diplomawaardering en arbeidsmarktkansen.<br>• Voorbeelden van hoofddoelen zijn: uitstroom naar betaald werk, instroom in een opleiding (zoals mbo of hbo), of duurzame maatschappelijke participatie (bijvoorbeeld via vrijwilligerswerk).<br>• Het hoofddoel is bepalend voor de keuze en inrichting van de leerroute (B1-route, Z-route, Onderwijsroute).#NOTES# • Het hoofddoel geeft richting aan de inrichting van het persoonlijk plan inburgering en participatie (PIP), zoals bedoeld in artikel 17 van de Wet inburgering 2021.<br>• De gemeente stelt het hoofddoel vast in samenspraak met de inburgeringsplichtige en op basis van onder meer de leerbaarheidstoets, diplomawaardering en arbeidsmarktkansen.<br>• Voorbeelden van hoofddoelen zijn: uitstroom naar betaald werk, instroom in een opleiding (zoals mbo of hbo), of duurzame maatschappelijke participatie (bijvoorbeeld via vrijwilligerswerk).<br>• Het hoofddoel is bepalend voor de keuze en inrichting van de leerroute (B1-route, Z-route, Onderwijsroute).#NOTES# • Het hoofddoel geeft richting aan de inrichting van het persoonlijk plan inburgering en participatie (PIP), zoals bedoeld in artikel 17 van de Wet inburgering 2021.<br>• De gemeente stelt het hoofddoel vast in samenspraak met de inburgeringsplichtige en op basis van onder meer de leerbaarheidstoets, diplomawaardering en arbeidsmarktkansen.<br>• Voorbeelden van hoofddoelen zijn: uitstroom naar betaald werk, instroom in een opleiding (zoals mbo of hbo), of duurzame maatschappelijke participatie (bijvoorbeeld via vrijwilligerswerk).<br>• Het hoofddoel is bepalend voor de keuze en inrichting van de leerroute (B1-route, Z-route, Onderwijsroute).#NOTES# • Het hoofddoel geeft richting aan de inrichting van het persoonlijk plan inburgering en participatie (PIP), zoals bedoeld in artikel 17 van de Wet inburgering 2021.<br>• De gemeente stelt het hoofddoel vast in samenspraak met de inburgeringsplichtige en op basis van onder meer de leerbaarheidstoets, diplomawaardering en arbeidsmarktkansen.<br>• Voorbeelden van hoofddoelen zijn: uitstroom naar betaald werk, instroom in een opleiding (zoals mbo of hbo), of duurzame maatschappelijke participatie (bijvoorbeeld via vrijwilligerswerk).<br>• Het hoofddoel is bepalend voor de keuze en inrichting van de leerroute (B1-route, Z-route, Onderwijsroute).#NOTES# • Het hoofddoel geeft richting aan de inrichting van het persoonlijk plan inburgering en participatie (PIP), zoals bedoeld in artikel 17 van de Wet inburgering 2021.<br>• De gemeente stelt het hoofddoel vast in samenspraak met de inburgeringsplichtige en op basis van onder meer de leerbaarheidstoets, diplomawaardering en arbeidsmarktkansen.<br>• Voorbeelden van hoofddoelen zijn: uitstroom naar betaald werk, instroom in een opleiding (zoals mbo of hbo), of duurzame maatschappelijke participatie (bijvoorbeeld via vrijwilligerswerk).<br>• Het hoofddoel is bepalend voor de keuze en inrichting van de leerroute (B1-route, Z-route, Onderwijsroute).#NOTES# • Het hoofddoel geeft richting aan de inrichting van het persoonlijk plan inburgering en participatie (PIP), zoals bedoeld in artikel 17 van de Wet inburgering 2021.<br>• De gemeente stelt het hoofddoel vast in samenspraak met de inburgeringsplichtige en op basis van onder meer de leerbaarheidstoets, diplomawaardering en arbeidsmarktkansen.<br>• Voorbeelden van hoofddoelen zijn: uitstroom naar betaald werk, instroom in een opleiding (zoals mbo of hbo), of duurzame maatschappelijke participatie (bijvoorbeeld via vrijwilligerswerk).<br>• Het hoofddoel is bepalend voor de keuze en inrichting van de leerroute (B1-route, Z-route, Onderwijsroute).#NOTES# • Het hoofddoel geeft richting aan de inrichting van het persoonlijk plan inburgering en participatie (PIP), zoals bedoeld in artikel 17 van de Wet inburgering 2021.<br>• De gemeente stelt het hoofddoel vast in samenspraak met de inburgeringsplichtige en op basis van onder meer de leerbaarheidstoets, diplomawaardering en arbeidsmarktkansen.<br>• Voorbeelden van hoofddoelen zijn: uitstroom naar betaald werk, instroom in een opleiding (zoals mbo of hbo), of duurzame maatschappelijke participatie (bijvoorbeeld via vrijwilligerswerk).<br>• Het hoofddoel is bepalend voor de keuze en inrichting van de leerroute (B1-route, Z-route, Onderwijsroute).#NOTES# • Het hoofddoel geeft richting aan de inrichting van het persoonlijk plan inburgering en participatie (PIP), zoals bedoeld in artikel 17 van de Wet inburgering 2021.<br>• De gemeente stelt het hoofddoel vast in samenspraak met de inburgeringsplichtige en op basis van onder meer de leerbaarheidstoets, diplomawaardering en arbeidsmarktkansen.<br>• Voorbeelden van hoofddoelen zijn: uitstroom naar betaald werk, instroom in een opleiding (zoals mbo of hbo), of duurzame maatschappelijke participatie (bijvoorbeeld via vrijwilligerswerk).<br>• Het hoofddoel is bepalend voor de keuze en inrichting van de leerroute (B1-route, Z-route, Onderwijsroute). |
+    | toelichting | • Het hoofddoel geeft richting aan de inrichting van het persoonlijk plan inburgering en participatie (PIP), zoals bedoeld in artikel 17 van de Wet inburgering 2021.<br>• De gemeente stelt het hoofddoel vast in samenspraak met de inburgeringsplichtige en op basis van onder meer de leerbaarheidstoets, diplomawaardering en arbeidsmarktkansen.<br>• Voorbeelden van hoofddoelen zijn: uitstroom naar betaald werk, instroom in een opleiding (zoals mbo of hbo), of duurzame maatschappelijke participatie (bijvoorbeeld via vrijwilligerswerk).<br>• Het hoofddoel is bepalend voor de keuze en inrichting van de leerroute (B1-route, Z-route, Onderwijsroute). |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-02-26 16:12:34 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_CEAAEBFB\_9CB8\_4c5e\_98F7\_11791C0A21D2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -488,7 +493,8 @@ Attributen van objecttype Gezinsmigrant en Overige migrant
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hoofddoel
 
@@ -510,14 +516,14 @@ Attributen van objecttype Hoofddoel
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | ICT-Vaardigheid |
-    | toelichting | #NOTES# • ICT-vaardigheden zijn onderdeel van de basisvaardigheden (samen met taal en rekenen), die binnen het inburgeringsstelsel aandacht kunnen krijgen, met name in de Z-route en bij aanvullende educatie.<br>• In de brede intake wordt het niveau van ICT-vaardigheid vastgesteld om te bepalen of extra ondersteuning nodig is, bijvoorbeeld in de vorm van cursussen of begeleiding.<br>• Een onvoldoende beheersing van ICT-vaardigheden kan een belemmering vormen voor het volgen van digitale inburgeringsmodules, het vinden van werk of het regelen van zaken via overheidsportalen (zoals DUO of MijnOverheid).<br>• Gemeenten kunnen, mede via WEB-gelden of lokale educatievoorzieningen, programma’s aanbieden die gericht zijn op het verbeteren van digitale zelfredzaamheid. |
+    | toelichting | • ICT-vaardigheden zijn onderdeel van de basisvaardigheden (samen met taal en rekenen), die binnen het inburgeringsstelsel aandacht kunnen krijgen, met name in de Z-route en bij aanvullende educatie.<br>• In de brede intake wordt het niveau van ICT-vaardigheid vastgesteld om te bepalen of extra ondersteuning nodig is, bijvoorbeeld in de vorm van cursussen of begeleiding.<br>• Een onvoldoende beheersing van ICT-vaardigheden kan een belemmering vormen voor het volgen van digitale inburgeringsmodules, het vinden van werk of het regelen van zaken via overheidsportalen (zoals DUO of MijnOverheid).<br>• Gemeenten kunnen, mede via WEB-gelden of lokale educatievoorzieningen, programma’s aanbieden die gericht zijn op het verbeteren van digitale zelfredzaamheid. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 12:47:24 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1095BF0E\_087F\_4341\_8B3C\_E0DD4C9AF269 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -526,13 +532,14 @@ Attributen van objecttype Hoofddoel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ICT-Vaardigheid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| ICTVaardigheid | boolean |  |
+| ICTVaardigheid | Boolean |  |
 | NiveauICTVaardigheid | ClassificatieArmTotUitstekend |  |
 
 
@@ -552,9 +559,9 @@ Attributen van objecttype ICT-Vaardigheid
     | uri |  |
     | bron |  |
     | author | Ashkan Ashkpour |
-    | version | 1.12.0 |
+    | version | 1.14.0 |
     | created | 2022-11-21 13:35:31 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_EE5472C2\_193E\_4432\_B175\_78D6DF1D357B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -563,14 +570,15 @@ Attributen van objecttype ICT-Vaardigheid
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b0cd75ba-28f2-4950-bb79-6ceb662eb6fa](https://gemmaonline.nl/index.php/GEMMA/id-b0cd75ba-28f2-4950-bb79-6ceb662eb6fa) |
     | gemma_definitie | De gemeente gaat inburgeringsplichtige nieuwkomers begeleiden bij hun inburgering. Voor asielstatushouders doen zij dit vanaf het moment van koppeling aan een gemeente |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inburgeraar
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Gedetailleerde Doelgroep | Doelgroep | Is een indeling (op basis van een verblijfsdoel van een Inburgeraar) in een groep. |
-| Doelgroep | int | Een indeling (op basis van een verblijfsdoen van een Inburgeraar en het onderscheid dat de Wi2021 maakt tussen de verschillende waarden in een groep. Zie ook de objecten Asielstatushouder en Gezinsmigrant / overige migrant. |
+| Doelgroep | Integer | Een indeling (op basis van een verblijfsdoen van een Inburgeraar en het onderscheid dat de Wi2021 maakt tussen de verschillende waarden in een groep. Zie ook de objecten Asielstatushouder en Gezinsmigrant / overige migrant. |
 
 
 
@@ -584,14 +592,14 @@ Attributen van objecttype Inburgeraar
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | InburgeringsAanbod |
-    | toelichting | #NOTES# • Het inburgeringsaanbod wordt samengesteld op basis van de uitkomsten van de brede intake en het gekozen hoofddoel (werk, opleiding of participatie).<br>• Het omvat onder andere: taallessen, participatieactiviteiten, begeleiding, eventueel educatie of (leer)werktrajecten, en ondersteuning bij examens.<br>• De gemeente is verantwoordelijk voor het aanbieden van een passend en tijdig aanbod (artikel 18 van de Wet inburgering 2021).<br>• De gemeente houdt bij de samenstelling rekening met de leerbaarheid, persoonlijke omstandigheden en belemmeringen van de inburgeringsplichtige.<br>• Het aanbod kan worden uitgevoerd door diverse aanbieders waarmee de gemeente contractuele afspraken heeft. |
+    | toelichting | • Het inburgeringsaanbod wordt samengesteld op basis van de uitkomsten van de brede intake en het gekozen hoofddoel (werk, opleiding of participatie).<br>• Het omvat onder andere: taallessen, participatieactiviteiten, begeleiding, eventueel educatie of (leer)werktrajecten, en ondersteuning bij examens.<br>• De gemeente is verantwoordelijk voor het aanbieden van een passend en tijdig aanbod (artikel 18 van de Wet inburgering 2021).<br>• De gemeente houdt bij de samenstelling rekening met de leerbaarheid, persoonlijke omstandigheden en belemmeringen van de inburgeringsplichtige.<br>• Het aanbod kan worden uitgevoerd door diverse aanbieders waarmee de gemeente contractuele afspraken heeft. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 14:40:19 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D9FAEFEC\_2B8E\_48dc\_A1E8\_E134754E9943 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -600,42 +608,43 @@ Attributen van objecttype Inburgeraar
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype InburgeringsAanbod
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| DatumInburgeringsAanbod | date |  |
-| DatumAanvangTaalschakelTraject | date |  |
-| DatumEindeCursus | date |  |
-| CursusInstelling | AN200 |  |
-| IndicatorAlfabetisering | ClassificatieVoldoendeOnvoldoende  |  |
-| TaalschakelTraject | boolean |  |
-| DatumTaalschakelDiploma | date |  |
-| ParticipatieDeelname | ClassificatieVoldoendeOnvoldoende  |  |
-| ContractId | int |  |
+| DatumInburgeringsAanbod | Date |  |
+| DatumAanvangTaalschakelTraject | Date |  |
+| DatumEindeCursus | Date |  |
+| CursusInstelling | CharacterString |  |
+| IndicatorAlfabetisering | ClassificatieVoldoendeOnvoldoende |  |
+| TaalschakelTraject | Boolean |  |
+| DatumTaalschakelDiploma | Date |  |
+| ParticipatieDeelname | ClassificatieVoldoendeOnvoldoende |  |
+| ContractId | Integer |  |
 
 
 
 ### Inburgeringsplicht
 > **Definitie Inburgeringsplicht:** 
 >
-> Bevat de uitkomst Leerbaarheidstoets dat een groot deel van de leerroutes bepaalt. Bevat mogelijk ook de Examenresultaten (nog toe te voegen als Ja). Dit zijn DUO berichten (Opvragen en per API beschikbaar stellen aan deze Entiteit/Attributen.
+> De wettelijke verplichting voor een nieuwkomer om in te burgeren op grond van de Wet inburgering 2021. DUO stelt vast of iemand inburgeringsplichtig is; de gemeente begeleidt de inburgeraar binnen de inburgeringstermijn.
 
 ??? info "Kenmerken Model Inburgeringsplicht"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Inburgeringsplicht |
-    | toelichting |  |
+    | toelichting | Bevat de uitkomst van de leerbaarheidstoets, die een groot deel van de leerroute bepaalt, en mogelijk de examenresultaten. Deze gegevens komen van DUO. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 13:07:51 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_E2C66E88\_930E\_460f\_93F8\_8CD160DCEE15 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -644,23 +653,24 @@ Attributen van objecttype InburgeringsAanbod
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inburgeringsplicht
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| IndicatorInburgeringsplicht | boolean |  |
+| IndicatorInburgeringsplicht | Boolean |  |
 | UitkomstLeerbaarheidstoets | UitkomstLeerbaarheidstoets | B1<br>Z1 |
-| BeschikkingVoldaanInburgeringsplicht | string |  |
-| V-nummer | int |  |
-| InburgeraarSpecialisatie | string |  |
-| DatumStart | date |  |
-| DatumEind | date |  |
-| RedenGeenInburgeringsplicht | string |  |
-| DatumGewijzigdInburgeringsplicht | date |  |
-| WordtBehandelsAls | string |  |
-| DatumGewijzigdWordtBehandeldAls | date |  |
+| BeschikkingVoldaanInburgeringsplicht | CharacterString |  |
+| V-nummer | Integer |  |
+| InburgeraarSpecialisatie | CharacterString |  |
+| DatumStart | Date |  |
+| DatumEind | Date |  |
+| RedenGeenInburgeringsplicht | CharacterString |  |
+| DatumGewijzigdInburgeringsplicht | Date |  |
+| WordtBehandelsAls | CharacterString |  |
+| DatumGewijzigdWordtBehandeldAls | Date |  |
 
 
 
@@ -674,14 +684,14 @@ Attributen van objecttype Inburgeringsplicht
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Inburgeringstermijn |
-    | toelichting | #NOTES# • Volgens artikel 7.3 van de Wet inburgering 2021 bedraagt de inburgeringstermijn in beginsel drie jaar.<br>• De termijn begint op de datum waarop de inburgeringsplicht aanvangt (meestal bij inschrijving in de BRP of asielstatusverlening).<br>• In uitzonderlijke gevallen kan op verzoek van de inburgeringsplichtige de termijn worden verlengd (bijvoorbeeld bij ziekte, zwangerschap, mantelzorg), of verkort bij snelle afronding.<br>• Tijdens deze termijn moet de inburgeringsplichtige voldoen aan de verplichtingen uit het persoonlijk plan inburgering en participatie (PIP), waaronder het afronden van de leerroute en het behalen van de einddoelen. |
+    | toelichting | • Volgens artikel 7.3 van de Wet inburgering 2021 bedraagt de inburgeringstermijn in beginsel drie jaar.<br>• De termijn begint op de datum waarop de inburgeringsplicht aanvangt (meestal bij inschrijving in de BRP of asielstatusverlening).<br>• In uitzonderlijke gevallen kan op verzoek van de inburgeringsplichtige de termijn worden verlengd (bijvoorbeeld bij ziekte, zwangerschap, mantelzorg), of verkort bij snelle afronding.<br>• Tijdens deze termijn moet de inburgeringsplichtige voldoen aan de verplichtingen uit het persoonlijk plan inburgering en participatie (PIP), waaronder het afronden van de leerroute en het behalen van de einddoelen. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 13:10:15 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_E07490AD\_C5DE\_4665\_8540\_92B19656A027 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -690,17 +700,18 @@ Attributen van objecttype Inburgeringsplicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inburgeringstermijn
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| DatumAanvangInburgeringstermijn | date |  |
-| DatumEindeInburgeringstermijn | date |  |
-| VooraankondigingBoete | boolean |  |
-| BoeteBedrag | double |  |
-| DatumBoete | date |  |
+| DatumAanvangInburgeringstermijn | Date |  |
+| DatumEindeInburgeringstermijn | Date |  |
+| VooraankondigingBoete | Boolean |  |
+| BoeteBedrag | Bedrag |  |
+| DatumBoete | Date |  |
 
 
 
@@ -719,9 +730,9 @@ Attributen van objecttype Inburgeringstermijn
     | uri |  |
     | bron |  |
     | author | mkampen |
-    | version | 1.3.0 |
+    | version | 1.5.0 |
     | created | 2022-11-22 11:48:25 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F9B2A863\_63C8\_4229\_906A\_D0891BB4F021 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -730,13 +741,14 @@ Attributen van objecttype Inburgeringstermijn
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e1620918-61a7-4cef-b0e2-6b8e206608c8](https://gemmaonline.nl/index.php/GEMMA/id-e1620918-61a7-4cef-b0e2-6b8e206608c8) |
     | gemma_definitie | Een Inburgeringstraject in de context van inburgering bij gemeenten is een persoonlijk begeleidingstraject dat nieuwkomers ondersteunt bij het leren van de Nederlandse taal, het begrijpen van de samenleving, en het ontwikkelen van vaardigheden om zelfstandig te participeren in de Nederlandse maatschappij. Het traject omvat doorgaans onderdelen zoals taallessen (NT2), kennis van de Nederlandse maatschappij (KNM), en participatieactiviteiten, zoals vrijwilligerswerk of een werkstage. Het inburgeringstraject wordt afgestemd op de behoeften, achtergrond en mogelijkheden van de nieuwkomer en heeft als doel hen te begeleiden naar maatschappelijke zelfredzaamheid en een actieve rol in de samenleving. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inburgeringstraject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| UItkomstLeerbaarheidstoets | AN200 |  |
+| UItkomstLeerbaarheidstoets | CharacterString |  |
 
 
 
@@ -750,14 +762,14 @@ Attributen van objecttype Inburgeringstraject
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Introductiemodule |
-    | toelichting | • De introductiemodule wordt georganiseerd door de gemeente en dient als startpunt voor het inburgeringstraject (zie artikel 17, tweede lid, van de Wet inburgering 2021).<br>• De module informeert over rechten en plichten, verwachtingen van het inburgeringstraject, gemeentelijke ondersteuning, en praktische zaken zoals onderwijs, werk, zorg en wonen.<br>• De introductiemodule vindt plaats voordat het definitieve Persoonlijk Plan Inburgering en Participatie (PIP) wordt vastgesteld.<br>• Deelname aan de module is verplicht voor iedere inburgeringsplichtige en moet bijdragen aan een realistisch en geïnformeerd leerrouteadvies.#NOTES# • De introductiemodule wordt georganiseerd door de gemeente en dient als startpunt voor het inburgeringstraject (zie artikel 17, tweede lid, van de Wet inburgering 2021).<br>• De module informeert over rechten en plichten, verwachtingen van het inburgeringstraject, gemeentelijke ondersteuning, en praktische zaken zoals onderwijs, werk, zorg en wonen.<br>• De introductiemodule vindt plaats voordat het definitieve Persoonlijk Plan Inburgering en Participatie (PIP) wordt vastgesteld.<br>• Deelname aan de module is verplicht voor iedere inburgeringsplichtige en moet bijdragen aan een realistisch en geïnformeerd leerrouteadvies.#NOTES# • De introductiemodule wordt georganiseerd door de gemeente en dient als startpunt voor het inburgeringstraject (zie artikel 17, tweede lid, van de Wet inburgering 2021).<br>• De module informeert over rechten en plichten, verwachtingen van het inburgeringstraject, gemeentelijke ondersteuning, en praktische zaken zoals onderwijs, werk, zorg en wonen.<br>• De introductiemodule vindt plaats voordat het definitieve Persoonlijk Plan Inburgering en Participatie (PIP) wordt vastgesteld.<br>• Deelname aan de module is verplicht voor iedere inburgeringsplichtige en moet bijdragen aan een realistisch en geïnformeerd leerrouteadvies.#NOTES# • De introductiemodule wordt georganiseerd door de gemeente en dient als startpunt voor het inburgeringstraject (zie artikel 17, tweede lid, van de Wet inburgering 2021).<br>• De module informeert over rechten en plichten, verwachtingen van het inburgeringstraject, gemeentelijke ondersteuning, en praktische zaken zoals onderwijs, werk, zorg en wonen.<br>• De introductiemodule vindt plaats voordat het definitieve Persoonlijk Plan Inburgering en Participatie (PIP) wordt vastgesteld.<br>• Deelname aan de module is verplicht voor iedere inburgeringsplichtige en moet bijdragen aan een realistisch en geïnformeerd leerrouteadvies.#NOTES# • De introductiemodule wordt georganiseerd door de gemeente en dient als startpunt voor het inburgeringstraject (zie artikel 17, tweede lid, van de Wet inburgering 2021).<br>• De module informeert over rechten en plichten, verwachtingen van het inburgeringstraject, gemeentelijke ondersteuning, en praktische zaken zoals onderwijs, werk, zorg en wonen.<br>• De introductiemodule vindt plaats voordat het definitieve Persoonlijk Plan Inburgering en Participatie (PIP) wordt vastgesteld.<br>• Deelname aan de module is verplicht voor iedere inburgeringsplichtige en moet bijdragen aan een realistisch en geïnformeerd leerrouteadvies.#NOTES# • De introductiemodule wordt georganiseerd door de gemeente en dient als startpunt voor het inburgeringstraject (zie artikel 17, tweede lid, van de Wet inburgering 2021).<br>• De module informeert over rechten en plichten, verwachtingen van het inburgeringstraject, gemeentelijke ondersteuning, en praktische zaken zoals onderwijs, werk, zorg en wonen.<br>• De introductiemodule vindt plaats voordat het definitieve Persoonlijk Plan Inburgering en Participatie (PIP) wordt vastgesteld.<br>• Deelname aan de module is verplicht voor iedere inburgeringsplichtige en moet bijdragen aan een realistisch en geïnformeerd leerrouteadvies.#NOTES# • De introductiemodule wordt georganiseerd door de gemeente en dient als startpunt voor het inburgeringstraject (zie artikel 17, tweede lid, van de Wet inburgering 2021).<br>• De module informeert over rechten en plichten, verwachtingen van het inburgeringstraject, gemeentelijke ondersteuning, en praktische zaken zoals onderwijs, werk, zorg en wonen.<br>• De introductiemodule vindt plaats voordat het definitieve Persoonlijk Plan Inburgering en Participatie (PIP) wordt vastgesteld.<br>• Deelname aan de module is verplicht voor iedere inburgeringsplichtige en moet bijdragen aan een realistisch en geïnformeerd leerrouteadvies.#NOTES# • De introductiemodule wordt georganiseerd door de gemeente en dient als startpunt voor het inburgeringstraject (zie artikel 17, tweede lid, van de Wet inburgering 2021).<br>• De module informeert over rechten en plichten, verwachtingen van het inburgeringstraject, gemeentelijke ondersteuning, en praktische zaken zoals onderwijs, werk, zorg en wonen.<br>• De introductiemodule vindt plaats voordat het definitieve Persoonlijk Plan Inburgering en Participatie (PIP) wordt vastgesteld.<br>• Deelname aan de module is verplicht voor iedere inburgeringsplichtige en moet bijdragen aan een realistisch en geïnformeerd leerrouteadvies. |
+    | toelichting | • De introductiemodule wordt georganiseerd door de gemeente en dient als startpunt voor het inburgeringstraject (zie artikel 17, tweede lid, van de Wet inburgering 2021).<br>• De module informeert over rechten en plichten, verwachtingen van het inburgeringstraject, gemeentelijke ondersteuning, en praktische zaken zoals onderwijs, werk, zorg en wonen.<br>• De introductiemodule vindt plaats voordat het definitieve Persoonlijk Plan Inburgering en Participatie (PIP) wordt vastgesteld.<br>• Deelname aan de module is verplicht voor iedere inburgeringsplichtige en moet bijdragen aan een realistisch en geïnformeerd leerrouteadvies. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 11:52:41 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7328FC95\_FA03\_405d\_8EC4\_5C4B3D5CF042 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -766,14 +778,15 @@ Attributen van objecttype Inburgeringstraject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Introductiemodule
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | ModuleNaam | Leerroute |  |
-| DeelnameIntroductieModule | Bool |  |
+| DeelnameIntroductieModule | Boolean |  |
 
 
 
@@ -792,9 +805,9 @@ Attributen van objecttype Introductiemodule
     | uri |  |
     | bron |  |
     | author | mkampen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2022-11-28 16:50:29 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_51285531\_9529\_4b2d\_9EC6\_B6BAEA729D9A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -803,7 +816,8 @@ Attributen van objecttype Introductiemodule
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ab441c2e-d5a6-4546-b1b8-a08d3bee1c07](https://gemmaonline.nl/index.php/GEMMA/id-ab441c2e-d5a6-4546-b1b8-a08d3bee1c07) |
     | gemma_definitie | Een Leerroute in het kader van inburgering is een gepersonaliseerd traject dat is afgestemd op de leer- en ontwikkelbehoeften van een inburgeringsplichtige, gericht op het behalen van de inburgeringsdoelen zoals vastgelegd in de Wet inburgering. Er zijn drie hoofdleerroutes: de B1-route, gericht op het leren van de Nederlandse taal op B1-niveau en voorbereiding op werk of opleiding; de Onderwijsroute, die nieuwkomers voorbereidt op vervolgonderwijs door het behalen van taalniveau B1 of hoger; en de Zelfredzaamheidsroute, bedoeld voor nieuwkomers met een grotere afstand tot de arbeidsmarkt, waarbij de nadruk ligt op het ontwikkelen van praktische taalvaardigheden en maatschappelijke zelfredzaamheid. Iedere leerroute combineert taalonderwijs met participatieactiviteiten en begeleiding, passend bij de persoonlijke situatie van de inburgeraar. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leerroute
 
@@ -814,9 +828,9 @@ Attributen van objecttype Leerroute
 | GeschatteIntensiteitB1Route | Enum |  |
 | IndicatorAlfabetisering | ClassificatieArmTotUitstekend |  |
 | IndicatorToestemmingExamenA2 | Enum |  |
-| IndicatorMagOpleidingAfmaken | Bool |  |
-| geenLeerbaarheidstoetsZB | Bool | *Indicator die aangeeft of de leerbaarheidstoets niet is afgenomen vanwege een zintuigelijke beperking van de inburgeraar.* |
-| ExamenA2 | Bool |  |
+| IndicatorMagOpleidingAfmaken | Boolean |  |
+| geenLeerbaarheidstoetsZB | Boolean | *Indicator die aangeeft of de leerbaarheidstoets niet is afgenomen vanwege een zintuigelijke beperking van de inburgeraar.* |
+| ExamenA2 | Boolean |  |
 
 
 
@@ -835,9 +849,9 @@ Attributen van objecttype Leerroute
     | uri |  |
     | bron |  |
     | author | mkampen |
-    | version | 1.3.0 |
+    | version | 1.5.0 |
     | created | 2022-11-28 16:53:41 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_2177E7F0\_0F76\_41b7\_B5CA\_5FE182355E94 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -846,15 +860,16 @@ Attributen van objecttype Leerroute
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-25fe4f05-5edf-451d-9c67-1dd286a162af](https://gemmaonline.nl/index.php/GEMMA/id-25fe4f05-5edf-451d-9c67-1dd286a162af) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MAP
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Resultaat | int |  |
-| DatumEindgesprekMAP | int |  |
-| RedenNietSuccesvolVoltooid | AN200 |  |
+| Resultaat | Integer |  |
+| DatumEindgesprekMAP | Date |  |
+| RedenNietSuccesvolVoltooid | CharacterString |  |
 | IndicatorVerwijtbaar | Boolean |  |
 
 
@@ -869,14 +884,14 @@ Attributen van objecttype MAP
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Ontheffing |
-    | toelichting | • Er zijn verschillende typen ontheffingen binnen de Wet inburgering 2021, onder andere:<br>• Medische ontheffing (artikel 7.4): bij fysieke of psychische belemmeringen;<br>• Ontheffing wegens aantoonbare inspanning (artikel 7.5): als iemand ondanks serieuze inspanning de doelen niet haalt;<br>• Ontheffing voor specifieke onderdelen, zoals het Participatieverklaringstraject.<br>• Een ontheffing kan tijdelijk of definitief zijn, en geldt voor (delen van) de leerroute of exameneisen.<br>• De beoordeling gebeurt op basis van bewijsstukken, eventueel met advies van een arts of deskundige.<br>• De beslissing tot ontheffing wordt vastgelegd in een formeel besluit met motivering.#NOTES# • Er zijn verschillende typen ontheffingen binnen de Wet inburgering 2021, onder andere:<br>• Medische ontheffing (artikel 7.4): bij fysieke of psychische belemmeringen;<br>• Ontheffing wegens aantoonbare inspanning (artikel 7.5): als iemand ondanks serieuze inspanning de doelen niet haalt;<br>• Ontheffing voor specifieke onderdelen, zoals het Participatieverklaringstraject.<br>• Een ontheffing kan tijdelijk of definitief zijn, en geldt voor (delen van) de leerroute of exameneisen.<br>• De beoordeling gebeurt op basis van bewijsstukken, eventueel met advies van een arts of deskundige.<br>• De beslissing tot ontheffing wordt vastgelegd in een formeel besluit met motivering.#NOTES# • Er zijn verschillende typen ontheffingen binnen de Wet inburgering 2021, onder andere:<br>• Medische ontheffing (artikel 7.4): bij fysieke of psychische belemmeringen;<br>• Ontheffing wegens aantoonbare inspanning (artikel 7.5): als iemand ondanks serieuze inspanning de doelen niet haalt;<br>• Ontheffing voor specifieke onderdelen, zoals het Participatieverklaringstraject.<br>• Een ontheffing kan tijdelijk of definitief zijn, en geldt voor (delen van) de leerroute of exameneisen.<br>• De beoordeling gebeurt op basis van bewijsstukken, eventueel met advies van een arts of deskundige.<br>• De beslissing tot ontheffing wordt vastgelegd in een formeel besluit met motivering.#NOTES# • Er zijn verschillende typen ontheffingen binnen de Wet inburgering 2021, onder andere:<br>• Medische ontheffing (artikel 7.4): bij fysieke of psychische belemmeringen;<br>• Ontheffing wegens aantoonbare inspanning (artikel 7.5): als iemand ondanks serieuze inspanning de doelen niet haalt;<br>• Ontheffing voor specifieke onderdelen, zoals het Participatieverklaringstraject.<br>• Een ontheffing kan tijdelijk of definitief zijn, en geldt voor (delen van) de leerroute of exameneisen.<br>• De beoordeling gebeurt op basis van bewijsstukken, eventueel met advies van een arts of deskundige.<br>• De beslissing tot ontheffing wordt vastgelegd in een formeel besluit met motivering.#NOTES# • Er zijn verschillende typen ontheffingen binnen de Wet inburgering 2021, onder andere:<br>• Medische ontheffing (artikel 7.4): bij fysieke of psychische belemmeringen;<br>• Ontheffing wegens aantoonbare inspanning (artikel 7.5): als iemand ondanks serieuze inspanning de doelen niet haalt;<br>• Ontheffing voor specifieke onderdelen, zoals het Participatieverklaringstraject.<br>• Een ontheffing kan tijdelijk of definitief zijn, en geldt voor (delen van) de leerroute of exameneisen.<br>• De beoordeling gebeurt op basis van bewijsstukken, eventueel met advies van een arts of deskundige.<br>• De beslissing tot ontheffing wordt vastgelegd in een formeel besluit met motivering.#NOTES# • Er zijn verschillende typen ontheffingen binnen de Wet inburgering 2021, onder andere:<br>• Medische ontheffing (artikel 7.4): bij fysieke of psychische belemmeringen;<br>• Ontheffing wegens aantoonbare inspanning (artikel 7.5): als iemand ondanks serieuze inspanning de doelen niet haalt;<br>• Ontheffing voor specifieke onderdelen, zoals het Participatieverklaringstraject.<br>• Een ontheffing kan tijdelijk of definitief zijn, en geldt voor (delen van) de leerroute of exameneisen.<br>• De beoordeling gebeurt op basis van bewijsstukken, eventueel met advies van een arts of deskundige.<br>• De beslissing tot ontheffing wordt vastgelegd in een formeel besluit met motivering.#NOTES# • Er zijn verschillende typen ontheffingen binnen de Wet inburgering 2021, onder andere:<br>• Medische ontheffing (artikel 7.4): bij fysieke of psychische belemmeringen;<br>• Ontheffing wegens aantoonbare inspanning (artikel 7.5): als iemand ondanks serieuze inspanning de doelen niet haalt;<br>• Ontheffing voor specifieke onderdelen, zoals het Participatieverklaringstraject.<br>• Een ontheffing kan tijdelijk of definitief zijn, en geldt voor (delen van) de leerroute of exameneisen.<br>• De beoordeling gebeurt op basis van bewijsstukken, eventueel met advies van een arts of deskundige.<br>• De beslissing tot ontheffing wordt vastgelegd in een formeel besluit met motivering.#NOTES# • Er zijn verschillende typen ontheffingen binnen de Wet inburgering 2021, onder andere:<br>• Medische ontheffing (artikel 7.4): bij fysieke of psychische belemmeringen;<br>• Ontheffing wegens aantoonbare inspanning (artikel 7.5): als iemand ondanks serieuze inspanning de doelen niet haalt;<br>• Ontheffing voor specifieke onderdelen, zoals het Participatieverklaringstraject.<br>• Een ontheffing kan tijdelijk of definitief zijn, en geldt voor (delen van) de leerroute of exameneisen.<br>• De beoordeling gebeurt op basis van bewijsstukken, eventueel met advies van een arts of deskundige.<br>• De beslissing tot ontheffing wordt vastgelegd in een formeel besluit met motivering. |
+    | toelichting | • Er zijn verschillende typen ontheffingen binnen de Wet inburgering 2021, onder andere:<br>• Medische ontheffing (artikel 7.4): bij fysieke of psychische belemmeringen;<br>• Ontheffing wegens aantoonbare inspanning (artikel 7.5): als iemand ondanks serieuze inspanning de doelen niet haalt;<br>• Ontheffing voor specifieke onderdelen, zoals het Participatieverklaringstraject.<br>• Een ontheffing kan tijdelijk of definitief zijn, en geldt voor (delen van) de leerroute of exameneisen.<br>• De beoordeling gebeurt op basis van bewijsstukken, eventueel met advies van een arts of deskundige.<br>• De beslissing tot ontheffing wordt vastgelegd in een formeel besluit met motivering. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 13:10:40 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3F5932BD\_C721\_402d\_8154\_74A1CE097825 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -885,35 +900,36 @@ Attributen van objecttype MAP
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ontheffing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| BeslissingOntheffing | boolean |  |
-| DatumOntheffing | date |  |
+| BeslissingOntheffing | Boolean |  |
+| DatumOntheffing | Date |  |
 
 
 
-### Ontwikkelwens 
-> **Definitie Ontwikkelwens :** 
+### Ontwikkelwens
+> **Definitie Ontwikkelwens:** 
 >
 > Een Ontwikkelwens is een door de inburgeringsplichtige geuite persoonlijke ambitie of leerdoel die richting kan geven aan het inburgeringstraject, en wordt meegenomen bij het opstellen van het Persoonlijk Plan Inburgering en Participatie (PIP).
 
-??? info "Kenmerken Model Ontwikkelwens "
+??? info "Kenmerken Model Ontwikkelwens"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Ontwikkelwens |
-    | toelichting | #NOTES# • Ontwikkelwensen komen aan bod tijdens de brede intake (artikel 15 en 16 van de Wet inburgering 2021) en dragen bij aan een passend en gemotiveerd leerrouteadvies.<br>• Voorbeelden van ontwikkelwensen zijn: het behalen van een mbo-diploma, het leren omgaan met digitale middelen, het vinden van (vrijwilligers)werk, of het vergroten van zelfvertrouwen.<br>• Gemeenten gebruiken ontwikkelwensen om het inburgeringsaanbod af te stemmen op de motivatie en het toekomstperspectief van de inburgeraar.<br>• De ontwikkelwens is geen formele verplichting, maar ondersteunt duurzame participatie en eigen regie. |
+    | toelichting | • Ontwikkelwensen komen aan bod tijdens de brede intake (artikel 15 en 16 van de Wet inburgering 2021) en dragen bij aan een passend en gemotiveerd leerrouteadvies.<br>• Voorbeelden van ontwikkelwensen zijn: het behalen van een mbo-diploma, het leren omgaan met digitale middelen, het vinden van (vrijwilligers)werk, of het vergroten van zelfvertrouwen.<br>• Gemeenten gebruiken ontwikkelwensen om het inburgeringsaanbod af te stemmen op de motivatie en het toekomstperspectief van de inburgeraar.<br>• De ontwikkelwens is geen formele verplichting, maar ondersteunt duurzame participatie en eigen regie. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-02-26 16:13:24 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_AE33D54A\_A105\_4fac\_B378\_D5651B66F0F0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -922,15 +938,16 @@ Attributen van objecttype Ontheffing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
-Attributen van objecttype Ontwikkelwens 
+Attributen van objecttype Ontwikkelwens
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| ontwikkelwensOmschrijving | Ontwikkelwens |  |
-| StartDatum | date |  |
-| EindDatum | date |  |
+| ontwikkelwensOmschrijving | EnumOntwikkelwens |  |
+| StartDatum | Date |  |
+| EindDatum | Date |  |
 
 
 
@@ -949,9 +966,9 @@ Attributen van objecttype Ontwikkelwens
     | uri |  |
     | bron |  |
     | author | mkampen |
-    | version | 1.3.0 |
+    | version | 1.5.0 |
     | created | 2022-11-28 16:49:50 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_94EB7844\_F863\_4330\_A15A\_06ED4D1401E0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -960,7 +977,8 @@ Attributen van objecttype Ontwikkelwens
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a1f148c2-d310-45c0-aee9-33e2c641ce37](https://gemmaonline.nl/index.php/GEMMA/id-a1f148c2-d310-45c0-aee9-33e2c641ce37) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype PIP
 
@@ -968,8 +986,8 @@ Attributen van objecttype PIP
 | :--- | :--- | :--- |
 | DagtekeningInitielePIP | Date |  |
 | DagtekeningPIP | Date |  |
-| NaamContactPersoon | String |  |
-| EmailContactPersoon | String |  |
+| NaamContactPersoon | CharacterString |  |
+| EmailContactPersoon | CharacterString |  |
 | IndicatorMagOpleidingAfmaken | Boolean |  |
 
 
@@ -989,9 +1007,9 @@ Attributen van objecttype PIP
     | uri |  |
     | bron |  |
     | author | mkampen |
-    | version | 1.3.0 |
+    | version | 1.5.0 |
     | created | 2022-11-28 16:53:50 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_783B026E\_E993\_467c\_85E0\_E90E9E01BAA0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1000,16 +1018,17 @@ Attributen van objecttype PIP
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b48d2c3e-646e-4858-b98a-b776f949cd8f](https://gemmaonline.nl/index.php/GEMMA/id-b48d2c3e-646e-4858-b98a-b776f949cd8f) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype PVT
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Resultaat | int |  |
+| Resultaat | Integer |  |
 | DatumOndertekening PVT | Date |  |
-| RedenNietVoldaan | AN200 |  |
-| VerwijtbaarNietVoldaan | Bool |  |
+| RedenNietVoldaan | CharacterString |  |
+| VerwijtbaarNietVoldaan | Boolean |  |
 
 
 
@@ -1023,14 +1042,14 @@ Attributen van objecttype PVT
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Subdoel Aandachtspunt |
-    | toelichting | #NOTES# • Subdoelen worden opgesteld wanneer bijvoorbeeld psychische, sociale of praktische omstandigheden (zoals schulden, stress of zorgverantwoordelijkheden) extra aandacht vragen.<br>• Ze zijn gekoppeld aan een of meerdere aandachtspunten en vormen onderdeel van de begeleiding of het ondersteuningsplan.<br>• Voorbeelden van subdoelen zijn: “Stabiel dagritme opbouwen”, “Toegang tot schuldhulpverlening geregeld”, of “Actief deelnemen aan groepslessen”.<br>• De gemeente kan de voortgang ten opzichte van deze subdoelen monitoren, bijvoorbeeld in voortgangsgesprekken of als input voor aanpassing van het PIP.<br>• Het stellen van subdoelen ondersteunt maatwerk en bevordert duurzame participatie en leerbaarheid. |
+    | toelichting | • Subdoelen worden opgesteld wanneer bijvoorbeeld psychische, sociale of praktische omstandigheden (zoals schulden, stress of zorgverantwoordelijkheden) extra aandacht vragen.<br>• Ze zijn gekoppeld aan een of meerdere aandachtspunten en vormen onderdeel van de begeleiding of het ondersteuningsplan.<br>• Voorbeelden van subdoelen zijn: “Stabiel dagritme opbouwen”, “Toegang tot schuldhulpverlening geregeld”, of “Actief deelnemen aan groepslessen”.<br>• De gemeente kan de voortgang ten opzichte van deze subdoelen monitoren, bijvoorbeeld in voortgangsgesprekken of als input voor aanpassing van het PIP.<br>• Het stellen van subdoelen ondersteunt maatwerk en bevordert duurzame participatie en leerbaarheid. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 14:25:29 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0279048D\_E742\_400c\_9D86\_03085E5EF917 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1039,15 +1058,16 @@ Attributen van objecttype PVT
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subdoel Aandachtspunt
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Subdoel | string |  |
-| Startdatum | date |  |
-| Einddatum | date |  |
+| Subdoel | CharacterString |  |
+| Startdatum | Date |  |
+| Einddatum | Date |  |
 
 
 
@@ -1061,14 +1081,14 @@ Attributen van objecttype Subdoel Aandachtspunt
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Subdoel Ontwikkelwens |
-    | toelichting | #NOTES# • Subdoelen op basis van ontwikkelwensen maken het mogelijk om persoonlijke ambities (zoals het volgen van een opleiding, het verbeteren van digitale vaardigheden of het vinden van passend werk) te vertalen naar praktische stappen binnen de leerroute.<br>• Ze versterken de motivatie en zelfregie van de inburgeringsplichtige en ondersteunen een traject dat aansluit bij diens perspectief en mogelijkheden.<br>• Subdoelen worden opgenomen in het Persoonlijk Plan Inburgering en Participatie (PIP) en kunnen worden geëvalueerd tijdens voortgangsgesprekken.<br>• Voorbeelden zijn: “Inschrijven voor mbo-opleiding niveau 2”, “Oriënteren op werk in de zorg”, of “Starten met computercursus”.<br>• De gemeente of uitvoerende organisatie kan ondersteuning bieden bij het realiseren van deze subdoelen, bijvoorbeeld via een traject, voorziening of verwijzing. |
+    | toelichting | • Subdoelen op basis van ontwikkelwensen maken het mogelijk om persoonlijke ambities (zoals het volgen van een opleiding, het verbeteren van digitale vaardigheden of het vinden van passend werk) te vertalen naar praktische stappen binnen de leerroute.<br>• Ze versterken de motivatie en zelfregie van de inburgeringsplichtige en ondersteunen een traject dat aansluit bij diens perspectief en mogelijkheden.<br>• Subdoelen worden opgenomen in het Persoonlijk Plan Inburgering en Participatie (PIP) en kunnen worden geëvalueerd tijdens voortgangsgesprekken.<br>• Voorbeelden zijn: “Inschrijven voor mbo-opleiding niveau 2”, “Oriënteren op werk in de zorg”, of “Starten met computercursus”.<br>• De gemeente of uitvoerende organisatie kan ondersteuning bieden bij het realiseren van deze subdoelen, bijvoorbeeld via een traject, voorziening of verwijzing. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-02-26 16:12:58 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_564CEF80\_C5BE\_4d74\_8BC7\_B48BEFDEE655 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1077,13 +1097,14 @@ Attributen van objecttype Subdoel Aandachtspunt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subdoel Ontwikkelwens
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Subdoel | string |  |
+| Subdoel | CharacterString |  |
 | StartDatum | Date |  |
 | EindDatum | Date |  |
 
@@ -1099,14 +1120,14 @@ Attributen van objecttype Subdoel Ontwikkelwens
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Taalvaardigheid |
-    | toelichting | • De Wet inburgering 2021 vereist dat inburgeringsplichtigen taalvaardigheid verwerven op ten minste niveau B1 (B1-route en Onderwijsroute) of niveau A1/A2 (Z-route), afhankelijk van leervermogen en leerroute (artikel 23 van het Besluit inburgering 2021).<br>• Taalvaardigheid wordt vastgesteld via erkende toetsinstrumenten (zoals de leerbaarheidstoets of examens), en gemonitord gedurende het inburgeringstraject.<br>• Gemeenten gebruiken het niveau van taalvaardigheid als input voor het leerrouteadvies, en als evaluatiecriterium in voortgangsgesprekken en de afsluiting van het traject.<br>• De taalvaardigheid kan per vaardigheid verschillen en wordt vaak als afzonderlijke subniveaus vastgelegd (bijv. A2 lezen, B1 spreken).#NOTES# • De Wet inburgering 2021 vereist dat inburgeringsplichtigen taalvaardigheid verwerven op ten minste niveau B1 (B1-route en Onderwijsroute) of niveau A1/A2 (Z-route), afhankelijk van leervermogen en leerroute (artikel 23 van het Besluit inburgering 2021).<br>• Taalvaardigheid wordt vastgesteld via erkende toetsinstrumenten (zoals de leerbaarheidstoets of examens), en gemonitord gedurende het inburgeringstraject.<br>• Gemeenten gebruiken het niveau van taalvaardigheid als input voor het leerrouteadvies, en als evaluatiecriterium in voortgangsgesprekken en de afsluiting van het traject.<br>• De taalvaardigheid kan per vaardigheid verschillen en wordt vaak als afzonderlijke subniveaus vastgelegd (bijv. A2 lezen, B1 spreken).#NOTES# • De Wet inburgering 2021 vereist dat inburgeringsplichtigen taalvaardigheid verwerven op ten minste niveau B1 (B1-route en Onderwijsroute) of niveau A1/A2 (Z-route), afhankelijk van leervermogen en leerroute (artikel 23 van het Besluit inburgering 2021).<br>• Taalvaardigheid wordt vastgesteld via erkende toetsinstrumenten (zoals de leerbaarheidstoets of examens), en gemonitord gedurende het inburgeringstraject.<br>• Gemeenten gebruiken het niveau van taalvaardigheid als input voor het leerrouteadvies, en als evaluatiecriterium in voortgangsgesprekken en de afsluiting van het traject.<br>• De taalvaardigheid kan per vaardigheid verschillen en wordt vaak als afzonderlijke subniveaus vastgelegd (bijv. A2 lezen, B1 spreken).#NOTES# • De Wet inburgering 2021 vereist dat inburgeringsplichtigen taalvaardigheid verwerven op ten minste niveau B1 (B1-route en Onderwijsroute) of niveau A1/A2 (Z-route), afhankelijk van leervermogen en leerroute (artikel 23 van het Besluit inburgering 2021).<br>• Taalvaardigheid wordt vastgesteld via erkende toetsinstrumenten (zoals de leerbaarheidstoets of examens), en gemonitord gedurende het inburgeringstraject.<br>• Gemeenten gebruiken het niveau van taalvaardigheid als input voor het leerrouteadvies, en als evaluatiecriterium in voortgangsgesprekken en de afsluiting van het traject.<br>• De taalvaardigheid kan per vaardigheid verschillen en wordt vaak als afzonderlijke subniveaus vastgelegd (bijv. A2 lezen, B1 spreken).#NOTES# • De Wet inburgering 2021 vereist dat inburgeringsplichtigen taalvaardigheid verwerven op ten minste niveau B1 (B1-route en Onderwijsroute) of niveau A1/A2 (Z-route), afhankelijk van leervermogen en leerroute (artikel 23 van het Besluit inburgering 2021).<br>• Taalvaardigheid wordt vastgesteld via erkende toetsinstrumenten (zoals de leerbaarheidstoets of examens), en gemonitord gedurende het inburgeringstraject.<br>• Gemeenten gebruiken het niveau van taalvaardigheid als input voor het leerrouteadvies, en als evaluatiecriterium in voortgangsgesprekken en de afsluiting van het traject.<br>• De taalvaardigheid kan per vaardigheid verschillen en wordt vaak als afzonderlijke subniveaus vastgelegd (bijv. A2 lezen, B1 spreken).#NOTES# • De Wet inburgering 2021 vereist dat inburgeringsplichtigen taalvaardigheid verwerven op ten minste niveau B1 (B1-route en Onderwijsroute) of niveau A1/A2 (Z-route), afhankelijk van leervermogen en leerroute (artikel 23 van het Besluit inburgering 2021).<br>• Taalvaardigheid wordt vastgesteld via erkende toetsinstrumenten (zoals de leerbaarheidstoets of examens), en gemonitord gedurende het inburgeringstraject.<br>• Gemeenten gebruiken het niveau van taalvaardigheid als input voor het leerrouteadvies, en als evaluatiecriterium in voortgangsgesprekken en de afsluiting van het traject.<br>• De taalvaardigheid kan per vaardigheid verschillen en wordt vaak als afzonderlijke subniveaus vastgelegd (bijv. A2 lezen, B1 spreken).#NOTES# • De Wet inburgering 2021 vereist dat inburgeringsplichtigen taalvaardigheid verwerven op ten minste niveau B1 (B1-route en Onderwijsroute) of niveau A1/A2 (Z-route), afhankelijk van leervermogen en leerroute (artikel 23 van het Besluit inburgering 2021).<br>• Taalvaardigheid wordt vastgesteld via erkende toetsinstrumenten (zoals de leerbaarheidstoets of examens), en gemonitord gedurende het inburgeringstraject.<br>• Gemeenten gebruiken het niveau van taalvaardigheid als input voor het leerrouteadvies, en als evaluatiecriterium in voortgangsgesprekken en de afsluiting van het traject.<br>• De taalvaardigheid kan per vaardigheid verschillen en wordt vaak als afzonderlijke subniveaus vastgelegd (bijv. A2 lezen, B1 spreken).#NOTES# • De Wet inburgering 2021 vereist dat inburgeringsplichtigen taalvaardigheid verwerven op ten minste niveau B1 (B1-route en Onderwijsroute) of niveau A1/A2 (Z-route), afhankelijk van leervermogen en leerroute (artikel 23 van het Besluit inburgering 2021).<br>• Taalvaardigheid wordt vastgesteld via erkende toetsinstrumenten (zoals de leerbaarheidstoets of examens), en gemonitord gedurende het inburgeringstraject.<br>• Gemeenten gebruiken het niveau van taalvaardigheid als input voor het leerrouteadvies, en als evaluatiecriterium in voortgangsgesprekken en de afsluiting van het traject.<br>• De taalvaardigheid kan per vaardigheid verschillen en wordt vaak als afzonderlijke subniveaus vastgelegd (bijv. A2 lezen, B1 spreken). |
+    | toelichting | • De Wet inburgering 2021 vereist dat inburgeringsplichtigen taalvaardigheid verwerven op ten minste niveau B1 (B1-route en Onderwijsroute) of niveau A1/A2 (Z-route), afhankelijk van leervermogen en leerroute (artikel 23 van het Besluit inburgering 2021).<br>• Taalvaardigheid wordt vastgesteld via erkende toetsinstrumenten (zoals de leerbaarheidstoets of examens), en gemonitord gedurende het inburgeringstraject.<br>• Gemeenten gebruiken het niveau van taalvaardigheid als input voor het leerrouteadvies, en als evaluatiecriterium in voortgangsgesprekken en de afsluiting van het traject.<br>• De taalvaardigheid kan per vaardigheid verschillen en wordt vaak als afzonderlijke subniveaus vastgelegd (bijv. A2 lezen, B1 spreken). |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-03-26 12:23:53 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0C74C068\_BA3A\_4394\_AA76\_16B47FEFC88C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1115,23 +1136,24 @@ Attributen van objecttype Subdoel Ontwikkelwens
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Taalvaardigheid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | ToetsTaalleerbaarheid | ClassificatieArmTotUitstekend |  |
-| Score | int |  |
-| ResultaatToetsTaalleerbaarheid | int |  |
+| Score | Integer |  |
+| ResultaatToetsTaalleerbaarheid | Integer |  |
 | ToetsSpreekvaardigheid | ClassificatieArmTotUitstekend |  |
-| ResultaatToetsSpreekvaardigheid | int |  |
-| OpleidingsniveauGeschat | string |  |
-| TaallesActiviteit | Bool |  |
-| StartVanTaallesActviteit | date |  |
-| EindeVanTaallesActviteit | date |  |
+| ResultaatToetsSpreekvaardigheid | Integer |  |
+| OpleidingsniveauGeschat | CharacterString |  |
+| TaallesActiviteit | Boolean |  |
+| StartVanTaallesActviteit | Date |  |
+| EindeVanTaallesActviteit | Date |  |
 | ResultaatTaalles | ClassificatieArmTotUitstekend |  |
-| PresentieTaalles | string |  |
+| PresentieTaalles | CharacterString |  |
 | TaalvaardigheidOverall | ClassificatieArmTotUitstekend |  |
 | TaalvaardigheidMondeling | ClassificatieArmTotUitstekend |  |
 | TaalvaardigheidSchriftelijk | ClassificatieArmTotUitstekend |  |
@@ -1148,14 +1170,14 @@ Attributen van objecttype Taalvaardigheid
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Training |
-    | toelichting | • Een training maakt geen verplicht onderdeel uit van het wettelijk minimumaanbod, maar wordt vaak als aanvullende voorziening ingezet door gemeenten, bijvoorbeeld in de Z-route of als maatwerk binnen de B1-route.<br>• Voorbeelden zijn: sollicitatietraining, digitale vaardigheden, omgaan met stress, of training in communicatieve vaardigheden.<br>• Een training kan individueel of in groepsverband worden gevolgd, en wordt verzorgd door gecertificeerde aanbieders of lokale partners.<br>• De deelname aan een training wordt vastgelegd als onderdeel van het PIP of een begeleidings- of ontwikkelplan, met gegevens over inhoud, duur, frequentie en resultaat.<br>• Trainingen dragen bij aan de realisatie van subdoelen die voortkomen uit aandachtspunten of ontwikkelwensen van de inburgeringsplichtige.#NOTES# • Een training maakt geen verplicht onderdeel uit van het wettelijk minimumaanbod, maar wordt vaak als aanvullende voorziening ingezet door gemeenten, bijvoorbeeld in de Z-route of als maatwerk binnen de B1-route.<br>• Voorbeelden zijn: sollicitatietraining, digitale vaardigheden, omgaan met stress, of training in communicatieve vaardigheden.<br>• Een training kan individueel of in groepsverband worden gevolgd, en wordt verzorgd door gecertificeerde aanbieders of lokale partners.<br>• De deelname aan een training wordt vastgelegd als onderdeel van het PIP of een begeleidings- of ontwikkelplan, met gegevens over inhoud, duur, frequentie en resultaat.<br>• Trainingen dragen bij aan de realisatie van subdoelen die voortkomen uit aandachtspunten of ontwikkelwensen van de inburgeringsplichtige.#NOTES# • Een training maakt geen verplicht onderdeel uit van het wettelijk minimumaanbod, maar wordt vaak als aanvullende voorziening ingezet door gemeenten, bijvoorbeeld in de Z-route of als maatwerk binnen de B1-route.<br>• Voorbeelden zijn: sollicitatietraining, digitale vaardigheden, omgaan met stress, of training in communicatieve vaardigheden.<br>• Een training kan individueel of in groepsverband worden gevolgd, en wordt verzorgd door gecertificeerde aanbieders of lokale partners.<br>• De deelname aan een training wordt vastgelegd als onderdeel van het PIP of een begeleidings- of ontwikkelplan, met gegevens over inhoud, duur, frequentie en resultaat.<br>• Trainingen dragen bij aan de realisatie van subdoelen die voortkomen uit aandachtspunten of ontwikkelwensen van de inburgeringsplichtige.#NOTES# • Een training maakt geen verplicht onderdeel uit van het wettelijk minimumaanbod, maar wordt vaak als aanvullende voorziening ingezet door gemeenten, bijvoorbeeld in de Z-route of als maatwerk binnen de B1-route.<br>• Voorbeelden zijn: sollicitatietraining, digitale vaardigheden, omgaan met stress, of training in communicatieve vaardigheden.<br>• Een training kan individueel of in groepsverband worden gevolgd, en wordt verzorgd door gecertificeerde aanbieders of lokale partners.<br>• De deelname aan een training wordt vastgelegd als onderdeel van het PIP of een begeleidings- of ontwikkelplan, met gegevens over inhoud, duur, frequentie en resultaat.<br>• Trainingen dragen bij aan de realisatie van subdoelen die voortkomen uit aandachtspunten of ontwikkelwensen van de inburgeringsplichtige.#NOTES# • Een training maakt geen verplicht onderdeel uit van het wettelijk minimumaanbod, maar wordt vaak als aanvullende voorziening ingezet door gemeenten, bijvoorbeeld in de Z-route of als maatwerk binnen de B1-route.<br>• Voorbeelden zijn: sollicitatietraining, digitale vaardigheden, omgaan met stress, of training in communicatieve vaardigheden.<br>• Een training kan individueel of in groepsverband worden gevolgd, en wordt verzorgd door gecertificeerde aanbieders of lokale partners.<br>• De deelname aan een training wordt vastgelegd als onderdeel van het PIP of een begeleidings- of ontwikkelplan, met gegevens over inhoud, duur, frequentie en resultaat.<br>• Trainingen dragen bij aan de realisatie van subdoelen die voortkomen uit aandachtspunten of ontwikkelwensen van de inburgeringsplichtige.#NOTES# • Een training maakt geen verplicht onderdeel uit van het wettelijk minimumaanbod, maar wordt vaak als aanvullende voorziening ingezet door gemeenten, bijvoorbeeld in de Z-route of als maatwerk binnen de B1-route.<br>• Voorbeelden zijn: sollicitatietraining, digitale vaardigheden, omgaan met stress, of training in communicatieve vaardigheden.<br>• Een training kan individueel of in groepsverband worden gevolgd, en wordt verzorgd door gecertificeerde aanbieders of lokale partners.<br>• De deelname aan een training wordt vastgelegd als onderdeel van het PIP of een begeleidings- of ontwikkelplan, met gegevens over inhoud, duur, frequentie en resultaat.<br>• Trainingen dragen bij aan de realisatie van subdoelen die voortkomen uit aandachtspunten of ontwikkelwensen van de inburgeringsplichtige.#NOTES# • Een training maakt geen verplicht onderdeel uit van het wettelijk minimumaanbod, maar wordt vaak als aanvullende voorziening ingezet door gemeenten, bijvoorbeeld in de Z-route of als maatwerk binnen de B1-route.<br>• Voorbeelden zijn: sollicitatietraining, digitale vaardigheden, omgaan met stress, of training in communicatieve vaardigheden.<br>• Een training kan individueel of in groepsverband worden gevolgd, en wordt verzorgd door gecertificeerde aanbieders of lokale partners.<br>• De deelname aan een training wordt vastgelegd als onderdeel van het PIP of een begeleidings- of ontwikkelplan, met gegevens over inhoud, duur, frequentie en resultaat.<br>• Trainingen dragen bij aan de realisatie van subdoelen die voortkomen uit aandachtspunten of ontwikkelwensen van de inburgeringsplichtige.#NOTES# • Een training maakt geen verplicht onderdeel uit van het wettelijk minimumaanbod, maar wordt vaak als aanvullende voorziening ingezet door gemeenten, bijvoorbeeld in de Z-route of als maatwerk binnen de B1-route.<br>• Voorbeelden zijn: sollicitatietraining, digitale vaardigheden, omgaan met stress, of training in communicatieve vaardigheden.<br>• Een training kan individueel of in groepsverband worden gevolgd, en wordt verzorgd door gecertificeerde aanbieders of lokale partners.<br>• De deelname aan een training wordt vastgelegd als onderdeel van het PIP of een begeleidings- of ontwikkelplan, met gegevens over inhoud, duur, frequentie en resultaat.<br>• Trainingen dragen bij aan de realisatie van subdoelen die voortkomen uit aandachtspunten of ontwikkelwensen van de inburgeringsplichtige. |
+    | toelichting | • Een training maakt geen verplicht onderdeel uit van het wettelijk minimumaanbod, maar wordt vaak als aanvullende voorziening ingezet door gemeenten, bijvoorbeeld in de Z-route of als maatwerk binnen de B1-route.<br>• Voorbeelden zijn: sollicitatietraining, digitale vaardigheden, omgaan met stress, of training in communicatieve vaardigheden.<br>• Een training kan individueel of in groepsverband worden gevolgd, en wordt verzorgd door gecertificeerde aanbieders of lokale partners.<br>• De deelname aan een training wordt vastgelegd als onderdeel van het PIP of een begeleidings- of ontwikkelplan, met gegevens over inhoud, duur, frequentie en resultaat.<br>• Trainingen dragen bij aan de realisatie van subdoelen die voortkomen uit aandachtspunten of ontwikkelwensen van de inburgeringsplichtige. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 12:42:47 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_88DF555F\_9F2F\_4274\_A1ED\_B201EEE0E62E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1164,14 +1186,15 @@ Attributen van objecttype Taalvaardigheid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Training
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| TrainingGevolgd | boolean |  |
-| PeriodeTraining | String |  |
+| TrainingGevolgd | Boolean |  |
+| PeriodeTraining | CharacterString |  |
 | ResultaatTraining | ClassificatieArmTotUitstekend |  |
 
 
@@ -1191,9 +1214,9 @@ Attributen van objecttype Training
     | uri |  |
     | bron |  |
     | author | Ashkan Ashkpour |
-    | version | 1.3.0 |
+    | version | 1.5.0 |
     | created | 2022-11-28 12:03:41 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_40C9655E\_15CF\_4b46\_8B59\_FD8D4CBC57B5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1202,15 +1225,16 @@ Attributen van objecttype Training
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3f04329f-7828-4b5e-b983-85a4d2dcd305](https://gemmaonline.nl/index.php/GEMMA/id-3f04329f-7828-4b5e-b983-85a4d2dcd305) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verblijfplaats AZC
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Plaats | Gemeente |  |
-| Straatnummer | String |  |
-| Huisnummer | String |  |
+| Straatnummer | CharacterString |  |
+| Huisnummer | CharacterString |  |
 
 
 
@@ -1224,14 +1248,14 @@ Attributen van objecttype Verblijfplaats AZC
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Verlengingsgrond |
-    | toelichting | • De standaard inburgeringstermijn is drie jaar, maar deze kan op verzoek van de inburgeringsplichtige worden verlengd als er sprake is van bijzondere omstandigheden.<br>• Wettelijk geldige verlengingsgronden zijn onder andere:<br>• Zwangerschap of bevalling;<br>• Ernstige ziekte of psychische problematiek;<br>• Mantelzorg of zorgtaken;<br>• Detentie;<br>• Andere aantoonbare belemmeringen buiten de eigen wil.<br>• De verlengingsgrond wordt onderbouwd met bewijsstukken en beoordeeld door het college van burgemeester en wethouders.<br>• De aard en duur van de verlengingsgrond bepalen de omvang van de verlenging, die in principe tijdelijk is.#NOTES# • De standaard inburgeringstermijn is drie jaar, maar deze kan op verzoek van de inburgeringsplichtige worden verlengd als er sprake is van bijzondere omstandigheden.<br>• Wettelijk geldige verlengingsgronden zijn onder andere:<br>• Zwangerschap of bevalling;<br>• Ernstige ziekte of psychische problematiek;<br>• Mantelzorg of zorgtaken;<br>• Detentie;<br>• Andere aantoonbare belemmeringen buiten de eigen wil.<br>• De verlengingsgrond wordt onderbouwd met bewijsstukken en beoordeeld door het college van burgemeester en wethouders.<br>• De aard en duur van de verlengingsgrond bepalen de omvang van de verlenging, die in principe tijdelijk is.#NOTES# • De standaard inburgeringstermijn is drie jaar, maar deze kan op verzoek van de inburgeringsplichtige worden verlengd als er sprake is van bijzondere omstandigheden.<br>• Wettelijk geldige verlengingsgronden zijn onder andere:<br>• Zwangerschap of bevalling;<br>• Ernstige ziekte of psychische problematiek;<br>• Mantelzorg of zorgtaken;<br>• Detentie;<br>• Andere aantoonbare belemmeringen buiten de eigen wil.<br>• De verlengingsgrond wordt onderbouwd met bewijsstukken en beoordeeld door het college van burgemeester en wethouders.<br>• De aard en duur van de verlengingsgrond bepalen de omvang van de verlenging, die in principe tijdelijk is.#NOTES# • De standaard inburgeringstermijn is drie jaar, maar deze kan op verzoek van de inburgeringsplichtige worden verlengd als er sprake is van bijzondere omstandigheden.<br>• Wettelijk geldige verlengingsgronden zijn onder andere:<br>• Zwangerschap of bevalling;<br>• Ernstige ziekte of psychische problematiek;<br>• Mantelzorg of zorgtaken;<br>• Detentie;<br>• Andere aantoonbare belemmeringen buiten de eigen wil.<br>• De verlengingsgrond wordt onderbouwd met bewijsstukken en beoordeeld door het college van burgemeester en wethouders.<br>• De aard en duur van de verlengingsgrond bepalen de omvang van de verlenging, die in principe tijdelijk is.#NOTES# • De standaard inburgeringstermijn is drie jaar, maar deze kan op verzoek van de inburgeringsplichtige worden verlengd als er sprake is van bijzondere omstandigheden.<br>• Wettelijk geldige verlengingsgronden zijn onder andere:<br>• Zwangerschap of bevalling;<br>• Ernstige ziekte of psychische problematiek;<br>• Mantelzorg of zorgtaken;<br>• Detentie;<br>• Andere aantoonbare belemmeringen buiten de eigen wil.<br>• De verlengingsgrond wordt onderbouwd met bewijsstukken en beoordeeld door het college van burgemeester en wethouders.<br>• De aard en duur van de verlengingsgrond bepalen de omvang van de verlenging, die in principe tijdelijk is.#NOTES# • De standaard inburgeringstermijn is drie jaar, maar deze kan op verzoek van de inburgeringsplichtige worden verlengd als er sprake is van bijzondere omstandigheden.<br>• Wettelijk geldige verlengingsgronden zijn onder andere:<br>• Zwangerschap of bevalling;<br>• Ernstige ziekte of psychische problematiek;<br>• Mantelzorg of zorgtaken;<br>• Detentie;<br>• Andere aantoonbare belemmeringen buiten de eigen wil.<br>• De verlengingsgrond wordt onderbouwd met bewijsstukken en beoordeeld door het college van burgemeester en wethouders.<br>• De aard en duur van de verlengingsgrond bepalen de omvang van de verlenging, die in principe tijdelijk is.#NOTES# • De standaard inburgeringstermijn is drie jaar, maar deze kan op verzoek van de inburgeringsplichtige worden verlengd als er sprake is van bijzondere omstandigheden.<br>• Wettelijk geldige verlengingsgronden zijn onder andere:<br>• Zwangerschap of bevalling;<br>• Ernstige ziekte of psychische problematiek;<br>• Mantelzorg of zorgtaken;<br>• Detentie;<br>• Andere aantoonbare belemmeringen buiten de eigen wil.<br>• De verlengingsgrond wordt onderbouwd met bewijsstukken en beoordeeld door het college van burgemeester en wethouders.<br>• De aard en duur van de verlengingsgrond bepalen de omvang van de verlenging, die in principe tijdelijk is.#NOTES# • De standaard inburgeringstermijn is drie jaar, maar deze kan op verzoek van de inburgeringsplichtige worden verlengd als er sprake is van bijzondere omstandigheden.<br>• Wettelijk geldige verlengingsgronden zijn onder andere:<br>• Zwangerschap of bevalling;<br>• Ernstige ziekte of psychische problematiek;<br>• Mantelzorg of zorgtaken;<br>• Detentie;<br>• Andere aantoonbare belemmeringen buiten de eigen wil.<br>• De verlengingsgrond wordt onderbouwd met bewijsstukken en beoordeeld door het college van burgemeester en wethouders.<br>• De aard en duur van de verlengingsgrond bepalen de omvang van de verlenging, die in principe tijdelijk is. |
+    | toelichting | • De standaard inburgeringstermijn is drie jaar, maar deze kan op verzoek van de inburgeringsplichtige worden verlengd als er sprake is van bijzondere omstandigheden.<br>• Wettelijk geldige verlengingsgronden zijn onder andere:<br>• Zwangerschap of bevalling;<br>• Ernstige ziekte of psychische problematiek;<br>• Mantelzorg of zorgtaken;<br>• Detentie;<br>• Andere aantoonbare belemmeringen buiten de eigen wil.<br>• De verlengingsgrond wordt onderbouwd met bewijsstukken en beoordeeld door het college van burgemeester en wethouders.<br>• De aard en duur van de verlengingsgrond bepalen de omvang van de verlenging, die in principe tijdelijk is. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 13:10:32 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_951AC549\_985D\_4bdb\_BEE0\_65AD3C1ED9E2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1240,14 +1264,15 @@ Attributen van objecttype Verblijfplaats AZC
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verlengingsgrond
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| AanwezigheidAanvraagVerlening | boolean |  |
-| VerlengingInWeken | int |  |
+| AanwezigheidAanvraagVerlening | Boolean |  |
+| VerlengingInWeken | Integer |  |
 | Verlengingsgrondslag | Verlengingsgrond |  |
 | DatumAanvangVerlengingsgrond | Date |  |
 | DatumEindeVerlengingsgrond | Date |  |
@@ -1265,14 +1290,14 @@ Attributen van objecttype Verlengingsgrond
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Voorbereiding op Inburgering |
-    | toelichting | • Deze voorbereiding vindt doorgaans plaats tijdens het verblijf in een AZC, nog vóór de inschrijving in de BRP en het officiële begin van de inburgeringstermijn.<br>• Het doel is om inburgeringsplichtigen een betere startpositie te geven bij de brede intake en het leertraject.<br>• Activiteiten kunnen zijn: introductielessen Nederlandse taal, kennismaking met rechten en plichten, uitleg over wonen, zorg, werk en onderwijs.<br>• De activiteiten worden gecoördineerd door het COA in samenwerking met lokale partners, en vormen geen wettelijk verplicht onderdeel van de inburgeringsplicht.<br>• Gemeenten kunnen bij de overdracht gebruikmaken van informatie over gevolgde voorbereidingsactiviteiten bij het opstellen van het PIP.#NOTES# • Deze voorbereiding vindt doorgaans plaats tijdens het verblijf in een AZC, nog vóór de inschrijving in de BRP en het officiële begin van de inburgeringstermijn.<br>• Het doel is om inburgeringsplichtigen een betere startpositie te geven bij de brede intake en het leertraject.<br>• Activiteiten kunnen zijn: introductielessen Nederlandse taal, kennismaking met rechten en plichten, uitleg over wonen, zorg, werk en onderwijs.<br>• De activiteiten worden gecoördineerd door het COA in samenwerking met lokale partners, en vormen geen wettelijk verplicht onderdeel van de inburgeringsplicht.<br>• Gemeenten kunnen bij de overdracht gebruikmaken van informatie over gevolgde voorbereidingsactiviteiten bij het opstellen van het PIP.#NOTES# • Deze voorbereiding vindt doorgaans plaats tijdens het verblijf in een AZC, nog vóór de inschrijving in de BRP en het officiële begin van de inburgeringstermijn.<br>• Het doel is om inburgeringsplichtigen een betere startpositie te geven bij de brede intake en het leertraject.<br>• Activiteiten kunnen zijn: introductielessen Nederlandse taal, kennismaking met rechten en plichten, uitleg over wonen, zorg, werk en onderwijs.<br>• De activiteiten worden gecoördineerd door het COA in samenwerking met lokale partners, en vormen geen wettelijk verplicht onderdeel van de inburgeringsplicht.<br>• Gemeenten kunnen bij de overdracht gebruikmaken van informatie over gevolgde voorbereidingsactiviteiten bij het opstellen van het PIP.#NOTES# • Deze voorbereiding vindt doorgaans plaats tijdens het verblijf in een AZC, nog vóór de inschrijving in de BRP en het officiële begin van de inburgeringstermijn.<br>• Het doel is om inburgeringsplichtigen een betere startpositie te geven bij de brede intake en het leertraject.<br>• Activiteiten kunnen zijn: introductielessen Nederlandse taal, kennismaking met rechten en plichten, uitleg over wonen, zorg, werk en onderwijs.<br>• De activiteiten worden gecoördineerd door het COA in samenwerking met lokale partners, en vormen geen wettelijk verplicht onderdeel van de inburgeringsplicht.<br>• Gemeenten kunnen bij de overdracht gebruikmaken van informatie over gevolgde voorbereidingsactiviteiten bij het opstellen van het PIP.#NOTES# • Deze voorbereiding vindt doorgaans plaats tijdens het verblijf in een AZC, nog vóór de inschrijving in de BRP en het officiële begin van de inburgeringstermijn.<br>• Het doel is om inburgeringsplichtigen een betere startpositie te geven bij de brede intake en het leertraject.<br>• Activiteiten kunnen zijn: introductielessen Nederlandse taal, kennismaking met rechten en plichten, uitleg over wonen, zorg, werk en onderwijs.<br>• De activiteiten worden gecoördineerd door het COA in samenwerking met lokale partners, en vormen geen wettelijk verplicht onderdeel van de inburgeringsplicht.<br>• Gemeenten kunnen bij de overdracht gebruikmaken van informatie over gevolgde voorbereidingsactiviteiten bij het opstellen van het PIP.#NOTES# • Deze voorbereiding vindt doorgaans plaats tijdens het verblijf in een AZC, nog vóór de inschrijving in de BRP en het officiële begin van de inburgeringstermijn.<br>• Het doel is om inburgeringsplichtigen een betere startpositie te geven bij de brede intake en het leertraject.<br>• Activiteiten kunnen zijn: introductielessen Nederlandse taal, kennismaking met rechten en plichten, uitleg over wonen, zorg, werk en onderwijs.<br>• De activiteiten worden gecoördineerd door het COA in samenwerking met lokale partners, en vormen geen wettelijk verplicht onderdeel van de inburgeringsplicht.<br>• Gemeenten kunnen bij de overdracht gebruikmaken van informatie over gevolgde voorbereidingsactiviteiten bij het opstellen van het PIP.#NOTES# • Deze voorbereiding vindt doorgaans plaats tijdens het verblijf in een AZC, nog vóór de inschrijving in de BRP en het officiële begin van de inburgeringstermijn.<br>• Het doel is om inburgeringsplichtigen een betere startpositie te geven bij de brede intake en het leertraject.<br>• Activiteiten kunnen zijn: introductielessen Nederlandse taal, kennismaking met rechten en plichten, uitleg over wonen, zorg, werk en onderwijs.<br>• De activiteiten worden gecoördineerd door het COA in samenwerking met lokale partners, en vormen geen wettelijk verplicht onderdeel van de inburgeringsplicht.<br>• Gemeenten kunnen bij de overdracht gebruikmaken van informatie over gevolgde voorbereidingsactiviteiten bij het opstellen van het PIP.#NOTES# • Deze voorbereiding vindt doorgaans plaats tijdens het verblijf in een AZC, nog vóór de inschrijving in de BRP en het officiële begin van de inburgeringstermijn.<br>• Het doel is om inburgeringsplichtigen een betere startpositie te geven bij de brede intake en het leertraject.<br>• Activiteiten kunnen zijn: introductielessen Nederlandse taal, kennismaking met rechten en plichten, uitleg over wonen, zorg, werk en onderwijs.<br>• De activiteiten worden gecoördineerd door het COA in samenwerking met lokale partners, en vormen geen wettelijk verplicht onderdeel van de inburgeringsplicht.<br>• Gemeenten kunnen bij de overdracht gebruikmaken van informatie over gevolgde voorbereidingsactiviteiten bij het opstellen van het PIP. |
+    | toelichting | • Deze voorbereiding vindt doorgaans plaats tijdens het verblijf in een AZC, nog vóór de inschrijving in de BRP en het officiële begin van de inburgeringstermijn.<br>• Het doel is om inburgeringsplichtigen een betere startpositie te geven bij de brede intake en het leertraject.<br>• Activiteiten kunnen zijn: introductielessen Nederlandse taal, kennismaking met rechten en plichten, uitleg over wonen, zorg, werk en onderwijs.<br>• De activiteiten worden gecoördineerd door het COA in samenwerking met lokale partners, en vormen geen wettelijk verplicht onderdeel van de inburgeringsplicht.<br>• Gemeenten kunnen bij de overdracht gebruikmaken van informatie over gevolgde voorbereidingsactiviteiten bij het opstellen van het PIP. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 11:41:43 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6AEA0314\_895B\_46be\_B525\_96F4657E7F0D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1281,15 +1306,16 @@ Attributen van objecttype Verlengingsgrond
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voorbereiding op Inburgering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| InstemmingDeelnameVoorinburgering | boolean |  |
-| DatumInstemming | date |  |
-| Reden | string |  |
+| InstemmingDeelnameVoorinburgering | Boolean |  |
+| DatumInstemming | Date |  |
+| Reden | CharacterString |  |
 
 
 
@@ -1308,9 +1334,9 @@ Attributen van objecttype Voorbereiding op Inburgering
     | uri |  |
     | bron |  |
     | author | Ashkan Ashkpour |
-    | version | 1.11.0 |
+    | version | 1.13.0 |
     | created | 2022-11-21 13:24:45 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3BBDD95F\_6586\_4591\_BBD0\_D04D1CF2801E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1319,14 +1345,15 @@ Attributen van objecttype Voorbereiding op Inburgering
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c232f5e4-e589-4c91-9bf2-5649f41a10f0](https://gemmaonline.nl/index.php/GEMMA/id-c232f5e4-e589-4c91-9bf2-5649f41a10f0) |
     | gemma_definitie | Een Vreemdeling is een Natuurlijk Persoon die de Nederlandse Nationaliteit niet bezit en niet op grond van een wettelijke bepaling als Nederlander wordt behandeld. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q473741](http://www.wikidata.org/entity/Q473741) |
 
 Attributen van objecttype Vreemdeling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| v-nummer | AN10 | Vreemdelingennummer, uniek, identificerend nummer dat door de Nederlandse overheid wordt uitgereikt aan een Vreemdeling na registratie in de vreemdelingenadministratie. |
-| Sociaal Referent | AN10 | een |
+| v-nummer | CharacterString | Vreemdelingennummer, uniek, identificerend nummer dat door de Nederlandse overheid wordt uitgereikt aan een Vreemdeling na registratie in de vreemdelingenadministratie. |
+| Sociaal Referent | CharacterString | een |
 
 
 
@@ -1340,14 +1367,14 @@ Attributen van objecttype Vreemdeling
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Vrijstelling |
-    | toelichting | #NOTES# Vrijstelling verschilt van ontheffing: een vrijstelling is gebaseerd op reeds behaalde resultaten of bestaande omstandigheden, terwijl een ontheffing wordt verleend op grond van overmacht of belemmeringen.<br>• Voorbeelden van vrijstellingen:<br>• Een diploma dat voldoet aan de taaleis (zoals NT2-B1);<br>• Eerder gevolgde participatieprogramma’s die het Participatieverklaringstraject overbodig maken;<br>• Werkervaring of opleiding in Nederland die voldoet aan de doelen van een leerroute.<br>• De gemeente of DUO beslist over de vrijstelling, afhankelijk van het onderdeel waarop het betrekking heeft.<br>• Vrijstellingen worden geregistreerd en meegenomen in het opstellen en uitvoeren van het PIP, zodat geen dubbel aanbod wordt ingezet. |
+    | toelichting | Vrijstelling verschilt van ontheffing: een vrijstelling is gebaseerd op reeds behaalde resultaten of bestaande omstandigheden, terwijl een ontheffing wordt verleend op grond van overmacht of belemmeringen.<br>• Voorbeelden van vrijstellingen:<br>• Een diploma dat voldoet aan de taaleis (zoals NT2-B1);<br>• Eerder gevolgde participatieprogramma’s die het Participatieverklaringstraject overbodig maken;<br>• Werkervaring of opleiding in Nederland die voldoet aan de doelen van een leerroute.<br>• De gemeente of DUO beslist over de vrijstelling, afhankelijk van het onderdeel waarop het betrekking heeft.<br>• Vrijstellingen worden geregistreerd en meegenomen in het opstellen en uitvoeren van het PIP, zodat geen dubbel aanbod wordt ingezet. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 13:10:49 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C31D4A7E\_1F25\_4b85\_B49C\_AEC45EB3DB54 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1356,14 +1383,15 @@ Attributen van objecttype Vreemdeling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vrijstelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| EindoordeelVrijstelling | string |  |
-| DatumVrijstelling | date |  |
+| EindoordeelVrijstelling | CharacterString |  |
+| DatumVrijstelling | Date |  |
 
 
 
@@ -1377,14 +1405,14 @@ Attributen van objecttype Vrijstelling
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Werk |
-    | toelichting | #NOTES# • Werk kan zowel als einddoel worden vastgesteld in het PIP (bijvoorbeeld in de B1-route), als een middel zijn binnen een duale leerroute of participatiecomponent.<br>• De gemeente kan betaalde arbeid erkennen als invulling van (delen van) het inburgeringsaanbod, mits het bijdraagt aan taalverwerving en maatschappelijke integratie.<br>• Relevante gegevens zijn: soort werk, werkgever, start- en einddatum, aantal uren per week, en eventuele begeleiding op de werkvloer.<br>• Werkervaring kan ook aanleiding zijn tot vrijstelling van bepaalde onderdelen (zoals MAP), of worden gebruikt als verantwoordingsgrond in rapportages aan DUO of bij herziening van het PIP.<br>• Het objecttype wordt onderscheiden van onbetaalde participatievormen zoals vrijwilligerswerk. |
+    | toelichting | • Werk kan zowel als einddoel worden vastgesteld in het PIP (bijvoorbeeld in de B1-route), als een middel zijn binnen een duale leerroute of participatiecomponent.<br>• De gemeente kan betaalde arbeid erkennen als invulling van (delen van) het inburgeringsaanbod, mits het bijdraagt aan taalverwerving en maatschappelijke integratie.<br>• Relevante gegevens zijn: soort werk, werkgever, start- en einddatum, aantal uren per week, en eventuele begeleiding op de werkvloer.<br>• Werkervaring kan ook aanleiding zijn tot vrijstelling van bepaalde onderdelen (zoals MAP), of worden gebruikt als verantwoordingsgrond in rapportages aan DUO of bij herziening van het PIP.<br>• Het objecttype wordt onderscheiden van onbetaalde participatievormen zoals vrijwilligerswerk. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-09-16 12:05:16 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_45BB12F8\_C796\_43aa\_A4D0\_FDC724601EB9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1393,23 +1421,24 @@ Attributen van objecttype Vrijstelling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werk
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| CVGemaakt | boolean |  |
-| VrijeTekstBesteding | String |  |
-| Ambitie | String |  |
-| ContactUAF | String |  |
+| CVGemaakt | Boolean |  |
+| VrijeTekstBesteding | CharacterString |  |
+| Ambitie | CharacterString |  |
+| ContactUAF | CharacterString |  |
 | Beroep | SETU job category |  |
-| BeroepVan | date |  |
-| BeroepTot | date |  |
+| BeroepVan | Date |  |
+| BeroepTot | Date |  |
 | SoortAanstelling | SoortWerk |  |
-| Taak | string |  |
-| TaakVan | date |  |
-| TaakTot | date |  |
+| Taak | CharacterString |  |
+| TaakVan | Date |  |
+| TaakTot | Date |  |
 
 
 
@@ -1428,9 +1457,9 @@ Attributen van objecttype Werk
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-09-16 14:29:20 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_42CA98D5\_0E2F\_4110\_AED0\_6B8ADB955BBF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1439,19 +1468,20 @@ Attributen van objecttype Werk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Z-route
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Resultaat | int |  |
+| Resultaat | Integer |  |
 | ExamenDatum | Date |  |
-| Onderdeel | AN200 |  |
+| Onderdeel | CharacterString |  |
 | Niveau | Opleidingsniveau |  |
-| RedenGeenResultaat | String |  |
-| AantalGratisExamenpogingenTegoed | int |  |
-| GevolgdeUrenParticipatieActiviteiten | int |  |
+| RedenGeenResultaat | CharacterString |  |
+| AantalGratisExamenpogingenTegoed | Integer |  |
+| GevolgdeUrenParticipatieActiviteiten | Integer |  |
 
 
 
@@ -1461,123 +1491,10 @@ Attributen van objecttype Z-route
 ## Enumeraties Model Inburgering
 
 
-### Boolean
+### EnumAandachtspunt
 Geen Definitie
 
-Het enumeratie Boolean kent de volgende waarden:
-
-* **Ja**: 
-* **Nee**: 
-* **Onbekend**: 
-* **Leeg**: 
-
-
-De enumeratie Boolean heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Boolean"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Boolean |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author |  |
-    | version | 1.10.0 |
-    | created | 2025-03-26 11:13:35 |
-    | modified | 2025-12-16 10:28:45 |
-    | id | EAID\_ceb0306d\_8b9c\_4da8\_b325\_58ee3ee0f273 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### Boolean
-Geen Definitie
-
-Het enumeratie Boolean kent de volgende waarden:
-
-* **Ja**: 
-* **Nee**: 
-* **Onbekend**: 
-* **Leeg**: 
-
-
-De enumeratie Boolean heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Boolean"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Boolean |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author |  |
-    | version | 1.10.0 |
-    | created | 2025-03-26 11:13:35 |
-    | modified | 2025-12-16 10:28:45 |
-    | id | EAID\_b4dbf05e\_e256\_412e\_9bd9\_505cbcce0a90 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### CodeNiveauOpleiding
-Opleidingsniveau volgens NLQF/ISCED-systematiek. Voorbeelden: mbo-3 , hbo , wo-bachelor .
-
-Het enumeratie CodeNiveauOpleiding kent de volgende waarden:
-
-* **Basisonderwijs**: 
-* **VMBO / MBO-1**: 
-* **MBO**: 
-* **HAVO / VWO**: 
-* **HBO / Bachelor**: 
-* **WO / Master**: 
-
-
-De enumeratie CodeNiveauOpleiding heeft de volgende kenmerken:
-
-??? info "Kenmerken Model CodeNiveauOpleiding"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | CodeNiveauOpleiding |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | Eigenaar |
-    | version | 1.9.0 |
-    | created | 2025-06-17 16:01:14 |
-    | modified | 2025-12-18 15:38:53 |
-    | id | EAID\_205e582f\_856b\_4e4f\_bcfd\_bcdacec1160e |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### Aandachtspunt
-Geen Definitie
-
-Het enumeratie Aandachtspunt kent de volgende waarden:
+Het enumeratie EnumAandachtspunt kent de volgende waarden:
 
 * **Financien**: 
 * **Verslaving**: 
@@ -1590,21 +1507,21 @@ Het enumeratie Aandachtspunt kent de volgende waarden:
 * **Woonsituatie**: 
 
 
-De enumeratie Aandachtspunt heeft de volgende kenmerken:
+De enumeratie EnumAandachtspunt heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Aandachtspunt"
+??? info "Kenmerken Model EnumAandachtspunt"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
-    | name | Aandachtspunt |
+    | name | EnumAandachtspunt |
     | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 07:29:22 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_B16DEA22\_40DB\_45a9\_ADD9\_5C1410F499B8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1613,7 +1530,8 @@ De enumeratie Aandachtspunt heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### BeoordelingAanvraagVerlenging
@@ -1637,9 +1555,9 @@ De enumeratie BeoordelingAanvraagVerlenging heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-26 15:56:07 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_ACBF6B07\_C3E2\_466f\_B2B4\_A65657A365BE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1648,7 +1566,8 @@ De enumeratie BeoordelingAanvraagVerlenging heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### ClassificatieArmTotUitstekend
@@ -1675,9 +1594,9 @@ De enumeratie ClassificatieArmTotUitstekend heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-28 11:24:00 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_AC2F4B40\_AD01\_0B7D\_B713\_7CBB564649D0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1686,21 +1605,22 @@ De enumeratie ClassificatieArmTotUitstekend heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
-### ClassificatieVoldoendeOnvoldoende 
+### ClassificatieVoldoendeOnvoldoende
 Geen Definitie
 
-Het enumeratie ClassificatieVoldoendeOnvoldoende  kent de volgende waarden:
+Het enumeratie ClassificatieVoldoendeOnvoldoende kent de volgende waarden:
 
 * **Voldoende**: 
 * **Onvoldoende**: 
 
 
-De enumeratie ClassificatieVoldoendeOnvoldoende  heeft de volgende kenmerken:
+De enumeratie ClassificatieVoldoendeOnvoldoende heeft de volgende kenmerken:
 
-??? info "Kenmerken Model ClassificatieVoldoendeOnvoldoende "
+??? info "Kenmerken Model ClassificatieVoldoendeOnvoldoende"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
@@ -1710,9 +1630,9 @@ De enumeratie ClassificatieVoldoendeOnvoldoende  heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-26 16:39:49 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_6C8100BB\_7885\_4267\_BF88\_B9BC76D10892 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1721,7 +1641,8 @@ De enumeratie ClassificatieVoldoendeOnvoldoende  heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Doel
@@ -1749,9 +1670,9 @@ De enumeratie Doel heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 06:29:40 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_C83708A0\_F5E8\_4016\_BC90\_916160CDC918 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1760,7 +1681,8 @@ De enumeratie Doel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Doelgroep
@@ -1835,9 +1757,9 @@ De enumeratie Doelgroep heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | arjen |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2025-12-16 11:41:02 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_2D012E2E\_4BD5\_4465\_B7E4\_3E4268E43B13 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1846,7 +1768,8 @@ De enumeratie Doelgroep heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EindoordeelVrijstelling
@@ -1872,9 +1795,9 @@ De enumeratie EindoordeelVrijstelling heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-26 15:42:07 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_2A5627B6\_B527\_45ed\_9B6D\_BEF9C7309E32 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1883,13 +1806,14 @@ De enumeratie EindoordeelVrijstelling heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
-### Ontwikkelwens
+### EnumOntwikkelwens
 Geen Definitie
 
-Het enumeratie Ontwikkelwens kent de volgende waarden:
+Het enumeratie EnumOntwikkelwens kent de volgende waarden:
 
 * **Betaald werken**: 
 * **Betaald werken naar vermogen**: 
@@ -1903,21 +1827,21 @@ Het enumeratie Ontwikkelwens kent de volgende waarden:
 * **Passende dagbesteding hebben**: 
 
 
-De enumeratie Ontwikkelwens heeft de volgende kenmerken:
+De enumeratie EnumOntwikkelwens heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Ontwikkelwens"
+??? info "Kenmerken Model EnumOntwikkelwens"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
-    | name | Ontwikkelwens |
+    | name | EnumOntwikkelwens |
     | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 06:49:08 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_2FCD9A74\_460D\_4042\_A207\_FF78590CEBE6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1926,7 +1850,8 @@ De enumeratie Ontwikkelwens heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Opleidingsniveau
@@ -1955,9 +1880,9 @@ De enumeratie Opleidingsniveau heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-26 18:00:44 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_6828324F\_D2D9\_4d4b\_8337\_606BF522C8CC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1966,7 +1891,8 @@ De enumeratie Opleidingsniveau heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### ParticipatieDeelname
@@ -1990,9 +1916,9 @@ De enumeratie ParticipatieDeelname heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-26 16:41:13 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_34632CBF\_89DE\_496f\_9679\_6EE3D724EC7F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2001,7 +1927,8 @@ De enumeratie ParticipatieDeelname heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### PresentieTaalles
@@ -2026,9 +1953,9 @@ De enumeratie PresentieTaalles heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-26 17:58:35 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_E6674A80\_A87E\_4b1e\_B223\_707C45E091A0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2037,7 +1964,8 @@ De enumeratie PresentieTaalles heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SETU job category
@@ -2080,14 +2008,14 @@ De enumeratie SETU job category heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | SETU job category |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-29 11:18:16 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_B085E84B\_BC20\_5199\_A56E\_86CD393F1542 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2096,7 +2024,8 @@ De enumeratie SETU job category heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SoortWerk
@@ -2118,14 +2047,14 @@ De enumeratie SoortWerk heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | SoortWerk |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-29 11:18:51 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_92859227\_EB07\_3E39\_8641\_39C5765453D0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2134,7 +2063,8 @@ De enumeratie SoortWerk heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel betaald werken
@@ -2142,6 +2072,12 @@ Geen Definitie
 
 Het enumeratie Subdoel betaald werken kent de volgende waarden:
 
+* **ik weet welk werk bij mij past**: 
+* **Ik heb mijn sollicitatievaardigheden ontwikkeld**: 
+* **Ik heb werk gevonden waarmee ik uit de bijstand ga**: 
+* **ik ben gestart met werken en behoud mijn werk succesvol**: 
+* **ik heb urenuitbreiding gekregen**: 
+* **ik weet wat mijn kwaliteiten zijn**: 
 
 
 De enumeratie Subdoel betaald werken heeft de volgende kenmerken:
@@ -2156,9 +2092,9 @@ De enumeratie Subdoel betaald werken heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:04:35 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_D33B52FA\_CEC1\_490f\_BE5E\_ECFA05F544E2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2167,7 +2103,8 @@ De enumeratie Subdoel betaald werken heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel betaald werken met een opleiding
@@ -2192,9 +2129,9 @@ De enumeratie Subdoel betaald werken met een opleiding heeft de volgende kenmerk
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:19:32 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_BA9C46B9\_483E\_4ba5\_9073\_07B354392B84 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2203,7 +2140,8 @@ De enumeratie Subdoel betaald werken met een opleiding heeft de volgende kenmerk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel betaald werken naar vermogen
@@ -2231,9 +2169,9 @@ De enumeratie Subdoel betaald werken naar vermogen heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:15:39 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_FAAA0B16\_6595\_49ee\_9A77\_53A88DFBBC6D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2242,7 +2180,8 @@ De enumeratie Subdoel betaald werken naar vermogen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel digitale vaardigheden
@@ -2266,9 +2205,9 @@ De enumeratie Subdoel digitale vaardigheden heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 18:02:48 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_0AD20B37\_952E\_49c4\_B400\_16010211AD9D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2277,7 +2216,8 @@ De enumeratie Subdoel digitale vaardigheden heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel eenzaamheid
@@ -2301,9 +2241,9 @@ De enumeratie Subdoel eenzaamheid heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:56:32 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_66FD4C23\_5CC0\_4cc1\_AF24\_3DFA6C1F9D3A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2312,7 +2252,8 @@ De enumeratie Subdoel eenzaamheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel Financien
@@ -2338,9 +2279,9 @@ De enumeratie Subdoel Financien heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:44:34 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_3D53D7B8\_F991\_419d\_9970\_7CE4C137C695 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2349,7 +2290,8 @@ De enumeratie Subdoel Financien heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel Justitie
@@ -2373,9 +2315,9 @@ De enumeratie Subdoel Justitie heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:53:48 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_A5E09CFE\_E708\_40ce\_BC9F\_20376978B3B9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2384,7 +2326,8 @@ De enumeratie Subdoel Justitie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel lichamelijke gezondheid
@@ -2411,9 +2354,9 @@ De enumeratie Subdoel lichamelijke gezondheid heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 18:04:33 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_012213A5\_85A0\_4f66\_BD45\_E62CEBA2F418 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2422,7 +2365,8 @@ De enumeratie Subdoel lichamelijke gezondheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel ondernemen
@@ -2448,9 +2392,9 @@ De enumeratie Subdoel ondernemen heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:38:21 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_E206FD3D\_D9C6\_4c07\_AEA5\_44BA9925FC89 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2459,7 +2403,8 @@ De enumeratie Subdoel ondernemen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel opleiding volgen
@@ -2483,9 +2428,9 @@ De enumeratie Subdoel opleiding volgen heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:39:56 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_9DC1A38B\_104E\_4219\_9259\_F1724F729077 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2494,7 +2439,8 @@ De enumeratie Subdoel opleiding volgen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel passende dagbesteding hebben (maatschappelijk fit worden)
@@ -2517,9 +2463,9 @@ De enumeratie Subdoel passende dagbesteding hebben (maatschappelijk fit worden) 
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:42:12 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_0A4EE232\_E486\_4535\_94EC\_AC5C81286629 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2528,7 +2474,8 @@ De enumeratie Subdoel passende dagbesteding hebben (maatschappelijk fit worden) 
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel psychische gezondheid
@@ -2555,9 +2502,9 @@ De enumeratie Subdoel psychische gezondheid heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 18:07:33 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_DB49A2E8\_2201\_47aa\_94F6\_5E3E7554D505 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2566,7 +2513,8 @@ De enumeratie Subdoel psychische gezondheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel Taal
@@ -2591,9 +2539,9 @@ De enumeratie Subdoel Taal heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:57:39 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_A4EA988A\_3DC7\_4b76\_9363\_7692B4A338F1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2602,7 +2550,8 @@ De enumeratie Subdoel Taal heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel taalvaardigheden opdoen
@@ -2625,9 +2574,9 @@ De enumeratie Subdoel taalvaardigheden opdoen heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:36:29 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_AB7EA982\_1495\_4875\_9660\_E9485AD3C7C6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2636,7 +2585,8 @@ De enumeratie Subdoel taalvaardigheden opdoen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel verslaving
@@ -2662,9 +2612,9 @@ De enumeratie Subdoel verslaving heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:46:28 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_1795C338\_A4B1\_495f\_A091\_51AE710B8AA6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2673,7 +2623,8 @@ De enumeratie Subdoel verslaving heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel vrijwilligerswerk doen (maatschappelijk fit worden)
@@ -2696,9 +2647,9 @@ De enumeratie Subdoel vrijwilligerswerk doen (maatschappelijk fit worden) heeft 
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:41:08 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_5C24829E\_282B\_4e61\_8A99\_C74033C05221 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2707,7 +2658,8 @@ De enumeratie Subdoel vrijwilligerswerk doen (maatschappelijk fit worden) heeft 
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel Werkervaring opdoen (werkfit worden)
@@ -2733,9 +2685,9 @@ De enumeratie Subdoel Werkervaring opdoen (werkfit worden) heeft de volgende ken
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:34:26 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_F45C2D7F\_F892\_4b00\_AA35\_478EFB05129D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2744,7 +2696,8 @@ De enumeratie Subdoel Werkervaring opdoen (werkfit worden) heeft de volgende ken
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel Werknemersvaardigheden ontwikkelen (werkfit worden)
@@ -2771,9 +2724,9 @@ De enumeratie Subdoel Werknemersvaardigheden ontwikkelen (werkfit worden) heeft 
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:32:16 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_1EFAE495\_D46C\_459a\_ADA6\_0215066F7FC7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2782,7 +2735,8 @@ De enumeratie Subdoel Werknemersvaardigheden ontwikkelen (werkfit worden) heeft 
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel woonsituatie
@@ -2806,9 +2760,9 @@ De enumeratie Subdoel woonsituatie heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 18:09:36 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_CD72AB31\_CB45\_4a79\_9464\_373847342C1D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2817,7 +2771,8 @@ De enumeratie Subdoel woonsituatie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Subdoel zorgtaken
@@ -2844,9 +2799,9 @@ De enumeratie Subdoel zorgtaken heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-27 17:48:28 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_32AC2751\_F23B\_4495\_92A2\_BD6A49666A26 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2855,7 +2810,8 @@ De enumeratie Subdoel zorgtaken heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### UitkomstLeerbaarheidstoets
@@ -2880,9 +2836,9 @@ De enumeratie UitkomstLeerbaarheidstoets heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-26 15:29:40 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_D736A972\_6151\_47ed\_86CD\_FBA92F15189A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2891,7 +2847,8 @@ De enumeratie UitkomstLeerbaarheidstoets heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### WordtBehandeldAls
@@ -2916,9 +2873,9 @@ De enumeratie WordtBehandeldAls heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | zoutwater |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-26 15:34:29 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_39F3CA70\_4E74\_407b\_B1AC\_A70F64F1A657 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2927,6 +2884,7 @@ De enumeratie WordtBehandeldAls heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

@@ -1,0 +1,286 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Financien Begroting en Budgetverantwoordelijkheid",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Financien Begroting en Budgetverantwoordelijkheid",
+  "$defs": {
+    "Begroting": {
+      "title": "Begroting",
+      "description": "Een overzicht van de verwachte ontvangsten en voorziene uitgaven voor een bepaalde (meestal toekomstige) periode zodat hier een afstemming tussen plaats kan vinden om eventuele tekorten en overschotten vroegtijdig in kaart te kunnen brengen.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 20
+        }
+      }
+    },
+    "Begrotingregel": {
+      "title": "Begrotingregel",
+      "description": "Een item op de begroting",
+      "type": "object",
+      "properties": {
+        "bedrag": {
+          "type": "number"
+        },
+        "soortRegel": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "batenLasten": {
+          "type": "string",
+          "maxLength": 20
+        }
+      }
+    },
+    "Doelstelling": {
+      "title": "Doelstelling",
+      "description": "Een op korte of middellange termijn nagestreefde situatie",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 20
+        }
+      }
+    },
+    "Hoofdrekening": {
+      "title": "Hoofdrekening",
+      "description": "is kostensoort",
+      "type": "object",
+      "properties": {
+        "nummer": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "subcode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "subcodeOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "PIAHoofdcategorieCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "PIAHoofcategorieOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Hoofdstuk": {
+      "title": "Hoofdstuk",
+      "description": "Onderdeel van een langere tekst.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 20
+        }
+      }
+    },
+    "Kostenplaats": {
+      "title": "Kostenplaats",
+      "description": "Rekening waaraan boekingen in een financiële administratie samen worden toegeschreven.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "kostenplaatssoortCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kostenplaatssoortOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "kostenplaatstypeCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kostenplaatstypeOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "BTWCode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "BTWOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "indicatieHulpkostenplaats": {
+          "type": "boolean",
+          "description": "Indicatie of de kostenplaats een hulpkostenplaats is waarvan de kosten via een verdeelregel over andere kostenplaatsen worden verdeeld."
+        }
+      }
+    },
+    "Opdrachtgever": {
+      "title": "Opdrachtgever",
+      "description": "Persoon die een opdracht verstrekt.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "clustercode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "clusterOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Opdrachtnemer": {
+      "title": "Opdrachtnemer",
+      "description": "Partij die een opdracht aanvaardt.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "clustercode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "clustercodeOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Het resultaat van een proces dat in het economisch verkeer een waarde bezit.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 20
+        }
+      }
+    },
+    "Taakveld": {
+      "title": "Taakveld",
+      "description": "Een samenhangend geheel van activiteiten en taken en hangt onder een programma.",
+      "type": "object",
+      "properties": {
+        "hoofdfunctie": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "hoofdfunctieOmschrijving": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "functiecodeIV3": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "functieomschrijvingIV3": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "taakveldcode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "taakveldOmschrijving": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "subtaakveldCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "subtaakveldOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Periode": {
+      "title": "Periode",
+      "description": "bepaalde tijdsduur.",
+      "type": "object",
+      "properties": {
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 255
+        }
+      }
+    }
+  }
+}

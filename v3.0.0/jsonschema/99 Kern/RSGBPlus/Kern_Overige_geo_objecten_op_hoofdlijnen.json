@@ -1,0 +1,443 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Kern:Overige geo objecten op hoofdlijnen",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Kern:Overige geo objecten op hoofdlijnen",
+  "$defs": {
+    "IMGeoObject": {
+      "title": "IMGeoObject",
+      "description": "Abstractie van een fenomeen in de werkelijkheid, dat direct of indirect is geassocieerd met een locatie relatief ten opzichte van de aarde. [NEN 3610:2011]",
+      "type": "object",
+      "properties": {
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "identificatie": {
+          "type": "string"
+        },
+        "geometrieSoort": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "BegroeidTerreindeel": {
+      "title": "BegroeidTerreindeel",
+      "description": "Kleinste functioneel onafhankelijk stukje van een terrein dat er binnen het objecttype Terrein van NEN 3610 wordt onderscheiden, met aaneengesloten homogene vegetatie.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een begroeid terreindeel"
+        },
+        "status": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het begroeid terreindeel."
+        },
+        "relatieveHoogteligging": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het begroeid terreindeel"
+        },
+        "fysiekVoorkomen": {
+          "type": "string",
+          "description": "Classificatie van het vegetatiedek, ingedeeld naar soort vegetatie."
+        },
+        "plusFysiekVoorkomen": {
+          "type": "string",
+          "description": "Nadere classificatie van het vegetatiedek, ingedeeld naar soort vegetatie."
+        },
+        "kruinlijngeometrie": {
+          "type": "string",
+          "description": "Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling."
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een begroeid terreindeel."
+        },
+        "LOD0Geometrie": {
+          "type": "string",
+          "description": "De geometrische representatie van een begroeid terreindeel als multivlak in 2.5D op level of detail 0."
+        },
+        "opTalud": {
+          "type": "boolean",
+          "description": "Indicatie of het object wel of niet op een hellend vlak ligt."
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het begroeid terreindeel is ontstaan."
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het begroeid terreindeel ongeldig is geworden."
+        }
+      }
+    },
+    "FunctioneelGebied": {
+      "title": "FunctioneelGebied",
+      "description": "Begrensd en benoemd gebied dat door een functionele eenheid beschreven wordt.",
+      "type": "object",
+      "properties": {
+        "identificatieFunctioneelGebied": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een functioneel gebied."
+        },
+        "statusFunctioneelGebied": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het functioneel gebied."
+        },
+        "naamFunctioneelGebied": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "De benaming van het functioneel gebied."
+        },
+        "geometrieFunctioneelGebied": {
+          "type": "string",
+          "description": "De tweedimensionale geometrische representatie van de omtrekken van het functioneel gebied."
+        },
+        "datumBeginGeldigheidFunctioneelGebied": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het functioneel gebied is ontstaan."
+        },
+        "datumEindeGeldigheidFunctioneelGebied": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het functioneel gebied ongeldig is geworden."
+        }
+      }
+    },
+    "Gebouwinstallatie": {
+      "title": "Gebouwinstallatie",
+      "description": "Een component aan de buitenzijde van een gebouw, die het aanzicht van het gebouw mede bepaalt.",
+      "type": "object",
+      "properties": {
+        "identificatieGebouwinstallatie": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een gebouwinstallatie."
+        },
+        "statusGebouwinstallatie": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van de gebouwinstallatie."
+        },
+        "geometrieGebouwinstallatie": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een gebouwinstallatie."
+        },
+        "typeGebouwinstallatie": {
+          "type": "string",
+          "description": "Specificatie van het soort gebouwinstallatie."
+        },
+        "LOD0GeometrieGebouwinstallatie": {
+          "type": "string",
+          "description": "De geometrische representatie van een gebouwinstallatie als vlak in 2.5D op level of detail 0."
+        },
+        "relatieveHoogteliggingGebouwinstallatie": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van de gebouwinstallatie."
+        },
+        "datumBeginGeldigheidGebouwinstallatie": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gebouwinstallatie is ontstaan."
+        },
+        "datumEindeGeldigheidGebouwinstallatie": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gebouwinstallatie ongeldig is geworden."
+        }
+      }
+    },
+    "Inrichtingselement": {
+      "title": "Inrichtingselement",
+      "description": "Ruimtelijk object al dan niet ter detaillering dan wel ter inrichting van de\noverige benoemde ruimtelijke objecten of een ander inrichtingselement.",
+      "type": "object",
+      "properties": {
+        "identificatieInrichtingselement": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een inrichtingselement."
+        },
+        "statusInrichtingselement": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van een inrichtingselement."
+        },
+        "geometrieInrichtingselement": {
+          "type": "string",
+          "description": "De geometrische representatie van een inrichtingselement."
+        },
+        "typeInrichtingselement": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">Specificatie van de aard van het inrichtingselement.</font>"
+        },
+        "plusTypeInrichtingselement": {
+          "type": "string",
+          "description": "Specificatie van het soort inrichtingselement."
+        },
+        "relatieveHoogteliggingInrichtingselement": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het inrichtingselement."
+        },
+        "LOD0GeometrieInrichtingselement": {
+          "type": "string",
+          "description": "De geometrische representatie van een inrichtingselement als punt, lijn of vlak in 2.5D op level of detail 0."
+        },
+        "datumBeginGeldigheidInrichtingselement": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het inrichtingselement is ontstaan."
+        },
+        "datumEindeGeldigheidInrichtingselement": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het inrichtingselement ongeldig is geworden."
+        }
+      }
+    },
+    "OnbegroeidTerreindeel": {
+      "title": "OnbegroeidTerreindeel",
+      "description": "Kleinste functioneel onafhankelijk stukje van een terrein, dat er binnen het objecttype Terrein van NEN 3610 wordt onderscheiden, zonder aaneengesloten vegetatie.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een onbegroeid terreindeel"
+        },
+        "status": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het onbegroeid terreindeel."
+        },
+        "relatieveHoogteligging": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het onbegroeid terreindeel"
+        },
+        "fysiekVoorkomen": {
+          "type": "string",
+          "description": "Classificatie van het soort terrein, ingedeeld naar de uiterlijke\nverschijningsvorm."
+        },
+        "plusFysiekVoorkomen": {
+          "type": "string",
+          "description": "Nadere classificatie van het soort terrein, ingedeeld naar de uiterlijke\nverschijningsvorm."
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een onbegroeid terreindeel."
+        },
+        "kruinlijngeometrie": {
+          "type": "string",
+          "description": "Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling."
+        },
+        "onbegroeidTerreindeelOpTalud": {
+          "type": "boolean",
+          "description": "Indicatie of het object wel of niet op een hellend vlak ligt."
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het onbegroeid terreindeel is ontstaan."
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het onbegroeid terreindeel ongeldig is geworden."
+        }
+      }
+    },
+    "OverigBouwwerk": {
+      "title": "OverigBouwwerk",
+      "description": "Met de aarde verbonden duurzaam bouwwerk, dat niet valt onder de definities van een pand of kunstwerk.",
+      "type": "object",
+      "properties": {
+        "identificatieOverigBouwwerk": {
+          "type": "string",
+          "description": "De unieke identificatie van het overig bouwwerk zoals is toegekend in de IMGeo administratie."
+        },
+        "statusOverigBouwwerk": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het overig bouwwerk object"
+        },
+        "relatieveHoogteliggingOverigBouwwerk": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het overig bouwwerk."
+        },
+        "geometrieOverigBouwwerk": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een overig bouwwerk."
+        },
+        "LOD0GeometrieOverigBouwwerk": {
+          "type": "string",
+          "description": "De geometrische representatie van een overig bouwwerk als punt, lijn of vlak 2.5D op level of detail 0."
+        },
+        "LOD1GeometrieOverigBouwwerk": {
+          "type": "string",
+          "description": "De geometrische representatie van een overig bouwwerk in 3D op level of detail 1."
+        },
+        "LOD2GeometrieOverigBouwwerk": {
+          "type": "string",
+          "description": "De geometrische representatie van een overig bouwwerk in 3D op level of detail 2."
+        },
+        "lod3GeometrieOverigBouwwerk": {
+          "type": "string",
+          "description": "De geometrische representatie van een overig bouwwerk in 3D op level of detail 3."
+        },
+        "datumBeginGeldigheidOverigBouwwerk": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het overig bouwwerk  is ontstaan."
+        },
+        "datumEindeGeldigheidOverigBouwwerk": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het overig bouwwerk ongeldig is geworden."
+        }
+      }
+    },
+    "OverigeScheiding": {
+      "title": "OverigeScheiding",
+      "description": "Kunstmatig, meestal lineair obstakel met een werende functie, met kleinere afmetingen dan toegestaan voor opname in de BGT.",
+      "type": "object",
+      "properties": {
+        "identificatieOverigeScheiding": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een overige scheiding."
+        },
+        "statusOverigeScheiding": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van de overige scheiding."
+        },
+        "relatieveHoogteliggingOverigeScheiding": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van de overige scheiding."
+        },
+        "geometrieOverigeScheiding": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een overige scheiding"
+        },
+        "typeOverigeScheiding": {
+          "type": "string",
+          "description": "Specificatie van het soort overige scheiding."
+        },
+        "LOD0GeometrieOverigeScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een overige scheiding als punt, lijn of vlak in 2.5D op level of detail 0."
+        },
+        "LOD1GeometrieOverigeScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een overige scheiding in 3D op level of detail 1."
+        },
+        "LOD2GeometrieOverigeScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een overige scheiding in 3D op level of detail 2."
+        },
+        "lod3GeometrieOverigeScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een overige scheiding in 3D op level of detail 3."
+        },
+        "datumBeginGeldigheidOverigeScheiding": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de overige scheiding is ontstaan."
+        },
+        "datumEindeGeldigheidOverigeScheiding": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de overige scheiding ongeldig is geworden."
+        }
+      }
+    },
+    "Scheiding": {
+      "title": "Scheiding",
+      "description": "Kunstmatig, meestal lineair obstakel met een werende functie.",
+      "type": "object",
+      "properties": {
+        "identificatieScheiding": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een scheiding."
+        },
+        "statusScheiding": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van de scheiding."
+        },
+        "relatieveHoogteliggingScheiding": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van de scheiding."
+        },
+        "geometrieScheiding": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een scheiding"
+        },
+        "LOD0GeometrieScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een scheiding als punt, lijn of vlak in 2.5D op level of detail 0."
+        },
+        "LOD1GeometrieScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een scheiding in 3D op level of detail 1."
+        },
+        "LOD2GeometrieScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een scheiding in 3D op level of detail 2."
+        },
+        "lod3GeometrieScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een scheiding in 3D op level of detail 3."
+        },
+        "datumBeginGeldigheidScheiding": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de scheiding is ontstaan."
+        },
+        "datumEindeGeldigheidScheiding": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het scheiding ongeldig is geworden."
+        }
+      }
+    },
+    "Vegetatieobject": {
+      "title": "Vegetatieobject",
+      "description": "Solitair vegetatieobject of lijn- of vlakvormige groep gelijksoortige vegetatieobjecten met een beperkte omvang.",
+      "type": "object",
+      "properties": {
+        "identificatieVegetatieobject": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een vegetatieobject."
+        },
+        "statusVegetatieobject": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van he vegetatieobject."
+        },
+        "typeVegetatieobject": {
+          "type": "string",
+          "description": "De specificatie van het soort vrijstaand vegetatieobject."
+        },
+        "relatieveHoogteliggingVegetatieobject": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het vegetatieobject"
+        },
+        "geometrieVegetatieobject": {
+          "type": "string",
+          "description": "De geometrische representatie van een vegetatieobject als punt, lijn of vlak."
+        },
+        "LOD0GeometrieVegetatieobject": {
+          "type": "string",
+          "description": "De geometrische representatie van een vegetatieobject als punt, lijn of vlak in 2.5D op level of detail 0."
+        },
+        "datumBeginGeldigheidVegetatieobject": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het vegetatieobject is ontstaan."
+        },
+        "datumEindeGeldigheidVegetatieobject": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het vegetatieobject ongeldig is geworden."
+        }
+      }
+    }
+  }
+}

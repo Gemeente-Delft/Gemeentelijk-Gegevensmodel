@@ -16,7 +16,7 @@
     | author | janbr |
     | version | 1.0 |
     | created | 2024-06-27 21:51:28 |
-    | modified | 2024-06-27 21:51:42 |
+    | modified | 2025-12-22 15:26:49 |
     | id | EAPK\_2EA8EC3D\_1407\_C3BE\_D193\_3802BFAEB694 |
     
 
@@ -66,9 +66,9 @@ Het model 'Reden aanvraag' kent de volgende objecttypen:
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_237c7e1c\_5893\_475f\_be3f\_49b629316e1e |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -77,12 +77,14 @@ Het model 'Reden aanvraag' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Andere reden afwijkende startdatum
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| omschrijvingBijzondereReden | CharacterString |  |
 
 
 
@@ -101,9 +103,9 @@ Attributen van objecttype Andere reden afwijkende startdatum
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1E8815BF\_5BAC\_6978\_BF60\_2791C1C96FC3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -112,12 +114,15 @@ Attributen van objecttype Andere reden afwijkende startdatum
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Andere reden verzoek
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Opgave financiële ondersteuning | CharacterString |  |
+| Specificatie geldtekort | CharacterString |  |
 
 
 
@@ -131,14 +136,14 @@ Attributen van objecttype Andere reden verzoek
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Diensten::Aanvraag |
-    | toelichting | • In de context van diensten bij de overheid betreft een aanvraag het formele indienen van informatie of documenten door een aanvrager zodat de overheid een dienst kan verlenen of een besluit kan nemen.<br>• Diensten omvatten dienstverlening zoals vergunningen, belastingen, subsidies, uitkeringen en andere producten die een grondslag hebben in wet- en regelgeving en waarvoor een aanvraagprocedure geldt.<br>• De aanvraag kan schriftelijk, digitaal of via een online formulier plaatsvinden en vormt vaak de start van een bestuurlijke procedure met termen zoals ontvangstbevestiging, beoordeling en besluitvorming.#NOTES#Description: Aanvullende beschrijving van het construct met de bedoeling dat te verduidelijken.<br>#NOTES#Description: Aanvullende beschrijving van het construct met de bedoeling dat te verduidelijken. |
+    | toelichting | • In de context van diensten bij de overheid betreft een aanvraag het formele indienen van informatie of documenten door een aanvrager zodat de overheid een dienst kan verlenen of een besluit kan nemen.<br>• Diensten omvatten dienstverlening zoals vergunningen, belastingen, subsidies, uitkeringen en andere producten die een grondslag hebben in wet- en regelgeving en waarvoor een aanvraagprocedure geldt.<br>• De aanvraag kan schriftelijk, digitaal of via een online formulier plaatsvinden en vormt vaak de start van een bestuurlijke procedure met termen zoals ontvangstbevestiging, beoordeling en besluitvorming. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2024-12-13 12:29:32 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_2D94CF02\_97C5\_4621\_B225\_EA742445A235 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -147,7 +152,8 @@ Attributen van objecttype Andere reden verzoek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Diensten::Aanvraag
 
@@ -166,14 +172,14 @@ Attributen van objecttype Diensten::Aanvraag
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Diensten::Aanvraag levensonderhoud |
-    | toelichting | • Het begrip verwijst in de praktijk meestal naar de aanvraag van een bijstandsuitkering of andere sociale uitkering die bedoeld is om een tekort aan inkomen voor noodzakelijke kosten van bestaan (zoals voedsel, huisvesting en basisbehoeften) aan te vullen.<br>• Deze aanvraag wordt beoordeeld op basis van wettelijke regelingen zoals de Participatiewet: de gemeente bepaalt of de aanvrager voldoet aan voorwaarden zoals inkomen, vermogen en leefsituatie.<br>• Een aanvraag levensonderhoud start de procedure voor het vaststellen van recht op bijstand of soortgelijke ondersteuning en kan digitaal of schriftelijk worden ingediend.#NOTES#Description: Aanvullende beschrijving van het construct met de bedoeling dat te verduidelijken.<br>#NOTES#Description: Aanvullende beschrijving van het construct met de bedoeling dat te verduidelijken. |
+    | toelichting | • Het begrip verwijst in de praktijk meestal naar de aanvraag van een bijstandsuitkering of andere sociale uitkering die bedoeld is om een tekort aan inkomen voor noodzakelijke kosten van bestaan (zoals voedsel, huisvesting en basisbehoeften) aan te vullen.<br>• Deze aanvraag wordt beoordeeld op basis van wettelijke regelingen zoals de Participatiewet: de gemeente bepaalt of de aanvrager voldoet aan voorwaarden zoals inkomen, vermogen en leefsituatie.<br>• Een aanvraag levensonderhoud start de procedure voor het vaststellen van recht op bijstand of soortgelijke ondersteuning en kan digitaal of schriftelijk worden ingediend. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2025-03-17 10:52:35 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_1F9DBD7C\_EBF3\_41c8\_8F00\_2F6169FE107C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -182,7 +188,8 @@ Attributen van objecttype Diensten::Aanvraag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Diensten::Aanvraag levensonderhoud
 
@@ -206,9 +213,9 @@ Attributen van objecttype Diensten::Aanvraag levensonderhoud
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_16333246\_B1C9\_E9E9\_D5B6\_2791C02E05CB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -217,12 +224,27 @@ Attributen van objecttype Diensten::Aanvraag levensonderhoud
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopt betaald werk
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Afwijsreden WW-aanvraag | CdRedenAanvraagWwafgewezen |  |
+| Bedrijfsadres | CharacterString |  |
+| Bedrijfstelefoonnummer | Telefoonnummer |  |
+| Contractperiode | CdRedenAanvraagContractperiode |  |
+| Laatste salarisdatum | Date |  |
+| Minimaal 26 weken van 36 gewerkt | StdIndJN |  |
+| Naam bedrijf | CharacterString |  |
+| Ontslagbrief ontvangen | StdIndJN |  |
+| Ontslagvergoeding ontvangen | StdIndJN |  |
+| Reden einde werk | CdRedenAanvraagEindeWerk |  |
+| Specificatie reden einde werk | CharacterString |  |
+| Wettelijke stappen gezet | StdIndJN |  |
+| WW-uitkering aangevraagd | CdRedenAanvraagWWgevraagd |  |
+| Ziektewet-uitkering aangevraagd | StdIndJN |  |
 
 
 
@@ -241,9 +263,9 @@ Attributen van objecttype Gestopt betaald werk
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0B7F7AD1\_661C\_8F1C\_4F9A\_2791C1C74BAB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -252,12 +274,18 @@ Attributen van objecttype Gestopt betaald werk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopt of verkocht eigen bedrijf
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Datum gestopt met eigen bedrijf | Date |  |
+| KvK-inschrijfnummer | CharacterString |  |
+| Reden eigen bedrijfs gestopt | CdRedenAanvraagEindeEigenBedrijf |  |
+| Uitgeschreven bij Kamer van Koophandel | StdIndJN |  |
+| Verkoopbedrag | Bedrag |  |
 
 
 
@@ -276,9 +304,9 @@ Attributen van objecttype Gestopt of verkocht eigen bedrijf
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_15ABBF00\_EC46\_89CA\_680B\_2791C070D8E5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -287,12 +315,17 @@ Attributen van objecttype Gestopt of verkocht eigen bedrijf
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopte bijstanduitkering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Reden einde bijstandsuitkering | CdRedenAanvraagEindeBijstand |  |
+| Situatie gewijzigd | StdIndJN |  |
+| Specificatie reden einde bijstand | CharacterString |  |
+| Specificatie wijziging situatie | CharacterString |  |
 
 
 
@@ -311,9 +344,9 @@ Attributen van objecttype Gestopte bijstanduitkering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_16F72E30\_A6E2\_CEC4\_6AB8\_2791C1C8CC09 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -322,12 +355,18 @@ Attributen van objecttype Gestopte bijstanduitkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopte detentie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Duur detentie | CharacterString |  |
+| Einddatum detentie | Date |  |
+| Soort uitkering voor detentie | CharacterString |  |
+| Specificatie uitkering voor detentie | CharacterString |  |
+| Uitkering voor detentie | StdIndJN |  |
 
 
 
@@ -346,9 +385,9 @@ Attributen van objecttype Gestopte detentie
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1632E282\_377B\_77CF\_BF11\_2791C070C097 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -357,12 +396,18 @@ Attributen van objecttype Gestopte detentie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopte of verlaagde alimentatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Einddatum alimentatie | Date |  |
+| LBIO ingeschakeld | StdIndJN |  |
+| Nabestaandeuitkering aangevraagd | CdRedenAanvraagANWaangevraagd |  |
+| Opgave financiële ondersteuning | StdIndJN |  |
+| Reden einde of verlaagde alimentatie | CharacterString |  |
 
 
 
@@ -381,9 +426,9 @@ Attributen van objecttype Gestopte of verlaagde alimentatie
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1F0AACC8\_0CDE\_849C\_C1CC\_2791C070CCF8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -392,12 +437,15 @@ Attributen van objecttype Gestopte of verlaagde alimentatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopte studiefinanciering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Einddatum studiefinanciering | Date |  |
+| Specificatie studiefinanciering | CharacterString |  |
 
 
 
@@ -416,9 +464,9 @@ Attributen van objecttype Gestopte studiefinanciering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1BDF5AAF\_EDC4\_87BC\_16F2\_2791C06DC1FA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -427,12 +475,25 @@ Attributen van objecttype Gestopte studiefinanciering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gestopte uitkering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Einddatum uitkering | Date |  |
+| Einde uitkering in bezwaar | StdIndJN |  |
+| Gedeeltelijk arbeidsongeschikt na 50e | StdIndJN |  |
+| Ingangsdatum WGA binnen periode | StdIndJN |  |
+| IOAW-uitkering ontvangen | StdIndJN |  |
+| minderDan35%AO | StdIndJN |  |
+| Reden einde uitkering | CdRedenAanvraagEindeUitkeringReden |  |
+| Specificatie andere uitkering | CharacterString |  |
+| Specificatie reden einde uitkering | CharacterString |  |
+| Startdatum WW- of WGA-uitkering | Date |  |
+| Uitkering | CdRedenAanvraagEindeUitkering |  |
+| Werkloosperiode | StdIndJN |  |
 
 
 
@@ -453,9 +514,9 @@ Attributen van objecttype Gestopte uitkering
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.7.0 |
+    | version | 1.9.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0572BF37\_A778\_273A\_32B0\_2791C2CC601A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -464,12 +525,17 @@ Attributen van objecttype Gestopte uitkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ingang bijstandsuitkering
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Afwijkende ingangsdatum | Date |  |
+| Datum melding bij gemeente | Date |  |
+| Gewenste startdatum uitkering | Date |  |
+| Na melding gemeente digitaal verwezen | StdIndJN |  |
 
 
 
@@ -483,14 +549,14 @@ Attributen van objecttype Ingang bijstandsuitkering
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Levenssituatie::Levenssituatie |
-    | toelichting | • Levenssituatie beschrijft de samenhang van persoonlijke omstandigheden zoals inkomen, woonomgeving, gezinssituatie, gezondheid, werk en sociale relaties die samen de leefwereld van een individu bepalen.<br>• Het begrip wordt gebruikt in beleid, statistiek en sociale analyses om te duiden hoe iemands omstandigheden de mogelijkheden en het welzijn beïnvloeden.<br>• In sociale contexten kan een instabiele of kwetsbare levenssituatie aanleiding zijn voor (extra) ondersteuning of interventies door gemeenten en andere instanties.#NOTES#Description: Aanvullende beschrijving van het construct met de bedoeling dat te verduidelijken.<br>#NOTES#Description: Aanvullende beschrijving van het construct met de bedoeling dat te verduidelijken. |
+    | toelichting | • Levenssituatie beschrijft de samenhang van persoonlijke omstandigheden zoals inkomen, woonomgeving, gezinssituatie, gezondheid, werk en sociale relaties die samen de leefwereld van een individu bepalen.<br>• Het begrip wordt gebruikt in beleid, statistiek en sociale analyses om te duiden hoe iemands omstandigheden de mogelijkheden en het welzijn beïnvloeden.<br>• In sociale contexten kan een instabiele of kwetsbare levenssituatie aanleiding zijn voor (extra) ondersteuning of interventies door gemeenten en andere instanties. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2025-03-17 10:40:14 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_4B7F5B5B\_CCC7\_465e\_9908\_E83620EEAE89 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -499,7 +565,8 @@ Attributen van objecttype Ingang bijstandsuitkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Levenssituatie::Levenssituatie
 
@@ -523,9 +590,9 @@ Attributen van objecttype Levenssituatie::Levenssituatie
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_1ac5aa8f\_eb60\_4683\_acb8\_ca3308da1c3d |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -534,12 +601,15 @@ Attributen van objecttype Levenssituatie::Levenssituatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opname instelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Einddatum opname | Date |  |
+| Startdatum opname | Date |  |
 
 
 
@@ -558,9 +628,9 @@ Attributen van objecttype Opname instelling
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_201D0432\_BDE5\_700A\_13F6\_2791C071691F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -569,12 +639,16 @@ Attributen van objecttype Opname instelling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Overleden partner
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Meer dan 45% arbeidsongeschikt | StdIndJN |  |
+| Nabestaandeuitkering aangevraagd | StdIndJN |  |
+| Reden ANW afgewezen | CdRedenAanvraagANWafgewezenReden |  |
 
 
 
@@ -595,7 +669,7 @@ Attributen van objecttype Overleden partner
     | author | janbr |
     | version | 1.1.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-08-06 14:19:42 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_cac6d8c1\_42e6\_41cb\_9907\_3c65c081afba |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -604,12 +678,15 @@ Attributen van objecttype Overleden partner
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reden aanvraag
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Diensttype | CharacterString |  |
+| Gewenste ingangsdatum | Date |  |
 
 
 
@@ -628,9 +705,9 @@ Attributen van objecttype Reden aanvraag
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_0BCC5755\_9F69\_A5D7\_4387\_2791BFCD4782 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -639,12 +716,18 @@ Attributen van objecttype Reden aanvraag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reden aanvraag Levensonderhoud
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Onvoldoende inkomen | CdRedenAanvraagOnvoldoendeInkomen |  |
+| Reden | RedenKwijtscheldingVordering |  |
+| Verblijfstatus | CdRedenAanvraagVerblijfstatus |  |
+| Wijziging gezin | CdRedenAanvraagWijzigingGezin |  |
+| Zelfstandige | CdRedenAanvraagZelfstandige |  |
 
 
 
@@ -663,9 +746,9 @@ Attributen van objecttype Reden aanvraag Levensonderhoud
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_ed8f8dba\_b936\_40ad\_b443\_1ee91b8fe046 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -674,12 +757,16 @@ Attributen van objecttype Reden aanvraag Levensonderhoud
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reden afwijkende startdatum
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Reden afwijking aanwezig | StdIndJN |  |
+| Reden Niet Eerder Aanvragen | CharacterString |  |
+| RedenAfwijkendeStartdatumType | CodeRedenAfwijkendeStartdatum |  |
 
 
 
@@ -698,9 +785,9 @@ Attributen van objecttype Reden afwijkende startdatum
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_273AA921\_78AD\_0107\_6D04\_2791C07149E9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -709,12 +796,17 @@ Attributen van objecttype Reden afwijkende startdatum
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verbroken relatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Afspraak onderhoudsbijdrage gemaakt | StdIndJN |  |
+| Datum relatie verbroken | Date |  |
+| Geregistreerde partner | StdIndJN |  |
+| Opgave financiële ondersteuning | StdIndJN |  |
 
 
 
@@ -733,9 +825,9 @@ Attributen van objecttype Verbroken relatie
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_109FA03E\_8C65\_8EF6\_C7F0\_2791C1C80AFE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -744,12 +836,18 @@ Attributen van objecttype Verbroken relatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vertrek uit asielzoekerscentrum
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Bedrag weekgeld COA | Bedrag |  |
+| Einddatum weekgeld COA | Date |  |
+| Ingangsdatum huurcontract | Date |  |
+| Weekgeld COA | StdIndJN |  |
+| Weekgeld COA stopt | StdIndJN |  |
 
 
 
@@ -768,9 +866,9 @@ Attributen van objecttype Vertrek uit asielzoekerscentrum
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_008977a4\_1342\_42b2\_be93\_bda49931fa51 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -779,12 +877,14 @@ Attributen van objecttype Vertrek uit asielzoekerscentrum
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wachten beslissing instantie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Ontvangstdatum beslissing instantie | Date |  |
 
 
 
@@ -803,9 +903,9 @@ Attributen van objecttype Wachten beslissing instantie
     | uri |  |
     | bron |  |
     | author | janbr |
-    | version | 1.2.0 |
+    | version | 1.4.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-05 11:05:13 |
     | id | EAID\_32633236\_e5f5\_40eb\_a083\_fc12c3e8a7f8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -814,12 +914,14 @@ Attributen van objecttype Wachten beslissing instantie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Wachten DigiD
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
+| Aanvraagdatum DigiD | Date |  |
 
 
 

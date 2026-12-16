@@ -1,0 +1,260 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Omgevingswet Verzoek Activiteit op Locatie",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Omgevingswet Verzoek Activiteit op Locatie",
+  "$defs": {
+    "Initiatiefnemer": {
+      "title": "Initiatiefnemer",
+      "description": "Een Natuurlijk Persoon of een Niet Natuurlijk Persoon die het initiatief neemt tot (fysieke) ingrepen in de (leef)omgeving en daartoe een Verzoek bij het Bevoegd Gezag indient.",
+      "type": "object",
+      "properties": {}
+    },
+    "UitvoerendeInstantie": {
+      "title": "UitvoerendeInstantie",
+      "description": "Onderdeel van het bevoegd gezag dat uitvoering geeft aan wetten en besluiten",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "Verzoek": {
+      "title": "Verzoek",
+      "description": "Een vraag aan het bevoegd gezag om een speficieke product of dienst te leveren.",
+      "type": "object",
+      "properties": {
+        "akkoordverklaring": {
+          "type": "boolean"
+        },
+        "ambtshalve": {
+          "type": "boolean"
+        },
+        "datumIndiening": {
+          "type": "string",
+          "format": "date"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "referentieAanvrager": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "toelichtingLaterAanTeLeverenInformatie": {
+          "type": "string"
+        },
+        "toelichtingNietAanTeLeverenInformatie": {
+          "type": "string"
+        },
+        "toelichtingVerzoek": {
+          "type": "string"
+        },
+        "verzoeknummer": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "volgnummer": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "doel": {
+          "type": "string",
+          "enum": [
+            "aanvullen",
+            "initieren",
+            "intrekken",
+            "vooroverleg"
+          ],
+          "description": "Enumeratie: DoelVerzoek"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "aanvullen",
+            "initieren",
+            "intrekken",
+            "vooroverleg"
+          ],
+          "description": "Enumeratie: DoelVerzoek"
+        }
+      }
+    },
+    "Regeltekst": {
+      "title": "Regeltekst",
+      "description": "De kleinste zelfstandige eenheid van (een of meer) bij elkaar horende juridische regels: een artikel en lid.",
+      "type": "object",
+      "properties": {
+        "tekst": {
+          "type": "string"
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Activiteit": {
+      "title": "Activiteit",
+      "description": "Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "groep": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "NEN3610ID": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Beperkingsgebied": {
+      "title": "Beperkingsgebied",
+      "description": "Een bij of krachtens de wet aangewezen gebied, waar vanwege de aanwezigheid van een werk of object regels gelden, ten aanzien van het beperken van activiteiten die gevolgen hebben of kunnen hebben voor dat werk of object.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "groep": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "Functie": {
+      "title": "Functie",
+      "description": "Een samenhangende verzameling van rollen",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "groep": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "Gebiedsaanwijzing": {
+      "title": "Gebiedsaanwijzing",
+      "description": "Functie of een Beperkingengebied, met een verwijzing naar locatie, veelal een gebied, waarbij aangegeven wordt hoe het gebied beschouwd wordt vanuit de bijbehorende regels.",
+      "type": "object",
+      "properties": {
+        "NEN3610ID": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "groep": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "JuridischeRegel": {
+      "title": "JuridischeRegel",
+      "description": "De beschrijving van een regel met juridische werkingskracht. Een regel betreft binnen de Omgevingswet veelal activiteiten, en/of normen en/of functies en/of beperkingengebieden.",
+      "type": "object",
+      "properties": {
+        "omschrijving": {
+          "type": "string"
+        },
+        "thema": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "regeltekst": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Verwijzing naar lid of artikel van regeltekst"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumInWerking": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumBekend": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "ToepasbareRegel": {
+      "title": "ToepasbareRegel",
+      "description": "Vanwege de leesbaarheid wordt gewerkt met de term Toepasbare regel ipv regelbeheersobject\n\nEen regelbeheerobject heeft een koppeling met een samenhangende set met regels om een afleiding te kunnen doen. Het regelbeheerobject ‘conclusie gevelaanpassing’ kan een vraag beantwoorden zoals: “Heb ik een vergunning nodig voor het veranderen van een kozijn, kozijninvulling of gevelpaneel”. Het regelbeheerobject ‘melding lozing’ beantwoordt de vraag “Wat moet ik aan informatie (gegevens en documenten) aanleveren als ik ga lozen vanuit particuliere huishoudens”. Het regelbeheerobject “Opslaan van gasolie smeerolie of afgewerkte olie in een bovengrondse opslagtank” geeft aan welke maatregelen genomen dienen te worden.\nHet regelbeheerobject is onderdeel van de functionele structuur. De set met regels is gedefinieerd in het Toepasbare regelbestand2.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "domein": {
+          "type": "string",
+          "format": "uri"
+        },
+        "toestemming": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "soortAansluitpunt": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "uitbreiden, uitsluiten of vervangen"
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Locatie": {
+      "title": "Locatie",
+      "description": "De locatie beschrijft middels co√∂rdinaten de ruimtelijke dimensie of ruimtelijke afbakening van een regel of van een objecttype die in de regel beschreven wordt. (CIMOW)",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "Hoogte in meters. Negatief is onder het maaiveld en positief boven het maaiveld"
+        },
+        "NEN3610ID": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    }
+  }
+}

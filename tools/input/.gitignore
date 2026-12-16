@@ -1,0 +1,3 @@
+# Invoerbestanden blijven lokaal; de map zelf staat in git voor de notebooks (docker-compose koppelt hem).
+*
+!.gitignore

@@ -1,0 +1,288 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagram GGM en Inkomen",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Diagram GGM en Inkomen",
+  "$defs": {
+    "Aanvraag": {
+      "title": "Aanvraag",
+      "description": "Het officiële verzoek met het oogmerk om te komen tot toelating tot de dienstverlening zoals beschreven in de Participatiewet, schriftelijk ingediend bij het bestuursorgaan dat bevoegd is op het verzoek te beslissen. Het verzoek moet voldoen aan de wettelijke vereisten zoals bepaald in artikel 4.2 van de Algemene Bestuurswet.",
+      "type": "object",
+      "properties": {
+        "aanvraagdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "codeOntvangendeGemeente": {
+          "type": "string",
+          "maxLength": 4
+        }
+      }
+    },
+    "Dienst": {
+      "title": "Dienst",
+      "description": "Een door de burger of bedrijf afgenomen dienst als een uit het aanbod van een overheidsorgaan in het kader van de Participatiewet.Let wel! Het gaat hier om dienst als de uiteindelijke levering van een diensttype op een aanvraag.",
+      "type": "object",
+      "properties": {
+        "aantalKostendelers": {
+          "type": "integer"
+        },
+        "begindatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "einddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodiciteitStatusformulier": {
+          "type": "string"
+        },
+        "startdatumStatusformulier": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Leveringscomponent": {
+      "title": "Leveringscomponent",
+      "description": "Een samenstellend deel van een Dienst. Bijvoorbeeld een gezinsnorm, een maatregel op de uitkering of bij een fysiek product: een koelkast.Nadat het recht is bepaald, wordt de levering gespecificeerd. Bij een financieel product is dat de hoogte van het bedrag. De hoogte van het bedrag is opgebouwd uit componenten waarvan de relevantie weer wordt bepaald door het recht en de situatie. Hoe het ook zij, de specificatie van de levering wordt in haar componenten vastgelegd als Leveringscomponent.",
+      "type": "object",
+      "properties": {
+        "bedrag": {
+          "type": "number"
+        },
+        "einddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "gevalsrubriek": {
+          "type": "string"
+        },
+        "omschrijvingAfwijking": {
+          "type": "string"
+        },
+        "percentage": {
+          "type": "number"
+        },
+        "periodeStartdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "soort": {
+          "type": "string"
+        }
+      }
+    },
+    "Leveringsopdracht": {
+      "title": "Leveringsopdracht",
+      "description": "Een informatieobject dat wordt uitgewisseld tussen twee bedrijfsfuncties, waarvan de één de inhoudelijke afhandeling heeft gedaan en de ander de uitvoering moet verrichten. De leveringsopdracht bevat de nodige gegevens om de levering te kunnen uitvoeren.De daadwerkelijke levering van de dienst, hetzij in natura, hetzij in uitkering, wordt door een andere bedrijfsfunctie uitgevoerd. Hiertoe moet een leveringsopdracht worden opgesteld. Dit bedrijfsobject is meer een koppelvlakbeschrijving over gegevens uit het behandelproces, dan een uit te werken concept in de ontologie.",
+      "type": "object",
+      "properties": {
+        "leveringskanaal": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "Leveringsspecificatie": {
+      "title": "Leveringsspecificatie",
+      "description": "De specificatie van de te leveren dienst.Nadat het recht is bepaald, wordt de levering gespecificeerd. Bij een financieel product is dat de hoogte van het bedrag. De hoogte van het bedrag is opgebouwd uit componenten waarvan de relevantie weer wordt bepaald door het recht en de situatie. Hoe het ook zij, de Leveringsspecificatie wordt in haar Leveringscomponenten vastgelegd.",
+      "type": "object",
+      "properties": {
+        "periodeEinddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodeStartdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodiciteit": {
+          "type": "string"
+        }
+      }
+    },
+    "Normafwijking": {
+      "title": "Normafwijking",
+      "description": "Een *normafwijking* (in het kader van bijstand) is het constateren dat een bijstandsgerechtigde **afwijkt van de normatieve verplichtingen** die verbonden zijn aan het recht op bijstand (bijv. arbeids- of inlichtingenplicht), wat aanleiding kan geven tot toepassing van een maatregel op de uitkering.",
+      "type": "object",
+      "properties": {
+        "datumVaststellingNormafwijking": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumVaststellingVerwijtbaarheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "identificatie": {
+          "type": "string"
+        },
+        "motivatieVerwijtbaarheid": {
+          "type": "string"
+        },
+        "recidive": {
+          "type": "string"
+        },
+        "typeNormafwijking": {
+          "type": "string"
+        },
+        "verwijtbaarheid": {
+          "type": "string"
+        }
+      }
+    },
+    "RedenAanvraag": {
+      "title": "RedenAanvraag",
+      "description": "Reden waarom dienst wordt aanvraagd bij gemeente.",
+      "type": "object",
+      "properties": {
+        "diensttype": {
+          "type": "string"
+        },
+        "gewensteIngangsdatum": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Debiteur": {
+      "title": "Debiteur",
+      "description": "Binnen het domein van terug- en invorderen is een debiteur een persoon waarop de gemeente een of meerdere vorderingen heeft.",
+      "type": "object",
+      "properties": {
+        "eigenKenmerk": {
+          "type": "string"
+        },
+        "opvoerdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "soortDebiteur": {
+          "type": "string"
+        }
+      }
+    },
+    "Terugvorderingsverzoek": {
+      "title": "Terugvorderingsverzoek",
+      "description": "Het vorderingsverzoek is de handshake tussen een voorliggend proces en de bedrijfsfunctie Terug- en Invorderen. In het kader van een bepaalde regeling is geconstateerd dat een zeker bedrag terug moet worden gevorderd. Dit wordt her gemakshalve het voorliggende proces genoemd. Het voorliggende proces moet de juiste, noodzakelijke en voldoende gegevens toeleveren aan Terug- en invorderen opdat het verzoek tot terugvorderen in behandeling kan worden genomen.Het vorderingsverzoek start een terugvorderingszaak. Op basis van de voortgang van die zaak kan het verzoekende voorliggende proces op de hoogte worden gehouden van de voortgang via zaakstatusinformatie.",
+      "type": "object",
+      "properties": {
+        "aanmaakdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "behandelstatusVerzoek": {
+          "type": "string"
+        },
+        "categorie": {
+          "type": "string"
+        },
+        "fiscaal": {
+          "type": "string"
+        },
+        "periodeEinddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodeStartdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "priotype": {
+          "type": "string"
+        },
+        "regeling": {
+          "type": "string"
+        },
+        "subcategorie": {
+          "type": "string"
+        }
+      }
+    },
+    "Client": {
+      "title": "Client",
+      "description": "Een ingeschreven persoon die gebruik maakt van producten en diensten van de gemeente.",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "gezagsdragerGekend": {
+          "type": "boolean"
+        },
+        "juridischeStatus": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "wettelijkeVertegenwoordiging": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Profiel": {
+      "title": "Profiel",
+      "description": "Klasse uit het Gemeentelijk Gegevensmodel: Profiel",
+      "type": "object",
+      "properties": {
+        "profieltype": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "datumAanvangProfiel": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeProfiel": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Kostenplaats": {
+      "title": "Kostenplaats",
+      "description": "Rekening waaraan boekingen in een financiële administratie samen worden toegeschreven.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "kostenplaatssoortCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kostenplaatssoortOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "kostenplaatstypeCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kostenplaatstypeOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "BTWCode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "BTWOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "indicatieHulpkostenplaats": {
+          "type": "boolean",
+          "description": "Indicatie of de kostenplaats een hulpkostenplaats is waarvan de kosten via een verdeelregel over andere kostenplaatsen worden verdeeld."
+        }
+      }
+    }
+  }
+}

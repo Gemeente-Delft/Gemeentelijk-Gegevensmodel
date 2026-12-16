@@ -6,7 +6,7 @@ description: "Generating database schemas (DDL) from the Municipal Information M
 
 ## Ready-made database schemas
 
-From release v2.4.0 of the Delft Municipal Data Model (Dutch: *Gemeentelijk Gegevensmodel*, abbreviated **GGM**) onwards, a complete set of [DDL files (Data Definition Language)](https://en.wikipedia.org/wiki/Data_definition_language) is also available — 488 DDLs in total, automatically generated using a batch version of the UML Database Generator (which will soon be released to a wider audience). This batch generator processes all relevant diagrams and exports the corresponding DDL scripts per diagram in several database formats:
+From release v2.4.0 of the Delft Municipal Data Model (Dutch: *Gemeentelijk Gegevensmodel*, abbreviated **GGM**) onwards, a complete set of [DDL files (Data Definition Language)](https://en.wikipedia.org/wiki/Data_definition_language) is also available — in v3.0.0 there are 584 DDLs (146 diagrams in four formats), automatically generated using a batch version of the UML Database Generator (which will soon be released to a wider audience). This batch generator processes all relevant diagrams and exports the corresponding DDL scripts per diagram in several database formats:
 
 * MySQL
 * MSSQL
@@ -16,7 +16,9 @@ From release v2.4.0 of the Delft Municipal Data Model (Dutch: *Gemeentelijk Gege
 This gives you ready-made schemas for these common databases. The DDLs are intended for developers, data architects and administrators who want to apply the GGM in their own systems or environments. Thanks to this set, it is now possible to work with the GGM data models **without using Enterprise Architect — fully tool-independent**. The DDL files can be loaded or modified directly with standard SQL tools and editors.
 Note: this is an early version of the generator. Some imperfections may still occur in the generated files. Feedback is welcome.
 
-You will find the DDLs for the listed databases in the [`ddl` directory of the release directory](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/tree/master/v2.5.0/ddl%20(early%20release)).
+You will find the DDLs for the listed databases in the [`ddl` directory of the release directory](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/tree/master/v3.0.0/ddl).
+
+For each diagram there is also a [JSON Schema](https://json-schema.org/), in the [`jsonschema` directory of the release directory](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/tree/master/v3.0.0/jsonschema).
 
 ## Code generation based on the GGM
 
@@ -30,7 +32,7 @@ The supplied templates are extensions to the standard templates of [Enterprise A
 
 ### Installing the code-generation templates
 
-1. Download the file [CodegeneratieTemplates.xml](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v2.5.0/CodegeneratieTemplates.xml).
+1. Download the file [CodegeneratieTemplates.xml](https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/v3.0.0/CodegeneratieTemplates.xml).
 2. Start Enterprise Architect.
 3. (Optional) Create a new project.
 4. Choose *Import Reference Data*.

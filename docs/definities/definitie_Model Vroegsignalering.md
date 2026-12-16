@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.1.0 |
     | created | 2025-04-23 15:37:33 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAPK\_BB7B01A9\_44F5\_4e0f\_B158\_0DDAA5B6593D |
     
 
@@ -52,9 +52,9 @@ Het model 'Model Vroegsignalering' kent de volgende objecttypen:
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-10 14:53:49 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3109FEF3\_A1CB\_4f50\_800B\_376A18465F9F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -63,14 +63,15 @@ Het model 'Model Vroegsignalering' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype AanleverendeOrganisatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| kvk-nummer | AN80 |  |
+| naam | CharacterString |  |
+| kvk-nummer | CharacterString |  |
 
 
 
@@ -89,9 +90,9 @@ Attributen van objecttype AanleverendeOrganisatie
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-07-10 14:51:54 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_A629ED5F\_E919\_6316\_A279\_92891F2325BB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -100,16 +101,17 @@ Attributen van objecttype AanleverendeOrganisatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Contactpersoon
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| telefoonnummer | AN200 |  |
-| email | email |  |
-| functietitel | AN200 |  |
+| naam | CharacterString |  |
+| telefoonnummer | CharacterString |  |
+| email | Email |  |
+| functietitel | CharacterString |  |
 
 
 
@@ -128,9 +130,9 @@ Attributen van objecttype Contactpersoon
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-04-09 16:07:30 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C7000EFD\_826C\_4e47\_BD80\_075A6EF4E558 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -139,14 +141,15 @@ Attributen van objecttype Contactpersoon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Contactpoging
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | soort | EnumContactsoort |  |
-| bereikt | boolean | Er is succesvol contact met de client gemaakt. |
+| bereikt | Boolean | Er is succesvol contact met de client gemaakt. |
 | datum | Date |  |
 | dagdeel | EnumDagdeel | Ochtend, middag of avond |
 
@@ -169,9 +172,9 @@ Attributen van objecttype Contactpoging
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-04-09 16:16:46 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_3643CF44\_EFAA\_4939\_9AEB\_ACA8D8EE11F9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -180,7 +183,8 @@ Attributen van objecttype Contactpoging
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Signaalpartner
 
@@ -207,9 +211,9 @@ Attributen van objecttype Signaalpartner
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-04-09 16:03:55 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_C6DA2586\_C0E3\_4868\_93E8\_64AF6D118092 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -218,15 +222,16 @@ Attributen van objecttype Signaalpartner
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vroegsignaal
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| crisissignaal | boolean | Betreft het een crisis? |
-| warmeOverdracht | boolean | Er is al contact met persoon. Betreft verzoek deze persoon op te pakken in het kader van vroegsignalering. |
-| bedrag | bedrag |  |
+| crisissignaal | Boolean | Betreft het een crisis? |
+| warmeOverdracht | Boolean | Er is al contact met persoon. Betreft verzoek deze persoon op te pakken in het kader van vroegsignalering. |
+| bedrag | Bedrag |  |
 | ontstaansdatum | Date |  |
 | signaaldatum | Date | Datum waarop de signaalpartner het signaal heeft verstuurd. |
 | status | EnumSignaalstatus |  |
@@ -248,9 +253,9 @@ Attributen van objecttype Vroegsignaal
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-04-09 16:05:23 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_1AA67F0D\_3B94\_48a3\_A037\_A2ACC6D61CF0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -259,7 +264,8 @@ Attributen van objecttype Vroegsignaal
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vroegsignaalzaak
 
@@ -306,9 +312,9 @@ De enumeratie EnumContactsoort heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-04-09 16:10:41 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_7BA37694\_65C5\_4cfb\_8804\_D7EB6CE344FB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -317,7 +323,8 @@ De enumeratie EnumContactsoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EnumDagdeel
@@ -342,9 +349,9 @@ De enumeratie EnumDagdeel heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-05-26 09:07:14 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_3860D42A\_481D\_42cd\_86F9\_79B5D6230A58 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -353,7 +360,8 @@ De enumeratie EnumDagdeel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EnumEindresultaat
@@ -452,9 +460,9 @@ De enumeratie EnumEindresultaat heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-04-09 16:10:26 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_B78A9A0E\_65B0\_4c4b\_AA01\_99CFA196D740 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -463,7 +471,8 @@ De enumeratie EnumEindresultaat heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EnumSignaalpartner
@@ -501,9 +510,9 @@ De enumeratie EnumSignaalpartner heeft de volgende kenmerken:
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-04-09 16:29:45 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_ACE0EA25\_898C\_4de3\_8196\_49AD3AE5481F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -512,7 +521,8 @@ De enumeratie EnumSignaalpartner heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### EnumSignaalstatus
@@ -560,14 +570,14 @@ De enumeratie EnumSignaalstatus heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | EnumSignaalstatus |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-05-07 11:25:56 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_568499A3\_3FE7\_4342\_B1B4\_36A01AEAC1C9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -576,6 +586,7 @@ De enumeratie EnumSignaalstatus heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

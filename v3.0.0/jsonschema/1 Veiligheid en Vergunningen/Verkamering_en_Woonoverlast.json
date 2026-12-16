@@ -1,0 +1,1467 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Verkamering en Woonoverlast",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Verkamering en Woonoverlast",
+  "$defs": {
+    "ActiviteitOmgevingswet": {
+      "title": "ActiviteitOmgevingswet",
+      "description": "Ieder menselijk handelen waarbij, of ieder menselijk nalaten waardoor een verandering of effect in de (fysieke) leefomgeving wordt of kan worden bewerkstelligd.",
+      "type": "object",
+      "properties": {
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "Bevinding": {
+      "title": "Bevinding",
+      "description": "Een *bevinding* is de uitkomst van een waarneming of onderzoek die aangeeft wat is geconstateerd bij beoordeling of inspectie.",
+      "type": "object",
+      "properties": {
+        "controleElement": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "controleniveau": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "resultaat": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "risico": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "diepte": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "activiteit": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "fase": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "datumAanmaak": {
+          "type": "string",
+          "format": "date"
+        },
+        "aangemaaktDoor": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "datumMutatie": {
+          "type": "string",
+          "format": "date"
+        },
+        "gemuteerdDoor": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Heffinggrondslag": {
+      "title": "Heffinggrondslag",
+      "description": "De maatstaf waarop een belasting is gebaseerd, het bedrag op basis waarvan een bepaalde belasting wordt geheven of de premie voor sociale zekerheid wordt vastgesteld.",
+      "type": "object",
+      "properties": {
+        "domein": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "hoofdstuk": {
+          "type": "integer"
+        },
+        "paragraaf": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 250
+        },
+        "bedrag": {
+          "type": "number",
+          "description": "vast bedrag uit de verordening;"
+        },
+        "tarief": {
+          "type": "string",
+          "description": "percentage of prijs per eenheid"
+        },
+        "eenheid": {
+          "type": "string",
+          "description": "eenheid waarop het tarief van toepassing is"
+        },
+        "artikel": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Het nummer van het artikel in de heffingsverordening, bijvoorbeeld 2.3.1."
+        },
+        "artikelType": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De wijze waarop het bedrag volgens dit artikel wordt bepaald, bijvoorbeeld vast bedrag, percentage of bedrag per eenheid."
+        },
+        "externeCode": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De code waarmee deze grondslag wordt meegegeven bij de export naar het financiele systeem."
+        }
+      }
+    },
+    "Heffingsverordening": {
+      "title": "Heffingsverordening",
+      "description": "Een *heffingsverordening* is een door de gemeenteraad vastgestelde verordening die de **heffing en invordering van gemeentelijke belastingen en rechten** regelt, zoals afvalstoffenheffing, precariobelasting of marktgelden.",
+      "type": "object",
+      "properties": {
+        "datumBeginGeldigheidVerordening": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum met ingang waarvan de heffingsverordening geldt."
+        },
+        "datumEindeGeldigheidVerordening": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de geldigheid van de heffingsverordening eindigt."
+        }
+      }
+    },
+    "Indiener": {
+      "title": "Indiener",
+      "description": "Persoon die meldiing of aanvraag doet",
+      "type": "object",
+      "properties": {}
+    },
+    "Inspectie": {
+      "title": "Inspectie",
+      "description": "Het inwinnen, verwerken en interpreteren van informatie met het doel vast te stellen of een object of activiteit voldoet aan de regels en voorschriften, als onderdeel van toezicht en handhaving.",
+      "type": "object",
+      "properties": {
+        "datumInspectie": {
+          "type": "string",
+          "format": "date"
+        },
+        "inspectietype": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "datumGepland": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kenmerk": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "opmerkingen": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumAanmaak": {
+          "type": "string",
+          "format": "date"
+        },
+        "aangemaaktDoor": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "datumMutatie": {
+          "type": "string",
+          "format": "date"
+        },
+        "gemuteerdDoor": {
+          "type": "string",
+          "maxLength": 50
+        }
+      }
+    },
+    "MORAanvraagOfMelding": {
+      "title": "MORAanvraagOfMelding",
+      "description": "*MORAanvraagOfMelding* is een aanvraag of melding die een burger of organisatie doet bij de gemeente om een **situatie in de openbare ruimte te melden of te laten beoordelen**, zoals schade, overlast, gevaarlijke situaties of onderhoudsproblemen.",
+      "type": "object",
+      "properties": {
+        "locatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "locatieOmschrijving": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "meldingOmschrijving": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "meldingTekst": {
+          "type": "string",
+          "maxLength": 4000
+        },
+        "CROW": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    },
+    "Producttype": {
+      "title": "Producttype",
+      "description": "Een *producttype* is een categorie of variant van producten die dezelfde aard of kenmerken delen, waarmee producten binnen een groep worden ingedeeld op basis van gemeenschappelijke eigenschappen.",
+      "type": "object",
+      "properties": {
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "SubProducttype": {
+      "title": "SubProducttype",
+      "description": "*SubProducttype* is een afgeleide of meer specifieke categorie binnen een *Producttype* die producten verder onderscheidt op basis van gedetailleerde kenmerken.",
+      "type": "object",
+      "properties": {
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "prioriteit": {
+          "type": "string",
+          "maxLength": 2
+        }
+      }
+    },
+    "VOMAanvraagOfMelding": {
+      "title": "VOMAanvraagOfMelding",
+      "description": "VOM staat voor Vergunning, Ontheffing of Melding. Het betreft hier een melding of een aanvraag voor een vergunning of een ontheffing.",
+      "type": "object",
+      "properties": {
+        "dossiernummer": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "intaketype": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "adres": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "locatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "kadastraleAanduiding": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "BAGID": {
+          "type": "string"
+        },
+        "activiteiten": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "toelichting": {
+          "type": "string"
+        },
+        "locatieOmschrijving": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "kenmerk": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "internNummer": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "VTHAanvraagOfMelding": {
+      "title": "VTHAanvraagOfMelding",
+      "description": "VTH staat voor Vergunning, Toezicht en Handhaving. Het betreft hier een melding of een aanvraag voor een vergunning of een melding voor Toezicht en/of Handhaving.",
+      "type": "object",
+      "properties": {
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 1000
+        }
+      }
+    },
+    "VTHzaak": {
+      "title": "VTHzaak",
+      "description": "Een *VTHzaak* is een zaak of dossier binnen de gemeentelijke administratie die betrekking heeft op **vergunningverlening, toezicht en handhaving (VTH)** van regels en voorschriften in de fysieke leefomgeving.",
+      "type": "object",
+      "properties": {
+        "bevoegdGezag": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "uitvoerendeInstantie": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "behandelaar": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "prioritering": {
+          "type": "integer"
+        },
+        "teamBehandelaar": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "verkamering": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    },
+    "WABOAanvraagOfMelding": {
+      "title": "WABOAanvraagOfMelding",
+      "description": "Aanvraag of medling in het kader van de Wet algemene bepalingen omgevingsrecht (WABO)",
+      "type": "object",
+      "properties": {
+        "bouwkosten": {
+          "type": "number"
+        },
+        "projectkosten": {
+          "type": "number"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "registratienummer": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "OLONummer": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "WoonfraudeAanvraagOfMelding": {
+      "title": "WoonfraudeAanvraagOfMelding",
+      "description": "Melding of aanvraag van woonfraude",
+      "type": "object",
+      "properties": {
+        "meldingTekst": {
+          "type": "string",
+          "maxLength": 4000
+        },
+        "meldingOmschrijving": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "adres": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "categorie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "locatieOmschrijving": {
+          "type": "string",
+          "maxLength": 300
+        }
+      }
+    },
+    "WoonoverlastAanvraagOfMelding": {
+      "title": "WoonoverlastAanvraagOfMelding",
+      "description": "Melding of aanvraag met betrekking tot Woonoverlast",
+      "type": "object",
+      "properties": {
+        "locatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "locatieOmschrijving": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "meldingOmschrijving": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "meldingTekst": {
+          "type": "string",
+          "maxLength": 4000
+        }
+      }
+    },
+    "Debiteur": {
+      "title": "Debiteur",
+      "description": "Iemand aan wie een dienst of product geleverd is waardoor recht op een vergoeding is ontstaan",
+      "type": "object",
+      "properties": {}
+    },
+    "Factuur": {
+      "title": "Factuur",
+      "description": "Schriftelijke rekening of nota voor de geleverde zaken of verrichte diensten. Dit kan een inkoopfactuur (van een leverancier) of een verkoopfactuur (aan een debiteur, bijvoorbeeld voor leges) zijn.",
+      "type": "object",
+      "properties": {
+        "datumFactuur": {
+          "type": "string",
+          "format": "date"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "code": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "Het factuurnummer: het unieke nummer waaronder de factuur is uitgegeven."
+        },
+        "betaaltermijn": {
+          "type": "integer"
+        },
+        "betaalbaarPer": {
+          "type": "string",
+          "format": "date"
+        },
+        "factuurbedragExclusiefBTW": {
+          "type": "number"
+        },
+        "factuurbedragBTW": {
+          "type": "number"
+        },
+        "factuurstatus": {
+          "type": "string",
+          "description": "De status van de factuur, bijvoorbeeld concept, geaccordeerd, geexporteerd, betaald."
+        },
+        "geaccordeerdOp": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de factuur is geaccordeerd."
+        },
+        "geexporteerdOp": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de factuur(gegevens) zijn geexporteerd naar het financiele systeem."
+        }
+      }
+    },
+    "Factuurregel": {
+      "title": "Factuurregel",
+      "description": "Een item op de factuur",
+      "type": "object",
+      "properties": {
+        "nummer": {
+          "type": "integer"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "aantal": {
+          "type": "integer"
+        },
+        "bedragExBTW": {
+          "type": "number"
+        },
+        "bedragBTW": {
+          "type": "number"
+        },
+        "BTWPercentage": {
+          "type": "integer"
+        }
+      }
+    },
+    "AanvraagOfMelding": {
+      "title": "AanvraagOfMelding",
+      "description": "Komt overeen met een VJV\n\nBron: GEM_VJV (Distinct op REQ_ID)\nID: REQ_ID",
+      "type": "object",
+      "properties": {
+        "kanaal": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "soort": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Sluit aan op soorten uit Suite4Omgevingsdiensten: aanvraag, melding...."
+        },
+        "datumAfhandeling": {
+          "type": "string",
+          "format": "date"
+        },
+        "categorie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "onderwerp": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "subcategorie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "datumAanmaak": {
+          "type": "string",
+          "format": "date"
+        },
+        "categoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumBeginStatus": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeStatus": {
+          "type": "string",
+          "format": "date"
+        },
+        "hoofdcategorie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "hoofdcategoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "onderwerpcode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "statuscode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "statusVolgorde": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "subcategoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumEersteReactie": {
+          "type": "string",
+          "format": "date-time",
+          "description": "De datum en tijd waarop een behandelaar een eerste reactie op de aanvraag of melding heeft gegeven."
+        },
+        "datumNormAfhandeling": {
+          "type": "string",
+          "format": "date-time",
+          "description": "De datum en tijd waarop volgens de geldende servicenorm redelijkerwijs verwacht mag worden dat de aanvraag of melding is behandeld (normtijd)."
+        },
+        "resultaat": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Het uiteindelijke resultaat van de aanvraag of melding, zoals opgelost of buiten behandeling gelaten."
+        },
+        "afgehandeld": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        },
+        "indicatieHogePrioriteit": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    },
+    "Nummeraanduiding": {
+      "title": "Nummeraanduiding",
+      "description": "Een nummeraanduiding is een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een verblijfsobject, een standplaats of een ligplaats.",
+      "type": "object",
+      "properties": {
+        "huisletter": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende toevoeging aan een huisnummer in de vorm van een alfanumeriek teken."
+        },
+        "huisnummer": {
+          "type": "integer",
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nummering."
+        },
+        "huisnummertoevoeging": {
+          "type": "string",
+          "maxLength": 4,
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nadere toevoeging aan een huisnummer of een combinatie van huisnummer en huisletter."
+        },
+        "postcode": {
+          "type": "string",
+          "maxLength": 6,
+          "description": "De door PostNL vastgestelde code behorende bij een bepaalde combinatie van een naam van een woonplaats, naam van een openbare ruimte en een huisnummer"
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nEindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.\nBeschrijving\nTot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "status": {
+          "type": "string",
+          "description": "De levenscyclus van een nummeraanduiding, waarin de betreffende nummeraanduiding zich bevindt.\n&nbsp;\n<ul>\n\t<li>Naamgeving uitgegeven</li>\n\t<li>Naamgeving ingetrokken</li>\n</ul>"
+        },
+        "identificatie": {
+          "type": "string",
+          "description": "Unieke identificatiecode van het object"
+        },
+        "typeAdresseerbaarObject": {
+          "type": "string",
+          "description": "Het type addresseerbaarobject (landelijke identificatie) wat door de nummeraanduiding wordt aangeduid."
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het object is ontstaan"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "documentdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum op basis waarvan een opname of mutatie van gegevens ten aanzien van een BAG-object heeft plaatsgevonden."
+        },
+        "documentnummer": {
+          "type": "integer",
+          "description": "Het unieke nummer van het brondocument"
+        },
+        "geconstateerd": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    },
+    "AdresseerbaarObject": {
+      "title": "AdresseerbaarObject",
+      "description": "Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten worden toegekend: een verblijfsobject, standplaats of ligplaats. Toelichting: Een object dat een adres heeft of krijgt. Adresseerbare objecten zijn: een verblijfsobject, een standplaats en een ligplaats.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "De unieke aanduiding van een AdresseerbaarObject."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "typeAdresseerbaarObject": {
+          "type": "string"
+        }
+      }
+    },
+    "Besluit": {
+      "title": "Besluit",
+      "description": "Een na overweging of beraadslaging vastgestelde beslissing voor een individueel of concreet geval.",
+      "type": "object",
+      "properties": {
+        "besluitidentificatie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">Identificatie van het besluit.</font>"
+        },
+        "datumBesluit": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De beslisdatum (AWB) van het besluit.</font>"
+        },
+        "besluittoelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij het besluit.</font>"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Ingangsdatum van de werkingsperiode van het besluit.</font>"
+        },
+        "datumVerval": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Datum waarop de werkingsperiode van het besluit eindigt.</font>"
+        },
+        "redenVerval": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">De omschrijving die aangeeft op grond waarvan het besluit is of komt te vervallen.</font>"
+        },
+        "datumPublicatie": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Datum waarop het besluit gepubliceerd wordt.</font>"
+        },
+        "datumVerzending": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Datum waarop het besluit verzonden is.</font>"
+        },
+        "datumUiterlijkeReactie": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum tot wanneer verweer tegen het besluit mogelijk is.</font>"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "Besluittype": {
+      "title": "Besluittype",
+      "description": "Generieke aanduiding van de aard van een besluit",
+      "type": "object",
+      "properties": {
+        "besluittypeOmschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Omschrijving van de aard van BESLUITen van het BESLUITTYPE.</font>"
+        },
+        "besluittypeOmschrijvingGeneriek": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Algemeen gehanteerde omschrijving van de aard van BESLUITen van het BESLUITTYPE</font>"
+        },
+        "besluitcategorie": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">Typering van de aard van BESLUITen van het BESLUITTYPE.</font>"
+        },
+        "reactietermijn": {
+          "type": "integer",
+          "description": "<font color=\"#610e6a\">Het aantal dagen, gerekend vanaf de verzend- of publicatiedatum, waarbinnen verweer tegen een besluit van het besluittype mogelijk is.</font>"
+        },
+        "indicatiePublicatie": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Aanduiding of BESLUITen van dit BESLUITTYPE gepubliceerd moeten worden.</font>"
+        },
+        "publicatietekst": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">De generieke tekst van de publicatie van BESLUITen van dit BESLUITTYPE</font>"
+        },
+        "publicatietermijn": {
+          "type": "integer",
+          "description": "<font color=\"#610e6a\">Het aantal dagen, gerekend vanaf de verzend- of publicatiedatum, dat BESLUITen van dit BESLUITTYPE gepubliceerd moeten blijven.</font>"
+        },
+        "datumBeginGeldigheidBesluittype": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De datum waarop het BESLUITTYPE is ontstaan.</font>",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "datumEindeGeldigheidBesluittype": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De datum waarop het BESLUITTYPE is opgeheven.</font>",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        }
+      }
+    },
+    "Betrokkene": {
+      "title": "Betrokkene",
+      "description": "Een SUBJECT, zijnde een NATUURLIJK PERSOON, NIET-NATUURLIJK PERSOON of VESTIGING, ORGANISATORISCHE EENHEID (binnen een vestiging van de zaak-behandelende niet-natuurlijk persoon), of MEDEWERKER (van die organisatorische eenheid) die een rol kan spelen bij een ZAAK.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De benaming van de BETROKKENE  indien dit een (NIET) NATUURLIJK PERSOON, VESTIGING of specialisatie daarvan is.</font>"
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De unieke identificatie van de BETROKKENE</font>"
+        },
+        "adresBinnenland": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De aanduiding van het adres van de BETROKKENE indien dit adres in Nederland gelegen is.</font>"
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De aanduiding van het adres waar specialisaties van de BETROKKENE  zijnde een (NIET) NATUURLIJK PERSOON of VESTIGING dan wel een specialisatie daarvan, verblijft dan wel bereikbaar is in het buitenland.</font>"
+        }
+      }
+    },
+    "Heffing": {
+      "title": "Heffing",
+      "description": "Een door de overheid opgelegde verplichting tot betaling. Een berekend bedrag aan leges of andere heffing voor &#233;&#233;n zaak, op basis van een heffinggrondslag.",
+      "type": "object",
+      "properties": {
+        "bedrag": {
+          "type": "number",
+          "description": "het vastgestelde bedrag van deze heffing."
+        },
+        "code": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "inrekening": {
+          "type": "number"
+        },
+        "runnummer": {
+          "type": "integer"
+        },
+        "datumIndiening": {
+          "type": "string",
+          "format": "date"
+        },
+        "nummer": {
+          "type": "integer"
+        },
+        "aantalOpgegeven": {
+          "type": "number",
+          "description": "Het aantal of de maatstaf zoals opgegeven door de aanvrager, bijvoorbeeld de bouwkosten."
+        },
+        "aantalVastgesteld": {
+          "type": "number",
+          "description": "Het aantal of de maatstaf zoals vastgesteld door de gemeente."
+        },
+        "gefactureerd": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        },
+        "soort": {
+          "type": "string",
+          "enum": [
+            "kadegelden",
+            "leges",
+            "precario",
+            "reclamebelasting"
+          ],
+          "description": "Enumeratie: Heffingsoort"
+        }
+      }
+    },
+    "Medewerker": {
+      "title": "Medewerker",
+      "description": "Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID.",
+      "type": "object",
+      "properties": {
+        "medewerkerIdentificatie": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "<font color=\"#610e6a\">Een korte unieke aanduiding van de medewerker.</font>"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De achternaam zoals de medewerker die in het dagelijkse verkeer gebruikt.</font>"
+        },
+        "datumUitDienst": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een aanduiding van de datum waarop de arbeidsplaatsvervulling eindigt.</font>"
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "<font color=\"#610e6a\">Elektronisch postadres waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "functie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De aanduiding van de taken, rechten en plichten die de medewerker heeft of heeft gehad binnen de zaakbehandelende organisatie.</font>"
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Een aanduiding die aangeeft of de persoon een man of een vrouw is, of dat het geslacht nog onbekend is.</font>"
+        },
+        "medewerkerToelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij en/of over de medewerker.</font>"
+        },
+        "roepnaam": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "<font color=\"#610e6a\">Naam waarmee de werknemer wordt aangesproken.</font>"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Telefoonnummer waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "voorletters": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">De verzameling letters die gevormd wordt door de eerste letter van alle in volgorde voorkomende voornamen.</font>"
+        },
+        "voorvoegselAchternaam": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "<font color=\"#610e6a\">Dat deel van de geslachtsnaam dat voorkomt in Tabel 36 (GBA), voorvoegseltabel, en door een spatie van de geslachtsnaam is</font>\n<font color=\"#610e6a\">gescheiden.</font>"
+        },
+        "extern": {
+          "type": "string",
+          "description": "Medewerker is een externe?"
+        },
+        "datumInDienst": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Object": {
+      "title": "Object",
+      "description": "Het OBJECT waarop een ZAAK betrekking kan hebben zijnde één of meer voorkomens van de in het RSGB en het RGBZ onderscheiden objecttypen.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De unieke identificatie van het OBJECT</font>"
+        },
+        "objecttype": {
+          "type": "string",
+          "maxLength": 3,
+          "description": "<font color=\"#610e6a\">Het onderscheid van een OBJECT naar haar specialisatiies.</font>\n<font color=\"#610e6a\">De code voor de Objecttypering gevolgd door de unieke aanduiding van de specialisatie (van OBJECT):</font>\n<font color=\"#610e6a\">ADRESSEERBAAR OBJECT AANDUIDING, BENOEMD OBJECT, BESLUIT, BUURT, ENKELVOUDIG INFORMATIEOBJECT, GEMEENTE, GEMEENTELIJKE OPENBARE RUIMTE, HUISHOUDEN, INRICHTINGSELEMENT, KADASTRALE ONROERENDE ZAAK, KUNSTWERKDEEL, MAATSSCHAPPELIJKE ACTIVITEIT, MEDEWERKER, OPENBARE RUIMTE, SAMENGESTELD INFORMATIEOBJECT, ORGANISATORISCHE EENHEID, PAND, SPOORBAANDEEL, STATUS, SUBJECT, TERREINDEEL, WATERDEEL, WEGDEEL, WIJK, WOONPLAATS, WOZ- DEELOBJECT, WOZ-OBJECT, WOZ-WAARDE of</font>\n<font color=\"#610e6a\">ZAKELIJK RECHT (of afleidbare identificatie).</font>"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De benaming van het OBJECT indien dit een SUBJECT of specialisatie daarvan is.</font>"
+        },
+        "adresBinnenland": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De aanduiding van het adres van het OBJECT indien dit adres in Nederland gelegen is.</font>"
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De aanduiding van het adres waar specialisaties van het OBJECT zijnde een SUBJECT dan wel een specialisatie daarvan, verblijft dan wel bereikbaar is in het buitenland.</font>"
+        },
+        "kadastraleAanduiding": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "<font color=\"#610e6a\">De kadastrale aanduiding van het OBJECT</font>"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De minimaal tweedimensionale geometrische representatie van het OBJECT.</font>"
+        },
+        "toelichting": {
+          "type": "string"
+        },
+        "domein": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Het toepassingsgebied of de sector DOMEIN waarbinnen handhaving op het object plaatsvindt"
+        },
+        "indicatieRisico": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    },
+    "Status": {
+      "title": "Status",
+      "description": "Een aanduiding van de stand van zaken van een zaak op basis van betekenisvol behaald resultaat voor de initiator van de zaak.",
+      "type": "object",
+      "properties": {
+        "datumStatusGezet": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de zaak de status heeft verkregen.</font>"
+        },
+        "statustoelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een, voor de initiator van de zaak relevante, toelichting op de status van een zaak.</font>"
+        },
+        "indicatieIaatstGezetteStatus": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Aanduding of het de laatst bekende bereikte status betreft.</font>"
+        }
+      }
+    },
+    "Statustype": {
+      "title": "Statustype",
+      "description": "Generieke aanduiding van de aard van een STATUS",
+      "type": "object",
+      "properties": {
+        "statustypeOmschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een korte, voor de initiator van de zaak relevante, omschrijving van de aard van de STATUS van zaken van een ZAAKTYPE.</font>"
+        },
+        "statustypeVolgnummer": {
+          "type": "integer",
+          "description": "<font color=\"#610e6a\">Een volgnummer voor de status binnen een zaak.</font>"
+        },
+        "doorlooptijdStatus": {
+          "type": "integer",
+          "description": "<font color=\"#610e6a\">De door de zaakbehandelende organisatie(s) gestelde norm voor de doorlooptijd voor het bereiken van STATUSsen van dit STATUSTYPE bij het desbetreffende ZAAKTYPE.</font>"
+        },
+        "statustypeOmschrijvingGeneriek": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Algemeen gehanteerde omschrijving van de aard van STATUSsen van het STATUSTYPE</font>"
+        },
+        "datumBeginGeldigheidStatustype": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De datum waarop het STATUSTYPE is ontstaan.</font>",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "datumEindeGeldigheidStatustype": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De datum waarop het STATUSTYPE is opgeheven.</font>",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        }
+      }
+    },
+    "Zaak": {
+      "title": "Zaak",
+      "description": "Een samenhangende hoeveelheid werk met een welgedefinieerde aanleiding en een welgedefinieerd eindresultaat, waarvan kwaliteit en doorlooptijd bewaakt moeten worden.",
+      "type": "object",
+      "properties": {
+        "zaakidentificatie": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">Een identificatie van de zaak.</font>"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de uitvoering van de zaak afgerond is.</font>"
+        },
+        "datumEindeGepland": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop volgens de planning verwacht wordt dat de zaak afgerond wordt.</font>"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een korte omschrijving van de zaak.</font>"
+        },
+        "omschrijvingResultaat": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een korte omschrijving wat het resultaat van de zaak inhoudt.</font>"
+        },
+        "toelichtingResultaat": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een toelichting op wat het resultaat van de zaak inhoudt.</font>"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop met de uitvoering van de zaak is gestart.</font>"
+        },
+        "toelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een toelichting op de zaak.</font>"
+        },
+        "datumEindeUiterlijkeAfdoening": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De laatste datum waarop volgens wet- en regelgeving de zaak afgerond dient te zijn.</font>"
+        },
+        "zaakniveau": {
+          "type": "integer",
+          "description": "<font color=\"#610e6a\">Het niveau van een ZAAK in de hierarchie van hoofdzaak met deelzaken.</font>"
+        },
+        "datumRegistratie": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de zaakbehandelende organisatie de ZAAK heeft geregistreerd</font>"
+        },
+        "datumPublicatie": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Datum waarop (het starten van) de zaak gepubliceerd is of wordt.</font>"
+        },
+        "archiefnominatie": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Indicatie of het zaakdossier (de ZAAK met alle bijbehorende DOCUMENTen) gearchiveerd dient te worden</font>"
+        },
+        "datumVernietigingDossier": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het, al dan niet gearchiveerde, zaakdossier (de ZAAK met alle bijbehorende DOCUMENTen) vernietigd mag worden.</font>"
+        },
+        "indicatieBetaling": {
+          "type": "string",
+          "maxLength": 12,
+          "description": "<font color=\"#610e6a\">Indicatie of de, met behandeling van de zaak gemoeide, kosten betaald zijn door de desbetreffende betrokkene.</font>"
+        },
+        "datumLaatsteBetaling": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de meest recente betaling is verwerkt van kosten die gemoeid zijn met behandeling van de zaak.</font>"
+        },
+        "indicatieOpschorting": {
+          "type": "string",
+          "maxLength": 1
+        },
+        "duurVerlenging": {
+          "type": "integer"
+        },
+        "redenOpschorting": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "redenVerlenging": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "vertrouwelijkheid": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "leges": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "indicatieDeelzaken": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    },
+    "Zaaktype": {
+      "title": "Zaaktype",
+      "description": "Generieke aanduiding van de aard van een zaak",
+      "type": "object",
+      "properties": {
+        "zaaktypeOmschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Omschrijving van de aard van ZAAKen van het ZAAKTYPE.</font>"
+        },
+        "zaaktypeOmschrijvingGeneriek": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Algemeen gehanteerde omschrijving van de aard van ZAAKen van het ZAAKTYPE</font>"
+        },
+        "trefwoord": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "<font color=\"#610e6a\">Een trefwoord waarmee ZAAKen van het ZAAKTYPE kunnen worden gekarakteriseerd.</font>"
+        },
+        "doorlooptijdBehandeling": {
+          "type": "integer",
+          "description": "<font color=\"#610e6a\">De periode waarbinnen volgens wet- en regelgeving een ZAAk van het ZAAKTYPE afgerond dient te zijn.</font>"
+        },
+        "servicenormBehandeling": {
+          "type": "integer",
+          "description": "<font color=\"#610e6a\">De periode waarbinnen verwacht wordt dat een ZAAk van het ZAAKTYPE afgerond wordt coform de geldende servicenormen van de zaakbehandelende organisatie(s).</font>"
+        },
+        "archiefcode": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">De systematische identificatie van zaakdossiers van dit ZAAKTYPE overeenkomstig logisch gestructureerde conventies, methoden en procedureregels.</font>"
+        },
+        "vertrouwelijkAanduiding": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Aanduiding van de mate waarin zaakdossiers van ZAAKen van dit ZAAKTYPE voor de openbaarheid bestemd zijn.</font>"
+        },
+        "indicatiePublicatie": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Aanduiding of (het starten van) een ZAAK van dit ZAAKTYPE gepubliceerd moet worden.</font>"
+        },
+        "zaakcategorie": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">Typering van de aard van ZAAKen van het ZAAKTYPE.</font>"
+        },
+        "publicatietekst": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">De generieke tekst van de publicatie van ZAAKen van dit ZAAKTYPE</font>"
+        },
+        "datumBeginGeldigheidZaaktype": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De datum waarop het ZAAKTYPE is ontstaan.</font>",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "datumEindeGeldigheidZaaktype": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De datum waarop het ZAAKTYPE is opgeheven.</font>",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        }
+      }
+    },
+    "BenoemdObject": {
+      "title": "BenoemdObject",
+      "description": "Een GEBOUWD OBJECT of een BENOEMD TERREIN",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "geometriePunt": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "geometrieVlak": {
+          "type": "string",
+          "description": "Geometrie (GM_Surface) als WKT of GeoJSON"
+        }
+      }
+    },
+    "OnbestemdAdres": {
+      "title": "OnbestemdAdres",
+      "description": "*Onbestemd Adres* is een adres-aanduiding die officieel door een bevoegde gemeentelijke instantie is vastgelegd, maar waarbij niet kan worden vastgesteld dat het een regulier woon- of verblijfsadres betreft.",
+      "type": "object",
+      "properties": {
+        "huisletter": {
+          "type": "string",
+          "maxLength": 1
+        },
+        "huisnummer": {
+          "type": "string",
+          "maxLength": 5
+        },
+        "huisnummertoevoeging": {
+          "type": "string",
+          "maxLength": 4
+        },
+        "postcode": {
+          "type": "string",
+          "maxLength": 6
+        },
+        "straatnaam": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "KadastraleOnroerendeZaak": {
+      "title": "KadastraleOnroerendeZaak",
+      "description": "Een geregistreerd goed waarvoor bij overdracht of vestiging van rechten inschrijving in de openbare registers van het Kadaster is vereist zijnde een KADASTRAAL PERCEEL of een APPARTEMENTSRECHT.",
+      "type": "object",
+      "properties": {
+        "kadastraleGemeentecode": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "AKR code voor de kadastrale gemeente."
+        },
+        "landInrichtingRenteBedrag": {
+          "type": "number",
+          "description": "Het bedrag waarmee de Onroerende zaak is belast in het kader van de landinrichtingswet."
+        },
+        "landInrichtingRenteEindejaar": {
+          "type": "integer"
+        },
+        "perceelnummer": {
+          "type": "integer",
+          "description": "Het perceelnummer dat een geheel perceel of een complex uniek identificeert binnen de sectie."
+        },
+        "kadastraleGemeente": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "De   KADASTRALE   GEMEENTE   waarin   de   KADASTRALE\nONROERENDE ZAAK gelegen is."
+        },
+        "sectie": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "De sectie die de sectie binnen de kadastrale gemeente uniek identificeert."
+        },
+        "appartementsrechtvolgnummer": {
+          "type": "integer",
+          "description": "Nummer dat het kadastraal object uniek identificeert als een appartementsrecht binnen het complex."
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gegevens van de kadastrale onroerende zaak voor het eerst geldig zijn geworden."
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gegevens van de kadastrale onroerende zaak voor het laatst geldig zijn geweest."
+        },
+        "oppervlakte": {
+          "type": "integer"
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 250
+        },
+        "locatieOmschrijving": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "koopsom": {
+          "type": "number"
+        },
+        "koopjaar": {
+          "type": "integer"
+        },
+        "cultuurcodeOnbebouwd": {
+          "type": "string"
+        },
+        "ligging": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "valutacode": {
+          "type": "string"
+        },
+        "begrenzing": {
+          "type": "string",
+          "description": "Geometrie (GM_Surface) als WKT of GeoJSON"
+        }
+      }
+    },
+    "Rechtspersoon": {
+      "title": "Rechtspersoon",
+      "description": "Een NATUURLIJK PERSOON of een NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "adresBinnenland": {
+          "type": "string",
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is."
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 149,
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is in het buitenland."
+        },
+        "rekeningnummer": {
+          "type": "string",
+          "maxLength": 34,
+          "pattern": "^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$",
+          "description": "Het nummer van een Nederlandse bank/girorekening, zoals dat door een bankinstelling als identificator aan een overeenkomst tussen de bank en een of meer subjecten wordt toegekend, op basis waarvan het SUBJECT in de regel financieel communiceert."
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Elektronisch postadres waaronder het subject in de regel bereikbaar is."
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 17,
+          "description": "De unieke identificatie van het SUBJECT"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De benaming van het SUBJECT"
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Bron: Handelsregister"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Telefoonnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "adresCorrespondentie": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "postbus of antwoordnummer"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1934 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hoofdobjecten IMBOR en Geo-object",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Hoofdobjecten IMBOR en Geo-object",
+  "$defs": {
+    "Bak": {
+      "title": "Bak",
+      "description": "Object met een permanent karakter dat dient om iets in te bergen of te verzamelen.",
+      "type": "object",
+      "properties": {
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "gewichtLeeg": {
+          "type": "integer",
+          "description": "Leeg gewicht van het beheerobject."
+        },
+        "gewichtVol": {
+          "type": "integer",
+          "description": "Gewicht van het beheerobject wanneer het volledig gevuld is."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "inhoud": {
+          "type": "integer",
+          "description": "Kenmerk voor het volume van het beheerobject."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "kwaliteitsniveauActueel": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "Aanduiding van het actuele kwaliteitsniveau  (na schouwen of inspecteren) conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "kwaliteitsniveauGewenst": {
+          "type": "string",
+          "description": "Aanduiding van het gewenste kwaliteitsniveau conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "materiaal": {
+          "type": "string",
+          "description": "Lijst met materialen waaruit het beheerobject opgebouwd is."
+        },
+        "verplaatsbaar": {
+          "type": "boolean",
+          "description": "Aanduiding of het beheerobject verplaatst kan worden of vast met de aarde verbonden is."
+        },
+        "vorm": {
+          "type": "string",
+          "description": "Kwalitatieve aanduiding van de contouren van een beheerobject."
+        },
+        "modelnaam": {
+          "type": "string",
+          "description": "Naam van een model of type van een objecttype."
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Een maat voor de grootte van het beheerobject, mits mogelijk overname van BGT|IMGeo."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "serienummer": {
+          "type": "string",
+          "description": "Unieke code die door de fabrikant aan dit beheerobject (een exemplaar uit een reeks producten) gegeven wordt."
+        },
+        "transponder": {
+          "type": "string",
+          "description": "Nummer of identificatie van een op het beheerobject aanwezig elektronisch apparaat dat een boodschap uitzendt als antwoord op een ontvangen boodschap ."
+        },
+        "transponderlocatie": {
+          "type": "string",
+          "description": "Locatie van een transponder op een beheerobject."
+        },
+        "soortBak": {
+          "type": "string",
+          "description": "Nadere typering van Bak conform de IMBOR-objecttypen."
+        }
+      }
+    },
+    "Beheerobject": {
+      "title": "Beheerobject",
+      "description": "Verzamelobject - niveau 1",
+      "type": "object",
+      "properties": {
+        "aangemaaktDoor": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Medewerker (ID) welke het beheerobject in het beheersysteem aangemaakt heeft."
+        },
+        "beginGarantieperiode": {
+          "type": "string",
+          "format": "date",
+          "description": "Jaar waarin de garantieperiode van het opgeleverde beheerobject begint.\nEenheid: mmddyyyy"
+        },
+        "beheergebied": {
+          "type": "string",
+          "description": "Aanduiding van het beheergebied waarbinnen het beheerobject ligt. Indeling in beheergebieden is organisatiespecifiek."
+        },
+        "beheerobjectMemo": {
+          "type": "string",
+          "description": "Mogelijkheid om 1 of meerdere memovelden te registreren bij een beheerobject."
+        },
+        "beschermdeFloraEnFauna": {
+          "type": "boolean",
+          "description": "Aanduiding voor aanwezigheid  beschermde plantensoort en beschermde diersoort."
+        },
+        "buurt": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de buurt waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met buurtgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "datumMutatie": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop de digitale gegevens van het beheerobject voor het laatst gewijzigd zijn.\nEenheid: mmddyyyy"
+        },
+        "datumOplevering": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het beheerobject daadwerkelijk opgeleverd is. Begin van de garantieperiode.\nEenheid: mmddyyyy"
+        },
+        "datumPublicatieLV": {
+          "type": "string",
+          "format": "date",
+          "description": "Tijdstip waarop deze instantie van het beheerobject is opgenomen in de landelijke voorziening.\nEenheid: mmddyyyy"
+        },
+        "datumVerwijdering": {
+          "type": "string",
+          "format": "date",
+          "description": "Materiële levensduur, EindeGeldigheid\nEenheid: mmddyyyy"
+        },
+        "eindeGarantieperiode": {
+          "type": "string",
+          "format": "date",
+          "description": "Jaar waarin de garantieperiode van het opgeleverde beheerobject eindigt.\nEenheid: mmddyyyy"
+        },
+        "gebiedstype": {
+          "type": "string",
+          "description": "Aanduiding van het gebiedstype waarbinnen het beheerobject ligt. Conform de indeling zoals toegepast bij de CROW Benchmark Beheerprestaties."
+        },
+        "gemeente": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Naam van de gemeente waarbinnen het beheerobject ligt."
+        },
+        "gewijzigdDoor": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Medewerker (ID) welke het beheerobject in het beheersysteem gewijzigd heeft."
+        },
+        "grondsoort": {
+          "type": "string",
+          "description": "Aanduiding van de grondsoort op de plaats van het beheerobject. Voor de CROW Systematiek Wegbeheer kunnen uitsluitend de volgende vier grondsoorten worden gebruikt: zand, klei, klei/veen, veen. Overname uit een bodemkaart met grondsoorten of uit een referentielijst."
+        },
+        "grondsoortPlus": {
+          "type": "string",
+          "description": "Verdere bijzondering van de grondsoort op de plaats van het beheerobject."
+        },
+        "objectBeginTijd": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creatiedatum van het digitale beheerobject binnen het beheersysteem of in de bovenliggende georegistratie\nEenheid: mmddyyyy"
+        },
+        "objectEindtijd": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Vervaldatum van het digitale beheerobject binnen het beheersysteem of in de bovenliggende georegistratie\nEenheid: mmddyyyy"
+        },
+        "onderhoudsplichtige": {
+          "type": "string",
+          "description": "Organisatie welke verantwoordelijk is voor het onderhoud van het beheerobject."
+        },
+        "openbareRuimte": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de openbare ruimte, zoals gedefinieerd in IMGeo of in de BAG, waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met grenzen openbare ruimtes of uit de Basisregistratie Adressen en Gebouwen (zonder begrenzing)\nToelichting: Link naar: www.definities.geostandaarden.nl        Definitie IMGeo: een openbare ruime is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorziene buitenruimte die binnen één woonplaats is gelegen."
+        },
+        "postcode": {
+          "type": "string",
+          "maxLength": 6,
+          "description": "Aanduiding van het postcodegebied waarbinnen het beheerobject ligt. Overname uit 6 positie postcodekaart"
+        },
+        "stadsdeel": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van het stadsdeel waarbinnen het beheerobject ligt.  Overname uit IMGeo-bestand met woonplaats- of stadsdeelgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "theoretischEindejaar": {
+          "type": "integer",
+          "description": "Jaar dat het beheerobject aan het theoretische einde van haar levensduur is.\nEenheid: Jaartal"
+        },
+        "tijdstipRegistratie": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Formele historie, tijdstip registratie beheerobject.\nEenheid: mmddyyyy"
+        },
+        "typeBeheerder": {
+          "type": "string",
+          "description": "Een publiekrechtelijke instantie of (rechts)persoon die toeziet op de instandhouding van o.a. een object, kunstwerk of waterstaatswerk. De typen beheerder zijn conform de indeling in bronhouders (BGT).\nToelichting: De waarde wordt gebruikt voor de duiding van het fysieke beheer. De beheerder is de organisatie die verantwoordelijk voor het beheer van het terrein. Dit hoeft niet dezelfde organisatie te zijn die de (juridisch) eigenaar is van het terrein. Beheerder en Bronhouder hebben daarmee geen overlap."
+        },
+        "typeBeheerderPlus": {
+          "type": "string",
+          "description": "Nadere aanduiding van de beheerder van het beheerobject."
+        },
+        "typeEigenaar": {
+          "type": "string",
+          "description": "(rechts)persoon die het meest  omvattend recht op een zaak heeft . De typen eigenaren zijn conform de indeling in bronhouders (BGT)."
+        },
+        "typeEigenaarPlus": {
+          "type": "string",
+          "description": "Nadere aanduiding van de eigenaar van het beheerobject."
+        },
+        "typeLigging": {
+          "type": "string",
+          "description": "Aanduiding van de ligging van het beheerobject binnen of buiten de bebouwde kom.\nToelichting: Voor de bebouwde komgrens zijn verschillende definities, vanuit verschillende wetten. Suggestie: bebouwde komgrens aanhouden zoals vastgesteld door de gemeente die de eigenaar is van het beheerobject. Zie ook: Wegenverkeerswet, Wegenwet, Omgevingswet"
+        },
+        "waterschap": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van het waterschap, waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met waterschapsgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "wijk": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de wijk waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met wijkgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "woonplaats": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de woonplaats waarbinnen het beheerobject ligt.  Overname uit IMGeo-bestand met woonplaats- of stadsdeelgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "zettingsgevoeligheid": {
+          "type": "string",
+          "description": "‘Zettingsgevoelig’ is de indicatie van de zettingsgevoeligheid van de ondergrond of bodem. Zetting is het proces waar grond onder invloed van een belasting wordt samengedrukt; ook wel het geleidelijk en min of meer gelijkmatig"
+        },
+        "zettingsgevoeligheidPlus": {
+          "type": "string",
+          "description": "Aanduiding voor de mate van zettingsgevoeligheid."
+        }
+      }
+    },
+    "Bord": {
+      "title": "Bord",
+      "description": "Een paneel waarop informatie wordt afgebeeld.",
+      "type": "object",
+      "properties": {
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "diameter": {
+          "type": "integer",
+          "description": "De afmeting van de middellijn van het beheerobject."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "materiaal": {
+          "type": "string",
+          "description": "Lijst met materialen waaruit het beheerobject opgebouwd is."
+        },
+        "vorm": {
+          "type": "string",
+          "description": "Kwalitatieve aanduiding van de contouren van een beheerobject."
+        },
+        "afstandTussenDragerEnMaaiveld": {
+          "type": "integer",
+          "description": "Afstand van de drager (lees bord, apparaat, bak, meubilair) tot maaiveld."
+        },
+        "bordopbouw": {
+          "type": "string",
+          "description": "Aanduiding voor de wijze waarop het bord opgebouwd is."
+        },
+        "dikte": {
+          "type": "integer",
+          "description": "Afmeting van de dwarsdoorsnede van het object."
+        },
+        "oriëntatierichting": {
+          "type": "integer",
+          "description": "Richting van het bord ten opzichte van het noorden in graden met een nauwkeurigheid van 5 graden. De oriëntatierichting wordt met de klok mee van 0 tot 360 graden vastgelegd."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "tijdelijk": {
+          "type": "boolean",
+          "description": "Aanduiding of het object niet permanent of maar voor korte tijd geplaatst is."
+        },
+        "typeBevestiging": {
+          "type": "string",
+          "description": "Aanduiding voor de wijze van bevestiging van een objecttype aan een drager."
+        },
+        "typeUitvoering": {
+          "type": "string",
+          "description": "Aanduiding of het bord qua uitvoering aan één kant  (enkelzijdig) of  aan twee kanten (dubbelzijdig)  een verkeersteken en functie heeft."
+        },
+        "vervangingsdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop op het object vervangen is."
+        },
+        "soortBord": {
+          "type": "string",
+          "description": "Nadere typering van Bord conform de IMBOR-objecttypen."
+        }
+      }
+    },
+    "Bouwwerk": {
+      "title": "Bouwwerk",
+      "description": "Gegevens die specifiek zijn voor een met de aarde verbonden duurzaam constructie, dat niet valt onder de definities van een pand of kunstwerk.",
+      "type": "object",
+      "properties": {
+        "vorm": {
+          "type": "string",
+          "description": "Kwalitatieve aanduiding van de contouren van een beheerobject."
+        },
+        "bouwwerkMateriaal": {
+          "type": "string",
+          "description": "Mogelijkheid om bij een Bouwwerk aan te geven uit welke materialen het object opgebouwd is."
+        },
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Een maat voor de grootte van het beheerobject, mits mogelijk overname van BGT|IMGeo."
+        },
+        "bouwjaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object gebouwd is. Deze kan afwijken van het jaar van aanleg, bijvoorbeeld wanneer een beheerobject hergebruikt wordt."
+        },
+        "inhoud": {
+          "type": "integer",
+          "description": "Kenmerk voor het volume van het beheerobject."
+        },
+        "zettingsgevoeligheid": {
+          "type": "string",
+          "description": "De indicatie van de mate waarop de ondergrond of bodem samendrukking ondervindt onder invloed van belasting. Dit gebeurt ook wel geleidelijk en min of meer gelijkmatig."
+        },
+        "soortBouwwerk": {
+          "type": "string",
+          "description": "Nadere typering van Bouwwerk conform de IMBOR-objecttypen."
+        }
+      }
+    },
+    "FunctioneelGebied": {
+      "title": "FunctioneelGebied",
+      "description": "Begrensd en benoemd gebied dat door een functionele eenheid beschreven wordt.   (bron: definities.geostandaarden.nl)",
+      "type": "object",
+      "properties": {
+        "functioneelGebiedCode": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Nummer of code van het functioneel gebied."
+        },
+        "functioneelGebiedNaam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Naam van het functioneel gebied."
+        }
+      }
+    },
+    "Groenobject": {
+      "title": "Groenobject",
+      "description": "Kleinste functioneel onafhankelijk stukje van een begroeid terrein dat er binnen het objecttype Begroeiing van NEN 3610 wordt onderscheiden, met aaneengesloten vegetatie.",
+      "type": "object",
+      "properties": {
+        "bewerkingspercentage": {
+          "type": "integer",
+          "description": "Aanduiding van het percentage van het beheerobject dat bewerkt dient te worden."
+        },
+        "bollen": {
+          "type": "boolean",
+          "description": "Aanwezigheid bollen binnen het GrasEnKruidachtigen-object."
+        },
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "BVC": {
+          "type": "boolean",
+          "description": "BVC van toepassing': Aangewezen als te controleren beheerobject conform de boomveiligheidscontrole"
+        },
+        "ecologischBeheer": {
+          "type": "boolean",
+          "description": "Aanduiding of op het object beheer van toepassing is waarbij inheemse flora en fauna centraal staan."
+        },
+        "bereikbaarheidGedetailleerd": {
+          "type": "string",
+          "description": "Mogelijkheid om één of meerdere opties voor het detailleren van de bereikbaarheid toe te voegen bij een objecttype."
+        },
+        "knipfrequentie": {
+          "type": "integer",
+          "description": "Aanduiding voor het aantal keren dat een haag of een klimplant geknipt moet worden."
+        },
+        "kwaliteitsniveauActueel": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "Aanduiding van het actuele kwaliteitsniveau  (na schouwen of inspecteren) conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "kwaliteitsniveauGewenst": {
+          "type": "string",
+          "description": "Aanduiding van het gewenste kwaliteitsniveau conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "maaifrequentie": {
+          "type": "integer",
+          "description": "Aantal keren dat een groenobject gemaaid wordt per jaar."
+        },
+        "omtrek": {
+          "type": "integer",
+          "description": "Kenmerk voor de omvang van de omlijning van het beheerobject."
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Een maat voor de grootte van het beheerobject, mits mogelijk overname van BGT|IMGeo."
+        },
+        "opTalud": {
+          "type": "boolean",
+          "description": "Aanduiding of het beheerobject wel of niet op een hellend vlak ligt. De taludsteilte wordt apart geregistreerd. Overname uit BGT-object."
+        },
+        "typePlus2": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Extra typering van het beheerobject, nadere typering van type gedetailleerd."
+        },
+        "veiligheidsklasseBoom": {
+          "type": "string",
+          "description": "Aanduiding van de veiligheid van de boom, ingedeeld in vaste klassen.\nToelichting: Voor bosplantsoen met boomvormers is de mate van veiligheid van het beheerobject voor de omgeving relevant. Hiervoor is nog geen landelijk vastgestelde classificatie. Boomveiligheid: Aanduiding voor de veiligheid van personen, dieren, objecten en goederen in de nabijheid van een boom."
+        },
+        "controlefrequentie": {
+          "type": "string",
+          "description": "Aanduiding van de frequentie van de controle van het beheerobject."
+        },
+        "groenstructuur": {
+          "type": "string",
+          "description": "Het geheel van parken, plantsoenen, wegbeplantingen en eventueel natuurgebieden in een regio of gemeente."
+        },
+        "onderhoudsregime": {
+          "type": "string",
+          "description": "Omschrijving van de activiteitentypering om het beheerobject in goede staat te houden waarbinnen het beheerobject valt."
+        },
+        "typeBeplanting": {
+          "type": "string",
+          "description": "Mogelijkheid om voor het beheer van groenobjecten aan te geven of het om cultuurlijke of natuurlijke beplanting gaat."
+        },
+        "werkelijkeOppervlakte": {
+          "type": "integer",
+          "description": "Registratie van de oppervlakte van vlakobject rekening houdend met de helling van de objecten en afwijkend van de BGT-oppervlakte die op basis van het bovenaanzicht is bepaald."
+        },
+        "soortGroenobject": {
+          "type": "string",
+          "description": "Nadere typering van Groenobject conform de IMBOR-objecttypen."
+        },
+        "soortnaam": {
+          "type": "string",
+          "description": "Aanduiding voor de geslachtsnaam en soortaanduiding van het object of van de soorten die binnen het object voorkomen. Het kan hierbij om zowel flora als fauna gaan."
+        }
+      }
+    },
+    "Installatie": {
+      "title": "Installatie",
+      "description": "Constructie die een technisch samenhangend systeem betreft dat een bepaald doel dient.",
+      "type": "object",
+      "properties": {
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "modelnaam": {
+          "type": "string",
+          "description": "Naam van een model of type van een objecttype."
+        },
+        "serienummer": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Unieke code die door de fabrikant aan dit beheerobject (een exemplaar uit een reeks producten) gegeven wordt."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "verplaatsbaar": {
+          "type": "boolean",
+          "description": "Aanduiding of het beheerobject verplaatst kan worden of vast met de aarde verbonden is."
+        },
+        "voltage": {
+          "type": "integer",
+          "description": "Spanning uitgedrukt in volt."
+        },
+        "soortInstallatie": {
+          "type": "string",
+          "description": "Nadere typering van Installatie conform de IMBOR-objecttypen."
+        },
+        "eanCode": {
+          "type": "string",
+          "description": "Aansluiting identificatiecode."
+        },
+        "inbelgegevens": {
+          "type": "string",
+          "description": "De gegevens waarmee door middel van een mobiele verbinding contact met het beheerobject gelegd kan worden."
+        }
+      }
+    },
+    "Kast": {
+      "title": "Kast",
+      "description": "Constructie met een permanent karakter dat dient om iets in te bergen en te beschermen.",
+      "type": "object",
+      "properties": {
+        "aantalDeuren": {
+          "type": "integer",
+          "description": "Aantal deuren in de kast\nEenheid: Aantal"
+        },
+        "telecomadres": {
+          "type": "string",
+          "maxLength": 36,
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "description": "Identificatie van het beheerobject bij de telecommunicatieaanbieder."
+        },
+        "BAGCode": {
+          "type": "string",
+          "maxLength": 36,
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "description": "GUID van het bijbehorende beheerobject in de BAG-administratie."
+        },
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "typeSlot": {
+          "type": "string",
+          "description": "Categorisering van het slot dat het beheerobject beveiligt."
+        },
+        "aantalSloten": {
+          "type": "integer",
+          "description": "Het aantal sloten waarmee het object beveiligd kan worden."
+        },
+        "bovenOfOndergronds": {
+          "type": "string",
+          "description": "Aanduiding of een objecttype zich boven de grond, gedeeltelijk of in zijn geheel ondergronds bevindt."
+        },
+        "deurindeling": {
+          "type": "string",
+          "description": "De wijze waarop de deur(en) van de kast zijn ingericht."
+        },
+        "kastinrichting": {
+          "type": "string",
+          "description": "Nadere specificatie van de inrichting van de kast."
+        },
+        "laptopaansluiting": {
+          "type": "boolean",
+          "description": "Aanduiding of er een aansluiting voor een mobiele computer in het object aanwezig is."
+        },
+        "magBeplaktWorden": {
+          "type": "boolean",
+          "description": "Aanduiding voor het mogen beplakken van een object."
+        },
+        "meternummer": {
+          "type": "integer",
+          "description": "Het nummer van de verbruiksmeter in een kast."
+        },
+        "modelnaam": {
+          "type": "string",
+          "description": "Naam van een model of type van een objecttype."
+        },
+        "oppervlaktebehandeling": {
+          "type": "string",
+          "description": "Aanduiding voor de wijze waarop het oppervlak van het object behandeld is tegen externe invloeden."
+        },
+        "positieDeur": {
+          "type": "string",
+          "description": "Nadere specificatie van de positie van de deur of de deurindeling."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "richtingen": {
+          "type": "string",
+          "description": "Aantal kabels die constructief op de kast aangesloten kunnen worden."
+        },
+        "serienummer": {
+          "type": "string",
+          "description": "Unieke code die door de fabrikant aan dit beheerobject (een exemplaar uit een reeks producten) gegeven wordt."
+        },
+        "sleutelnummer": {
+          "type": "string",
+          "description": "Het nummer van de sleutel waarmee de kast kan worden geopend."
+        },
+        "typeAfwerking": {
+          "type": "string",
+          "description": "Categorisering van de wijze waarop het object afgewerkt is."
+        },
+        "verfoppervlakte": {
+          "type": "integer",
+          "description": "Oppervlakte van het onderdeel dat geverfd moeten worden."
+        },
+        "soortKast": {
+          "type": "string",
+          "description": "Nadere typering van Kast conform de IMBOR-objecttypen."
+        },
+        "eanCode": {
+          "type": "string",
+          "description": "Aansluiting identificatiecode."
+        },
+        "inbelgegevens": {
+          "type": "string",
+          "description": "De gegevens waarmee door middel van een mobiele verbinding contact met het beheerobject gelegd kan worden."
+        }
+      }
+    },
+    "Kunstwerk": {
+      "title": "Kunstwerk",
+      "description": "Civiel-technische constructie voor de infrastructuur van wegen, water, spoorbanen, waterkeringen en/of leidingen.",
+      "type": "object",
+      "properties": {
+        "constructietype": {
+          "type": "string",
+          "description": "Categorisering van de opbouw van een civiele constructie."
+        },
+        "gewicht": {
+          "type": "integer",
+          "description": "Een kenmerk voor de massa van het beheerobject."
+        },
+        "jaarConserveren": {
+          "type": "integer",
+          "description": "Jaar waarin schade(s) aan het beheerobject is geconserveerd.\nEenheid: Jaartal\nToelichting: Conserveren valt onder het ‘klein onderhoud’. Door de slechte plekken in de verharding te repareren of te conserveren, wordt de spreiding in de kwaliteit op het weg- vakonderdeel geringer. De levensduur van de verharding over het gehele wegvakonderdeel wordt hiermee verlengd."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "jaarVervanging": {
+          "type": "integer",
+          "description": "Jaar dat het beheerobject vervangen moet worden.\nEenheid: Jaartal"
+        },
+        "kilometreringEinde": {
+          "type": "integer",
+          "description": "Kilometrering alleen bij kunstwerken die langs een weg liggen.\nEenheid: km"
+        },
+        "bereikbaarheidGedetailleerd": {
+          "type": "string",
+          "description": "Mogelijkheid om één of meerdere opties voor het detailleren van de bereikbaarheid toe te voegen bij een objecttype."
+        },
+        "kunstwerkMateriaal": {
+          "type": "string",
+          "description": "Mogelijkheid om bij een Kunstwerk aan te geven uit welke materialen het object opgebouwd is."
+        },
+        "kwaliteitsniveauActueel": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "Aanduiding van het actuele kwaliteitsniveau  (na schouwen of inspecteren) conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "kwaliteitsniveauGewenst": {
+          "type": "string",
+          "description": "Aanduiding van het gewenste kwaliteitsniveau conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "minimumConditiescore": {
+          "type": "integer",
+          "description": "Minimum te behalen conditiescore volgens de NEN2767."
+        },
+        "oriëntatie": {
+          "type": "string",
+          "description": "Aanduiding van de hoek van plaatsing van het beheerobject t.o.v. een weg, vaarweg, etc."
+        },
+        "antiGraffitiVoorziening": {
+          "type": "boolean",
+          "description": "Beschermlaag die er voor zorgt dat het mogelijk is om graffiti en/of stickers eenvoudig te verwijderen zonder beschadiging van de ondergrond."
+        },
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "onderhoudsregime": {
+          "type": "string",
+          "description": "Omschrijving van de activiteitentypering om het beheerobject in goede staat te houden waarbinnen het beheerobject valt."
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Een maat voor de grootte van het beheerobject, mits mogelijk overname van BGT|IMGeo."
+        },
+        "bouwjaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object gebouwd is. Deze kan afwijken van het jaar van aanleg, bijvoorbeeld wanneer een beheerobject hergebruikt wordt."
+        },
+        "dikte": {
+          "type": "integer",
+          "description": "Afmeting van de dwarsdoorsnede van het object."
+        },
+        "oppervlaktebehandeling": {
+          "type": "string",
+          "description": "Aanduiding voor de wijze waarop het oppervlak van het object behandeld is tegen externe invloeden."
+        },
+        "vorm": {
+          "type": "string",
+          "description": "Kwalitatieve aanduiding van de contouren van een beheerobject."
+        },
+        "zettingsgevoeligheid": {
+          "type": "string",
+          "description": "De indicatie van de mate waarop de ondergrond of bodem samendrukking ondervindt onder invloed van belasting. Dit gebeurt ook wel geleidelijk en min of meer gelijkmatig."
+        },
+        "soortKunstwerk": {
+          "type": "string",
+          "description": "Nadere typering van Kunstwerk conform de IMBOR-objecttypen."
+        },
+        "monument": {
+          "type": "boolean",
+          "description": "Is het beheerobject een monument of monumentaal?"
+        },
+        "monumentnummer": {
+          "type": "string",
+          "description": "Nummer van een monument, alleen van toepassing bij Rijksmonumenten."
+        },
+        "typeMonument": {
+          "type": "string",
+          "description": "Categorisering van de wijze waarop het object monumentaal is."
+        }
+      }
+    },
+    "Leiding": {
+      "title": "Leiding",
+      "description": "Een geheel van geleiders of een ruimte die voorzien is van één ommanteling en bestemd is voor transport van materie, data en/of energie.",
+      "type": "object",
+      "properties": {
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "diameter": {
+          "type": "integer",
+          "description": "De afmeting van de middellijn van het beheerobject."
+        },
+        "geoNauwkeurigheidXY": {
+          "type": "integer",
+          "description": "Indicatie van de nauwkeurigheid in horizontaal vlak (x,y) waarmee de geometrie van de ligging van de leiding is aangegeven. De nauwkeurig-heid is minimaal +/– 1 meter.Default wordt er niets vermeld. Indien nauwkeuriger dan +/– 1 meter kan men dat aangeven.\nEenheid: mm"
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "materiaal": {
+          "type": "string",
+          "description": "Lijst met materialen waaruit het beheerobject opgebouwd is."
+        },
+        "themaIMKL": {
+          "type": "string",
+          "description": "Het thema geeft aan welk type leiding het betreft en welke functie de leidingen hebben. Bijvoorbeeld datatransport, gas lage druk, laagspanning, riool etc. Gekozen kan worden uit een lijst van thema’s (zie paragraaf 6.4.21).Opmerking: Signaleringskabels die data vervoeren vallen onder datatrans-port.\nToelichting: Collectie van leidingen binnen een gebied van eenzelfde thema en van één beheerder"
+        },
+        "modelnaam": {
+          "type": "string",
+          "description": "Naam van een model of type van een objecttype."
+        },
+        "ontgravingsmethode": {
+          "type": "string",
+          "description": "Aanduiding voor de methode die gehanteerd is voor het aanleggen of plaatsen van een leiding of kabel."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        }
+      }
+    },
+    "Leidingelement": {
+      "title": "Leidingelement",
+      "description": "Een object dat bij een leiding behoort.",
+      "type": "object",
+      "properties": {
+        "afwijkendeDieptelegging": {
+          "type": "integer",
+          "description": "Afwijking van de gangbare dieptelegging voor een leiding van dit thema.Wordt alleen opgenomen indien er sprake is van een legging die afwijkt van de gangbare legging voor dit thema. Aangegeven wordt of de diepte tov NAP of Maaiveld gerefereerd is. Voor het thema ‘Riool vrij verval’ is er geen sprake van een gangbare dieptelegging. De gerealiseerde dieptelegging kan echter wel met het attribuut AfwijkendeDieptelegging worden opgenomen.\nEenheid: m"
+        },
+        "diepte": {
+          "type": "integer",
+          "description": "Diepte van het beheerobject t.o.v. maaiveld.\nEenheid: m"
+        },
+        "geoNauwkeurigheidXY": {
+          "type": "integer",
+          "description": "Indicatie van de nauwkeurigheid in horizontaal vlak (x,y) waarmee de geometrie van de ligging van de leiding is aangegeven. De nauwkeurig-heid is minimaal +/– 1 meter.Default wordt er niets vermeld. Indien nauwkeuriger dan +/– 1 meter kan men dat aangeven.\nEenheid: mm"
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "leverancier": {
+          "type": "string",
+          "description": "Leverancier van het beheerobject."
+        },
+        "themaIMKL": {
+          "type": "string",
+          "description": "Het thema geeft aan welk type leiding het betreft en welke functie de leidingen hebben. Bijvoorbeeld datatransport, gas lage druk, laagspanning, riool etc. Gekozen kan worden uit een lijst van thema’s (zie paragraaf 6.4.21).Opmerking: Signaleringskabels die data vervoeren vallen onder datatrans-port.\nToelichting: Collectie van leidingen binnen een gebied van eenzelfde thema en van één beheerder"
+        }
+      }
+    },
+    "Mast": {
+      "title": "Mast",
+      "description": "Hoge draagconstructie voor een installatie of het transport van energie en elektromagnetische straling.",
+      "type": "object",
+      "properties": {
+        "antiGraffitiVoorziening": {
+          "type": "boolean",
+          "description": "Beschermlaag die er voor zorgt dat het mogelijk is om graffiti en/of stickers eenvoudig te verwijderen zonder beschadiging van de ondergrond."
+        },
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "indicatieOpen": {
+          "type": "boolean",
+          "description": "Geeft aan of de constructie van een object al dan niet open is."
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "maaiveldhoogte": {
+          "type": "integer",
+          "description": "Hoogte van het maaiveld (van toepassing bij een ondergronds object)."
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Een maat voor de grootte van het beheerobject, mits mogelijk overname van BGT|IMGeo."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "verfoppervlakte": {
+          "type": "integer",
+          "description": "Oppervlakte van het onderdeel dat geverfd moeten worden."
+        },
+        "soortMast": {
+          "type": "string",
+          "description": "Nadere typering van Mast conform de IMBOR-objecttypen."
+        }
+      }
+    },
+    "Meubilair": {
+      "title": "Meubilair",
+      "description": "De verzameling van ruimtelijke objecten ter inrichting van de openbare ruimte of terreinen.\nEen ruimtelijk object ter inrichting van de openbare ruimte.",
+      "type": "object",
+      "properties": {
+        "bouwjaar": {
+          "type": "integer",
+          "description": "Bouwjaar van het object. Deze kan afwijken van het jaar van aanleg, bijvoorbeeld wanneer een beheerobject hergebruikt wordt.\nEenheid: Jaartal"
+        },
+        "datumAanschaf": {
+          "type": "string",
+          "format": "date",
+          "description": "Aanschafdatum van een object.\nEenheid: mmddyyyy"
+        },
+        "diameter": {
+          "type": "integer",
+          "description": "Diameter van het beheerobject.\nEenheid: mm"
+        },
+        "fabrikant": {
+          "type": "string",
+          "description": "Fabrikant van het beheerobject."
+        },
+        "installateur": {
+          "type": "string",
+          "description": "Naam van de installateur."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "jaarPraktischEinde": {
+          "type": "integer",
+          "description": "Jaar dat een wegobject in de praktijk aan het einde van haar levensduur is.\nEenheid: Jaartal"
+        },
+        "kleur": {
+          "type": "string",
+          "description": "Kwalitatieve aanduiding voor de golflengtes van het licht dat het object weerkaatst."
+        },
+        "kwaliteitsniveauActueel": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "Aanduiding van het actuele kwaliteitsniveau  (na schouwen of inspecteren) conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "kwaliteitsniveauGewenst": {
+          "type": "string",
+          "description": "Aanduiding van het gewenste kwaliteitsniveau conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "leverancier": {
+          "type": "string",
+          "description": "Leverancier van het beheerobject."
+        },
+        "meubilairMateriaal": {
+          "type": "string",
+          "description": "Mogelijkheid om bij Meubilair aan te geven uit welke materialen het object opgebouwd is."
+        },
+        "model": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Naam van een model of type van een beheerobject (bijvoorbeeld een pomp)."
+        },
+        "prijsAanschaf": {
+          "type": "number",
+          "description": "Aanschafprijs van het objecttype.\nEenheid: â‚¬"
+        },
+        "typeFundering": {
+          "type": "string",
+          "description": "Keuze uit lijst met funderingen van het beheerobject. Van toepassing bij wegobjecten en grassportvelden.\nToelichting: Deze waarde wordt opgenomen bij beheerobjecten waar de fundering van belang is. Bij beheerobjecten van het type ´gras- en kruidachtigen´ gaat het o.a. om sport- en evenemententerreinen."
+        },
+        "typePlaat": {
+          "type": "boolean",
+          "description": "Aanduiding voor de aanwezigheid van een typeplaat."
+        }
+      }
+    },
+    "Overbrugging": {
+      "title": "Overbrugging",
+      "description": "Kunstwerk dat een beweegbare of vaste verbinding tussen twee punten betreft, die door water, een weg of anderszins gescheiden zijn, bestaande uit een brugdek/-bak met landhoofden en veelal gesteund door pijlers.",
+      "type": "object",
+      "properties": {
+        "maximaalToelaatbaarVoertuiggewicht": {
+          "type": "integer",
+          "description": "Aanduiding voor de zwaarst toegestane massa van een weggebruiker die het overbruggingsobject betreedt."
+        },
+        "referentieZwaarsteVoertuig": {
+          "type": "integer",
+          "description": "Referentie voor het gewicht van het zwaarst bekende voertuig dat is gepasseerd over het overbruggingsobject."
+        },
+        "draagvermogen": {
+          "type": "integer",
+          "description": "De capaciteit van het overbruggingsobject massa te ondersteunen."
+        },
+        "maximaleAsbelasting": {
+          "type": "integer",
+          "description": "Aanduiding voor de zwaarst toegestane de last die door elke as van een rij- of voertuig wordt gedragen die het overbruggingsobject betreedt."
+        },
+        "maximaleOverspanning": {
+          "type": "integer",
+          "description": "Aanduiding voor de langste horizontale vrije ruimte tussen de steunpunten van een overbruggingsobject."
+        },
+        "overbruggingsobjectMateriaal": {
+          "type": "string",
+          "description": "Mogelijkheid om bij een Overbruggingsobject aan te geven uit welke materialen het object opgebouwd is."
+        },
+        "aantalOverspanningen": {
+          "type": "integer",
+          "description": "De hoeveelheid ruimtes die door een dragend constructiedeel wordenoverbrugd als onderdeel van het object."
+        },
+        "modaliteit": {
+          "type": "string",
+          "description": "Verkeersdeelnemers, of vervoermiddel, die gebruik maakt van of zich voortbeweegt over het object."
+        }
+      }
+    },
+    "Paal": {
+      "title": "Paal",
+      "description": "Langwerpig stuk hout, ijzer, steen enz., dat in de grond staat.",
+      "type": "object",
+      "properties": {
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "kwaliteitsniveauActueel": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "Aanduiding van het actuele kwaliteitsniveau  (na schouwen of inspecteren) conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "kwaliteitsniveauGewenst": {
+          "type": "string",
+          "description": "Aanduiding van het gewenste kwaliteitsniveau conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "materiaal": {
+          "type": "string",
+          "description": "Lijst met materialen waaruit het beheerobject opgebouwd is."
+        },
+        "botsklasse": {
+          "type": "string",
+          "description": "Botsclassificatie van de paal."
+        },
+        "botsvriendelijk": {
+          "type": "boolean",
+          "description": "Aanduiding of een object qua structuur, opbouw of materiaal goed bestand is tegen botsingen."
+        },
+        "masttopdiameter": {
+          "type": "integer",
+          "description": "Diameter van de top van de mast."
+        },
+        "oppervlaktebehandeling": {
+          "type": "string",
+          "description": "Aanduiding voor de wijze waarop het oppervlak van het object behandeld is tegen externe invloeden."
+        },
+        "typenummer": {
+          "type": "string",
+          "description": "Leverancierspecifieke aanduiding van het object in de vorm van een nummer."
+        },
+        "soortPaal": {
+          "type": "string",
+          "description": "Nadere typering van Paal conform de IMBOR-objecttypen."
+        }
+      }
+    },
+    "Put": {
+      "title": "Put",
+      "description": "Gegraven of geboorde kokervormige diepte waarin zich (vloei)stoffen bevinden.",
+      "type": "object",
+      "properties": {
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "diameter": {
+          "type": "integer",
+          "description": "De afmeting van de middellijn van het beheerobject."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "materiaal": {
+          "type": "string",
+          "description": "Lijst met materialen waaruit het beheerobject opgebouwd is."
+        },
+        "vorm": {
+          "type": "string",
+          "description": "Kwalitatieve aanduiding van de contouren van een beheerobject."
+        },
+        "wanddikte": {
+          "type": "integer",
+          "description": "Dikte van de wand van het object."
+        },
+        "modelnaam": {
+          "type": "string",
+          "description": "Naam van een model of type van een objecttype."
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Een maat voor de grootte van het beheerobject, mits mogelijk overname van BGT|IMGeo."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "verdektePut": {
+          "type": "boolean",
+          "description": "Rioolput waarvan de bovenzijde niet zichtbaar is."
+        },
+        "verdieptePut": {
+          "type": "boolean",
+          "description": "Aanduiding of er sprake is van een dieper gelegen put."
+        },
+        "zettingsgevoeligheid": {
+          "type": "string",
+          "description": "De indicatie van de mate waarop de ondergrond of bodem samendrukking ondervindt onder invloed van belasting. Dit gebeurt ook wel geleidelijk en min of meer gelijkmatig."
+        },
+        "soortPut": {
+          "type": "string",
+          "description": "Nadere typering van Put conform de IMBOR-objecttypen."
+        }
+      }
+    },
+    "Scheiding": {
+      "title": "Scheiding",
+      "description": "Kunstmatig obstakel met een werende functie.",
+      "type": "object",
+      "properties": {
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Een maat voor de grootte van het beheerobject, mits mogelijk overname van BGT|IMGeo."
+        },
+        "scheidingMateriaal": {
+          "type": "string",
+          "description": "Mogelijkheid om bij een Scheiding aan te geven uit welke materialen het object opgebouwd is."
+        },
+        "bouwjaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object gebouwd is. Deze kan afwijken van het jaar van aanleg, bijvoorbeeld wanneer een beheerobject hergebruikt wordt."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "verfoppervlakte": {
+          "type": "integer",
+          "description": "Oppervlakte van het onderdeel dat geverfd moeten worden."
+        },
+        "soortScheiding": {
+          "type": "string",
+          "description": "Nadere typering van Scheiding conform de IMBOR-objecttypen."
+        }
+      }
+    },
+    "Terreindeel": {
+      "title": "Terreindeel",
+      "description": "Kleinste functioneel onafhankelijk stukje van een terrein, dat er binnen het objecttype Terrein van NEN 3610 wordt onderscheiden, met of zonder aaneengesloten vegetatie.",
+      "type": "object",
+      "properties": {
+        "breedte": {
+          "type": "integer",
+          "description": "Breedte van het beheerobject.\nEenheid: m"
+        },
+        "cultuurhistorischWaardevol": {
+          "type": "string",
+          "description": "Aanduiding voor een gebied of plek welke cultuurhistorisch waardevol is, wordt toegepast bij terreindelen en groenobjecten\n op basis van een cultuurhistorische waardekaart."
+        },
+        "herplantplicht": {
+          "type": "boolean",
+          "description": "Aanduiding of er in het kader van de Wet Natuurbescherming sprake is van een herplantplicht."
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Oppervlakte van het  beheerobject, overname van BGT/IMGeo.\nEenheid: m2"
+        },
+        "opTalud": {
+          "type": "boolean",
+          "description": "Aanduiding of het beheerobject wel of niet op een hellend vlak ligt. De taludsteilte wordt apart geregistreerd. Overname uit BGT-object"
+        },
+        "percentageLoofbos": {
+          "type": "integer",
+          "description": "Percentage loofbos (t.o.v. naaldbos) binnen een gemengd bos.\nEenheid: %"
+        },
+        "terreindeelSoortnaam": {
+          "type": "string",
+          "description": "Beschrijving van één of meerdere soortnamen binnen het objecttype Terreindeel (Gemengd bos, loofbos en naaldbos)."
+        },
+        "type": {
+          "type": "string",
+          "description": "Typering van het beheerobject."
+        },
+        "typeBewerking": {
+          "type": "string",
+          "description": "Wijze waarop een beheerobject verwerkt wordt (handmatig of machinaal)."
+        },
+        "typePlus": {
+          "type": "string",
+          "description": "Nadere typering van het type beheerobject."
+        },
+        "typePlus2": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Extra typering van het beheerobject, nadere typering van type gedetailleerd."
+        }
+      }
+    },
+    "Tunnelobject": {
+      "title": "Tunnelobject",
+      "description": "Onderdeel van een kunstmatig aangelegde, kokervormige onderdoorgang dat essentieel is voor de constructie.",
+      "type": "object",
+      "properties": {
+        "aanleghoogte": {
+          "type": "integer",
+          "description": "Hoogte van het beheerobject t.o.v. NAP in meters.\nEenheid: m"
+        },
+        "aantalTunnelbuizen": {
+          "type": "integer",
+          "description": "Aantal tunnelbuizen binnen een tunnel.\nEenheid: Aantal"
+        },
+        "breedte": {
+          "type": "integer",
+          "description": "Breedte van het beheerobject.\nEenheid: m"
+        },
+        "doorrijbreedte": {
+          "type": "integer",
+          "description": "Doorrijbreedte onder een overbrugging of in een tunnelobject.\nEenheid: m"
+        },
+        "doorrijhoogte": {
+          "type": "integer",
+          "description": "Doorrijhoogte onder een overbrugging of in een tunnelobject.\nEenheid: m"
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "Hoogte van het beheerobject in meters.\nEenheid: m"
+        },
+        "jaarConserveren": {
+          "type": "integer",
+          "description": "Jaar waarin schade(s) aan het beheerobject is geconserveerd.\nEenheid: Jaartal\nToelichting: Conserveren valt onder het ‘klein onderhoud’. Door de slechte plekken in de verharding te repareren of te conserveren, wordt de spreiding in de kwaliteit op het weg- vakonderdeel geringer. De levensduur van de verharding over het gehele wegvakonderdeel wordt hiermee verlengd."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "Lengte van het beheerobject.\nEenheid: m"
+        },
+        "leverancier": {
+          "type": "string",
+          "description": "Leverancier van het beheerobject."
+        },
+        "objectnaam": {
+          "type": "string",
+          "maxLength": 255,
+          "description": "Naam van het beheerobject."
+        },
+        "objectnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Nummer van het beheerobject, door de organisatie zelf in te delen."
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Oppervlakte van het  beheerobject, overname van BGT/IMGeo.\nEenheid: m2"
+        },
+        "tunnelobjectMateriaal": {
+          "type": "string",
+          "description": "Mogelijkheid om bij een Tunnelobject aan te geven uit welke materialen het object opgebouwd is."
+        }
+      }
+    },
+    "Vegetatieobject": {
+      "title": "Vegetatieobject",
+      "description": "Solitaire vorm van begroeiing of een lijn- of vlakvormige groep gelijksoortige begroeiingsobjecten met een beperkte omvang.",
+      "type": "object",
+      "properties": {
+        "kwaliteitsniveauActueel": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "Aanduiding van het actuele kwaliteitsniveau  (na schouwen of inspecteren) conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "kwaliteitsniveauGewenst": {
+          "type": "string",
+          "description": "Aanduiding van het gewenste kwaliteitsniveau conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "soortnaam": {
+          "type": "string",
+          "description": "Aanduiding voor de geslachtsnaam en soortaanduiding van het object of van de soorten die binnen het object voorkomen. Het kan hierbij om zowel flora als fauna gaan."
+        },
+        "typeStandplaatsPlus": {
+          "type": "string",
+          "description": "Nadere aanduiding voor het Groen- of Wegobject waarbinnen de boom staat."
+        },
+        "bereikbaarheidGedetailleerd": {
+          "type": "string",
+          "description": "Mogelijkheid om één of meerdere opties voor het detailleren van de bereikbaarheid toe te voegen bij een objecttype."
+        },
+        "soortVegetatieobject": {
+          "type": "string",
+          "description": "Nadere typering van Vegetatieobject conform de IMBOR-objecttypen."
+        }
+      }
+    },
+    "Verhardingsobject": {
+      "title": "Verhardingsobject",
+      "description": "Verharde lagen van een weglichaam, speel- en sportondergronden en onbegroeid terreindelen inclusief de fundering.",
+      "type": "object",
+      "properties": {
+        "aanleghoogte": {
+          "type": "integer",
+          "description": "Hoogte van het beheerobject t.o.v. NAP in meters.\nEenheid: m"
+        },
+        "aanOfVrijliggend": {
+          "type": "string",
+          "description": "Aanduiding voor fietspaden en voetpaden bij objecttype Verharding of deze vrijliggend of aanliggend zijn."
+        },
+        "aantalDeklagen": {
+          "type": "integer",
+          "description": "Aantal deklagen bij asfaltverharding."
+        },
+        "aantalOnderlagen": {
+          "type": "integer",
+          "description": "Aantal onderlagen bij asfaltverharding."
+        },
+        "aantalTussenlagen": {
+          "type": "integer",
+          "description": "Aantal tussenlagen bij asfaltverharding."
+        },
+        "afmeting": {
+          "type": "string",
+          "description": "Aanduiding voor de afmeting van een object in lengte, breedte en hoogte."
+        },
+        "belasting": {
+          "type": "string",
+          "description": "Gemiddelde verkeersbelasting van de verharding. De huidige tabel wegtypen uit publ. 146/147 (Wegtype bestaand) is in feite een combinatie tussen de 'wegcategorie' en de belasting. Deze tabel gaat waarschijnlijk verdwijnen. Vooruitlopend daarop is 'Wegtype bestaand' verwerkt in twee nieuwe tabellen,  mede op basis van het CROW-project 'Differentiatie onderhoudsniveaus verhardingen', namelijk  in 'wegtype nieuw' en 'belasting'. Op basis van de bestaande wegtype indeling is een indeling in 3 belastingklassen te maken: zwaar, normaal (gemiddeld), licht\nToelichting: Conform concept-publicatie ´Onderbouwing en differentiatie onderhoudsniveaus weginfrastructuur´"
+        },
+        "bergendVermogen": {
+          "type": "integer",
+          "description": "De hoeveelheid afvalwater die in de voorziening kan worden geborgen.\nEenheid: m3"
+        },
+        "BGTFysiekVoorkomen": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van het ´fysieke voorkomen´ van het beheerobject zoals dat in BGT-IMGeo is vastgelegd. Overname van het bovenliggende BGT/IMGeo-object"
+        },
+        "breedte": {
+          "type": "integer",
+          "description": "Breedte van het beheerobject.\nEenheid: m"
+        },
+        "dikteConstructie": {
+          "type": "integer",
+          "description": "Aanduiding van de dikte van de gehele constructie in millimeters inclusief de deklaag van het wegobject.\nEenheid: mm"
+        },
+        "draagkrachtig": {
+          "type": "boolean",
+          "description": "Met draagkrachtig wordt bedoeld dat voertuigen niet meer dan 20 mm mogen insporen. (alleen voor bermen)"
+        },
+        "formaat": {
+          "type": "string",
+          "description": "Aanduiding voor het formaat van elementenverharding."
+        },
+        "fysiekVoorkomenIMGeo": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van het ´fysieke voorkomen-plus´ van het beheerobject zoals dat in IMGeo is vastgelegd. Overname uit IMGeo-object"
+        },
+        "geluidsreducerend": {
+          "type": "boolean",
+          "description": "Wegdek dat een geluidsreducerend effect heeft."
+        },
+        "jaarConserveren": {
+          "type": "integer",
+          "description": "Jaar waarin schade(s) aan het beheerobject is geconserveerd.\nEenheid: Jaartal\nToelichting: Conserveren valt onder het ‘klein onderhoud’. Door de slechte plekken in de verharding te repareren of te conserveren, wordt de spreiding in de kwaliteit op het weg- vakonderdeel geringer. De levensduur van de verharding over het gehele wegvakonderdeel wordt hiermee verlengd."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "jaarPraktischEinde": {
+          "type": "integer",
+          "description": "Jaar dat een wegobject in de praktijk aan het einde van haar levensduur is.\nEenheid: Jaartal"
+        },
+        "kleur": {
+          "type": "string",
+          "description": "Kwalitatieve aanduiding voor de golflengtes van het licht dat het object weerkaatst."
+        },
+        "kwaliteitsniveauActueel": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "Aanduiding van het actuele kwaliteitsniveau  (na schouwen of inspecteren) conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "kwaliteitsniveauGewenst": {
+          "type": "string",
+          "description": "Aanduiding van het gewenste kwaliteitsniveau conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "Lengte van het beheerobject.\nEenheid: m"
+        },
+        "lengteKunstgras": {
+          "type": "string",
+          "description": "Aanduiding voor de lengte van het kunstgras.\nEenheid: mm"
+        },
+        "lengteVoegen": {
+          "type": "integer",
+          "description": "Alleen bij cementbeton, de lengte van de voegen in meters op het wegobject.\nEenheid: m"
+        },
+        "levensduur": {
+          "type": "integer",
+          "description": "Levensduur van het beheerobject.\nEenheid: Aantal"
+        },
+        "materiaal": {
+          "type": "string",
+          "description": "Lijst met materialen waaruit het beheerobject opgebouwd is."
+        },
+        "maximaleValhoogte": {
+          "type": "integer",
+          "description": "De maximale valhoogte van een speeltoestel is de hoogte waarbij het risico van een val aanvaardbaar wordt geacht. Hoe hoger het toestel, des te hoger moet de maximale valhoogte van het bodemmateriaal zijn. De maximale valhoogtes van de natuurlijke bodemmaterialen zijn gebaseerd op de Europese norm EN 1177. De maximale valhoogtes van de overige materialen zijn gebaseerd op testrapporten van leveranciers.\nEenheid: m"
+        },
+        "omtrek": {
+          "type": "integer",
+          "description": "Omtrek van het beheerobject.\nEenheid: m"
+        },
+        "ondergrondcode": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "Code van een valdempende ondergrond."
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Oppervlakte van het  beheerobject, overname van BGT/IMGeo.\nEenheid: m2"
+        },
+        "opTalud": {
+          "type": "boolean",
+          "description": "Aanduiding of het beheerobject wel of niet op een hellend vlak ligt. De taludsteilte wordt apart geregistreerd. Overname uit BGT-object"
+        },
+        "plaatsorientatie": {
+          "type": "string",
+          "description": "Positie van het wegobject binnen het wegvak."
+        },
+        "prijsAanschaf": {
+          "type": "number",
+          "description": "Aanschafprijs van het objecttype.\nEenheid: â‚¬"
+        },
+        "soortVoeg": {
+          "type": "string",
+          "description": "Aanduiding voor het soort voeg (plaatsing) in het Verhardingsobject."
+        },
+        "toelichtingGemengdeBestrating": {
+          "type": "string",
+          "maxLength": 255,
+          "description": "Mogelijkheid om aan te geven bij gemengde bestrating welke elementenverharding er gebruikt is."
+        },
+        "type": {
+          "type": "string",
+          "description": "Typering van het beheerobject."
+        },
+        "typeConstructie": {
+          "type": "string",
+          "description": "Aanduiding van de zwaarte van de constructie van het beheerobject."
+        },
+        "typeFundering": {
+          "type": "string",
+          "description": "Keuze uit lijst met funderingen van het beheerobject. Van toepassing bij wegobjecten en grassportvelden.\nToelichting: Deze waarde wordt opgenomen bij beheerobjecten waar de fundering van belang is. Bij beheerobjecten van het type ´gras- en kruidachtigen´ gaat het o.a. om sport- en evenemententerreinen."
+        },
+        "typePlus": {
+          "type": "string",
+          "description": "Nadere typering van het type beheerobject."
+        },
+        "typePlus2": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Extra typering van het beheerobject, nadere typering van type gedetailleerd."
+        },
+        "typeRijstrook": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "Begrensd gedeelte van de rijbaan dat voldoende breed is voor een rij van het voor dat gedeelte bestemde verkeer."
+        },
+        "typeVoeg": {
+          "type": "string",
+          "description": "Aanduiding van het type voeg. Naad of opening tussen twee aansluitende gedeelten van een of meer constructies"
+        },
+        "typeVoegvulling": {
+          "type": "string",
+          "description": "Aanduiding van het type voegvulling."
+        },
+        "vegen": {
+          "type": "string",
+          "description": "Aanduiding voor het wel of niet vegen een Verharding-object."
+        },
+        "verhardingsobjectConstructielaag": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Via een gekoppeld subobjecttype VerhardingsobjectConstructielaag is het mogelijk om de constructielagen van een verhardingsobject vast te leggen. Van elke constructielaag kunnen de volgende attributen vastgelegd worden: Laagnummer, Constructielaagsoort (deklaag, tussenlaag, onderlaag, fundering, ondergrond, wapening, dek (van een brug of een viaduct) Materiaalsoort,  TypeTeerhoudend, Dikte en Plaatsingsdatum (jaar van aanleg)."
+        },
+        "modaliteit": {
+          "type": "string",
+          "description": "Verkeersdeelnemers, of vervoermiddel, die gebruik maakt van of zich voortbeweegt over het object."
+        },
+        "verhardingsobjectRand": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "Mogelijkheid om de randen van een verharding als (hulp)objecttype te registreren."
+        },
+        "verhoogdeLigging": {
+          "type": "boolean",
+          "description": "Aanduiding voor een wegobject met een verhoogde ligging t.o.v. de rijbaan."
+        },
+        "vulmateriaalKunstgras": {
+          "type": "string",
+          "description": "Vulmateriaal van het kunstgrasveld."
+        },
+        "waterdoorlatendheid": {
+          "type": "string",
+          "description": "Waterdoorlatendheid betreft de aanwezigheid van infiltratiebestrating. Dit is een vorm van bestrating die waterdoorlatend en waterpasserend is. Bij infiltratiebestrating loopt water niet meer via kolken in het riool, maar door (waterdoorlatend) of langs (waterpasserend) de bestrating de grond in."
+        },
+        "wegcategorieDV": {
+          "type": "string",
+          "description": "Classificatie van een weg naar verkeersfunctie binnen het totale netwerk van wegen, die als zodanig voor de weggebruiker goed herkenbaar zijn."
+        },
+        "wegcategorieDVPlus": {
+          "type": "string",
+          "description": "Nadere aanduiding van de classificatie van een weg naar verkeersfunctie binnen het totale netwerk van wegen, die als zodanig voor de weggebruiker goed herkenbaar zijn."
+        },
+        "wegnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Aanduiding van de weg, bijvoorbeeld N3 voor een provinciale weg."
+        },
+        "wegtypeBestaand": {
+          "type": "string",
+          "description": "Indeling in wegtypen conform de CROW Systematiek Wegbeheer.\nToelichting: Indeling in 7 wegtypen. Deze indeling gaat herzien worden. Als voorbereiding daarop zijn de beheerkenmerken ´wegtype nieuw´ en ´belasting´ opgenomen, conform concept-publicatie ´Onderbouwing en differentiatie onderhoudsniveaus weginfrastructuur´. Deze twee kenmerken zijn een splitsing van de bestaande tabel ´wegtypen´."
+        },
+        "wegvaknummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Overname van het wegvaknummer uit vorige indeling."
+        }
+      }
+    },
+    "Verlichtingsobject": {
+      "title": "Verlichtingsobject",
+      "description": "Paal of mast waaraan openbare verlichting is bevestigd.",
+      "type": "object",
+      "properties": {}
+    },
+    "Waterinrichtingsobject": {
+      "title": "Waterinrichtingsobject",
+      "description": "Een ruimtelijk object ter inrichting van het water.",
+      "type": "object",
+      "properties": {
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "jaarConserveren": {
+          "type": "integer",
+          "description": "Jaar waarin schade(s) aan het beheerobject is geconserveerd.\nEenheid: Jaartal\nToelichting: Conserveren valt onder het ‘klein onderhoud’. Door de slechte plekken in de verharding te repareren of te conserveren, wordt de spreiding in de kwaliteit op het weg- vakonderdeel geringer. De levensduur van de verharding over het gehele wegvakonderdeel wordt hiermee verlengd."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "kwaliteitsniveauActueel": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "Aanduiding van het actuele kwaliteitsniveau  (na schouwen of inspecteren) conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "kwaliteitsniveauGewenst": {
+          "type": "string",
+          "description": "Aanduiding van het gewenste kwaliteitsniveau conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "materiaal": {
+          "type": "string",
+          "description": "Lijst met materialen waaruit het beheerobject opgebouwd is."
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Een maat voor de grootte van het beheerobject, mits mogelijk overname van BGT|IMGeo."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "modelnaam": {
+          "type": "string",
+          "description": "Naam van een model of type van een objecttype."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "soortWaterinrichtingsobject": {
+          "type": "string",
+          "description": "Nadere typering van Waterinrichtingsobject conform de IMBOR-objecttypen."
+        }
+      }
+    },
+    "Waterobject": {
+      "title": "Waterobject",
+      "description": "Kleinste functioneel onafhankelijk stukje water met gelijkblijvende, homogene eigenschappen en relaties dat er binnen het objecttype Water van NEN 3610 wordt onderscheiden en dat permanent met water bedekt is. (imgeo.geostandaarden.nl)",
+      "type": "object",
+      "properties": {
+        "breedte": {
+          "type": "integer",
+          "description": "Breedte van het beheerobject.\nEenheid: m"
+        },
+        "folie": {
+          "type": "boolean",
+          "description": "Aanduiding voor de aanwezigheid van folie."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "Hoogte van het beheerobject in meters.\nEenheid: m"
+        },
+        "infiltrerendOppervlak": {
+          "type": "integer",
+          "description": "Eenheid: m2"
+        },
+        "infiltrerendVermogen": {
+          "type": "integer",
+          "description": "Eenheid: m3"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "Lengte van het beheerobject.\nEenheid: m"
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Oppervlakte van het  beheerobject, overname van BGT/IMGeo.\nEenheid: m2"
+        },
+        "porositeit": {
+          "type": "integer",
+          "description": "De mate van doorlaatbaarheid.\nEenheid: %"
+        },
+        "streefdiepte": {
+          "type": "integer",
+          "description": "Streefdiepte van het vaarwater.\nEenheid: m NAP"
+        },
+        "type": {
+          "type": "string",
+          "description": "Typering van het beheerobject."
+        },
+        "typePlus": {
+          "type": "string",
+          "description": "Nadere typering van het type beheerobject."
+        },
+        "typePlus2": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Extra typering van het beheerobject, nadere typering van type gedetailleerd."
+        },
+        "typeVaarwater": {
+          "type": "string",
+          "description": "Belang van het vaarwater waarover de brug ligt."
+        },
+        "typeWaterplant": {
+          "type": "string",
+          "description": "Aanduiding voor het type waterplanten  binnen het waterobject."
+        },
+        "uitstroomniveau": {
+          "type": "integer",
+          "description": "Hoogte waarop het water uitstroomt.\nEenheid: m NAP"
+        },
+        "vaarwegtraject": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Naam van het vaarwegtraject."
+        },
+        "vorm": {
+          "type": "string",
+          "description": "Vorm van een beheerobject."
+        },
+        "waternaam": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Identiciatie van de waterloop of watervlakte onder de brug."
+        },
+        "waterpeil": {
+          "type": "integer",
+          "description": "Gemiddeld waterpeil.\nEenheid: m NAP"
+        },
+        "waterpeilWinter": {
+          "type": "integer",
+          "description": "Gemiddeld waterpeil in de winter.\nEenheid: m NAP"
+        },
+        "waterpeilZomer": {
+          "type": "integer",
+          "description": "Gemiddeld waterpeil in de zomer.\nEenheid: m NAP"
+        },
+        "waterplanten": {
+          "type": "boolean",
+          "description": "Aanduiding voor de aanwezigheid van waterplanten  binnen het waterobject."
+        }
+      }
+    },
+    "Weginrichtingsobject": {
+      "title": "Weginrichtingsobject",
+      "description": "Een object dat dient voor de inrichting van de openbare weg.",
+      "type": "object",
+      "properties": {
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "jaarConserveren": {
+          "type": "integer",
+          "description": "Jaar waarin schade(s) aan het beheerobject is geconserveerd.\nEenheid: Jaartal\nToelichting: Conserveren valt onder het ‘klein onderhoud’. Door de slechte plekken in de verharding te repareren of te conserveren, wordt de spreiding in de kwaliteit op het weg- vakonderdeel geringer. De levensduur van de verharding over het gehele wegvakonderdeel wordt hiermee verlengd."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "kwaliteitsniveauActueel": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "Aanduiding van het actuele kwaliteitsniveau  (na schouwen of inspecteren) conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "kwaliteitsniveauGewenst": {
+          "type": "string",
+          "description": "Aanduiding van het gewenste kwaliteitsniveau conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "materiaal": {
+          "type": "string",
+          "description": "Lijst met materialen waaruit het beheerobject opgebouwd is."
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "Een maat voor de grootte van het beheerobject, mits mogelijk overname van BGT|IMGeo."
+        },
+        "modelnaam": {
+          "type": "string",
+          "description": "Naam van een model of type van een objecttype."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "soortWeginrichtingsobject": {
+          "type": "string",
+          "description": "Nadere typering van Weginrichtingsobject conform de IMBOR-objecttypen."
+        }
+      }
+    },
+    "IMGeoObject": {
+      "title": "IMGeoObject",
+      "description": "Abstractie van een fenomeen in de werkelijkheid, dat direct of indirect is geassocieerd met een locatie relatief ten opzichte van de aarde. [NEN 3610:2011]",
+      "type": "object",
+      "properties": {
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "identificatie": {
+          "type": "string"
+        },
+        "geometrieSoort": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Constructie": {
+      "title": "Constructie",
+      "description": "Gebouwd object dat direct of indirect met de bodem is verbonden en bedoeld is om ter plaatse te functioneren.",
+      "type": "object",
+      "properties": {
+        "aanleghoogte": {
+          "type": "integer",
+          "description": "Hoogte van het beheerobject t.o.v. NAP in meters."
+        },
+        "primaireKleur": {
+          "type": "string",
+          "description": "Primaire kleur van het object."
+        },
+        "typeConservering": {
+          "type": "string",
+          "description": "Aanduiding voor de wijze waarop het object geconserveerd is."
+        }
+      }
+    },
+    "GeoObject": {
+      "title": "GeoObject",
+      "description": "Een fenomeen in de werkelijkheid dat direct of indirect is geassocieerd met een locatie relatief ten opzichte van de aarde.",
+      "type": "object",
+      "properties": {
+        "geometrie": {
+          "type": "string",
+          "description": "Een kenmerk waarmee de locatie van een object wordt vastgelegd."
+        },
+        "identificatieGeovoorziening": {
+          "type": "string",
+          "maxLength": 36,
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "description": "Unieke aanduiding van het object (GUID) in het systeem waarin de geometrie en geometrische basisgegevens beheerd worden."
+        },
+        "relatieveHoogteligging": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het beheerobject."
+        },
+        "status": {
+          "type": "string",
+          "description": "Toestandsaanduiding van het beheerobject in het inwinningsproces van de geometrie. Wordt gebruikt voor schets- en definitieve geometrie."
+        },
+        "locatieaanduiding": {
+          "type": "string",
+          "description": "Nadere specificatie van de locatie van het object aanvullend op de registratie van openbare ruimte en huisnummer."
+        }
+      }
+    },
+    "Paalconstructie": {
+      "title": "Paalconstructie",
+      "description": "Lage draagconstructie voor onder meer installaties of borden.",
+      "type": "object",
+      "properties": {
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "diameter": {
+          "type": "integer",
+          "description": "De afmeting van de middellijn van het beheerobject."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "vorm": {
+          "type": "string",
+          "description": "Kwalitatieve aanduiding van de contouren van een beheerobject."
+        },
+        "barcode": {
+          "type": "string",
+          "description": "Streepjescodering die bestaat uit een opeenvolging van lijnen die een code representeert die door een scanner gelezen kan worden. Afhankelijk van het coderingssysteem kan deze code uitsluitend uit cijfers bestaan, of uit een combinatie van cijfers, letter"
+        },
+        "modelnaam": {
+          "type": "string",
+          "description": "Naam van een model of type van een objecttype."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "verfoppervlakte": {
+          "type": "integer",
+          "description": "Oppervlakte van het onderdeel dat geverfd moeten worden."
+        },
+        "verplaatsbaar": {
+          "type": "boolean",
+          "description": "Aanduiding of het beheerobject verplaatst kan worden of vast met de aarde verbonden is."
+        },
+        "voetconstructie": {
+          "type": "string",
+          "description": "Constructie van de voet van een object."
+        }
+      }
+    },
+    "ReëelObject": {
+      "title": "ReëelObject",
+      "description": "Fysiek object (vormvast of niet-vormvast) dat in de werkelijkheid tastbaar en zichtbaar is (of kan zijn), door de mens gemaakt of natuurlijk ontstaan.",
+      "type": "object",
+      "properties": {
+        "nummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Nummer van het beheerobject, door de organisatie zelf in te delen."
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Naam van het beheerobject."
+        },
+        "beheerafspraak": {
+          "type": "string",
+          "description": "Attribuut voor het vermelden van aanvullende afspraken over het beheer van een object of voor het vermelden van specificaties van de beheersituatie van een object."
+        }
+      }
+    }
+  }
+}

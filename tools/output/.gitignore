@@ -1,0 +1,4 @@
+# Alleen de uitwisseling met GEMMA staat in git; alle andere uitvoer blijft lokaal.
+*
+!.gitignore
+!ggm_export_*.csv

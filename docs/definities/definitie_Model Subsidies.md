@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.6 |
     | created | 2019-11-28 15:38:12 |
-    | modified | 2025-03-27 15:28:35 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAPK\_702429CB\_A2F6\_4733\_BEB5\_341C672DF5EF |
     
 
@@ -53,7 +53,7 @@ Het model 'Model Subsidies' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2023-07-24 10:36:30 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_E403A215\_A367\_4eef\_8716\_075AF54388D0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -62,15 +62,16 @@ Het model 'Model Subsidies' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Betaalmoment
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | bedrag | Bedrag |  |
-| datum | Datum |  |
-| voorschot | boolean |  |
+| datum | Date |  |
+| voorschot | Boolean |  |
 
 
 
@@ -91,7 +92,7 @@ Attributen van objecttype Betaalmoment
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:40:55 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_20CA8283\_CE99\_455c\_BF4D\_EAE3DF41AE5B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -100,16 +101,17 @@ Attributen van objecttype Betaalmoment
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0ae46688-6cc8-4553-adc7-04b2ed7b8b8f](https://gemmaonline.nl/index.php/GEMMA/id-0ae46688-6cc8-4553-adc7-04b2ed7b8b8f) |
     | gemma_definitie | Een vantevoren bepaald tijdstip waarom een gegevensanalyse wordt uitgevoerd |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rapportagemoment
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datum | Date |  |
-| naam | AN200 |  |
-| omschrijving | text |  |
-| termijn | int | Termijn in dagen |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| termijn | Integer | Termijn in dagen |
 
 
 
@@ -130,7 +132,7 @@ Attributen van objecttype Rapportagemoment
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:42:13 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DA4F9850\_4CA0\_4508\_9D57\_F631BC30B360 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -139,14 +141,15 @@ Attributen van objecttype Rapportagemoment
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-60596f8e-1454-4ca8-9a31-64e7fc554815](https://gemmaonline.nl/index.php/GEMMA/id-60596f8e-1454-4ca8-9a31-64e7fc554815) |
     | gemma_definitie | Sector is de verzameling van werkzaamheden, gericht op de productie van bepaalde goederen en diensten. Het gaat hierbij niet alleen om activiteiten van het bedrijfsleven, maar ook om activiteiten van niet op winst gerichte instellingen en de overheid. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Sector
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -167,7 +170,7 @@ Attributen van objecttype Sector
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:58:19 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_FD701A55\_6865\_44aa\_9A73\_C46E02481796 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -176,7 +179,8 @@ Attributen van objecttype Sector
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1fe5c807-e9a7-4f44-a2b6-816341875d6e](https://gemmaonline.nl/index.php/GEMMA/id-1fe5c807-e9a7-4f44-a2b6-816341875d6e) |
     | gemma_definitie | Aan derden toegekende financiele middelen, bestemd voor het uitvoeren van bepaalde activiteiten |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q193219](http://www.wikidata.org/entity/Q193219) |
 
 Attributen van objecttype Subsidie
 
@@ -186,29 +190,29 @@ Attributen van objecttype Subsidie
 | deadlineIndiening | Date |  |
 | subsidiebedrag | Bedrag |  |
 | coFinanciering | Bedrag |  |
-| opmerkingen | Text |  |
-| status | AN80 |  |
+| opmerkingen | CharacterString |  |
+| status | CharacterString |  |
 | accountantscontrole | Boolean |  |
 | datumStart | Date |  |
 | datumEinde | Date |  |
 | datumVerzendingEindeafrekening | Date |  |
-| gerealiseerdeProjectkosten | Date |  |
+| gerealiseerdeProjectkosten | Bedrag |  |
 | hoogteSubsidie | Bedrag |  |
 | datumBehandeltermijn | Date |  |
 | datumSubsidievaststelling | Date |  |
 | subsidievaststellingBedrag | Bedrag |  |
 | ontvangenBedrag | Bedrag |  |
 | datumBewaartermijn | Date |  |
-| onderwerp | AN200 |  |
-| subsidiesoort | AN80 |  |
+| onderwerp | CharacterString |  |
+| subsidiesoort | CharacterString |  |
 | socialReturnVerplichting | Boolean |  |
 | socialReturnNagekomen | Boolean |  |
 | socialReturnBedrag | Bedrag |  |
 | verantwoordenOp | Date |  |
 | uitgaandeSubsidie | Boolean |  |
 | prestatiesubsidie | Boolean | Als Nee dan is het een stimuleringssubsidie<br>Alleen bij uitgaande subsidies, anders NULL! |
-| doelstelling | AN200 |  |
-| opmerkingenVoorschotten | Text |  |
+| doelstelling | CharacterString |  |
+| opmerkingenVoorschotten | CharacterString |  |
 
 
 
@@ -229,7 +233,7 @@ Attributen van objecttype Subsidie
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:39:05 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_26C0D33A\_B15A\_4256\_A5BF\_5382A4E03539 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -238,7 +242,8 @@ Attributen van objecttype Subsidie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4e5cd8a8-0110-4038-9b91-1f0562401398](https://gemmaonline.nl/index.php/GEMMA/id-4e5cd8a8-0110-4038-9b91-1f0562401398) |
     | gemma_definitie | Aanvraag voor een subsidie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subsidieaanvraag
 
@@ -248,7 +253,7 @@ Attributen van objecttype Subsidieaanvraag
 | aangevraagdBedrag | Bedrag |  |
 | ontvangstbevestiging | Date |  |
 | verwachteBeschikking | Date |  |
-| kenmerk | AN80 |  |
+| kenmerk | CharacterString |  |
 
 
 
@@ -269,7 +274,7 @@ Attributen van objecttype Subsidieaanvraag
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:39:58 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_F8BD6D83\_D3F8\_4dd3\_B12E\_22A991D1A0A2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -278,7 +283,8 @@ Attributen van objecttype Subsidieaanvraag
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0cbc6488-2932-4634-b226-a741ba030a46](https://gemmaonline.nl/index.php/GEMMA/id-0cbc6488-2932-4634-b226-a741ba030a46) |
     | gemma_definitie | Besluit over het al dan niet toekennen van een subsidie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subsidiebeschikking
 
@@ -286,11 +292,11 @@ Attributen van objecttype Subsidiebeschikking
 | :--- | :--- | :--- |
 | beschiktBedrag | Bedrag |  |
 | ontvangen | Date |  |
-| kenmerk | AN80 |  |
-| internKenmerk | AN80 |  |
-| opmerkingen | text |  |
-| besluit | AN80 |  |
-| beschikkingsnummer | AN80 |  |
+| kenmerk | CharacterString |  |
+| internKenmerk | CharacterString |  |
+| opmerkingen | CharacterString |  |
+| besluit | CharacterString |  |
+| beschikkingsnummer | CharacterString |  |
 
 
 
@@ -311,7 +317,7 @@ Attributen van objecttype Subsidiebeschikking
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2023-07-24 10:16:34 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_DB093A73\_BE89\_462b\_8FBA\_19B2629072ED |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -320,7 +326,8 @@ Attributen van objecttype Subsidiebeschikking
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subsidiecomponent
 
@@ -348,7 +355,7 @@ Attributen van objecttype Subsidiecomponent
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:41:40 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_8F1A719D\_C89A\_4194\_8FF4\_1F3E0F174D3D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -357,14 +364,15 @@ Attributen van objecttype Subsidiecomponent
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3c8f512f-33ab-4e24-8ea4-820796359003](https://gemmaonline.nl/index.php/GEMMA/id-3c8f512f-33ab-4e24-8ea4-820796359003) |
     | gemma_definitie | Programma waarin meerdere subsidies worden verleend vanuit een bepaalde samenhang |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Subsidieprogramma
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 | datumStart | Date |  |
 | datumEinde | Date |  |
 | programmabegroting | Bedrag |  |
@@ -388,7 +396,7 @@ Attributen van objecttype Subsidieprogramma
     | author | Arjen Brienen |
     | version | 1.13.0 |
     | created | 2019-11-28 15:41:15 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_156C82B1\_2641\_40c8\_9E99\_60031643C29A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -397,7 +405,8 @@ Attributen van objecttype Subsidieprogramma
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-020a5c18-9065-48d4-9cdd-5500cf5ce9ae](https://gemmaonline.nl/index.php/GEMMA/id-020a5c18-9065-48d4-9cdd-5500cf5ce9ae) |
     | gemma_definitie | Een samenhangende set activiteiten in het kader van een subsidie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Taak
 
@@ -405,8 +414,8 @@ Attributen van objecttype Taak
 | :--- | :--- | :--- |
 | datumStart | Date |  |
 | datumEinde | Date |  |
-| termijn | int | Termijn in dagen |
-| taakomschrijving | Text |  |
+| termijn | Integer | Termijn in dagen |
+| taakomschrijving | CharacterString |  |
 
 
 
@@ -442,7 +451,7 @@ De enumeratie Subsidieniveau heeft de volgende kenmerken:
     | author |  |
     | version | 1.11.0 |
     | created | 2025-03-26 11:13:14 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAID\_B4CF1D3E\_D000\_467d\_A9D5\_4519704F4A6D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -451,6 +460,7 @@ De enumeratie Subsidieniveau heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

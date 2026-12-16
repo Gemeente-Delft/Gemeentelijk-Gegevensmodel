@@ -21,7 +21,7 @@
       "type": "RightsHolder"
     }
   ],
-  "description": "<p>The Gemeentelijk Gegevensmodel (GGM, Delft Municipal Data Model) is an open logical data model covering all policy domains of Dutch municipalities. It was developed by the Municipality of Delft from 2018 onwards to support data-driven working and is used by more than a hundred Dutch municipalities and by software vendors. The repository contains the UML model (Enterprise Architect .qea), JSON schemas, generated DDL for Oracle, PostgreSQL, MySQL and SQL Server, the generator tooling and the documentation site (gemeentelijkgegevensmodel.nl).</p><p>Licensing: the core information model (UML files, JSON schemas, tables and definitions) is released under the EUPL 1.2; figures, diagrams and explanatory text are released under CC BY 4.0. Copyright Gemeente Delft.</p>",
+  "description": "<p>The Gemeentelijk Gegevensmodel (GGM, Delft Municipal Data Model) is an open logical data model covering all policy domains of Dutch municipalities. It was developed by the Municipality of Delft from 2018 onwards to support data-driven working and is used by more than a hundred Dutch municipalities and by software vendors.</p><p>From version 3.0.0 the model follows the Dutch Metamodel for Information Modelling (MIM 1.2), and its part on the management of public space follows IMBOR 2025 (CROW). The repository contains the UML model (Enterprise Architect .qea and XMI), the model as Linked Data (an RDFS/OWL ontology with SKOS concepts, SHACL shapes and a submodel per diagram, also browsable and queryable at lod.gemeentelijkgegevensmodel.nl), an Excel specification, translations of the model, JSON schemas, generated DDL for Oracle, PostgreSQL, MySQL and SQL Server, the generator tooling and the documentation site (gemeentelijkgegevensmodel.nl).</p><p>Licensing: the core information model (UML files, JSON schemas, tables and definitions) is released under the EUPL 1.2; figures, diagrams and explanatory text are released under CC BY 4.0. Copyright Gemeente Delft.</p>",
   "keywords": [
     "information model",
     "semantic interoperability",
@@ -30,7 +30,12 @@
     "municipal data model",
     "Delft Municipal Data Model",
     "MIM",
-    "linked data"
+    "linked data",
+    "IMBOR",
+    "UML",
+    "OWL",
+    "SHACL",
+    "SKOS"
   ],
   "language": "nld",
   "related_identifiers": [
@@ -42,6 +47,16 @@
     {
       "identifier": "https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel",
       "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://lod.gemeentelijkgegevensmodel.nl",
+      "relation": "isSourceOf",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/brienen/crunch_uml",
+      "relation": "isCompiledBy",
       "resource_type": "software"
     }
   ],

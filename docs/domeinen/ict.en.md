@@ -33,6 +33,17 @@ In addition to Linkable CMDB Items there are also regular CMDB Items (not linkab
 
 The model has, alongside the Linkable CMDB Items, the following CMDB Items derived directly from CMDB Item: *Licence*, *Hardware*, *Vehicle*, *Network Component*, *Access Means*, *Inventory* and *Software*.
 
+The next figure elaborates the products and services catalogue (PDC, Dutch: *producten- en dienstencatalogus*): how products and services are classified into domains and how they connect to cases.
+
+![Domains, PDC and cases][ictDomeinenPDCEnZaken]
+
+<em>Diagram (in Dutch): Product, Dienst and Onderwerp within a Domein/Taakveld, linked to Zaaktype and Prijzenboek.</em>
+
+A *Domein/Taakveld* (domain or policy area) is a field of knowledge or activity characterised by a set of concepts, terms and/or values. Every *Product*, every *Dienst* (service) and every *Onderwerp* (subject) falls within one *Domein/Taakveld*. A *Product* is the result of a process that has value in economic traffic. A *Dienst* is the performance of work of a continuous or periodic nature to realise value for a customer.
+
+A *Dienst* has one *Onderwerp*, may relate to a *Product* and may start a *Zaaktype* (case type). A *Zaaktype* may also relate to a *Product*. In this way products and services connect to the cases from the [RGBZ](rgbz.en.md). A *Product* may have a price in one or more price books (*Prijzenboek*).
+
 [ictApplicatiesEnGegevens]: image/EAID_A2831A97_91F6_4ed0_896E_3531219E69F0.jpg "ICT Applications and Data"
 [ictBasismodelCMDB]: image/EAID_4F14E8D8_5502_4880_9E83_D912BE451EB1.jpg "ICT CMDB Base Model"
 [ictOverigeCMDB]: image/EAID_A255BB0C_A1DB_43a5_88B1_C638F6E64B0B.jpg "ICT Other CMDB"
+[ictDomeinenPDCEnZaken]: image/EAID_CC3C7277_FF05_4ff4_B0D2_68545E6D5A1D.jpg "Domains, PDC and cases"

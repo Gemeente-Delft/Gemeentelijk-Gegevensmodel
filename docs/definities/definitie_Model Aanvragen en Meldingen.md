@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.1.0 |
     | created | 2019-10-23 14:39:33 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAPK\_7610AA7C\_7D7D\_458f\_9A2B\_E0E02AC9DFAF |
     
 
@@ -53,7 +53,7 @@ Het model 'Model Aanvragen en Meldingen' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 13:44:30 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAID\_FB771E02\_8FE3\_496b\_B99B\_CF4A496A7B80 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -62,7 +62,8 @@ Het model 'Model Aanvragen en Meldingen' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-20697824-84fa-412e-8ea6-aa68a474c016](https://gemmaonline.nl/index.php/GEMMA/id-20697824-84fa-412e-8ea6-aa68a474c016) |
     | gemma_definitie | Bestuursorgaan dat bevoegd is tot het geven van een beschikking of het nemen van een ander besluit. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2045464](http://www.wikidata.org/entity/Q2045464) |
 
 Attributen van objecttype Bevoegd Gezag
 
@@ -88,7 +89,7 @@ Attributen van objecttype Bevoegd Gezag
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 13:30:23 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAID\_02BDED5E\_9106\_4aed\_94C2\_513689353284 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -97,7 +98,8 @@ Attributen van objecttype Bevoegd Gezag
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c3a7596c-2303-4354-9f02-aa999d7fca47](https://gemmaonline.nl/index.php/GEMMA/id-c3a7596c-2303-4354-9f02-aa999d7fca47) |
     | gemma_definitie | Een Natuurlijk Persoon of een Niet Natuurlijk Persoon die als vertegenwoordiger van een Initiatiefnemer optreedt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gemachtigde
 
@@ -123,7 +125,7 @@ Attributen van objecttype Gemachtigde
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 13:29:40 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAID\_E38BEAEF\_03C4\_439b\_8A64\_663886C1D6F9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -132,7 +134,8 @@ Attributen van objecttype Gemachtigde
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-fe2e2e4e-228a-46d7-964f-a489ed253d2d](https://gemmaonline.nl/index.php/GEMMA/id-fe2e2e4e-228a-46d7-964f-a489ed253d2d) |
     | gemma_definitie | Een Natuurlijk Persoon of een Niet Natuurlijk Persoon die het initiatief neemt tot (fysieke) ingrepen in de (leef)omgeving en daartoe een Verzoek bij het Bevoegd Gezag indient. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Initiatiefnemer
 
@@ -158,7 +161,7 @@ Attributen van objecttype Initiatiefnemer
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 14:13:19 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E1FAE16A\_42AE\_4b7d\_88FC\_F429079D1C4D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -167,14 +170,15 @@ Attributen van objecttype Initiatiefnemer
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-14baf353-fdc5-458c-9a2e-66b3ec04d9d0](https://gemmaonline.nl/index.php/GEMMA/id-14baf353-fdc5-458c-9a2e-66b3ec04d9d0) |
     | gemma_definitie | Geheel van activiteiten uitgevoerd in een tijdelijk samenwerkingsverband gericht op het binnen bepaalde randvoorwaarden (bv. tijd, geld) bereiken van een vooraf gedefinieerd resultaat. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q170584](http://www.wikidata.org/entity/Q170584) |
 
 Attributen van objecttype Project
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | An200 |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -195,7 +199,7 @@ Attributen van objecttype Project
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 14:16:27 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAID\_B31B867F\_061E\_42d4\_AB8A\_DB5589602969 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -204,7 +208,8 @@ Attributen van objecttype Project
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Projectactiviteit
 
@@ -230,7 +235,7 @@ Attributen van objecttype Projectactiviteit
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 14:13:34 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D60910E1\_6E36\_4ebb\_9687\_2D2B1CE66E0B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -239,16 +244,17 @@ Attributen van objecttype Projectactiviteit
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f1461f1c-503e-47ba-a1e7-43204103b356](https://gemmaonline.nl/index.php/GEMMA/id-f1461f1c-503e-47ba-a1e7-43204103b356) |
     | gemma_definitie | Fysieke locatie waar een project betrekking op heeft of wordt uitgevoerd. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Projectlocatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| adres | int |  |
-| kadastraalPerceel | AN80 |  |
-| kadastraleGemeente | AN80 |  |
-| kadastraleSectie | AN80 |  |
+| adres | Integer |  |
+| kadastraalPerceel | CharacterString |  |
+| kadastraleGemeente | CharacterString |  |
+| kadastraleSectie | CharacterString |  |
 
 
 
@@ -269,7 +275,7 @@ Attributen van objecttype Projectlocatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 13:54:41 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DF63FBD0\_DCA2\_45bd\_81E8\_EE5E72D38EDE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -278,19 +284,20 @@ Attributen van objecttype Projectlocatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Specificatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| antwoord | An200 |  |
-| groepering | AN200 |  |
+| antwoord | CharacterString |  |
+| groepering | CharacterString |  |
 | publiceerbaar | Boolean |  |
-| vraagID | AN80 |  |
+| vraagID | CharacterString |  |
 | vraagClassificatie | Vraag Classificatie |  |
-| vraagreferentie | AN200 |  |
-| vraagtekst | text |  |
+| vraagreferentie | CharacterString |  |
+| vraagtekst | CharacterString |  |
 
 
 
@@ -311,7 +318,7 @@ Attributen van objecttype Specificatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 13:44:45 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1B3A22D3\_E2BA\_440a\_A2FD\_B3D322FB1171 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -320,13 +327,14 @@ Attributen van objecttype Specificatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b102f55a-581c-40da-836c-9ce8bdaba245](https://gemmaonline.nl/index.php/GEMMA/id-b102f55a-581c-40da-836c-9ce8bdaba245) |
     | gemma_definitie | Onderdeel van het bevoegd gezag dat uitvoering geeft aan wetten en besluiten |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitvoerende instantie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
+| naam | CharacterString |  |
 
 
 
@@ -347,7 +355,7 @@ Attributen van objecttype Uitvoerende instantie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-09-23 13:29:00 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B18119D9\_5BF8\_498f\_B9D3\_ECCE7A770012 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -356,24 +364,25 @@ Attributen van objecttype Uitvoerende instantie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6f0e6db2-3ca2-48db-a370-9aacdfcd4c29](https://gemmaonline.nl/index.php/GEMMA/id-6f0e6db2-3ca2-48db-a370-9aacdfcd4c29) |
     | gemma_definitie | Een vraag aan het bevoegd gezag om een speficieke product of dienst te leveren. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verzoek
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| akkoordverklaring | boolean |  |
-| ambtshalve | boolean |  |
+| akkoordverklaring | Boolean |  |
+| ambtshalve | Boolean |  |
 | doel | Doel verzoek |  |
 | datumIndiening | Date |  |
-| naam | AN200 |  |
-| referentieAanvrager | AN200 |  |
-| toelichtingLaterAanTeLeverenInformatie | text |  |
-| toelichtingNietAanTeLeverenInformatie | text |  |
-| toelichtingVerzoek | text |  |
+| naam | CharacterString |  |
+| referentieAanvrager | CharacterString |  |
+| toelichtingLaterAanTeLeverenInformatie | CharacterString |  |
+| toelichtingNietAanTeLeverenInformatie | CharacterString |  |
+| toelichtingVerzoek | CharacterString |  |
 | type | Doel verzoek |  |
-| verzoeknummer | An80 |  |
-| volgnummer | AN80 |  |
+| verzoeknummer | CharacterString |  |
+| volgnummer | CharacterString |  |
 
 
 
@@ -408,7 +417,7 @@ De enumeratie Doel verzoek heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:13:11 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAID\_77B7DFE0\_3E30\_482d\_AED9\_F08D78E293E5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -417,7 +426,8 @@ De enumeratie Doel verzoek heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Type Verzoek
@@ -448,7 +458,7 @@ De enumeratie Type Verzoek heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:13:11 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAID\_AC018290\_7C62\_49bd\_A664\_8A578EE97AFE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -457,7 +467,8 @@ De enumeratie Type Verzoek heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Vraag Classificatie
@@ -486,7 +497,7 @@ De enumeratie Vraag Classificatie heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:13:11 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAID\_0B7DA4A7\_C2D9\_45c8\_B957\_94DFFB63FA25 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -495,6 +506,7 @@ De enumeratie Vraag Classificatie heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

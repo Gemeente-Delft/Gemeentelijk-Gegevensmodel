@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.1.0 |
     | created | 2025-07-22 09:42:58 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:26:52 |
     | id | EAPK\_A7E08871\_8DE8\_4fe4\_96AE\_2AB3EE67E0CF |
     
 
@@ -26,15 +26,14 @@ Het model 'Model Werk' kent de volgende objecttypen:
 * **Arbeidsperiode**: Een aaneengesloten periode waarin een persoon arbeid heeft verricht, met begin- en einddatum.
 * **Arbeidsverhouding**: Een relatie waarin sprake is van afspraken tussen een werknemer en een werkgever over het verrichten van arbeid.
 * **Arbeidsvermogen**: Een inschatting van wat iemand op basis van fysieke, mentale en sociale capaciteiten aan arbeid kan verrichten.
-* **Bemiddelingsactiviteit**: Een activiteit in het kader van arbeidstoeleiding waarbij de gemeente of uitvoeringsinstantie gericht handelt om de persoon in contact te brengen met een werkgever of werkplek.
 * **Bemiddelingsberoep**: Het beoogde beroep waarvoor een persoon wordt begeleid of bemiddeld in een traject.
-* **Bemiddelingstraject**: Een traject waarin een persoon begeleid wordt naar passend werk, bijvoorbeeld door een gemeente of uitvoeringsinstantie.
+* **Bemiddelingsactiviteit**: Een activiteit in het kader van arbeidstoeleiding waarbij de gemeente of uitvoeringsinstantie een werkzoekende gericht in contact brengt met een werkgever of werkplek, bijvoorbeeld door verwijzing naar een vacature.
 * **BeschikbaarVoorArbeid**: Een indicatie of iemand op dit moment inzetbaar is voor arbeid, los van begeleiding of ondersteuning.
 * **BeschikbaarVoorBemiddeling**: Een indicatie dat een persoon beschikbaar is voor bemiddeling richting arbeid, waarbij wordt gekeken naar inzetbaarheid, bereidheid en eventuele beperkingen.
 * **Doelgroep**: Een specifieke groep personen met gedeelde kenmerken (zoals afstand tot de arbeidsmarkt) die in aanmerking komt voor bepaalde voorzieningen of aangepaste begeleiding.
 * **Doelgroepenregister**: Een landelijk register waarin mensen met een afstand tot de arbeidsmarkt worden opgenomen, vaak ten behoeve van loonkostensubsidie of andere voorzieningen.
 * **DoelReintegratievoorziening**: Het beoogde effect van een ingezette voorziening, bijvoorbeeld toeleiding naar werk, dagbesteding of maatschappelijke participatie.
-* **Flexibliteit**: De mate waarin een persoon flexibel inzetbaar is qua werktijden, werkplek of werkzaamheden.
+* **Flexibiliteit**: De mate waarin een persoon flexibel inzetbaar is qua werktijden, werkplek of werkzaamheden.
 * **Loonkostensubsidie**: Een tegemoetkoming aan een werkgever voor het in dienst nemen van een werknemer met verminderde loonwaarde.
 * **Mobiliteit**: De bereikbaarheid van werkplekken voor een persoon, afhankelijk van vervoermiddel, rijbewijs en fysieke mogelijkheden.
 * **Ontheffing**: Een formele vrijstelling van verplichtingen rond arbeidsparticipatie, zoals beschikbaarheid of tegenprestatie, op basis van persoonlijke of juridische gronden.
@@ -70,14 +69,14 @@ Het model 'Model Werk' kent de volgende objecttypen:
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Arbeidsmarktkwalificaties |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-03-10 17:37:58 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E771BA5B\_93D4\_48a0\_A6FC\_BEBDD18C8975 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -86,17 +85,18 @@ Het model 'Model Werk' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Arbeidsmarktkwalificaties
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| KlantTypering | String |  |
+| KlantTypering | CharacterString |  |
 | Code taalbeheersing mondeling | Taalvaardigheid |  |
 | Code taalbeheersing schriftelijk | Taalvaardigheid |  |
 | Code werk en denkniveau | Taalvaardigheid |  |
-| ToelichtingArbeidsmarktKwalificaties | String |  |
+| ToelichtingArbeidsmarktKwalificaties | CharacterString |  |
 
 
 
@@ -110,14 +110,14 @@ Attributen van objecttype Arbeidsmarktkwalificaties
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Arbeidsperiode |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 13:32:55 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_E2F30023\_4E8C\_44fc\_8989\_1E467EA8618F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -126,20 +126,21 @@ Attributen van objecttype Arbeidsmarktkwalificaties
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Arbeidsperiode
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Datum aanvang arbeidsperiode | date |  |
-| Datum einde arbeidsperiode | date |  |
-| Gemiddeld aantal uur per week | int |  |
-| Functienaam | string |  |
-| Functieomschrijving | string |  |
-| Contact persoon | string |  |
-| Contact email | string |  |
-| Contact telefoon | telefoonnummer |  |
+| Datum aanvang arbeidsperiode | Date |  |
+| Datum einde arbeidsperiode | Date |  |
+| Gemiddeld aantal uur per week | Integer |  |
+| Functienaam | CharacterString |  |
+| Functieomschrijving | CharacterString |  |
+| Contact persoon | CharacterString |  |
+| Contact email | CharacterString |  |
+| Contact telefoon | Telefoonnummer |  |
 
 
 
@@ -153,14 +154,14 @@ Attributen van objecttype Arbeidsperiode
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Arbeidsverhouding |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 13:31:24 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_BDC8C949\_2563\_45eb\_9E85\_866ED51B3AC4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -169,14 +170,15 @@ Attributen van objecttype Arbeidsperiode
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Arbeidsverhouding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Datum aanvraag arbeidsverhouding | date |  |
-| Datum einde arbeidsverhouding | date |  |
+| Datum aanvraag arbeidsverhouding | Date |  |
+| Datum einde arbeidsverhouding | Date |  |
 
 
 
@@ -190,14 +192,14 @@ Attributen van objecttype Arbeidsverhouding
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Arbeidsvermogen |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-02 12:51:30 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_F657BA3E\_8B66\_4b84\_8036\_0FA4CCC2D3CE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -206,54 +208,14 @@ Attributen van objecttype Arbeidsverhouding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Arbeidsvermogen
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | CodeArbeidsvermogen | arbeidsvermogen |  |
-
-
-
-### Bemiddelingsactiviteit
-> **Definitie Bemiddelingsactiviteit:** 
->
-> Een activiteit in het kader van arbeidstoeleiding waarbij de gemeente of uitvoeringsinstantie gericht handelt om de persoon in contact te brengen met een werkgever of werkplek.
-
-??? info "Kenmerken Model Bemiddelingsactiviteit"
-
-    | Eigenschap | Waarde |
-    | :--- | :------ |
-    | name | Bemiddelingsactiviteit |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | Eigenaar |
-    | version | 1.9.0 |
-    | created | 2025-06-03 12:47:31 |
-    | modified | 2025-12-18 15:38:52 |
-    | id | EAID\_7F16F190\_CC44\_4550\_A677\_7BFEC6D34E64 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-Attributen van objecttype Bemiddelingsactiviteit
-
-| Attribute | Datatype | Description |
-| :--- | :--- | :--- |
-| DatumBemiddeling | date |  |
-| OmschrijvingSoortContactbemiddeling | contactmoment |  |
-| OmschrijvingSatutsBemiddeling | String |  |
-| OmschrijvingResultaatBemiddeling | String |  |
-| DatumVerwijzingVacature | date |  |
-| IndicatiePlaatsing | bool |  |
 
 
 
@@ -267,14 +229,14 @@ Attributen van objecttype Bemiddelingsactiviteit
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Bemiddelingsberoep |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 13:15:45 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_E2147AA5\_89F8\_4a59\_A8F2\_558AA872037F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -283,7 +245,8 @@ Attributen van objecttype Bemiddelingsactiviteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bemiddelingsberoep
 
@@ -293,24 +256,24 @@ Attributen van objecttype Bemiddelingsberoep
 
 
 
-### Bemiddelingstraject
-> **Definitie Bemiddelingstraject:** 
+### Bemiddelingsactiviteit
+> **Definitie Bemiddelingsactiviteit:** 
 >
-> Een traject waarin een persoon begeleid wordt naar passend werk, bijvoorbeeld door een gemeente of uitvoeringsinstantie.
+> Een activiteit in het kader van arbeidstoeleiding waarbij de gemeente of uitvoeringsinstantie een werkzoekende gericht in contact brengt met een werkgever of werkplek, bijvoorbeeld door verwijzing naar een vacature.
 
-??? info "Kenmerken Model Bemiddelingstraject"
+??? info "Kenmerken Model Bemiddelingsactiviteit"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
-    | name | Bemiddelingstraject |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | name | Bemiddelingsactiviteit |
+    | toelichting | Komt overeen met BemiddelingsActiviteit in het Thomas-model (gemeente Rotterdam). Het gaat om één bemiddelingscontact, niet om een traject. Middelen om de kansen op werk te vergroten staan in Reintegratievoorziening. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 13:22:23 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1C180C62\_5B5E\_45b4\_BB94\_F44454D11BDE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -319,18 +282,19 @@ Attributen van objecttype Bemiddelingsberoep
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
-Attributen van objecttype Bemiddelingstraject
+Attributen van objecttype Bemiddelingsactiviteit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| DatumBemiddeling | date |  |
-| OmschrijvingContactbemiddeling | text |  |
-| OmschrijvingStatusbemiddeling | text |  |
-| OmschrijvingResultaatbemiddeling | text |  |
-| DatumVacature | date |  |
-| IndicatiePlaatsing | bool |  |
+| DatumBemiddeling | Date |  |
+| OmschrijvingSoortContactbemiddeling | Kanaal contactmoment |  |
+| OmschrijvingStatusbemiddeling | CharacterString |  |
+| OmschrijvingResultaatbemiddeling | CharacterString |  |
+| DatumVerwijzingVacature | Date |  |
+| IndicatiePlaatsing | Boolean |  |
 
 
 
@@ -344,14 +308,14 @@ Attributen van objecttype Bemiddelingstraject
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | BeschikbaarVoorArbeid |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 13:57:11 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A0F5CBE4\_67D2\_47bb\_9CE9\_B104E7093D12 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -360,23 +324,23 @@ Attributen van objecttype Bemiddelingstraject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype BeschikbaarVoorArbeid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| StartdatumBeschikbaarheid | date |  |
+| StartdatumBeschikbaarheid | Date |  |
 | DagBeschikbaarheid | Dag beschikbaarheid |  |
-| AantalUrenpwBeschikbaar | int |  |
-| Interval opzegtermijn | Interval opzegtermijn
- |  |
-| WaardeOpzegtermijn | int |  |
-| StartdagBeschikbaarheid | date |  |
-| EinddatumBeschikbaarheid | date |  |
-| EindtijdDagBeschikbaarheid | dateTime |  |
-| ToelichtingBeschikbaarheid | String |  |
-| Indicatie nog werkzaam | bool |  |
+| AantalUrenpwBeschikbaar | Integer |  |
+| Interval opzegtermijn | Interval opzegtermijn |  |
+| WaardeOpzegtermijn | Integer |  |
+| StartdagBeschikbaarheid | Date |  |
+| EinddatumBeschikbaarheid | Date |  |
+| EindtijdDagBeschikbaarheid | DateTime |  |
+| ToelichtingBeschikbaarheid | CharacterString |  |
+| Indicatie nog werkzaam | Boolean |  |
 
 
 
@@ -390,14 +354,14 @@ Attributen van objecttype BeschikbaarVoorArbeid
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | BeschikbaarVoorBemiddeling |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 12:51:09 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1F4F46AC\_825C\_46c7\_A417\_BFA6775FF3D9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -406,14 +370,15 @@ Attributen van objecttype BeschikbaarVoorArbeid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype BeschikbaarVoorBemiddeling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| IndicatieDirectBemiddelbaar | bool |  |
-| DatumEinde | date |  |
+| IndicatieDirectBemiddelbaar | Boolean |  |
+| DatumEinde | Date |  |
 
 
 
@@ -427,14 +392,14 @@ Attributen van objecttype BeschikbaarVoorBemiddeling
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Doelgroep |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2024-10-03 13:39:44 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_FF5A6019\_C72C\_4bcc\_ADDF\_84811CBDA79B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -443,14 +408,15 @@ Attributen van objecttype BeschikbaarVoorBemiddeling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doelgroep
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | string |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -464,14 +430,14 @@ Attributen van objecttype Doelgroep
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Doelgroepenregister |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-02 12:54:14 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_B1CD002A\_85A3\_41db\_A905\_D9A7512A7307 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -480,14 +446,14 @@ Attributen van objecttype Doelgroep
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doelgroepenregister
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| IndicatieDoelgroepenRegister | Indicatie doelgroepenregister
- |  |
+| IndicatieDoelgroepenRegister | Indicatie doelgroepenregister |  |
 | AdviesUWV | Document |  |
 | Baanafspraak | SoortWerk |  |
 
@@ -503,14 +469,14 @@ Attributen van objecttype Doelgroepenregister
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | DoelReintegratievoorziening |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 14:08:41 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2F1FD6B9\_AF03\_4864\_B40C\_027155621707 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -519,34 +485,35 @@ Attributen van objecttype Doelgroepenregister
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype DoelReintegratievoorziening
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| CodeDoelReintegratievoorziening | int |  |
+| CodeDoelReintegratievoorziening | Integer |  |
 
 
 
-### Flexibliteit
-> **Definitie Flexibliteit:** 
+### Flexibiliteit
+> **Definitie Flexibiliteit:** 
 >
 > De mate waarin een persoon flexibel inzetbaar is qua werktijden, werkplek of werkzaamheden.
 
-??? info "Kenmerken Model Flexibliteit"
+??? info "Kenmerken Model Flexibiliteit"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
-    | name | Flexibliteit |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | name | Flexibiliteit |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 13:52:38 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E7BC941E\_A54D\_49e1\_8F77\_1D8D7CE8EBD7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -555,17 +522,18 @@ Attributen van objecttype DoelReintegratievoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
-Attributen van objecttype Flexibliteit
+Attributen van objecttype Flexibiliteit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| IngeschrevenbijUitzendbureau | bool |  |
-| IndicatieBereidBuitenBeroepswens | bool |  |
-| IndicatieBereidheidZoekenOnderNiveau | bool |  |
-| IndicatieBereidheidZwaarWerk | bool |  |
-| IndicatieBereidheidOnregelmatigWerk | bool |  |
+| IngeschrevenbijUitzendbureau | Boolean |  |
+| IndicatieBereidBuitenBeroepswens | Boolean |  |
+| IndicatieBereidheidZoekenOnderNiveau | Boolean |  |
+| IndicatieBereidheidZwaarWerk | Boolean |  |
+| IndicatieBereidheidOnregelmatigWerk | Boolean |  |
 
 
 
@@ -579,14 +547,14 @@ Attributen van objecttype Flexibliteit
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Loonkostensubsidie |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 14:23:22 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_F600A89B\_EE8E\_4b86\_949E\_F15E9328EB83 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -595,13 +563,14 @@ Attributen van objecttype Flexibliteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Loonkostensubsidie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| PercentageLoonwaardeWML | double |  |
+| PercentageLoonwaardeWML | Decimal |  |
 
 
 
@@ -615,14 +584,14 @@ Attributen van objecttype Loonkostensubsidie
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Mobiliteit |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 14:00:51 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8C8FAE2D\_5F4D\_4e3b\_8EA3\_43FF544775F2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -631,17 +600,18 @@ Attributen van objecttype Loonkostensubsidie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Mobiliteit
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| IndicatieBereidheidVerhuizen | bool |  |
-| MaximaleReistijd | int |  |
-| ToelichtingMaximaleReistijd | string |  |
+| IndicatieBereidheidVerhuizen | Boolean |  |
+| MaximaleReistijd | Integer |  |
+| ToelichtingMaximaleReistijd | CharacterString |  |
 | CodeVervoermiddel | Vervoermiddel |  |
-| ToelichtingVervoermiddel | string |  |
+| ToelichtingVervoermiddel | CharacterString |  |
 
 
 
@@ -655,14 +625,14 @@ Attributen van objecttype Mobiliteit
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Ontheffing |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-02 16:58:35 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8EE515EA\_11F9\_4f56\_B9AA\_F7B0904B39E7 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -671,13 +641,14 @@ Attributen van objecttype Mobiliteit
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ontheffing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| RedenAanvraag | String |  |
+| RedenAanvraag | CharacterString |  |
 | AanvraagdatumOntheffing | Date |  |
 | Ontheffingsbesluit | Document |  |
 | MotivatieOntheffingsbesluit | Document |  |
@@ -685,12 +656,11 @@ Attributen van objecttype Ontheffing
 | IngangsdatumOntheffing | Date |  |
 | EinddatumOntheffing | Date |  |
 | ResultaatInstrumentbeoordeling | document |  |
-| OntheffenVerplichtingen | Ontheffingsverplichting
- |  |
-| VersieNummerAanvraag | int |  |
+| OntheffenVerplichtingen | Ontheffingsverplichting |  |
+| VersieNummerAanvraag | Integer |  |
 | BijlagenBijAanvraag | Document |  |
 | BijlagenBijOntheffingsbesluit | Document |  |
-| HerzieningsdatumOntheffing | date |  |
+| HerzieningsdatumOntheffing | Date |  |
 | MotivatieHerzieningsbesluit | Document |  |
 | BijlagenBijHerzieningsbesluit | Document |  |
 
@@ -706,14 +676,14 @@ Attributen van objecttype Ontheffing
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Opleiding |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 11:10:32 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 20:50:07 |
     | id | EAID\_E250F980\_18C3\_4666\_8022\_302ACDC18A56 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -722,29 +692,29 @@ Attributen van objecttype Ontheffing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opleiding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | Opleidingstype | Opleidingsrichting |  |
-| Instituutnaam | Text |  |
-| DatumAanvang | date |  |
-| DatumEinde | date |  |
+| Instituutnaam | CharacterString |  |
+| DatumAanvang | Date |  |
+| DatumEinde | Date |  |
 | CodeStatusOpleiding | CodeStatusOpleiding |  |
-| IndicatieDiploma | Bool |  |
-| DatumDiploma | date |  |
+| IndicatieDiploma | Boolean |  |
+| DatumDiploma | Date |  |
 | CodeNiveauOpleiding | CodeNiveauOpleiding |  |
 | Opleidingsrichting | Opleidingsrichting |  |
 | CodeLeerwegMBO | CodeLeerwegMBO |  |
-| AantalJarenOpleiding | int |  |
-| CodeTijdsBeslagOpleiding | Code tijdsbeslag opleiding
- |  |
-| IndicatieDeeltijdopleiding | Bool |  |
-| ToelichtingBeeindigenOpleiding | string |  |
-| Indicatiebuitenlandseopleiding | bool |  |
-| ToelichtingOpleiding | string |  |
+| AantalJarenOpleiding | Integer |  |
+| CodeTijdsBeslagOpleiding | Code tijdsbeslag opleiding |  |
+| IndicatieDeeltijdopleiding | Boolean |  |
+| ToelichtingBeeindigenOpleiding | CharacterString |  |
+| Indicatiebuitenlandseopleiding | Boolean |  |
+| ToelichtingOpleiding | CharacterString |  |
 
 
 
@@ -758,14 +728,14 @@ Attributen van objecttype Opleiding
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Opleidingsnaam |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 11:33:56 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_DD9C65D4\_0B47\_4623\_9BE4\_6CE711DB846E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -774,13 +744,14 @@ Attributen van objecttype Opleiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opleidingsnaam
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naamOpleiding | string |  |
+| naamOpleiding | CharacterString |  |
 
 
 
@@ -794,14 +765,14 @@ Attributen van objecttype Opleidingsnaam
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | OpleidingsnaamGecodeerd |
-    | toelichting | • Deze variabele representeert de opleidingsnaam in gecodeerde vorm, waarbij de feitelijke naam van de opleiding niet als open tekst in het microdata bestand staat.<br>• De gecodeerde naam wordt gebruikt om consistent te koppelen met referentietabellen (zoals opleidingsnummer-referentieboeken) waarin de opleiding met bijbehorende kenmerken (zoals niveau, richting, sector) volledig beschreven staat.<br>• Door gebruik te maken van gecodeerde namen kan CBS data publiceren of beschikbaar stellen zonder direct herleidbare tekstuele beschrijvingen te delen, wat zowel de datakwaliteit als privacy waarborgt.#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting | • Deze variabele representeert de opleidingsnaam in gecodeerde vorm, waarbij de feitelijke naam van de opleiding niet als open tekst in het microdata bestand staat.<br>• De gecodeerde naam wordt gebruikt om consistent te koppelen met referentietabellen (zoals opleidingsnummer-referentieboeken) waarin de opleiding met bijbehorende kenmerken (zoals niveau, richting, sector) volledig beschreven staat.<br>• Door gebruik te maken van gecodeerde namen kan CBS data publiceren of beschikbaar stellen zonder direct herleidbare tekstuele beschrijvingen te delen, wat zowel de datakwaliteit als privacy waarborgt. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 17:19:33 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 20:50:07 |
     | id | EAID\_E194EC08\_CD47\_4429\_9598\_FDA0AF9E3C2A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -810,16 +781,17 @@ Attributen van objecttype Opleidingsnaam
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OpleidingsnaamGecodeerd
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | CodeOpleidingsnaam | CodeOpleidingsnaam |  |
-| OmschrijvingOpleidingsnaam | string |  |
+| OmschrijvingOpleidingsnaam | CharacterString |  |
 | CodeSoortOpleidingsnaam | CodeSoortOpleidingsnaam |  |
-| IndicatieOpleidingsnaamActief | bool |  |
+| IndicatieOpleidingsnaamActief | Boolean |  |
 
 
 
@@ -833,14 +805,14 @@ Attributen van objecttype OpleidingsnaamGecodeerd
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | OpleidingsnaamOngecodeerd |
-    | toelichting | In CBS-microdata-bestanden over onderwijs worden opleidingskenmerken vaak vastgelegd via referentietabellen met een opleidingsnummer (bijv. OPLNR) dat gekoppeld kan worden aan meerdere beschrijvende variabelen:<br>- \*OpleidingsnaamOngecodeerd\* geeft de \*\*onomcodeerde opleidingsnaam\*\*; dit is de begrijpelijke, tekstuele benaming van de opleiding.<br>- Dit staat in contrast met variabelen als \*OpleidingsnaamGecodeerd\*, waarin dezelfde opleiding wordt aangeduid via een code om privacy en koppeling met referentietabellen te waarborgen.<br>- De tekstuele naam maakt het eenvoudiger om zonder extra referentietabel te begrijpen om welke opleiding het gaat in analyses en publicaties. #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting | In CBS-microdata-bestanden over onderwijs worden opleidingskenmerken vaak vastgelegd via referentietabellen met een opleidingsnummer (bijv. OPLNR) dat gekoppeld kan worden aan meerdere beschrijvende variabelen:<br>- \*OpleidingsnaamOngecodeerd\* geeft de \*\*onomcodeerde opleidingsnaam\*\*; dit is de begrijpelijke, tekstuele benaming van de opleiding.<br>- Dit staat in contrast met variabelen als \*OpleidingsnaamGecodeerd\*, waarin dezelfde opleiding wordt aangeduid via een code om privacy en koppeling met referentietabellen te waarborgen.<br>- De tekstuele naam maakt het eenvoudiger om zonder extra referentietabel te begrijpen om welke opleiding het gaat in analyses en publicaties. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 17:17:57 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5CA681BF\_8AC1\_4161\_921F\_F5F78C9DB65F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -849,13 +821,14 @@ Attributen van objecttype OpleidingsnaamGecodeerd
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype OpleidingsnaamOngecodeerd
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naamOpleidingOngecodeerd | string |  |
+| naamOpleidingOngecodeerd | CharacterString |  |
 
 
 
@@ -869,14 +842,14 @@ Attributen van objecttype OpleidingsnaamOngecodeerd
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Opleidingsniveau |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 10:44:54 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2025-12-22 15:44:35 |
     | id | EAID\_FBDF2AE8\_AC88\_4288\_9B40\_5B26C450FC20 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -885,14 +858,14 @@ Attributen van objecttype OpleidingsnaamOngecodeerd
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Opleidingsniveau
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| CodeOpleidingsniveauClient | Code opleidingsniveau cliënt
- |  |
+| CodeOpleidingsniveauClient | Code opleidingsniveau cliënt |  |
 
 
 
@@ -906,14 +879,14 @@ Attributen van objecttype Opleidingsniveau
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Reintegratievoorziening |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 14:15:34 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_6B1C7773\_77F8\_47a5\_8C4E\_E7E129148ADB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -922,24 +895,25 @@ Attributen van objecttype Opleidingsniveau
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reintegratievoorziening
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| RegistratienummerReintegratievoorziening | int |  |
-| DatumStartVoorlopigeToekenning | date |  |
-| DatumStart | date |  |
-| DatumVerwachtEinde | date |  |
-| DatumEinde | date |  |
-| DatumIngebruikname | date |  |
-| DatumInname | date |  |
-| DatumEindeVerlengdeBeslistermijn | date |  |
-| CodeType | int |  |
-| Omschrijving | string |  |
-| OmschrijvingType | string |  |
-| ToelichtingOmschrijving | string |  |
+| RegistratienummerReintegratievoorziening | Integer |  |
+| DatumStartVoorlopigeToekenning | Date |  |
+| DatumStart | Date |  |
+| DatumVerwachtEinde | Date |  |
+| DatumEinde | Date |  |
+| DatumIngebruikname | Date |  |
+| DatumInname | Date |  |
+| DatumEindeVerlengdeBeslistermijn | Date |  |
+| CodeType | Integer |  |
+| Omschrijving | CharacterString |  |
+| OmschrijvingType | CharacterString |  |
+| ToelichtingOmschrijving | CharacterString |  |
 
 
 
@@ -953,14 +927,14 @@ Attributen van objecttype Reintegratievoorziening
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Rijbewijs /Certificaat |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 10:48:11 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_40C7DD8D\_7F0A\_4019\_860A\_EB59841D1DAF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -969,20 +943,21 @@ Attributen van objecttype Reintegratievoorziening
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rijbewijs /Certificaat
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| CodeSoortRijbewijs | AN12 |  |
-| NummerCertificaat | varchar |  |
+| CodeSoortRijbewijs | CharacterString |  |
+| NummerCertificaat | CharacterString |  |
 | NaamCertificaat | enum |  |
-| GeldigVanaf | date |  |
-| GeldigTot | date |  |
+| GeldigVanaf | Date |  |
+| GeldigTot | Date |  |
 | VerstrekkendePartij | Enum |  |
-| Beschrijving | string |  |
-| IndicatieGeldigheidRijbewijs | Bool |  |
+| Beschrijving | CharacterString |  |
+| IndicatieGeldigheidRijbewijs | Boolean |  |
 
 
 
@@ -996,14 +971,14 @@ Attributen van objecttype Rijbewijs /Certificaat
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Taalbeheersing |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 12:40:13 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_AFB7351F\_6761\_4db2\_ACC4\_537A1B7C0CAA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1012,21 +987,19 @@ Attributen van objecttype Rijbewijs /Certificaat
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2390977](http://www.wikidata.org/entity/Q2390977) |
 
 Attributen van objecttype Taalbeheersing
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Taalcode | varchar |  |
-| Taalnaam | string |  |
-| Moedertaal | Bool |  |
-| Leesvaardigheid | Taalvaardigheid
- |  |
-| Schrijfvaardigheid | Taalvaardigheid
- |  |
-| Spreekvaardigheid | Taalvaardigheid
- |  |
+| Taalcode | CharacterString |  |
+| Taalnaam | CharacterString |  |
+| Moedertaal | Boolean |  |
+| Leesvaardigheid | Taalvaardigheid |  |
+| Schrijfvaardigheid | Taalvaardigheid |  |
+| Spreekvaardigheid | Taalvaardigheid |  |
 
 
 
@@ -1040,14 +1013,14 @@ Attributen van objecttype Taalbeheersing
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | TaalbeheersingNederlands |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 12:26:59 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_14E98618\_2093\_4442\_9593\_1B15890260A8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1056,13 +1029,14 @@ Attributen van objecttype Taalbeheersing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype TaalbeheersingNederlands
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| OntheffingTaaleis | Bool |  |
+| OntheffingTaaleis | Boolean |  |
 | SpreeksvaardigheidNederlands | Taalvaardigheid |  |
 | LuistervaardigheidNederlands | Taalvaardigheid |  |
 | LeesvaardigheidNederlands | Taalvaardigheid |  |
@@ -1081,14 +1055,14 @@ Attributen van objecttype TaalbeheersingNederlands
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Vaardigheidsvaststelling |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 18:01:52 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A1912CA8\_11EA\_4d8a\_A5FB\_C5F98F521367 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1097,15 +1071,15 @@ Attributen van objecttype TaalbeheersingNederlands
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vaardigheidsvaststelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumLaatsteVaststelling | date |  |
-| Indicatie mate van vaardigheid | Taalvaardigheid
- |  |
+| datumLaatsteVaststelling | Date |  |
+| Indicatie mate van vaardigheid | Taalvaardigheid |  |
 
 
 
@@ -1119,14 +1093,14 @@ Attributen van objecttype Vaardigheidsvaststelling
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Voorkeur |
-    | toelichting | • Een voorkeur kan betrekking hebben op type werkzaamheden, branche, werkomgeving, werktijden, opleidingsrichting of gewenste ondersteuning.#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting | • Een voorkeur kan betrekking hebben op type werkzaamheden, branche, werkomgeving, werktijden, opleidingsrichting of gewenste ondersteuning. |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 13:17:36 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A514BC85\_0096\_4bbc\_B393\_DE1784056420 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1135,22 +1109,23 @@ Attributen van objecttype Vaardigheidsvaststelling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Voorkeur
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| BrancheCode | int |  |
-| BrancheNaam | string |  |
+| BrancheCode | Integer |  |
+| BrancheNaam | CharacterString |  |
 | SoortBaan | SETU job category |  |
 | SoortWerk | SoortWerk |  |
 | GegevensWerklocatie | Nummeraanduiding |  |
 | Vervoermiddel | Vervoermiddel |  |
-| ToelichtingVervoersmiddel | string |  |
-| BezitPersoonlijkeOVkaart | bool |  |
-| NummerOVK | int |  |
-| VerloopdatumOVK | date |  |
+| ToelichtingVervoersmiddel | CharacterString |  |
+| BezitPersoonlijkeOVkaart | Boolean |  |
+| NummerOVK | Integer |  |
+| VerloopdatumOVK | Date |  |
 
 
 
@@ -1164,14 +1139,14 @@ Attributen van objecttype Voorkeur
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | VrijstellingArbeidsplicht |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 13:37:57 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5E0C3ED7\_DCB9\_4fc0\_A11C\_50F079D74EFD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1180,17 +1155,18 @@ Attributen van objecttype Voorkeur
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype VrijstellingArbeidsplicht
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| IndicatieVrijstelling | bool |  |
-| CodeVrijstelling | Int |  |
-| DatumStart | date |  |
-| DatumEinde | date |  |
-| CodeRedenVrijheidstelling | int |  |
+| IndicatieVrijstelling | Boolean |  |
+| CodeVrijstelling | Integer |  |
+| DatumStart | Date |  |
+| DatumEinde | Date |  |
+| CodeRedenVrijheidstelling | Integer |  |
 
 
 
@@ -1204,14 +1180,14 @@ Attributen van objecttype VrijstellingArbeidsplicht
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Werkervaring |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-03 13:29:59 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_48CCBBD0\_2327\_4620\_881C\_A39F151BABD6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1220,14 +1196,15 @@ Attributen van objecttype VrijstellingArbeidsplicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werkervaring
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Aantal jaren werkzaam in beroep | date |  |
-| Toelichting beroep | string |  |
+| Aantal jaren werkzaam in beroep | Integer |  |
+| Toelichting beroep | CharacterString |  |
 
 
 
@@ -1241,14 +1218,14 @@ Attributen van objecttype Werkervaring
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Werkzaamheden als mantelzorger |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-20 10:48:12 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D985F79E\_8616\_4144\_9071\_238FB9240B85 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1257,21 +1234,22 @@ Attributen van objecttype Werkervaring
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werkzaamheden als mantelzorger
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Mantelzorgverkalring verstrekt | bool |  |
-| Mantelzorgovereenkomst afgesloten | bool |  |
-| Hulp bij medicatie | bool |  |
-| Toezicht houden | bool |  |
-| Verzorgde actviteiten | bool |  |
-| Vervoer en begeleiding | bool |  |
-| Andere mantelzorgtaken | bool |  |
-| Te bespreken mantelzorgtaken | string |  |
-| Omschrijving andere mantelzorgtaken | string |  |
+| Mantelzorgverkalring verstrekt | Boolean |  |
+| Mantelzorgovereenkomst afgesloten | Boolean |  |
+| Hulp bij medicatie | Boolean |  |
+| Toezicht houden | Boolean |  |
+| Verzorgde actviteiten | Boolean |  |
+| Vervoer en begeleiding | Boolean |  |
+| Andere mantelzorgtaken | Boolean |  |
+| Te bespreken mantelzorgtaken | CharacterString |  |
+| Omschrijving andere mantelzorgtaken | CharacterString |  |
 
 
 
@@ -1285,14 +1263,14 @@ Attributen van objecttype Werkzaamheden als mantelzorger
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Werkzaamheden anders dan in arbeidsverhouding |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-20 10:42:35 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_F0C047DA\_725B\_486b\_9FF3\_EB60662C1895 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1301,22 +1279,22 @@ Attributen van objecttype Werkzaamheden als mantelzorger
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werkzaamheden anders dan in arbeidsverhouding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Code maatschappelijke context | Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding
- |  |
-| Omschrijving werkzaamheden | string |  |
-| Datum aanvang werkzaamheden | date |  |
-| Datum einde werkzaamheden | date |  |
-| Omschrijving reden einde werkzaamheden | string |  |
-| aantalUrenGemiddeldWeek | int |  |
-| Functienaam | string |  |
-| PersoonOrganisatieWaarbij | string |  |
-| Bedrag netto inkomsten uit Wadia | int |  |
+| Code maatschappelijke context | Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding |  |
+| Omschrijving werkzaamheden | CharacterString |  |
+| Datum aanvang werkzaamheden | Date |  |
+| Datum einde werkzaamheden | Date |  |
+| Omschrijving reden einde werkzaamheden | CharacterString |  |
+| aantalUrenGemiddeldWeek | Integer |  |
+| Functienaam | CharacterString |  |
+| PersoonOrganisatieWaarbij | CharacterString |  |
+| Bedrag netto inkomsten uit Wadia | Bedrag |  |
 
 
 
@@ -1330,14 +1308,14 @@ Attributen van objecttype Werkzaamheden anders dan in arbeidsverhouding
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Werkzoekende |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Bert van Ark |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-03-10 17:45:40 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_24A45AF2\_13FF\_491d\_9E3D\_F8D8113F28E1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1346,14 +1324,15 @@ Attributen van objecttype Werkzaamheden anders dan in arbeidsverhouding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werkzoekende
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| DatumAanvangWerkzoekende | DATE |  |
-| DatumEindeWerkzoekende | DATE |  |
+| DatumAanvangWerkzoekende | Date |  |
+| DatumEindeWerkzoekende | Date |  |
 
 
 
@@ -1367,14 +1346,14 @@ Attributen van objecttype Werkzoekende
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | ZelfredzaamheidScore |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-02 16:50:09 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_609AECDB\_CFEA\_4316\_9541\_5239A26CC069 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1383,17 +1362,17 @@ Attributen van objecttype Werkzoekende
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype ZelfredzaamheidScore
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| Domein van Zelfredzaamheid | Domein van zelfredzaamheid
- |  |
+| Domein van Zelfredzaamheid | Domein van zelfredzaamheid |  |
 | ZRM score | score |  |
 | DatumBeoordeling | Date |  |
-| KenmerkBeoordelaar | AN200 |  |
+| KenmerkBeoordelaar | CharacterString |  |
 | IndicatieHulpAanwezig | Boolean |  |
 | Woongemeente | Gemeente |  |
 
@@ -1406,11 +1385,9 @@ Attributen van objecttype ZelfredzaamheidScore
 
 
 ### Code arbeidsvermogen
-
 Indeling van het arbeidsvermogen van een persoon in functionele categorieën zoals “kan werken”, “kan beperkt werken”, of “is (tijdelijk) niet inzetbaar voor arbeid”.
 
-Het enumeratie Code arbeidsvermogen
- kent de volgende waarden:
+Het enumeratie Code arbeidsvermogen kent de volgende waarden:
 
 * **onder WML**: 
 * **met hulp WML of hoger**: 
@@ -1419,23 +1396,21 @@ Het enumeratie Code arbeidsvermogen
 * **nog niet bekend**: 
 
 
-De enumeratie Code arbeidsvermogen
- heeft de volgende kenmerken:
+De enumeratie Code arbeidsvermogen heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Code arbeidsvermogen
-"
+??? info "Kenmerken Model Code arbeidsvermogen"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Code arbeidsvermogen |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 11:00:29 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_4A764F24\_4D95\_4f8a\_8B94\_D83AD82D8021 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1444,15 +1419,14 @@ De enumeratie Code arbeidsvermogen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding
-
 Typologie van werkzaamheden buiten formeel dienstverband, zoals mantelzorg, vrijwilligerswerk of informele zorg.
 
-Het enumeratie Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding
- kent de volgende waarden:
+Het enumeratie Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding kent de volgende waarden:
 
 * **Werkzaamheden als zelfstandige**: 
 * **Werkzaamheden als vrijwilliger**: 
@@ -1462,23 +1436,21 @@ Het enumeratie Code maatschappelijke context werkzaamheden anders dan in arbeids
 * **Werkzaamheden in een niet nader gespecificeerde context, niet zijnde een arbeidsverhouding**: 
 
 
-De enumeratie Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding
- heeft de volgende kenmerken:
+De enumeratie Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding
-"
+??? info "Kenmerken Model Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Code maatschappelijke context werkzaamheden anders dan in arbeidsverhouding |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-20 10:48:20 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_465F4C44\_6311\_45a1\_89ED\_A4BD135DEDEF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1487,15 +1459,14 @@ De enumeratie Code maatschappelijke context werkzaamheden anders dan in arbeidsv
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Code opleidingsniveau cliënt
-
 Schatting van het opleidingsniveau van de cliënt, vaak gebaseerd op zelfrapportage. Voorbeelden: vmbo / praktijkonderwijs , mbo-2 , hbo .
 
-Het enumeratie Code opleidingsniveau cliënt
- kent de volgende waarden:
+Het enumeratie Code opleidingsniveau cliënt kent de volgende waarden:
 
 * **Niet van toepassing**: 
 * **Geen basisopleiding**: 
@@ -1507,23 +1478,21 @@ Het enumeratie Code opleidingsniveau cliënt
 * **(Nog) niet bekend**: 
 
 
-De enumeratie Code opleidingsniveau cliënt
- heeft de volgende kenmerken:
+De enumeratie Code opleidingsniveau cliënt heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Code opleidingsniveau cliënt
-"
+??? info "Kenmerken Model Code opleidingsniveau cliënt"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Code opleidingsniveau cliënt |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 10:09:12 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_67EF841C\_7814\_49bc\_84AC\_39EB57C936B3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1532,15 +1501,14 @@ De enumeratie Code opleidingsniveau cliënt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Code tijdsbeslag opleiding
-
 Geeft aan hoeveel tijd een opleiding per week vraagt, zoals voltijd, deeltijd of duaal.
 
-Het enumeratie Code tijdsbeslag opleiding
- kent de volgende waarden:
+Het enumeratie Code tijdsbeslag opleiding kent de volgende waarden:
 
 * **Onbekend**: 
 * **Dagopleiding**: 
@@ -1550,23 +1518,21 @@ Het enumeratie Code tijdsbeslag opleiding
 * **Anders**: 
 
 
-De enumeratie Code tijdsbeslag opleiding
- heeft de volgende kenmerken:
+De enumeratie Code tijdsbeslag opleiding heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Code tijdsbeslag opleiding
-"
+??? info "Kenmerken Model Code tijdsbeslag opleiding"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Code tijdsbeslag opleiding |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 16:33:16 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_5B31FFA6\_B0C4\_4d12\_8753\_6E4028F1FD81 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1575,7 +1541,8 @@ De enumeratie Code tijdsbeslag opleiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeLeerwegMBO
@@ -1597,14 +1564,14 @@ De enumeratie CodeLeerwegMBO heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | CodeLeerwegMBO |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 16:22:50 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_8342F88A\_D42A\_4820\_B65E\_181F1466CE2F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1613,7 +1580,8 @@ De enumeratie CodeLeerwegMBO heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeNiveauOpleiding
@@ -1636,14 +1604,14 @@ De enumeratie CodeNiveauOpleiding heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | CodeNiveauOpleiding |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 16:01:14 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_EF820B1A\_DCDA\_4a11\_9953\_2BF164FFFF8B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1652,7 +1620,8 @@ De enumeratie CodeNiveauOpleiding heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeOpleidingsnaam
@@ -1671,14 +1640,14 @@ De enumeratie CodeOpleidingsnaam heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | CodeOpleidingsnaam |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 17:24:43 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_8BC797B1\_8F85\_4da4\_866C\_AAAD4C469D02 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1687,7 +1656,8 @@ De enumeratie CodeOpleidingsnaam heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeSoortOpleidingsnaam
@@ -1704,14 +1674,14 @@ De enumeratie CodeSoortOpleidingsnaam heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | CodeSoortOpleidingsnaam |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 17:27:33 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_67A98336\_8C7B\_48b1\_B75B\_B37EE52CA8C9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1720,7 +1690,8 @@ De enumeratie CodeSoortOpleidingsnaam heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### CodeStatusOpleiding
@@ -1741,14 +1712,14 @@ De enumeratie CodeStatusOpleiding heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | CodeStatusOpleiding |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 15:56:22 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_4278AD00\_AF48\_4af8\_B06E\_E63021FAA8CB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1757,7 +1728,8 @@ De enumeratie CodeStatusOpleiding heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Dag beschikbaarheid
@@ -1781,14 +1753,14 @@ De enumeratie Dag beschikbaarheid heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Dag beschikbaarheid |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-20 10:07:50 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_A091CC76\_7576\_45ac\_B5D7\_4D5C2D40BFD6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1797,15 +1769,14 @@ De enumeratie Dag beschikbaarheid heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Domein van zelfredzaamheid
-
 Levensgebied waarop zelfredzaamheid wordt beoordeeld. Voorbeelden: Financiën , Psychische gezondheid , Dagbesteding .
 
-Het enumeratie Domein van zelfredzaamheid
- kent de volgende waarden:
+Het enumeratie Domein van zelfredzaamheid kent de volgende waarden:
 
 * **Basale ADL (Activiteiten Dagelijks Leven)**: 
 * **Financiën**: 
@@ -1822,23 +1793,21 @@ Het enumeratie Domein van zelfredzaamheid
 * **Werk & Opleiding**: 
 
 
-De enumeratie Domein van zelfredzaamheid
- heeft de volgende kenmerken:
+De enumeratie Domein van zelfredzaamheid heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Domein van zelfredzaamheid
-"
+??? info "Kenmerken Model Domein van zelfredzaamheid"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Domein van zelfredzaamheid |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 12:00:34 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_6BACDBD1\_1236\_4f4b\_B5F6\_B6DA30B79D10 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1847,7 +1816,8 @@ De enumeratie Domein van zelfredzaamheid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Hulp aanwezig
@@ -1867,14 +1837,14 @@ De enumeratie Hulp aanwezig heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Hulp aanwezig |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 12:14:47 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_00A0566C\_D23C\_4139\_9CA7\_73ACFC055821 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1883,38 +1853,35 @@ De enumeratie Hulp aanwezig heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Indicatie doelgroepenregister
-
 Geeft aan of iemand valt onder het doelgroepregister voor de banenafspraak. Voorbeelden: Wajong , Participatiewet .
 
-Het enumeratie Indicatie doelgroepenregister
- kent de volgende waarden:
+Het enumeratie Indicatie doelgroepenregister kent de volgende waarden:
 
 * **Ja**: 
 * **Nee**: 
 * **Vermoedelijk**: 
 
 
-De enumeratie Indicatie doelgroepenregister
- heeft de volgende kenmerken:
+De enumeratie Indicatie doelgroepenregister heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Indicatie doelgroepenregister
-"
+??? info "Kenmerken Model Indicatie doelgroepenregister"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Indicatie doelgroepenregister |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 11:45:16 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_9356C95E\_1B27\_42c8\_8CC5\_6CD45E070CF5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1923,15 +1890,14 @@ De enumeratie Indicatie doelgroepenregister
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Indicatie mate van vaardigheid
-
 Schatting van het vaardigheidsniveau op een bepaald gebied. Voorbeelden: voldoende , goed .
 
-Het enumeratie Indicatie mate van vaardigheid
- kent de volgende waarden:
+Het enumeratie Indicatie mate van vaardigheid kent de volgende waarden:
 
 * **Goed**: 
 * **Voldoende**: 
@@ -1941,23 +1907,21 @@ Het enumeratie Indicatie mate van vaardigheid
 * **Niet van toepassing**: 
 
 
-De enumeratie Indicatie mate van vaardigheid
- heeft de volgende kenmerken:
+De enumeratie Indicatie mate van vaardigheid heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Indicatie mate van vaardigheid
-"
+??? info "Kenmerken Model Indicatie mate van vaardigheid"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Indicatie mate van vaardigheid |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 18:04:09 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_EF6B492C\_3C43\_4558\_BEFC\_30685FEBCDE3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1966,15 +1930,14 @@ De enumeratie Indicatie mate van vaardigheid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Interval opzegtermijn
-
 De geldende opzegtermijn bij een arbeidsverhouding. Voorbeelden: 1 maand , 2 weken .
 
-Het enumeratie Interval opzegtermijn
- kent de volgende waarden:
+Het enumeratie Interval opzegtermijn kent de volgende waarden:
 
 * **Dag**: 
 * **Maand**: 
@@ -1982,23 +1945,21 @@ Het enumeratie Interval opzegtermijn
 * **Week**: 
 
 
-De enumeratie Interval opzegtermijn
- heeft de volgende kenmerken:
+De enumeratie Interval opzegtermijn heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Interval opzegtermijn
-"
+??? info "Kenmerken Model Interval opzegtermijn"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Interval opzegtermijn |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-20 10:17:40 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_8E6192D2\_DD00\_4322\_9970\_FB81F3177B43 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2007,15 +1968,14 @@ De enumeratie Interval opzegtermijn
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Kanaal contactmoment
-
 Het gebruikte communicatiekanaal bij een contactmoment. Voorbeelden: telefoon , email , huisbezoek .
 
-Het enumeratie Kanaal contactmoment
- kent de volgende waarden:
+Het enumeratie Kanaal contactmoment kent de volgende waarden:
 
 * **Berichten via THOMAS**: 
 * **Fysiek gesprek**: 
@@ -2024,23 +1984,21 @@ Het enumeratie Kanaal contactmoment
 * **Telefonisch gesprek**: 
 
 
-De enumeratie Kanaal contactmoment
- heeft de volgende kenmerken:
+De enumeratie Kanaal contactmoment heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Kanaal contactmoment
-"
+??? info "Kenmerken Model Kanaal contactmoment"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Kanaal contactmoment |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 18:29:12 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_362B3FC2\_A412\_450f\_AF4D\_CF3A4B149060 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2049,38 +2007,35 @@ De enumeratie Kanaal contactmoment
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Ontheffingsverplichting
-
 Geeft aan of een persoon verplicht is tot arbeidsparticipatie. Voorbeelden: geen ontheffing , medische gronden .
 
-Het enumeratie Ontheffingsverplichting
- kent de volgende waarden:
+Het enumeratie Ontheffingsverplichting kent de volgende waarden:
 
 * **A,**: 
 * **A,C,**: 
 * **A,B,C**: 
 
 
-De enumeratie Ontheffingsverplichting
- heeft de volgende kenmerken:
+De enumeratie Ontheffingsverplichting heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Ontheffingsverplichting
-"
+??? info "Kenmerken Model Ontheffingsverplichting"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Ontheffingsverplichting |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 15:37:32 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_4198974E\_B813\_4707\_9C29\_2AAAAF86F9DA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2089,7 +2044,8 @@ De enumeratie Ontheffingsverplichting
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Opleidingsrichting
@@ -2113,14 +2069,14 @@ De enumeratie Opleidingsrichting heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Opleidingsrichting |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 16:14:18 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_39A87FE7\_2240\_4193\_A5CC\_3A23AA13357B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2129,7 +2085,8 @@ De enumeratie Opleidingsrichting heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SETU job category
@@ -2172,14 +2129,14 @@ De enumeratie SETU job category heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | SETU job category |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 10:38:06 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_065C201E\_2825\_4f32\_B085\_E84BBC205199 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2188,38 +2145,35 @@ De enumeratie SETU job category heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Soort ontheffing
-
 Het type ontheffing van arbeidsplicht. Voorbeelden: structureel , tijdelijk .
 
-Het enumeratie Soort ontheffing
- kent de volgende waarden:
+Het enumeratie Soort ontheffing kent de volgende waarden:
 
 * **Ouder met kind<5**: 
 * **Sociaal/medisch permanent,**: 
 * **Sociaal/medisch tijdelijk,**: 
 
 
-De enumeratie Soort ontheffing
- heeft de volgende kenmerken:
+De enumeratie Soort ontheffing heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Soort ontheffing
-"
+??? info "Kenmerken Model Soort ontheffing"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Soort ontheffing |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 15:30:49 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_EEB18D04\_9D40\_4b51\_8AF9\_F1B1E104F649 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2228,7 +2182,8 @@ De enumeratie Soort ontheffing
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### SoortWerk
@@ -2250,14 +2205,14 @@ De enumeratie SoortWerk heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | SoortWerk |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 14:26:12 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_C04B989A\_CDB8\_48e0\_9285\_9227EB073E39 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2266,15 +2221,14 @@ De enumeratie SoortWerk heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Taalvaardigheid
-
 Beheersingsniveau van de Nederlandse taal.
 
-Het enumeratie Taalvaardigheid
- kent de volgende waarden:
+Het enumeratie Taalvaardigheid kent de volgende waarden:
 
 * **arm**: 
 * **middelmatig**: 
@@ -2283,23 +2237,21 @@ Het enumeratie Taalvaardigheid
 * **uitstekend**: 
 
 
-De enumeratie Taalvaardigheid
- heeft de volgende kenmerken:
+De enumeratie Taalvaardigheid heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Taalvaardigheid
-"
+??? info "Kenmerken Model Taalvaardigheid"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Taalvaardigheid |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 10:25:07 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_1667C22C\_75BD\_4181\_9BA0\_27D5A8EDE1B5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2308,7 +2260,8 @@ De enumeratie Taalvaardigheid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Vervoermiddel
@@ -2335,14 +2288,14 @@ De enumeratie Vervoermiddel heeft de volgende kenmerken:
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Vervoermiddel |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-17 14:31:17 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:44:49 |
     | id | EAID\_CA2AC9CB\_D807\_42a5\_AAEC\_FB096C23392B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2351,15 +2304,14 @@ De enumeratie Vervoermiddel heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Vervoersmogelijkheden
-
 Mate waarin iemand zich kan verplaatsen naar werk of activiteiten.
 
-Het enumeratie Vervoersmogelijkheden
- kent de volgende waarden:
+Het enumeratie Vervoersmogelijkheden kent de volgende waarden:
 
 * **Openbaar vervoer**: 
 * **Openbaar vervoer (week-ov)**: 
@@ -2373,23 +2325,21 @@ Het enumeratie Vervoersmogelijkheden
 * **Anders**: 
 
 
-De enumeratie Vervoersmogelijkheden
- heeft de volgende kenmerken:
+De enumeratie Vervoersmogelijkheden heeft de volgende kenmerken:
 
-??? info "Kenmerken Model Vervoersmogelijkheden
-"
+??? info "Kenmerken Model Vervoersmogelijkheden"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | Vervoersmogelijkheden |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-20 10:25:00 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_4E17ABC6\_7138\_4f97\_B2F0\_22095642A089 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2398,15 +2348,14 @@ De enumeratie Vervoersmogelijkheden
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### ZRM-score
-
 Zelfredzaamheidsscore op een domein volgens de ZRM. Voorbeelden: onvoldoende , voldoende , volledig zelfredzaam .
 
-Het enumeratie ZRM-score
- kent de volgende waarden:
+Het enumeratie ZRM-score kent de volgende waarden:
 
 * **Acute problematiek**: 
 * **Niet zelfredzaam**: 
@@ -2415,23 +2364,21 @@ Het enumeratie ZRM-score
 * **Volledig zelfredzaam**: 
 
 
-De enumeratie ZRM-score
- heeft de volgende kenmerken:
+De enumeratie ZRM-score heeft de volgende kenmerken:
 
-??? info "Kenmerken Model ZRM-score
-"
+??? info "Kenmerken Model ZRM-score"
 
     | Kenmerk | Waarde |
     | :--- | :------ |
     | name | ZRM-score |
-    | toelichting | #NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding.<br>#NOTES#Description: MIM 1.1: Een inhoudelijke toelichting op de definitie, ter verheldering of nadere duiding. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Eigenaar |
-    | version | 1.9.0 |
+    | version | 1.11.0 |
     | created | 2025-06-18 11:54:02 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_DA737608\_8BA7\_40db\_ACD0\_00F90B8084C0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -2440,6 +2387,7 @@ De enumeratie ZRM-score
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

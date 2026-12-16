@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.5 |
     | created | 2018-05-04 14:45:56 |
-    | modified | 2025-03-27 15:28:35 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAPK\_CD9BF007\_85C6\_4af9\_B3F4\_2CAB5BF26B5E |
     
 
@@ -56,7 +56,7 @@ Het model 'Model Onderwijs' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 14:53:34 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CFFD5F20\_5FA9\_4d93\_AD34\_6867D64A58B9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -65,13 +65,14 @@ Het model 'Model Onderwijs' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5e8930d4-8f06-4075-bf2b-31f45ee86dbc](https://gemmaonline.nl/index.php/GEMMA/id-5e8930d4-8f06-4075-bf2b-31f45ee86dbc) |
     | gemma_definitie | Deelname van iemand aan een opleiding bij een onderwijsinstelling. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inschrijving
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datum | Datum |  |
+| datum | Date |  |
 
 
 
@@ -92,7 +93,7 @@ Attributen van objecttype Inschrijving
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 15:34:24 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D7ECEB92\_BE50\_4e30\_9F27\_54A008BC75DF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -101,14 +102,15 @@ Attributen van objecttype Inschrijving
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-33e656c4-9a9a-4127-a52a-6f804d0a3ce9](https://gemmaonline.nl/index.php/GEMMA/id-33e656c4-9a9a-4127-a52a-6f804d0a3ce9) |
     | gemma_definitie | Is de codering van het jaar of het niveau waarin de leerling onderwijs volgt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q10291405](http://www.wikidata.org/entity/Q10291405) |
 
 Attributen van objecttype Leerjaar
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| jaarStart | int |  |
-| jaarEinde | int |  |
+| jaarStart | Integer |  |
+| jaarEinde | Integer |  |
 
 
 
@@ -129,7 +131,7 @@ Attributen van objecttype Leerjaar
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-05-28 16:42:46 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_266057AF\_58BD\_42e1\_B4D5\_16EB266B9B7A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -138,7 +140,8 @@ Attributen van objecttype Leerjaar
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e2ea124f-56ce-4614-9e32-0f13371a5ede](https://gemmaonline.nl/index.php/GEMMA/id-e2ea124f-56ce-4614-9e32-0f13371a5ede) |
     | gemma_definitie | Mens die een opleiding volgt, heeft gevolgd of gaat volgen of opgaat of is opgegaan voor een toets. (Bron: KOI) |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Leerling
 
@@ -165,7 +168,7 @@ Attributen van objecttype Leerling
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-20 11:36:50 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_3119A4DB\_BB23\_4adc\_98BD\_82F2D7996C6B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -174,7 +177,8 @@ Attributen van objecttype Leerling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Locatie
 
@@ -201,7 +205,7 @@ Attributen van objecttype Locatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 15:00:18 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0E3DE26B\_C535\_4a03\_98A4\_8D36DC3D5297 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -210,7 +214,8 @@ Attributen van objecttype Locatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a397db5a-35ee-436d-b358-d04415b3d61b](https://gemmaonline.nl/index.php/GEMMA/id-a397db5a-35ee-436d-b358-d04415b3d61b) |
     | gemma_definitie | Een logische en ook uitdagende stap naar een volgende functie binnen dezelfde functiefamilie of een andere, op hetzelfde schaalniveau of op een schaalniveau hoger. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Loopbaanstap
 
@@ -218,7 +223,7 @@ Attributen van objecttype Loopbaanstap
 | :--- | :--- | :--- |
 | schooljaar | Leerjaar |  |
 | onderwijstype | Onderwijstype |  |
-| klas | int |  |
+| klas | Integer |  |
 
 
 
@@ -239,7 +244,7 @@ Attributen van objecttype Loopbaanstap
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 14:59:08 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_F47ACE79\_C476\_479f\_A3A3\_729E65AF3D32 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -248,7 +253,8 @@ Attributen van objecttype Loopbaanstap
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-153ea543-3a96-4878-b661-f7c3d0f07d20](https://gemmaonline.nl/index.php/GEMMA/id-153ea543-3a96-4878-b661-f7c3d0f07d20) |
     | gemma_definitie | Loopbaan als leerling in het onderwijs; loopbaan als leerling op school; tijd die iemand als leerling heeft doorgebracht op school, vaak met de bijgedachte aan de daarbij opgedane kennis en ervaring; tijd die men schoolgegaan heeft; onderwijscarri√®re; schoolloopbaan; schoolcarri√®re; schooltijd; de schooljaren |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderwijsloopbaan
 
@@ -274,7 +280,7 @@ Attributen van objecttype Onderwijsloopbaan
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-10-07 17:01:21 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_96AB51D0\_52E5\_4515\_B21F\_98B30C4B9C42 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -283,7 +289,8 @@ Attributen van objecttype Onderwijsloopbaan
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bffa3b38-9484-468b-9152-8cc6dac76229](https://gemmaonline.nl/index.php/GEMMA/id-bffa3b38-9484-468b-9152-8cc6dac76229) |
     | gemma_definitie | De hoogte van een soort onderwijs in relatie tot andere soorten onderwijs |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderwijsniveau
 
@@ -309,7 +316,7 @@ Attributen van objecttype Onderwijsniveau
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 15:36:13 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8AF9FAE6\_13D8\_484d\_97F5\_2A3839BC8618 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -318,14 +325,15 @@ Attributen van objecttype Onderwijsniveau
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderwijssoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | onderwijstype | Onderwijstype |  |
-| omschrijving | AN80 |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -346,7 +354,7 @@ Attributen van objecttype Onderwijssoort
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2018-05-28 16:44:50 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_51C8E3DF\_FFF4\_4a20\_9CB2\_AA5FA50579E2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -355,7 +363,8 @@ Attributen van objecttype Onderwijssoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-91982611-d658-4c52-8869-0bbf87b487d3](https://gemmaonline.nl/index.php/GEMMA/id-91982611-d658-4c52-8869-0bbf87b487d3) |
     | gemma_definitie | Een persoon die wettelijk verantwoordelijk is voor de zorg en opvoeding van een kind. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ouder Of Verzorger
 
@@ -381,7 +390,7 @@ Attributen van objecttype Ouder Of Verzorger
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 14:54:30 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_32DFC5DD\_79D9\_45d5\_8F9D\_7D5125961817 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -390,13 +399,14 @@ Attributen van objecttype Ouder Of Verzorger
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f2c26bb2-4c76-4b03-8ceb-6397b5a12ae8](https://gemmaonline.nl/index.php/GEMMA/id-f2c26bb2-4c76-4b03-8ceb-6397b5a12ae8) |
     | gemma_definitie | Gebouw in gebruik voor basis, middelbaar of hoger onderwijs. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1244442](http://www.wikidata.org/entity/Q1244442) |
 
 Attributen van objecttype School
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN200 |  |
+| naam | CharacterString |  |
 
 
 
@@ -417,7 +427,7 @@ Attributen van objecttype School
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 14:57:13 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E8301577\_1A49\_43cf\_A2CA\_0F042584EBB3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -426,13 +436,14 @@ Attributen van objecttype School
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7fd9ee36-f8f5-48a1-ba76-b68030cf07c2](https://gemmaonline.nl/index.php/GEMMA/id-7fd9ee36-f8f5-48a1-ba76-b68030cf07c2) |
     | gemma_definitie | Diploma van een opleiding als bedoeld in de WEB of een diploma hoger algemeen voortgezet onderwijs of voorbereidend wetenschappelijk onderwijs als bedoeld in de WVO; |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2315532](http://www.wikidata.org/entity/Q2315532) |
 
 Attributen van objecttype Startkwalificatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumBehaald | Datum |  |
+| datumBehaald | Date |  |
 
 
 
@@ -453,7 +464,7 @@ Attributen van objecttype Startkwalificatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-04 14:53:46 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_133AF611\_9FA0\_4a09\_BF12\_74C5FA5F6F60 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -462,13 +473,14 @@ Attributen van objecttype Startkwalificatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b83efc57-9184-4405-8c23-fbcabe7577b4](https://gemmaonline.nl/index.php/GEMMA/id-b83efc57-9184-4405-8c23-fbcabe7577b4) |
     | gemma_definitie | Beeindiging van een inschrijving van een leerling bij een school |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitschrijving
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datum | Datum |  |
+| datum | Date |  |
 | diplomaBehaald | Boolean |  |
 
 
@@ -477,80 +489,6 @@ Attributen van objecttype Uitschrijving
 
 
 ## Enumeraties Model Onderwijs
-
-
-### Boolean
-Geen Definitie
-
-Het enumeratie Boolean kent de volgende waarden:
-
-* **Ja**: 
-* **Nee**: 
-* **Onbekend**: 
-* **Leeg**: 
-
-
-De enumeratie Boolean heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Boolean"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Boolean |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author |  |
-    | version | 1.10.0 |
-    | created | 2025-03-26 11:13:35 |
-    | modified | 2025-12-16 10:28:45 |
-    | id | EAID\_10b971bc\_c281\_4995\_88b4\_5455bc403ef8 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### Boolean
-Geen Definitie
-
-Het enumeratie Boolean kent de volgende waarden:
-
-* **Ja**: 
-* **Nee**: 
-* **Onbekend**: 
-* **Leeg**: 
-
-
-De enumeratie Boolean heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Boolean"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Boolean |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author |  |
-    | version | 1.10.0 |
-    | created | 2025-03-26 11:13:35 |
-    | modified | 2025-12-16 10:28:45 |
-    | id | EAID\_6fb57547\_7853\_4047\_b64a\_fa444b7da7fc |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
 
 
 ### Onderwijstype
@@ -579,7 +517,7 @@ De enumeratie Onderwijstype heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:12:45 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_354AA899\_00C3\_4c36\_93F7\_0B364D331C93 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -588,6 +526,7 @@ De enumeratie Onderwijstype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

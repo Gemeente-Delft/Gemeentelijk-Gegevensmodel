@@ -1,0 +1,1057 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Detaildiagram Werk",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Detaildiagram Werk",
+  "$defs": {
+    "Arbeidsmarktkwalificaties": {
+      "title": "Arbeidsmarktkwalificaties",
+      "description": "<font color=\"#0e0e0e\">Een verzameling formele en informele kwalificaties, vaardigheden en eigenschappen die relevant zijn voor de inzetbaarheid van een persoon op de arbeidsmarkt.</font>",
+      "type": "object",
+      "properties": {
+        "klantTypering": {
+          "type": "string"
+        },
+        "toelichtingArbeidsmarktKwalificaties": {
+          "type": "string"
+        },
+        "codeTaalbeheersingMondeling": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        },
+        "codeTaalbeheersingSchriftelijk": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        },
+        "codeWerkEnDenkniveau": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        }
+      }
+    },
+    "Arbeidsperiode": {
+      "title": "Arbeidsperiode",
+      "description": "<font color=\"#0e0e0e\">Een aaneengesloten periode waarin een persoon arbeid heeft verricht, met begin- en einddatum.</font>",
+      "type": "object",
+      "properties": {
+        "datumAanvangArbeidsperiode": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeArbeidsperiode": {
+          "type": "string",
+          "format": "date"
+        },
+        "gemiddeldAantalUurPerWeek": {
+          "type": "integer"
+        },
+        "functienaam": {
+          "type": "string"
+        },
+        "functieomschrijving": {
+          "type": "string"
+        },
+        "contactPersoon": {
+          "type": "string"
+        },
+        "contactEmail": {
+          "type": "string"
+        },
+        "contactTelefoon": {
+          "type": "string",
+          "maxLength": 10,
+          "pattern": "^[0-9]{10}$"
+        }
+      }
+    },
+    "Arbeidsverhouding": {
+      "title": "Arbeidsverhouding",
+      "description": "<font color=\"#0e0e0e\">Een relatie waarin sprake is van afspraken tussen een werknemer en een werkgever over het verrichten van arbeid.</font>",
+      "type": "object",
+      "properties": {
+        "datumAanvraagArbeidsverhouding": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeArbeidsverhouding": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Arbeidsvermogen": {
+      "title": "Arbeidsvermogen",
+      "description": "<font color=\"#0e0e0e\">Een inschatting van wat iemand op basis van fysieke, mentale en sociale capaciteiten aan arbeid kan verrichten.</font>",
+      "type": "object",
+      "properties": {
+        "codeArbeidsvermogen": {
+          "type": "string"
+        }
+      }
+    },
+    "Bemiddelingsberoep": {
+      "title": "Bemiddelingsberoep",
+      "description": "<font color=\"#0e0e0e\">Het beoogde beroep waarvoor een persoon wordt begeleid of bemiddeld in een traject.</font>",
+      "type": "object",
+      "properties": {
+        "toelichtingBeroep": {
+          "type": "string"
+        }
+      }
+    },
+    "Bemiddelingsactiviteit": {
+      "title": "Bemiddelingsactiviteit",
+      "description": "Een activiteit in het kader van arbeidstoeleiding waarbij de gemeente of uitvoeringsinstantie een werkzoekende gericht in contact brengt met een werkgever of werkplek, bijvoorbeeld door verwijzing naar een vacature.",
+      "type": "object",
+      "properties": {
+        "datumBemiddeling": {
+          "type": "string",
+          "format": "date"
+        },
+        "omschrijvingStatusbemiddeling": {
+          "type": "string"
+        },
+        "omschrijvingResultaatbemiddeling": {
+          "type": "string"
+        },
+        "datumVerwijzingVacature": {
+          "type": "string",
+          "format": "date"
+        },
+        "indicatiePlaatsing": {
+          "type": "boolean"
+        },
+        "omschrijvingSoortContactbemiddeling": {
+          "type": "string",
+          "enum": [
+            "Berichten via THOMAS",
+            "Fysiek gesprek",
+            "Mail",
+            "Ontvangen correspondentie",
+            "Telefonisch gesprek"
+          ],
+          "description": "Enumeratie: KanaalContactmoment"
+        }
+      }
+    },
+    "BeschikbaarVoorArbeid": {
+      "title": "BeschikbaarVoorArbeid",
+      "description": "<font color=\"#0e0e0e\">Een indicatie of iemand op dit moment inzetbaar is voor arbeid, los van begeleiding of ondersteuning.</font>",
+      "type": "object",
+      "properties": {
+        "startdatumBeschikbaarheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "aantalUrenpwBeschikbaar": {
+          "type": "integer"
+        },
+        "waardeOpzegtermijn": {
+          "type": "integer"
+        },
+        "startdagBeschikbaarheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "einddatumBeschikbaarheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "eindtijdDagBeschikbaarheid": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "toelichtingBeschikbaarheid": {
+          "type": "string"
+        },
+        "indicatieNogWerkzaam": {
+          "type": "boolean"
+        },
+        "dagBeschikbaarheid": {
+          "type": "string",
+          "enum": [
+            "Dinsdag",
+            "Donderdag",
+            "Maandag",
+            "Vrijdag",
+            "Woensdag",
+            "Zaterdag",
+            "Zondag"
+          ],
+          "description": "Enumeratie: DagBeschikbaarheid"
+        },
+        "intervalOpzegtermijn": {
+          "type": "string",
+          "enum": [
+            "Dag",
+            "Maand",
+            "Uur",
+            "Week"
+          ],
+          "description": "Enumeratie: IntervalOpzegtermijn"
+        }
+      }
+    },
+    "BeschikbaarVoorBemiddeling": {
+      "title": "BeschikbaarVoorBemiddeling",
+      "description": "<font color=\"#0e0e0e\">Een indicatie dat een persoon beschikbaar is voor bemiddeling richting arbeid, waarbij wordt gekeken naar inzetbaarheid, bereidheid en eventuele beperkingen.</font>",
+      "type": "object",
+      "properties": {
+        "indicatieDirectBemiddelbaar": {
+          "type": "boolean"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Doelgroepenregister": {
+      "title": "Doelgroepenregister",
+      "description": "<font color=\"#0e0e0e\">Een landelijk register waarin mensen met een afstand tot de arbeidsmarkt worden opgenomen, vaak ten behoeve van loonkostensubsidie of andere voorzieningen.</font>",
+      "type": "object",
+      "properties": {
+        "adviesUWV": {
+          "type": "string"
+        },
+        "baanafspraak": {
+          "type": "string",
+          "enum": [
+            "Aanpakken",
+            "Helpen",
+            "Maken",
+            "Verkopen",
+            "Vervoeren"
+          ],
+          "description": "Enumeratie: SoortWerk"
+        },
+        "indicatieDoelgroepenRegister": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Nee",
+            "Vermoedelijk"
+          ],
+          "description": "Enumeratie: IndicatieDoelgroepenregister"
+        }
+      }
+    },
+    "DoelReintegratievoorziening": {
+      "title": "DoelReintegratievoorziening",
+      "description": "<font color=\"#0e0e0e\">Het beoogde effect van een ingezette voorziening, bijvoorbeeld toeleiding naar werk, dagbesteding of maatschappelijke participatie.</font>",
+      "type": "object",
+      "properties": {
+        "codeDoelReintegratievoorziening": {
+          "type": "integer"
+        }
+      }
+    },
+    "Flexibiliteit": {
+      "title": "Flexibiliteit",
+      "description": "<font color=\"#0e0e0e\">De mate waarin een persoon flexibel inzetbaar is qua werktijden, werkplek of werkzaamheden.</font>",
+      "type": "object",
+      "properties": {
+        "ingeschrevenbijUitzendbureau": {
+          "type": "boolean"
+        },
+        "indicatieBereidBuitenBeroepswens": {
+          "type": "boolean"
+        },
+        "indicatieBereidheidZoekenOnderNiveau": {
+          "type": "boolean"
+        },
+        "indicatieBereidheidZwaarWerk": {
+          "type": "boolean"
+        },
+        "indicatieBereidheidOnregelmatigWerk": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Loonkostensubsidie": {
+      "title": "Loonkostensubsidie",
+      "description": "<font color=\"#0e0e0e\">Een tegemoetkoming aan een werkgever voor het in dienst nemen van een werknemer met verminderde loonwaarde.</font>",
+      "type": "object",
+      "properties": {
+        "percentageLoonwaardeWML": {
+          "type": "number"
+        }
+      }
+    },
+    "Mobiliteit": {
+      "title": "Mobiliteit",
+      "description": "<font color=\"#0e0e0e\">De bereikbaarheid van werkplekken voor een persoon, afhankelijk van vervoermiddel, rijbewijs en fysieke mogelijkheden.</font>",
+      "type": "object",
+      "properties": {
+        "indicatieBereidheidVerhuizen": {
+          "type": "boolean"
+        },
+        "maximaleReistijd": {
+          "type": "integer"
+        },
+        "toelichtingMaximaleReistijd": {
+          "type": "string"
+        },
+        "toelichtingVervoermiddel": {
+          "type": "string"
+        },
+        "codeVervoermiddel": {
+          "type": "string",
+          "enum": [
+            "Anders",
+            "Auto",
+            "Bromfiets/scooter",
+            "Fiets",
+            "Geen",
+            "Lopen",
+            "Motorfiets",
+            "Openbaar vervoer",
+            "Openbaar vervoer (week-ov)",
+            "Openbaar vervoer (weekend-ov)"
+          ],
+          "description": "Enumeratie: Vervoermiddel"
+        }
+      }
+    },
+    "Ontheffing": {
+      "title": "Ontheffing",
+      "description": "<font color=\"#0e0e0e\">Een formele vrijstelling van verplichtingen rond arbeidsparticipatie, zoals beschikbaarheid of tegenprestatie, op basis van persoonlijke of juridische gronden.</font>",
+      "type": "object",
+      "properties": {
+        "redenAanvraag": {
+          "type": "string"
+        },
+        "aanvraagdatumOntheffing": {
+          "type": "string",
+          "format": "date"
+        },
+        "ontheffingsbesluit": {
+          "type": "string"
+        },
+        "motivatieOntheffingsbesluit": {
+          "type": "string"
+        },
+        "soortOntheffing": {
+          "type": "string"
+        },
+        "ingangsdatumOntheffing": {
+          "type": "string",
+          "format": "date"
+        },
+        "einddatumOntheffing": {
+          "type": "string",
+          "format": "date"
+        },
+        "resultaatInstrumentbeoordeling": {
+          "type": "string"
+        },
+        "versieNummerAanvraag": {
+          "type": "integer"
+        },
+        "bijlagenBijAanvraag": {
+          "type": "string"
+        },
+        "bijlagenBijOntheffingsbesluit": {
+          "type": "string"
+        },
+        "herzieningsdatumOntheffing": {
+          "type": "string",
+          "format": "date"
+        },
+        "motivatieHerzieningsbesluit": {
+          "type": "string"
+        },
+        "bijlagenBijHerzieningsbesluit": {
+          "type": "string"
+        },
+        "ontheffenVerplichtingen": {
+          "type": "string",
+          "enum": [
+            "A,",
+            "A,B,C",
+            "A,C,"
+          ],
+          "description": "Enumeratie: Ontheffingsverplichting"
+        }
+      }
+    },
+    "Opleiding": {
+      "title": "Opleiding",
+      "description": "<font color=\"#0e0e0e\">Een formeel of informeel leertraject dat een persoon heeft gevolgd met als doel het verwerven van kennis, vaardigheden of competenties.</font>",
+      "type": "object",
+      "properties": {
+        "instituutnaam": {
+          "type": "string"
+        },
+        "datumAanvang": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "indicatieDiploma": {
+          "type": "boolean"
+        },
+        "datumDiploma": {
+          "type": "string",
+          "format": "date"
+        },
+        "aantalJarenOpleiding": {
+          "type": "integer"
+        },
+        "indicatieDeeltijdopleiding": {
+          "type": "boolean"
+        },
+        "toelichtingBeeindigenOpleiding": {
+          "type": "string"
+        },
+        "indicatiebuitenlandseopleiding": {
+          "type": "boolean"
+        },
+        "toelichtingOpleiding": {
+          "type": "string"
+        },
+        "codeLeerwegMBO": {
+          "type": "string",
+          "enum": [
+            "BBL  Beroepsbegeleidende leerweg",
+            "BOL  Beroepsopleidende leerweg",
+            "CBL  Combinatie beroepsbegeleidende leerweg",
+            "COL  Combinatie beroepsopleidende leerweg",
+            "OVO  Overig onderwijs (niet bekostigd)"
+          ],
+          "description": "Enumeratie: CodeLeerwegMBO"
+        },
+        "codeNiveauOpleiding": {
+          "type": "string",
+          "enum": [
+            "Basisonderwijs",
+            "HAVO / VWO",
+            "HBO / Bachelor",
+            "MBO",
+            "VMBO / MBO-1",
+            "WO / Master"
+          ],
+          "description": "Enumeratie: CodeNiveauOpleiding"
+        },
+        "codeStatusOpleiding": {
+          "type": "string",
+          "enum": [
+            "Afgebroken",
+            "Lopend",
+            "Onbekend",
+            "Succesvol afgerond"
+          ],
+          "description": "Enumeratie: CodeStatusOpleiding"
+        },
+        "codeTijdsBeslagOpleiding": {
+          "type": "string",
+          "enum": [
+            "Anders",
+            "Avondopleiding",
+            "Dag- + avondopleiding",
+            "Dagopleiding",
+            "Onbekend",
+            "Schriftelijk"
+          ],
+          "description": "Enumeratie: CodeTijdsbeslagOpleiding"
+        },
+        "opleidingsrichting": {
+          "type": "string",
+          "enum": [
+            "Hoger onderwijs, derde fase",
+            "Hoger onderwijs, eerste fase",
+            "Hoger onderwijs, tweede fase",
+            "Onderwijs aan kleuters",
+            "Primair onderwijs",
+            "Secundair onderwijs, eerste fase",
+            "Secundair onderwijs, tweede fase"
+          ],
+          "description": "Enumeratie: Opleidingsrichting"
+        },
+        "opleidingstype": {
+          "type": "string",
+          "enum": [
+            "Hoger onderwijs, derde fase",
+            "Hoger onderwijs, eerste fase",
+            "Hoger onderwijs, tweede fase",
+            "Onderwijs aan kleuters",
+            "Primair onderwijs",
+            "Secundair onderwijs, eerste fase",
+            "Secundair onderwijs, tweede fase"
+          ],
+          "description": "Enumeratie: Opleidingsrichting"
+        }
+      }
+    },
+    "Opleidingsnaam": {
+      "title": "Opleidingsnaam",
+      "description": "<font color=\"#0e0e0e\">De naam waarmee een gevolgde opleiding aangeduid wordt. Dit kan een offici&#235;le (gecodeerde) of vrije tekst zijn.</font>",
+      "type": "object",
+      "properties": {
+        "naamOpleiding": {
+          "type": "string"
+        }
+      }
+    },
+    "OpleidingsnaamGecodeerd": {
+      "title": "OpleidingsnaamGecodeerd",
+      "description": "Een OpleidingsnaamGecodeerd is een versleutelde/coderende aanduiding van de naam van een opleiding zoals vastgelegd in onderwijs-microdata, bedoeld om de opleiding te identificeren zonder de volledige tekstuele naam direct in de dataset op te nemen.",
+      "type": "object",
+      "properties": {
+        "omschrijvingOpleidingsnaam": {
+          "type": "string"
+        },
+        "codeSoortOpleidingsnaam": {
+          "type": "string"
+        },
+        "indicatieOpleidingsnaamActief": {
+          "type": "boolean"
+        },
+        "codeOpleidingsnaam": {
+          "type": "string",
+          "enum": [
+            "Referentieopleiding",
+            "Synoniem"
+          ],
+          "description": "Enumeratie: CodeOpleidingsnaam"
+        }
+      }
+    },
+    "OpleidingsnaamOngecodeerd": {
+      "title": "OpleidingsnaamOngecodeerd",
+      "description": "*OpleidingsnaamOngecodeerd* is de tekstuele naam van een opleiding zoals geregistreerd in CBS-onderwijsdata, weergegeven zonder codering om de opleidingsidentificatie leesbaar te maken.",
+      "type": "object",
+      "properties": {
+        "naamOpleidingOngecodeerd": {
+          "type": "string"
+        }
+      }
+    },
+    "Opleidingsniveau": {
+      "title": "Opleidingsniveau",
+      "description": "<font color=\"#0e0e0e\">Het abstractieniveau waarop de opleiding is ingeschaald, vaak gebaseerd op landelijke of Europese onderwijsclassificaties.</font>",
+      "type": "object",
+      "properties": {
+        "codeOpleidingsniveauClient": {
+          "type": "string",
+          "enum": [
+            "(Nog) niet bekend",
+            "Basisniveau",
+            "Geen basisopleiding",
+            "Hbo-niveau",
+            "Lbo/mavo-niveau",
+            "Mbo/havo/vwo-niveau",
+            "Niet van toepassing",
+            "Wetenschappelijk onderwijs"
+          ],
+          "description": "Enumeratie: CodeOpleidingsniveauCliënt"
+        }
+      }
+    },
+    "Reintegratievoorziening": {
+      "title": "Reintegratievoorziening",
+      "description": "<font color=\"#0e0e0e\">Een voorziening of dienst die wordt ingezet om de kansen van een persoon op arbeidsparticipatie te vergroten.</font>",
+      "type": "object",
+      "properties": {
+        "registratienummerReintegratievoorziening": {
+          "type": "integer"
+        },
+        "datumStartVoorlopigeToekenning": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumVerwachtEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumIngebruikname": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumInname": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeVerlengdeBeslistermijn": {
+          "type": "string",
+          "format": "date"
+        },
+        "codeType": {
+          "type": "integer"
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "omschrijvingType": {
+          "type": "string"
+        },
+        "toelichtingOmschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "RijbewijsCertificaat": {
+      "title": "RijbewijsCertificaat",
+      "description": "<font color=\"#0e0e0e\">Een door een bevoegde instantie afgegeven document dat aangeeft dat een persoon bevoegd is tot het besturen van bepaalde typen voertuigen.</font>",
+      "type": "object",
+      "properties": {
+        "codeSoortRijbewijs": {
+          "type": "string",
+          "maxLength": 12
+        },
+        "nummerCertificaat": {
+          "type": "string"
+        },
+        "naamCertificaat": {
+          "type": "string"
+        },
+        "geldigVanaf": {
+          "type": "string",
+          "format": "date"
+        },
+        "geldigTot": {
+          "type": "string",
+          "format": "date"
+        },
+        "verstrekkendePartij": {
+          "type": "string"
+        },
+        "beschrijving": {
+          "type": "string"
+        },
+        "indicatieGeldigheidRijbewijs": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Taalbeheersing": {
+      "title": "Taalbeheersing",
+      "description": "<font color=\"#0e0e0e\">Het Europese of Nederlandse taalniveau (zoals A1 t/m C2) waarop de taalvaardigheid van een persoon is ingeschaald.</font>",
+      "type": "object",
+      "properties": {
+        "taalcode": {
+          "type": "string"
+        },
+        "taalnaam": {
+          "type": "string"
+        },
+        "moedertaal": {
+          "type": "boolean"
+        },
+        "leesvaardigheid": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        },
+        "schrijfvaardigheid": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        },
+        "spreekvaardigheid": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        }
+      }
+    },
+    "TaalbeheersingNederlands": {
+      "title": "TaalbeheersingNederlands",
+      "description": "<font color=\"#0e0e0e\">De mate waarin een persoon de Nederlandse taal beheerst, inclusief mondelinge en schriftelijke vaardigheden.</font>",
+      "type": "object",
+      "properties": {
+        "ontheffingTaaleis": {
+          "type": "boolean"
+        },
+        "gespreksvaardigheidNederlands": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        },
+        "leesvaardigheidNederlands": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        },
+        "luistervaardigheidNederlands": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        },
+        "schrijfvaardigheidNederlands": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        },
+        "spreeksvaardigheidNederlands": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        }
+      }
+    },
+    "Vaardigheidsvaststelling": {
+      "title": "Vaardigheidsvaststelling",
+      "description": "<font color=\"#0e0e0e\">Het proces waarin specifieke vaardigheden van een persoon worden beoordeeld of gemeten, vaak ter ondersteuning van een werkprofiel of plaatsingsbeslissing.</font>",
+      "type": "object",
+      "properties": {
+        "datumLaatsteVaststelling": {
+          "type": "string",
+          "format": "date"
+        },
+        "indicatieMateVanVaardigheid": {
+          "type": "string",
+          "enum": [
+            "arm",
+            "goed",
+            "middelmatig",
+            "uitstekend",
+            "voldoende"
+          ],
+          "description": "Enumeratie: Taalvaardigheid"
+        }
+      }
+    },
+    "Voorkeur": {
+      "title": "Voorkeur",
+      "description": "<font color=\"#0e0e0e\"><b>Voorkeur</b></font><font color=\"#0e0e0e\"> is een door de klant geuite wens of voorkeur met betrekking tot werk, opleiding of ondersteuning, waarmee bij de invulling van het re-integratie- of participatietraject rekening kan worden gehouden voor zover dit past binnen de wettelijke kaders en mogelijkheden van de gemeente.</font>",
+      "type": "object",
+      "properties": {
+        "brancheCode": {
+          "type": "integer"
+        },
+        "brancheNaam": {
+          "type": "string"
+        },
+        "gegevensWerklocatie": {
+          "type": "string"
+        },
+        "toelichtingVervoersmiddel": {
+          "type": "string"
+        },
+        "bezitPersoonlijkeOVkaart": {
+          "type": "boolean"
+        },
+        "nummerOVK": {
+          "type": "integer"
+        },
+        "verloopdatumOVK": {
+          "type": "string",
+          "format": "date"
+        },
+        "soortBaan": {
+          "type": "string",
+          "enum": [
+            "Administratieve / Secretariat",
+            "Agricultural / Cattle breeding / Animal care / Nature conservation",
+            "Building industry",
+            "Business services / Retail trade",
+            "Catering / Tourism",
+            "Cleaning / Housekeeing / Clean up",
+            "Consulting / Staff / Policy",
+            "Culture / Arts / Creative",
+            "Customer service / Call centre / Reception",
+            "Design / Architecture / Graphical",
+            "Editior / Journalism",
+            "Education / Training",
+            "Financial administratieve / Accounting",
+            "Government service / Government",
+            "Health care / Medical / Nursing / Paramedical",
+            "IT / ICT / Software development/ Internet",
+            "Legal",
+            "Marketing / Advertisement / Public relations / Communication",
+            "Personal health car",
+            "Personnel matters / Human resources / Employment-finding",
+            "Production / Crafts",
+            "Research / Science / Laboratory",
+            "Sales / Commercial",
+            "Security / Defence / Auxiliary service",
+            "Sport / Relaxation",
+            "Technology / Engineering"
+          ],
+          "description": "Enumeratie: SETUJobCategory"
+        },
+        "soortWerk": {
+          "type": "string",
+          "enum": [
+            "Aanpakken",
+            "Helpen",
+            "Maken",
+            "Verkopen",
+            "Vervoeren"
+          ],
+          "description": "Enumeratie: SoortWerk"
+        },
+        "vervoermiddel": {
+          "type": "string",
+          "enum": [
+            "Anders",
+            "Auto",
+            "Bromfiets/scooter",
+            "Fiets",
+            "Geen",
+            "Lopen",
+            "Motorfiets",
+            "Openbaar vervoer",
+            "Openbaar vervoer (week-ov)",
+            "Openbaar vervoer (weekend-ov)"
+          ],
+          "description": "Enumeratie: Vervoermiddel"
+        }
+      }
+    },
+    "VrijstellingArbeidsplicht": {
+      "title": "VrijstellingArbeidsplicht",
+      "description": "<font color=\"#0e0e0e\">Geeft aan of en waarom iemand tijdelijk of structureel is vrijgesteld van de plicht om arbeid te verrichten.</font>",
+      "type": "object",
+      "properties": {
+        "indicatieVrijstelling": {
+          "type": "boolean"
+        },
+        "codeVrijstelling": {
+          "type": "integer"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "codeRedenVrijheidstelling": {
+          "type": "integer"
+        }
+      }
+    },
+    "Werkervaring": {
+      "title": "Werkervaring",
+      "description": "<font color=\"#0e0e0e\">Eerdere functies of werkzaamheden van een persoon, inclusief sector, duur en aard van de werkzaamheden.</font>",
+      "type": "object",
+      "properties": {
+        "aantalJarenWerkzaamInBeroep": {
+          "type": "integer"
+        },
+        "toelichtingBeroep": {
+          "type": "string"
+        }
+      }
+    },
+    "WerkzaamhedenAlsMantelzorger": {
+      "title": "WerkzaamhedenAlsMantelzorger",
+      "description": "<font color=\"#0e0e0e\">Activiteiten die een persoon uitvoert in de rol van mantelzorger, buiten een formele arbeidsverhouding, maar met mogelijke invloed op beschikbaarheid voor arbeid.</font>",
+      "type": "object",
+      "properties": {
+        "mantelzorgverkalringVerstrekt": {
+          "type": "boolean"
+        },
+        "mantelzorgovereenkomstAfgesloten": {
+          "type": "boolean"
+        },
+        "hulpBijMedicatie": {
+          "type": "boolean"
+        },
+        "toezichtHouden": {
+          "type": "boolean"
+        },
+        "verzorgdeActviteiten": {
+          "type": "boolean"
+        },
+        "vervoerEnBegeleiding": {
+          "type": "boolean"
+        },
+        "andereMantelzorgtaken": {
+          "type": "boolean"
+        },
+        "teBesprekenMantelzorgtaken": {
+          "type": "string"
+        },
+        "omschrijvingAndereMantelzorgtaken": {
+          "type": "string"
+        }
+      }
+    },
+    "WerkzaamhedenAndersDanInArbeidsverhouding": {
+      "title": "WerkzaamhedenAndersDanInArbeidsverhouding",
+      "description": "<font color=\"#0e0e0e\">Taken of activiteiten die een persoon verricht zonder dat sprake is van een formele arbeidsovereenkomst, zoals vrijwilligerswerk of mantelzorg.</font>",
+      "type": "object",
+      "properties": {
+        "omschrijvingWerkzaamheden": {
+          "type": "string"
+        },
+        "datumAanvangWerkzaamheden": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeWerkzaamheden": {
+          "type": "string",
+          "format": "date"
+        },
+        "omschrijvingRedenEindeWerkzaamheden": {
+          "type": "string"
+        },
+        "aantalUrenGemiddeldWeek": {
+          "type": "integer"
+        },
+        "functienaam": {
+          "type": "string"
+        },
+        "persoonOrganisatieWaarbij": {
+          "type": "string"
+        },
+        "bedragNettoInkomstenUitWadia": {
+          "type": "number"
+        },
+        "codeMaatschappelijkeContext": {
+          "type": "string",
+          "enum": [
+            "Werkzaamheden als freelancer",
+            "Werkzaamheden als mantelzorger",
+            "Werkzaamheden als vrijwilliger",
+            "Werkzaamheden als zelfstandige",
+            "Werkzaamheden in een niet nader gespecificeerde context, niet zijnde een arbeidsverhouding",
+            "Werkzaamheden in een politieke functie"
+          ],
+          "description": "Enumeratie: CodeMaatschappelijkeContextWerkzaamhedenAndersDanInArbeidsverhouding"
+        }
+      }
+    },
+    "Werkzoekende": {
+      "title": "Werkzoekende",
+      "description": "<font color=\"#0e0e0e\">Een generiek werkprofiel van een persoon waarin diens arbeidspositie, bemiddelbaarheid en begeleidingsbehoefte worden vastgelegd, als basis voor begeleiding naar arbeid.</font>",
+      "type": "object",
+      "properties": {
+        "datumAanvangWerkzoekende": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeWerkzoekende": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "ZelfredzaamheidScore": {
+      "title": "ZelfredzaamheidScore",
+      "description": "<font color=\"#0e0e0e\">Een gekwantificeerde weergave van het niveau van zelfstandigheid van een persoon op meerdere levensgebieden, vaak volgens de methodiek van de ZRM (Zelfredzaamheidsmatrix).</font>",
+      "type": "object",
+      "properties": {
+        "ZRMScore": {
+          "type": "string"
+        },
+        "datumBeoordeling": {
+          "type": "string",
+          "format": "date"
+        },
+        "kenmerkBeoordelaar": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "indicatieHulpAanwezig": {
+          "type": "boolean"
+        },
+        "woongemeente": {
+          "type": "string"
+        },
+        "domeinVanZelfredzaamheid": {
+          "type": "string",
+          "enum": [
+            "Basale ADL (Activiteiten Dagelijks Leven)",
+            "Financiën",
+            "Geestelijke gezondheid",
+            "Huiselijke relaties",
+            "Huisvesting",
+            "Instrumentele ADL",
+            "Justitie",
+            "Lichamelijke gezondheid",
+            "Maatschappelijke participatie",
+            "Middelengebruik",
+            "Sociaal netwerk",
+            "Tijdsbesteding",
+            "Werk & Opleiding"
+          ],
+          "description": "Enumeratie: DomeinVanZelfredzaamheid"
+        }
+      }
+    }
+  }
+}

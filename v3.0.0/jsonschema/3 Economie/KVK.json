@@ -1,0 +1,605 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "KVK",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: KVK",
+  "$defs": {
+    "Nummeraanduiding": {
+      "title": "Nummeraanduiding",
+      "description": "Een nummeraanduiding is een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een verblijfsobject, een standplaats of een ligplaats.",
+      "type": "object",
+      "properties": {
+        "huisletter": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende toevoeging aan een huisnummer in de vorm van een alfanumeriek teken."
+        },
+        "huisnummer": {
+          "type": "integer",
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nummering."
+        },
+        "huisnummertoevoeging": {
+          "type": "string",
+          "maxLength": 4,
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nadere toevoeging aan een huisnummer of een combinatie van huisnummer en huisletter."
+        },
+        "postcode": {
+          "type": "string",
+          "maxLength": 6,
+          "description": "De door PostNL vastgestelde code behorende bij een bepaalde combinatie van een naam van een woonplaats, naam van een openbare ruimte en een huisnummer"
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nEindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.\nBeschrijving\nTot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "status": {
+          "type": "string",
+          "description": "De levenscyclus van een nummeraanduiding, waarin de betreffende nummeraanduiding zich bevindt.\n&nbsp;\n<ul>\n\t<li>Naamgeving uitgegeven</li>\n\t<li>Naamgeving ingetrokken</li>\n</ul>"
+        },
+        "identificatie": {
+          "type": "string",
+          "description": "Unieke identificatiecode van het object"
+        },
+        "typeAdresseerbaarObject": {
+          "type": "string",
+          "description": "Het type addresseerbaarobject (landelijke identificatie) wat door de nummeraanduiding wordt aangeduid."
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het object is ontstaan"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "documentdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum op basis waarvan een opname of mutatie van gegevens ten aanzien van een BAG-object heeft plaatsgevonden."
+        },
+        "documentnummer": {
+          "type": "integer",
+          "description": "Het unieke nummer van het brondocument"
+        },
+        "geconstateerd": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    },
+    "AdresseerbaarObject": {
+      "title": "AdresseerbaarObject",
+      "description": "Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten worden toegekend: een verblijfsobject, standplaats of ligplaats. Toelichting: Een object dat een adres heeft of krijgt. Adresseerbare objecten zijn: een verblijfsobject, een standplaats en een ligplaats.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "De unieke aanduiding van een AdresseerbaarObject."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "typeAdresseerbaarObject": {
+          "type": "string"
+        }
+      }
+    },
+    "MaatschappelijkeActiviteit": {
+      "title": "MaatschappelijkeActiviteit",
+      "description": "Een verband tussen één of meer personen met voldoende mate van zelfstandigheid, inbreng van arbeid of middelen, winstoogmerk en extern optreden (i.g.v. een onderneming) dan wel een in een organisatorisch verband, dat toebehoort aan een niet-natuurlijk persoon welke registratieplichtig is, uitgeoefende activiteit die niet valt onder de criteria voor onderneming of bedrijfsmatigheid welke adresseerbaar is middels ofwel een vestiging ofwel het adres van een bepaalde vertegenwoordiger (i.g.v. een niet-ondernemings-activiteit).",
+      "type": "object",
+      "properties": {
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 8,
+          "description": "Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT zoals toegewezen door de Kamer van Koophandel (KvK)."
+        },
+        "datumAanvang": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum van aanvang van de MAATSCHAPPELIJKE ACTIVITEIT"
+        },
+        "datumEindeGeldig": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum van beëindiging van de MAATSCHAPPELIJKE ACTIVITEIT"
+        },
+        "statutaireNaam": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "URL": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "RSIN": {
+          "type": "string",
+          "maxLength": 10
+        },
+        "adresBinnenland": {
+          "type": "string"
+        },
+        "adresCorrespondentie": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "datumFaillisement": {
+          "type": "string",
+          "format": "date"
+        },
+        "indicatieEconomischActief": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    },
+    "NatuurlijkPersoon": {
+      "title": "NatuurlijkPersoon",
+      "description": "Een INGESCHREVEN PERSOON of ANDER NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "aanduidingNaamgebruik": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Een aanduiding voor de wijze van aanschrijving van de ingeschrevene."
+        },
+        "geslachtsnaamAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De geslachtsnaam waarmee de persoon aangeschreven wil worden."
+        },
+        "voornamen": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De verzameling namen die, gescheiden door spaties, aan de\ngeslachtsnaam voorafgaat.."
+        },
+        "academischeTitel": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De ACADEMISCHE TITELs van een NATUURLIJK PERSOON."
+        },
+        "datumGeboorte": {
+          "type": "string",
+          "description": "De datum waarop de ander natuurljjk persoon is geboren.",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de ingeschreven persoon is geboren."
+        },
+        "geslachtsnaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De (geslachts)naam waarvan de eventueel aanwezige voorvoegsels en adellijke titel/predikaat zijn afgesplitst."
+        },
+        "overlijdensplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de persoon is overleden"
+        },
+        "voorlettersAanschrijving": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "De voorletters waarmee een persoon aangeschreven wil worden."
+        },
+        "datumOverlijden": {
+          "type": "string",
+          "description": "De datum van overlijden van een ANDER NATUURLIJK PERSOON",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteland": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is geboren."
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een aanduiding die aangeeft dat de ingeschrevene een man of een vrouw is, of dat het geslacht (nog) onbekend is."
+        },
+        "landOverlijden": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is overleden."
+        },
+        "voornamenAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De voornamen waarmee een persoon aangeschreven wil worden."
+        },
+        "voorvoegselGeslachtsnaam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Dat deel van de geslachtsnaam dat voorkomt in GBA Tabel 36, Voorvoegseltabel en, gescheiden door een spatie, vooraf gaat aan de rest van de geslachtsnaam."
+        },
+        "aanhefAanschrijving": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De aanhef waarmee de persoon aangeschreven wil worden."
+        },
+        "adellijkeTitelOfPredikaat": {
+          "type": "string",
+          "description": "Een omschrijving die aangeeft welke titel of welk predikaat behoort tot de naam (bij adellijke titel geslachtsnaam, bij predikaat voornaam)."
+        },
+        "burgerservicenummer": {
+          "type": "string",
+          "maxLength": 9
+        },
+        "handlichting": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Geeft aan of de rechter handlichting heeft verleend aan: - De Natuurlijk Persoon als eigenaar van een MaatschappelijkeActiviteit - De Natuurlijk Persoon als aansprakelijke"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "nationaliteit": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "bijzonderNederlanderschap": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "anummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Het administratienummer van het kind, bedoeld in de Wet BRP."
+        },
+        "indicatieAfschermingPersoonsgegevens": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        },
+        "indicatieOverleden": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    },
+    "NietNatuurlijkPersoon": {
+      "title": "NietNatuurlijkPersoon",
+      "description": "Een INGESCHREVEN NIET-NATUURLIJK PERSOON of een ANDER BUITENLANDS NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "NNPID": {
+          "type": "integer",
+          "description": "Een in het handelsregister over een NIET-NATUURLIJK PERSOON opgenomen, door de Kamer van Koophandel toegekend, uniek nummer. De attribuutsoort kent onder meer historie omdat het mogelijk is dat de NNP-ID van een ingeschreven niet-natuurlijk persoon wijzigt, met name vanwege &lsquo;ambtelijke&rsquo; correcties."
+        },
+        "statutaireNaam": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Naam van de niet-natuurlijke persoon zoals deze is vastgelegd in de statuten (rechtspersoon) of in de vennootschapsovereenkomst is overeengekomen (Vennootschap onder firma of Commanditaire vennootschap)."
+        },
+        "datumAanvang": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "statutaireZetel": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "De plaats waar de INGESCHREVEN NIET-NATUURLIJKE PERSOON volgens haar statuten gevestigd is."
+        },
+        "datumVoortzetting": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 8,
+          "description": "Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT behorend bij een SUBJECT zoals toegewezen door de Kamer van Koophandel (KvK)."
+        },
+        "RSINNummer": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "datumUitschrijving": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum dat de de Niet-Natuurlijk persoon is uitgeschreven."
+        },
+        "websiteURL": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Het label of etiket dat aan de specifieke informatiebron, zoals een webpagina, een bestand of een plaatje op internet is toegewezen waar het SUBJECT in de regel op het internet vindbaar is."
+        },
+        "ingeschreven": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        },
+        "inOprichting": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "enum": [
+            "Besloten vennootschap",
+            "Europese Cooperatieve Vennootschap",
+            "Europese Naamloze Vennootschap",
+            "Leeg",
+            "Onbekend",
+            "commanditaire vennootschap",
+            "cooperatie, Europees Economische Samenwerking",
+            "kapitaalvennootschap binnen EER",
+            "kapitaalvennootschap buiten EER",
+            "kerkelijke Organisatie",
+            "maatschap",
+            "naamloze Vennootschap",
+            "onderlinge Waarborg Maatschappij",
+            "overig privaatrechtelijke rechtspersoon",
+            "overige buitenlandse rechtspersoon vennootschap",
+            "publiekrechtelijke Rechtspersoon",
+            "rederij",
+            "stichting",
+            "vennootschap onder Firma",
+            "vereniging",
+            "vereniging van Eigenaars"
+          ],
+          "description": "Enumeratie: SoortRechtsvorm"
+        }
+      }
+    },
+    "Rechtspersoon": {
+      "title": "Rechtspersoon",
+      "description": "Een NATUURLIJK PERSOON of een NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "adresBinnenland": {
+          "type": "string",
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is."
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 149,
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is in het buitenland."
+        },
+        "rekeningnummer": {
+          "type": "string",
+          "maxLength": 34,
+          "pattern": "^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$",
+          "description": "Het nummer van een Nederlandse bank/girorekening, zoals dat door een bankinstelling als identificator aan een overeenkomst tussen de bank en een of meer subjecten wordt toegekend, op basis waarvan het SUBJECT in de regel financieel communiceert."
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Elektronisch postadres waaronder het subject in de regel bereikbaar is."
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 17,
+          "description": "De unieke identificatie van het SUBJECT"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De benaming van het SUBJECT"
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Bron: Handelsregister"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Telefoonnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "adresCorrespondentie": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "postbus of antwoordnummer"
+        }
+      }
+    },
+    "Vestiging": {
+      "title": "Vestiging",
+      "description": "Een gebouw of complex van gebouwen waar duurzame uitoefening van de activiteiten van een onderneming of rechtspersoon plaatsvindt.",
+      "type": "object",
+      "properties": {
+        "vestigingsnummer": {
+          "type": "string",
+          "maxLength": 12,
+          "description": "Landelijk uniek identificerend administratienummer van een VESTIGING zoals toegewezen door de Kamer van Koophandel (KvK)."
+        },
+        "handelsnaam": {
+          "type": "string",
+          "maxLength": 625,
+          "description": "De naam van de vestiging waaronder gehandeld wordt."
+        },
+        "verkorteNaam": {
+          "type": "string",
+          "maxLength": 45,
+          "description": "De administratieve naam in het handelsregister indien de naam langer is dan 45 karakters"
+        },
+        "datumAanvang": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum van aanvang van de vestiging."
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum  van<b> </b>beëindiging van de vestiging"
+        },
+        "datumVoortzetting": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum van voortzetting van de vestiging."
+        },
+        "toevoegingAdres": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Nadere aanduiding van het adres van een vestiging"
+        },
+        "fulltimeWerkzameMannen": {
+          "type": "integer",
+          "description": "Het aantal mannen dat minimaal 12 uur per week werkzaam is in of vanuit de vestiging."
+        },
+        "parttimeWerkzameMannen": {
+          "type": "integer",
+          "description": "Het aantal mannen dat minder dan 12 uur per week werkzaam is in of vanuit de vestiging"
+        },
+        "fulltimeWerkzameVrouwen": {
+          "type": "integer",
+          "description": "Het aantal vrouwen dat minimaal 12 uur per week werkzaam is in of vanuit de vestiging"
+        },
+        "parttimeWerkzameVrouwen": {
+          "type": "integer",
+          "description": "Het aantal vrouwen dat minder dan 12 uur per week werkzaam is in of vanuit de vestiging."
+        },
+        "totaalWerkzamePersonen": {
+          "type": "integer"
+        },
+        "commercieleVestiging": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    },
+    "SBIActiviteitVestiging": {
+      "title": "SBIActiviteitVestiging",
+      "description": "Aanduiding van de activiteit (en) van een vestiging  conform de Standaard BedrijfsIndeling",
+      "type": "object",
+      "properties": {
+        "indicatieHoofdactiviteit": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Indicatie die aangeeft welke van de activiteiten de hoofdactiviteit is van de VESTIGING."
+        },
+        "SBICode": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De codering van de activiteit conform de Standaard Bedrijfs Indeling."
+        }
+      }
+    },
+    "SBIActiviteit": {
+      "title": "SBIActiviteit",
+      "description": "De hiërarchische indeling van economische activiteiten conform SBI (Standaard Bedrijfsindeling).",
+      "type": "object",
+      "properties": {
+        "SBICode": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "De code van de activiteit zoals opgenomen in de SBI 2008."
+        },
+        "naamActiviteit": {
+          "type": "string",
+          "maxLength": 60,
+          "description": "De naam van de SBI activiteit volgens de SBI 2008."
+        },
+        "datumIngangSBIActiviteit": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de SBI activiteit is ontstaan."
+        },
+        "datumEindeSBIActiviteit": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de SBI code is ingetrokken."
+        },
+        "hoofdniveau": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "hoofdniveauOmschrijving": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "SBIGroep": {
+          "type": "string",
+          "maxLength": 10
+        },
+        "SBIGroepOmschrijving": {
+          "type": "string",
+          "maxLength": 100
+        }
+      }
+    }
+  }
+}

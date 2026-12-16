@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.1 |
     | created | 2018-06-28 14:28:07 |
-    | modified | 2025-03-27 15:28:35 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAPK\_43857236\_06A8\_4277\_864D\_3C7A6277442B |
     
 
@@ -62,7 +62,7 @@ Het model 'Model Archief' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:40:55 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_2F2A3590\_9B34\_4ec5\_B0AE\_B487ED241155 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -71,13 +71,14 @@ Het model 'Model Archief' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6c992a39-ca0b-4d4c-b749-fe8167af540d](https://gemmaonline.nl/index.php/GEMMA/id-6c992a39-ca0b-4d4c-b749-fe8167af540d) |
     | gemma_definitie | (officieel) verzoek, iets (officieel) vragen aan een bevoegde macht. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanvraag
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumtijd | Datetime |  |
+| datumtijd | DateTime |  |
 
 
 
@@ -98,7 +99,7 @@ Attributen van objecttype Aanvraag
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:26:01 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E09E5B44\_4D39\_455a\_B0A5\_390A63AC0C43 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -107,16 +108,17 @@ Attributen van objecttype Aanvraag
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6b072b67-e13f-422e-9e5c-068deb532aad](https://gemmaonline.nl/index.php/GEMMA/id-6b072b67-e13f-422e-9e5c-068deb532aad) |
     | gemma_definitie | De bewaarplaats van belangrijke gegevens die zijn vastgelegd in documentvorm alsook de verzameling van documenten die voor een bepaald doel vervaardigd zijn. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Archief
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
-| openbaarheidsbeperking | int |  |
-| archiefnummer | AN20 |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| openbaarheidsbeperking | Integer |  |
+| archiefnummer | CharacterString |  |
 
 
 
@@ -137,7 +139,7 @@ Attributen van objecttype Archief
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:26:49 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_66DB38CC\_932D\_462c\_9791\_C60237EA9B7A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -146,15 +148,16 @@ Attributen van objecttype Archief
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Archiefcategorie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
-| nummer | AN20 |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| nummer | CharacterString |  |
 
 
 
@@ -175,7 +178,7 @@ Attributen van objecttype Archiefcategorie
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-06-28 15:27:20 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_369E453B\_4C3A\_48dc\_9619\_C36232B339D9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -184,18 +187,19 @@ Attributen van objecttype Archiefcategorie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7b7d7585-b081-4bcc-a39e-cf6b3803799a](https://gemmaonline.nl/index.php/GEMMA/id-7b7d7585-b081-4bcc-a39e-cf6b3803799a) |
     | gemma_definitie | Bijeengebrachte informatie, ongeacht het medium, die wordt gecreëerd, ontvangen en gearchiveerd door een bureau, een instelling, een organisatie of een individu met het oog op het nakomen van wettelijke verplichtingen of het uitvoeren van zakelijke transacties.(AAT) |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q3494271](http://www.wikidata.org/entity/Q3494271) |
 
 Attributen van objecttype Archiefstuk
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| trefwoorden | AN200 |  |
+| trefwoorden | CharacterString |  |
 | openbaarheidsbeperking | Boolean |  |
-| inventarisnummer | AN20 |  |
-| omvang | AN40 |  |
-| beschrijving | text |  |
-| uiterlijkeVorm | AN40 |  |
+| inventarisnummer | CharacterString |  |
+| omvang | CharacterString |  |
+| beschrijving | CharacterString |  |
+| uiterlijkeVorm | CharacterString |  |
 
 
 
@@ -216,7 +220,7 @@ Attributen van objecttype Archiefstuk
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-07-02 10:18:05 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_BCAFBBCD\_851E\_4235\_9D85\_88EC71F2245B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -225,7 +229,8 @@ Attributen van objecttype Archiefstuk
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3335a028-e7f5-44a7-9afc-a80ba0214eb6](https://gemmaonline.nl/index.php/GEMMA/id-3335a028-e7f5-44a7-9afc-a80ba0214eb6) |
     | gemma_definitie | De persoon die verantwoordelijk is voor de inhoud van een (digitaal) document |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Auteur
 
@@ -253,7 +258,7 @@ Attributen van objecttype Auteur
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-07-02 10:19:03 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_066C9C37\_0FAF\_4239\_8D7D\_B7EBE42E4918 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -262,7 +267,8 @@ Attributen van objecttype Auteur
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b8e4973e-2137-4bc5-8dc0-60041201a8aa](https://gemmaonline.nl/index.php/GEMMA/id-b8e4973e-2137-4bc5-8dc0-60041201a8aa) |
     | gemma_definitie | Een persoon die iemand of iets bezoekt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bezoeker
 
@@ -288,7 +294,7 @@ Attributen van objecttype Bezoeker
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:43:33 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_604A6143\_DE7F\_4950\_B3D4\_DFB88C7F4670 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -297,14 +303,15 @@ Attributen van objecttype Bezoeker
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-28b74cdd-2459-4a6e-ba6d-813ac7b9b811](https://gemmaonline.nl/index.php/GEMMA/id-28b74cdd-2459-4a6e-ba6d-813ac7b9b811) |
     | gemma_definitie | Plaats waar iets bewaard wordt. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q9158768](http://www.wikidata.org/entity/Q9158768) |
 
 Attributen van objecttype Depot
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -325,7 +332,7 @@ Attributen van objecttype Depot
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:38:26 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_FEFE9DBE\_921F\_4cc4\_99C5\_972A9C5F4C6E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -334,15 +341,16 @@ Attributen van objecttype Depot
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype DigitaalBestand
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
-| mimetype | AN20 |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
+| mimetype | CharacterString |  |
 | blob | Blob |  |
 
 
@@ -364,7 +372,7 @@ Attributen van objecttype DigitaalBestand
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2018-07-03 10:53:01 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_13119DEC\_D451\_4bec\_BB37\_7B1944ACCA9D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -373,16 +381,17 @@ Attributen van objecttype DigitaalBestand
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Indeling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| nummer | AN20 |  |
-| omschrijving | text |  |
-| indelingsoort | AN20 |  |
+| naam | CharacterString |  |
+| nummer | CharacterString |  |
+| omschrijving | CharacterString |  |
+| indelingsoort | CharacterString |  |
 
 
 
@@ -403,7 +412,7 @@ Attributen van objecttype Indeling
     | author | Arjen Brienen |
     | version | 1.10.0 |
     | created | 2018-07-03 13:25:27 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C45E0D5D\_3B2F\_40a7\_B12C\_B6E910C516FA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -412,14 +421,15 @@ Attributen van objecttype Indeling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Index
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| indexnaam | AN80 |  |
-| indexwaarde | AN80 |  |
+| indexnaam | CharacterString |  |
+| indexwaarde | CharacterString |  |
 
 
 
@@ -440,7 +450,7 @@ Attributen van objecttype Index
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:46:17 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CA844994\_4AAE\_417f\_82A3\_31CA5432237A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -449,13 +459,14 @@ Attributen van objecttype Index
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kast
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| kastnummer | AN20 |  |
+| kastnummer | CharacterString |  |
 
 
 
@@ -476,7 +487,7 @@ Attributen van objecttype Kast
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-07-03 13:24:45 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_7A080605\_07C5\_4947\_9B35\_BC6EBE2041FA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -485,7 +496,8 @@ Attributen van objecttype Kast
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b4652813-e293-416c-9ff0-c254fcd6fd83](https://gemmaonline.nl/index.php/GEMMA/id-b4652813-e293-416c-9ff0-c254fcd6fd83) |
     | gemma_definitie | De bevoegdheid om gegevens te raadplegen, bepaalde plaatsen te betreden of een bepaalde taak uit te oefenen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Nadere Toegang
 
@@ -511,7 +523,7 @@ Attributen van objecttype Nadere Toegang
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-07-03 15:43:25 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B61986A2\_B8E7\_4e69\_AD55\_E61771FDEEB4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -520,14 +532,15 @@ Attributen van objecttype Nadere Toegang
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ordeningsschema
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| text | text |  |
+| naam | CharacterString |  |
+| text | CharacterString |  |
 
 
 
@@ -548,7 +561,7 @@ Attributen van objecttype Ordeningsschema
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:46:46 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_D9693C25\_0F66\_4504\_BE2B\_4BBF66071026 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -557,13 +570,14 @@ Attributen van objecttype Ordeningsschema
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Plank
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| planknummer | AN20 |  |
+| planknummer | CharacterString |  |
 
 
 
@@ -584,7 +598,7 @@ Attributen van objecttype Plank
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-07-02 10:18:28 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_9AE5BCE3\_AD6D\_4241\_9651\_823400E3745F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -593,7 +607,8 @@ Attributen van objecttype Plank
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-be17bc1c-f653-4b92-8f97-9e9219502be5](https://gemmaonline.nl/index.php/GEMMA/id-be17bc1c-f653-4b92-8f97-9e9219502be5) |
     | gemma_definitie | Een rechthebbende is iemand die rechten heeft op een goed. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rechthebbende
 
@@ -619,7 +634,7 @@ Attributen van objecttype Rechthebbende
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:45:19 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_78DA1B42\_4AF8\_4650\_81A0\_7F2C3A450B3D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -628,13 +643,14 @@ Attributen van objecttype Rechthebbende
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| stellingnummer | AN20 |  |
+| stellingnummer | CharacterString |  |
 
 
 
@@ -655,7 +671,7 @@ Attributen van objecttype Stelling
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-07-02 10:18:12 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_59CF7225\_3D61\_42e2\_A399\_7EB13450D97D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -664,7 +680,8 @@ Attributen van objecttype Stelling
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0d7e9bb5-b865-4599-aa6d-6cac9fd2185b](https://gemmaonline.nl/index.php/GEMMA/id-0d7e9bb5-b865-4599-aa6d-6cac9fd2185b) |
     | gemma_definitie | Iemand die iets op de markt brengt; iemand die iets uitgeeft |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitgever
 
@@ -690,7 +707,7 @@ Attributen van objecttype Uitgever
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-28 15:27:53 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:47 |
     | id | EAID\_D7947186\_4317\_407b\_A456\_41DF5187E810 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -699,7 +716,8 @@ Attributen van objecttype Uitgever
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1291195](http://www.wikidata.org/entity/Q1291195) |
 
 Attributen van objecttype Vindplaats
 

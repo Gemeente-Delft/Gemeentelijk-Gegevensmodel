@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.6.0 |
     | created | 2019-05-13 16:48:32 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:46 |
     | id | EAPK\_9EBFD9E7\_BB04\_45c9\_97BB\_426207B40292 |
     
 
@@ -57,7 +57,7 @@ Het model 'Model Griffie' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 15:22:56 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F1E55DC7\_0F33\_40ea\_8713\_2E1AC3D7EE8D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -66,7 +66,8 @@ Het model 'Model Griffie' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ccf78bc5-8d4a-440f-a642-abcf60149628](https://gemmaonline.nl/index.php/GEMMA/id-ccf78bc5-8d4a-440f-a642-abcf60149628) |
     | gemma_definitie | iemand die meedoet aan eencollege- of raadsvergadering |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanwezige Deelnemer
 
@@ -75,8 +76,8 @@ Attributen van objecttype Aanwezige Deelnemer
 | aanvangAanwezigheid | DateTime |  |
 | eindeAanwezigheid | DateTime |  |
 | rol | Deelnemersrol |  |
-| vertegenwoordigtOrganisatie | AN250 |  |
-| naam | AN250 |  |
+| vertegenwoordigtOrganisatie | CharacterString |  |
+| naam | CharacterString |  |
 
 
 
@@ -97,7 +98,7 @@ Attributen van objecttype Aanwezige Deelnemer
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:55:17 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_73FB5212\_40ED\_40dc\_B837\_36588840445A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -106,15 +107,16 @@ Attributen van objecttype Aanwezige Deelnemer
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-34b2e5f9-63ab-42e8-bfa9-85e12ff6e417](https://gemmaonline.nl/index.php/GEMMA/id-34b2e5f9-63ab-42e8-bfa9-85e12ff6e417) |
     | gemma_definitie | Een onderwerp dat in de vergadering wordt behandeld. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Agendapunt
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| nummer | int |  |
-| titel | AN250 |  |
-| omschrijving | Text |  |
+| nummer | Integer |  |
+| titel | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -135,7 +137,7 @@ Attributen van objecttype Agendapunt
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:44:01 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_B9B82B25\_5D7F\_4d2b\_84F9\_4DF74525EEAD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -144,13 +146,14 @@ Attributen van objecttype Agendapunt
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Categorie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
+| naam | CharacterString |  |
 
 
 
@@ -171,7 +174,7 @@ Attributen van objecttype Categorie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:26:04 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7B9EDDFD\_57F7\_4ff2\_938F\_FDFA3B503DA8 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -180,17 +183,18 @@ Attributen van objecttype Categorie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d0eb8d8b-25c9-4eef-9dc6-4a773d8899a7](https://gemmaonline.nl/index.php/GEMMA/id-d0eb8d8b-25c9-4eef-9dc6-4a773d8899a7) |
     | gemma_definitie | Iemand die behoort het college van burgemeester en wethouders |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Collegelid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| voornaam | AN250 |  |
-| achternaam | AN250 |  |
-| titel | AN80 |  |
-| fractie | AN250 |  |
-| portefeuille | AN200 |  |
+| voornaam | CharacterString |  |
+| achternaam | CharacterString |  |
+| titel | CharacterString |  |
+| fractie | CharacterString |  |
+| portefeuille | CharacterString |  |
 | datumAanstelling | Date |  |
 | datumUittreding | Date |  |
 
@@ -213,7 +217,7 @@ Attributen van objecttype Collegelid
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:44:26 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_475E24C9\_CC9A\_49cc\_AB80\_8CA0221441E5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -222,13 +226,14 @@ Attributen van objecttype Collegelid
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1364056c-dc25-4855-a75f-eb523f012b02](https://gemmaonline.nl/index.php/GEMMA/id-1364056c-dc25-4855-a75f-eb523f012b02) |
     | gemma_definitie | Samenhangende set gegevens en informatie voor een specifiek doel |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q19515368](http://www.wikidata.org/entity/Q19515368) |
 
 Attributen van objecttype Dossier
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
+| naam | CharacterString |  |
 
 
 
@@ -249,7 +254,7 @@ Attributen van objecttype Dossier
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:10:22 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_98CB3C6F\_588B\_479f\_9A2B\_F5D5362DD17C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -258,14 +263,15 @@ Attributen van objecttype Dossier
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6e591734-ef9a-4858-bca1-f924c1aef7b0](https://gemmaonline.nl/index.php/GEMMA/id-6e591734-ef9a-4858-bca1-f924c1aef7b0) |
     | gemma_definitie | Persoon die meldiing of aanvraag doet |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Indiener
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -286,7 +292,7 @@ Attributen van objecttype Indiener
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:44:13 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CA56A59A\_F855\_4c19\_89BE\_578B12481EA0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -295,13 +301,14 @@ Attributen van objecttype Indiener
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Programma
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
+| naam | CharacterString |  |
 
 
 
@@ -322,7 +329,7 @@ Attributen van objecttype Programma
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2019-05-16 11:10:04 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_CB27D699\_F82B\_45ad\_823A\_B2B51BCAECBA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -331,13 +338,14 @@ Attributen van objecttype Programma
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-62126697-6498-4c0a-a84e-2275138c2eaa](https://gemmaonline.nl/index.php/GEMMA/id-62126697-6498-4c0a-a84e-2275138c2eaa) |
     | gemma_definitie | Een raadscommissie binnen de Nederlandse gemeenteraad is een groep raadsleden die zich buigt over specifieke thema's of beleidsonderwerpen om de besluitvorming in de volledige raad voor te bereiden en te ondersteunen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Raadscommissie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
+| naam | CharacterString |  |
 
 
 
@@ -358,7 +366,7 @@ Attributen van objecttype Raadscommissie
     | author | Arjen Brienen |
     | version | 1.11.0 |
     | created | 2019-05-16 11:09:46 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_5772BEBB\_97FA\_42a9\_B70D\_DB55EAD6D1EE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -367,16 +375,17 @@ Attributen van objecttype Raadscommissie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-db373678-134a-4333-9d49-e86faf5ce531](https://gemmaonline.nl/index.php/GEMMA/id-db373678-134a-4333-9d49-e86faf5ce531) |
     | gemma_definitie | Iemand die behoort de gemeenteraad |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q708492](http://www.wikidata.org/entity/Q708492) |
 
 Attributen van objecttype Raadslid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| voornaam | AN250 |  |
-| achternaam | AN250 |  |
-| titel | AN80 |  |
-| fractie | AN250 |  |
+| voornaam | CharacterString |  |
+| achternaam | CharacterString |  |
+| titel | CharacterString |  |
+| fractie | CharacterString |  |
 | datumAanstelling | Date |  |
 | datumUittreding | Date |  |
 
@@ -392,14 +401,14 @@ Attributen van objecttype Raadslid
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Raadsstuk |
-    | toelichting | #NOTES#Een inhoudelijke toelichting op de toepassing van het informatie-element. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.13.0 |
+    | version | 1.15.0 |
     | created | 2019-05-16 11:06:43 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_440219A4\_C64B\_4eac\_ADE5\_E79ED6AA9BFE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -408,7 +417,8 @@ Attributen van objecttype Raadslid
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-378dab8d-1135-40b8-9ed5-3591a89c75c2](https://gemmaonline.nl/index.php/GEMMA/id-378dab8d-1135-40b8-9ed5-3591a89c75c2) |
     | gemma_definitie | Stuk dat door de gemeenteraad wordt behandeld |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Raadsstuk
 
@@ -418,7 +428,7 @@ Attributen van objecttype Raadsstuk
 | datumPublicatie | DateTime |  |
 | datumExpiratie | DateTime |  |
 | besloten | Boolean |  |
-| typeRaadsstuk | AN80 |  |
+| typeRaadsstuk | CharacterString |  |
 
 
 
@@ -439,7 +449,7 @@ Attributen van objecttype Raadsstuk
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 15:41:33 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2025-12-22 15:26:46 |
     | id | EAID\_331C4A0B\_1505\_4945\_A0B0\_DCD8703AB50F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -448,7 +458,8 @@ Attributen van objecttype Raadsstuk
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-857327b0-3ab3-4578-869d-7b390aa1e3d3](https://gemmaonline.nl/index.php/GEMMA/id-857327b0-3ab3-4578-869d-7b390aa1e3d3) |
     | gemma_definitie | Stem (openbaring van iemands mening (voor of tegen)), uitbrengen bij verkiezingen of bij een vergadering |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stemming
 
@@ -476,7 +487,7 @@ Attributen van objecttype Stemming
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-16 11:44:21 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_01E83CEC\_D69D\_47eb\_9BAB\_252AABADDD18 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -485,13 +496,14 @@ Attributen van objecttype Stemming
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Taakveld
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN250 |  |
+| naam | CharacterString |  |
 
 
 
@@ -505,14 +517,14 @@ Attributen van objecttype Taakveld
     | Eigenschap | Waarde |
     | :--- | :------ |
     | name | Vergadering |
-    | toelichting | #NOTES#Een inhoudelijke toelichting op de toepassing van het informatie-element. |
+    | toelichting |  |
     | synoniemen |  |
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.14.0 |
+    | version | 1.16.0 |
     | created | 2019-05-16 11:09:27 |
-    | modified | 2025-12-18 15:38:50 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_257F4ABF\_7CCD\_453f\_B2E8\_5A6434383A9B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -521,7 +533,8 @@ Attributen van objecttype Taakveld
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ea768404-3043-48bc-b0dc-143abc8806d6](https://gemmaonline.nl/index.php/GEMMA/id-ea768404-3043-48bc-b0dc-143abc8806d6) |
     | gemma_definitie | Een bijeenkomst van meerdere mensen (meestal van eenzelfde organisatie) die met elkaar spreken en/of afspraken maken over de gemeenschappelijke toekomst. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2761147](http://www.wikidata.org/entity/Q2761147) |
 
 Attributen van objecttype Vergadering
 
@@ -529,8 +542,8 @@ Attributen van objecttype Vergadering
 | :--- | :--- | :--- |
 | eindtijd | DateTime |  |
 | starttijd | DateTime |  |
-| titel | AN250 |  |
-| locatie | AN250 |  |
+| titel | CharacterString |  |
+| locatie | CharacterString |  |
 
 
 
@@ -568,7 +581,7 @@ De enumeratie Deelnemersrol heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:12:41 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:46 |
     | id | EAID\_E2EDC770\_08EB\_4298\_A2BA\_F7943ACD695F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -577,7 +590,8 @@ De enumeratie Deelnemersrol heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Stemmingsresultaattype
@@ -604,7 +618,7 @@ De enumeratie Stemmingsresultaattype heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:12:41 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:46 |
     | id | EAID\_0A3A2E20\_2A67\_4e16\_B11E\_36C09F94331D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -613,7 +627,8 @@ De enumeratie Stemmingsresultaattype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Stemmingstype
@@ -640,7 +655,7 @@ De enumeratie Stemmingstype heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:12:41 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:46 |
     | id | EAID\_368EB061\_7CF3\_4115\_BB21\_3C618782F205 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -649,6 +664,7 @@ De enumeratie Stemmingstype heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

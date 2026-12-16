@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.4 |
     | created | 2018-05-29 13:48:39 |
-    | modified | 2025-03-27 15:28:35 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAPK\_AAB5C359\_578D\_4791\_B9B1\_0B68629BE333 |
     
 
@@ -30,12 +30,12 @@ Het model 'Model Vastgoed' kent de volgende objecttypen:
 * **Eigenaar**: Eigenaar is een persoon die de eigenaar is van een gebouw of stuk grond en ook alle rechten daarvan bezit.
 * **Gebruiksdoel**: Een aanduiding va alle waarden waarmee het gebruiksdoel van een object kan worden verbijzonderd.
 * **Huurder**: Een partij die een zaak of een gedeelte daarvan in gebruik verstrekt heeft gekregen en zich heeft verbonden tot een tegenprestatie.
-* **Inspectie**: het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.
+* **Inspectie**: Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een vastgoedobject vast te stellen.
 * **KpBetrokkenBij**: 
 * **KpOnstaanUit**: 
 * **LocatieaanduidingWozObject**: Nadere aanduiding van het WOZ-object
 * **Locatieonroerendezaak**: Locatie van een geregistreerd goed
-* **MJOP**: Meerjaren Onderhoudsplanning
+* **MJOP**: Een meerjarenonderhoudsplanning: de planning van het onderhoud aan een vastgoedobject over meerdere jaren. Een MJOP bestaat uit items met de geplande werkzaamheden, volgt uit inspecties en wordt uitgevoerd met werkbonnen.
 * **MJOP-Item**: Onderdeel van een MJOP
 * **NADAanvullingBRP**: 
 * **Objectrelatie**: Relatie tot een object
@@ -46,7 +46,7 @@ Het model 'Model Vastgoed' kent de volgende objecttypen:
 * **Vastgoedcontractregel**: ONderdeel van een vastgoedcontract
 * **Vastgoedobject**: Perceel of vastgoed waar de gemeente een zakelijk recht heeft, en optioneel verhuurd, verpacht of anderzinds aan een derde partij.
 * **Verhuurbaar Eenheid**: Een Verhuurbare Eenheid (VHE) is een eenheid die individueel verhuurbaar is. Verhuurbaar komt voort uit 'exploitatie'
-* **Werkbon**: Document waarin een heoveelheid werk is beschreven
+* **Werkbon**: Document waarin een hoeveelheid werk is beschreven
 * **WOZ-Belang**: 
 > hetgeen waaraan een persoon waarde hecht; zaak die of vorderingsrecht dat op geld waardeerbaar is, aan gevaar onderhevig en bij de wet niet uitgezonderd.
 > De (rechts-)persoon die door de gemeente is aangewezen als "belanghebbende eigenaar", "belanghebbende gebruiker" of eventueel "medebelanghebbende" van het WOZ-object.
@@ -73,7 +73,7 @@ Het model 'Model Vastgoed' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:54:27 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:57 |
     | id | EAID\_17FCEF39\_AB9D\_4516\_9C60\_1DDA61D87356 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -82,7 +82,8 @@ Het model 'Model Vastgoed' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-3907c387-dc68-4c15-a98c-edd640042495](https://gemmaonline.nl/index.php/GEMMA/id-3907c387-dc68-4c15-a98c-edd640042495) |
     | gemma_definitie | Een procedure waarbij een opdrachtgever bekendmaakt dat hij een opdracht of concessie wil laten uitvoeren en bedrijven uitnodigt om een offerte in te dienen. Dit in het kader van werkzaamheden rondom vastgoed. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Aanbesteding Vastgoed
 
@@ -108,7 +109,7 @@ Attributen van objecttype Aanbesteding Vastgoed
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-08-20 17:10:49 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_909E635B\_E33D\_4ded\_8471\_900CD175B7D1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -117,13 +118,14 @@ Attributen van objecttype Aanbesteding Vastgoed
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Adresaanduiding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| adres | int |  |
+| adres | Integer |  |
 
 
 
@@ -144,7 +146,7 @@ Attributen van objecttype Adresaanduiding
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:51:14 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_9A739672\_6084\_4c05\_A13E\_59DB13551E58 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -153,14 +155,15 @@ Attributen van objecttype Adresaanduiding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bouwdeel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN80 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -181,7 +184,7 @@ Attributen van objecttype Bouwdeel
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:51:51 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_BE147761\_326E\_4859\_9366\_5157CE865EC1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -190,14 +193,15 @@ Attributen van objecttype Bouwdeel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bouwdeelelement
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN80 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -218,7 +222,7 @@ Attributen van objecttype Bouwdeelelement
     | author | Ashkan Ashkpour |
     | version | 1.12.0 |
     | created | 2020-04-22 16:08:42 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_01C1622D\_23E7\_4a63\_9B63\_F45CA63E76CA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -227,7 +231,8 @@ Attributen van objecttype Bouwdeelelement
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-178c47cb-24e6-4e2d-a4a7-7da62997b0e6](https://gemmaonline.nl/index.php/GEMMA/id-178c47cb-24e6-4e2d-a4a7-7da62997b0e6) |
     | gemma_definitie | Een aanduiding voor de soort cultuur van het onbebouwde gedeelte van de onroerende zaak. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype CultuurOnbebouwd
 
@@ -254,7 +259,7 @@ Attributen van objecttype CultuurOnbebouwd
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:56:25 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_5E06339C\_13EE\_44ca\_BC40\_0FC4B9DC8349 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -263,7 +268,8 @@ Attributen van objecttype CultuurOnbebouwd
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-06ee795e-36b8-4e13-991d-02a5d91ef015](https://gemmaonline.nl/index.php/GEMMA/id-06ee795e-36b8-4e13-991d-02a5d91ef015) |
     | gemma_definitie | Eigenaar is een persoon die de eigenaar is van een gebouw of stuk grond en ook alle rechten daarvan bezit. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Eigenaar
 
@@ -289,7 +295,7 @@ Attributen van objecttype Eigenaar
     | author | Ashkan Ashkpour |
     | version | 1.12.0 |
     | created | 2020-03-30 14:26:44 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_A5975EF7\_558A\_44fa\_A656\_AB43580D8C35 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -298,13 +304,14 @@ Attributen van objecttype Eigenaar
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-507292ba-1a0c-4ebf-b696-fc2c5ce1910e](https://gemmaonline.nl/index.php/GEMMA/id-507292ba-1a0c-4ebf-b696-fc2c5ce1910e) |
     | gemma_definitie | Een aanduiding va alle waarden waarmee het gebruiksdoel van een object kan worden verbijzonderd. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Gebruiksdoel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| gebruiksdoelGebouwdObject | <Orphan Class> |  |
+| gebruiksdoelGebouwdObject | gebruiksdoel |  |
 
 
 
@@ -325,7 +332,7 @@ Attributen van objecttype Gebruiksdoel
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:56:12 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_B75EE7EF\_DC1F\_47da\_A95C\_B9662075684D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -334,7 +341,8 @@ Attributen van objecttype Gebruiksdoel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b64affbe-e43f-4f32-acce-8900b6f409e8](https://gemmaonline.nl/index.php/GEMMA/id-b64affbe-e43f-4f32-acce-8900b6f409e8) |
     | gemma_definitie | Een partij die een zaak of een gedeelte daarvan in gebruik verstrekt heeft gekregen en zich heeft verbonden tot een tegenprestatie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q25505059](http://www.wikidata.org/entity/Q25505059) |
 
 Attributen van objecttype Huurder
 
@@ -346,7 +354,7 @@ Attributen van objecttype Huurder
 ### Inspectie
 > **Definitie Inspectie:** 
 >
-> het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.
+> Het inwinnen, verwerken en interpreteren van informatie met het doel de toestand van een vastgoedobject vast te stellen.
 
 ??? info "Kenmerken Model Inspectie"
 
@@ -360,7 +368,7 @@ Attributen van objecttype Huurder
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-29 17:01:01 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_A31C3B5D\_EAC5\_482d\_8816\_8B858EC4BE01 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -369,14 +377,15 @@ Attributen van objecttype Huurder
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-441803f5-7428-4554-bcb1-7fdf750e7afd](https://gemmaonline.nl/index.php/GEMMA/id-441803f5-7428-4554-bcb1-7fdf750e7afd) |
     | gemma_definitie | het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inspectie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datum | Date |  |
-| bevindingen | text |  |
+| bevindingen | CharacterString |  |
 
 
 
@@ -397,7 +406,7 @@ Attributen van objecttype Inspectie
     | author | mkampen |
     | version | 1.10.0 |
     | created | 2021-01-19 14:59:55 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_D46DA88A\_F3EB\_4c72\_85DA\_C0C4239289E2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -406,7 +415,8 @@ Attributen van objecttype Inspectie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KpBetrokkenBij
 
@@ -434,7 +444,7 @@ Attributen van objecttype KpBetrokkenBij
     | author | mkampen |
     | version | 1.10.0 |
     | created | 2021-01-19 14:58:41 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_DCF0623A\_694F\_4b82\_B615\_F499F169C19A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -443,7 +453,8 @@ Attributen van objecttype KpBetrokkenBij
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype KpOnstaanUit
 
@@ -471,7 +482,7 @@ Attributen van objecttype KpOnstaanUit
     | author | Ashkan Ashkpour |
     | version | 1.12.0 |
     | created | 2021-02-15 16:28:05 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0B3F8A89\_F21E\_4bea\_9620\_8D6713AB632C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -480,13 +491,14 @@ Attributen van objecttype KpOnstaanUit
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-9155e64f-138f-4269-bd68-46f217cb33c3](https://gemmaonline.nl/index.php/GEMMA/id-9155e64f-138f-4269-bd68-46f217cb33c3) |
     | gemma_definitie | Nadere aanduiding van het WOZ-object |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype LocatieaanduidingWozObject
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| locatieOmschrijving | AN100 |  |
+| locatieOmschrijving | CharacterString |  |
 | datumBeginGeldigheid | Date |  |
 | datumEindeGeldigheid | Date |  |
 | primair | Boolean |  |
@@ -510,7 +522,7 @@ Attributen van objecttype LocatieaanduidingWozObject
     | author | Ashkan Ashkpour |
     | version | 1.12.0 |
     | created | 2020-04-08 17:00:47 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_049E7FD0\_D515\_4057\_9C87\_A09980C5DE6A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -519,25 +531,26 @@ Attributen van objecttype LocatieaanduidingWozObject
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Locatieonroerendezaak
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| locatieOmschrijving | AN800 |  |
+| locatieOmschrijving | CharacterString |  |
 | cultuurcodeBebouwd | CultuurcodeBebouwd |  |
 | adrestype | TypeAdresseerbaarObject |  |
 | datumBeginGeldigheid | Date |  |
 | datumEindeGeldigheid | Date |  |
-| geometrie | Surface |  |
+| geometrie | GM_Surface |  |
 
 
 
 ### MJOP
 > **Definitie MJOP:** 
 >
-> Meerjaren Onderhoudsplanning
+> Een meerjarenonderhoudsplanning: de planning van het onderhoud aan een vastgoedobject over meerdere jaren. Een MJOP bestaat uit items met de geplande werkzaamheden, volgt uit inspecties en wordt uitgevoerd met werkbonnen.
 
 ??? info "Kenmerken Model MJOP"
 
@@ -551,7 +564,7 @@ Attributen van objecttype Locatieonroerendezaak
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:53:05 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_A110896B\_0CAD\_46cf\_9226\_840DEE3328F0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -560,14 +573,15 @@ Attributen van objecttype Locatieonroerendezaak
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e1be07bf-e9fb-488e-9b03-785b44167e43](https://gemmaonline.nl/index.php/GEMMA/id-e1be07bf-e9fb-488e-9b03-785b44167e43) |
     | gemma_definitie | Meerjaren Onderhoudsplanning |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q4681438](http://www.wikidata.org/entity/Q4681438) |
 
 Attributen van objecttype MJOP
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datum | Date |  |
-| omschrijving | text |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -588,7 +602,7 @@ Attributen van objecttype MJOP
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-11 14:41:07 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_54697170\_4C4D\_40f6\_9E08\_35DF1970B8C6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -597,19 +611,20 @@ Attributen van objecttype MJOP
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MJOP-Item
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| omschrijving | AN80 |  |
+| code | CharacterString |  |
+| omschrijving | CharacterString |  |
 | kosten | Bedrag |  |
 | datumStart | Date |  |
 | datumEinde | Date |  |
-| opzegtermijnAanbieder | int |  |
-| opzegtermijnOntvanger | int |  |
+| opzegtermijnAanbieder | Integer |  |
+| opzegtermijnOntvanger | Integer |  |
 | datumOpzeggingAanbieder | Date |  |
 | datumOpzeggingOntvanger | Date |  |
 
@@ -632,7 +647,7 @@ Attributen van objecttype MJOP-Item
     | author | Ashkan Ashkpour |
     | version | 1.10.0 |
     | created | 2021-12-15 15:57:45 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_46386087\_923F\_402e\_BB6B\_6DE39D73349A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -641,13 +656,14 @@ Attributen van objecttype MJOP-Item
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype NADAanvullingBRP
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| opmerkingen | an100 |  |
+| opmerkingen | CharacterString |  |
 
 
 
@@ -668,7 +684,7 @@ Attributen van objecttype NADAanvullingBRP
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-01-21 15:56:10 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_3EA09322\_144A\_407d\_86C4\_FCC8C041C826 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -677,7 +693,8 @@ Attributen van objecttype NADAanvullingBRP
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Objectrelatie
 
@@ -704,7 +721,7 @@ Attributen van objecttype Objectrelatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:55:05 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_EF55544A\_F59B\_4411\_A3D2\_9C1A2BA2663C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -713,7 +730,8 @@ Attributen van objecttype Objectrelatie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Offerte
 
@@ -739,7 +757,7 @@ Attributen van objecttype Offerte
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-11-29 16:26:19 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_EDC8B01F\_4802\_4562\_BC41\_C2CAD76880B6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -748,7 +766,8 @@ Attributen van objecttype Offerte
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-eb838412-7041-4a22-a50d-fdd255391bc1](https://gemmaonline.nl/index.php/GEMMA/id-eb838412-7041-4a22-a50d-fdd255391bc1) |
     | gemma_definitie | Een persoon die een pachtovereenkomst heeft met de eigenaar van een perceel voor het gebruik als landbouwgrond. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Pachter
 
@@ -774,7 +793,7 @@ Attributen van objecttype Pachter
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:55:46 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_697512E4\_0C8E\_4be8\_8E95\_9E2E4BD50F85 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -783,13 +802,14 @@ Attributen van objecttype Pachter
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Prijzenboekitem
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| verrichting | AN80 |  |
+| verrichting | CharacterString |  |
 | prijs | Bedrag |  |
 | datumStart | Date |  |
 | datumEindeGeldigheid | Date |  |
@@ -813,7 +833,7 @@ Attributen van objecttype Prijzenboekitem
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-01-23 21:45:20 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1C84E4B6\_1BB5\_4a0d\_A945\_FFFDFDFB544B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -822,7 +842,8 @@ Attributen van objecttype Prijzenboekitem
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-44e5cb64-556a-4b36-9b4e-a2c8e61345ed](https://gemmaonline.nl/index.php/GEMMA/id-44e5cb64-556a-4b36-9b4e-a2c8e61345ed) |
     | gemma_definitie | Een contract is een afspraak tussen 2 of meer partijen. Sluit u een contract, dan moet u een bepaalde prestatie leveren of u heeft recht op een prestatie. Een ander woord voor een contract is een overeenkomst. Daarnaast komt de term overeenkomst van opdracht ook voor. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vastgoed Contract
 
@@ -831,11 +852,11 @@ Attributen van objecttype Vastgoed Contract
 | datumStart | Date |  |
 | datumEinde | Date |  |
 | maandbedrag | Bedrag |  |
-| beschrijving | AN200 |  |
-| status | AN80 |  |
-| type | AN80 |  |
-| identificatie | AN80 |  |
-| opzegtermijn | AN80 |  |
+| beschrijving | CharacterString |  |
+| status | CharacterString |  |
+| type | CharacterString |  |
+| identificatie | CharacterString |  |
+| opzegtermijn | CharacterString |  |
 
 
 
@@ -856,7 +877,7 @@ Attributen van objecttype Vastgoed Contract
     | author | Ashkan Ashkpour |
     | version | 1.12.0 |
     | created | 2020-01-15 20:55:01 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1C25D70B\_AE22\_4654\_9190\_2F55272D9BE6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -865,20 +886,21 @@ Attributen van objecttype Vastgoed Contract
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vastgoedcontractregel
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| type | AN80 |  |
-| omschrijving | AN200 |  |
-| status | AN80 |  |
+| type | CharacterString |  |
+| omschrijving | CharacterString |  |
+| status | CharacterString |  |
 | datumStart | Date |  |
-| bedrag | int |  |
+| bedrag | Bedrag |  |
 | datumEinde | Date |  |
-| frequentie | AN80 |  |
-| identificatie | AN80 |  |
+| frequentie | CharacterString |  |
+| identificatie | CharacterString |  |
 
 
 
@@ -899,7 +921,7 @@ Attributen van objecttype Vastgoedcontractregel
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:49:24 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_28A6F2AC\_5AB1\_4f25\_8876\_931152CA28E0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -908,7 +930,8 @@ Attributen van objecttype Vastgoedcontractregel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-ac9bd49c-9861-44f3-adff-ffa256a08111](https://gemmaonline.nl/index.php/GEMMA/id-ac9bd49c-9861-44f3-adff-ffa256a08111) |
     | gemma_definitie | Perceel of vastgoed waar de gemeente een zakelijk recht heeft, en optioneel verhuurd, verpacht of anderzinds aan een derde partij. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vastgoedobject
 
@@ -919,58 +942,58 @@ Attributen van objecttype Vastgoedobject
 | marktwaarde | Bedrag |  |
 | boekwaarde | Bedrag |  |
 | verzekerdeWaarde | Bedrag |  |
-| omschrijving | AN80 |  |
-| portefeuille | AN80 |  |
-| naam | AN80 |  |
+| omschrijving | CharacterString |  |
+| portefeuille | CharacterString |  |
+| naam | CharacterString |  |
 | bedragAankoop | Bedrag |  |
-| aantalEtages | int |  |
+| aantalEtages | Integer |  |
 | afgekochteErfpacht | Boolean |  |
 | afkoopwaarde | Bedrag |  |
 | asbestrapportageAanwezig | Boolean |  |
 | datumAfstoten | Date |  |
 | datumBerekeningOppervlak | Date |  |
-| deelportefeuille | AN80 |  |
-| objecttype | AN80 |  |
+| deelportefeuille | CharacterString |  |
+| objecttype | CharacterString |  |
 | fiscaleWaarde | Bedrag |  |
 | gearchiveerd | Boolean |  |
 | herbouwwaarde | Bedrag |  |
 | monument | Monumenttypering |  |
-| onderhoudscategorie | AN80 |  |
+| onderhoudscategorie | CharacterString |  |
 | provincie | Provincie |  |
 | verkoopbedrag | Bedrag |  |
 | waardeGrond | Bedrag |  |
 | waardeOpstal | Bedrag |  |
 | wijk | Wijk |  |
 | energielabel | Energielabel Gebouwen |  |
-| energieverbruik | int | jaarlijks energieverbruik in Kwh |
+| energieverbruik | Integer | jaarlijks energieverbruik in Kwh |
 | energiekosten | Bedrag | Jaarlijkse energiekosten |
-| CO2Uitstoot | int | Jaarlijkse CO2 uitstoot in ton CO2-e |
-| jaarLaatsteRenovatie | n4 |  |
-| aantalRioleringen | int |  |
-| oppervlakteKantoor | int |  |
+| CO2Uitstoot | Integer | Jaarlijkse CO2 uitstoot in ton CO2-e |
+| jaarLaatsteRenovatie | Integer |  |
+| aantalRioleringen | Integer |  |
+| oppervlakteKantoor | Integer |  |
 | conditiescore | NEN2767 Conditiescore |  |
-| aantalParkeerplaatsen | int |  |
-| verkoopbaarheid | AN80 |  |
+| aantalParkeerplaatsen | Integer |  |
+| verkoopbaarheid | CharacterString |  |
 | afgesprokenConditiescore | NEN2767 Conditiescore |  |
-| kostenplaats | AN80 |  |
-| bovenliggendNiveau | AN80 |  |
-| bestemmingsplan | AN200 |  |
-| locatie | punt |  |
-| bouwjaar | int |  |
-| objectstatuscode | AN40 |  |
-| objectstatus | AN40 |  |
-| objecttypecode | AN40 |  |
-| portefeuillecode | AN40 |  |
-| bovenliggendNiveaucode | AN20 |  |
-| hoofdstuk | AN80 |  |
-| identificatie | AN80 |  |
+| kostenplaats | CharacterString |  |
+| bovenliggendNiveau | CharacterString |  |
+| bestemmingsplan | CharacterString |  |
+| locatie | GM_Point |  |
+| bouwjaar | Integer |  |
+| objectstatuscode | CharacterString |  |
+| objectstatus | CharacterString |  |
+| objecttypecode | CharacterString |  |
+| portefeuillecode | CharacterString |  |
+| bovenliggendNiveaucode | CharacterString |  |
+| hoofdstuk | CharacterString |  |
+| identificatie | CharacterString |  |
 | foto | Blob |  |
-| toelichting | text |  |
+| toelichting | CharacterString |  |
 | datumEigendom | Date |  |
 | datumVerkoop | Date |  |
-| bouwwerk | AN80 |  |
-| brutoVloeroppervlakte | int |  |
-| verhuurbaarVloeroppervlak | int |  |
+| bouwwerk | CharacterString |  |
+| brutoVloeroppervlakte | Integer |  |
+| verhuurbaarVloeroppervlak | Integer |  |
 
 
 
@@ -991,7 +1014,7 @@ Attributen van objecttype Vastgoedobject
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-03-20 15:47:52 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_98A7AE65\_A061\_449a\_94CD\_6218069CA86A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1000,33 +1023,34 @@ Attributen van objecttype Vastgoedobject
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-31dcb0af-e9f1-44e1-8d5a-278f887fa9e7](https://gemmaonline.nl/index.php/GEMMA/id-31dcb0af-e9f1-44e1-8d5a-278f887fa9e7) |
     | gemma_definitie | Een Verhuurbare Eenheid (VHE) is een eenheid die individueel verhuurbaar is. Verhuurbaar komt voort uit 'exploitatie' |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verhuurbaar Eenheid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| identificatie | AN80 |  |
-| naam | AN80 |  |
+| identificatie | CharacterString |  |
+| naam | CharacterString |  |
 | datumWerkelijkBegin | Date |  |
 | datumWerkelijkEinde | Date |  |
-| type | An80 |  |
-| adres | AN350 |  |
+| type | CharacterString |  |
+| adres | CharacterString |  |
 | datumStart | Date |  |
 | datumEinde | Date |  |
-| afmeting | int |  |
-| opmerkingen | text |  |
-| nettoOppervlak | int |  |
-| nettoOmtrek | int |  |
-| bezetting | int |  |
-| huurprijs | int |  |
+| afmeting | Integer |  |
+| opmerkingen | CharacterString |  |
+| nettoOppervlak | Integer |  |
+| nettoOmtrek | Integer |  |
+| bezetting | Integer |  |
+| huurprijs | Bedrag |  |
 
 
 
 ### Werkbon
 > **Definitie Werkbon:** 
 >
-> Document waarin een heoveelheid werk is beschreven
+> Document waarin een hoeveelheid werk is beschreven
 
 ??? info "Kenmerken Model Werkbon"
 
@@ -1040,7 +1064,7 @@ Attributen van objecttype Verhuurbaar Eenheid
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:54:47 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_C5AA8835\_219D\_4bfa\_85EF\_8BA45F732BCD |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1049,7 +1073,8 @@ Attributen van objecttype Verhuurbaar Eenheid
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a13ea500-9135-4985-a718-c56240860c46](https://gemmaonline.nl/index.php/GEMMA/id-a13ea500-9135-4985-a718-c56240860c46) |
     | gemma_definitie | Document waarin een heoveelheid werk is beschreven |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Werkbon
 
@@ -1075,9 +1100,9 @@ Attributen van objecttype Werkbon
     | uri |  |
     | bron |  |
     | author | Ashkan Ashkpour |
-    | version | 1.13.0 |
+    | version | 1.15.0 |
     | created | 2021-02-11 12:34:19 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E71DC5EC\_EEEB\_4d27\_A3C1\_B46FD34AD41B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1086,14 +1111,15 @@ Attributen van objecttype Werkbon
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype WOZ-Belang
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumBeginGeldigheid | DATUM |  |
-| datumEindeGeldigheid | DATUM |  |
+| datumBeginGeldigheid | Date |  |
+| datumEindeGeldigheid | Date |  |
 | eigenaarGebruiker | aanduidingEigenaarGebruiker |  |
 
 
@@ -1115,7 +1141,7 @@ Attributen van objecttype WOZ-Belang
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-05-29 13:56:38 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_8D52E9F1\_9CC9\_42c6\_A347\_E68E29718E55 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1124,7 +1150,8 @@ Attributen van objecttype WOZ-Belang
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a6741440-a70f-4d05-b164-6a21b867b4d3](https://gemmaonline.nl/index.php/GEMMA/id-a6741440-a70f-4d05-b164-6a21b867b4d3) |
     | gemma_definitie | Geeft een recht op een goed, zoals een onroerende zaak of een roerende zaak. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Zakelijk Recht
 
@@ -1141,239 +1168,6 @@ Attributen van objecttype Zakelijk Recht
 
 
 ## Enumeraties Model Vastgoed
-
-
-### gebruiksdoel
-Geen Definitie
-
-Het enumeratie gebruiksdoel kent de volgende waarden:
-
-* **woonfunctie **: 
-* **bijeenkomstfunctie**: 
-* **celfunctie **: 
-* **gezondheidszorgfunctie**: 
-* **industriefunctie**: 
-* **kantoorfunctie**: 
-* **logiesfunctie**: 
-* **onderwijsfunctie **: 
-* **sportfunctie **: 
-* **winkelfunctie **: 
-* **overige gebruiksfunctie **: 
-* **Onbekend**: 
-* **Leeg**: 
-
-
-De enumeratie gebruiksdoel heeft de volgende kenmerken:
-
-??? info "Kenmerken Model gebruiksdoel"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | gebruiksdoel |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author |  |
-    | version | 1.11.0 |
-    | created | 2025-03-26 11:13:38 |
-    | modified | 2025-12-16 10:28:45 |
-    | id | EAID\_b9dd2f47\_eaf7\_41be\_94db\_8ee2ec261301 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### Boolean
-Geen Definitie
-
-Het enumeratie Boolean kent de volgende waarden:
-
-* **Ja**: 
-* **Nee**: 
-* **Onbekend**: 
-* **Leeg**: 
-
-
-De enumeratie Boolean heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Boolean"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Boolean |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author |  |
-    | version | 1.10.0 |
-    | created | 2025-03-26 11:13:35 |
-    | modified | 2025-12-16 10:28:45 |
-    | id | EAID\_27ce7287\_0ad2\_476b\_9757\_b044005d9689 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### Boolean
-Geen Definitie
-
-Het enumeratie Boolean kent de volgende waarden:
-
-* **Ja**: 
-* **Nee**: 
-* **Onbekend**: 
-* **Leeg**: 
-
-
-De enumeratie Boolean heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Boolean"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Boolean |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author |  |
-    | version | 1.10.0 |
-    | created | 2025-03-26 11:13:35 |
-    | modified | 2025-12-16 10:28:45 |
-    | id | EAID\_44d7e9af\_84dc\_4745\_a799\_3e05030a690a |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### Boolean
-Geen Definitie
-
-Het enumeratie Boolean kent de volgende waarden:
-
-* **Ja**: 
-* **Nee**: 
-* **Onbekend**: 
-* **Leeg**: 
-
-
-De enumeratie Boolean heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Boolean"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Boolean |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author |  |
-    | version | 1.10.0 |
-    | created | 2025-03-26 11:13:35 |
-    | modified | 2025-12-16 10:28:45 |
-    | id | EAID\_f29df122\_e2f8\_4aa8\_b8a2\_8f7d7f67df67 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### Boolean
-Geen Definitie
-
-Het enumeratie Boolean kent de volgende waarden:
-
-* **Ja**: 
-* **Nee**: 
-* **Onbekend**: 
-* **Leeg**: 
-
-
-De enumeratie Boolean heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Boolean"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Boolean |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author |  |
-    | version | 1.10.0 |
-    | created | 2025-03-26 11:13:35 |
-    | modified | 2025-12-16 10:28:45 |
-    | id | EAID\_df258e41\_cbc7\_4966\_80ff\_26922ec5cb43 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### aanduidingEigenaarGebruiker
-Geen Definitie
-
-Het enumeratie aanduidingEigenaarGebruiker kent de volgende waarden:
-
-* **eigenaar-gebruiker**: 
-* **eigenaar**: 
-* **gebruiker**: 
-* **medebelanghebbende**: 
-* **Onbekend**: 
-* **Leeg**: 
-
-
-De enumeratie aanduidingEigenaarGebruiker heeft de volgende kenmerken:
-
-??? info "Kenmerken Model aanduidingEigenaarGebruiker"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | aanduidingEigenaarGebruiker |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author |  |
-    | version | 1.10.0 |
-    | created | 2025-03-26 11:13:36 |
-    | modified | 2025-12-16 10:28:45 |
-    | id | EAID\_15e677ce\_9310\_487e\_9687\_740f7cff7a61 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
 
 
 ### Energielabel Gebouwen
@@ -1408,7 +1202,7 @@ De enumeratie Energielabel Gebouwen heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:13:15 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_808592B6\_401F\_48c7\_BD2A\_2A3D77E846A4 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1417,7 +1211,8 @@ De enumeratie Energielabel Gebouwen heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Monumenttypering
@@ -1450,7 +1245,7 @@ De enumeratie Monumenttypering heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:13:15 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_764193B9\_F588\_46a2\_A230\_4B9D29B8CF44 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1459,7 +1254,8 @@ De enumeratie Monumenttypering heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### NEN2767 Conditiescore
@@ -1491,7 +1287,7 @@ De enumeratie NEN2767 Conditiescore heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:13:15 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_81CA4474\_4D1E\_485d\_94F9\_1243FA00B1FE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1500,7 +1296,8 @@ De enumeratie NEN2767 Conditiescore heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Objectrelatierol
@@ -1530,7 +1327,7 @@ De enumeratie Objectrelatierol heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:13:15 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_0D0C34BC\_D054\_45b0\_BDB6\_3F32F65E51CB |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1539,7 +1336,8 @@ De enumeratie Objectrelatierol heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### TypeAdresseerbaarObject
@@ -1569,7 +1367,7 @@ De enumeratie TypeAdresseerbaarObject heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:13:15 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_3DD4320F\_CA3A\_40c9\_BB16\_40064717EC8B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1578,7 +1376,8 @@ De enumeratie TypeAdresseerbaarObject heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 
 ### Zakelijkrecht
@@ -1608,7 +1407,7 @@ De enumeratie Zakelijkrecht heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:13:16 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:58 |
     | id | EAID\_0B6706E7\_4CF8\_42d8\_90EA\_BDD1F5588D3F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1617,6 +1416,7 @@ De enumeratie Zakelijkrecht heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Leerroute",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Leerroute",
+  "$defs": {
+    "B1Route": {
+      "title": "B1Route",
+      "description": "<font color=\"#0e0e0e\">De </font><font color=\"#0e0e0e\"><b>B1-route</b></font><font color=\"#0e0e0e\"> is &#233;&#233;n van de drie leerroutes in het inburgeringsstelsel, waarbij de inburgeringsplichtige zich voorbereidt op het afleggen van het inburgeringsexamen op taalniveau B1, gericht op brede participatie in de Nederlandse samenleving en toeleiding naar arbeid.</font>",
+      "type": "object",
+      "properties": {
+        "examenDatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "resultaat": {
+          "type": "integer"
+        },
+        "redenGeenResultaat": {
+          "type": "string"
+        },
+        "aantalGratisExamenpogingenTegoed": {
+          "type": "integer"
+        },
+        "gevolgdeUrenParticipatieTaalles": {
+          "type": "integer"
+        }
+      }
+    },
+    "Leerroute": {
+      "title": "Leerroute",
+      "description": "<font color=\"#0e0e0e\">Een </font><font color=\"#0e0e0e\"><b>Leerroute</b></font><font color=\"#0e0e0e\"> is het door de gemeente vastgestelde traject dat een inburgeringsplichtige volgt om te voldoen aan de inburgeringsplicht, bestaande uit taallessen, participatieactiviteiten en aanvullende modules, afgestemd op het leervermogen en het hoofddoel van de inburgeraar.</font>",
+      "type": "object",
+      "properties": {
+        "leerrouteType": {
+          "type": "string"
+        },
+        "niveau": {
+          "type": "string"
+        },
+        "geschatteIntensiteitB1Route": {
+          "type": "string"
+        },
+        "indicatorAlfabetisering": {
+          "type": "string"
+        },
+        "indicatorToestemmingExamenA2": {
+          "type": "string"
+        },
+        "indicatorMagOpleidingAfmaken": {
+          "type": "boolean"
+        },
+        "geenLeerbaarheidstoetsZB": {
+          "type": "boolean",
+          "description": "<font color=\"#0e0e0e\"><i>Indicator die aangeeft of de leerbaarheidstoets niet is afgenomen vanwege een zintuigelijke beperking van de inburgeraar.</i></font>"
+        },
+        "examenA2": {
+          "type": "boolean"
+        }
+      }
+    },
+    "PIP": {
+      "title": "PIP",
+      "description": "<font color=\"#0e0e0e\">Het </font><font color=\"#0e0e0e\"><b>Persoonlijk Plan Inburgering en Participatie (PIP)</b></font><font color=\"#0e0e0e\"> is een individueel plan dat door de gemeente wordt vastgesteld in overleg met de inburgeringsplichtige, waarin het leerrouteadvies, het inburgeringsaanbod, het hoofddoel en de begeleidingsafspraken zijn vastgelegd, met als doel het succesvol afronden van de inburgering binnen de gestelde termijn.</font>",
+      "type": "object",
+      "properties": {
+        "dagtekeningInitielePIP": {
+          "type": "string",
+          "format": "date"
+        },
+        "dagtekeningPIP": {
+          "type": "string",
+          "format": "date"
+        },
+        "naamContactPersoon": {
+          "type": "string"
+        },
+        "emailContactPersoon": {
+          "type": "string"
+        },
+        "indicatorMagOpleidingAfmaken": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

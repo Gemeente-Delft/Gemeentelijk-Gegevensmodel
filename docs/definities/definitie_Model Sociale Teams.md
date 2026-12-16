@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.4 |
     | created | 2018-05-23 15:20:01 |
-    | modified | 2025-03-27 15:28:35 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAPK\_B93820C2\_4C34\_485a\_BECB\_491B510CA4AE |
     
 
@@ -53,7 +53,7 @@ Het model 'Model Sociale Teams' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-13 10:19:13 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1B8CF61F\_3039\_4fc5\_A57D\_B758170FCA0E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -62,15 +62,16 @@ Het model 'Model Sociale Teams' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-924f174b-0a98-4957-b087-781f548d18bc](https://gemmaonline.nl/index.php/GEMMA/id-924f174b-0a98-4957-b087-781f548d18bc) |
     | gemma_definitie | Een verzameling van interventies om bepaalde behandeldoelen te bewerkstelligen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Behandeling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumStart | date |  |
-| datumEinde | date |  |
-| toelichting | text |  |
+| datumStart | Date |  |
+| datumEinde | Date |  |
+| toelichting | CharacterString |  |
 
 
 
@@ -91,7 +92,7 @@ Attributen van objecttype Behandeling
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-13 09:55:13 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_4F518962\_5EA3\_4f56\_8379\_3A835FFE84CA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -100,14 +101,15 @@ Attributen van objecttype Behandeling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Behandelsoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -128,7 +130,7 @@ Attributen van objecttype Behandelsoort
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-13 09:53:29 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_77A962E5\_889A\_4af6\_ADFD\_37C3EE8C48F0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -137,13 +139,14 @@ Attributen van objecttype Behandelsoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-47f7a086-43f4-4112-8a82-13d15ab3d12c](https://gemmaonline.nl/index.php/GEMMA/id-47f7a086-43f4-4112-8a82-13d15ab3d12c) |
     | gemma_definitie | Kenmerkende eigenschap |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bijzonderheid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| omschrijving | text |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -164,7 +167,7 @@ Attributen van objecttype Bijzonderheid
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-13 10:17:52 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_03BB6341\_7C3E\_4a4b\_9207\_6A2EB9D116FE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -173,14 +176,15 @@ Attributen van objecttype Bijzonderheid
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Bijzonderheidsoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -201,7 +205,7 @@ Attributen van objecttype Bijzonderheidsoort
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-13 09:53:06 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_294E3981\_C1EF\_451e\_AE2B\_758EC4E4B284 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -210,13 +214,14 @@ Attributen van objecttype Bijzonderheidsoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4615aabe-451f-40ef-87ce-fb4fcd43c859](https://gemmaonline.nl/index.php/GEMMA/id-4615aabe-451f-40ef-87ce-fb4fcd43c859) |
     | gemma_definitie | Verzoek tot toelating |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Caseaanmelding
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datum | date |  |
+| datum | Date |  |
 
 
 
@@ -237,7 +242,7 @@ Attributen van objecttype Caseaanmelding
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-13 09:54:57 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_28C572B5\_C147\_4b99\_B920\_00062C843FDE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -246,13 +251,14 @@ Attributen van objecttype Caseaanmelding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e348516f-ca14-4d0e-8071-b5c318f9201b](https://gemmaonline.nl/index.php/GEMMA/id-e348516f-ca14-4d0e-8071-b5c318f9201b) |
     | gemma_definitie | Een op korte of middellange termijn nagestreefde situatie |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doelstelling
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| omschrijving | text |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -273,7 +279,7 @@ Attributen van objecttype Doelstelling
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-06-13 10:16:13 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_79A14AF2\_F1F9\_43a3\_914B\_FD04CB609F44 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -282,14 +288,15 @@ Attributen van objecttype Doelstelling
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Doelstellingsoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -308,9 +315,9 @@ Attributen van objecttype Doelstellingsoort
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2018-05-23 15:28:57 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_A22B8038\_3C04\_44a7\_8E75\_90A3A5E2615B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -319,17 +326,18 @@ Attributen van objecttype Doelstellingsoort
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-276088a8-7dcf-4dd8-9450-bf677c7329ed](https://gemmaonline.nl/index.php/GEMMA/id-276088a8-7dcf-4dd8-9450-bf677c7329ed) |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SociaalTeamDossier
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumStart | date |  |
-| omschrijving | text |  |
-| datumEinde | date |  |
-| status | AN20 |  |
-| datumVaststelling | int |  |
+| datumStart | Date |  |
+| omschrijving | CharacterString |  |
+| datumEinde | Date |  |
+| status | CharacterString |  |
+| datumVaststelling | Date |  |
 
 
 
@@ -348,9 +356,9 @@ Attributen van objecttype SociaalTeamDossier
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2018-06-13 09:52:37 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E81990BA\_1B6E\_4e2a\_9910\_1E02CDDD53A6 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -359,14 +367,15 @@ Attributen van objecttype SociaalTeamDossier
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype SociaalteamDossiersoort
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 

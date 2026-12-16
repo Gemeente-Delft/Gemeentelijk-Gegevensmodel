@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagram Afval Ophalen",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Diagram Afval Ophalen",
+  "$defs": {
+    "Container": {
+      "title": "Container",
+      "description": "Container voor het gescheiden inzamelen van huishoudelijke afvalstoffen dwz afvalstoffen afkomstig uit particuliere huishoudens behoudens voor zover het ingezamelde bestanddelen van die afvalstoffen betreft die zijn aangewezen als gevaarlijke afvalstoffen",
+      "type": "object",
+      "properties": {
+        "sensorID": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "containercode": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Containertype": {
+      "title": "Containertype",
+      "description": "Typologie van container",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Fractie": {
+      "title": "Fractie",
+      "description": "Onderdeel, deeltje",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Locatie": {
+      "title": "Locatie",
+      "description": "Locaties die worden aangedaan tijdens het rijden van een route. Dit kunnen adressen zijn en/of GML-punten met een x- en y-coordinaat. Avalex hanteert op het moment van schrijven alleen adressen, ook voor de containers.",
+      "type": "object",
+      "properties": {
+        "locatiePunt": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "locatiecode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "adresaanduiding": {
+          "type": "string"
+        }
+      }
+    },
+    "Ophaalmoment": {
+      "title": "Ophaalmoment",
+      "description": "Een stop die een vuilniswagen maakt tijdens het doen van een rit. Bijgehouden wordt de gewichtstoename van de lading",
+      "type": "object",
+      "properties": {
+        "gewichtstoename": {
+          "type": "integer"
+        },
+        "tijdstip": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "Prijsafspraak": {
+      "title": "Prijsafspraak",
+      "description": "Overeenkomst tussen concurrenten met betrekking tot de prijs van goederen of diensten.",
+      "type": "object",
+      "properties": {
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "titel": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "Prijsregel": {
+      "title": "Prijsregel",
+      "description": "Een *prijsregel* is een **regel die aangeeft hoe de prijs van een product, dienst of prestatie wordt vastgesteld of toegepast**, bijvoorbeeld binnen een declaratie- of tariefstructuur.",
+      "type": "object",
+      "properties": {
+        "bedrag": {
+          "type": "number"
+        },
+        "credit": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Rit": {
+      "title": "Rit",
+      "description": "Verplaatsing van een wegvoertuig over een wegpad",
+      "type": "object",
+      "properties": {
+        "starttijd": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "eindtijd": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "ritcode": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Route": {
+      "title": "Route",
+      "description": "Routes die gereden worden om bepaalde fracties vuilnis op te halen. Routes gaan langs locaties, waar afhankelijk van de routesoort een containers, bepaalde plekken of adressen worden aangedaan.\n\n huis-aan-huis: er worden locaties met adressen aangedaan\n illegale dumping, grofvuil: er worden locaties aangedaan (evt met adres)\n containters: er worden locaties met containers aangedaan",
+      "type": "object",
+      "properties": {
+        "routecode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "Geometrie: lijnen die gezamenlijk de route bepalen. Nog onvoldoende ondersteund met GML. Ij dat geval leeglaten."
+        },
+        "routesoort": {
+          "type": "string",
+          "enum": [
+            "grofvuil",
+            "hot-spot-locaties",
+            "huis-aan-huis",
+            "illegale dumping",
+            "vangnetregeling"
+          ],
+          "description": "Enumeratie: Routesoort"
+        }
+      }
+    },
+    "Vuilniswagen": {
+      "title": "Vuilniswagen",
+      "description": "Een vrachtwagen die gebruikt wordt om afval in te zamelen bij bedrijven en huishoudens (huisvuil)",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "type": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "kenteken": {
+          "type": "string",
+          "maxLength": 8
+        }
+      }
+    },
+    "Vulgraadmeting": {
+      "title": "Vulgraadmeting",
+      "description": "Mate waarin een (afval)container gevuld is",
+      "type": "object",
+      "properties": {
+        "tijdstip": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "vulgraad": {
+          "type": "integer",
+          "description": "Vulgraadpercentage"
+        },
+        "vullingGewicht": {
+          "type": "integer",
+          "description": "Gewicht vulling in kilo's"
+        }
+      }
+    }
+  }
+}

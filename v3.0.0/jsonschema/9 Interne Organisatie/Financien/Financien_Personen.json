@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Financien Personen",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Financien Personen",
+  "$defs": {
+    "Opdrachtgever": {
+      "title": "Opdrachtgever",
+      "description": "Persoon die een opdracht verstrekt.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "clustercode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "clusterOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Opdrachtnemer": {
+      "title": "Opdrachtnemer",
+      "description": "Partij die een opdracht aanvaardt.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "clustercode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "clustercodeOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Functie": {
+      "title": "Functie",
+      "description": "Het samenstel van taken en werkzaamheden dat aan een werknemer kan worden opgedragen.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De naam van de functie."
+        },
+        "omschrijving": {
+          "type": "string",
+          "description": "Een beschrijving van de functie."
+        },
+        "taken": {
+          "type": "string",
+          "description": "De taken die bij de functie horen."
+        },
+        "schaal": {
+          "type": "integer",
+          "description": "De salarisschaal waarin de functie is gewaardeerd."
+        },
+        "code": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De code waarmee de functie in de organisatie wordt aangeduid."
+        },
+        "leidinggevend": {
+          "type": "boolean",
+          "description": "Aanduiding dat aan de functie leidinggevende taken en personele verantwoordelijkheid zijn verbonden."
+        },
+        "werkomgeving": {
+          "type": "string",
+          "description": "De omgeving waarin het werk van de functie zich hoofdzakelijk afspeelt."
+        }
+      }
+    }
+  }
+}

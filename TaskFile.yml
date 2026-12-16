@@ -1,11 +1,9 @@
 # Taskfile for automating the GGM deployment process
 #
-# Structuur conform v3.0.0; model wordt ingelezen via de XMI export.
-#
 # This Taskfile defines tasks for:
 # - Validating tools and variables
-# - Importing the XMI file into Crunch UML
-# - Generating Excel specifications, Markdown documentation, and translations
+# - Importing the Enterprise Architect model (.qea) into Crunch UML; the XMI export is kept as a download only
+# - Generating Excel specifications, Markdown documentation, translations and Linked Data
 # - Deploying documentation to GitHub Pages
 #
 # Usage:
@@ -21,10 +19,15 @@
 # - To generate translations: `task generate:translations`
 # - To generate excel-file: `task generate:excel`
 # - To generate documentation: `task generate:docs`
-# - To publish documentation to GitHub Pages: `task publish:github`
+# - To deploy the documentation of this version to the LOCAL gh-pages branch (preview): `task publish:local`
+# - To publish documentation to GitHub Pages: `task publish:github` (runs publish:release first, which
+#   makes this version the default of the site: alias latest + start page, after confirmation)
+# - To generate the Linked Data in <version>/linked data (the whole model, its SHACL shapes and one sub-model per EA diagram): `task generate:lod`
+# - To publish the Linked Data sub-models as named graphs on the LOD server: `task publish:lod`
+#   (see tools/README-lod.md for how the LOD pipeline works)
 #
 # Author: Arjen Brienen
-# Last Updated: 11 mei 2026
+# Last Updated: 4 november 2026
 version: '3'
 
 dotenv: ['.env']
@@ -32,24 +35,48 @@ dotenv: ['.env']
 vars:
   VERSION_DIR: "./{{.VERSION}}"
   PREVIOUS_VERSION_DIR: "./{{.PREVIOUS_VERSION}}"
+  # Het model wordt rechtstreeks uit het EA-bestand (.qea) gelezen; de XMI-export in de release-map
+  # is alleen nog een download en speelt in de taken geen rol meer (sinds 29 oktober 2026).
   XMI: "{{.VERSION_DIR}}/{{.XMI_FILE}}"
-  PREVIOUS_XMI: "{{.PREVIOUS_VERSION_DIR}}/{{.XMI_FILE}}"
   GGM: "{{.VERSION_DIR}}/{{.GGM_FILE}}"
   PREVIOUS_GGM: "{{.PREVIOUS_VERSION_DIR}}/{{.GGM_FILE}}"
   EXCEL: "{{.VERSION_DIR}}/{{.EXCEL_FILE}}"
-  LOD: "{{.VERSION_DIR}}/{{.LOD_FILE}}"
-  MIM: "{{.VERSION_DIR}}/{{.GGM_MIM_FILE}}"
   TRANSLATIONS_DIR: "{{.VERSION_DIR}}/{{.TRANSLATIONS_DIR}}"
   i18N_FILE: "{{.TRANSLATIONS_DIR}}/{{.i18N_FILE}}"
   GGM_ROOT_SCHEMA: "GGM_ROOT_SCHEMA"
   GGM_PREVIOUS_SCHEMA_RAW: "GGM_PREVIOUS_SCHEMA_RAW"
   GGM_PREVIOUS_SCHEMA: "GGM_PREVIOUS_SCHEMA"
   CRUNCH_UML_DB: "./crunch_uml.db"
-  # crunch_uml draait in een eigen venv (eigen site-packages) i.p.v. de systeem-homebrew-python,
-  # zodat een 'brew upgrade python' de pipeline niet meer breekt. Zie taak prepare:venv-crunch.
-  CRUNCH_UML_VERSION: "0.4.11"
+  # crunch_uml draait in een eigen venv, los van de homebrew-python, met een vaste versie per
+  # release (prepare:venv-crunch bouwt hem bij een versiewissel opnieuw op). Minimaal 0.8.2:
+  # deelmodellen per diagram, losse SHACL-shapes, IRI's langs de pakketboom, en een qea-parser
+  # die typenamen, codes van enumeratiewaarden en rolnamen leest (nodig voor import uit de .qea).
+  CRUNCH_UML_VERSION: "0.8.12"
   CRUNCH_VENV: "tools/.venv-crunch"
   CRUNCH: "tools/.venv-crunch/bin/crunch_uml"
+  # --- Linked Data -----------------------------------------------------------------------
+  # Eén export (generate:lod) zet alle Linked Data in LOD_DIR; publish:lod zet de deelmodellen
+  # als named graphs onder <LINKED_DATA_NS>/<VERSION>/ op de LOD-server.
+  # Werking en valkuilen: tools/README-lod.md. Opties: docs/handleiding/export.md van crunch_uml.
+  #   LOD          het geheel: de ontologie (RDFS/OWL met MIM 1.2-metagegevens) met alle pakketten,
+  #                ook wat op geen diagram staat; bestandsnaam LOD_FILE uit .env
+  #   LOD_SHAPES   de SHACL-shapes apart, zelfde naam met '-shapes'; importeren de ontologie
+  #   LOD_DIR      bevat beide, en in submappen per EA-diagram een deelmodel: een deelgraaf van de
+  #                ontologie, pad langs de pakketboom (99 Kern > Model BAG > Onderzoek ->
+  #                kern/bag/onderzoek.ttl), kopregel '# graph: <LINKED_DATA_NS/VERSION/pad>'
+  LOD_DIR: "{{.VERSION_DIR}}/linked data"
+  LOD: "{{.LOD_DIR}}/{{.LOD_FILE}}"
+  LOD_SHAPES: '{{.LOD_DIR}}/{{.LOD_FILE | default "" | trimSuffix ".ttl"}}-shapes.ttl'
+  # Metagegevens van het informatiemodel (mim:Informatiemodel op de basis-URI).
+  LOD_TITLE: "Gemeentelijk Gegevensmodel"
+  LOD_PUBLISHER: "https://www.delft.nl/"
+  LOD_LICENSE: "https://github.com/Gemeente-Delft/Gemeentelijk-Gegevensmodel/blob/master/LICENSE"
+  LOD_INFORMATIEDOMEIN: "Gemeentelijke overheid"
+  # Uitsluitingen (patronen, hoofdletterongevoelig): technische EA-packages (met subpackages)
+  # horen niet in de ontologie; de RSGB/RGBZ-catalogi, interne en tekentechnische diagrammen en
+  # GML3 worden geen deelmodel ('View*' bewust niet: de views Betrokkene en (Zaak)objecten wel).
+  LOD_EXCLUDE_PACKAGES: "Diagram,Diagrammen intern gebruik,Tekenwijze,View*"
+  LOD_EXCLUDE_DIAGRAMS: "Abstracte en concrete objecttypen,Catalogus RGBZ,Catalogus RSGB,Referentielijsten,Relatieklassen,Diagrammen intern gebruik,Tekentechnische relaties,Dimensies,Metagegevens,Model RGBZ,Model Kern RGBZ,RSGB Model,Diagram RSGB,GML3"
   DOCS: "./docs"
   DEFS: "./docs/definities"
   PUBLISH: "false"
@@ -58,14 +85,14 @@ vars:
 
 tasks:
   # ==========================================================================
-  # Prepare; voorwaarden valideren
+  # Prepare — Voorwaarden valideren
   # ==========================================================================
   prepare:check-tools:
     desc: "Check for pre conditions. Verify required tools are installed."
     cmds:
       - |
         # Lijst van vereiste tools en hun download-URLs.
-        # crunch_uml staat hier NIET meer in: dat draait in een eigen venv (prepare:venv-crunch).
+        # crunch_uml staat hier NIET in: dat draait in een eigen venv (prepare:venv-crunch).
         declare -A tools=(
           ["mkdocs"]="https://www.mkdocs.org"
           ["mike"]="https://github.com/jimporter/mike"
@@ -105,7 +132,7 @@ tasks:
           exit 1
         fi
         if [[ ! "{{.VERSION}}" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]; then
-          echo "Error: Invalid VERSION format. Use v{number}.{number}.{number}, e.g., v2.5.1"
+          echo "Error: Invalid VERSION format. Use v{number}.{number}, e.g., v1.0"
           exit 1
         fi
         if [ ! -d "{{.VERSION_DIR}}" ]; then
@@ -118,71 +145,84 @@ tasks:
     shell: bash
 
   prepare:venv-crunch:
-    desc: "Zorg voor een geïsoleerde venv met crunch_uml, ongevoelig voor brew-python-upgrades."
+    desc: "Zorg voor een geïsoleerde venv met crunch_uml {{.CRUNCH_UML_VERSION}}, ongevoelig voor brew-python-upgrades."
     cmds:
       - |
-        # crunch_uml draait in een eigen venv ({{.CRUNCH_VENV}}) met eigen site-packages,
-        # zodat 'brew upgrade python' de tool niet meer breekt. De venv wordt (her)opgebouwd
-        # zodra hij ontbreekt of stuk is (bv. nadat een python-upgrade het symlink brak).
-        VENV="{{.CRUNCH_VENV}}"
-        if ! "$VENV/bin/python" -c "import crunch_uml" >/dev/null 2>&1; then
-          echo "Aanmaken/herstellen crunch_uml-venv in $VENV (crunch_uml=={{.CRUNCH_UML_VERSION}})..."
+        # Herbouwen zodra de venv ontbreekt, stuk is (python-upgrade) of een andere crunch_uml-
+        # versie bevat. crunch_uml vereist Python 3.10 t/m 3.13 (gepinde lxml-wheels).
+        VENV="{{.CRUNCH_VENV}}"; : "${VENV:?CRUNCH_VENV is leeg}"
+        WANT="{{.CRUNCH_UML_VERSION}}"
+        if ! "$VENV/bin/python" -c "import importlib.metadata as m, sys; sys.exit(0 if m.version('crunch_uml') == '$WANT' else 1)" >/dev/null 2>&1; then
+          echo "Aanmaken/herstellen crunch_uml-venv in $VENV (crunch_uml==$WANT)..."
           rm -rf "$VENV"
-          { command -v python3.11 >/dev/null 2>&1 && python3.11 -m venv "$VENV"; } || python3 -m venv "$VENV"
+          PY=""
+          for c in python3.11 python3.12 python3.13; do
+            if command -v "$c" >/dev/null 2>&1; then PY="$c"; break; fi
+          done
+          if [ -z "$PY" ]; then
+            echo "Error: geen python3.11, python3.12 of python3.13 gevonden (bv. 'brew install python@3.12')."
+            exit 1
+          fi
+          "$PY" -m venv "$VENV"
           "$VENV/bin/python" -m pip install --quiet --upgrade pip
-          "$VENV/bin/python" -m pip install --quiet "crunch_uml=={{.CRUNCH_UML_VERSION}}"
-          echo "crunch_uml-venv klaar."
+          "$VENV/bin/python" -m pip install --quiet "crunch_uml==$WANT"
+          echo "crunch_uml-venv klaar ($("$VENV/bin/python" --version), crunch_uml $WANT)."
         fi
     shell: bash
 
   # ==========================================================================
-  # Import; model(len) inladen in Crunch UML vanuit de XMI export
+  # Import — Model(len) inladen in Crunch UML
   # ==========================================================================
   import:model:
-    desc: "Import the XMI file into Crunch UML Database."
+    desc: "Import the Enterprise Architect model '{{.GGM}}' (.qea) into the Crunch UML database."
     deps: [prepare:check-tools, prepare:check-vars, prepare:venv-crunch]
     cmds:
       - |
-        if [ ! -f "{{.XMI}}" ]; then
-          echo "Error: XMI file '{{.XMI}}' does not exist."
+        if [ ! -f "{{.GGM}}" ]; then
+          echo "Error: model file '{{.GGM}}' does not exist."
           exit 1
         fi
-      - echo "Importing XMI file '{{.XMI}}' into Crunch UML..."
-      - '{{.CRUNCH}} import -f "{{.XMI}}" -t eaxmi -db_create'
+      # Rechtstreeks uit het EA-bestand: de qea-parser leest ook de MIM-tags, diagrammen met layout,
+      # typenamen, codes van enumeratiewaarden en rolnamen (crunch_uml >= 0.8.2). Het bestand wordt
+      # alleen gelezen (read-only, immutable), EA mag open staan.
+      - echo "Importing model '{{.GGM}}' into Crunch UML..."
+      - '{{.CRUNCH}} import -f "{{.GGM}}" -t qea -db_create'
       - echo "Copying Core GGM Model to {{.GGM_ROOT_SCHEMA}}..."
       - '{{.CRUNCH}} transform -ttp copy -sch_to "{{.GGM_ROOT_SCHEMA}}" -rt_pkg "{{.ROOT_GGM}}"'
       - echo "Crunch database successfully created and setup..."
     shell: bash
     sources:
-      - "{{.XMI}}"
+      - "{{.GGM}}"
     generates:
       - "{{.CRUNCH_UML_DB}}"
     run: when_changed
 
   import:previous:
-    desc: "Import the XMI file of previous version {{.PREVIOUS_VERSION}} into Crunch UML Database."
+    desc: "Import the model of previous version {{.PREVIOUS_VERSION}} ('{{.PREVIOUS_GGM}}') into the Crunch UML database."
     deps: [import:model]
     cmds:
       - |
-        if [ ! -f "{{.PREVIOUS_XMI}}" ]; then
-          echo "Error: XMI file '{{.PREVIOUS_XMI}}' does not exist."
+        if [ ! -f "{{.PREVIOUS_GGM}}" ]; then
+          echo "Error: model file '{{.PREVIOUS_GGM}}' does not exist."
           exit 1
         fi
-      - echo "Importing XMI file '{{.PREVIOUS_XMI}}' into Crunch UML schema {{.GGM_PREVIOUS_SCHEMA_RAW}}..."
-      - '{{.CRUNCH}} -sch {{.GGM_PREVIOUS_SCHEMA_RAW}} import -f "{{.PREVIOUS_XMI}}" -t eaxmi'
+      # Dezelfde parser als voor de huidige versie, zodat generate:diff geen schijnverschillen ziet
+      # tussen de twee formaten (associatie-einden, technische elementen, lege typenamen).
+      - echo "Importing model '{{.PREVIOUS_GGM}}' into Crunch UML schema {{.GGM_PREVIOUS_SCHEMA_RAW}}..."
+      - '{{.CRUNCH}} -sch {{.GGM_PREVIOUS_SCHEMA_RAW}} import -f "{{.PREVIOUS_GGM}}" -t qea'
       - echo "Copying {{.GGM_PREVIOUS_SCHEMA_RAW}} GGM Model to {{.GGM_PREVIOUS_SCHEMA}}..."
       - '{{.CRUNCH}} transform -ttp copy -sch_from "{{.GGM_PREVIOUS_SCHEMA_RAW}}" -sch_to "{{.GGM_PREVIOUS_SCHEMA}}" -rt_pkg "{{.ROOT_GGM}}"'
       - echo "Successfully added previous schema to Crunch database..."
     shell: bash
     sources:
-      - "{{.PREVIOUS_XMI}}"
-      - "{{.XMI}}"
+      - "{{.PREVIOUS_GGM}}"
+      - "{{.GGM}}"
     generates:
       - "{{.CRUNCH_UML_DB}}"
     run: when_changed
 
   # ==========================================================================
-  # Generate; artefacten genereren uit het model
+  # Generate — Artifacts genereren uit het model
   # ==========================================================================
   generate:docs:
     desc: "Generate Markdown documentation from the model."
@@ -191,7 +231,7 @@ tasks:
       - echo "Generating Markdown documentation..."
       - mkdir -p "{{.DEFS}}"
       - rm -rf "{{.DEFS}}"/*.md
-      - '{{.CRUNCH}} -sch "{{.GGM_ROOT_SCHEMA}}" export -t jinja2 --output_jinja2_template ggm_markdown.j2 -f "{{.DEFS}}/definitie.md" --output_jinja2_templatedir ./tools/'
+      - '{{.CRUNCH}} -sch "{{.GGM_ROOT_SCHEMA}}" export -t jinja2 --output_jinja2_template ggm_markdown.j2 -f "{{.DEFS}}/definitie.md" --output_jinja2_templatedir ./tools/scripts/'
       - |
         # Vervang de versies in de uitwisselspecificatie-templates
         # Loop door alle .template-bestanden in de directory en submappen
@@ -256,19 +296,45 @@ tasks:
     shell: bash
 
   generate:lod:
-    desc: "Generate the LOD specification from the model. Generating '{{.LOD}}'"
+    desc: "Genereer de Linked Data uit het model in '{{.LOD_DIR}}': het geheel '{{.LOD}}', de SHACL-shapes '{{.LOD_SHAPES}}' en per diagram een deelmodel."
     deps: [import:model]
     cmds:
-      - echo "Generating Lod specification..."
-      - '{{.CRUNCH}} -sch "{{.GGM_ROOT_SCHEMA}}" export -t ttl -f "{{.LOD}}" --linked_data_namespace {{.LINKED_DATA_NS}}'
-    shell: bash
-
-  generate:mim:
-    desc: "Generate MIM Version from model to repository {{.MIM}}."
-    deps: [import:model]
-    cmds:
-      - echo "Generating MIM version in repo "{{.MIM}}"..."
-      - '{{.CRUNCH}} -sch "{{.GGM_ROOT_SCHEMA}}" export -t eamimrepo -f "{{.MIM}}" --tag_strategy upsert'
+      - echo "Generating Linked Data..."
+      # Verdwenen of hernoemde diagrammen opruimen: crunch_uml overschrijft bestanden, maar wist niet.
+      # Het geheel en de shapes blijven staan; de export hieronder overschrijft ze.
+      # Eerst controleren dat LOD_FILE de ontologie aanwijst: met de oude naam '...Linked Data-draft.ttl'
+      # (een verouderde .env) zou de opruimstap de echte ontologie en shapes wissen.
+      - |
+        set -euo pipefail
+        case "{{.LOD_FILE}}" in
+          ""|*-draft.ttl)
+            echo "Error: LOD_FILE in .env is '{{.LOD_FILE}}'; dat moet 'Gemeentelijk Gegevensmodel Linked Data.ttl' zijn (zonder -draft). Er is niets gegenereerd of gewist." >&2
+            exit 1;;
+        esac
+        mkdir -p "{{.LOD_DIR}}"
+        find "{{.LOD_DIR}}" -mindepth 1 -name '*.ttl' ! -path "{{.LOD}}" ! -path "{{.LOD_SHAPES}}" -delete
+        find "{{.LOD_DIR}}" -mindepth 1 -type d -empty -delete
+      # Eén export: ontologie, shapes en per diagram een deelmodel. Nederlandse taaltags, de
+      # GGM-versie als owl:versionInfo/versionIRI en als segment in de graph-IRI's van de views.
+      - >-
+        {{.CRUNCH}} -sch "{{.GGM_ROOT_SCHEMA}}" export -t ttl -f "{{.LOD}}"
+        --linked_data_namespace {{.LINKED_DATA_NS}}
+        --output_exclude_package_names "{{.LOD_EXCLUDE_PACKAGES}}"
+        --lod_language nl
+        --lod_version {{.VERSION}}
+        --lod_title "{{.LOD_TITLE}}"
+        --lod_publisher {{.LOD_PUBLISHER}}
+        --lod_license {{.LOD_LICENSE}}
+        --lod_informatiedomein "{{.LOD_INFORMATIEDOMEIN}}"
+        --lod_informatiemodeltype logisch
+        --lod_shapes_file "{{.LOD_SHAPES}}"
+        --lod_views_dir "{{.LOD_DIR}}"
+        --lod_views_exclude "{{.LOD_EXCLUDE_DIAGRAMS}}"
+      # Controle van de deelmodellen: kopregel, uniek graph-pad, geldige Turtle (zie publish:lod).
+      - >-
+        "{{.CRUNCH_VENV}}/bin/python" tools/scripts/stage_lod_views.py "{{.LOD_DIR}}"
+        --namespace "{{.LINKED_DATA_NS}}" --version "{{.VERSION}}"
+        --skip "{{.LOD}}" --skip "{{.LOD_SHAPES}}"
     shell: bash
 
   generate:diff:
@@ -276,7 +342,9 @@ tasks:
     deps: [import:model, import:previous]
     cmds:
       - echo "Generating changes between version {{.PREVIOUS_VERSION}} and {{.VERSION}} in file {{.CHANGES_MD}}..."
-      - '{{.CRUNCH}} -sch "{{.GGM_PREVIOUS_SCHEMA}}" export -t diff_md -f "{{.CHANGES_MD}}" --compare_schema_name "{{.GGM_ROOT_SCHEMA}}" --compare_title "Changes from {{.PREVIOUS_VERSION}} to {{.VERSION}}"'
+      # -sch is de huidige versie, --compare_schema_name de vorige (zo leest de diff oud -> nieuw);
+      # andersom stonden alle pijlen verkeerd om.
+      - '{{.CRUNCH}} -sch "{{.GGM_ROOT_SCHEMA}}" export -t diff_md -f "{{.CHANGES_MD}}" --compare_schema_name "{{.GGM_PREVIOUS_SCHEMA}}" --compare_title "Changes from {{.PREVIOUS_VERSION}} to {{.VERSION}}"'
     shell: bash
 
   generate:gemma:
@@ -337,36 +405,35 @@ tasks:
     shell: bash
 
   # ==========================================================================
-  # Publish; documentatie publiceren
+  # Publish — Documentatie publiceren
   # ==========================================================================
   publish:local:
-    desc: "Build and deploy the documentation using MkDocs and Mike."
+    desc: "Bouw de documentatie en zet versie {{.VERSION}} op de LOKALE gh-pages-branch (geen push; 'latest' en de standaardversie blijven staan)."
     deps: [generate:docs]
     cmds:
       - echo "Building and deploying MkDocs and Mike..."
       - mkdocs build --clean
-      - mike deploy "{{.VERSION}}" latest --update-aliases
+      # Alleen deze versie neerzetten. De alias 'latest' en de startpagina van de site verschuiven
+      # pas met publish:release, bewust en met bevestiging; tot die tijd staat een nieuwe versie
+      # alleen in de versiekeuze.
+      - mike deploy "{{.VERSION}}"
+      - 'echo "Documentation deployed to the local gh-pages branch. Preview with mike serve, publish with task publish:github."'
+    shell: bash
+
+  publish:release:
+    desc: "Maak {{.VERSION}} de standaardversie van de documentatie: alias 'latest' en de startpagina verschuiven (lokaal op gh-pages; stap van publish:github)."
+    deps: [publish:local]
+    prompt:
+      - "Dit maakt {{.VERSION}} de standaardversie van de documentatie: de alias 'latest' en de startpagina verschuiven naar {{.VERSION}}. Dat gebeurt op de lokale gh-pages-branch; publish:github pusht het daarna naar de LIVE site. Doorgaan?"
+    cmds:
+      - mike alias --update-aliases "{{.VERSION}}" latest
       - mike set-default latest
-      - echo "Documentation deployed. Use 'mike serve' to view results..."
-    shell: bash
-
-  verify:seo:
-    desc: "SEO-sanity: geen /latesten/ paden, sitemap-URLs resolveren, canonicals naar juist domein, noindex op v*-mappen."
-    cmds:
-      - echo "Running SEO sanity checks against ./site ..."
-      - python tools/verify_seo.py site/
-    shell: bash
-
-  cleanup:ghpages:
-    desc: "Schoon de pre-mike content op uit de gh-pages worktree (geef pad als CLI_ARGS)."
-    cmds:
-      - ./tools/cleanup_ghpages_root.sh "{{.CLI_ARGS}}"
-      - ./tools/noindex_old_versions.sh "{{.CLI_ARGS}}"
+      - 'echo "Standaardversie is nu {{.VERSION}} (lokaal). Publiceren met task publish:github."'
     shell: bash
 
   publish:github:
-    desc: "Publish the documentation directly to GitHub Pages."
-    deps: [publish:local, verify:seo]
+    desc: "Publish the documentation of {{.VERSION}} to GitHub Pages as the default version (runs publish:release first)."
+    deps: [publish:release]
     prompt:
      - Dit commando publiceert de documentatie direct naar de LIVE GitHub pages. Doorgaan?
      - Weet je het zeker?
@@ -382,24 +449,98 @@ tasks:
       - lftp -e "set ssl:verify-certificate no; cd {{.FTP_REMOTE_DIR}}; mirror -R --delete --verbose ./{{.FTP_LOCAL_DIR}} .; bye" {{.FTP_HOST}}
     shell: bash
 
+  cleanup:ghpages:
+    desc: "Schoon de pre-mike content op uit de gh-pages worktree (geef pad als CLI_ARGS)."
+    cmds:
+      - ./tools/cleanup_ghpages_root.sh "{{.CLI_ARGS}}"
+      - ./tools/noindex_old_versions.sh "{{.CLI_ARGS}}"
+    shell: bash
+
+  verify:seo:
+    desc: "SEO-sanity: geen /latesten/ paden, sitemap-URLs resolveren, canonicals naar juist domein, noindex op v*-mappen."
+    cmds:
+      - echo "Running SEO sanity checks against ./site ..."
+      - python tools/verify_seo.py site/
+    shell: bash
+
+  publish:lod:
+    desc: "Zet de deelmodellen uit '{{.LOD_DIR}}' als named graphs onder {{.LINKED_DATA_NS}}/{{.VERSION}}/ op de LOD-server (rsync naar de dropmap)."
+    deps: [prepare:check-vars, prepare:venv-crunch]
+    vars:
+      # Defaults; overschrijf desgewenst in .env. SSH_HOST is een ssh-config-profiel voor de
+      # server van lod.gemeentelijkgegevensmodel.nl. DRY_RUN=true: alles controleren, rsync alleen tonen.
+      SSH_HOST: '{{.SSH_HOST | default "lod-ggm"}}'
+      LOD_DROP: '{{.LOD_DROP | default "/home/gemeentelijkgegevensmodel-lod/ggm-lod"}}'
+      LOD_LOCAL_PORT: '{{.LOD_LOCAL_PORT | default "8080"}}'
+      DRY_RUN: '{{.DRY_RUN | default "false"}}'
+    prompt:
+      - "rsync de deelmodellen uit '{{.LOD_DIR}}' naar '{{.SSH_HOST}}:{{.LOD_DROP}}/{{.VERSION}}/' (met --delete binnen die map). Graphs onder {{.LINKED_DATA_NS}}/{{.VERSION}}/ die geen deelmodel meer zijn worden op de server leeggemaakt. De loader verwerkt wijzigingen binnen ~30 s. Doorgaan?"
+    cmds:
+      # Zie tools/README-lod.md voor de werking van de loader op de server en de rsync-keuzes.
+      - |
+        set -euo pipefail
+        DEST="{{.LOD_DROP}}"; DEST="${DEST%/}/{{.VERSION}}/"
+        STAGE="$(mktemp -d "${TMPDIR:-/tmp}/lod-views.XXXXXX")"; LIVE="$STAGE.live"
+        trap 'rm -rf "$STAGE" "$LIVE"' EXIT
+        chmod 755 "$STAGE"
+        # 1. Welke graphs staan er nu live? Elke graph onder <NS>/<VERSION>/ die geen deelmodel
+        #    meer is krijgt in de staging een leeg bestand, zodat de loader hem leegmaakt.
+        ssh "{{.SSH_HOST}}" "curl -fsS -H 'Accept: text/csv' --data-urlencode 'query=SELECT DISTINCT ?g WHERE { GRAPH ?g { ?s ?p ?o } }' 'http://127.0.0.1:{{.LOD_LOCAL_PORT}}/sparql'" > "$LIVE"
+        # 2. Controleren, klaarzetten als <STAGE>/<pad>.ttl (de loader leidt de graph-IRI af uit
+        #    het pad in de dropmap). Het geheel en de shapes gaan niet mee. Een script, geen
+        #    shell-lus: Task draait cmds in een Go-shell waarin while-read-lussen blijven hangen.
+        "{{.CRUNCH_VENV}}/bin/python" tools/scripts/stage_lod_views.py "{{.LOD_DIR}}" \
+          --namespace "{{.LINKED_DATA_NS}}" --version "{{.VERSION}}" \
+          --skip "{{.LOD}}" --skip "{{.LOD_SHAPES}}" \
+          --stage "$STAGE" --live-graphs "$LIVE"
+        # 3. rsync op inhoud (-c), --delete alleen binnen <dropmap>/<VERSION>/, rechten 644/755.
+        OPTS=(-azc --delete --exclude='/*.ttl' --exclude='/*.graph' --chmod=Du=rwx,Dgo=rx,Fu=rw,Fgo=r)
+        if [ "{{.DRY_RUN}}" = "true" ]; then
+          OPTS+=(-n --itemize-changes); echo "publish:lod: DRY RUN, er wordt niets verstuurd"
+        fi
+        echo "publish:lod: rsync $STAGE/ -> {{.SSH_HOST}}:$DEST"
+        rsync "${OPTS[@]}" "$STAGE/" "{{.SSH_HOST}}:$DEST"
+        echo "publish:lod: klaar; de loader verwerkt wijzigingen binnen ~30 s. Controleer met: task publish:lod-list"
+    shell: bash
+
+  publish:lod-list:
+    desc: "Toon welke named graphs nu in de LIVE Virtuoso staan (via SSH, read-only)."
+    cmds:
+      - |
+        set -euo pipefail
+        : "${SSH_HOST:?Zet SSH_HOST in .env}"
+        PORT="${LOD_LOCAL_PORT:-8080}"
+        ssh "$SSH_HOST" "curl -fsS -H 'Accept: text/csv' --data-urlencode 'query=SELECT ?g (COUNT(*) AS ?triples) WHERE { GRAPH ?g { ?s ?p ?o } } GROUP BY ?g ORDER BY ?g' 'http://127.0.0.1:${PORT}/sparql'"
+    shell: bash
+
   # ==========================================================================
   # Orchestratie
   # ==========================================================================
   full-deploy:
-    desc: "Execute the entire deployment process."
+    desc: "Execute the entire deployment process, inclusief i18n-hervertaling via Ollama."
     cmds:
       - task: generate:excel
+      #- |
+      #  echo ""
+      #  echo "=== Vertalingen genereren via lokale Ollama ==="
+      #  echo "Hele vertaling opnieuw uitvoeren, of bestaande vertaling hergebruiken?"
+      #  read -p "Bestaande vertaling hergebruiken (alleen ontbrekende aanvullen)? [Y/n]: " ANS
+      #  if [[ "$ANS" =~ ^[Nn]$ ]]; then
+      #    echo ">> Volledige hervertaling..."
+      #    task util:generate-i18n UPDATE_I18N=False
+      #  else
+      #    echo ">> Bestaande vertaling hergebruiken; alleen ontbrekende waarden worden aangevuld..."
+      #    task util:generate-i18n UPDATE_I18N=True
+      #  fi
       - task: generate:translations
       - task: publish:local
       - task: generate:lod
-      - task: generate:mim
       - task: generate:diff
-      - task: generate:gemma
       - echo "Full deployment completed."
     shell: bash
 
   # ==========================================================================
-  # Util; hulpcommando's
+  # Util — Hulpcommando's
   # ==========================================================================
   util:import-xlsx:
     desc: "Import an Excel file into Crunch UML Database and apply changes to the EA-repository."
@@ -421,8 +562,10 @@ tasks:
     shell: bash
 
   util:generate-i18n:
-    desc: "Genereer vertalingen voor alle talen opgegeven in de .env variabele LANGUAGES. Output naar '{{.i18N_FILE}}'"
+    desc: "Genereer vertalingen voor alle talen in LANGUAGES via de crunch_uml vertaalpijplijn (termbanken + lokale LLM's, config in .env). Zet UPDATE_I18N=False voor volledige hervertaling."
     deps: [import:model]
+    vars:
+      UPDATE_I18N: '{{.UPDATE_I18N | default "True"}}'
     cmds:
       - |
         if [ -z "{{.LANGUAGES}}" ]; then
@@ -430,26 +573,39 @@ tasks:
           exit 1
         fi
 
-        echo "Reading GGM Datamodel {{.XMI}}..."
+        # De backendkeuze en capability-detectie zitten in crunch_uml zelf
+        # (CRUNCH_UML_* variabelen in .env; de preflight logt per run welke
+        # modellen en termbanken actief zijn). Eén harde controle vooraf:
+        # zonder bereikbare Ollama zou een batchrun "slagen" terwijl
+        # onvertaalde bronwaarden in het i18n-bestand belanden — en die
+        # worden bij volgende runs als bestaande vertaling hergebruikt.
+        if ! curl -fsS --max-time 3 "${CRUNCH_UML_OLLAMA_URL:-http://localhost:11434}/api/tags" >/dev/null 2>&1; then
+          echo "Error: Ollama is niet bereikbaar op ${CRUNCH_UML_OLLAMA_URL:-http://localhost:11434}."
+          echo "Start de server met 'ollama serve' en probeer opnieuw."
+          exit 1
+        fi
+
+        echo "Vertaalmodus: UPDATE_I18N={{.UPDATE_I18N}} (True = alleen ontbrekende, False = alles opnieuw)"
 
         for LANG in $(echo "{{.LANGUAGES}}" | tr ',' ' '); do
-          for LANG in "${LANG_ARRAY[@]}"; do
-            LANG=$(echo "$LANG" | xargs)  # trim spaties
-            echo "Translating GGM to language $LANG..."
-            {{.CRUNCH}} -sch "{{.GGM_ROOT_SCHEMA}}" export -t i18n -f "{{.i18N_FILE}}" --language "$LANG" --translate True --from_language "nl"
+          LANG=$(echo "$LANG" | xargs)
+          echo "Translating GGM to language $LANG..."
+          {{.CRUNCH}} -sch "{{.GGM_ROOT_SCHEMA}}" export \
+            -t i18n -f "{{.i18N_FILE}}" \
+            --language "$LANG" --from_language "nl" \
+            --translate True \
+            --update_i18n {{.UPDATE_I18N}}
 
-            if [ $? -eq 0 ]; then
-              echo "Translation for language $LANG completed successfully."
-            else
-              echo "Error: Translation for language $LANG failed."
-              exit 1
-            fi
-          done
+          if [ $? -ne 0 ]; then
+            echo "Error: Translation for language $LANG failed."
+            exit 1
+          fi
+          echo "Translation for language $LANG completed successfully."
         done
     env:
       LANGUAGES: "{{.LANGUAGES}}"
     sources:
-      - "{{.XMI}}"
+      - "{{.GGM}}"
     generates:
       - "{{.i18N_FILE}}"
     shell: bash  # <-- essentieel!

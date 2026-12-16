@@ -324,8 +324,9 @@ def export_to_gemma(
         lambda x: verwijder_getallen_en_blanks_vooraan(x)
     )
 
-    root_id = df_package[df_package.ea_guid == root_guid]['Package_ID'].values[0]  # noqa: F841
-    package_tree = DataframeToTree(df_package, 'Package_ID', 'Parent_ID', 3)
+    # De wortel volgt uit root_guid; het Package_ID verschilt per modelversie (3 in v2.5.x, 2178 in v3.0.0).
+    root_id = int(df_package[df_package.ea_guid == root_guid]['Package_ID'].values[0])
+    package_tree = DataframeToTree(df_package, 'Package_ID', 'Parent_ID', root_id)
 
     # Domein-/subdomein-packages zijn in EA gemarkeerd met stereotype 'Domein'
     # (zo bepaalt ook crunch_uml is_domain). Deze set wordt gebruikt voor zowel het
@@ -357,9 +358,12 @@ def export_to_gemma(
     # Packages zijn niet nodig voor de export
     df_obj = df_obj[df_obj.object_type != 'Package']
 
-    # Object properties pivot
+    # Object properties pivot. Een element kan dezelfde tag meer dan eens hebben (koppeltags
+    # zoals owl:equivalentClass, één per doel), dus net als bij de connector-tags: de eerste.
     df_objprop = get_df(db_uri, 'select * from t_objectproperties')
-    df_objprop = df_objprop.pivot(index="Object_ID", columns="Property", values="Value")
+    df_objprop = df_objprop.pivot_table(
+        index="Object_ID", columns="Property", values="Value", aggfunc="first", dropna=False
+    )
     df_objprop.reset_index(inplace=True)
     df_objprop.drop(columns=['Toelichting'], inplace=True, errors='ignore')
 

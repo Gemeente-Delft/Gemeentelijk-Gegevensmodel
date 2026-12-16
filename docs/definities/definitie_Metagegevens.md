@@ -16,7 +16,7 @@
     | author | Debat\_E |
     | version | 1.3 |
     | created | 2011-02-15 15:15:28 |
-    | modified | 2024-11-21 08:38:15 |
+    | modified | 2025-12-22 15:27:01 |
     | id | EAPK\_BB99418E\_DCA8\_493d\_99A2\_67E5EB095ED0 |
     
 
@@ -49,7 +49,7 @@ Het model 'Metagegevens' kent de volgende objecttypen:
     | author | Debat\_E |
     | version | 1.13.0 |
     | created | 2011-02-08 15:04:00 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_C8CE34A2\_362A\_4c99\_A934\_C66A2E6A0793 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -58,17 +58,18 @@ Het model 'Metagegevens' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Brondocumenten
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| documentGemeente | N4 | De code uit de gemeentetabel die aangeeft in welke gemeente de ontlening aan of de afleiding uit het document heeft plaatsgevonde |
-| akteGemeente | N4 | De code uit de gemeentetabel die aangeeft in welke gemeente de akte in de registers van de burgerlijke stand in Nederland is opgenomen. |
-| documentOmschrijving | AN40 | Beschrijving van het document waaraan de gegevens zijn ontleend of waaruit de gegevens zijn afgeleid |
-| datumDocument | Datum | De datum waarop het brondocument is vastgesteld, op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van de entiteit heeft plaatsgevonden |
-| documentIdentificatie | AN20 | De unieke aanduiding van het brondocument op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van een entiteit heeft plaatsgevonden |
+| documentGemeente | Integer | De code uit de gemeentetabel die aangeeft in welke gemeente de ontlening aan of de afleiding uit het document heeft plaatsgevonde |
+| akteGemeente | Integer | De code uit de gemeentetabel die aangeeft in welke gemeente de akte in de registers van de burgerlijke stand in Nederland is opgenomen. |
+| documentOmschrijving | CharacterString | Beschrijving van het document waaraan de gegevens zijn ontleend of waaruit de gegevens zijn afgeleid |
+| datumDocument | Date | De datum waarop het brondocument is vastgesteld, op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van de entiteit heeft plaatsgevonden |
+| documentIdentificatie | CharacterString | De unieke aanduiding van het brondocument op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van een entiteit heeft plaatsgevonden |
 
 
 
@@ -89,7 +90,7 @@ Attributen van objecttype Brondocumenten
     | author | Debat\_E |
     | version | 1.13.0 |
     | created | 2011-02-08 14:57:38 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2025-12-22 15:27:01 |
     | id | EAID\_BB4E5922\_F0E8\_40bb\_8BB6\_9B0DC648DD85 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -98,7 +99,8 @@ Attributen van objecttype Brondocumenten
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype FormeleHistorie
 
@@ -125,7 +127,7 @@ Attributen van objecttype FormeleHistorie
     | author | Debat\_E |
     | version | 1.13.0 |
     | created | 2011-02-08 14:41:15 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_E4DA500D\_AB53\_4e8a\_B1A5\_411F354F4AD2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -134,13 +136,14 @@ Attributen van objecttype FormeleHistorie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype InOnderzoek
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aanduidingGegevensInOnderzoek | AN1 | Een aanduiding waarmee wordt aangegeven dat een onderzoek wordt uitgevoerd naar de juistheid van een of meerdere gegevens van het betreffende object. |
+| aanduidingGegevensInOnderzoek | CharacterString | Een aanduiding waarmee wordt aangegeven dat een onderzoek wordt uitgevoerd naar de juistheid van een of meerdere gegevens van het betreffende object. |
 
 
 
@@ -161,7 +164,7 @@ Attributen van objecttype InOnderzoek
     | author | Debat\_E |
     | version | 1.13.0 |
     | created | 2011-02-08 14:50:17 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3D63DBCE\_3FD5\_4988\_81D5\_93A2D01A9D99 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -170,14 +173,15 @@ Attributen van objecttype InOnderzoek
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype MaterieleHistorie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| datumEindeGeldigheidGegevens | Datum | De einddatum van een periode waarin een of meer gegevens die worden bijgehouden over de entiteit een wijziging hebben ondergaan |
-| datumBeginGeldigheidGegevens | Datum | De begindatum van een periode waarin een of meer gegevens die worden bijgehouden over de entiteit een wijziging hebben ondergaan |
+| datumEindeGeldigheidGegevens | Date | De einddatum van een periode waarin een of meer gegevens die worden bijgehouden over de entiteit een wijziging hebben ondergaan |
+| datumBeginGeldigheidGegevens | Date | De begindatum van een periode waarin een of meer gegevens die worden bijgehouden over de entiteit een wijziging hebben ondergaan |
 
 
 
@@ -198,7 +202,7 @@ Attributen van objecttype MaterieleHistorie
     | author | Debat\_E |
     | version | 1.13.0 |
     | created | 2011-02-08 14:45:29 |
-    | modified | 2025-12-18 15:38:51 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_85741CBC\_594C\_43f9\_A2B5\_C50166F1A461 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -207,13 +211,14 @@ Attributen van objecttype MaterieleHistorie
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype StrijdigheidOfNietigheid
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| aanduidingStrijdigheidNietigheid | AN1 | De aanduiding dat één of meer gegevens van het object strijdig met de openbare orde dan wel nietig zijn |
+| aanduidingStrijdigheidNietigheid | CharacterString | De aanduiding dat één of meer gegevens van het object strijdig met de openbare orde dan wel nietig zijn |
 
 
 

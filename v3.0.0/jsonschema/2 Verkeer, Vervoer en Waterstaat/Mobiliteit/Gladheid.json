@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gladheid",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Gladheid",
+  "$defs": {
+    "Strooidag": {
+      "title": "Strooidag",
+      "description": "Dag waarop op wegen gestrooid wordt ter voorkoming van gladheid",
+      "type": "object",
+      "properties": {
+        "datum": {
+          "type": "string",
+          "format": "date"
+        },
+        "minimumtemperatuur": {
+          "type": "number"
+        },
+        "tijdMinimumtemperatuur": {
+          "type": "string",
+          "format": "time"
+        },
+        "maximumtemperatuur": {
+          "type": "number"
+        },
+        "tijdMaximumtemperatuur": {
+          "type": "string",
+          "format": "time"
+        }
+      }
+    },
+    "Strooiroute": {
+      "title": "Strooiroute",
+      "description": "Traject waarop het strooien plaatsvindt",
+      "type": "object",
+      "properties": {
+        "route": {
+          "type": "string",
+          "description": "Geometrie (GM_MultiCurve) als WKT of GeoJSON"
+        }
+      }
+    },
+    "StrooirouteUitvoering": {
+      "title": "StrooirouteUitvoering",
+      "description": "De route die uiteindelijk is gevolgd voor het strooien",
+      "type": "object",
+      "properties": {
+        "route": {
+          "type": "string",
+          "description": "Geometrie (GM_MultiCurve) als WKT of GeoJSON"
+        },
+        "geplandStart": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "geplandEinde": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "werkelijkeStart": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "werkelijkEinde": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}

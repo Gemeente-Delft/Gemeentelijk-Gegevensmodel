@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Generieke Locatie",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Generieke Locatie",
+  "$defs": {
+    "Gebied": {
+      "title": "Gebied",
+      "description": "Een begrensd deel van het aardoppervlak, vastgelegd met een vlakgeometrie, dat als locatie dient. Gebieden kunnen samen een gebiedengroep vormen.",
+      "type": "object",
+      "properties": {
+        "gebiedsAanduiding": {
+          "type": "string",
+          "description": "Geometrie (GM_MultiSurface) als WKT of GeoJSON"
+        }
+      }
+    },
+    "Gebiedengroep": {
+      "title": "Gebiedengroep",
+      "description": "Verzameling van gebieden",
+      "type": "object",
+      "properties": {}
+    },
+    "Lijn": {
+      "title": "Lijn",
+      "description": "Denkbeeldige streep op de aardoppervlakte",
+      "type": "object",
+      "properties": {
+        "lijnLocatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Curve) als WKT of GeoJSON"
+        }
+      }
+    },
+    "Lijnengroep": {
+      "title": "Lijnengroep",
+      "description": "Verzameling van lijnen",
+      "type": "object",
+      "properties": {}
+    },
+    "Locatie": {
+      "title": "Locatie",
+      "description": "De locatie beschrijft middels co√∂rdinaten de ruimtelijke dimensie of ruimtelijke afbakening van een regel of van een objecttype die in de regel beschreven wordt. (CIMOW)",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "Hoogte in meters. Negatief is onder het maaiveld en positief boven het maaiveld"
+        },
+        "NEN3610ID": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Punt": {
+      "title": "Punt",
+      "description": "Plaats in de ruimte",
+      "type": "object",
+      "properties": {
+        "puntLocatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        }
+      }
+    },
+    "Puntengroep": {
+      "title": "Puntengroep",
+      "description": "Verzameling van punten",
+      "type": "object",
+      "properties": {}
+    }
+  }
+}

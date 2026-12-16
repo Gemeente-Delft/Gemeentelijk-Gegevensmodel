@@ -23,3 +23,15 @@ In onderstaand diagram ziet u het RSGB op hoofdlijnen:
 
 
 Voor meer informatie over het RSGB kunt u terecht bij deze [GEMMA Pagina's](https://vng-realisatie.github.io/RSGB/)
+
+## Tenaamstelling en aantekening
+
+In de volgende figuur staan twee objecttypen voor de rechten op kadastrale objecten: ‘Tenaamstelling’ en ‘Aantekening’.
+
+![Tenaamstelling][tenaamstelling]
+
+Een ‘Tenaamstelling’ vormt de relatie tussen een recht en een persoon en geeft aan welk recht, met uitzondering van hypotheek en beslag, door een persoon wordt uitgeoefend op een kadastraal object. Van een ‘Tenaamstelling’ worden onder meer het aandeel in het recht, de burgerlijke staat ten tijde van de verkrijging, de aard van het samenwerkingsverband (zoals een maatschap, vof of cv) namens welk een natuurlijk persoon de tenaamstelling heeft verkregen, en de begin- en einddatum van de geldigheid vastgelegd. In het model heeft een ‘Rechtspersoon’ tenaamstellingen, en heeft een ‘Tenaamstelling’ betrekking op één ‘ZakelijkRecht’. Hoe een zakelijk recht rust op een kadastraal object, staat bij [Openbare ruimte](ruimteAlgemeen.md#kadastrale-objecten-en-beperkingen).
+
+Een ‘Aantekening’ is een aanvulling op de registratie van een registergoed met betrekking tot feiten die gevolgen kunnen hebben voor de uitoefening van de rechten op dit registergoed. Van een ‘Aantekening’ worden onder meer de aard, een omschrijving, de begrenzing van het gebied waarop de aantekening betrekking heeft, of de aantekening een gedeelte van het perceel betreft, en de einddatum van de aantekening en van het recht vastgelegd. Bij een ‘Tenaamstelling’ kunnen meerdere aantekeningen horen.
+
+[tenaamstelling]: image/EAID_9954AB09_9924_4152_AFE2_55EDC153747C.jpg "Tenaamstelling"

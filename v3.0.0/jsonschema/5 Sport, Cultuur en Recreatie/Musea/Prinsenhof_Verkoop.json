@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Prinsenhof Verkoop",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Prinsenhof Verkoop",
+  "$defs": {
+    "Balieverkoop": {
+      "title": "Balieverkoop",
+      "description": "Verkoop aan de balie",
+      "type": "object",
+      "properties": {
+        "verkooptijd": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "kanaal": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Verkocht via kassa, online of ander kanaal"
+        },
+        "aantal": {
+          "type": "integer"
+        }
+      }
+    },
+    "BalieverkoopEntreekaart": {
+      "title": "BalieverkoopEntreekaart",
+      "description": "Verkoop van een entreekaart aan de balie",
+      "type": "object",
+      "properties": {
+        "rondleiding": {
+          "type": "boolean"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "gebruiktOp": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "Entreekaart": {
+      "title": "Entreekaart",
+      "description": "Bewijs van toegang tot een gebouw of voorstelling",
+      "type": "object",
+      "properties": {
+        "rondleiding": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Omzetgroep": {
+      "title": "Omzetgroep",
+      "description": "Artikelen worden gebruikt om omzet te registreren in de shop, de horeca of elders. De omzet wordt vervolgens getotaliseerd op rapportages. Om de artikelen te groeperen moet ieder artikel tot een omzetgroep behoren.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Het resultaat van een proces dat in het economisch verkeer een waarde bezit.",
+      "type": "object",
+      "properties": {
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "prijs": {
+          "type": "number"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "codeMuseumjaarkaart": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "entreekaart": {
+          "type": "integer"
+        }
+      }
+    },
+    "Productgroep": {
+      "title": "Productgroep",
+      "description": "Groepering van producten",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Winkelvoorraaditem": {
+      "title": "Winkelvoorraaditem",
+      "description": "Onderdeel in de winkelvoorraad",
+      "type": "object",
+      "properties": {
+        "aantal": {
+          "type": "integer"
+        },
+        "locatie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "aantalInBestelling": {
+          "type": "integer"
+        },
+        "datumLeveringBestelling": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Leverancier": {
+      "title": "Leverancier",
+      "description": "Een niet-natuurlijk persoon die een product of dienst levert aan de organisatie",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    }
+  }
+}

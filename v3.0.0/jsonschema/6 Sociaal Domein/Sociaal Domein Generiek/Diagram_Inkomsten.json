@@ -1,0 +1,513 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagram Inkomsten",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Diagram Inkomsten",
+  "$defs": {
+    "Alimentatie": {
+      "title": "Alimentatie",
+      "description": "Een persoon kan inkomsten hebben uit alimentatie.",
+      "type": "object",
+      "properties": {
+        "bedragAanAndereRekeningen": {
+          "type": "number"
+        },
+        "bedragInConvenant": {
+          "type": "boolean"
+        },
+        "bijdrageExPartnerAndereRekeningen": {
+          "type": "boolean"
+        },
+        "inkomstensoortAlimentatie": {
+          "type": "string"
+        },
+        "juisteBedragBetaaldDoorExPartner": {
+          "type": "boolean"
+        },
+        "LBIOIngeschakeld": {
+          "type": "boolean"
+        }
+      }
+    },
+    "AnderInkomen": {
+      "title": "AnderInkomen",
+      "description": "Een persoon kan inkomsten hebben uit ander inkomen.",
+      "type": "object",
+      "properties": {
+        "beschrijvingAnderInkomen": {
+          "type": "string"
+        },
+        "categorie": {
+          "type": "string"
+        }
+      }
+    },
+    "BeslagOpInkomen": {
+      "title": "BeslagOpInkomen",
+      "description": "Beslag op inkomen",
+      "type": "object",
+      "properties": {
+        "soort": {
+          "type": "string"
+        }
+      }
+    },
+    "BetaaldWerk": {
+      "title": "BetaaldWerk",
+      "description": "Een persoon kan inkomsten hebben uit betaald werk.",
+      "type": "object",
+      "properties": {
+        "arbeidscontract": {
+          "type": "boolean"
+        },
+        "begindatumContract": {
+          "type": "string",
+          "format": "date"
+        },
+        "einddatumContract": {
+          "type": "string",
+          "format": "date"
+        },
+        "inkomstenUitIKBRegeling": {
+          "type": "boolean"
+        },
+        "inkomstensoortBetaaldWerk": {
+          "type": "string"
+        },
+        "loondienst": {
+          "type": "boolean"
+        },
+        "loonheffingsnummer": {
+          "type": "integer"
+        },
+        "periodiciteitUitbetalingLoon": {
+          "type": "string"
+        },
+        "soortContract": {
+          "type": "string"
+        },
+        "urenvermindering": {
+          "type": "integer"
+        }
+      }
+    },
+    "DertiendeMaandEindejaarsuitkering": {
+      "title": "DertiendeMaandEindejaarsuitkering",
+      "description": "Een persoon kan inkomsten hebben uit dertiende maand/eindejaarsuitkering.",
+      "type": "object",
+      "properties": {}
+    },
+    "Draagkracht": {
+      "title": "Draagkracht",
+      "description": "Het gedeelte uit je inkomen of vermogen dat je zelf zou kunnen bijdragen in de kosten (?) voor de bijzondere bijstand(?).De draagkracht is de uitkomst van een ingewikkelde berekening maar wordt voor een jaar vastgesteld en gebruikt.Let wel: niet alle gegevens, die nodig zijn om de draagkracht te berekenen, zijn opgenomen in de ontologie inkomen, omdat bepaalde gegevens van buiten het inkomensdomein komen.",
+      "type": "object",
+      "properties": {
+        "einddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "startdatum": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Draagkrachtregime": {
+      "title": "Draagkrachtregime",
+      "description": "Het regime wat van toepassing is op de draagkracht.",
+      "type": "object",
+      "properties": {
+        "initieleDraagkracht": {
+          "type": "number"
+        },
+        "naam": {
+          "type": "string"
+        },
+        "peildatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "resterendeDraagkracht": {
+          "type": "number"
+        }
+      }
+    },
+    "EigenBedrijf": {
+      "title": "EigenBedrijf",
+      "description": "Een persoon kan inkomsten hebben uit eigen bedrijf.",
+      "type": "object",
+      "properties": {
+        "aantalUrenPerWeekBesteedAanWerk": {
+          "type": "integer"
+        },
+        "ingeschrevenBijKvK": {
+          "type": "boolean"
+        },
+        "rechtOpZelfstandigenaftrek": {
+          "type": "boolean"
+        },
+        "soortBedrijf": {
+          "type": "string"
+        },
+        "toestemmingGemeenteParttimeOndernemen": {
+          "type": "boolean"
+        }
+      }
+    },
+    "EigenBijdrage": {
+      "title": "EigenBijdrage",
+      "description": "Eigen bijdrage bijvoorbeeld voor CAK of kinderopvang",
+      "type": "object",
+      "properties": {
+        "soort": {
+          "type": "string"
+        }
+      }
+    },
+    "Heffingskorting": {
+      "title": "Heffingskorting",
+      "description": "Een persoon kan inkomsten hebben uit heffingskorting.",
+      "type": "object",
+      "properties": {
+        "algemeneHeffingskorting": {
+          "type": "boolean"
+        },
+        "inkomensafhankelijkeCombinatiekorting": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Hobby": {
+      "title": "Hobby",
+      "description": "Een persoon kan inkomsten hebben uit hobbies.",
+      "type": "object",
+      "properties": {
+        "aantalUrenPerWeekBesteedAanHobby": {
+          "type": "integer"
+        },
+        "beschrijvingHobby": {
+          "type": "string"
+        }
+      }
+    },
+    "Inkomstencomponent": {
+      "title": "Inkomstencomponent",
+      "description": "Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van een persoon. Hiermee leggen we vast het type inkomste, het bedrag en de periode waarover dat bedrag is ontvangen en de boekingsdatum waarop het bedrag is ontvangen.Dat laatste is belangrijk voor de verschillende perspectieven op inkomsten te onderscheiden naar loon-in en loon-over.Achtergrond hierbij zijn twee regelingenLoon wordt als regel toegerekend aan het tijdvak waarin het aan de werknemer is betaald (loon-in). Onder bepaalde voorwaarden mogen werkgevers het uitbetaalde loon toerekenen aan een verstreken loontijdvak. Dit wordt de 'loon-over-regeling' genoemd. Waarom populair: voor een werknemer kan het verstrekken van een uitkering e.d. niet in het kalenderjaar maar bijvoorbeeld in het jaar daarop, hem fiscaal gezien voordelen geven.Bij loon-over gaat het om twee regelingen:De eerste regeling houdt in dat een werkgever een in de maand januari van het nieuwe jaar gedane inhouding op loon dat de werknemer voor het voorgaande jaar nog toekomt, mag opnemen in de laatste aangifte over het oude jaar. Daarbij wordt de inhouding volgens de tarieven van het voorgaande jaar berekend. Deze regeling is structureel in de wet opgenomen.De tweede regeling houdt in dat de werkgever binnen het kalenderjaar loonbetalingen mag toerekenen aan de verstreken loontijdvakken waarop zij betrekking hebben, zo nodig door het indienen van correctieberichten.",
+      "type": "object",
+      "properties": {
+        "bijgevoegdBewijs": {
+          "type": "boolean"
+        },
+        "boekingsdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "brutoNetto": {
+          "type": "string"
+        },
+        "inkomsten": {
+          "type": "number"
+        },
+        "inkomstencomponenttype": {
+          "type": "string"
+        },
+        "linkNaarBewijs": {
+          "type": "string"
+        },
+        "peilmoment": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodeEinddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodeStartdatum": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Inkomstenverhouding": {
+      "title": "Inkomstenverhouding",
+      "description": "Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. Er zijn nu twee gegevensbehoeften:Enerzijds het kunnen vastleggen van de inkomstencomponenten (zie daarvoor het gelijknamige concept)Anderzijds het vastleggen van de inkomstenverhouding.Een voorbeeld van zo'n inkomstenverhouding is een arbeidsverhouding.De inkomstenverhouding geeft per inkomstensoort aan:de partij die de inkomsten verstrekt, hetgeen een organisatie of een persoon kan zijn ende partij die de inkomsten ontvangtVerder zijn we geïnteresseerd in de periode waarin deze inkomstenverhouding bestond en de periodiciteit van de uitbetalingen.Inkomstenverhoudingen worden geadministreerd in het profiel van de klant. De klant is de ontvanger van de inkomsten. Vandaar dat in de inkomstenverhouding zelf geen expliciete verwijzing is opgenomen naar de ontvanger.Ten aanzien van de bekostiger van de inkomsten geldt, dat dit niet voor elke inkomstenverhouding relevant is. Bij uitkeringen, arbeid, studiefinanciering, stage en pensioen bijvoorbeeld wel, maar bij hobbies niet.",
+      "type": "object",
+      "properties": {
+        "categorieInkomsten": {
+          "type": "string"
+        },
+        "periodeEinddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodeStartdatum": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Inkomstenvermindering": {
+      "title": "Inkomstenvermindering",
+      "description": "Een persoon kan vermindering van inkomsten hebben.",
+      "type": "object",
+      "properties": {}
+    },
+    "Kostencomponent": {
+      "title": "Kostencomponent",
+      "description": "Noodzakelijke kosten voor het bestaan welke leiden tot een lager (berekend) inkomen.",
+      "type": "object",
+      "properties": {
+        "bedrag": {
+          "type": "number"
+        }
+      }
+    },
+    "Loonbeslag": {
+      "title": "Loonbeslag",
+      "description": "Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger.",
+      "type": "object",
+      "properties": {}
+    },
+    "Maaltijdvergoeding": {
+      "title": "Maaltijdvergoeding",
+      "description": "Een persoon kan inkomsten hebben uit maaltijdvergoeding.",
+      "type": "object",
+      "properties": {}
+    },
+    "Onderhoudsplicht": {
+      "title": "Onderhoudsplicht",
+      "description": "Onderhoudsplicht is een wettelijke verplichting van iemand om een ander te onderhouden.Echtgenoten en geregistreerde partners hebben een onderhoudsplicht ten opzichte van elkaar. Ouders hebben een onderhoudsplicht voor hun kinderen tot ze 21 jaar zijn (ook al is het met 18 jaar al meerderjarig). Ex-partners hebben een onderhoudsplicht als een van de partners te weinig inkomen heeft om van te leven. Het in sommige gevallen moeten betalen van alimentatie is ook op de onderhoudsplicht gebaseerd. De inkomsten uit alimentatie zijn in het model zelf een inkomstencomponent.De onderhoudsplicht van ouders om hun kind te onderhouden staat geschreven als artikel: 395a van Boek 1 van het Nederlandse Burgerlijk Wetboek.Dit houdt in ieder geval in dat ouders ervoor moeten zorgen dat het kind de meest basale dingen krijgt, zoals onderdak, kleding, voeding, scholing en medische hulp.Het niet nakomen van de onderhoudsplicht, hetzij wel of niet bij vonnis gesteld, kan strafrechtelijke gevolgen hebben. Dit is strafbaar gesteld in artikel 255 van het Wetboek van Strafrecht.Het betreft hier een verhouding tussen een partij, zijnde een persoon of een organisatie, en de burger, waarbij de onderhoudsplichtige partij de betreffende burger onderhoudt in zijn bestaan.NB: Onderhoudsplicht en onderhoudsplichtverhouding leggen we vast als de onderhoudsplichtige (na verhaal) de onderhoudsplicht voldoet aan de gemeente. In alle gevallen dat een onderhoudsplichtige een onderhoudsbijdrage betaalt aan de onderhoudsgerechtigde spreken we van alimentatie. Dit is opgenomen als inkomstencomponent onder een inkomstenverhouding.",
+      "type": "object",
+      "properties": {
+        "bijdrage": {
+          "type": "number"
+        },
+        "boekingsdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "onderhoudsplichttype": {
+          "type": "string"
+        },
+        "peilmoment": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodeEinddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodeStartdatum": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Onderhoudsverhouding": {
+      "title": "Onderhoudsverhouding",
+      "description": "Onderhoudsplicht is een wettelijke verplichting van iemand om een ander te onderhouden. In de onderhoudsplichtverhouding wordt vastgelegd wie de onderhoudsplicht heeft. Omdat de onderhoudsplichtverhouding in het profiel van de klant is opgenomen, wordt de onderhoudsgerechtigde in deze verhouding niet opgenomen. De klant is de onderhoudsgerechtigde.NB:Onderhoudsplicht en onderhoudsplichtverhouding leggen we vast als de onderhoudsplichtige (na verhaal) de onderhoudsplicht voldoet aan de gemeente. In alle gevallen dat een onderhoudsplichtige een onderhoudsbijdrage betaalt aan de onderhoudsgerechtigde spreken we van alimentatie. Alimentatie is opgenomen als inkomstencomponent onder een inkomstenverhouding.Onderhoudsplicht kan gelden voor de ex-partner en/of voor kinderen.",
+      "type": "object",
+      "properties": {
+        "onderhoudsverhoudingtype": {
+          "type": "string"
+        },
+        "periodeEinddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodeStartdatum": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Onkostenvergoeding": {
+      "title": "Onkostenvergoeding",
+      "description": "Een persoon kan inkomsten hebben uit onkostenvergoeding.",
+      "type": "object",
+      "properties": {}
+    },
+    "Pensioen": {
+      "title": "Pensioen",
+      "description": "Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar.",
+      "type": "object",
+      "properties": {
+        "beslagOpPensioen": {
+          "type": "boolean"
+        },
+        "inkomstensoortPensioen": {
+          "type": "string"
+        },
+        "loonheffingskorting": {
+          "type": "boolean"
+        },
+        "periodiciteitUitbetalingPensioen": {
+          "type": "string"
+        },
+        "uitbetalingVakantiegeldPensioen": {
+          "type": "string"
+        }
+      }
+    },
+    "PrimairInkomstencomponent": {
+      "title": "PrimairInkomstencomponent",
+      "description": "Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van een persoon. Hiermee leggen we vast het type inkomste, het bedrag en de periode waarover dat bedrag is ontvangen en de boekingsdatum waarop het bedrag is ontvangen.Dat laatste is belangrijk voor de verschillende perspectieven op inkomsten te onderscheiden naar loon-in en loon-over.Achtergrond hierbij zijn twee regelingenLoon wordt als regel toegerekend aan het tijdvak waarin het aan de werknemer is betaald (loon-in). Onder bepaalde voorwaarden mogen werkgevers het uitbetaalde loon toerekenen aan een verstreken loontijdvak. Dit wordt de 'loon-over-regeling' genoemd. Waarom populair: voor een werknemer kan het verstrekken van een uitkering e.d. niet in het kalenderjaar maar bijvoorbeeld in het jaar daarop, hem fiscaal gezien voordelen geven.Bij loon-over gaat het om twee regelingen:De eerste regeling houdt in dat een werkgever een in de maand januari van het nieuwe jaar gedane inhouding op loon dat de werknemer voor het voorgaande jaar nog toekomt, mag opnemen in de laatste aangifte over het oude jaar. Daarbij wordt de inhouding volgens de tarieven van het voorgaande jaar berekend. Deze regeling is structureel in de wet opgenomen.De tweede regeling houdt in dat de werkgever binnen het kalenderjaar loonbetalingen mag toerekenen aan de verstreken loontijdvakken waarop zij betrekking hebben, zo nodig door het indienen van correctieberichten.",
+      "type": "object",
+      "properties": {}
+    },
+    "ReiskostenNaarHetWerk": {
+      "title": "ReiskostenNaarHetWerk",
+      "description": "Reiskosten naar het werk",
+      "type": "object",
+      "properties": {
+        "soort": {
+          "type": "string"
+        }
+      }
+    },
+    "Reiskostenvergoeding": {
+      "title": "Reiskostenvergoeding",
+      "description": "Een persoon kan inkomsten hebben uit reisvergoeding.",
+      "type": "object",
+      "properties": {}
+    },
+    "SecundairInkomstencomponent": {
+      "title": "SecundairInkomstencomponent",
+      "description": "Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van een persoon. Hiermee leggen we vast het type inkomste, het bedrag en de periode waarover dat bedrag is ontvangen en de boekingsdatum waarop het bedrag is ontvangen.Dat laatste is belangrijk voor de verschillende perspectieven op inkomsten te onderscheiden naar loon-in en loon-over.Achtergrond hierbij zijn twee regelingenLoon wordt als regel toegerekend aan het tijdvak waarin het aan de werknemer is betaald (loon-in). Onder bepaalde voorwaarden mogen werkgevers het uitbetaalde loon toerekenen aan een verstreken loontijdvak. Dit wordt de 'loon-over-regeling' genoemd. Waarom populair: voor een werknemer kan het verstrekken van een uitkering e.d. niet in het kalenderjaar maar bijvoorbeeld in het jaar daarop, hem fiscaal gezien voordelen geven.Bij loon-over gaat het om twee regelingen:De eerste regeling houdt in dat een werkgever een in de maand januari van het nieuwe jaar gedane inhouding op loon dat de werknemer voor het voorgaande jaar nog toekomt, mag opnemen in de laatste aangifte over het oude jaar. Daarbij wordt de inhouding volgens de tarieven van het voorgaande jaar berekend. Deze regeling is structureel in de wet opgenomen.De tweede regeling houdt in dat de werkgever binnen het kalenderjaar loonbetalingen mag toerekenen aan de verstreken loontijdvakken waarop zij betrekking hebben, zo nodig door het indienen van correctieberichten.",
+      "type": "object",
+      "properties": {}
+    },
+    "Stage": {
+      "title": "Stage",
+      "description": "Een persoon kan inkomsten hebben uit stage.",
+      "type": "object",
+      "properties": {
+        "maaltijdvergoeding": {
+          "type": "boolean"
+        },
+        "onkostenvergoeding": {
+          "type": "boolean"
+        },
+        "periodiciteitUitbetalingLoon": {
+          "type": "string"
+        },
+        "reiskostenvergoeding": {
+          "type": "boolean"
+        },
+        "vergoedingInNatura": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Studiefinanciering": {
+      "title": "Studiefinanciering",
+      "description": "Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct.",
+      "type": "object",
+      "properties": {
+        "daadwerkelijkGenoten": {
+          "type": "boolean"
+        },
+        "inkomstensoortStudiefinanciering": {
+          "type": "string"
+        }
+      }
+    },
+    "TeBetalenAlimentatie": {
+      "title": "TeBetalenAlimentatie",
+      "description": "Te betalen alimentatie",
+      "type": "object",
+      "properties": {
+        "soort": {
+          "type": "string"
+        }
+      }
+    },
+    "Uitkering": {
+      "title": "Uitkering",
+      "description": "Een persoon kan inkomsten hebben uit uitkering.",
+      "type": "object",
+      "properties": {
+        "beslagOpUitkering": {
+          "type": "boolean"
+        },
+        "inkomstensoortUitkering": {
+          "type": "string"
+        },
+        "loonheffingskorting": {
+          "type": "boolean"
+        },
+        "periodiciteitUitbetalingUitkering": {
+          "type": "string"
+        },
+        "toeslagOpUitkering": {
+          "type": "boolean"
+        },
+        "uitkeringVerlaagdDoorBoete": {
+          "type": "boolean"
+        },
+        "uitkeringVerlaagdDoorMaatregel": {
+          "type": "boolean"
+        },
+        "vakantiegeldJaarlijksOntvangen": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Vakantiegeld": {
+      "title": "Vakantiegeld",
+      "description": "Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon.",
+      "type": "object",
+      "properties": {}
+    },
+    "Vergoeding": {
+      "title": "Vergoeding",
+      "description": "Een persoon kan inkomsten hebben uit vergoedingen als voor maaltijden, onkosten of reizen",
+      "type": "object",
+      "properties": {}
+    },
+    "VergoedingInNatura": {
+      "title": "VergoedingInNatura",
+      "description": "Een persoon kan inkomsten hebben uit vergoeding in natura.",
+      "type": "object",
+      "properties": {}
+    },
+    "VerlagingDoorBoete": {
+      "title": "VerlagingDoorBoete",
+      "description": "Een persoon kan vermindering van inkomsten hebben door boete.",
+      "type": "object",
+      "properties": {}
+    },
+    "VerlagingDoorMaatregel": {
+      "title": "VerlagingDoorMaatregel",
+      "description": "Een persoon kan vermindering van inkomsten hebben door maatregel.",
+      "type": "object",
+      "properties": {}
+    },
+    "VrijlatingInkomsten": {
+      "title": "VrijlatingInkomsten",
+      "description": "Wanneer u aan het werk gaat dan mag u van het loon dat u krijgt 25 procent houden, met een maximum van € 224,-.(bedrag per 1 januari 2022). Dit noemen wij vrijlating. Dus: als u in een maand netto € 500,- verdient met werken, mag u € 125,- houden. Deze 500 euro zou in het geheel in mindering gebracht worden op de uitkering. 25% wordt vrijgelaten. Dus in plaats van 500 wordt er (500 – 125) = 375 gekort. De 125 wordt dan vrijgelaten en niet verrekend met de uitkering. U geeft altijd uw hele loon op. De gemeente berekent de vrijlating.Is uw inkomen hoger dan uw bijstandsnorm maar na aftrek van deze inkomstenvrijlating lager? Dan kunt u ervoor kiezen om nog een aanvullende bijstandsuitkering te blijven ontvangen. De verplichtingen blijven voor u gelden. Wijzigingen in uw woon- en leefsituatie, vermogen en inkomsten moet u blijven doorgeven. U behoudt ook de arbeidsverplichtingen. Dat houdt in dat u uw best moet doen het werk en het aantal uren dat u werkt te behouden.",
+      "type": "object",
+      "properties": {
+        "doelgroep": {
+          "type": "string"
+        },
+        "medisch": {
+          "type": "boolean"
+        },
+        "periodeEinddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodeStartdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "soortVrijlating": {
+          "type": "string"
+        },
+        "vrijgelatenBedrag": {
+          "type": "number"
+        }
+      }
+    }
+  }
+}

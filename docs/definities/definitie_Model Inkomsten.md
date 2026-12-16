@@ -16,7 +16,7 @@
     | author | janbr |
     | version | 1.2.0 |
     | created | 2024-06-27 21:51:28 |
-    | modified | 2025-12-18 15:38:53 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAPK\_2FF1DB74\_1407\_C3BE\_D193\_304A6309B694 |
     
 
@@ -37,21 +37,21 @@ Het model 'Model Inkomsten' kent de volgende objecttypen:
 * **Inkomstenverhouding**: Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. Er zijn nu twee gegevensbehoeften:Enerzijds het kunnen vastleggen van de inkomstencomponenten (zie daarvoor het gelijknamige concept)Anderzijds het vastleggen van de inkomstenverhouding.Een voorbeeld van zo'n inkomstenverhouding is een arbeidsverhouding.De inkomstenverhouding geeft per inkomstensoort aan:de partij die de inkomsten verstrekt, hetgeen een organisatie of een persoon kan zijn ende partij die de inkomsten ontvangtVerder zijn we geïnteresseerd in de periode waarin deze inkomstenverhouding bestond en de periodiciteit van de uitbetalingen.Inkomstenverhoudingen worden geadministreerd in het profiel van de klant. De klant is de ontvanger van de inkomsten. Vandaar dat in de inkomstenverhouding zelf geen expliciete verwijzing is opgenomen naar de ontvanger.Ten aanzien van de bekostiger van de inkomsten geldt, dat dit niet voor elke inkomstenverhouding relevant is. Bij uitkeringen, arbeid, studiefinanciering, stage en pensioen bijvoorbeeld wel, maar bij hobbies niet.
 * **Inkomstenvermindering**: Een persoon kan vermindering van inkomsten hebben.
 * **Kostencomponent**: Noodzakelijke kosten voor het bestaan welke leiden tot een lager (berekend) inkomen.
-* **Loonbeslag**: Een persoon kan vermindering van inkomsten hebben door loonbeslag.
+* **Loonbeslag**: Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger.
 * **Maaltijdvergoeding**: Een persoon kan inkomsten hebben uit maaltijdvergoeding.
 * **Onderhoudsplicht**: Onderhoudsplicht is een wettelijke verplichting van iemand om een ander te onderhouden.Echtgenoten en geregistreerde partners hebben een onderhoudsplicht ten opzichte van elkaar. Ouders hebben een onderhoudsplicht voor hun kinderen tot ze 21 jaar zijn (ook al is het met 18 jaar al meerderjarig). Ex-partners hebben een onderhoudsplicht als een van de partners te weinig inkomen heeft om van te leven. Het in sommige gevallen moeten betalen van alimentatie is ook op de onderhoudsplicht gebaseerd. De inkomsten uit alimentatie zijn in het model zelf een inkomstencomponent.De onderhoudsplicht van ouders om hun kind te onderhouden staat geschreven als artikel: 395a van Boek 1 van het Nederlandse Burgerlijk Wetboek.Dit houdt in ieder geval in dat ouders ervoor moeten zorgen dat het kind de meest basale dingen krijgt, zoals onderdak, kleding, voeding, scholing en medische hulp.Het niet nakomen van de onderhoudsplicht, hetzij wel of niet bij vonnis gesteld, kan strafrechtelijke gevolgen hebben. Dit is strafbaar gesteld in artikel 255 van het Wetboek van Strafrecht.Het betreft hier een verhouding tussen een partij, zijnde een persoon of een organisatie, en de burger, waarbij de onderhoudsplichtige partij de betreffende burger onderhoudt in zijn bestaan.NB: Onderhoudsplicht en onderhoudsplichtverhouding leggen we vast als de onderhoudsplichtige (na verhaal) de onderhoudsplicht voldoet aan de gemeente. In alle gevallen dat een onderhoudsplichtige een onderhoudsbijdrage betaalt aan de onderhoudsgerechtigde spreken we van alimentatie. Dit is opgenomen als inkomstencomponent onder een inkomstenverhouding.
 * **Onderhoudsverhouding**: Onderhoudsplicht is een wettelijke verplichting van iemand om een ander te onderhouden. In de onderhoudsplichtverhouding wordt vastgelegd wie de onderhoudsplicht heeft. Omdat de onderhoudsplichtverhouding in het profiel van de klant is opgenomen, wordt de onderhoudsgerechtigde in deze verhouding niet opgenomen. De klant is de onderhoudsgerechtigde.NB:Onderhoudsplicht en onderhoudsplichtverhouding leggen we vast als de onderhoudsplichtige (na verhaal) de onderhoudsplicht voldoet aan de gemeente. In alle gevallen dat een onderhoudsplichtige een onderhoudsbijdrage betaalt aan de onderhoudsgerechtigde spreken we van alimentatie. Alimentatie is opgenomen als inkomstencomponent onder een inkomstenverhouding.Onderhoudsplicht kan gelden voor de ex-partner en/of voor kinderen.
 * **Onkostenvergoeding**: Een persoon kan inkomsten hebben uit onkostenvergoeding.
-* **Pensioen**: Een persoon kan inkomsten hebben uit pensioen.
+* **Pensioen**: Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar.
 * **Primair inkomstencomponent**: Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van een persoon. Hiermee leggen we vast het type inkomste, het bedrag en de periode waarover dat bedrag is ontvangen en de boekingsdatum waarop het bedrag is ontvangen.Dat laatste is belangrijk voor de verschillende perspectieven op inkomsten te onderscheiden naar loon-in en loon-over.Achtergrond hierbij zijn twee regelingenLoon wordt als regel toegerekend aan het tijdvak waarin het aan de werknemer is betaald (loon-in). Onder bepaalde voorwaarden mogen werkgevers het uitbetaalde loon toerekenen aan een verstreken loontijdvak. Dit wordt de 'loon-over-regeling' genoemd. Waarom populair: voor een werknemer kan het verstrekken van een uitkering e.d. niet in het kalenderjaar maar bijvoorbeeld in het jaar daarop, hem fiscaal gezien voordelen geven.Bij loon-over gaat het om twee regelingen:De eerste regeling houdt in dat een werkgever een in de maand januari van het nieuwe jaar gedane inhouding op loon dat de werknemer voor het voorgaande jaar nog toekomt, mag opnemen in de laatste aangifte over het oude jaar. Daarbij wordt de inhouding volgens de tarieven van het voorgaande jaar berekend. Deze regeling is structureel in de wet opgenomen.De tweede regeling houdt in dat de werkgever binnen het kalenderjaar loonbetalingen mag toerekenen aan de verstreken loontijdvakken waarop zij betrekking hebben, zo nodig door het indienen van correctieberichten.
-* **Reiskosten naar het werk **: Reiskosten naar het werk
+* **Reiskosten naar het werk**: Reiskosten naar het werk
 * **Reiskostenvergoeding**: Een persoon kan inkomsten hebben uit reisvergoeding.
 * **Secundair inkomstencomponent**: Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van een persoon. Hiermee leggen we vast het type inkomste, het bedrag en de periode waarover dat bedrag is ontvangen en de boekingsdatum waarop het bedrag is ontvangen.Dat laatste is belangrijk voor de verschillende perspectieven op inkomsten te onderscheiden naar loon-in en loon-over.Achtergrond hierbij zijn twee regelingenLoon wordt als regel toegerekend aan het tijdvak waarin het aan de werknemer is betaald (loon-in). Onder bepaalde voorwaarden mogen werkgevers het uitbetaalde loon toerekenen aan een verstreken loontijdvak. Dit wordt de 'loon-over-regeling' genoemd. Waarom populair: voor een werknemer kan het verstrekken van een uitkering e.d. niet in het kalenderjaar maar bijvoorbeeld in het jaar daarop, hem fiscaal gezien voordelen geven.Bij loon-over gaat het om twee regelingen:De eerste regeling houdt in dat een werkgever een in de maand januari van het nieuwe jaar gedane inhouding op loon dat de werknemer voor het voorgaande jaar nog toekomt, mag opnemen in de laatste aangifte over het oude jaar. Daarbij wordt de inhouding volgens de tarieven van het voorgaande jaar berekend. Deze regeling is structureel in de wet opgenomen.De tweede regeling houdt in dat de werkgever binnen het kalenderjaar loonbetalingen mag toerekenen aan de verstreken loontijdvakken waarop zij betrekking hebben, zo nodig door het indienen van correctieberichten.
 * **Stage**: Een persoon kan inkomsten hebben uit stage.
-* **Studiefinanciering**: Een persoon kan inkomsten hebben uit studiefinanciering.
+* **Studiefinanciering**: Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct.
 * **Te betalen alimentatie**: Te betalen alimentatie
 * **Uitkering**: Een persoon kan inkomsten hebben uit uitkering.
-* **Vakantiegeld**: Een persoon kan inkomsten hebben uit vakantiegeld.
+* **Vakantiegeld**: Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon.
 * **Vergoeding**: Een persoon kan inkomsten hebben uit vergoedingen als voor maaltijden, onkosten of reizen
 * **Vergoeding in natura**: Een persoon kan inkomsten hebben uit vergoeding in natura.
 * **Verlaging door boete**: Een persoon kan vermindering van inkomsten hebben door boete.
@@ -79,7 +79,7 @@ Het model 'Model Inkomsten' kent de volgende objecttypen:
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0CAB2134\_E295\_ADCD\_A732\_293A6ED5D9E0 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -88,7 +88,8 @@ Het model 'Model Inkomsten' kent de volgende objecttypen:
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-95db9453-8775-42c2-98c0-63c2c43049dc](https://gemmaonline.nl/index.php/GEMMA/id-95db9453-8775-42c2-98c0-63c2c43049dc) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit alimentatie. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Alimentatie
 
@@ -120,7 +121,7 @@ Attributen van objecttype Alimentatie
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_1A880B88\_29D8\_FB84\_538B\_293A707D1452 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -129,7 +130,8 @@ Attributen van objecttype Alimentatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4bf4c8ef-3d44-45db-a6d9-bd2f418f06d9](https://gemmaonline.nl/index.php/GEMMA/id-4bf4c8ef-3d44-45db-a6d9-bd2f418f06d9) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit ander inkomen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ander inkomen
 
@@ -157,7 +159,7 @@ Attributen van objecttype Ander inkomen
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_95cf7a63\_ea13\_4ab8\_965b\_51cdbb68fc29 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -166,7 +168,8 @@ Attributen van objecttype Ander inkomen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Beslag op inkomen
 
@@ -193,7 +196,7 @@ Attributen van objecttype Beslag op inkomen
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_0624AE2E\_52A2\_7A26\_ECA8\_293A6E0F09FE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -202,7 +205,8 @@ Attributen van objecttype Beslag op inkomen
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4f60f29e-6db1-476c-846c-1795ca4b880c](https://gemmaonline.nl/index.php/GEMMA/id-4f60f29e-6db1-476c-846c-1795ca4b880c) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit betaald werk. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Betaald werk
 
@@ -238,7 +242,7 @@ Attributen van objecttype Betaald werk
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_2771AFDF\_11F9\_592A\_1883\_293A9241CBB3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -247,7 +251,8 @@ Attributen van objecttype Betaald werk
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-984043fe-9c64-4eae-a238-8980da3b8b0c](https://gemmaonline.nl/index.php/GEMMA/id-984043fe-9c64-4eae-a238-8980da3b8b0c) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit dertiende maand/eindejaarsuitkering. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Dertiende maand - eindejaarsuitkering
 
@@ -273,7 +278,7 @@ Attributen van objecttype Dertiende maand - eindejaarsuitkering
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_9e03b696\_a4f8\_4486\_a5d3\_52483f259ed2 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -282,7 +287,8 @@ Attributen van objecttype Dertiende maand - eindejaarsuitkering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Draagkracht
 
@@ -310,7 +316,7 @@ Attributen van objecttype Draagkracht
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_0de9912b\_3c6f\_4d8a\_b2b1\_67de0c81ae16 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -319,7 +325,8 @@ Attributen van objecttype Draagkracht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Draagkrachtregime
 
@@ -349,7 +356,7 @@ Attributen van objecttype Draagkrachtregime
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_1FB8E23E\_DC06\_2C59\_6AED\_293A6F67508F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -358,7 +365,8 @@ Attributen van objecttype Draagkrachtregime
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-bb0e24e1-cbe2-4ceb-b8b1-ec7e2b87ceb1](https://gemmaonline.nl/index.php/GEMMA/id-bb0e24e1-cbe2-4ceb-b8b1-ec7e2b87ceb1) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit eigen bedrijf. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Eigen bedrijf
 
@@ -389,7 +397,7 @@ Attributen van objecttype Eigen bedrijf
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_87acd5ea\_3ed9\_40d8\_96b0\_8c29ce9296da |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -398,7 +406,8 @@ Attributen van objecttype Eigen bedrijf
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Eigen bijdrage
 
@@ -425,7 +434,7 @@ Attributen van objecttype Eigen bijdrage
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_1075821F\_E399\_53E2\_3994\_293A6EAD14DA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -434,7 +443,8 @@ Attributen van objecttype Eigen bijdrage
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-94191fd7-9c25-4fea-b5c4-06389ae6cf31](https://gemmaonline.nl/index.php/GEMMA/id-94191fd7-9c25-4fea-b5c4-06389ae6cf31) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit heffingskorting. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Heffingskorting
 
@@ -462,7 +472,7 @@ Attributen van objecttype Heffingskorting
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_1D176A0D\_B1C8\_BCD5\_8439\_293A705AA468 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -471,7 +481,8 @@ Attributen van objecttype Heffingskorting
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5d86ab84-8792-49bc-834c-3d1c13855de6](https://gemmaonline.nl/index.php/GEMMA/id-5d86ab84-8792-49bc-834c-3d1c13855de6) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit hobbies. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Hobby
 
@@ -499,7 +510,7 @@ Attributen van objecttype Hobby
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_2235FE95\_D319\_96D3\_FC70\_293A52BBE934 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -508,7 +519,8 @@ Attributen van objecttype Hobby
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-1260e613-448c-415b-87a6-58486bdded32](https://gemmaonline.nl/index.php/GEMMA/id-1260e613-448c-415b-87a6-58486bdded32) |
     | gemma_definitie | Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van een persoon. Hiermee leggen we vast het type inkomste, het bedrag en de periode waarover dat bedrag is ontvangen en de boekingsdatum waarop het bedrag is ontvangen.Dat laatste is belangrijk voor de verschillende perspectieven op inkomsten te onderscheiden naar loon-in en loon-over.Achtergrond hierbij zijn twee regelingenLoon wordt als regel toegerekend aan het tijdvak waarin het aan de werknemer is betaald (loon-in). Onder bepaalde voorwaarden mogen werkgevers het uitbetaalde loon toerekenen aan een verstreken loontijdvak. Dit wordt de 'loon-over-regeling' genoemd. Waarom populair: voor een werknemer kan het verstrekken van een uitkering e.d. niet in het kalenderjaar maar bijvoorbeeld in het jaar daarop, hem fiscaal gezien voordelen geven.Bij loon-over gaat het om twee regelingen:De eerste regeling houdt in dat een werkgever een in de maand januari van het nieuwe jaar gedane inhouding op loon dat de werknemer voor het voorgaande jaar nog toekomt, mag opnemen in de laatste aangifte over het oude jaar. Daarbij wordt de inhouding volgens de tarieven van het voorgaande jaar berekend. Deze regeling is structureel in de wet opgenomen.De tweede regeling houdt in dat de werkgever binnen het kalenderjaar loonbetalingen mag toerekenen aan de verstreken loontijdvakken waarop zij betrekking hebben, zo nodig door het indienen van correctieberichten. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inkomstencomponent
 
@@ -543,7 +555,7 @@ Attributen van objecttype Inkomstencomponent
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_0463EA7D\_FFD9\_AD19\_0405\_294621AE933F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -552,7 +564,8 @@ Attributen van objecttype Inkomstencomponent
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-10e2e536-26cb-4934-b6bb-7c88cee5841f](https://gemmaonline.nl/index.php/GEMMA/id-10e2e536-26cb-4934-b6bb-7c88cee5841f) |
     | gemma_definitie | Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. Er zijn nu twee gegevensbehoeften:Enerzijds het kunnen vastleggen van de inkomstencomponenten (zie daarvoor het gelijknamige concept)Anderzijds het vastleggen van de inkomstenverhouding.Een voorbeeld van zo'n inkomstenverhouding is een arbeidsverhouding.De inkomstenverhouding geeft per inkomstensoort aan:de partij die de inkomsten verstrekt, hetgeen een organisatie of een persoon kan zijn ende partij die de inkomsten ontvangtVerder zijn we geïnteresseerd in de periode waarin deze inkomstenverhouding bestond en de periodiciteit van de uitbetalingen.Inkomstenverhoudingen worden geadministreerd in het profiel van de klant. De klant is de ontvanger van de inkomsten. Vandaar dat in de inkomstenverhouding zelf geen expliciete verwijzing is opgenomen naar de ontvanger.Ten aanzien van de bekostiger van de inkomsten geldt, dat dit niet voor elke inkomstenverhouding relevant is. Bij uitkeringen, arbeid, studiefinanciering, stage en pensioen bijvoorbeeld wel, maar bij hobbies niet. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inkomstenverhouding
 
@@ -581,7 +594,7 @@ Attributen van objecttype Inkomstenverhouding
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_0B6D4C44\_7D22\_03E3\_23BC\_293A778017DC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -590,7 +603,8 @@ Attributen van objecttype Inkomstenverhouding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c6836894-f033-450c-9a96-5c2db8e68b42](https://gemmaonline.nl/index.php/GEMMA/id-c6836894-f033-450c-9a96-5c2db8e68b42) |
     | gemma_definitie | Een persoon kan vermindering van inkomsten hebben. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Inkomstenvermindering
 
@@ -616,7 +630,7 @@ Attributen van objecttype Inkomstenvermindering
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_98746714\_07f9\_4942\_b7d1\_096f9631f90f |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -625,7 +639,8 @@ Attributen van objecttype Inkomstenvermindering
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-7172e91b-152c-4d7d-889e-2dba101dcb3e](https://gemmaonline.nl/index.php/GEMMA/id-7172e91b-152c-4d7d-889e-2dba101dcb3e) |
     | gemma_definitie | Noodzakelijke kosten voor het bestaan welke leiden tot een lager (berekend) inkomen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Kostencomponent
 
@@ -638,7 +653,7 @@ Attributen van objecttype Kostencomponent
 ### Loonbeslag
 > **Definitie Loonbeslag:** 
 >
-> Een persoon kan vermindering van inkomsten hebben door loonbeslag.
+> Beslag door een schuldeiser of overheidsinstantie op het loon, de uitkering of het pensioen van een persoon. De werkgever of uitkeringsinstantie houdt het deel boven de beslagvrije voet in en betaalt het aan de beslaglegger.
 
 ??? info "Kenmerken Model Loonbeslag"
 
@@ -652,7 +667,7 @@ Attributen van objecttype Kostencomponent
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_08266C73\_A8CD\_3503\_F3FB\_293A7989FC40 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -661,7 +676,8 @@ Attributen van objecttype Kostencomponent
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q2153374](http://www.wikidata.org/entity/Q2153374) |
 
 Attributen van objecttype Loonbeslag
 
@@ -687,7 +703,7 @@ Attributen van objecttype Loonbeslag
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_02F81CCD\_E82B\_4A54\_E9C5\_293A778069AE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -696,7 +712,8 @@ Attributen van objecttype Loonbeslag
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Maaltijdvergoeding
 
@@ -722,7 +739,7 @@ Attributen van objecttype Maaltijdvergoeding
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1DB40092\_C231\_63A1\_27BE\_2685FBFA9223 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -731,7 +748,8 @@ Attributen van objecttype Maaltijdvergoeding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderhoudsplicht
 
@@ -763,7 +781,7 @@ Attributen van objecttype Onderhoudsplicht
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_01CD1BE5\_E952\_7DA0\_ABA1\_2685FBDC10DA |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -772,7 +790,8 @@ Attributen van objecttype Onderhoudsplicht
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onderhoudsverhouding
 
@@ -801,7 +820,7 @@ Attributen van objecttype Onderhoudsverhouding
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_21A42BF6\_C12B\_F23F\_093F\_293A7780B58A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -810,7 +829,8 @@ Attributen van objecttype Onderhoudsverhouding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Onkostenvergoeding
 
@@ -822,7 +842,7 @@ Attributen van objecttype Onkostenvergoeding
 ### Pensioen
 > **Definitie Pensioen:** 
 >
-> Een persoon kan inkomsten hebben uit pensioen.
+> Inkomsten die een persoon periodiek ontvangt uit een pensioenregeling, zoals de AOW of een aanvullend pensioen van een pensioenfonds of verzekeraar.
 
 ??? info "Kenmerken Model Pensioen"
 
@@ -836,7 +856,7 @@ Attributen van objecttype Onkostenvergoeding
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_28CBC627\_9980\_C06E\_492F\_293A6E4EE649 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -845,7 +865,8 @@ Attributen van objecttype Onkostenvergoeding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-78c663af-21a2-41b8-8f17-d350ddb4efb8](https://gemmaonline.nl/index.php/GEMMA/id-78c663af-21a2-41b8-8f17-d350ddb4efb8) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit pensioen. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q156223](http://www.wikidata.org/entity/Q156223) |
 
 Attributen van objecttype Pensioen
 
@@ -876,7 +897,7 @@ Attributen van objecttype Pensioen
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_e0a328b0\_21ff\_469d\_912e\_63465279b5a1 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -885,7 +906,8 @@ Attributen van objecttype Pensioen
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f10a3726-8305-4f9f-bdf0-cb297eb26a54](https://gemmaonline.nl/index.php/GEMMA/id-f10a3726-8305-4f9f-bdf0-cb297eb26a54) |
     | gemma_definitie | Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van een persoon. Hiermee leggen we vast het type inkomste, het bedrag en de periode waarover dat bedrag is ontvangen en de boekingsdatum waarop het bedrag is ontvangen.Dat laatste is belangrijk voor de verschillende perspectieven op inkomsten te onderscheiden naar loon-in en loon-over.Achtergrond hierbij zijn twee regelingenLoon wordt als regel toegerekend aan het tijdvak waarin het aan de werknemer is betaald (loon-in). Onder bepaalde voorwaarden mogen werkgevers het uitbetaalde loon toerekenen aan een verstreken loontijdvak. Dit wordt de 'loon-over-regeling' genoemd. Waarom populair: voor een werknemer kan het verstrekken van een uitkering e.d. niet in het kalenderjaar maar bijvoorbeeld in het jaar daarop, hem fiscaal gezien voordelen geven.Bij loon-over gaat het om twee regelingen:De eerste regeling houdt in dat een werkgever een in de maand januari van het nieuwe jaar gedane inhouding op loon dat de werknemer voor het voorgaande jaar nog toekomt, mag opnemen in de laatste aangifte over het oude jaar. Daarbij wordt de inhouding volgens de tarieven van het voorgaande jaar berekend. Deze regeling is structureel in de wet opgenomen.De tweede regeling houdt in dat de werkgever binnen het kalenderjaar loonbetalingen mag toerekenen aan de verstreken loontijdvakken waarop zij betrekking hebben, zo nodig door het indienen van correctieberichten. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Primair inkomstencomponent
 
@@ -894,12 +916,12 @@ Attributen van objecttype Primair inkomstencomponent
 
 
 
-### Reiskosten naar het werk 
-> **Definitie Reiskosten naar het werk :** 
+### Reiskosten naar het werk
+> **Definitie Reiskosten naar het werk:** 
 >
 > Reiskosten naar het werk
 
-??? info "Kenmerken Model Reiskosten naar het werk "
+??? info "Kenmerken Model Reiskosten naar het werk"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
@@ -911,7 +933,7 @@ Attributen van objecttype Primair inkomstencomponent
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-10-28 19:09:51 |
     | id | EAID\_4c49fb46\_4d05\_49d0\_8e99\_f5d25c625d91 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -920,9 +942,10 @@ Attributen van objecttype Primair inkomstencomponent
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
-Attributen van objecttype Reiskosten naar het werk 
+Attributen van objecttype Reiskosten naar het werk
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
@@ -947,7 +970,7 @@ Attributen van objecttype Reiskosten naar het werk
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_029BA63B\_D3DD\_B855\_6C7A\_293A77805B65 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -956,7 +979,8 @@ Attributen van objecttype Reiskosten naar het werk
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Reiskostenvergoeding
 
@@ -982,7 +1006,7 @@ Attributen van objecttype Reiskostenvergoeding
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_4ead37c5\_f83b\_423d\_b51e\_92a60e7fa2d9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -991,7 +1015,8 @@ Attributen van objecttype Reiskostenvergoeding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-fa30449f-d0e6-41d3-bf48-e7de10e7dada](https://gemmaonline.nl/index.php/GEMMA/id-fa30449f-d0e6-41d3-bf48-e7de10e7dada) |
     | gemma_definitie | Een persoon kan vanuit diverse bronnen inkomsten krijgen. Denk bijvoorbeeld aan alimentatie, loon, uitkering of zelfs vergoedingen voor maaltijden, onkosten, vervoer e.d. De inkomstencomponent vormt een deel van de totale inkomsten van een persoon. Hiermee leggen we vast het type inkomste, het bedrag en de periode waarover dat bedrag is ontvangen en de boekingsdatum waarop het bedrag is ontvangen.Dat laatste is belangrijk voor de verschillende perspectieven op inkomsten te onderscheiden naar loon-in en loon-over.Achtergrond hierbij zijn twee regelingenLoon wordt als regel toegerekend aan het tijdvak waarin het aan de werknemer is betaald (loon-in). Onder bepaalde voorwaarden mogen werkgevers het uitbetaalde loon toerekenen aan een verstreken loontijdvak. Dit wordt de 'loon-over-regeling' genoemd. Waarom populair: voor een werknemer kan het verstrekken van een uitkering e.d. niet in het kalenderjaar maar bijvoorbeeld in het jaar daarop, hem fiscaal gezien voordelen geven.Bij loon-over gaat het om twee regelingen:De eerste regeling houdt in dat een werkgever een in de maand januari van het nieuwe jaar gedane inhouding op loon dat de werknemer voor het voorgaande jaar nog toekomt, mag opnemen in de laatste aangifte over het oude jaar. Daarbij wordt de inhouding volgens de tarieven van het voorgaande jaar berekend. Deze regeling is structureel in de wet opgenomen.De tweede regeling houdt in dat de werkgever binnen het kalenderjaar loonbetalingen mag toerekenen aan de verstreken loontijdvakken waarop zij betrekking hebben, zo nodig door het indienen van correctieberichten. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Secundair inkomstencomponent
 
@@ -1017,7 +1042,7 @@ Attributen van objecttype Secundair inkomstencomponent
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_28FCE4B4\_AFCD\_AFE7\_63A5\_293A6F895C47 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1026,7 +1051,8 @@ Attributen van objecttype Secundair inkomstencomponent
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a45c83b0-e0c2-405e-8a7e-56e774be3019](https://gemmaonline.nl/index.php/GEMMA/id-a45c83b0-e0c2-405e-8a7e-56e774be3019) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit stage. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Stage
 
@@ -1043,7 +1069,7 @@ Attributen van objecttype Stage
 ### Studiefinanciering
 > **Definitie Studiefinanciering:** 
 >
-> Een persoon kan inkomsten hebben uit studiefinanciering.
+> Financiële ondersteuning door DUO voor studenten in het mbo of het hoger onderwijs op grond van de Wet studiefinanciering 2000, als beurs, lening of studentenreisproduct.
 
 ??? info "Kenmerken Model Studiefinanciering"
 
@@ -1057,7 +1083,7 @@ Attributen van objecttype Stage
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_23245F44\_F332\_6237\_D733\_293A6E6E621D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1066,7 +1092,8 @@ Attributen van objecttype Stage
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-41b27c27-c186-4027-9d9a-8d8c7a211997](https://gemmaonline.nl/index.php/GEMMA/id-41b27c27-c186-4027-9d9a-8d8c7a211997) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit studiefinanciering. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1649594](http://www.wikidata.org/entity/Q1649594) |
 
 Attributen van objecttype Studiefinanciering
 
@@ -1094,7 +1121,7 @@ Attributen van objecttype Studiefinanciering
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_86ad0007\_f0b8\_4cc2\_8bec\_acc4c9f12dec |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1103,7 +1130,8 @@ Attributen van objecttype Studiefinanciering
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Te betalen alimentatie
 
@@ -1130,7 +1158,7 @@ Attributen van objecttype Te betalen alimentatie
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_079F0BBE\_0EBA\_3EFE\_32BE\_293A6C49F9DC |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1139,7 +1167,8 @@ Attributen van objecttype Te betalen alimentatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-51e61a31-37b2-43e1-b5c0-e909bc568761](https://gemmaonline.nl/index.php/GEMMA/id-51e61a31-37b2-43e1-b5c0-e909bc568761) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit uitkering. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Uitkering
 
@@ -1159,7 +1188,7 @@ Attributen van objecttype Uitkering
 ### Vakantiegeld
 > **Definitie Vakantiegeld:** 
 >
-> Een persoon kan inkomsten hebben uit vakantiegeld.
+> Een jaarlijkse toeslag op het loon, de uitkering of het pensioen, die meestal in mei of juni wordt uitbetaald. Voor werknemers is dat wettelijk minimaal 8% van het brutoloon.
 
 ??? info "Kenmerken Model Vakantiegeld"
 
@@ -1173,7 +1202,7 @@ Attributen van objecttype Uitkering
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-16 16:49:39 |
     | id | EAID\_24B39342\_7142\_86B3\_3DBD\_293A7780A28B |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1182,7 +1211,8 @@ Attributen van objecttype Uitkering
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0692f33f-39d7-4cbc-b655-96e2e0ea0c56](https://gemmaonline.nl/index.php/GEMMA/id-0692f33f-39d7-4cbc-b655-96e2e0ea0c56) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit vakantiegeld. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q319324](http://www.wikidata.org/entity/Q319324) |
 
 Attributen van objecttype Vakantiegeld
 
@@ -1208,7 +1238,7 @@ Attributen van objecttype Vakantiegeld
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_1FCFBA02\_5BAC\_6978\_BF60\_293A629C6FC3 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1217,7 +1247,8 @@ Attributen van objecttype Vakantiegeld
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-41df2323-da4d-457e-bdd4-d0e8a4cbf351](https://gemmaonline.nl/index.php/GEMMA/id-41df2323-da4d-457e-bdd4-d0e8a4cbf351) |
     | gemma_definitie | Een persoon kan inkomsten hebben uit vergoedingen als voor maaltijden, onkosten of reizen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vergoeding
 
@@ -1243,7 +1274,7 @@ Attributen van objecttype Vergoeding
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_247066AC\_FBF9\_A511\_B717\_293A77808921 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1252,7 +1283,8 @@ Attributen van objecttype Vergoeding
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vergoeding in natura
 
@@ -1278,7 +1310,7 @@ Attributen van objecttype Vergoeding in natura
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_21BB5EF1\_DBEF\_1C98\_AA4A\_293A7780C22E |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1287,7 +1319,8 @@ Attributen van objecttype Vergoeding in natura
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verlaging door boete
 
@@ -1313,7 +1346,7 @@ Attributen van objecttype Verlaging door boete
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2025-12-22 15:26:51 |
     | id | EAID\_147DA394\_B3B3\_61F8\_2424\_293A778066AE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1322,7 +1355,8 @@ Attributen van objecttype Verlaging door boete
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Verlaging door maatregel
 
@@ -1348,7 +1382,7 @@ Attributen van objecttype Verlaging door maatregel
     | author | janbr |
     | version | 1.11.0 |
     | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-16 10:28:34 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_1DC195DD\_888E\_945B\_4A20\_2A2CB3694D4C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -1357,7 +1391,8 @@ Attributen van objecttype Verlaging door maatregel
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vrijlating inkomsten
 
@@ -1371,538 +1406,5 @@ Attributen van objecttype Vrijlating inkomsten
 | Vrijgelaten bedrag | Bedrag |  |
 
 
-
-
-
-
-## Enumeraties Model Inkomsten
-
-
-### InkomstensoortAlimentatie
-Geen Definitie
-
-Het enumeratie InkomstensoortAlimentatie kent de volgende waarden:
-
-
-
-De enumeratie InkomstensoortAlimentatie heeft de volgende kenmerken:
-
-??? info "Kenmerken Model InkomstensoortAlimentatie"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | InkomstensoortAlimentatie |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:49 |
-    | id | EAID\_23853718\_93d4\_4229\_b635\_491b07df9a18 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### InkomstensoortBetaaldWerk
-Geen Definitie
-
-Het enumeratie InkomstensoortBetaaldWerk kent de volgende waarden:
-
-
-
-De enumeratie InkomstensoortBetaaldWerk heeft de volgende kenmerken:
-
-??? info "Kenmerken Model InkomstensoortBetaaldWerk"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | InkomstensoortBetaaldWerk |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:53 |
-    | id | EAID\_9dfa8810\_c5a5\_4b16\_9b94\_54e63f9cbdd5 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### CdUitkeringsperiode
-Geen Definitie
-
-Het enumeratie CdUitkeringsperiode kent de volgende waarden:
-
-
-
-De enumeratie CdUitkeringsperiode heeft de volgende kenmerken:
-
-??? info "Kenmerken Model CdUitkeringsperiode"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | CdUitkeringsperiode |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:30 |
-    | id | EAID\_ad6bb393\_17ae\_42e7\_9c91\_d32dbd788bca |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### SoortContract
-Geen Definitie
-
-Het enumeratie SoortContract kent de volgende waarden:
-
-
-
-De enumeratie SoortContract heeft de volgende kenmerken:
-
-??? info "Kenmerken Model SoortContract"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | SoortContract |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:37:29 |
-    | id | EAID\_668ebecf\_e1f7\_4991\_9a72\_7a7585cb3464 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### BrutoNettoInkomsten
-Geen Definitie
-
-Het enumeratie BrutoNettoInkomsten kent de volgende waarden:
-
-
-
-De enumeratie BrutoNettoInkomsten heeft de volgende kenmerken:
-
-??? info "Kenmerken Model BrutoNettoInkomsten"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | BrutoNettoInkomsten |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:15 |
-    | id | EAID\_b0b43e69\_9118\_4a10\_87b1\_d7858ce60095 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### Inkomstencomponenttype
-Geen Definitie
-
-Het enumeratie Inkomstencomponenttype kent de volgende waarden:
-
-
-
-De enumeratie Inkomstencomponenttype heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Inkomstencomponenttype"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Inkomstencomponenttype |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:42 |
-    | id | EAID\_d2c55daa\_3456\_4cd6\_9d4b\_d095f9dea9d8 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### CdSrtInkomstenverhouding
-Geen Definitie
-
-Het enumeratie CdSrtInkomstenverhouding kent de volgende waarden:
-
-
-
-De enumeratie CdSrtInkomstenverhouding heeft de volgende kenmerken:
-
-??? info "Kenmerken Model CdSrtInkomstenverhouding"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | CdSrtInkomstenverhouding |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:20 |
-    | id | EAID\_15c226cf\_586a\_4863\_90cb\_ffb29769942a |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### Onderhoudsplichttype
-Geen Definitie
-
-Het enumeratie Onderhoudsplichttype kent de volgende waarden:
-
-
-
-De enumeratie Onderhoudsplichttype heeft de volgende kenmerken:
-
-??? info "Kenmerken Model Onderhoudsplichttype"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | Onderhoudsplichttype |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:37:20 |
-    | id | EAID\_bcbcb498\_7e3a\_4483\_b024\_c316e911692e |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### InkomstensoortPensioen
-Geen Definitie
-
-Het enumeratie InkomstensoortPensioen kent de volgende waarden:
-
-
-
-De enumeratie InkomstensoortPensioen heeft de volgende kenmerken:
-
-??? info "Kenmerken Model InkomstensoortPensioen"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | InkomstensoortPensioen |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:59 |
-    | id | EAID\_5e47b480\_a8bf\_4cdf\_aadb\_4e909ff20a39 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### CdUitkeringsperiode
-Geen Definitie
-
-Het enumeratie CdUitkeringsperiode kent de volgende waarden:
-
-
-
-De enumeratie CdUitkeringsperiode heeft de volgende kenmerken:
-
-??? info "Kenmerken Model CdUitkeringsperiode"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | CdUitkeringsperiode |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:30 |
-    | id | EAID\_5eb12d81\_06ea\_4a74\_8873\_5608445e07c5 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### CdUitkeringsperiode
-Geen Definitie
-
-Het enumeratie CdUitkeringsperiode kent de volgende waarden:
-
-
-
-De enumeratie CdUitkeringsperiode heeft de volgende kenmerken:
-
-??? info "Kenmerken Model CdUitkeringsperiode"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | CdUitkeringsperiode |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:30 |
-    | id | EAID\_41f14eb2\_244b\_4dac\_8214\_c0ade0cb7143 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### InkomstensoortStudiefinanciering
-Geen Definitie
-
-Het enumeratie InkomstensoortStudiefinanciering kent de volgende waarden:
-
-
-
-De enumeratie InkomstensoortStudiefinanciering heeft de volgende kenmerken:
-
-??? info "Kenmerken Model InkomstensoortStudiefinanciering"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | InkomstensoortStudiefinanciering |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:37:04 |
-    | id | EAID\_766ada3c\_822e\_409f\_98b1\_8ffe27a6791b |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### CdSzWet
-Geen Definitie
-
-Het enumeratie CdSzWet kent de volgende waarden:
-
-
-
-De enumeratie CdSzWet heeft de volgende kenmerken:
-
-??? info "Kenmerken Model CdSzWet"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | CdSzWet |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:25 |
-    | id | EAID\_552c2659\_f862\_43a3\_b01d\_eb7498aac275 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### CdUitkeringsperiode
-Geen Definitie
-
-Het enumeratie CdUitkeringsperiode kent de volgende waarden:
-
-
-
-De enumeratie CdUitkeringsperiode heeft de volgende kenmerken:
-
-??? info "Kenmerken Model CdUitkeringsperiode"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | CdUitkeringsperiode |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:30 |
-    | id | EAID\_dd4c1aac\_c7d2\_4ccb\_a9b3\_07da82442069 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### JsonRuledGroupType
-Geen Definitie
-
-Het enumeratie JsonRuledGroupType kent de volgende waarden:
-
-
-
-De enumeratie JsonRuledGroupType heeft de volgende kenmerken:
-
-??? info "Kenmerken Model JsonRuledGroupType"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | JsonRuledGroupType |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:37:15 |
-    | id | EAID\_2bd15e08\_6ce6\_4b1c\_a5a6\_c568dd24e65e |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-
-### CodeSoortVrijlating
-Geen Definitie
-
-Het enumeratie CodeSoortVrijlating kent de volgende waarden:
-
-
-
-De enumeratie CodeSoortVrijlating heeft de volgende kenmerken:
-
-??? info "Kenmerken Model CodeSoortVrijlating"
-
-    | Kenmerk | Waarde |
-    | :--- | :------ |
-    | name | CodeSoortVrijlating |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | janbr |
-    | version | 1.0 |
-    | created | 2024-03-07 12:33:22 |
-    | modified | 2025-12-20 18:36:35 |
-    | id | EAID\_f69bf6a4\_e7ea\_443a\_9f90\_6ed5f9c71622 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
 
 

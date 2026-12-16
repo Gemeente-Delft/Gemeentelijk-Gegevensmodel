@@ -16,7 +16,7 @@
     | author | Arjen Brienen |
     | version | 1.2.0 |
     | created | 2019-05-20 14:08:51 |
-    | modified | 2025-12-20 22:33:35 |
+    | modified | 2025-12-22 15:26:52 |
     | id | EAPK\_02C80516\_57F8\_4cbe\_A629\_EC3CBBB8DD52 |
     
 
@@ -64,7 +64,7 @@ Het model 'Model Afval' kent de volgende objecttypen:
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 16:51:23 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_9EC6B40B\_0C87\_4453\_B567\_E0D3572F86AF |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -73,15 +73,16 @@ Het model 'Model Afval' kent de volgende objecttypen:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Categorie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | int |  |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| code | Integer |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -102,7 +103,7 @@ Attributen van objecttype Categorie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 14:10:13 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7D3D98F0\_664C\_4605\_9D95\_F68C88ECBA9A |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -111,14 +112,15 @@ Attributen van objecttype Categorie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-a9b50546-d72d-4e60-8da5-184a27a626c5](https://gemmaonline.nl/index.php/GEMMA/id-a9b50546-d72d-4e60-8da5-184a27a626c5) |
     | gemma_definitie | Container voor het gescheiden inzamelen van huishoudelijke afvalstoffen dwz afvalstoffen afkomstig uit particuliere huishoudens behoudens voor zover het ingezamelde bestanddelen van die afvalstoffen betreft die zijn aangewezen als gevaarlijke afvalstoffen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Container
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| sensorID | AN40 |  |
-| containercode | AN40 |  |
+| sensorID | CharacterString |  |
+| containercode | CharacterString |  |
 
 
 
@@ -139,7 +141,7 @@ Attributen van objecttype Container
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 14:12:39 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_0A7769C7\_FE3E\_45eb\_A644\_22E5CB207B42 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -148,14 +150,15 @@ Attributen van objecttype Container
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Containertype
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -176,7 +179,7 @@ Attributen van objecttype Containertype
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 14:09:37 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_80A7D18F\_7C7E\_4ee6\_9F07\_055559BCEF9F |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -185,14 +188,15 @@ Attributen van objecttype Containertype
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-5b29c1f2-feeb-4e72-9b70-7a0a8bb374cc](https://gemmaonline.nl/index.php/GEMMA/id-5b29c1f2-feeb-4e72-9b70-7a0a8bb374cc) |
     | gemma_definitie | Onderdeel, deeltje |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Fractie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 
 
 
@@ -213,7 +217,7 @@ Attributen van objecttype Fractie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 16:53:54 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_7F4E17A3\_0EC2\_4bee\_B4E0\_BFA26D653EB9 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -222,14 +226,15 @@ Attributen van objecttype Fractie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-71b8f8f4-9789-4cab-9828-d508607188bf](https://gemmaonline.nl/index.php/GEMMA/id-71b8f8f4-9789-4cab-9828-d508607188bf) |
     | gemma_definitie | Locaties die worden aangedaan tijdens het rijden van een route. Dit kunnen adressen zijn en/of GML-punten met een x- en y-coordinaat. Avalex hanteert op het moment van schrijven alleen adressen, ook voor de containers. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Locatie
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| locatiePunt | Point |  |
-| locatiecode | AN40 |  |
+| locatiePunt | GM_Point |  |
+| locatiecode | CharacterString |  |
 | adresaanduiding | Adresaanduiding |  |
 
 
@@ -251,7 +256,7 @@ Attributen van objecttype Locatie
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 16:45:08 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_8A02DCF5\_E568\_4d45\_96A2\_FD4FB53F414C |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -260,7 +265,8 @@ Attributen van objecttype Locatie
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-e1029618-919b-4889-9989-e7f6ca9a16ea](https://gemmaonline.nl/index.php/GEMMA/id-e1029618-919b-4889-9989-e7f6ca9a16ea) |
     | gemma_definitie | De betekenisvolle formulering van een waargenomen feit, waaraan een waarde kan worden toegekend |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Melding
 
@@ -269,8 +275,8 @@ Attributen van objecttype Melding
 | illegaal | Boolean |  |
 | 24uurs | Boolean |  |
 | datumtijd | DateTime |  |
-| omschrijving | Text |  |
-| meldingnummer | AN40 |  |
+| omschrijving | CharacterString |  |
+| meldingnummer | CharacterString |  |
 
 
 
@@ -291,7 +297,7 @@ Attributen van objecttype Melding
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 14:39:16 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_1638F2AF\_F1E8\_4360\_BA47\_D975F2135168 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -300,14 +306,15 @@ Attributen van objecttype Melding
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0310645e-6873-4cb3-93ec-734f0ac3323e](https://gemmaonline.nl/index.php/GEMMA/id-0310645e-6873-4cb3-93ec-734f0ac3323e) |
     | gemma_definitie | Een locatie die specifiek bestemd is voor het brengen van gescheiden huishoudelijk afval en grofvuil. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q1056327](http://www.wikidata.org/entity/Q1056327) |
 
 Attributen van objecttype Milieustraat
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| naam | AN80 |  |
-| omschrijving | Text |  |
+| naam | CharacterString |  |
+| omschrijving | CharacterString |  |
 | adresaanduiding | Adresaanduiding |  |
 
 
@@ -329,7 +336,7 @@ Attributen van objecttype Milieustraat
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 14:21:06 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_9079F098\_1084\_4484\_ACCC\_6C6C07043193 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -338,13 +345,14 @@ Attributen van objecttype Milieustraat
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-21e043b1-6d0c-4fd0-ac07-fd854ed8b9df](https://gemmaonline.nl/index.php/GEMMA/id-21e043b1-6d0c-4fd0-ac07-fd854ed8b9df) |
     | gemma_definitie | Een stop die een vuilniswagen maakt tijdens het doen van een rit. Bijgehouden wordt de gewichtstoename van de lading |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Ophaalmoment
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| gewichtstoename | int |  |
+| gewichtstoename | Integer |  |
 | tijdstip | DateTime |  |
 
 
@@ -366,7 +374,7 @@ Attributen van objecttype Ophaalmoment
     | author | Arjen Brienen |
     | version | 1.14.0 |
     | created | 2019-05-20 14:41:09 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_F6D7A83B\_30BC\_44f4\_91E2\_74C04DCE87AE |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -375,13 +383,14 @@ Attributen van objecttype Ophaalmoment
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4f840a95-77ba-47ae-b554-a00db6f905b4](https://gemmaonline.nl/index.php/GEMMA/id-4f840a95-77ba-47ae-b554-a00db6f905b4) |
     | gemma_definitie | klein kaartje met je naam en soms je foto erop, dat je toegang geeft tot bepaalde diensten |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Pas
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| pasnummer | AN40 |  |
+| pasnummer | CharacterString |  |
 | adresaanduiding | Adresaanduiding |  |
 
 
@@ -403,7 +412,7 @@ Attributen van objecttype Pas
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 14:11:29 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_21BBA828\_AAE0\_4785\_9E44\_45C1B866C882 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -412,7 +421,8 @@ Attributen van objecttype Pas
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-343e027e-16c9-43d7-8b90-891aaf9c4b70](https://gemmaonline.nl/index.php/GEMMA/id-343e027e-16c9-43d7-8b90-891aaf9c4b70) |
     | gemma_definitie | Overeenkomst tussen concurrenten met betrekking tot de prijs van goederen of diensten. |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Prijsafspraak
 
@@ -420,7 +430,7 @@ Attributen van objecttype Prijsafspraak
 | :--- | :--- | :--- |
 | datumStart | Date |  |
 | datumEinde | Date |  |
-| titel | AN200 |  |
+| titel | CharacterString |  |
 
 
 
@@ -439,9 +449,9 @@ Attributen van objecttype Prijsafspraak
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.10.0 |
+    | version | 1.12.0 |
     | created | 2019-05-20 14:11:42 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-12-02 16:21:48 |
     | id | EAID\_E79C6C20\_3D05\_49fb\_96ED\_105B5CD0ABA5 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -450,7 +460,8 @@ Attributen van objecttype Prijsafspraak
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Prijsregel
 
@@ -478,7 +489,7 @@ Attributen van objecttype Prijsregel
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 14:20:08 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_832DA9A0\_0E64\_4d41\_8266\_38418B095919 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -487,7 +498,8 @@ Attributen van objecttype Prijsregel
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-892c2a19-8066-404b-8a04-268f9497dd1c](https://gemmaonline.nl/index.php/GEMMA/id-892c2a19-8066-404b-8a04-268f9497dd1c) |
     | gemma_definitie | Verplaatsing van een wegvoertuig over een wegpad |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Rit
 
@@ -495,7 +507,7 @@ Attributen van objecttype Rit
 | :--- | :--- | :--- |
 | starttijd | DateTime |  |
 | eindtijd | DateTime |  |
-| ritcode | AN40 |  |
+| ritcode | CharacterString |  |
 
 
 
@@ -518,9 +530,9 @@ Attributen van objecttype Rit
     | uri |  |
     | bron |  |
     | author | Arjen Brienen |
-    | version | 1.12.0 |
+    | version | 1.14.0 |
     | created | 2019-05-20 14:09:54 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_55A58838\_3877\_4e76\_B5BF\_26C68FAD463D |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -529,15 +541,16 @@ Attributen van objecttype Rit
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-024bb42f-38cf-42ba-859d-184221eff16c](https://gemmaonline.nl/index.php/GEMMA/id-024bb42f-38cf-42ba-859d-184221eff16c) |
     | gemma_definitie | Routes die gereden worden om bepaalde fracties vuilnis op te halen. Routes gaan langs locaties, waar afhankelijk van de routesoort een containers, bepaalde plekken of adressen worden aangedaan.<br>huis-aan-huis: er worden locaties met adressen aangedaan<br>illegale dumping, grofvuil: er worden locaties aangedaan (evt met adres)<br>containters: er worden locaties met containers aangedaan |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Route
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| routecode | AN40 |  |
+| routecode | CharacterString |  |
 | routesoort | Routesoort |  |
-| geometrie | Point | Geometrie: lijnen die gezamenlijk de route bepalen. Nog onvoldoende ondersteund met GML. Ij dat geval leeglaten. |
+| geometrie | GM_Point | Geometrie: lijnen die gezamenlijk de route bepalen. Nog onvoldoende ondersteund met GML. Ij dat geval leeglaten. |
 
 
 
@@ -558,7 +571,7 @@ Attributen van objecttype Route
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 14:41:00 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_15910FE7\_D323\_45ff\_AA7F\_CE3C636CE953 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -567,14 +580,15 @@ Attributen van objecttype Route
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c7dda76d-bcdd-4b63-97dc-9d273b2f9092](https://gemmaonline.nl/index.php/GEMMA/id-c7dda76d-bcdd-4b63-97dc-9d273b2f9092) |
     | gemma_definitie | Activiteit, inhoudende a. het zich ontdoen van stoffen |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Storting
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | datumtijd | DateTime |  |
-| gewicht | int | Gewicht in kilo's |
+| gewicht | Integer | Gewicht in kilo's |
 
 
 
@@ -595,7 +609,7 @@ Attributen van objecttype Storting
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-20 14:10:41 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_9A422266\_783E\_4f48\_9B12\_F442C1B22A45 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -604,15 +618,16 @@ Attributen van objecttype Storting
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-b8e3111b-1993-4490-bdf4-f8eca8add712](https://gemmaonline.nl/index.php/GEMMA/id-b8e3111b-1993-4490-bdf4-f8eca8add712) |
     | gemma_definitie | Een vrachtwagen die gebruikt wordt om afval in te zamelen bij bedrijven en huishoudens (huisvuil) |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch | [http://www.wikidata.org/entity/Q20463](http://www.wikidata.org/entity/Q20463) |
 
 Attributen van objecttype Vuilniswagen
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
-| code | AN40 |  |
-| type | AN200 |  |
-| kenteken | AN8 |  |
+| code | CharacterString |  |
+| type | CharacterString |  |
+| kenteken | CharacterString |  |
 
 
 
@@ -633,7 +648,7 @@ Attributen van objecttype Vuilniswagen
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2019-05-22 11:05:47 |
-    | modified | 2025-12-18 15:38:52 |
+    | modified | 2026-11-04 16:26:10 |
     | id | EAID\_3650DB98\_AC7B\_46c0\_A607\_C54D69E38E42 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -642,15 +657,16 @@ Attributen van objecttype Vuilniswagen
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 Attributen van objecttype Vulgraadmeting
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
 | tijdstip | DateTime |  |
-| vulgraad | int | Vulgraadpercentage |
-| vullingGewicht | int | Gewicht vulling in kilo's |
+| vulgraad | Integer | Vulgraadpercentage |
+| vullingGewicht | Integer | Gewicht vulling in kilo's |
 
 
 
@@ -686,7 +702,7 @@ De enumeratie Routesoort heeft de volgende kenmerken:
     | author |  |
     | version | 1.10.0 |
     | created | 2025-03-26 11:12:56 |
-    | modified | 2025-12-16 10:28:45 |
+    | modified | 2025-12-22 15:26:52 |
     | id | EAID\_0121B2BE\_F262\_4433\_8AA5\_49FC7866EF68 |
     | domein_iv3 |  |
     | domein_dcat |  |
@@ -695,6 +711,7 @@ De enumeratie Routesoort heeft de volgende kenmerken:
     | gemma_url |  |
     | gemma_definitie |  |
     | gemma_toelichting |  |
-    
+    | owl:equivalentClass |  |
+    | skos:exactMatch |  |
 
 

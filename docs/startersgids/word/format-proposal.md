@@ -15,7 +15,7 @@
 </thead>
 <tbody>
 <tr>
-<td><p><img src="/Users/arjen/kDrive/Development/Gemeentelijk-Gegevensmodel-v2.4.0/docs/startersgids/word/media/image1.png" /></p>
+<td><p><img src="../media/image1.png" /></p>
 <p>[insert een afbeelding van het betreffende proposal]</p>
 <table>
 <colgroup>

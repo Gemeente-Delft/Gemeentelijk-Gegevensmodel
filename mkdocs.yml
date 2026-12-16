@@ -86,6 +86,7 @@ nav:
             - 'Schuldhulverlening': domeinen/schuldhulp.md
             - 'Vroegsignalering': domeinen/vroegsignalering.md
         - 'Sociale Teams': domeinen/socteam.md
+        - 'Jeugdbescherming en reclassering': domeinen/jeugdbescherming.md
         - 'Gemeentebegraven': domeinen/gemeentebegraven.md
         - 'Dak- en thuislozen': domeinen/dakloos.md
         - 'Generieke definities Sociaal Domein': domeinen/socdomeingeneriek.md
@@ -102,6 +103,7 @@ nav:
         - 'Financiën': domeinen/financien.md
         - 'HR': domeinen/hr.md
         - 'Inkoop': domeinen/inkoop.md
+        - 'Samenwerkomgeving': domeinen/samenwerkomgeving.md
     - 'Dienstverlening': domeinen/dienstverlening.md
     - 'Kern':
         - 'BAG': domeinen/bag.md
@@ -134,6 +136,9 @@ nav:
             - 'Inkomen: Terug- en invordering (GBI)': definities/definitie_Model Terug- en invordering.md
             - 'Inkomen: Normafwijking (GBI)': definities/definitie_Model Normafwijking.md
             - 'Inkomen: Dienstenmodel (GBI)': definities/definitie_Model Diensten.md
+            - 'Inkomen: Datatypes Dienstenmodel (GBI)': definities/definitie_Datatypes (Diensten).md
+            - 'Inkomen: Datatypes Reden aanvraag (GBI)': definities/definitie_Datatypes (Reden aanvraag).md
+            - 'Inkomen: Datatypes Terug- en invordering (GBI)': definities/definitie_Datatypes (Terug- en invordering).md
         - 'Wmo en Jeugd': definities/definitie_Model Jeugd en Wmo Generiek.md
         - 'Inburgering': definities/definitie_Model Inburgering.md
         - 'Schulden': 
@@ -147,10 +152,14 @@ nav:
             - 'Generieke definities Sociaal Domein': definities/definitie_Model Sociaal Domein Generiek.md
             - 'Generiek: Profiel inkomsten': definities/definitie_Model Inkomsten.md
             - 'Generiek: Profiel vermogen': definities/definitie_Model Vermogen.md
+            - 'Generiek: Datatypes profiel inkomsten': definities/definitie_Datatypes (Inkomsten).md
+            - 'Generiek: Datatypes profiel vermogen': definities/definitie_Datatypes (Vermogen).md
     - 'Volksgezondheid en milieu':
         - 'Afval': definities/definitie_Model Afval.md
     - 'Volkshuisvesting, leefomgeving en stedelijke vernieuwing':
         - 'Openbare ruimte': definities/definitie_Model Beheer Openbare Ruimte.md
+        - 'Openbare ruimte: IMBOR 2025': definities/definitie_Model IMBOR.md
+        - 'Openbare ruimte: Enumeraties (IMBOR)': definities/definitie_Enumeratiesoort (Model Basis IMBOR).md
         - 'Bouwen en Wonen': definities/definitie_Model Wonen.md
         - 'Omgevingswet': definities/definitie_Model Omgevingswet.md
     - 'Interne organisatie':
@@ -161,10 +170,13 @@ nav:
         - 'HR': definities/definitie_Model HR.md
         - 'Inkoop': definities/definitie_Model Inkoop.md
         - 'Financiën': definities/definitie_Model Financien.md
+        - 'Samenwerkomgeving': definities/definitie_Model Samenwerkomgeving.md
     - 'Dienstverlening': definities/definitie_Model Dienstverlening.md
     - 'Kern':
-        - 'RSGB': definities/definitie_Model Kern RSGB.md
+        - 'RSGB': definities/definitie_Model Kern RSGB (RSGB Model).md
         - 'RGBZ': definities/definitie_Model Kern RGBZ.md
+        - 'RSGB: Enumeraties': definities/definitie_Enumeratiesoort (RSGB Model).md
+        - 'RGBZ: Enumeraties': definities/definitie_Enumeratiesoort (Model RGBZ).md
         - 'BAG': definities/definitie_Model BAG.md
         - 'Generieke definities Kern': definities/definitie_Model Generiek.md
  # - Gebruik: gebruik.md
@@ -174,6 +186,7 @@ nav:
     - Toegepaste patronen: cookbook/patronen.md
     - Ondersteunde Modelelementen: cookbook/modelelementen.md
     - Aan de slag, een Uitbreiding maken: cookbook/uitbreiden.md
+    - IMBOR 2025 in het GGM: cookbook/imbor.md
     - Aanpak informatieanalyse:
         - 'Uitleg Werkwijze': cookbook/totstandkoming.md
         - 'Voorbeeld: Gemeentelijke Monumenten': monumenten.md
@@ -183,7 +196,6 @@ nav:
     - Documentatie aanpassen: documentatie.md
     - Backup maken: backup.md
     - Tooling voor manipulatie repository: tools.md
-
 
 markdown_extensions:
   - admonition
@@ -293,6 +305,7 @@ plugins:
             "Generieke definities Sociaal Domein": "Generic Social Domain Definitions"
             Afval: Waste
             "Openbare ruimte": "Public Space"
+            "Openbare ruimte: IMBOR 2025": "Public Space: IMBOR 2025"
             "Bouwen en wonen": "Building and Housing"
             Omgevingswet: "Environment Act"
             ICT: ICT
@@ -301,6 +314,7 @@ plugins:
             Financiën: Finance
             HR: HR
             Inkoop: Procurement
+            Samenwerkomgeving: "Collaboration Environment"
             BAG: BAG
             RSGB: RSGB
             RGBZ: RGBZ
@@ -312,6 +326,7 @@ plugins:
             "Inkomen: Dienstenmodel (GBI)": "Income: Service Model (GBI)"
             "Erfgoed Generiek": "Generic Heritage"
             Jeugdbescherming: "Youth Protection"
+            "Jeugdbescherming en reclassering": "Youth Protection and Probation"
             Gemeentebegrafenissen: "Municipal Funerals"
             "Sociaal Domein Generiek": "Generic Social Domain"
             "Generiek: Profiel inkomsten": "Generic: Income Profile"
