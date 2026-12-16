@@ -96,6 +96,20 @@ def guid_to_id_map(con: sqlite3.Connection, sql: str) -> dict:
     return mapping
 
 
+def short_guid_map(id_map: dict) -> dict:
+    """Map voor GUID's die een teken te kort zijn (37 i.p.v. 38 tekens).
+
+    In v3.0.0 zijn 2.108 GUID's aangevuld die in v2.5.x een teken te weinig hadden
+    (tools/fixes/fix_guids.py, 5 november 2026). GEMMA kent sommige elementen nog onder
+    de oude, korte GUID. Sleutel = de GUID zonder het laatste teken vóór de '}'; alleen
+    als precies één GUID in het model zo begint."""
+    candidates = defaultdict(list)
+    for guid, _id in id_map.items():
+        if len(guid) == 38:
+            candidates[guid[:-2] + '}'].append(_id)
+    return {short: ids[0] for short, ids in candidates.items() if len(ids) == 1}
+
+
 def import_entities(con, df, props, id_map, table, fk_col, val_col, dry_run):
     """Idempotente upsert van GEMMA-properties voor objecten of connectoren.
 
@@ -106,12 +120,17 @@ def import_entities(con, df, props, id_map, table, fk_col, val_col, dry_run):
     """
     # Gewenste waarden uit de GEMMA-CSV: {(ent_id, property): value}
     desired = {}
-    matched, unmatched = set(), 0
+    matched, unmatched, via_short = set(), 0, 0
+    short_map = short_guid_map(id_map)
     for _, row in df.iterrows():
         ggm_guid = row.get('GGM-guid')
         if is_empty(ggm_guid):
             continue
-        ent_id = id_map.get(str(ggm_guid).strip().upper())
+        key = str(ggm_guid).strip().upper()
+        ent_id = id_map.get(key)
+        if ent_id is None and len(key) == 37:
+            ent_id = short_map.get(key)
+            via_short += ent_id is not None
         if ent_id is None:
             unmatched += 1
             continue
@@ -144,7 +163,7 @@ def import_entities(con, df, props, id_map, table, fk_col, val_col, dry_run):
             to_delete.extend(pid for pid, _ in rows)
 
     print(
-        f"  {table}: {len(matched)} entiteiten gematcht, {unmatched} niet in model "
+        f"  {table}: {len(matched)} entiteiten gematcht ({via_short} via aangevulde GUID), {unmatched} niet in model "
         f"| +{len(to_insert)} nieuw, ~{len(to_update)} gewijzigd, -{len(to_delete)} verwijderd"
     )
     n_changes = len(to_insert) + len(to_update) + len(to_delete)
