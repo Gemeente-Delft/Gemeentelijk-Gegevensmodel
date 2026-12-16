@@ -1,294 +1,306 @@
-CREATE TABLE `BETALING` (
-    `BETALING_ID` INT PRIMARY KEY,
-    `BEDRAG` DECIMAL(10,2),
-    `DATUMTIJD` DATETIME,
-    `OMSCHRIJVING` VARCHAR(200),
-    `VALUTA` VARCHAR(255)
+CREATE TABLE `aanvraagdata` (
+    `aanvraagdata_id` INT PRIMARY KEY,
+    `data` TEXT,
+    `heeft_data_aanvraag_of_melding_id` INT,
+    `is_conform_formuliersoortveld_id` INT,
+    `veld` VARCHAR(40)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VESTIGINGVANZAAKBEHANDELENDEORGANISATIE` (
-    `VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID` INT PRIMARY KEY
+CREATE TABLE `aanvraag_of_melding` (
+    `aanvraag_of_melding_id` INT PRIMARY KEY,
+    `aanvraag_met_formuliersoort_id` INT,
+    `afgehandeld` BOOLEAN,
+    `behandelaar_medewerker_id` INT,
+    `categorie` VARCHAR(200),
+    `categoriecode` VARCHAR(80),
+    `datum_aanmaak` DATE,
+    `datum_afhandeling` DATE,
+    `datum_begin_status` DATE,
+    `datum_eerste_reactie` DATETIME,
+    `datum_einde_status` DATE,
+    `datum_norm_afhandeling` DATETIME,
+    `hoofdcategorie` VARCHAR(80),
+    `hoofdcategoriecode` VARCHAR(80),
+    `identificatie` VARCHAR(40),
+    `indicatie_hoge_prioriteit` BOOLEAN,
+    `kanaal` VARCHAR(80),
+    `kan_leiden_tot_klantcontact_id` INT,
+    `onderwerp` VARCHAR(200),
+    `onderwerpcode` VARCHAR(80),
+    `resultaat` VARCHAR(80),
+    `soort` VARCHAR(80),
+    `status` VARCHAR(80),
+    `statuscode` VARCHAR(80),
+    `status_volgorde` VARCHAR(80),
+    `subcategorie` VARCHAR(200),
+    `subcategoriecode` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `HEFFING` (
-    `HEFFING_ID` INT PRIMARY KEY,
-    `BEDRAG` DECIMAL(10,2),
-    `CODE` VARCHAR(80),
-    `DATUMINDIENING` DATE,
-    `GEFACTUREERD` BOOLEAN,
-    `INREKENING` VARCHAR(255),
-    `NUMMER` INT,
-    `RUNNUMMER` INT
+CREATE TABLE `betaling` (
+    `betaling_id` INT PRIMARY KEY,
+    `bedrag` DECIMAL(10,2),
+    `datumtijd` DATETIME,
+    `heeft_betaling_zaak_id` INT,
+    `omschrijving` VARCHAR(200),
+    `valuta` VARCHAR(3)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ONDERWERP` (
-    `ONDERWERP_ID` INT PRIMARY KEY,
-    `HOOFDONDERWERP_ONDERWERP_ID` INT,
-    `ISACTIEF` BOOLEAN,
-    `NAAM` VARCHAR(80),
-    `TOELICHTING` TEXT
+CREATE TABLE `document` (
+    `document_id` INT PRIMARY KEY,
+    `datum_creatie_document` DATE,
+    `datum_ontvangstdocument` DATE,
+    `datum_verzending_document` DATE,
+    `document_auteur` VARCHAR(200),
+    `document_beschrijving` VARCHAR(1000),
+    `document_identificatie` VARCHAR(40),
+    `document_titel` VARCHAR(200),
+    `heeft_documenten_aanvraag_of_melding_id` INT,
+    `vertrouwelijk_aanduiding` VARCHAR(20)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ZAAKTYPE` (
-    `ZAAKTYPE_ID` INT PRIMARY KEY,
-    `ARCHIEFCODE` VARCHAR(20),
-    `DATUMBEGINGELDIGHEIDZAAKTYPE` DATE,
-    `DATUMEINDEGELDIGHEIDZAAKTYPE` DATE,
-    `DOORLOOPTIJDBEHANDELING` DATETIME,
-    `INDICATIEPUBLICATIE` VARCHAR(255),
-    `PUBLICATIETEKST` VARCHAR(255),
-    `SERVICENORMBEHANDELING` VARCHAR(255),
-    `TREFWOORD` VARCHAR(255),
-    `VERTROUWELIJKAANDUIDING` VARCHAR(20),
-    `ZAAKCATEGORIE` VARCHAR(255),
-    `ZAAKTYPEOMSCHRIJVING` VARCHAR(80),
-    `ZAAKTYPEOMSCHRIJVINGGENERIEK` VARCHAR(80)
+CREATE TABLE `formuliersoort` (
+    `formuliersoort_id` INT PRIMARY KEY,
+    `ingebruik` BOOLEAN,
+    `naam` VARCHAR(80),
+    `onderwerp` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `PRODUCTOFDIENST` (
-    `PRODUCTOFDIENST_ID` INT PRIMARY KEY,
-    `AFHANDELTIJD` DATETIME,
-    `INGEBRUIK` BOOLEAN,
-    `NAAM` VARCHAR(80)
+CREATE TABLE `formuliersoortveld` (
+    `formuliersoortveld_id` INT PRIMARY KEY,
+    `heeft_velden_formuliersoort_id` INT,
+    `helptekst` TEXT,
+    `is_verplicht` BOOLEAN,
+    `label` VARCHAR(80),
+    `max_lengte` INT,
+    `veldnaam` VARCHAR(40),
+    `veldtype` VARCHAR(40)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `DOCUMENT` (
-    `DOCUMENT_ID` INT PRIMARY KEY,
-    `COCUMENTBESCHRIJVING` VARCHAR(255),
-    `DATUMCREATIEDOCUMENT` DATE,
-    `DATUMONTVANGSTDOCUMENT` DATE,
-    `DATUMVERZENDINGDOCUMENT` DATE,
-    `DOCUMENTAUTEUR` VARCHAR(200),
-    `DOCUMENTIDENTIFICATIE` VARCHAR(255),
-    `DOCUMENTTITEL` VARCHAR(200),
-    `VERTROUWELIJKAANDUIDING` VARCHAR(20)
+CREATE TABLE `heffing` (
+    `heffing_id` INT PRIMARY KEY,
+    `aantal_opgegeven` DECIMAL(12,2),
+    `aantal_vastgesteld` DECIMAL(12,2),
+    `bedrag` DECIMAL(10,2),
+    `code` VARCHAR(80),
+    `datum_indiening` DATE,
+    `gefactureerd` BOOLEAN,
+    `heeft_zaak_id` INT,
+    `inrekening` DECIMAL(10,2),
+    `nummer` INT,
+    `runnummer` INT,
+    `soort` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `FORMULIERSOORTVELD` (
-    `FORMULIERSOORTVELD_ID` INT PRIMARY KEY,
-    `HELPTEKST` TEXT,
-    `ISVERPLICHT` BOOLEAN,
-    `LABEL` VARCHAR(80),
-    `MAXLENGTE` INT,
-    `VELDNAAM` VARCHAR(255),
-    `VELDTYPE` VARCHAR(255)
+CREATE TABLE `klantcontact` (
+    `klantcontact_id` INT PRIMARY KEY,
+    `eindtijd` DATETIME,
+    `heeft_betrekking_op_zaak_id` INT,
+    `is_gevoerd_door_medewerker_id` INT,
+    `kanaal` VARCHAR(20),
+    `locatie_vestiging_van_zaakbehandelende_organisatie_id` INT,
+    `notitie` TEXT,
+    `soort` VARCHAR(255),
+    `starttijd` DATETIME,
+    `tijdsduur` INT,
+    `toelichting` TEXT,
+    `wachttijd_totaal` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `MEDEWERKER` (
-    `MEDEWERKER_ID` INT PRIMARY KEY,
-    `ACHTERNAAM` VARCHAR(200),
-    `DATUMINDIENST` DATE,
-    `DATUMUITDIENST` DATE,
-    `EMAILADRES` VARCHAR(255),
-    `EXTERN` BOOLEAN,
-    `FUNCTIE` VARCHAR(50),
-    `GESLACHTSAANDUIDING` VARCHAR(255),
-    `IS_VERANTWOORDELIJKE_VOOR_ZAAKTYPE_ID` INT,
-    `MEDEWERKERIDENTIFICATIE` VARCHAR(255),
-    `MEDEWERKERTOELICHTING` VARCHAR(255),
-    `ROEPNAAM` VARCHAR(255),
-    `TELEFOONNUMMER` VARCHAR(20),
-    `VOORLETTERS` VARCHAR(20),
-    `VOORVOEGSELACHTERNAAM` VARCHAR(255)
+CREATE TABLE `kp_anvrgfmldng_ondrwrp` (
+    `kp_anvrgfmldng_ondrwrp_id` INT PRIMARY KEY,
+    `aanvraag_of_melding_id` INT,
+    `onderwerp_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ZAAK` (
-    `ZAAK_ID` INT PRIMARY KEY,
-    `ARCHIEFNOMINATIE` VARCHAR(255),
-    `DATUMEINDE` DATE,
-    `DATUMEINDEGEPLAND` DATE,
-    `DATUMEINDEUITERLIJKEAFDOENING` DATE,
-    `DATUMLAATSTEBETALING` DATE,
-    `DATUMPUBLICATIE` DATE,
-    `DATUMREGISTRATIE` DATE,
-    `DATUMSTART` DATE,
-    `DATUMVERNIETIGINGDOSSIER` DATE,
-    `DUURVERLENGING` VARCHAR(255),
-    `HEEFT_BETALING_BETALING_ID` INT,
-    `HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID` INT,
-    `HEEFT_HEFFING_ID` INT,
-    `INDICATIEBETALING` VARCHAR(255),
-    `INDICATIEDEELZAKEN` BOOLEAN,
-    `INDICATIEOPSCHORTING` VARCHAR(255),
-    `IS_DEELZAAK_VAN_ZAAK_ID` INT,
-    `IS_VAN_ZAAKTYPE_ID` INT,
-    `LEGES` VARCHAR(100),
-    `OMSCHRIJVING` VARCHAR(80),
-    `OMSCHRIJVINGRESULTAAT` VARCHAR(80),
-    `REDENOPSCHORTING` VARCHAR(200),
-    `REDENVERLENGING` VARCHAR(200),
-    `TOELICHTING` VARCHAR(255),
-    `TOELICHTINGRESULTAAT` VARCHAR(255),
-    `VERTROUWELIJKHEID` VARCHAR(255),
-    `ZAAKIDENTIFICATIE` VARCHAR(255),
-    `ZAAKNIVEAU` VARCHAR(255)
+CREATE TABLE `kp_frmlrsrt_zktyp` (
+    `kp_frmlrsrt_zktyp_id` INT PRIMARY KEY,
+    `formuliersoort_id` INT,
+    `zaaktype_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `AANVRAAGDATA` (
-    `AANVRAAGDATA_ID` INT PRIMARY KEY,
-    `DATA` VARCHAR(255),
-    `IS_CONFORM_FORMULIERSOORTVELD_ID` INT,
-    `VELD` VARCHAR(255)
+CREATE TABLE `kp_klntcntct_prdctfdnst` (
+    `kp_klntcntct_prdctfdnst_id` INT PRIMARY KEY,
+    `klantcontact_id` INT,
+    `product_of_dienst_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `FORMULIERSOORT` (
-    `FORMULIERSOORT_ID` INT PRIMARY KEY,
-    `HEEFT_VELDEN_FORMULIERSOORTVELD_ID` INT,
-    `INGEBRUIK` BOOLEAN,
-    `NAAM` VARCHAR(80),
-    `ONDERWERP` VARCHAR(80)
+CREATE TABLE `kp_zk_dcmnt` (
+    `kp_zk_dcmnt_id` INT PRIMARY KEY,
+    `zaak_id` INT,
+    `document_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_ZK_MDWRKR` (
-    `KP_ZK_MDWRKR_ID` INT PRIMARY KEY,
-    `ZAAK_ID` INT,
-    `MEDEWERKER_ID` INT
+CREATE TABLE `kp_zk_mdwrkr` (
+    `kp_zk_mdwrkr_id` INT PRIMARY KEY,
+    `zaak_id` INT,
+    `medewerker_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_ZK_DCMNT` (
-    `KP_ZK_DCMNT_ID` INT PRIMARY KEY,
-    `ZAAK_ID` INT,
-    `DOCUMENT_ID` INT
+CREATE TABLE `medewerker` (
+    `medewerker_id` INT PRIMARY KEY,
+    `achternaam` VARCHAR(200),
+    `datum_in_dienst` DATE,
+    `datum_uit_dienst` DATE,
+    `emailadres` VARCHAR(254),
+    `extern` TEXT,
+    `functie` VARCHAR(50),
+    `geslachtsaanduiding` VARCHAR(1),
+    `medewerker_identificatie` VARCHAR(24),
+    `medewerker_toelichting` VARCHAR(1000),
+    `roepnaam` VARCHAR(30),
+    `telefoonnummer` VARCHAR(20),
+    `voorletters` VARCHAR(20),
+    `voorvoegsel_achternaam` VARCHAR(10)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_FRMLRSRT_ZKTYP` (
-    `KP_FRMLRSRT_ZKTYP_ID` INT PRIMARY KEY,
-    `FORMULIERSOORT_ID` INT,
-    `ZAAKTYPE_ID` INT
+CREATE TABLE `onderwerp` (
+    `onderwerp_id` INT PRIMARY KEY,
+    `hoofdonderwerp_onderwerp_id` INT,
+    `is_actief` BOOLEAN,
+    `naam` VARCHAR(80),
+    `toelichting` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `AANVRAAGOFMELDING` (
-    `AANVRAAGOFMELDING_ID` INT PRIMARY KEY,
-    `AANVRAAG_MET__FORMULIERSOORT_ID` INT,
-    `AFGEHANDELD` BOOLEAN,
-    `CATEGORIE` VARCHAR(200),
-    `CATEGORIECODE` VARCHAR(80),
-    `DATUMAANMAAK` DATE,
-    `DATUMAFHANDELING` DATE,
-    `DATUMBEGINSTATUS` DATE,
-    `DATUMEINDESTATUS` DATE,
-    `HEEFT_DATA_AANVRAAGDATA_ID` INT,
-    `HEEFT_DOCUMENTEN_DOCUMENT_ID` INT,
-    `HOOFDCATEGORIE` VARCHAR(80),
-    `HOOFDCATEGORIECODE` VARCHAR(80),
-    `IDENTIFICATIE` VARCHAR(255),
-    `KANAAL` VARCHAR(80),
-    `KAN_LEIDEN_TOT_ZAAK_ID` INT,
-    `ONDERWERP` VARCHAR(200),
-    `ONDERWERPCODE` VARCHAR(80),
-    `SOORT` VARCHAR(80),
-    `STATUS` VARCHAR(80),
-    `STATUSCODE` VARCHAR(80),
-    `STATUSVOLGORDE` VARCHAR(80),
-    `SUBCATEGORIE` VARCHAR(200),
-    `SUBCATEGORIECODE` VARCHAR(80)
+CREATE TABLE `product_of_dienst` (
+    `product_of_dienst_id` INT PRIMARY KEY,
+    `afhandeltijd` INT,
+    `ingebruik` BOOLEAN,
+    `naam` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KLANTCONTACT` (
-    `KLANTCONTACT_ID` INT PRIMARY KEY,
-    `EINDTIJD` DATETIME,
-    `HEEFT_BETREKKING_OP_ZAAK_ID` INT,
-    `IS_GEVOERD_DOOR_MEDEWERKER_ID` INT,
-    `KANAAL` VARCHAR(20),
-    `KAN_LEIDEN_TOT_AANVRAAGOFMELDING_ID` INT,
-    `LOCATIE_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID` INT,
-    `NOTITIE` TEXT,
-    `STARTTIJD` DATETIME,
-    `TIJDSDUUR` DATETIME,
-    `TOELICHTING` TEXT,
-    `WACHTTIJDTOTAAL` DATETIME
+CREATE TABLE `vestiging_van_zaakbehandelende_organisatie` (
+    `vestiging_van_zaakbehandelende_organisatie_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_ANVRGFMLDNG_ONDRWRP` (
-    `KP_ANVRGFMLDNG_ONDRWRP_ID` INT PRIMARY KEY,
-    `AANVRAAGOFMELDING_ID` INT,
-    `ONDERWERP_ID` INT
+CREATE TABLE `zaak` (
+    `zaak_id` INT PRIMARY KEY,
+    `archiefnominatie` VARCHAR(1),
+    `datum_einde` DATE,
+    `datum_einde_gepland` DATE,
+    `datum_einde_uiterlijke_afdoening` DATE,
+    `datum_laatste_betaling` DATE,
+    `datum_publicatie` DATE,
+    `datum_registratie` DATE,
+    `datum_start` DATE,
+    `datum_vernietiging_dossier` DATE,
+    `duur_verlenging` INT,
+    `heeft_betrekking_op_andere_zaak_id` INT,
+    `indicatie_betaling` VARCHAR(12),
+    `indicatie_deelzaken` BOOLEAN,
+    `indicatie_opschorting` VARCHAR(1),
+    `is_deelzaak_van_zaak_id` INT,
+    `is_van_zaaktype_id` INT,
+    `kan_leiden_tot_aanvraag_of_melding_id` INT,
+    `leges` VARCHAR(100),
+    `omschrijving` VARCHAR(80),
+    `omschrijving_resultaat` VARCHAR(80),
+    `reden_opschorting` VARCHAR(200),
+    `reden_verlenging` VARCHAR(200),
+    `toelichting` VARCHAR(1000),
+    `toelichting_resultaat` VARCHAR(1000),
+    `vertrouwelijkheid` VARCHAR(40),
+    `zaakidentificatie` VARCHAR(40),
+    `zaakniveau` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_KLNTCNTCT_PRDCTFDNST` (
-    `KP_KLNTCNTCT_PRDCTFDNST_ID` INT PRIMARY KEY,
-    `KLANTCONTACT_ID` INT,
-    `PRODUCTOFDIENST_ID` INT
+CREATE TABLE `zaaktype` (
+    `zaaktype_id` INT PRIMARY KEY,
+    `archiefcode` VARCHAR(20),
+    `datum_begin_geldigheid_zaaktype` CHAR(8),
+    `datum_einde_geldigheid_zaaktype` CHAR(8),
+    `doorlooptijd_behandeling` INT,
+    `indicatie_publicatie` VARCHAR(1),
+    `is_verantwoordelijke_voor_medewerker_id` INT,
+    `publicatietekst` VARCHAR(1000),
+    `servicenorm_behandeling` INT,
+    `trefwoord` VARCHAR(30),
+    `vertrouwelijk_aanduiding` VARCHAR(20),
+    `zaakcategorie` VARCHAR(40),
+    `zaaktype_omschrijving` VARCHAR(80),
+    `zaaktype_omschrijving_generiek` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-ALTER TABLE `KP_FRMLRSRT_ZKTYP` ADD CONSTRAINT FK_KP_FRMLRSRT_ZKTYP_1 FOREIGN KEY (`FORMULIERSOORT_ID`) REFERENCES `FORMULIERSOORT` (`FORMULIERSOORT_ID`);
--- FORMULIERSOORT (many-to-many junction, Connector_ID: 369)
+ALTER TABLE `kp_zk_mdwrkr` ADD CONSTRAINT fk_kp_zk_mdwrkr_1 FOREIGN KEY (`zaak_id`) REFERENCES `zaak` (`zaak_id`);
+-- zaak (many-to-many junction, Connector_ID: 11046)
 
-ALTER TABLE `KP_FRMLRSRT_ZKTYP` ADD CONSTRAINT FK_KP_FRMLRSRT_ZKTYP_2 FOREIGN KEY (`ZAAKTYPE_ID`) REFERENCES `ZAAKTYPE` (`ZAAKTYPE_ID`);
--- ZAAKTYPE (many-to-many junction, Connector_ID: 369)
+ALTER TABLE `kp_zk_mdwrkr` ADD CONSTRAINT fk_kp_zk_mdwrkr_2 FOREIGN KEY (`medewerker_id`) REFERENCES `medewerker` (`medewerker_id`);
+-- medewerker (many-to-many junction, Connector_ID: 11046)
 
-ALTER TABLE `KP_ANVRGFMLDNG_ONDRWRP` ADD CONSTRAINT FK_KP_ANVRGFMLDNG_ONDRWRP_1 FOREIGN KEY (`AANVRAAGOFMELDING_ID`) REFERENCES `AANVRAAGOFMELDING` (`AANVRAAGOFMELDING_ID`);
--- AANVRAAGOFMELDING (many-to-many junction, Connector_ID: 381)
+ALTER TABLE `kp_zk_dcmnt` ADD CONSTRAINT fk_kp_zk_dcmnt_1 FOREIGN KEY (`zaak_id`) REFERENCES `zaak` (`zaak_id`);
+-- zaak (many-to-many junction, Connector_ID: 11058)
 
-ALTER TABLE `KP_ANVRGFMLDNG_ONDRWRP` ADD CONSTRAINT FK_KP_ANVRGFMLDNG_ONDRWRP_2 FOREIGN KEY (`ONDERWERP_ID`) REFERENCES `ONDERWERP` (`ONDERWERP_ID`);
--- ONDERWERP (many-to-many junction, Connector_ID: 381)
+ALTER TABLE `kp_zk_dcmnt` ADD CONSTRAINT fk_kp_zk_dcmnt_2 FOREIGN KEY (`document_id`) REFERENCES `document` (`document_id`);
+-- document (many-to-many junction, Connector_ID: 11058)
 
-ALTER TABLE `KP_KLNTCNTCT_PRDCTFDNST` ADD CONSTRAINT FK_KP_KLNTCNTCT_PRDCTFDNST_1 FOREIGN KEY (`KLANTCONTACT_ID`) REFERENCES `KLANTCONTACT` (`KLANTCONTACT_ID`);
--- KLANTCONTACT (many-to-many junction, Connector_ID: 2055)
+ALTER TABLE `kp_klntcntct_prdctfdnst` ADD CONSTRAINT fk_kp_klntcntct_prdctfdnst_1 FOREIGN KEY (`klantcontact_id`) REFERENCES `klantcontact` (`klantcontact_id`);
+-- klantcontact (many-to-many junction, Connector_ID: 11148)
 
-ALTER TABLE `KP_KLNTCNTCT_PRDCTFDNST` ADD CONSTRAINT FK_KP_KLNTCNTCT_PRDCTFDNST_2 FOREIGN KEY (`PRODUCTOFDIENST_ID`) REFERENCES `PRODUCTOFDIENST` (`PRODUCTOFDIENST_ID`);
--- PRODUCTOFDIENST (many-to-many junction, Connector_ID: 2055)
+ALTER TABLE `kp_klntcntct_prdctfdnst` ADD CONSTRAINT fk_kp_klntcntct_prdctfdnst_2 FOREIGN KEY (`product_of_dienst_id`) REFERENCES `product_of_dienst` (`product_of_dienst_id`);
+-- product_of_dienst (many-to-many junction, Connector_ID: 11148)
 
-ALTER TABLE `KP_ZK_DCMNT` ADD CONSTRAINT FK_KP_ZK_DCMNT_1 FOREIGN KEY (`ZAAK_ID`) REFERENCES `ZAAK` (`ZAAK_ID`);
--- ZAAK (many-to-many junction, Connector_ID: 2132)
+ALTER TABLE `kp_frmlrsrt_zktyp` ADD CONSTRAINT fk_kp_frmlrsrt_zktyp_1 FOREIGN KEY (`formuliersoort_id`) REFERENCES `formuliersoort` (`formuliersoort_id`);
+-- formuliersoort (many-to-many junction, Connector_ID: 11157)
 
-ALTER TABLE `KP_ZK_DCMNT` ADD CONSTRAINT FK_KP_ZK_DCMNT_2 FOREIGN KEY (`DOCUMENT_ID`) REFERENCES `DOCUMENT` (`DOCUMENT_ID`);
--- DOCUMENT (many-to-many junction, Connector_ID: 2132)
+ALTER TABLE `kp_frmlrsrt_zktyp` ADD CONSTRAINT fk_kp_frmlrsrt_zktyp_2 FOREIGN KEY (`zaaktype_id`) REFERENCES `zaaktype` (`zaaktype_id`);
+-- zaaktype (many-to-many junction, Connector_ID: 11157)
 
-ALTER TABLE `KP_ZK_MDWRKR` ADD CONSTRAINT FK_KP_ZK_MDWRKR_1 FOREIGN KEY (`ZAAK_ID`) REFERENCES `ZAAK` (`ZAAK_ID`);
--- ZAAK (many-to-many junction, Connector_ID: 2190)
+ALTER TABLE `kp_anvrgfmldng_ondrwrp` ADD CONSTRAINT fk_kp_anvrgfmldng_ondrwrp_1 FOREIGN KEY (`aanvraag_of_melding_id`) REFERENCES `aanvraag_of_melding` (`aanvraag_of_melding_id`);
+-- aanvraag_of_melding (many-to-many junction, Connector_ID: 11169)
 
-ALTER TABLE `KP_ZK_MDWRKR` ADD CONSTRAINT FK_KP_ZK_MDWRKR_2 FOREIGN KEY (`MEDEWERKER_ID`) REFERENCES `MEDEWERKER` (`MEDEWERKER_ID`);
--- MEDEWERKER (many-to-many junction, Connector_ID: 2190)
+ALTER TABLE `kp_anvrgfmldng_ondrwrp` ADD CONSTRAINT fk_kp_anvrgfmldng_ondrwrp_2 FOREIGN KEY (`onderwerp_id`) REFERENCES `onderwerp` (`onderwerp_id`);
+-- onderwerp (many-to-many junction, Connector_ID: 11169)
 
-ALTER TABLE `ONDERWERP` ADD CONSTRAINT FK_ONDERWERP_HOOFDONDERWERP FOREIGN KEY (`HOOFDONDERWERP_ONDERWERP_ID`) REFERENCES `ONDERWERP` (`ONDERWERP_ID`);
--- HOOFDONDERWERP (0..* to 1, Connector_ID: 361)
+ALTER TABLE `zaak` ADD CONSTRAINT fk_zaak_heeft_betrekking_op_andere FOREIGN KEY (`heeft_betrekking_op_andere_zaak_id`) REFERENCES `zaak` (`zaak_id`);
+-- heeft_betrekking_op_andere (1 to 0..*, Connector_ID: 11020)
 
-ALTER TABLE `FORMULIERSOORT` ADD CONSTRAINT FK_FORMULIERSOORT_HEEFT_VELDEN FOREIGN KEY (`HEEFT_VELDEN_FORMULIERSOORTVELD_ID`) REFERENCES `FORMULIERSOORTVELD` (`FORMULIERSOORTVELD_ID`);
--- HEEFT_VELDEN (1 to 0..*, Connector_ID: 368)
+ALTER TABLE `zaak` ADD CONSTRAINT fk_zaak_is_van FOREIGN KEY (`is_van_zaaktype_id`) REFERENCES `zaaktype` (`zaaktype_id`);
+-- is_van (0..* to 1, Connector_ID: 11021)
 
-ALTER TABLE `AANVRAAGOFMELDING` ADD CONSTRAINT FK_AANVRAAGOFMELDING_HEEFT_DOCUMENTEN FOREIGN KEY (`HEEFT_DOCUMENTEN_DOCUMENT_ID`) REFERENCES `DOCUMENT` (`DOCUMENT_ID`);
--- HEEFT_DOCUMENTEN (0..1 to 0..*, Connector_ID: 378)
+ALTER TABLE `zaak` ADD CONSTRAINT fk_zaak_is_deelzaak_van FOREIGN KEY (`is_deelzaak_van_zaak_id`) REFERENCES `zaak` (`zaak_id`);
+-- is_deelzaak_van (1 to 0..1, Connector_ID: 11022)
 
-ALTER TABLE `AANVRAAGOFMELDING` ADD CONSTRAINT FK_AANVRAAGOFMELDING_AANVRAAG_MET_ FOREIGN KEY (`AANVRAAG_MET__FORMULIERSOORT_ID`) REFERENCES `FORMULIERSOORT` (`FORMULIERSOORT_ID`);
--- AANVRAAG_MET_ (0..* to 0..1, Connector_ID: 379)
+ALTER TABLE `zaaktype` ADD CONSTRAINT fk_zaaktype_is_verantwoordelijke_voor FOREIGN KEY (`is_verantwoordelijke_voor_medewerker_id`) REFERENCES `medewerker` (`medewerker_id`);
+-- is_verantwoordelijke_voor (0..1 to 0..*, Connector_ID: 11048)
 
-ALTER TABLE `AANVRAAGOFMELDING` ADD CONSTRAINT FK_AANVRAAGOFMELDING_KAN_LEIDEN_TOT FOREIGN KEY (`KAN_LEIDEN_TOT_ZAAK_ID`) REFERENCES `ZAAK` (`ZAAK_ID`);
--- KAN_LEIDEN_TOT (0..1 to 0..*, Connector_ID: 380)
+ALTER TABLE `klantcontact` ADD CONSTRAINT fk_klantcontact_locatie FOREIGN KEY (`locatie_vestiging_van_zaakbehandelende_organisatie_id`) REFERENCES `vestiging_van_zaakbehandelende_organisatie` (`vestiging_van_zaakbehandelende_organisatie_id`);
+-- locatie (0..* to 0..1, Connector_ID: 11051)
 
-ALTER TABLE `AANVRAAGOFMELDING` ADD CONSTRAINT FK_AANVRAAGOFMELDING_HEEFT_DATA FOREIGN KEY (`HEEFT_DATA_AANVRAAGDATA_ID`) REFERENCES `AANVRAAGDATA` (`AANVRAAGDATA_ID`);
--- HEEFT_DATA (1 to 0..*, Connector_ID: 382)
+ALTER TABLE `klantcontact` ADD CONSTRAINT fk_klantcontact_is_gevoerd_door FOREIGN KEY (`is_gevoerd_door_medewerker_id`) REFERENCES `medewerker` (`medewerker_id`);
+-- is_gevoerd_door (0..* to 0..1, Connector_ID: 11052)
 
-ALTER TABLE `AANVRAAGDATA` ADD CONSTRAINT FK_AANVRAAGDATA_IS_CONFORM FOREIGN KEY (`IS_CONFORM_FORMULIERSOORTVELD_ID`) REFERENCES `FORMULIERSOORTVELD` (`FORMULIERSOORTVELD_ID`);
--- IS_CONFORM (0..* to 1, Connector_ID: 383)
+ALTER TABLE `klantcontact` ADD CONSTRAINT fk_klantcontact_heeft_betrekking_op FOREIGN KEY (`heeft_betrekking_op_zaak_id`) REFERENCES `zaak` (`zaak_id`);
+-- heeft_betrekking_op (0..* to 0..1, Connector_ID: 11054)
 
-ALTER TABLE `KLANTCONTACT` ADD CONSTRAINT FK_KLANTCONTACT_LOCATIE FOREIGN KEY (`LOCATIE_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID`) REFERENCES `VESTIGINGVANZAAKBEHANDELENDEORGANISATIE` (`VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID`);
--- LOCATIE (0..* to 0..1, Connector_ID: 2052)
+ALTER TABLE `heffing` ADD CONSTRAINT fk_heffing_heeft FOREIGN KEY (`heeft_zaak_id`) REFERENCES `zaak` (`zaak_id`);
+-- heeft (1 to 0..*, Connector_ID: 11055)
 
-ALTER TABLE `KLANTCONTACT` ADD CONSTRAINT FK_KLANTCONTACT_KAN_LEIDEN_TOT FOREIGN KEY (`KAN_LEIDEN_TOT_AANVRAAGOFMELDING_ID`) REFERENCES `AANVRAAGOFMELDING` (`AANVRAAGOFMELDING_ID`);
--- KAN_LEIDEN_TOT (0..1 to 0..*, Connector_ID: 2057)
+ALTER TABLE `betaling` ADD CONSTRAINT fk_betaling_heeft_betaling FOREIGN KEY (`heeft_betaling_zaak_id`) REFERENCES `zaak` (`zaak_id`);
+-- heeft_betaling (0..1 to 0..*, Connector_ID: 11069)
 
-ALTER TABLE `ZAAK` ADD CONSTRAINT FK_ZAAK_HEEFT FOREIGN KEY (`HEEFT_HEFFING_ID`) REFERENCES `HEFFING` (`HEFFING_ID`);
--- HEEFT (1 to 0..1, Connector_ID: 2103)
+ALTER TABLE `onderwerp` ADD CONSTRAINT fk_onderwerp_hoofdonderwerp FOREIGN KEY (`hoofdonderwerp_onderwerp_id`) REFERENCES `onderwerp` (`onderwerp_id`);
+-- hoofdonderwerp (0..* to 1, Connector_ID: 11149)
 
-ALTER TABLE `ZAAK` ADD CONSTRAINT FK_ZAAK_HEEFT_BETREKKING_OP_ANDERE FOREIGN KEY (`HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID`) REFERENCES `ZAAK` (`ZAAK_ID`);
--- HEEFT_BETREKKING_OP_ANDERE (1 to 0..*, Connector_ID: 2108)
+ALTER TABLE `formuliersoortveld` ADD CONSTRAINT fk_formuliersoortveld_heeft_velden FOREIGN KEY (`heeft_velden_formuliersoort_id`) REFERENCES `formuliersoort` (`formuliersoort_id`);
+-- heeft_velden (1 to 0..*, Connector_ID: 11156)
 
-ALTER TABLE `ZAAK` ADD CONSTRAINT FK_ZAAK_HEEFT_BETALING FOREIGN KEY (`HEEFT_BETALING_BETALING_ID`) REFERENCES `BETALING` (`BETALING_ID`);
--- HEEFT_BETALING (0..1 to 0..*, Connector_ID: 2114)
+ALTER TABLE `aanvraag_of_melding` ADD CONSTRAINT fk_aanvraag_of_melding_kan_leiden_tot FOREIGN KEY (`kan_leiden_tot_klantcontact_id`) REFERENCES `klantcontact` (`klantcontact_id`);
+-- kan_leiden_tot (0..1 to 0..*, Connector_ID: 11164)
 
-ALTER TABLE `KLANTCONTACT` ADD CONSTRAINT FK_KLANTCONTACT_HEEFT_BETREKKING_OP FOREIGN KEY (`HEEFT_BETREKKING_OP_ZAAK_ID`) REFERENCES `ZAAK` (`ZAAK_ID`);
--- HEEFT_BETREKKING_OP (0..* to 0..1, Connector_ID: 2115)
+ALTER TABLE `document` ADD CONSTRAINT fk_document_heeft_documenten FOREIGN KEY (`heeft_documenten_aanvraag_of_melding_id`) REFERENCES `aanvraag_of_melding` (`aanvraag_of_melding_id`);
+-- heeft_documenten (0..1 to 0..*, Connector_ID: 11166)
 
-ALTER TABLE `ZAAK` ADD CONSTRAINT FK_ZAAK_IS_VAN FOREIGN KEY (`IS_VAN_ZAAKTYPE_ID`) REFERENCES `ZAAKTYPE` (`ZAAKTYPE_ID`);
--- IS_VAN (0..* to 1, Connector_ID: 2119)
+ALTER TABLE `aanvraag_of_melding` ADD CONSTRAINT fk_aanvraag_of_melding_aanvraag_met FOREIGN KEY (`aanvraag_met_formuliersoort_id`) REFERENCES `formuliersoort` (`formuliersoort_id`);
+-- aanvraag_met (0..* to 0..1, Connector_ID: 11167)
 
-ALTER TABLE `ZAAK` ADD CONSTRAINT FK_ZAAK_IS_DEELZAAK_VAN FOREIGN KEY (`IS_DEELZAAK_VAN_ZAAK_ID`) REFERENCES `ZAAK` (`ZAAK_ID`);
--- IS_DEELZAAK_VAN (1 to 0..1, Connector_ID: 2121)
+ALTER TABLE `zaak` ADD CONSTRAINT fk_zaak_kan_leiden_tot FOREIGN KEY (`kan_leiden_tot_aanvraag_of_melding_id`) REFERENCES `aanvraag_of_melding` (`aanvraag_of_melding_id`);
+-- kan_leiden_tot (0..1 to 0..*, Connector_ID: 11168)
 
-ALTER TABLE `MEDEWERKER` ADD CONSTRAINT FK_MEDEWERKER_IS_VERANTWOORDELIJKE_VOOR FOREIGN KEY (`IS_VERANTWOORDELIJKE_VOOR_ZAAKTYPE_ID`) REFERENCES `ZAAKTYPE` (`ZAAKTYPE_ID`);
--- IS_VERANTWOORDELIJKE_VOOR (0..1 to 0..*, Connector_ID: 2170)
+ALTER TABLE `aanvraagdata` ADD CONSTRAINT fk_aanvraagdata_heeft_data FOREIGN KEY (`heeft_data_aanvraag_of_melding_id`) REFERENCES `aanvraag_of_melding` (`aanvraag_of_melding_id`);
+-- heeft_data (1 to 0..*, Connector_ID: 11170)
 
-ALTER TABLE `KLANTCONTACT` ADD CONSTRAINT FK_KLANTCONTACT_IS_GEVOERD_DOOR FOREIGN KEY (`IS_GEVOERD_DOOR_MEDEWERKER_ID`) REFERENCES `MEDEWERKER` (`MEDEWERKER_ID`);
--- IS_GEVOERD_DOOR (0..* to 0..1, Connector_ID: 2186)
+ALTER TABLE `aanvraagdata` ADD CONSTRAINT fk_aanvraagdata_is_conform FOREIGN KEY (`is_conform_formuliersoortveld_id`) REFERENCES `formuliersoortveld` (`formuliersoortveld_id`);
+-- is_conform (0..* to 1, Connector_ID: 11171)
+
+ALTER TABLE `aanvraag_of_melding` ADD CONSTRAINT fk_aanvraag_of_melding_behandelaar FOREIGN KEY (`behandelaar_medewerker_id`) REFERENCES `medewerker` (`medewerker_id`);
+-- behandelaar (0..* to 0..1, Connector_ID: 12291)
 

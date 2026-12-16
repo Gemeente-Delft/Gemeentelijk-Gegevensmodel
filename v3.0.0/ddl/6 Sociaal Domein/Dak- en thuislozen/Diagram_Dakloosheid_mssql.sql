@@ -1,21 +1,21 @@
-CREATE TABLE [DAKLOOSHEID] (
-    [DAKLOOSHEID_ID] INT PRIMARY KEY,
-    [DATUMEIND] DATE,
-    [DATUMSTART] DATE,
-    [GEMEENTEOORSPRONG] VARCHAR(200),
-    [TOESTEMMINGGEMEENTELIJKBRIEFADRES] BIT,
-    [TOESTEMMINGNACHTOPVANG] BIT
+CREATE TABLE [client] (
+    [client_id] INT PRIMARY KEY,
+    [code] NVARCHAR(80),
+    [gezagsdrager_gekend] BIT,
+    [juridische_status] NVARCHAR(80),
+    [wettelijke_vertegenwoordiging] NVARCHAR(80)
 );
 
-CREATE TABLE [CLIENT] (
-    [CLIENT_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(80),
-    [GEZAGSDRAGERGEKEND] BIT,
-    [HEEFT_DAKLOOSHEID_ID] INT,
-    [JURIDISCHESTATUS] VARCHAR(80),
-    [WETTELIJKEVERTEGENWOORDIGING] VARCHAR(80)
+CREATE TABLE [dakloosheid] (
+    [dakloosheid_id] INT PRIMARY KEY,
+    [datum_eind] DATE,
+    [datum_start] DATE,
+    [gemeente_oorsprong] NVARCHAR(200),
+    [heeft_client_id] INT,
+    [toestemming_gemeentelijk_briefadres] BIT,
+    [toestemming_nachtopvang] BIT
 );
 
-ALTER TABLE [CLIENT] ADD CONSTRAINT FK_CLIENT_HEEFT FOREIGN KEY ([HEEFT_DAKLOOSHEID_ID]) REFERENCES [DAKLOOSHEID] ([DAKLOOSHEID_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 1382)
+ALTER TABLE [dakloosheid] ADD CONSTRAINT fk_dakloosheid_heeft FOREIGN KEY ([heeft_client_id]) REFERENCES [client] ([client_id]);
+-- heeft (1 to 0..*, Connector_ID: 12013)
 

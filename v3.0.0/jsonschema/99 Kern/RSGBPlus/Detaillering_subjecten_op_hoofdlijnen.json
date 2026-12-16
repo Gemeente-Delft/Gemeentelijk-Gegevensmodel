@@ -1,0 +1,939 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Detaillering subjecten op hoofdlijnen",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Detaillering subjecten op hoofdlijnen",
+  "$defs": {
+    "Nummeraanduiding": {
+      "title": "Nummeraanduiding",
+      "description": "Een nummeraanduiding is een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een verblijfsobject, een standplaats of een ligplaats.",
+      "type": "object",
+      "properties": {
+        "huisletter": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende toevoeging aan een huisnummer in de vorm van een alfanumeriek teken."
+        },
+        "huisnummer": {
+          "type": "integer",
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nummering."
+        },
+        "huisnummertoevoeging": {
+          "type": "string",
+          "maxLength": 4,
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nadere toevoeging aan een huisnummer of een combinatie van huisnummer en huisletter."
+        },
+        "postcode": {
+          "type": "string",
+          "maxLength": 6,
+          "description": "De door PostNL vastgestelde code behorende bij een bepaalde combinatie van een naam van een woonplaats, naam van een openbare ruimte en een huisnummer"
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nEindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.\nBeschrijving\nTot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "status": {
+          "type": "string",
+          "description": "De levenscyclus van een nummeraanduiding, waarin de betreffende nummeraanduiding zich bevindt.\n&nbsp;\n<ul>\n\t<li>Naamgeving uitgegeven</li>\n\t<li>Naamgeving ingetrokken</li>\n</ul>"
+        },
+        "geconstateerd": {
+          "type": "boolean"
+        },
+        "identificatie": {
+          "type": "string",
+          "description": "Unieke identificatiecode van het object"
+        },
+        "typeAdresseerbaarObject": {
+          "type": "string",
+          "description": "Het type addresseerbaarobject (landelijke identificatie) wat door de nummeraanduiding wordt aangeduid."
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het object is ontstaan"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "documentdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum op basis waarvan een opname of mutatie van gegevens ten aanzien van een BAG-object heeft plaatsgevonden."
+        },
+        "documentnummer": {
+          "type": "integer",
+          "description": "Het unieke nummer van het brondocument"
+        }
+      }
+    },
+    "Ligplaats": {
+      "title": "Ligplaats",
+      "description": "Definitie Een ligplaats is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen plaats in het water al dan niet aangevuld met een op de oever aanwezig terrein of een gedeelte daarvan, die bestemd is voor het permanent afmeren van een voor woon-, bedrijfsmatige of recreatieve doeleinden geschikt drijvend object Beschrijving Een plaats in het water met soms ook een (deel van een) terrein op de oever. Deze plaats moet kunnen worden gebruikt door een drijvend object dat langere tijd daar wordt vastgemaakt. Het drijvende object moet geschikt zijn om in te wonen, om een bedrijf in te hebben of om voor plezier in te verblijven. Bijvoorbeeld een woonboot. De gemeente mag zeggen of er voor de BAG ergens een ligplaats komt.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "De unieke aanduiding van een LIGPLAATS"
+        },
+        "geconstateerd": {
+          "type": "boolean",
+          "description": "Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname."
+        },
+        "status": {
+          "type": "string",
+          "description": "De fase van de levenscyclus van een LIGPLAATS waarin de betreffende LIGPLAATS zich bevindt.\n&nbsp;\n<ul>\n\t<li>Plaats aangewezen</li>\n\t<li>Plaats ingetrokken</li>\n</ul>"
+        },
+        "documentdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het brondocument is vastgesteld op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van een object heeft plaatsgevonden."
+        },
+        "documentnummer": {
+          "type": "integer",
+          "description": "De unieke aanduiding van het brondocument op basis waarvan een opname, mutatie of een verwijdering van gegevens ten aanzien van een woonplaats heeft plaatsgevonden binnen een gemeente."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "Loodrechte bovenaanzicht van de ligplaats in het Nationale Rijksdriehoekstelsel, inclusief alle zichtbare en onzichtbare delen boven en onder de grond, maar exclusief alle delen die kunnen bewegen ten opzichte van de aarde"
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nBeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.\nBeschrijving\nVanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nEindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.\nBeschrijving\nTot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het object is ontstaan"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        }
+      }
+    },
+    "AdresseerbaarObject": {
+      "title": "AdresseerbaarObject",
+      "description": "Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten worden toegekend: een verblijfsobject, standplaats of ligplaats. Toelichting: Een object dat een adres heeft of krijgt. Adresseerbare objecten zijn: een verblijfsobject, een standplaats en een ligplaats.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "De unieke aanduiding van een AdresseerbaarObject."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "typeAdresseerbaarObject": {
+          "type": "string"
+        }
+      }
+    },
+    "Standplaats": {
+      "title": "Standplaats",
+      "description": "Een standplaats is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen terrein of gedeelte daarvan dat bestemd is voor het permanent plaatsen van een niet direct en niet duurzaam met de aarde verbonden en voor woon-, bedrijfsmatige, of recreatieve doeleinden geschikte ruimte. Beschrijving: Een terrein of een deel daarvan dat moet kunnen worden gebruikt om langere tijd een object neer te zetten. Dit object moet geschikt zijn om in te wonen, om een bedrijf in te hebben of om voor plezier in te verblijven. Het moet verplaatsbaar zijn en mag dus niet helemaal vastgemaakt worden aan de grond. Bijvoorbeeld een woonwagen of strandtent. De gemeente mag zeggen of er voor de BAG ergens een standplaats komt.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "De unieke aanduiding van een STANDPLAATS."
+        },
+        "geconstateerd": {
+          "type": "boolean",
+          "description": "Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname."
+        },
+        "status": {
+          "type": "string",
+          "description": "De fase van de levenscyclus van een STANDPLAATS waarin de betreffende STANDPLAATS zich bevindt."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "Loodrechte bovenaanzicht van de standplaats in het Nationale Rijksdriehoekstelsel, inclusief alle zichbare en onzichtbare delen boven en onder de grond, maar exclusief alle delen die kunnen bewegen ten opzichte van de aarde"
+        },
+        "documentdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het brondocument is vastgesteld"
+        },
+        "documentnummer": {
+          "type": "integer",
+          "description": "Het unieke nummer van het brondocument"
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nBeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.\nBeschrijving\nVanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nEindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.\nBeschrijving\nTot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het object is ontstaan"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        }
+      }
+    },
+    "Verblijfsobject": {
+      "title": "Verblijfsobject",
+      "description": "Een verblijfsobject is een kleinste binnen &#233;&#233;n of meer panden gelegen en voor woon-, bedrijfsmatige, of recreatieve doeleinden geschikte eenheid van gebruik die ontsloten wordt via een eigen afsluitbare toegang vanaf de openbare weg, een erf of een gedeelde verkeersruimte, onderwerp kan zijn van goederenrechtelijke rechtshandelingen en in functioneel opzicht zelfstandig is. Beschrijving: Een verblijfsobject is een ruimte in 1 of meer panden en voldoet aan de volgende eisen: kan worden gebruikt om in te wonen, een bedrijf in te hebben of om voor plezier in te verblijven, is bereikbaar via een eigen afsluitbare toegang vanaf de openbare weg, een erf of een gedeelde verkeersruimte, kan worden gekocht en verkocht, kan helemaal zelf worden gebruikt voor het doel dat ervoor is gegeven. Deze eisen voor verblijfsobjecten worden toegelicht in de Catalogus BAG 2018. Een verblijfsobject krijgt een adres.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "De unieke identificatie van een VERBLIJFSOBJECT."
+        },
+        "status": {
+          "type": "string",
+          "description": "De fase van de levenscyclus van een VERBLIJFSOBJECT, waarin het betreffende VERBLIJFSOBJECT zich bevindt."
+        },
+        "geconstateerd": {
+          "type": "boolean",
+          "description": "Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname."
+        },
+        "hoogsteBouwlaag": {
+          "type": "integer",
+          "description": "De ligging van de hoogste bouwlaag van het verblijfsobject gerekend ten opzichte van het straatpeil."
+        },
+        "laagsteBouwlaag": {
+          "type": "integer",
+          "description": "De ligging van de laagste bouwlaag van het verblijfsobject gerekend ten opzichte van het straatpeil."
+        },
+        "toegangBouwlaag": {
+          "type": "integer",
+          "description": "De ligging van de bouwlaag van het verblijfsobject, gerekend ten opzichte van het straatpeil, waarop zich de hoofdtoegang tot het verblijfsobject bevindt."
+        },
+        "soortWoonobject": {
+          "type": "string",
+          "description": "Indeling van woonverblijven volgens het CBS."
+        },
+        "aantalKamers": {
+          "type": "integer",
+          "description": "Het aantal kamers van het Verblijfsobject in de situatie tijdens de bouw."
+        },
+        "ontsluitingVerdieping": {
+          "type": "string",
+          "description": "Aanduiding van de manier waarop de desbetreffende bouwlaag van een object toegankelijk is gemaakt."
+        },
+        "documentnummer": {
+          "type": "integer",
+          "description": "Het unieke nummer van het brondocument"
+        },
+        "documentdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het brondocument is vastgesteld"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "gebruiksdoel": {
+          "type": "string",
+          "description": "Een gebruiksdoel is een categorisering van de gebruiksdoelen van het betreffende verblijfsobject zoals in de vergunning is opgenomen of bij constatering is vastgesteld."
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie EindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid. Beschrijving Tot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het object is ontstaan"
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "De gebruiksoppervlakte van het verblijfsobject conform hetgeen in NEN 2580 is vastgelegd omtrent gebruiksoppervlakte"
+        }
+      }
+    },
+    "Woonplaats": {
+      "title": "Woonplaats",
+      "description": "Een woonplaats is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorzien gedeelte van het grondgebied van de gemeente Beschrijving: Een stuk grond binnen de gemeente dat als woonplaats is aangewezen en waaraan de gemeente ook een naam heeft gegeven.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "De unieke aanduiding van een WOONPLAATS, zoals opgenomen in de landelijke woonplaatsentabel."
+        },
+        "woonplaatsnaam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De door het bevoegde gemeentelijke orgaan aan een WOONPLAATS toegekende benaming."
+        },
+        "woonplaatsnaamNEN": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "De officiële plaatsnaam conform NEN"
+        },
+        "geconstateerd": {
+          "type": "boolean",
+          "description": "Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname."
+        },
+        "status": {
+          "type": "string",
+          "description": "De fase van de levenscyclus van een WOONPLAATS, waarin de betreffende WOONPLAATS zich bevindt."
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "De tweedimensionale geometrische representatie van het vlak dat wordt gevormd door de omtrekken van een woonplaats."
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nBeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.\nBeschrijving\nVanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nEindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.\nBeschrijving\nTot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het object is ontstaan"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "documentnummer": {
+          "type": "integer",
+          "description": "Het unieke nummer van het brondocument"
+        },
+        "documentdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het brondocument is vastgesteld"
+        },
+        "voorkomen": {
+          "type": "string",
+          "format": "date"
+        },
+        "tijdstipRegistratie": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "eindRegistratie": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "tijdstipActief": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "IngeschrevenPersoon": {
+      "title": "IngeschrevenPersoon",
+      "description": "Een INGEZETENE of NIET-INGEZETENE",
+      "type": "object",
+      "properties": {
+        "adresHerkomst": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Aanduiding welk adres van de INGESCHREVEN PERSOON ontleend is aan de GBA: het woonadres of het correspondentie-adres"
+        },
+        "anummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Het administratienummer, bedoeld in artikel 50 van de Wet GBA."
+        },
+        "beschrijvingLocatie": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Een geheel of gedeeltelijke omschrijving van de ligging van een object."
+        },
+        "burgerlijkeStaat": {
+          "type": "integer",
+          "description": "Aanduiding van de burgerlijke staat van de INGESCHREVEN PERSOON"
+        },
+        "indicatieGeheim": {
+          "type": "boolean",
+          "description": "Een aanduiding die aangeeft dat gegevens wel of niet verstrekt mogen worden."
+        },
+        "gemeenteVanInschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Een code die aangeeft in welke gemeente de PL zich bevindt of de gemeente waarnaar de PL is uitgeschreven of de gemeente waar de PL voor de eerste keer is opgenomen."
+        },
+        "landWaarvandaanIngeschreven": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON verblijf hield voor (her)vestiging in Nederland."
+        },
+        "landWaarnaarVertrokken": {
+          "type": "string",
+          "description": "Het LAND dat de INGESCHREVEN PERSOON opgeeft bij vertrek naar het buitenland"
+        },
+        "datumInschrijvingGemeente": {
+          "type": "string",
+          "format": "date",
+          "description": "Bij inschrijving op grond van een aangifte door de burger van zijn vestiging in een (volgende) gemeente is dit de aangiftedatum. Bij inschrijving op grond van een geboorte-akte is dit de geboortedatum. Bij ambtshalve inschrijving is dit de datum waarop de betrokkene schriftelijk van het voornemen van ambtshalve opneming mededeling is gedaan."
+        },
+        "datumBeginGeldigheidVerblijfplaats": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de INGESCHREVEN PERSOON is ingeschreven op zijn of haar laatst bekende verblijfsplaats"
+        },
+        "signaleringReisdocument": {
+          "type": "boolean",
+          "description": "Een aanduiding dat aan de ingeschrevene geen reisdocument mag worden verstrekt."
+        },
+        "buitenlandsReisdocument": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Een aanduiding dat de ingeschrevene beschikt over één of meer buitenlandse reisdocumenten of is bijgeschreven in een buitenlands reisdocument."
+        },
+        "datumVestigingNederland": {
+          "type": "string",
+          "description": "Zogenaamd afleidbaar gegeven (zie regels attribuutsoort). Bij ambtshalve inschrijving is dit de datum waarop de betrokkene schriftelijk van het voornemen tot ambtshalve inschrijving mededeling is gedaan. In andere gevallen is dit de datum waarop de aangifte is ontvangen.",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "datumVertrekUitNederland": {
+          "type": "string",
+          "description": "De datum van het vertrek naar het buitenland.",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "redenOpschortingBijhouding": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Een aanduiding van de reden waarom de bijhouding van de PL is opgeschort."
+        },
+        "datumOpschortingBijhouding": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de bijhouding van de persoonslijst is gestaakt."
+        },
+        "ingezetene": {
+          "type": "boolean"
+        },
+        "datumEindeGeldigheidVerblijfsplaats": {
+          "type": "string",
+          "format": "date"
+        },
+        "redenEindeBewoning": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "verblijfstitel": {
+          "type": "string"
+        },
+        "ouder1": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "gezinsrelatie": {
+          "type": "string"
+        },
+        "ouder2": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "partnerID": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "MaatschappelijkeActiviteit": {
+      "title": "MaatschappelijkeActiviteit",
+      "description": "Een verband tussen één of meer personen met voldoende mate van zelfstandigheid, inbreng van arbeid of middelen, winstoogmerk en extern optreden (i.g.v. een onderneming) dan wel een in een organisatorisch verband, dat toebehoort aan een niet-natuurlijk persoon welke registratieplichtig is, uitgeoefende activiteit die niet valt onder de criteria voor onderneming of bedrijfsmatigheid welke adresseerbaar is middels ofwel een vestiging ofwel het adres van een bepaalde vertegenwoordiger (i.g.v. een niet-ondernemings-activiteit).",
+      "type": "object",
+      "properties": {
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 8,
+          "description": "Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT zoals toegewezen door de Kamer van Koophandel (KvK)."
+        },
+        "datumAanvang": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum van aanvang van de MAATSCHAPPELIJKE ACTIVITEIT"
+        },
+        "datumEindeGeldig": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum van beëindiging van de MAATSCHAPPELIJKE ACTIVITEIT"
+        },
+        "indicatieEconomischActief": {
+          "type": "boolean",
+          "description": "Aanduiding of de maatschappelijke activiteit zich als onderneming manifesteert."
+        },
+        "statutaireNaam": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "URL": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "RSIN": {
+          "type": "string",
+          "maxLength": 10
+        },
+        "adresBinnenland": {
+          "type": "string"
+        },
+        "adresCorrespondentie": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "datumFaillisement": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "NatuurlijkPersoon": {
+      "title": "NatuurlijkPersoon",
+      "description": "Een INGESCHREVEN PERSOON of ANDER NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "aanduidingNaamgebruik": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Een aanduiding voor de wijze van aanschrijving van de ingeschrevene."
+        },
+        "geslachtsnaamAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De geslachtsnaam waarmee de persoon aangeschreven wil worden."
+        },
+        "voornamen": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De verzameling namen die, gescheiden door spaties, aan de\ngeslachtsnaam voorafgaat.."
+        },
+        "academischeTitel": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De ACADEMISCHE TITELs van een NATUURLIJK PERSOON."
+        },
+        "datumGeboorte": {
+          "type": "string",
+          "description": "De datum waarop de ander natuurljjk persoon is geboren.",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de ingeschreven persoon is geboren."
+        },
+        "geslachtsnaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De (geslachts)naam waarvan de eventueel aanwezige voorvoegsels en adellijke titel/predikaat zijn afgesplitst."
+        },
+        "overlijdensplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de persoon is overleden"
+        },
+        "voorlettersAanschrijving": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "De voorletters waarmee een persoon aangeschreven wil worden."
+        },
+        "datumOverlijden": {
+          "type": "string",
+          "description": "De datum van overlijden van een ANDER NATUURLIJK PERSOON",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteland": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is geboren."
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een aanduiding die aangeeft dat de ingeschrevene een man of een vrouw is, of dat het geslacht (nog) onbekend is."
+        },
+        "landOverlijden": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is overleden."
+        },
+        "voornamenAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De voornamen waarmee een persoon aangeschreven wil worden."
+        },
+        "voorvoegselGeslachtsnaam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Dat deel van de geslachtsnaam dat voorkomt in GBA Tabel 36, Voorvoegseltabel en, gescheiden door een spatie, vooraf gaat aan de rest van de geslachtsnaam."
+        },
+        "aanhefAanschrijving": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De aanhef waarmee de persoon aangeschreven wil worden."
+        },
+        "adellijkeTitelOfPredikaat": {
+          "type": "string",
+          "description": "Een omschrijving die aangeeft welke titel of welk predikaat behoort tot de naam (bij adellijke titel geslachtsnaam, bij predikaat voornaam)."
+        },
+        "burgerservicenummer": {
+          "type": "string",
+          "maxLength": 9
+        },
+        "handlichting": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Geeft aan of de rechter handlichting heeft verleend aan: - De Natuurlijk Persoon als eigenaar van een MaatschappelijkeActiviteit - De Natuurlijk Persoon als aansprakelijke"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "nationaliteit": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "bijzonderNederlanderschap": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "anummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Het administratienummer van het kind, bedoeld in de Wet BRP."
+        },
+        "indicatieOverleden": {
+          "type": "boolean",
+          "description": "Indicatie Overleden is een indicatie of de persoon al dan niet overleden is.\n\nDeze indicatie is enkel van belang als de gegevens uit de BRP niet beschikbaar zijn De datum van overlijden is soms niet bekend, maar wel dat iemand overleden is."
+        },
+        "indicatieAfschermingPersoonsgegevens": {
+          "type": "boolean",
+          "description": "Indicatie Afscherming Persoonsgegevens is een indicatie om aan te geven dat de gegevens van een persoon zijn afgeschermd."
+        }
+      }
+    },
+    "OverigGebouwdObject": {
+      "title": "OverigGebouwdObject",
+      "description": "De kleinste eenheid van gebruik, geen verblijfsobject zijnde, binnen een bij de totstandkoming functioneel en bouwkundig constructief zelfstandige eenheid die direct en duurzaam met de aarde is verbonden.",
+      "type": "object",
+      "properties": {
+        "overigGebouwdObjectIdentificatie": {
+          "type": "string",
+          "description": "De unieke identificatie van een OVERIG GEBOUWD OBJECT"
+        },
+        "bouwjaar": {
+          "type": "integer",
+          "description": "De aanduiding van het jaar waarin het OVERIG GEBOUWD OBJECT oorspronkelijk als bouwkundig gereed is opgeleverd."
+        },
+        "indicatiePlanobject": {
+          "type": "boolean",
+          "description": "Een aanduiding dat de verwijzing naar het overig bouwwerk in de BGT een geplande geometriewijziging van een bestaand overig bouwwerk betreft."
+        }
+      }
+    },
+    "NietNatuurlijkPersoon": {
+      "title": "NietNatuurlijkPersoon",
+      "description": "Een INGESCHREVEN NIET-NATUURLIJK PERSOON of een ANDER BUITENLANDS NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "NNPID": {
+          "type": "integer",
+          "description": "Een in het handelsregister over een NIET-NATUURLIJK PERSOON opgenomen, door de Kamer van Koophandel toegekend, uniek nummer. De attribuutsoort kent onder meer historie omdat het mogelijk is dat de NNP-ID van een ingeschreven niet-natuurlijk persoon wijzigt, met name vanwege &lsquo;ambtelijke&rsquo; correcties."
+        },
+        "statutaireNaam": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Naam van de niet-natuurlijke persoon zoals deze is vastgelegd in de statuten (rechtspersoon) of in de vennootschapsovereenkomst is overeengekomen (Vennootschap onder firma of Commanditaire vennootschap)."
+        },
+        "datumAanvang": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "description": "Aanduiding van de vorm die in rechte bekend is van de INGESCHREVEN NIET-NATUURLIJKE PERSOON"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "statutaireZetel": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "De plaats waar de INGESCHREVEN NIET-NATUURLIJKE PERSOON volgens haar statuten gevestigd is."
+        },
+        "datumVoortzetting": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 8,
+          "description": "Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT behorend bij een SUBJECT zoals toegewezen door de Kamer van Koophandel (KvK)."
+        },
+        "ingeschreven": {
+          "type": "boolean"
+        },
+        "RSINNummer": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "datumUitschrijving": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum dat de de Niet-Natuurlijk persoon is uitgeschreven."
+        },
+        "websiteURL": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Het label of etiket dat aan de specifieke informatiebron, zoals een webpagina, een bestand of een plaatje op internet is toegewezen waar het SUBJECT in de regel op het internet vindbaar is."
+        },
+        "inOprichting": {
+          "type": "boolean"
+        }
+      }
+    },
+    "OverigeAdresseerbaarObjectAanduiding": {
+      "title": "OverigeAdresseerbaarObjectAanduiding",
+      "description": "Een door de gemeenteraad als zodanig toegekende aanduiding van een overig gebouwd object of een overig benoemd terrein.",
+      "type": "object",
+      "properties": {
+        "identificatiecode": {
+          "type": "string",
+          "description": "De unieke aanduiding van een OVERIG ADRESSEERBAAR OBJECT AANDUIDING"
+        }
+      }
+    },
+    "Reisdocument": {
+      "title": "Reisdocument",
+      "description": "Een document dat vereist is voor reizen naar het buitenland",
+      "type": "object",
+      "properties": {
+        "soort": {
+          "type": "string",
+          "description": "Het soort reisdocument dat verstrekt is aan de INGEZETENE."
+        },
+        "reisdocumentnummer": {
+          "type": "string",
+          "maxLength": 9,
+          "description": "Het nummer van het verstrekte Nederlandse reisdocument."
+        },
+        "datumUitgifte": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum die hieromtrent in het reisdocument staat."
+        },
+        "autoriteitVanAfgifte": {
+          "type": "string",
+          "description": "De in het reisdocument vermelde autoriteit van verstrekking."
+        },
+        "datumIngangDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het reisdocument is verstrekt, is ingehouden of de verklaring van vermissing is afgelegd."
+        },
+        "datumEindeGeldigheidDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop een reisdocument, dat aan de INGEZETENE is verstrekt, zijn geldigheid verliest."
+        },
+        "datumInhoudingOfVermissing": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop een reisdocument definitief is ingehouden dan wel als vermist is geregistreerd door de paspoortautoriteit."
+        },
+        "aanduidingInhoudingVermissing": {
+          "type": "string",
+          "description": "Reden van het definitief aan het verkeer onttrokken zijn van het reisdocument."
+        }
+      }
+    },
+    "Rechtspersoon": {
+      "title": "Rechtspersoon",
+      "description": "Een NATUURLIJK PERSOON of een NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "adresBinnenland": {
+          "type": "string",
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is."
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 149,
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is in het buitenland."
+        },
+        "rekeningnummer": {
+          "type": "string",
+          "maxLength": 34,
+          "pattern": "^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$",
+          "description": "Het nummer van een Nederlandse bank/girorekening, zoals dat door een bankinstelling als identificator aan een overeenkomst tussen de bank en een of meer subjecten wordt toegekend, op basis waarvan het SUBJECT in de regel financieel communiceert."
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Elektronisch postadres waaronder het subject in de regel bereikbaar is."
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 17,
+          "description": "De unieke identificatie van het SUBJECT"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De benaming van het SUBJECT"
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Bron: Handelsregister"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Telefoonnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "adresCorrespondentie": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "postbus of antwoordnummer"
+        }
+      }
+    },
+    "Vestiging": {
+      "title": "Vestiging",
+      "description": "Een gebouw of complex van gebouwen waar duurzame uitoefening van de activiteiten van een onderneming of rechtspersoon plaatsvindt.",
+      "type": "object",
+      "properties": {
+        "vestigingsnummer": {
+          "type": "string",
+          "maxLength": 12,
+          "description": "Landelijk uniek identificerend administratienummer van een VESTIGING zoals toegewezen door de Kamer van Koophandel (KvK)."
+        },
+        "handelsnaam": {
+          "type": "string",
+          "maxLength": 625,
+          "description": "De naam van de vestiging waaronder gehandeld wordt."
+        },
+        "verkorteNaam": {
+          "type": "string",
+          "maxLength": 45,
+          "description": "De administratieve naam in het handelsregister indien de naam langer is dan 45 karakters"
+        },
+        "datumAanvang": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum van aanvang van de vestiging."
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum  van<b> </b>beëindiging van de vestiging"
+        },
+        "datumVoortzetting": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum van voortzetting van de vestiging."
+        },
+        "toevoegingAdres": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Nadere aanduiding van het adres van een vestiging"
+        },
+        "fulltimeWerkzameMannen": {
+          "type": "integer",
+          "description": "Het aantal mannen dat minimaal 12 uur per week werkzaam is in of vanuit de vestiging."
+        },
+        "parttimeWerkzameMannen": {
+          "type": "integer",
+          "description": "Het aantal mannen dat minder dan 12 uur per week werkzaam is in of vanuit de vestiging"
+        },
+        "fulltimeWerkzameVrouwen": {
+          "type": "integer",
+          "description": "Het aantal vrouwen dat minimaal 12 uur per week werkzaam is in of vanuit de vestiging"
+        },
+        "parttimeWerkzameVrouwen": {
+          "type": "integer",
+          "description": "Het aantal vrouwen dat minder dan 12 uur per week werkzaam is in of vanuit de vestiging."
+        },
+        "commercieleVestiging": {
+          "type": "boolean"
+        },
+        "totaalWerkzamePersonen": {
+          "type": "integer"
+        }
+      }
+    }
+  }
+}

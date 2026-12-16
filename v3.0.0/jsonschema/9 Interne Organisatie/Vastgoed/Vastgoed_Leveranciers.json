@@ -1,0 +1,366 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vastgoed Leveranciers",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Vastgoed Leveranciers",
+  "$defs": {
+    "AanbestedingVastgoed": {
+      "title": "AanbestedingVastgoed",
+      "description": "Een procedure waarbij een opdrachtgever bekendmaakt dat hij een opdracht of concessie wil laten uitvoeren en bedrijven uitnodigt om een offerte in te dienen. Dit in het kader van werkzaamheden rondom vastgoed.",
+      "type": "object",
+      "properties": {}
+    },
+    "Objectrelatie": {
+      "title": "Objectrelatie",
+      "description": "Relatie tot een object",
+      "type": "object",
+      "properties": {
+        "rol": {
+          "type": "string",
+          "enum": [
+            "accountmanager",
+            "accountmanager verkoop (jurist)",
+            "beheerder",
+            "service provider",
+            "taxateur",
+            "technisch beheerder"
+          ],
+          "description": "Enumeratie: Objectrelatierol"
+        }
+      }
+    },
+    "Vastgoedobject": {
+      "title": "Vastgoedobject",
+      "description": "Perceel of vastgoed waar de gemeente een zakelijk recht heeft, en optioneel verhuurd, verpacht of anderzinds aan een derde partij.",
+      "type": "object",
+      "properties": {
+        "adresaanduiding": {
+          "type": "string"
+        },
+        "WOZWaarde": {
+          "type": "number"
+        },
+        "marktwaarde": {
+          "type": "number"
+        },
+        "boekwaarde": {
+          "type": "number"
+        },
+        "verzekerdeWaarde": {
+          "type": "number"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "portefeuille": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "bedragAankoop": {
+          "type": "number"
+        },
+        "aantalEtages": {
+          "type": "integer"
+        },
+        "afgekochteErfpacht": {
+          "type": "boolean"
+        },
+        "afkoopwaarde": {
+          "type": "number"
+        },
+        "asbestrapportageAanwezig": {
+          "type": "boolean"
+        },
+        "datumAfstoten": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumBerekeningOppervlak": {
+          "type": "string",
+          "format": "date"
+        },
+        "deelportefeuille": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "objecttype": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "fiscaleWaarde": {
+          "type": "number"
+        },
+        "gearchiveerd": {
+          "type": "boolean"
+        },
+        "herbouwwaarde": {
+          "type": "number"
+        },
+        "monument": {
+          "type": "string"
+        },
+        "onderhoudscategorie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "provincie": {
+          "type": "string"
+        },
+        "verkoopbedrag": {
+          "type": "number"
+        },
+        "waardeGrond": {
+          "type": "number"
+        },
+        "waardeOpstal": {
+          "type": "number"
+        },
+        "wijk": {
+          "type": "string"
+        },
+        "energielabel": {
+          "type": "string"
+        },
+        "energieverbruik": {
+          "type": "integer",
+          "description": "jaarlijks energieverbruik in Kwh"
+        },
+        "energiekosten": {
+          "type": "number",
+          "description": "Jaarlijkse energiekosten"
+        },
+        "CO2Uitstoot": {
+          "type": "integer",
+          "description": "Jaarlijkse CO2 uitstoot in ton CO2-e"
+        },
+        "jaarLaatsteRenovatie": {
+          "type": "integer"
+        },
+        "aantalRioleringen": {
+          "type": "integer"
+        },
+        "oppervlakteKantoor": {
+          "type": "integer"
+        },
+        "conditiescore": {
+          "type": "string"
+        },
+        "aantalParkeerplaatsen": {
+          "type": "integer"
+        },
+        "verkoopbaarheid": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "afgesprokenConditiescore": {
+          "type": "string"
+        },
+        "kostenplaats": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "bovenliggendNiveau": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "bestemmingsplan": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "locatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "bouwjaar": {
+          "type": "integer"
+        },
+        "objectstatuscode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "objectstatus": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "objecttypecode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "portefeuillecode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "bovenliggendNiveaucode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "hoofdstuk": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "foto": {
+          "type": "string",
+          "contentEncoding": "base64"
+        },
+        "toelichting": {
+          "type": "string"
+        },
+        "datumEigendom": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumVerkoop": {
+          "type": "string",
+          "format": "date"
+        },
+        "bouwwerk": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "brutoVloeroppervlakte": {
+          "type": "integer"
+        },
+        "verhuurbaarVloeroppervlak": {
+          "type": "integer"
+        }
+      }
+    },
+    "Werkbon": {
+      "title": "Werkbon",
+      "description": "Document waarin een heoveelheid werk is beschreven",
+      "type": "object",
+      "properties": {}
+    },
+    "Aanbesteding": {
+      "title": "Aanbesteding",
+      "description": "Kan een (enkel of meervoudige) onderhandse aanbesteding, of een nationale of Europese aanbesteding",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "tendernedKenmerk": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "volgendeSluiting": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "type": {
+          "type": "string"
+        },
+        "procedure": {
+          "type": "string"
+        },
+        "digitaal": {
+          "type": "boolean"
+        },
+        "referentienummer": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumPublicatie": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "scoreMaximaal": {
+          "type": "integer"
+        }
+      }
+    },
+    "Leverancier": {
+      "title": "Leverancier",
+      "description": "Een niet-natuurlijk persoon die een product of dienst levert aan de organisatie",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Rechtspersoon": {
+      "title": "Rechtspersoon",
+      "description": "Een NATUURLIJK PERSOON of een NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "adresBinnenland": {
+          "type": "string",
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is."
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 149,
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is in het buitenland."
+        },
+        "rekeningnummer": {
+          "type": "string",
+          "maxLength": 34,
+          "pattern": "^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$",
+          "description": "Het nummer van een Nederlandse bank/girorekening, zoals dat door een bankinstelling als identificator aan een overeenkomst tussen de bank en een of meer subjecten wordt toegekend, op basis waarvan het SUBJECT in de regel financieel communiceert."
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Elektronisch postadres waaronder het subject in de regel bereikbaar is."
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 17,
+          "description": "De unieke identificatie van het SUBJECT"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De benaming van het SUBJECT"
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Bron: Handelsregister"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Telefoonnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "adresCorrespondentie": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "postbus of antwoordnummer"
+        }
+      }
+    }
+  }
+}

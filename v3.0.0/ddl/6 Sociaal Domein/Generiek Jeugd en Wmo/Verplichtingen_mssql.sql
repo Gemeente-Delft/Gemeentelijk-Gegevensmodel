@@ -1,167 +1,168 @@
-CREATE TABLE [HOOFDREKENING] (
-    [HOOFDREKENING_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [NUMMER] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(200),
-    [PIAHOOFCATEGORIEOMSCHRIJVING] VARCHAR(80),
-    [PIAHOOFDCATEGORIECODE] VARCHAR(20),
-    [SUBCODE] VARCHAR(20),
-    [SUBCODEOMSCHRIJVING] VARCHAR(80),
-    [VALT_BINNEN_HOOFDREKENING_ID] INT
+CREATE TABLE [beschikte_voorziening] (
+    [beschikte_voorziening_id] INT PRIMARY KEY,
+    [code] NVARCHAR(20),
+    [datum_einde] DATE,
+    [datum_einde_oorspronkelijk] DATE,
+    [datum_start] DATE,
+    [eenheid] NVARCHAR(255),
+    [frequentie] NVARCHAR(255),
+    [leveringsvorm] NVARCHAR(255),
+    [omvang] INT,
+    [reden_einde] NVARCHAR(100),
+    [status] NVARCHAR(50),
+    [wet] NVARCHAR(255)
 );
 
-CREATE TABLE [BESCHIKTE_VOORZIENING] (
-    [BESCHIKTE_VOORZIENING_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(20),
-    [DATUMEINDE] DATE,
-    [DATUMEINDEOORSPRONKELIJK] DATE,
-    [DATUMSTART] DATE,
-    [EENHEID] VARCHAR(255),
-    [FREQUENTIE] VARCHAR(255),
-    [LEVERINGSVORM] VARCHAR(255),
-    [OMVANG] INT,
-    [REDENEINDE] DATE,
-    [STATUS] VARCHAR(50),
-    [WET] VARCHAR(255)
+CREATE TABLE [client] (
+    [client_id] INT PRIMARY KEY,
+    [code] NVARCHAR(80),
+    [gezagsdrager_gekend] BIT,
+    [juridische_status] NVARCHAR(80),
+    [wettelijke_vertegenwoordiging] NVARCHAR(80)
 );
 
-CREATE TABLE [CLIENT] (
-    [CLIENT_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(80),
-    [GEZAGSDRAGERGEKEND] BIT,
-    [JURIDISCHESTATUS] VARCHAR(80),
-    [WETTELIJKEVERTEGENWOORDIGING] VARCHAR(80)
+CREATE TABLE [hoofdrekening] (
+    [hoofdrekening_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [nummer] NVARCHAR(8),
+    [omschrijving] NVARCHAR(200),
+    [pia_hoofcategorie_omschrijving] NVARCHAR(80),
+    [pia_hoofdcategorie_code] NVARCHAR(20),
+    [subcode] NVARCHAR(20),
+    [subcode_omschrijving] NVARCHAR(80),
+    [valt_binnen_hoofdrekening_id] INT
 );
 
-CREATE TABLE [LEVERANCIER] (
-    [LEVERANCIER_ID] INT PRIMARY KEY,
-    [AGBCODE] VARCHAR(255),
-    [LEVERANCIERSCODE] VARCHAR(255),
-    [NAAM] VARCHAR(200),
-    [SOORTLEVERANCIER] VARCHAR(80),
-    [SOORTLEVERANCIERCODE] VARCHAR(255)
+CREATE TABLE [inkooporder] (
+    [inkooporder_id] INT PRIMARY KEY,
+    [artikelcode] NVARCHAR(80),
+    [betaling_meerdere_jaren] BIT,
+    [betreft] NVARCHAR(40),
+    [datum_einde] DATE,
+    [datum_ingediend] DATE,
+    [datum_start] DATE,
+    [gerelateerd_inkooporder_id] INT,
+    [goederencode] NVARCHAR(80),
+    [omschrijving] NVARCHAR(140),
+    [oorspronkelijk_inkooporder_id] INT,
+    [ordernummer] NVARCHAR(8),
+    [saldo] DECIMAL(10,2),
+    [totaal_netto_bedrag] DECIMAL(10,2),
+    [wijze_van_aanbesteden] NVARCHAR(40)
 );
 
-CREATE TABLE [INKOOPORDER] (
-    [INKOOPORDER_ID] INT PRIMARY KEY,
-    [ARTIKELCODE] VARCHAR(80),
-    [BETALINGMEERDEREJAREN] BIT,
-    [BETREFT] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGEDIEND] DATE,
-    [DATUMSTART] DATE,
-    [GERELATEERD_INKOOPORDER_ID] INT,
-    [GOEDERENCODE] VARCHAR(80),
-    [OMSCHRIJVING] VARCHAR(255),
-    [OORSPRONKELIJK_INKOOPORDER_ID] INT,
-    [ORDERNUMMER] VARCHAR(255),
-    [SALDO] VARCHAR(255),
-    [TOTAALNETTOBEDRAG] DECIMAL(10,2),
-    [WIJZEVANAANBESTEDEN] VARCHAR(255)
+CREATE TABLE [kostenplaats] (
+    [kostenplaats_id] INT PRIMARY KEY,
+    [btw_code] NVARCHAR(40),
+    [btw_omschrijving] NVARCHAR(80),
+    [indicatie_hulpkostenplaats] BIT,
+    [kostenplaatssoort_code] NVARCHAR(20),
+    [kostenplaatssoort_omschrijving] NVARCHAR(80),
+    [kostenplaatstype_code] NVARCHAR(20),
+    [kostenplaatstype_omschrijving] NVARCHAR(80),
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(200)
 );
 
-CREATE TABLE [KOSTENPLAATS] (
-    [KOSTENPLAATS_ID] INT PRIMARY KEY,
-    [BTWCODE] VARCHAR(255),
-    [BTWOMSCHRIJVING] VARCHAR(80),
-    [KOSTENPLAATSSOORTCODE] DECIMAL(10,2),
-    [KOSTENPLAATSSOORTOMSCHRIJVING] DECIMAL(10,2),
-    [KOSTENPLAATSTYPECODE] DECIMAL(10,2),
-    [KOSTENPLAATSTYPEOMSCHRIJVING] DECIMAL(10,2),
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] VARCHAR(200)
+CREATE TABLE [leverancier] (
+    [leverancier_id] INT PRIMARY KEY,
+    [agb_code] NVARCHAR(40),
+    [leverancierscode] NVARCHAR(8),
+    [naam] NVARCHAR(200),
+    [soort_leverancier] NVARCHAR(80),
+    [soort_leverancier_code] NVARCHAR(8)
 );
 
-CREATE TABLE [AOM_AANVRAAGWMOJEUGD] (
-    [AOM_AANVRAAGWMOJEUGD_ID] INT PRIMARY KEY,
-    [CLIENTREACTIE] VARCHAR(100),
-    [DATUMBESCHIKKING] DATE,
-    [DATUMEERSTEAFSPRAAK] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMPLANVASTGESTELD] DATE,
-    [DATUMSTARTAANVRAAG] DATE,
-    [DESKUNDIGHEID] VARCHAR(50),
-    [DOORLOOPMETHODIEK] VARCHAR(50),
-    [HEEFT_CLIENT_ID] INT,
-    [MAXIMALEDOORLOOPTIJD] DATETIME2,
-    [REDENAFSLUITING] VARCHAR(50)
+CREATE TABLE [aom_aanvraag_wmo_jeugd] (
+    [aom_aanvraag_wmo_jeugd_id] INT PRIMARY KEY,
+    [client_reactie] NVARCHAR(100),
+    [datum_beschikking] DATE,
+    [datum_eerste_afspraak] DATE,
+    [datum_einde] DATE,
+    [datum_plan_vastgesteld] DATE,
+    [datum_start_aanvraag] DATE,
+    [deskundigheid] NVARCHAR(50),
+    [doorloopmethodiek] NVARCHAR(50),
+    [heeft_client_id] INT,
+    [maximale_doorlooptijd] NVARCHAR(20),
+    [reden_afsluiting] NVARCHAR(50)
 );
 
-CREATE TABLE [VERPLICHTING_WMO_JEUGD] (
-    [INKOOPORDER_ID] INT PRIMARY KEY,
-    [AOM_AANVRAAGWMOJEUGD_ID] INT,
-    [BESCHIKTE_VOORZIENING_ID] INT,
-    [BUDGETSOORT] INT,
-    [BUDGETSOORTGROEP] INT,
-    [EINDDATUMGEPLAND] DATE,
-    [FEITELIJKE_EINDDATUM] DATE,
-    [HEEFT_CLIENT_ID] INT,
-    [JAAR] INT,
-    [PERIODICITEIT] INT,
-    [VERPLICHTINGSOORT] INT,
-    [VERPLICHTING_AAN_LEVERANCIER_ID] INT
+CREATE TABLE [kp_inkprdr_hfdrknng] (
+    [kp_inkprdr_hfdrknng_id] INT PRIMARY KEY,
+    [inkooporder_id] INT,
+    [hoofdrekening_id] INT
 );
 
-CREATE TABLE [KP_INKPRDR_HFDRKNNG] (
-    [KP_INKPRDR_HFDRKNNG_ID] INT PRIMARY KEY,
-    [INKOOPORDER_ID] INT,
-    [HOOFDREKENING_ID] INT
+CREATE TABLE [kp_hfdrknng_kstnplts] (
+    [kp_hfdrknng_kstnplts_id] INT PRIMARY KEY,
+    [hoofdrekening_id] INT,
+    [kostenplaats_id] INT
 );
 
-CREATE TABLE [KP_KSTNPLTS_INKPRDR] (
-    [KP_KSTNPLTS_INKPRDR_ID] INT PRIMARY KEY,
-    [KOSTENPLAATS_ID] INT,
-    [INKOOPORDER_ID] INT
+CREATE TABLE [kp_kstnplts_inkprdr] (
+    [kp_kstnplts_inkprdr_id] INT PRIMARY KEY,
+    [kostenplaats_id] INT,
+    [inkooporder_id] INT
 );
 
-CREATE TABLE [KP_HFDRKNNG_KSTNPLTS] (
-    [KP_HFDRKNNG_KSTNPLTS_ID] INT PRIMARY KEY,
-    [HOOFDREKENING_ID] INT,
-    [KOSTENPLAATS_ID] INT
+CREATE TABLE [verplichting_wmo_jeugd] (
+    [inkooporder_id] INT PRIMARY KEY,
+    [aom_aanvraag_wmo_jeugd_id] INT,
+    [beschikte_voorziening_id] INT,
+    [budgetsoort] INT,
+    [budgetsoortgroep] INT,
+    [einddatumgepland] DATE,
+    [feitelijke_einddatum] DATE,
+    [heeft_client_id] INT,
+    [jaar] INT,
+    [periodiciteit] INT,
+    [verplichtingsoort] INT,
+    [verplichting_aan_leverancier_id] INT
 );
 
-ALTER TABLE [VERPLICHTING_WMO_JEUGD] ADD CONSTRAINT FK_VERPLICHTING_WMO_JEUGD_GEN_INKOOPORDER FOREIGN KEY ([INKOOPORDER_ID]) REFERENCES [INKOOPORDER] ([INKOOPORDER_ID]);
--- Generalization to INKOOPORDER
+ALTER TABLE [verplichting_wmo_jeugd] ADD CONSTRAINT fk_verplichting_wmo_jeugd_gen_inkooporder FOREIGN KEY ([inkooporder_id]) REFERENCES [inkooporder] ([inkooporder_id]);
+-- Generalization to inkooporder
 
-ALTER TABLE [KP_KSTNPLTS_INKPRDR] ADD CONSTRAINT FK_KP_KSTNPLTS_INKPRDR_1 FOREIGN KEY ([KOSTENPLAATS_ID]) REFERENCES [KOSTENPLAATS] ([KOSTENPLAATS_ID]);
--- KOSTENPLAATS (many-to-many junction, Connector_ID: 492)
+ALTER TABLE [kp_kstnplts_inkprdr] ADD CONSTRAINT fk_kp_kstnplts_inkprdr_1 FOREIGN KEY ([kostenplaats_id]) REFERENCES [kostenplaats] ([kostenplaats_id]);
+-- kostenplaats (many-to-many junction, Connector_ID: 11280)
 
-ALTER TABLE [KP_KSTNPLTS_INKPRDR] ADD CONSTRAINT FK_KP_KSTNPLTS_INKPRDR_2 FOREIGN KEY ([INKOOPORDER_ID]) REFERENCES [INKOOPORDER] ([INKOOPORDER_ID]);
--- INKOOPORDER (many-to-many junction, Connector_ID: 492)
+ALTER TABLE [kp_kstnplts_inkprdr] ADD CONSTRAINT fk_kp_kstnplts_inkprdr_2 FOREIGN KEY ([inkooporder_id]) REFERENCES [inkooporder] ([inkooporder_id]);
+-- inkooporder (many-to-many junction, Connector_ID: 11280)
 
-ALTER TABLE [KP_INKPRDR_HFDRKNNG] ADD CONSTRAINT FK_KP_INKPRDR_HFDRKNNG_1 FOREIGN KEY ([INKOOPORDER_ID]) REFERENCES [INKOOPORDER] ([INKOOPORDER_ID]);
--- INKOOPORDER (many-to-many junction, Connector_ID: 499)
+ALTER TABLE [kp_inkprdr_hfdrknng] ADD CONSTRAINT fk_kp_inkprdr_hfdrknng_1 FOREIGN KEY ([inkooporder_id]) REFERENCES [inkooporder] ([inkooporder_id]);
+-- inkooporder (many-to-many junction, Connector_ID: 11287)
 
-ALTER TABLE [KP_INKPRDR_HFDRKNNG] ADD CONSTRAINT FK_KP_INKPRDR_HFDRKNNG_2 FOREIGN KEY ([HOOFDREKENING_ID]) REFERENCES [HOOFDREKENING] ([HOOFDREKENING_ID]);
--- HOOFDREKENING (many-to-many junction, Connector_ID: 499)
+ALTER TABLE [kp_inkprdr_hfdrknng] ADD CONSTRAINT fk_kp_inkprdr_hfdrknng_2 FOREIGN KEY ([hoofdrekening_id]) REFERENCES [hoofdrekening] ([hoofdrekening_id]);
+-- hoofdrekening (many-to-many junction, Connector_ID: 11287)
 
-ALTER TABLE [KP_HFDRKNNG_KSTNPLTS] ADD CONSTRAINT FK_KP_HFDRKNNG_KSTNPLTS_1 FOREIGN KEY ([HOOFDREKENING_ID]) REFERENCES [HOOFDREKENING] ([HOOFDREKENING_ID]);
--- HOOFDREKENING (many-to-many junction, Connector_ID: 505)
+ALTER TABLE [kp_hfdrknng_kstnplts] ADD CONSTRAINT fk_kp_hfdrknng_kstnplts_1 FOREIGN KEY ([hoofdrekening_id]) REFERENCES [hoofdrekening] ([hoofdrekening_id]);
+-- hoofdrekening (many-to-many junction, Connector_ID: 11293)
 
-ALTER TABLE [KP_HFDRKNNG_KSTNPLTS] ADD CONSTRAINT FK_KP_HFDRKNNG_KSTNPLTS_2 FOREIGN KEY ([KOSTENPLAATS_ID]) REFERENCES [KOSTENPLAATS] ([KOSTENPLAATS_ID]);
--- KOSTENPLAATS (many-to-many junction, Connector_ID: 505)
+ALTER TABLE [kp_hfdrknng_kstnplts] ADD CONSTRAINT fk_kp_hfdrknng_kstnplts_2 FOREIGN KEY ([kostenplaats_id]) REFERENCES [kostenplaats] ([kostenplaats_id]);
+-- kostenplaats (many-to-many junction, Connector_ID: 11293)
 
-ALTER TABLE [INKOOPORDER] ADD CONSTRAINT FK_INKOOPORDER_OORSPRONKELIJK FOREIGN KEY ([OORSPRONKELIJK_INKOOPORDER_ID]) REFERENCES [INKOOPORDER] ([INKOOPORDER_ID]);
--- OORSPRONKELIJK (0..1 to 0..1, Connector_ID: 493)
+ALTER TABLE [inkooporder] ADD CONSTRAINT fk_inkooporder_oorspronkelijk FOREIGN KEY ([oorspronkelijk_inkooporder_id]) REFERENCES [inkooporder] ([inkooporder_id]);
+-- oorspronkelijk (0..1 to 0..1, Connector_ID: 11281)
 
-ALTER TABLE [INKOOPORDER] ADD CONSTRAINT FK_INKOOPORDER_GERELATEERD FOREIGN KEY ([GERELATEERD_INKOOPORDER_ID]) REFERENCES [INKOOPORDER] ([INKOOPORDER_ID]);
--- GERELATEERD (0..1 to 0..*, Connector_ID: 494)
+ALTER TABLE [inkooporder] ADD CONSTRAINT fk_inkooporder_gerelateerd FOREIGN KEY ([gerelateerd_inkooporder_id]) REFERENCES [inkooporder] ([inkooporder_id]);
+-- gerelateerd (0..1 to 0..*, Connector_ID: 11282)
 
-ALTER TABLE [HOOFDREKENING] ADD CONSTRAINT FK_HOOFDREKENING_VALT_BINNEN FOREIGN KEY ([VALT_BINNEN_HOOFDREKENING_ID]) REFERENCES [HOOFDREKENING] ([HOOFDREKENING_ID]);
--- VALT_BINNEN (1 to 0..*, Connector_ID: 504)
+ALTER TABLE [hoofdrekening] ADD CONSTRAINT fk_hoofdrekening_valt_binnen FOREIGN KEY ([valt_binnen_hoofdrekening_id]) REFERENCES [hoofdrekening] ([hoofdrekening_id]);
+-- valt_binnen (1 to 0..*, Connector_ID: 11292)
 
-ALTER TABLE [VERPLICHTING_WMO_JEUGD] ADD CONSTRAINT FK_VERPLICHTING_WMO_JEUGD_VERPLICHTING_AAN FOREIGN KEY ([VERPLICHTING_AAN_LEVERANCIER_ID]) REFERENCES [LEVERANCIER] ([LEVERANCIER_ID]);
--- VERPLICHTING_AAN (1 to 0..1, Connector_ID: 1035)
+ALTER TABLE [verplichting_wmo_jeugd] ADD CONSTRAINT fk_verplichting_wmo_jeugd_verplichting_aan FOREIGN KEY ([verplichting_aan_leverancier_id]) REFERENCES [leverancier] ([leverancier_id]);
+-- verplichting_aan (1 to 0..1, Connector_ID: 11966)
 
-ALTER TABLE [VERPLICHTING_WMO_JEUGD] ADD CONSTRAINT FK_VERPLICHTING_WMO_JEUGD_HEEFT FOREIGN KEY ([HEEFT_CLIENT_ID]) REFERENCES [CLIENT] ([CLIENT_ID]);
--- HEEFT (1 to 0..1, Connector_ID: 1036)
+ALTER TABLE [verplichting_wmo_jeugd] ADD CONSTRAINT fk_verplichting_wmo_jeugd_heeft FOREIGN KEY ([heeft_client_id]) REFERENCES [client] ([client_id]);
+-- heeft (1 to 0..1, Connector_ID: 11967)
 
-ALTER TABLE [VERPLICHTING_WMO_JEUGD] ADD CONSTRAINT FK_VERPLICHTING_WMO_JEUGD_BESCHIKTE_VOORZIENING FOREIGN KEY ([BESCHIKTE_VOORZIENING_ID]) REFERENCES [BESCHIKTE_VOORZIENING] ([BESCHIKTE_VOORZIENING_ID]);
--- unnamed (1 to 0..1, Connector_ID: 1057)
+ALTER TABLE [verplichting_wmo_jeugd] ADD CONSTRAINT fk_verplichting_wmo_jeugd_beschikte_voorziening FOREIGN KEY ([beschikte_voorziening_id]) REFERENCES [beschikte_voorziening] ([beschikte_voorziening_id]);
+-- unnamed (1 to 0..1, Connector_ID: 11988)
 
-ALTER TABLE [VERPLICHTING_WMO_JEUGD] ADD CONSTRAINT FK_VERPLICHTING_WMO_JEUGD_AOM_AANVRAAGWMOJEUGD FOREIGN KEY ([AOM_AANVRAAGWMOJEUGD_ID]) REFERENCES [AOM_AANVRAAGWMOJEUGD] ([AOM_AANVRAAGWMOJEUGD_ID]);
--- unnamed (1 to 0..1, Connector_ID: 1077)
+ALTER TABLE [verplichting_wmo_jeugd] ADD CONSTRAINT fk_verplichting_wmo_jeugd_aom_aanvraag_wmo_jeugd FOREIGN KEY ([aom_aanvraag_wmo_jeugd_id]) REFERENCES [aom_aanvraag_wmo_jeugd] ([aom_aanvraag_wmo_jeugd_id]);
+-- unnamed (1 to 0..1, Connector_ID: 12008)
 
-ALTER TABLE [AOM_AANVRAAGWMOJEUGD] ADD CONSTRAINT FK_AOM_AANVRAAGWMOJEUGD_HEEFT FOREIGN KEY ([HEEFT_CLIENT_ID]) REFERENCES [CLIENT] ([CLIENT_ID]);
--- HEEFT (0..* to 1, Connector_ID: 1079)
+ALTER TABLE [aom_aanvraag_wmo_jeugd] ADD CONSTRAINT fk_aom_aanvraag_wmo_jeugd_heeft FOREIGN KEY ([heeft_client_id]) REFERENCES [client] ([client_id]);
+-- heeft (0..* to 1, Connector_ID: 12010)
 

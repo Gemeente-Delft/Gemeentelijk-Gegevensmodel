@@ -1,64 +1,64 @@
-CREATE TABLE [LOCATIE] (
-    [LOCATIE_ID] INT PRIMARY KEY,
-    [HOOGTE] INT,
-    [NAAM] VARCHAR(200),
-    [NEN3610ID] VARCHAR(80)
+CREATE TABLE [locatie] (
+    [locatie_id] INT PRIMARY KEY,
+    [hoogte] INT,
+    [naam] NVARCHAR(200),
+    [nen3610_id] NVARCHAR(80)
 );
 
-CREATE TABLE [PUNT] (
-    [LOCATIE_ID] INT PRIMARY KEY,
-    [PUNTLOCATIE] VARCHAR(255)
+CREATE TABLE [gebiedengroep] (
+    [locatie_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [GEBIED] (
-    [LOCATIE_ID] INT PRIMARY KEY,
-    [GEBIEDSAANDUIDING] VARCHAR(255)
+CREATE TABLE [lijnengroep] (
+    [locatie_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [LIJN] (
-    [LOCATIE_ID] INT PRIMARY KEY,
-    [LIJNLOCATIE] VARCHAR(255)
+CREATE TABLE [puntengroep] (
+    [locatie_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [PUNTENGROEP] (
-    [LOCATIE_ID] INT PRIMARY KEY,
-    [OMVAT_PUNT_ID] INT
+CREATE TABLE [gebied] (
+    [locatie_id] INT PRIMARY KEY,
+    [gebieds_aanduiding] GEOMETRY,
+    [omvat_gebiedengroep_id] INT
 );
 
-CREATE TABLE [GEBIEDENGROEP] (
-    [LOCATIE_ID] INT PRIMARY KEY,
-    [OMVAT_GEBIED_ID] INT
+CREATE TABLE [lijn] (
+    [locatie_id] INT PRIMARY KEY,
+    [lijn_locatie] GEOMETRY,
+    [omvat_lijnengroep_id] INT
 );
 
-CREATE TABLE [LIJNENGROEP] (
-    [LOCATIE_ID] INT PRIMARY KEY,
-    [OMVAT_LIJN_ID] INT
+CREATE TABLE [punt] (
+    [locatie_id] INT PRIMARY KEY,
+    [omvat_puntengroep_id] INT,
+    [punt_locatie] GEOMETRY
 );
 
-ALTER TABLE [GEBIED] ADD CONSTRAINT FK_GEBIED_GEN_LOCATIE FOREIGN KEY ([LOCATIE_ID]) REFERENCES [LOCATIE] ([LOCATIE_ID]);
--- Generalization to LOCATIE
+ALTER TABLE [gebied] ADD CONSTRAINT fk_gebied_gen_locatie FOREIGN KEY ([locatie_id]) REFERENCES [locatie] ([locatie_id]);
+-- Generalization to locatie
 
-ALTER TABLE [PUNT] ADD CONSTRAINT FK_PUNT_GEN_LOCATIE FOREIGN KEY ([LOCATIE_ID]) REFERENCES [LOCATIE] ([LOCATIE_ID]);
--- Generalization to LOCATIE
+ALTER TABLE [gebiedengroep] ADD CONSTRAINT fk_gebiedengroep_gen_locatie FOREIGN KEY ([locatie_id]) REFERENCES [locatie] ([locatie_id]);
+-- Generalization to locatie
 
-ALTER TABLE [PUNTENGROEP] ADD CONSTRAINT FK_PUNTENGROEP_GEN_LOCATIE FOREIGN KEY ([LOCATIE_ID]) REFERENCES [LOCATIE] ([LOCATIE_ID]);
--- Generalization to LOCATIE
+ALTER TABLE [lijn] ADD CONSTRAINT fk_lijn_gen_locatie FOREIGN KEY ([locatie_id]) REFERENCES [locatie] ([locatie_id]);
+-- Generalization to locatie
 
-ALTER TABLE [GEBIEDENGROEP] ADD CONSTRAINT FK_GEBIEDENGROEP_GEN_LOCATIE FOREIGN KEY ([LOCATIE_ID]) REFERENCES [LOCATIE] ([LOCATIE_ID]);
--- Generalization to LOCATIE
+ALTER TABLE [lijnengroep] ADD CONSTRAINT fk_lijnengroep_gen_locatie FOREIGN KEY ([locatie_id]) REFERENCES [locatie] ([locatie_id]);
+-- Generalization to locatie
 
-ALTER TABLE [LIJNENGROEP] ADD CONSTRAINT FK_LIJNENGROEP_GEN_LOCATIE FOREIGN KEY ([LOCATIE_ID]) REFERENCES [LOCATIE] ([LOCATIE_ID]);
--- Generalization to LOCATIE
+ALTER TABLE [punt] ADD CONSTRAINT fk_punt_gen_locatie FOREIGN KEY ([locatie_id]) REFERENCES [locatie] ([locatie_id]);
+-- Generalization to locatie
 
-ALTER TABLE [LIJN] ADD CONSTRAINT FK_LIJN_GEN_LOCATIE FOREIGN KEY ([LOCATIE_ID]) REFERENCES [LOCATIE] ([LOCATIE_ID]);
--- Generalization to LOCATIE
+ALTER TABLE [puntengroep] ADD CONSTRAINT fk_puntengroep_gen_locatie FOREIGN KEY ([locatie_id]) REFERENCES [locatie] ([locatie_id]);
+-- Generalization to locatie
 
-ALTER TABLE [LIJNENGROEP] ADD CONSTRAINT FK_LIJNENGROEP_OMVAT FOREIGN KEY ([OMVAT_LIJN_ID]) REFERENCES [LOCATIE] ([LOCATIE_ID]);
--- OMVAT (0..1 to 0..*, Connector_ID: 2205)
+ALTER TABLE [punt] ADD CONSTRAINT fk_punt_omvat FOREIGN KEY ([omvat_puntengroep_id]) REFERENCES [puntengroep] ([locatie_id]);
+-- omvat (0..1 to 1..*, Connector_ID: 11082)
 
-ALTER TABLE [PUNTENGROEP] ADD CONSTRAINT FK_PUNTENGROEP_OMVAT FOREIGN KEY ([OMVAT_PUNT_ID]) REFERENCES [LOCATIE] ([LOCATIE_ID]);
--- OMVAT (0..1 to 1..*, Connector_ID: 2225)
+ALTER TABLE [lijn] ADD CONSTRAINT fk_lijn_omvat FOREIGN KEY ([omvat_lijnengroep_id]) REFERENCES [lijnengroep] ([locatie_id]);
+-- omvat (0..1 to 0..*, Connector_ID: 11085)
 
-ALTER TABLE [GEBIEDENGROEP] ADD CONSTRAINT FK_GEBIEDENGROEP_OMVAT FOREIGN KEY ([OMVAT_GEBIED_ID]) REFERENCES [LOCATIE] ([LOCATIE_ID]);
--- OMVAT (0..1 to 1..*, Connector_ID: 2226)
+ALTER TABLE [gebied] ADD CONSTRAINT fk_gebied_omvat FOREIGN KEY ([omvat_gebiedengroep_id]) REFERENCES [gebiedengroep] ([locatie_id]);
+-- omvat (0..1 to 1..*, Connector_ID: 11088)
 

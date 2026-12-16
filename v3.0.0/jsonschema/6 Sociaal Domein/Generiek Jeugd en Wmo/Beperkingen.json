@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Beperkingen",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Beperkingen",
+  "$defs": {
+    "Beperking": {
+      "title": "Beperking",
+      "description": "Een stoornis of conditie ‚ lichamelijk, zintuiglijk en-of geestelijk ‚ die een normaal maatschappelijk functioneren belemmert en nadelige sociale gevolgen met zich meebrengt.",
+      "type": "object",
+      "properties": {
+        "duur": {
+          "type": "integer"
+        },
+        "categorie": {
+          "type": "integer"
+        },
+        "commentaar": {
+          "type": "integer"
+        },
+        "wet": {
+          "type": "string"
+        }
+      }
+    },
+    "Beperkingscategorie": {
+      "title": "Beperkingscategorie",
+      "description": "Een categorisering van beperkingen",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "wet": {
+          "type": "string"
+        }
+      }
+    },
+    "Beperkingscore": {
+      "title": "Beperkingscore",
+      "description": "Getalsmatige duiding van een beperking",
+      "type": "object",
+      "properties": {
+        "score": {
+          "type": "integer"
+        },
+        "commentaar": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "wet": {
+          "type": "string"
+        }
+      }
+    },
+    "Beperkingscoresoort": {
+      "title": "Beperkingscoresoort",
+      "description": "Typering van beperkingscores",
+      "type": "object",
+      "properties": {
+        "vraag": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "wet": {
+          "type": "string"
+        }
+      }
+    },
+    "Beschikking": {
+      "title": "Beschikking",
+      "description": "In het bestuursrecht: Een beslissing van een overheidsorgaan in een concreet geval, bijvoorbeeld het verlenen van een bouwvergunning. In het civiele recht: een rechterlijke uitspraak in een procedure die begint met een verzoekschrift.",
+      "type": "object",
+      "properties": {
+        "datumAfgifte": {
+          "type": "string",
+          "format": "date"
+        },
+        "code": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "grondslagen": {
+          "type": "integer"
+        },
+        "commentaar": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "wet": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

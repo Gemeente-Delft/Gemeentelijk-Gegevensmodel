@@ -1,59 +1,63 @@
-CREATE TABLE [INCIDENT] (
-    [INCIDENT_ID] INT PRIMARY KEY,
-    [DATUMTIJDTOT] DATETIME2,
-    [DATUMTIJDVANAF] DATETIME2,
-    [LOCATIE] VARCHAR(255),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [SOORT] VARCHAR(255),
-    [TOELICHTING] NVARCHAR(MAX)
+CREATE TABLE [aanvraag_of_melding] (
+    [aanvraag_of_melding_id] INT PRIMARY KEY,
+    [afgehandeld] BIT,
+    [categorie] NVARCHAR(200),
+    [categoriecode] NVARCHAR(80),
+    [datum_aanmaak] DATE,
+    [datum_afhandeling] DATE,
+    [datum_begin_status] DATE,
+    [datum_eerste_reactie] DATETIME2,
+    [datum_einde_status] DATE,
+    [datum_norm_afhandeling] DATETIME2,
+    [hoofdcategorie] NVARCHAR(80),
+    [hoofdcategoriecode] NVARCHAR(80),
+    [identificatie] NVARCHAR(40),
+    [indicatie_hoge_prioriteit] BIT,
+    [kanaal] NVARCHAR(80),
+    [onderwerp] NVARCHAR(200),
+    [onderwerpcode] NVARCHAR(80),
+    [resultaat] NVARCHAR(80),
+    [soort] NVARCHAR(80),
+    [status] NVARCHAR(80),
+    [statuscode] NVARCHAR(80),
+    [status_volgorde] NVARCHAR(80),
+    [subcategorie] NVARCHAR(200),
+    [subcategoriecode] NVARCHAR(80)
 );
 
-CREATE TABLE [AANVRAAGOFMELDING] (
-    [AANVRAAGOFMELDING_ID] INT PRIMARY KEY,
-    [AFGEHANDELD] BIT,
-    [CATEGORIE] VARCHAR(200),
-    [CATEGORIECODE] VARCHAR(80),
-    [DATUMAANMAAK] DATE,
-    [DATUMAFHANDELING] DATE,
-    [DATUMBEGINSTATUS] DATE,
-    [DATUMEINDESTATUS] DATE,
-    [HOOFDCATEGORIE] VARCHAR(80),
-    [HOOFDCATEGORIECODE] VARCHAR(80),
-    [IDENTIFICATIE] VARCHAR(255),
-    [KANAAL] VARCHAR(80),
-    [ONDERWERP] VARCHAR(200),
-    [ONDERWERPCODE] VARCHAR(80),
-    [SOORT] VARCHAR(80),
-    [STATUS] VARCHAR(80),
-    [STATUSCODE] VARCHAR(80),
-    [STATUSVOLGORDE] VARCHAR(80),
-    [SUBCATEGORIE] VARCHAR(200),
-    [SUBCATEGORIECODE] VARCHAR(80)
+CREATE TABLE [zorgmelding] (
+    [aanvraag_of_melding_id] INT PRIMARY KEY,
+    [nadere_omschrijving] NVARCHAR(MAX),
+    [omschrijving] NVARCHAR(MAX),
+    [terugkoppeling_gewenst] BIT,
+    [verzoek] NVARCHAR(255),
+    [zorgmeldingsoort] INT
 );
 
-CREATE TABLE [ZORGELIJKE_SITUATIE] (
-    [ZORGELIJKE_SITUATIE_ID] INT PRIMARY KEY,
-    [BERUST_OP_INCIDENT_ID] INT,
-    [NADEREOMSCHRIJVING] NVARCHAR(MAX),
-    [SITIUATIESCHETS] NVARCHAR(MAX)
+CREATE TABLE [zorgelijke_situatie] (
+    [zorgelijke_situatie_id] INT PRIMARY KEY,
+    [naar_aanleiding_van_zorgmelding_id] INT,
+    [nadere_omschrijving] NVARCHAR(MAX),
+    [sitiuatieschets] NVARCHAR(MAX)
 );
 
-CREATE TABLE [ZORGMELDING] (
-    [AANVRAAGOFMELDING_ID] INT PRIMARY KEY,
-    [NAAR_AANLEIDING_VAN_ZORGELIJKE_SITUATIE_ID] INT,
-    [NADEREOMSCHRIJVING] NVARCHAR(MAX),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [TERUGKOPPELINGGEWENST] BIT,
-    [VERZOEK] VARCHAR(255),
-    [ZORGMELDINGSOORT] INT
+CREATE TABLE [incident] (
+    [incident_id] INT PRIMARY KEY,
+    [berust_op_zorgelijke_situatie_id] INT,
+    [datum_tijd_tot] DATETIME2,
+    [datumtijd_vanaf] DATETIME2,
+    [locatie] GEOMETRY,
+    [omschrijving] NVARCHAR(MAX),
+    [soort] NVARCHAR(255),
+    [toelichting] NVARCHAR(MAX)
 );
 
-ALTER TABLE [ZORGMELDING] ADD CONSTRAINT FK_ZORGMELDING_GEN_AANVRAAGOFMELDING FOREIGN KEY ([AANVRAAGOFMELDING_ID]) REFERENCES [AANVRAAGOFMELDING] ([AANVRAAGOFMELDING_ID]);
--- Generalization to AANVRAAGOFMELDING
+ALTER TABLE [zorgmelding] ADD CONSTRAINT fk_zorgmelding_gen_aanvraag_of_melding FOREIGN KEY ([aanvraag_of_melding_id]) REFERENCES [aanvraag_of_melding] ([aanvraag_of_melding_id]);
+-- Generalization to aanvraag_of_melding
 
-ALTER TABLE [ZORGMELDING] ADD CONSTRAINT FK_ZORGMELDING_NAAR_AANLEIDING_VAN FOREIGN KEY ([NAAR_AANLEIDING_VAN_ZORGELIJKE_SITUATIE_ID]) REFERENCES [ZORGELIJKE_SITUATIE] ([ZORGELIJKE_SITUATIE_ID]);
--- NAAR_AANLEIDING_VAN (1 to 1..*, Connector_ID: 1006)
+ALTER TABLE [zorgelijke_situatie] ADD CONSTRAINT fk_zorgelijke_situatie_naar_aanleiding_van FOREIGN KEY ([naar_aanleiding_van_zorgmelding_id]) REFERENCES [zorgmelding] ([aanvraag_of_melding_id]);
+-- naar_aanleiding_van (1 to 1..*, Connector_ID: 11800)
 
-ALTER TABLE [ZORGELIJKE_SITUATIE] ADD CONSTRAINT FK_ZORGELIJKE_SITUATIE_BERUST_OP FOREIGN KEY ([BERUST_OP_INCIDENT_ID]) REFERENCES [INCIDENT] ([INCIDENT_ID]);
--- BERUST_OP (1 to 0..*, Connector_ID: 1007)
+ALTER TABLE [incident] ADD CONSTRAINT fk_incident_berust_op FOREIGN KEY ([berust_op_zorgelijke_situatie_id]) REFERENCES [zorgelijke_situatie] ([zorgelijke_situatie_id]);
+-- berust_op (1 to 0..*, Connector_ID: 11801)
 

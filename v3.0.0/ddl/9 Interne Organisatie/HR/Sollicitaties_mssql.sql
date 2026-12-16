@@ -1,108 +1,110 @@
-CREATE TABLE [FUNCTIE] (
-    [FUNCTIE_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(50),
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [SCHAAL] VARCHAR(20),
-    [TAKEN] NVARCHAR(MAX)
+CREATE TABLE [document] (
+    [document_id] INT PRIMARY KEY,
+    [datum_creatie_document] DATE,
+    [datum_ontvangstdocument] DATE,
+    [datum_verzending_document] DATE,
+    [document_auteur] NVARCHAR(200),
+    [document_beschrijving] NVARCHAR(1000),
+    [document_identificatie] NVARCHAR(40),
+    [document_titel] NVARCHAR(200),
+    [vertrouwelijk_aanduiding] NVARCHAR(20)
 );
 
-CREATE TABLE [DOCUMENT] (
-    [DOCUMENT_ID] INT PRIMARY KEY,
-    [COCUMENTBESCHRIJVING] VARCHAR(255),
-    [DATUMCREATIEDOCUMENT] DATE,
-    [DATUMONTVANGSTDOCUMENT] DATE,
-    [DATUMVERZENDINGDOCUMENT] DATE,
-    [DOCUMENTAUTEUR] VARCHAR(200),
-    [DOCUMENTIDENTIFICATIE] VARCHAR(255),
-    [DOCUMENTTITEL] VARCHAR(200),
-    [VERTROUWELIJKAANDUIDING] VARCHAR(20)
+CREATE TABLE [functie] (
+    [functie_id] INT PRIMARY KEY,
+    [code] NVARCHAR(50),
+    [leidinggevend] BIT,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX),
+    [schaal] INT,
+    [taken] NVARCHAR(MAX),
+    [werkomgeving] NVARCHAR(255)
 );
 
-CREATE TABLE [VACATURE] (
-    [VACATURE_ID] INT PRIMARY KEY,
-    [DATUMGESLOTEN] DATE,
-    [DATUMOPENGESTELD] DATE,
-    [DEELTIJD] DATETIME2,
-    [EXTERN] BIT,
-    [INTERN] BIT,
-    [VACATURETEKST_DOCUMENT_ID] INT,
-    [VACATURE_BIJ_FUNCTIE_FUNCTIE_ID] INT,
-    [VASTEDIENST] BIT
+CREATE TABLE [sollicitant] (
+    [sollicitant_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [SOLLICITATIE] (
-    [SOLLICITATIE_ID] INT PRIMARY KEY,
-    [DATUM] DATE,
-    [OP_VACATURE_VACATURE_ID] INT
+CREATE TABLE [werknemer] (
+    [werknemer_id] INT PRIMARY KEY,
+    [geboortedatum] DATE,
+    [naam] NVARCHAR(80),
+    [personeelsdossier_document_id] INT,
+    [voornaam] NVARCHAR(40),
+    [woonplaats] NVARCHAR(50)
 );
 
-CREATE TABLE [SOLLICITANT] (
-    [SOLLICITANT_ID] INT PRIMARY KEY,
-    [SOLLICITEERT_OP_FUNCTIE_SOLLICITATIE_ID] INT
+CREATE TABLE [vacature] (
+    [vacature_id] INT PRIMARY KEY,
+    [datum_gesloten] DATE,
+    [datum_opengesteld] DATE,
+    [deeltijd] BIT,
+    [extern] BIT,
+    [intern] BIT,
+    [vacaturetekst_document_id] INT,
+    [vacature_bij_functie_functie_id] INT,
+    [vastedienst] BIT
 );
 
-CREATE TABLE [WERKNEMER] (
-    [WERKNEMER_ID] INT PRIMARY KEY,
-    [GEBOORTEDATUM] DATE,
-    [NAAM] VARCHAR(80),
-    [PERSONEELSDOSSIER_DOCUMENT_ID] INT,
-    [SOLLICITEERT_SOLLICITATIE_ID] INT,
-    [VOORNAAM] VARCHAR(255),
-    [WOONPLAATS] VARCHAR(50)
+CREATE TABLE [sollicitatie] (
+    [sollicitatie_id] INT PRIMARY KEY,
+    [datum] DATE,
+    [op_vacature_vacature_id] INT,
+    [solliciteert_op_functie_sollicitant_id] INT,
+    [solliciteert_werknemer_id] INT
 );
 
-CREATE TABLE [SOLLICITATIEGESPREK] (
-    [SOLLICITATIEGESPREK_ID] INT PRIMARY KEY,
-    [AANGENOMEN] BIT,
-    [DATUM] DATE,
-    [IN_KADER_VAN_SOLLICITATIE_ID] INT,
-    [OPMERKINGEN] NVARCHAR(MAX),
-    [VOLGENDGESPREK] BIT
+CREATE TABLE [sollicitatiegesprek] (
+    [sollicitatiegesprek_id] INT PRIMARY KEY,
+    [aangenomen] BIT,
+    [datum] DATE,
+    [in_kader_van_sollicitatie_id] INT,
+    [opmerkingen] NVARCHAR(MAX),
+    [volgend_gesprek] BIT
 );
 
-CREATE TABLE [KP_SLLCTTGSPRK_WRKNMR] (
-    [KP_SLLCTTGSPRK_WRKNMR_ID] INT PRIMARY KEY,
-    [SOLLICITATIEGESPREK_ID] INT,
-    [WERKNEMER_ID] INT
+CREATE TABLE [kp_sllcttgsprk_sllctnt] (
+    [kp_sllcttgsprk_sllctnt_id] INT PRIMARY KEY,
+    [sollicitatiegesprek_id] INT,
+    [sollicitant_id] INT
 );
 
-CREATE TABLE [KP_SLLCTTGSPRK_SLLCTNT] (
-    [KP_SLLCTTGSPRK_SLLCTNT_ID] INT PRIMARY KEY,
-    [SOLLICITATIEGESPREK_ID] INT,
-    [SOLLICITANT_ID] INT
+CREATE TABLE [kp_sllcttgsprk_wrknmr] (
+    [kp_sllcttgsprk_wrknmr_id] INT PRIMARY KEY,
+    [sollicitatiegesprek_id] INT,
+    [werknemer_id] INT
 );
 
-ALTER TABLE [KP_SLLCTTGSPRK_WRKNMR] ADD CONSTRAINT FK_KP_SLLCTTGSPRK_WRKNMR_1 FOREIGN KEY ([SOLLICITATIEGESPREK_ID]) REFERENCES [SOLLICITATIEGESPREK] ([SOLLICITATIEGESPREK_ID]);
--- SOLLICITATIEGESPREK (many-to-many junction, Connector_ID: 436)
+ALTER TABLE [kp_sllcttgsprk_wrknmr] ADD CONSTRAINT fk_kp_sllcttgsprk_wrknmr_1 FOREIGN KEY ([sollicitatiegesprek_id]) REFERENCES [sollicitatiegesprek] ([sollicitatiegesprek_id]);
+-- sollicitatiegesprek (many-to-many junction, Connector_ID: 11224)
 
-ALTER TABLE [KP_SLLCTTGSPRK_WRKNMR] ADD CONSTRAINT FK_KP_SLLCTTGSPRK_WRKNMR_2 FOREIGN KEY ([WERKNEMER_ID]) REFERENCES [WERKNEMER] ([WERKNEMER_ID]);
--- WERKNEMER (many-to-many junction, Connector_ID: 436)
+ALTER TABLE [kp_sllcttgsprk_wrknmr] ADD CONSTRAINT fk_kp_sllcttgsprk_wrknmr_2 FOREIGN KEY ([werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- werknemer (many-to-many junction, Connector_ID: 11224)
 
-ALTER TABLE [KP_SLLCTTGSPRK_SLLCTNT] ADD CONSTRAINT FK_KP_SLLCTTGSPRK_SLLCTNT_1 FOREIGN KEY ([SOLLICITATIEGESPREK_ID]) REFERENCES [SOLLICITATIEGESPREK] ([SOLLICITATIEGESPREK_ID]);
--- SOLLICITATIEGESPREK (many-to-many junction, Connector_ID: 440)
+ALTER TABLE [kp_sllcttgsprk_sllctnt] ADD CONSTRAINT fk_kp_sllcttgsprk_sllctnt_1 FOREIGN KEY ([sollicitatiegesprek_id]) REFERENCES [sollicitatiegesprek] ([sollicitatiegesprek_id]);
+-- sollicitatiegesprek (many-to-many junction, Connector_ID: 11228)
 
-ALTER TABLE [KP_SLLCTTGSPRK_SLLCTNT] ADD CONSTRAINT FK_KP_SLLCTTGSPRK_SLLCTNT_2 FOREIGN KEY ([SOLLICITANT_ID]) REFERENCES [SOLLICITANT] ([SOLLICITANT_ID]);
--- SOLLICITANT (many-to-many junction, Connector_ID: 440)
+ALTER TABLE [kp_sllcttgsprk_sllctnt] ADD CONSTRAINT fk_kp_sllcttgsprk_sllctnt_2 FOREIGN KEY ([sollicitant_id]) REFERENCES [sollicitant] ([sollicitant_id]);
+-- sollicitant (many-to-many junction, Connector_ID: 11228)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_PERSONEELSDOSSIER FOREIGN KEY ([PERSONEELSDOSSIER_DOCUMENT_ID]) REFERENCES [DOCUMENT] ([DOCUMENT_ID]);
--- PERSONEELSDOSSIER (None to None, Connector_ID: 107)
+ALTER TABLE [werknemer] ADD CONSTRAINT fk_werknemer_personeelsdossier FOREIGN KEY ([personeelsdossier_document_id]) REFERENCES [document] ([document_id]);
+-- personeelsdossier (None to None, Connector_ID: 10886)
 
-ALTER TABLE [VACATURE] ADD CONSTRAINT FK_VACATURE_VACATURETEKST FOREIGN KEY ([VACATURETEKST_DOCUMENT_ID]) REFERENCES [DOCUMENT] ([DOCUMENT_ID]);
--- VACATURETEKST (None to None, Connector_ID: 108)
+ALTER TABLE [vacature] ADD CONSTRAINT fk_vacature_vacaturetekst FOREIGN KEY ([vacaturetekst_document_id]) REFERENCES [document] ([document_id]);
+-- vacaturetekst (None to None, Connector_ID: 10887)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_SOLLICITEERT FOREIGN KEY ([SOLLICITEERT_SOLLICITATIE_ID]) REFERENCES [SOLLICITATIE] ([SOLLICITATIE_ID]);
--- SOLLICITEERT (1 to 0..*, Connector_ID: 437)
+ALTER TABLE [sollicitatie] ADD CONSTRAINT fk_sollicitatie_solliciteert FOREIGN KEY ([solliciteert_werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- solliciteert (1 to 0..*, Connector_ID: 11225)
 
-ALTER TABLE [SOLLICITATIEGESPREK] ADD CONSTRAINT FK_SOLLICITATIEGESPREK_IN_KADER_VAN FOREIGN KEY ([IN_KADER_VAN_SOLLICITATIE_ID]) REFERENCES [SOLLICITATIE] ([SOLLICITATIE_ID]);
--- IN_KADER_VAN (0..* to 1, Connector_ID: 438)
+ALTER TABLE [sollicitatiegesprek] ADD CONSTRAINT fk_sollicitatiegesprek_in_kader_van FOREIGN KEY ([in_kader_van_sollicitatie_id]) REFERENCES [sollicitatie] ([sollicitatie_id]);
+-- in_kader_van (0..* to 1, Connector_ID: 11226)
 
-ALTER TABLE [SOLLICITATIE] ADD CONSTRAINT FK_SOLLICITATIE_OP_VACATURE FOREIGN KEY ([OP_VACATURE_VACATURE_ID]) REFERENCES [VACATURE] ([VACATURE_ID]);
--- OP_VACATURE (0..* to 1, Connector_ID: 439)
+ALTER TABLE [sollicitatie] ADD CONSTRAINT fk_sollicitatie_op_vacature FOREIGN KEY ([op_vacature_vacature_id]) REFERENCES [vacature] ([vacature_id]);
+-- op_vacature (0..* to 1, Connector_ID: 11227)
 
-ALTER TABLE [SOLLICITANT] ADD CONSTRAINT FK_SOLLICITANT_SOLLICITEERT_OP_FUNCTIE FOREIGN KEY ([SOLLICITEERT_OP_FUNCTIE_SOLLICITATIE_ID]) REFERENCES [SOLLICITATIE] ([SOLLICITATIE_ID]);
--- SOLLICITEERT_OP_FUNCTIE (1 to 0..*, Connector_ID: 441)
+ALTER TABLE [sollicitatie] ADD CONSTRAINT fk_sollicitatie_solliciteert_op_functie FOREIGN KEY ([solliciteert_op_functie_sollicitant_id]) REFERENCES [sollicitant] ([sollicitant_id]);
+-- solliciteert_op_functie (1 to 0..*, Connector_ID: 11229)
 
-ALTER TABLE [VACATURE] ADD CONSTRAINT FK_VACATURE_VACATURE_BIJ_FUNCTIE FOREIGN KEY ([VACATURE_BIJ_FUNCTIE_FUNCTIE_ID]) REFERENCES [FUNCTIE] ([FUNCTIE_ID]);
--- VACATURE_BIJ_FUNCTIE (0..* to 1, Connector_ID: 460)
+ALTER TABLE [vacature] ADD CONSTRAINT fk_vacature_vacature_bij_functie FOREIGN KEY ([vacature_bij_functie_functie_id]) REFERENCES [functie] ([functie_id]);
+-- vacature_bij_functie (0..* to 1, Connector_ID: 11248)
 

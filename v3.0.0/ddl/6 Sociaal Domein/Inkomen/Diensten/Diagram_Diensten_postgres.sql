@@ -1,286 +1,286 @@
-CREATE TABLE VOORWAARDE (
-    VOORWAARDE_ID INTEGER PRIMARY KEY,
-    BRONTYPE VARCHAR(255),
-    CONCLUSIE VARCHAR(255),
-    VASTLEGGINGSDATUM DATE,
-    VERANTWOORDING_VASTSTELLING VARCHAR(255)
+CREATE TABLE aanvraag (
+    aanvraag_id INTEGER PRIMARY KEY,
+    aanvraagdatum DATE,
+    code_ontvangende_gemeente VARCHAR(4),
+    leidt_tot_besluit_id INTEGER
 );
 
-CREATE TABLE VOORLIGGENDE_VOORZIENING (
-    VOORWAARDE_ID INTEGER PRIMARY KEY,
-    TYPE VARCHAR(255)
+CREATE TABLE aanvraagtype (
+    aanvraagtype_id INTEGER PRIMARY KEY,
+    beschrijft_aanvraag_id INTEGER,
+    betreft_diensttype_id INTEGER,
+    einddatum DATE,
+    naam TEXT,
+    soort_aanvraag VARCHAR(255),
+    startdatum DATE
 );
 
-CREATE TABLE REGELING (
-    REGELING_ID INTEGER PRIMARY KEY,
-    BESCHRIJVING VARCHAR(255),
-    BEVAT_DIENSTTYPE_ID INTEGER,
-    EINDDATUM DATE,
-    NAAM VARCHAR(255),
-    STARTDATUM DATE
+CREATE TABLE beschikking (
+    beschikking_id INTEGER PRIMARY KEY,
+    bevat_onderdeel_beschikking_id INTEGER,
+    datum_beschikking DATE
 );
 
-CREATE TABLE KP_DNSTTYP_VRWRDTYP (
-    KP_DNSTTYP_VRWRDTYP_ID INTEGER PRIMARY KEY,
-    DIENSTTYPE_ID INTEGER,
-    VOORWAARDETYPE_ID INTEGER
+CREATE TABLE besluit (
+    besluit_id INTEGER PRIMARY KEY,
+    datum_beslissing DATE,
+    initieert_dienst_id INTEGER,
+    leidt_tot_beschikking_id INTEGER
 );
 
-CREATE TABLE LEVERINGSOPDRACHT (
-    LEVERINGSOPDRACHT_ID INTEGER PRIMARY KEY,
-    BESTAAT_UIT_LEVERINGSSPECIFICATIE_ID INTEGER,
-    HEEFT_VERSTREKKINGSVORM_ID INTEGER,
-    IN_KADER_VAN_DIENST_ID INTEGER,
-    LEVERINGSKANAAL VARCHAR(200)
+CREATE TABLE betalingsblokkade (
+    betalingsblokkade_id INTEGER PRIMARY KEY,
+    aanduiding TEXT,
+    direct_blokkeren VARCHAR(255),
+    initiële_aanmaakdatum DATE,
+    reden TEXT
 );
 
-CREATE TABLE BESCHIKKING (
-    BESCHIKKING_ID INTEGER PRIMARY KEY,
-    BEVAT_ONDERDEEL_BESCHIKKING_ID INTEGER,
-    DATUM_BESCHIKKING DATE
+CREATE TABLE dienst (
+    dienst_id INTEGER PRIMARY KEY,
+    aantal_kostendelers INTEGER,
+    begindatum DATE,
+    einddatum DATE,
+    heeft_referteperiode_id INTEGER,
+    in_kader_van_leveringsopdracht_id INTEGER,
+    ondergaat_betalingsblokkade_id INTEGER,
+    periodiciteit_statusformulier VARCHAR(255),
+    startdatum_statusformulier DATE,
+    vereist_individuele_plicht_id INTEGER
 );
 
-CREATE TABLE BESLUIT (
-    BESLUIT_ID INTEGER PRIMARY KEY,
-    DATUM_BESLISSING DATE,
-    INITIEERT_DIENST_ID INTEGER,
-    LEIDT_TOT_BESCHIKKING_ID INTEGER
+CREATE TABLE diensttype (
+    diensttype_id INTEGER PRIMARY KEY,
+    beschrijft_dienst_id INTEGER,
+    bevat_onderdeel_beschikking_id INTEGER,
+    duur_referteperiode TEXT,
+    einddatum DATE,
+    heeft_leveringscomponenttype_id INTEGER,
+    heeft_verstrekkingsvorm_id INTEGER,
+    min_betrouwbaarheidsniveau VARCHAR(255),
+    naam TEXT,
+    periodiciteit VARCHAR(255),
+    periodiciteit_inkomstenformulier VARCHAR(255),
+    startdatum DATE,
+    type_referteperiodebepaling VARCHAR(255)
 );
 
-CREATE TABLE UITSLUITINGSGROND (
-    VOORWAARDE_ID INTEGER PRIMARY KEY,
-    TYPE VARCHAR(255)
+CREATE TABLE individuele_plicht (
+    individuele_plicht_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE BETALINGSBLOKKADE (
-    BETALINGSBLOKKADE_ID INTEGER PRIMARY KEY,
-    AANDUIDING VARCHAR(255),
-    DIRECT_BLOKKEREN VARCHAR(255),
-    INITIËLE_AANMAAKDATUM DATE,
-    REDEN VARCHAR(255)
+CREATE TABLE kp_dnsttyp_vrwrdtyp (
+    kp_dnsttyp_vrwrdtyp_id INTEGER PRIMARY KEY,
+    diensttype_id INTEGER,
+    voorwaardetype_id INTEGER
 );
 
-CREATE TABLE INDIVIDUELE_PLICHT (
-    INDIVIDUELE_PLICHT_ID INTEGER PRIMARY KEY
+CREATE TABLE kp_rcht_vrwrd (
+    kp_rcht_vrwrd_id INTEGER PRIMARY KEY,
+    recht_id INTEGER,
+    voorwaarde_id INTEGER
 );
 
-CREATE TABLE AANVRAAGTYPE (
-    AANVRAAGTYPE_ID INTEGER PRIMARY KEY,
-    BESCHRIJFT_AANVRAAG_ID INTEGER,
-    BETREFT_DIENSTTYPE_ID INTEGER,
-    EINDDATUM DATE,
-    NAAM VARCHAR(255),
-    SOORT_AANVRAAG VARCHAR(255),
-    STARTDATUM DATE
+CREATE TABLE kp_vrwrd_is_opgbwd_uit (
+    kp_vrwrd_is_opgbwd_uit_id INTEGER PRIMARY KEY,
+    is_opgebouwd_uit_1_id INTEGER,
+    is_opgebouwd_uit_2_id INTEGER
 );
 
-CREATE TABLE ONDERDEEL_BESCHIKKING (
-    ONDERDEEL_BESCHIKKING_ID INTEGER PRIMARY KEY,
-    DATUM_BESCHIKKING_DIENSTTYPE DATE,
-    REDEN_BESCHIKKING_DIENSTTYPE VARCHAR(255)
+CREATE TABLE leveringscomponent (
+    leveringscomponent_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    einddatum DATE,
+    gevalsrubriek VARCHAR(255),
+    omschrijving_afwijking TEXT,
+    percentage DECIMAL(5,2),
+    periode_startdatum DATE,
+    soort TEXT
 );
 
-CREATE TABLE VOORWAARDETYPE (
-    VOORWAARDETYPE_ID INTEGER PRIMARY KEY,
-    BESCHRIJFT_VOORWAARDE_ID INTEGER,
-    BESCHRIJVING VARCHAR(255)
+CREATE TABLE leveringscomponenttype (
+    leveringscomponenttype_id INTEGER PRIMARY KEY,
+    afwijkende_norm TEXT,
+    beschrijft_leveringscomponent_id INTEGER,
+    einddatum DATE,
+    fiscaal VARCHAR(255),
+    kostensoort VARCHAR(255),
+    normbedrag DECIMAL(10,2),
+    normpercentage TEXT,
+    rubriek VARCHAR(255),
+    soort_wettelijke_norm TEXT,
+    startdatum DATE
 );
 
-CREATE TABLE VERSTREKKINGSVORM (
-    VERSTREKKINGSVORM_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(255),
-    TYPE VARCHAR(255)
+CREATE TABLE leveringsopdracht (
+    leveringsopdracht_id INTEGER PRIMARY KEY,
+    bestaat_uit_leveringsspecificatie_id INTEGER,
+    leveringskanaal VARCHAR(200)
 );
 
-CREATE TABLE KP_RCHT_VRWRD (
-    KP_RCHT_VRWRD_ID INTEGER PRIMARY KEY,
-    RECHT_ID INTEGER,
-    VOORWAARDE_ID INTEGER
+CREATE TABLE leveringsspecificatie (
+    leveringsspecificatie_id INTEGER PRIMARY KEY,
+    bestaat_uit_leveringscomponent_id INTEGER,
+    periode_einddatum DATE,
+    periode_startdatum DATE,
+    periodiciteit VARCHAR(255)
 );
 
-CREATE TABLE AANVRAAG (
-    AANVRAAG_ID INTEGER PRIMARY KEY,
-    AANVRAAGDATUM DATE,
-    CODE_ONTVANGENDE_GEMEENTE DATE,
-    LEIDT_TOT_BESLUIT_ID INTEGER
+CREATE TABLE onderdeel_beschikking (
+    onderdeel_beschikking_id INTEGER PRIMARY KEY,
+    datum_beschikking_diensttype DATE,
+    reden_beschikking_diensttype TEXT
 );
 
-CREATE TABLE RECHT (
-    RECHT_ID INTEGER PRIMARY KEY,
-    BEGINDATUM_VAN_HET_RECHT DATE,
-    BESCHRIJVING DATE,
-    EINDDATUM_VAN_HET_RECHT DATE,
-    IS_GRONDSLAG_VOOR_BESLUIT_ID INTEGER,
-    VASTSTELDATUM_VAN_HET_RECHT DATE
+CREATE TABLE periodiek_dienst_bijz_bijstand (
+    periodiek_dienst_bijz_bijstand_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    einddatum DATE,
+    fiscaal VARCHAR(255),
+    kostensoort VARCHAR(255),
+    periodiciteit VARCHAR(255),
+    startdatum DATE
 );
 
-CREATE TABLE KP_VRWRD_IS_OPGBWD_UIT (
-    KP_VRWRD_IS_OPGBWD_UIT_ID INTEGER PRIMARY KEY,
-    IS_OPGEBOUWD_UIT_1_ID INTEGER,
-    IS_OPGEBOUWD_UIT_2_ID INTEGER
+CREATE TABLE recht (
+    recht_id INTEGER PRIMARY KEY,
+    begindatum_van_het_recht DATE,
+    beschrijving TEXT,
+    einddatum_van_het_recht DATE,
+    is_grondslag_voor_besluit_id INTEGER,
+    vaststeldatum_van_het_recht DATE
 );
 
-CREATE TABLE DIENST (
-    DIENST_ID INTEGER PRIMARY KEY,
-    AANTAL_KOSTENDELERS DECIMAL(10,2),
-    BEGINDATUM DATE,
-    EINDDATUM DATE,
-    HEEFT_REFERTEPERIODE_ID INTEGER,
-    ONDERGAAT_BETALINGSBLOKKADE_ID INTEGER,
-    PERIODICITEIT_STATUSFORMULIER VARCHAR(255),
-    STARTDATUM_STATUSFORMULIER DATE,
-    VEREIST_INDIVIDUELE_PLICHT_ID INTEGER
+CREATE TABLE referteperiode (
+    referteperiode_id INTEGER PRIMARY KEY,
+    einddatum DATE,
+    startdatum DATE
 );
 
-CREATE TABLE LEVERINGSSPECIFICATIE (
-    LEVERINGSSPECIFICATIE_ID INTEGER PRIMARY KEY,
-    BESTAAT_UIT_LEVERINGSCOMPONENT_ID INTEGER,
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE,
-    PERIODICITEIT VARCHAR(255)
+CREATE TABLE regeling (
+    regeling_id INTEGER PRIMARY KEY,
+    beschrijving TEXT,
+    bevat_diensttype_id INTEGER,
+    einddatum DATE,
+    naam TEXT,
+    startdatum DATE
 );
 
-CREATE TABLE PERIODIEK_DIENST_BIJZ_BIJSTAND (
-    PERIODIEK_DIENST_BIJZ_BIJSTAND_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    EINDDATUM DATE,
-    FISCAAL VARCHAR(255),
-    KOSTENSOORT DECIMAL(10,2),
-    PERIODICITEIT VARCHAR(255),
-    STARTDATUM DATE
+CREATE TABLE uitsluitingsgrond (
+    voorwaarde_id INTEGER PRIMARY KEY,
+    type TEXT
 );
 
-CREATE TABLE LEVERINGSCOMPONENT (
-    LEVERINGSCOMPONENT_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    EINDDATUM DATE,
-    GEVALSRUBRIEK VARCHAR(255),
-    OMSCHRIJVING_AFWIJKING VARCHAR(255),
-    PERCENTAGE VARCHAR(255),
-    PERIODE_STARTDATUM DATE,
-    SOORT VARCHAR(255)
+CREATE TABLE verstrekkingsvorm (
+    verstrekkingsvorm_id INTEGER PRIMARY KEY,
+    heeft_leveringsopdracht_id INTEGER,
+    naam TEXT,
+    type TEXT
 );
 
-CREATE TABLE DIENSTTYPE (
-    DIENSTTYPE_ID INTEGER PRIMARY KEY,
-    BESCHRIJFT_DIENST_ID INTEGER,
-    BEVAT_ONDERDEEL_BESCHIKKING_ID INTEGER,
-    DUUR_REFERTEPERIODE VARCHAR(255),
-    EINDDATUM DATE,
-    HEEFT_LEVERINGSCOMPONENTTYPE_ID INTEGER,
-    HEEFT_VERSTREKKINGSVORM_ID INTEGER,
-    MINBETROUWBAARHEIDSNIVEAU VARCHAR(255),
-    NAAM VARCHAR(255),
-    PERIODICITEIT VARCHAR(255),
-    PERIODICITEIT_INKOMSTENFORMULIER VARCHAR(255),
-    STARTDATUM DATE,
-    TYPE_REFERTEPERIODEBEPALING VARCHAR(255)
+CREATE TABLE voorliggende_voorziening (
+    voorwaarde_id INTEGER PRIMARY KEY,
+    type VARCHAR(255)
 );
 
-CREATE TABLE LEVERINGSCOMPONENTTYPE (
-    LEVERINGSCOMPONENTTYPE_ID INTEGER PRIMARY KEY,
-    AFWIJKENDE_NORM VARCHAR(255),
-    BESCHRIJFT_LEVERINGSCOMPONENT_ID INTEGER,
-    EINDDATUM DATE,
-    FISCAAL VARCHAR(255),
-    KOSTENSOORT DECIMAL(10,2),
-    NORMBEDRAG DECIMAL(10,2),
-    NORMPERCENTAGE VARCHAR(255),
-    RUBRIEK VARCHAR(255),
-    SOORT_WETTELIJKE_NORM VARCHAR(255),
-    STARTDATUM DATE
+CREATE TABLE voorwaarde (
+    voorwaarde_id INTEGER PRIMARY KEY,
+    brontype VARCHAR(255),
+    conclusie TEXT,
+    vastleggingsdatum DATE,
+    verantwoording_vaststelling VARCHAR(255)
 );
 
-CREATE TABLE REFERTEPERIODE (
-    REFERTEPERIODE_ID INTEGER PRIMARY KEY,
-    EINDDATUM DATE,
-    STARTDATUM DATE
+CREATE TABLE voorwaardetype (
+    voorwaardetype_id INTEGER PRIMARY KEY,
+    beschrijft_voorwaarde_id INTEGER,
+    beschrijving TEXT
 );
 
-ALTER TABLE UITSLUITINGSGROND ADD CONSTRAINT FK_UITSLUITINGSGROND_GEN_VOORWAARDE FOREIGN KEY (VOORWAARDE_ID) REFERENCES VOORWAARDE (VOORWAARDE_ID);
--- Generalization to VOORWAARDE
+ALTER TABLE uitsluitingsgrond ADD CONSTRAINT fk_uitsluitingsgrond_gen_voorwaarde FOREIGN KEY (voorwaarde_id) REFERENCES voorwaarde (voorwaarde_id);
+-- Generalization to voorwaarde
 
-ALTER TABLE VOORLIGGENDE_VOORZIENING ADD CONSTRAINT FK_VOORLIGGENDE_VOORZIENING_GEN_VOORWAARDE FOREIGN KEY (VOORWAARDE_ID) REFERENCES VOORWAARDE (VOORWAARDE_ID);
--- Generalization to VOORWAARDE
+ALTER TABLE voorliggende_voorziening ADD CONSTRAINT fk_voorliggende_voorziening_gen_voorwaarde FOREIGN KEY (voorwaarde_id) REFERENCES voorwaarde (voorwaarde_id);
+-- Generalization to voorwaarde
 
-ALTER TABLE KP_VRWRD_IS_OPGBWD_UIT ADD CONSTRAINT FK_KP_VRWRD_IS_OPGBWD_UIT_1 FOREIGN KEY (IS_OPGEBOUWD_UIT_1_ID) REFERENCES VOORWAARDE (VOORWAARDE_ID);
--- VOORWAARDE (many-to-many junction, Connector_ID: 1718)
+ALTER TABLE kp_vrwrd_is_opgbwd_uit ADD CONSTRAINT fk_kp_vrwrd_is_opgbwd_uit_1 FOREIGN KEY (is_opgebouwd_uit_1_id) REFERENCES voorwaarde (voorwaarde_id);
+-- voorwaarde (many-to-many junction, Connector_ID: 11891)
 
-ALTER TABLE KP_VRWRD_IS_OPGBWD_UIT ADD CONSTRAINT FK_KP_VRWRD_IS_OPGBWD_UIT_2 FOREIGN KEY (IS_OPGEBOUWD_UIT_2_ID) REFERENCES VOORWAARDE (VOORWAARDE_ID);
--- VOORWAARDE (many-to-many junction, Connector_ID: 1718)
+ALTER TABLE kp_vrwrd_is_opgbwd_uit ADD CONSTRAINT fk_kp_vrwrd_is_opgbwd_uit_2 FOREIGN KEY (is_opgebouwd_uit_2_id) REFERENCES voorwaarde (voorwaarde_id);
+-- voorwaarde (many-to-many junction, Connector_ID: 11891)
 
-ALTER TABLE KP_RCHT_VRWRD ADD CONSTRAINT FK_KP_RCHT_VRWRD_1 FOREIGN KEY (RECHT_ID) REFERENCES RECHT (RECHT_ID);
--- RECHT (many-to-many junction, Connector_ID: 1721)
+ALTER TABLE kp_rcht_vrwrd ADD CONSTRAINT fk_kp_rcht_vrwrd_1 FOREIGN KEY (recht_id) REFERENCES recht (recht_id);
+-- recht (many-to-many junction, Connector_ID: 11894)
 
-ALTER TABLE KP_RCHT_VRWRD ADD CONSTRAINT FK_KP_RCHT_VRWRD_2 FOREIGN KEY (VOORWAARDE_ID) REFERENCES VOORWAARDE (VOORWAARDE_ID);
--- VOORWAARDE (many-to-many junction, Connector_ID: 1721)
+ALTER TABLE kp_rcht_vrwrd ADD CONSTRAINT fk_kp_rcht_vrwrd_2 FOREIGN KEY (voorwaarde_id) REFERENCES voorwaarde (voorwaarde_id);
+-- voorwaarde (many-to-many junction, Connector_ID: 11894)
 
-ALTER TABLE KP_DNSTTYP_VRWRDTYP ADD CONSTRAINT FK_KP_DNSTTYP_VRWRDTYP_1 FOREIGN KEY (DIENSTTYPE_ID) REFERENCES DIENSTTYPE (DIENSTTYPE_ID);
--- DIENSTTYPE (many-to-many junction, Connector_ID: 1732)
+ALTER TABLE kp_dnsttyp_vrwrdtyp ADD CONSTRAINT fk_kp_dnsttyp_vrwrdtyp_1 FOREIGN KEY (diensttype_id) REFERENCES diensttype (diensttype_id);
+-- diensttype (many-to-many junction, Connector_ID: 11905)
 
-ALTER TABLE KP_DNSTTYP_VRWRDTYP ADD CONSTRAINT FK_KP_DNSTTYP_VRWRDTYP_2 FOREIGN KEY (VOORWAARDETYPE_ID) REFERENCES VOORWAARDETYPE (VOORWAARDETYPE_ID);
--- VOORWAARDETYPE (many-to-many junction, Connector_ID: 1732)
+ALTER TABLE kp_dnsttyp_vrwrdtyp ADD CONSTRAINT fk_kp_dnsttyp_vrwrdtyp_2 FOREIGN KEY (voorwaardetype_id) REFERENCES voorwaardetype (voorwaardetype_id);
+-- voorwaardetype (many-to-many junction, Connector_ID: 11905)
 
-ALTER TABLE VOORWAARDETYPE ADD CONSTRAINT FK_VOORWAARDETYPE_BESCHRIJFT FOREIGN KEY (BESCHRIJFT_VOORWAARDE_ID) REFERENCES VOORWAARDE (VOORWAARDE_ID);
--- BESCHRIJFT (0..* to 1..1, Connector_ID: 1717)
+ALTER TABLE voorwaardetype ADD CONSTRAINT fk_voorwaardetype_beschrijft FOREIGN KEY (beschrijft_voorwaarde_id) REFERENCES voorwaarde (voorwaarde_id);
+-- beschrijft (0..* to 1..1, Connector_ID: 11890)
 
-ALTER TABLE LEVERINGSOPDRACHT ADD CONSTRAINT FK_LEVERINGSOPDRACHT_BESTAAT_UIT FOREIGN KEY (BESTAAT_UIT_LEVERINGSSPECIFICATIE_ID) REFERENCES LEVERINGSSPECIFICATIE (LEVERINGSSPECIFICATIE_ID);
--- BESTAAT_UIT (1..* to 1..1, Connector_ID: 1722)
+ALTER TABLE leveringsopdracht ADD CONSTRAINT fk_leveringsopdracht_bestaat_uit FOREIGN KEY (bestaat_uit_leveringsspecificatie_id) REFERENCES leveringsspecificatie (leveringsspecificatie_id);
+-- bestaat_uit (1..* to 1..1, Connector_ID: 11895)
 
-ALTER TABLE LEVERINGSOPDRACHT ADD CONSTRAINT FK_LEVERINGSOPDRACHT_HEEFT FOREIGN KEY (HEEFT_VERSTREKKINGSVORM_ID) REFERENCES VERSTREKKINGSVORM (VERSTREKKINGSVORM_ID);
--- HEEFT (1..1 to 0..*, Connector_ID: 1723)
+ALTER TABLE verstrekkingsvorm ADD CONSTRAINT fk_verstrekkingsvorm_heeft FOREIGN KEY (heeft_leveringsopdracht_id) REFERENCES leveringsopdracht (leveringsopdracht_id);
+-- heeft (1..1 to 0..*, Connector_ID: 11896)
 
-ALTER TABLE LEVERINGSSPECIFICATIE ADD CONSTRAINT FK_LEVERINGSSPECIFICATIE_BESTAAT_UIT FOREIGN KEY (BESTAAT_UIT_LEVERINGSCOMPONENT_ID) REFERENCES LEVERINGSCOMPONENT (LEVERINGSCOMPONENT_ID);
--- BESTAAT_UIT (1..* to 1..1, Connector_ID: 1724)
+ALTER TABLE leveringsspecificatie ADD CONSTRAINT fk_leveringsspecificatie_bestaat_uit FOREIGN KEY (bestaat_uit_leveringscomponent_id) REFERENCES leveringscomponent (leveringscomponent_id);
+-- bestaat_uit (1..* to 1..1, Connector_ID: 11897)
 
-ALTER TABLE LEVERINGSCOMPONENTTYPE ADD CONSTRAINT FK_LEVERINGSCOMPONENTTYPE_BESCHRIJFT FOREIGN KEY (BESCHRIJFT_LEVERINGSCOMPONENT_ID) REFERENCES LEVERINGSCOMPONENT (LEVERINGSCOMPONENT_ID);
--- BESCHRIJFT (0..* to 1..1, Connector_ID: 1725)
+ALTER TABLE leveringscomponenttype ADD CONSTRAINT fk_leveringscomponenttype_beschrijft FOREIGN KEY (beschrijft_leveringscomponent_id) REFERENCES leveringscomponent (leveringscomponent_id);
+-- beschrijft (0..* to 1..1, Connector_ID: 11898)
 
-ALTER TABLE REGELING ADD CONSTRAINT FK_REGELING_BEVAT FOREIGN KEY (BEVAT_DIENSTTYPE_ID) REFERENCES DIENSTTYPE (DIENSTTYPE_ID);
--- BEVAT (1..* to 1..1, Connector_ID: 1728)
+ALTER TABLE regeling ADD CONSTRAINT fk_regeling_bevat FOREIGN KEY (bevat_diensttype_id) REFERENCES diensttype (diensttype_id);
+-- bevat (1..* to 1..1, Connector_ID: 11901)
 
-ALTER TABLE DIENSTTYPE ADD CONSTRAINT FK_DIENSTTYPE_HEEFT FOREIGN KEY (HEEFT_VERSTREKKINGSVORM_ID) REFERENCES VERSTREKKINGSVORM (VERSTREKKINGSVORM_ID);
--- HEEFT (1..* to 1..1, Connector_ID: 1729)
+ALTER TABLE diensttype ADD CONSTRAINT fk_diensttype_heeft FOREIGN KEY (heeft_verstrekkingsvorm_id) REFERENCES verstrekkingsvorm (verstrekkingsvorm_id);
+-- heeft (1..* to 1..1, Connector_ID: 11902)
 
-ALTER TABLE DIENSTTYPE ADD CONSTRAINT FK_DIENSTTYPE_BEVAT FOREIGN KEY (BEVAT_ONDERDEEL_BESCHIKKING_ID) REFERENCES ONDERDEEL_BESCHIKKING (ONDERDEEL_BESCHIKKING_ID);
--- BEVAT (0..* to 1..1, Connector_ID: 1730)
+ALTER TABLE diensttype ADD CONSTRAINT fk_diensttype_bevat FOREIGN KEY (bevat_onderdeel_beschikking_id) REFERENCES onderdeel_beschikking (onderdeel_beschikking_id);
+-- bevat (0..* to 1..1, Connector_ID: 11903)
 
-ALTER TABLE DIENSTTYPE ADD CONSTRAINT FK_DIENSTTYPE_HEEFT_2 FOREIGN KEY (HEEFT_LEVERINGSCOMPONENTTYPE_ID) REFERENCES LEVERINGSCOMPONENTTYPE (LEVERINGSCOMPONENTTYPE_ID);
--- HEEFT (1..* to 1..1, Connector_ID: 1731)
+ALTER TABLE diensttype ADD CONSTRAINT fk_diensttype_heeft_2 FOREIGN KEY (heeft_leveringscomponenttype_id) REFERENCES leveringscomponenttype (leveringscomponenttype_id);
+-- heeft (1..* to 1..1, Connector_ID: 11904)
 
-ALTER TABLE DIENSTTYPE ADD CONSTRAINT FK_DIENSTTYPE_BESCHRIJFT FOREIGN KEY (BESCHRIJFT_DIENST_ID) REFERENCES DIENST (DIENST_ID);
--- BESCHRIJFT (0..* to 1..1, Connector_ID: 1734)
+ALTER TABLE diensttype ADD CONSTRAINT fk_diensttype_beschrijft FOREIGN KEY (beschrijft_dienst_id) REFERENCES dienst (dienst_id);
+-- beschrijft (0..* to 1..1, Connector_ID: 11907)
 
-ALTER TABLE LEVERINGSOPDRACHT ADD CONSTRAINT FK_LEVERINGSOPDRACHT_IN_KADER_VAN FOREIGN KEY (IN_KADER_VAN_DIENST_ID) REFERENCES DIENST (DIENST_ID);
--- IN_KADER_VAN (1..1 to 1..*, Connector_ID: 1735)
+ALTER TABLE dienst ADD CONSTRAINT fk_dienst_in_kader_van FOREIGN KEY (in_kader_van_leveringsopdracht_id) REFERENCES leveringsopdracht (leveringsopdracht_id);
+-- in_kader_van (1..1 to 1..*, Connector_ID: 11908)
 
-ALTER TABLE DIENST ADD CONSTRAINT FK_DIENST_HEEFT FOREIGN KEY (HEEFT_REFERTEPERIODE_ID) REFERENCES REFERTEPERIODE (REFERTEPERIODE_ID);
--- HEEFT (0..1 to 1..1, Connector_ID: 1737)
+ALTER TABLE dienst ADD CONSTRAINT fk_dienst_heeft FOREIGN KEY (heeft_referteperiode_id) REFERENCES referteperiode (referteperiode_id);
+-- heeft (0..1 to 1..1, Connector_ID: 11910)
 
-ALTER TABLE DIENST ADD CONSTRAINT FK_DIENST_VEREIST FOREIGN KEY (VEREIST_INDIVIDUELE_PLICHT_ID) REFERENCES INDIVIDUELE_PLICHT (INDIVIDUELE_PLICHT_ID);
--- VEREIST (0..* to 1..1, Connector_ID: 1738)
+ALTER TABLE dienst ADD CONSTRAINT fk_dienst_vereist FOREIGN KEY (vereist_individuele_plicht_id) REFERENCES individuele_plicht (individuele_plicht_id);
+-- vereist (0..* to 1..1, Connector_ID: 11911)
 
-ALTER TABLE DIENST ADD CONSTRAINT FK_DIENST_ONDERGAAT FOREIGN KEY (ONDERGAAT_BETALINGSBLOKKADE_ID) REFERENCES BETALINGSBLOKKADE (BETALINGSBLOKKADE_ID);
--- ONDERGAAT (0..1 to 1..1, Connector_ID: 1739)
+ALTER TABLE dienst ADD CONSTRAINT fk_dienst_ondergaat FOREIGN KEY (ondergaat_betalingsblokkade_id) REFERENCES betalingsblokkade (betalingsblokkade_id);
+-- ondergaat (0..1 to 1..1, Connector_ID: 11912)
 
-ALTER TABLE RECHT ADD CONSTRAINT FK_RECHT_IS_GRONDSLAG_VOOR FOREIGN KEY (IS_GRONDSLAG_VOOR_BESLUIT_ID) REFERENCES BESLUIT (BESLUIT_ID);
--- IS_GRONDSLAG_VOOR (1..1 to 1..1, Connector_ID: 1740)
+ALTER TABLE recht ADD CONSTRAINT fk_recht_is_grondslag_voor FOREIGN KEY (is_grondslag_voor_besluit_id) REFERENCES besluit (besluit_id);
+-- is_grondslag_voor (1..1 to 1..1, Connector_ID: 11913)
 
-ALTER TABLE BESLUIT ADD CONSTRAINT FK_BESLUIT_INITIEERT FOREIGN KEY (INITIEERT_DIENST_ID) REFERENCES DIENST (DIENST_ID);
--- INITIEERT (0..* to 1..1, Connector_ID: 1741)
+ALTER TABLE besluit ADD CONSTRAINT fk_besluit_initieert FOREIGN KEY (initieert_dienst_id) REFERENCES dienst (dienst_id);
+-- initieert (0..* to 1..1, Connector_ID: 11914)
 
-ALTER TABLE BESLUIT ADD CONSTRAINT FK_BESLUIT_LEIDT_TOT FOREIGN KEY (LEIDT_TOT_BESCHIKKING_ID) REFERENCES BESCHIKKING (BESCHIKKING_ID);
--- LEIDT_TOT (1..1 to 1..1, Connector_ID: 1742)
+ALTER TABLE besluit ADD CONSTRAINT fk_besluit_leidt_tot FOREIGN KEY (leidt_tot_beschikking_id) REFERENCES beschikking (beschikking_id);
+-- leidt_tot (1..1 to 1..1, Connector_ID: 11915)
 
-ALTER TABLE BESCHIKKING ADD CONSTRAINT FK_BESCHIKKING_BEVAT FOREIGN KEY (BEVAT_ONDERDEEL_BESCHIKKING_ID) REFERENCES ONDERDEEL_BESCHIKKING (ONDERDEEL_BESCHIKKING_ID);
--- BEVAT (1..* to 1..1, Connector_ID: 1743)
+ALTER TABLE beschikking ADD CONSTRAINT fk_beschikking_bevat FOREIGN KEY (bevat_onderdeel_beschikking_id) REFERENCES onderdeel_beschikking (onderdeel_beschikking_id);
+-- bevat (1..* to 1..1, Connector_ID: 11916)
 
-ALTER TABLE AANVRAAGTYPE ADD CONSTRAINT FK_AANVRAAGTYPE_BETREFT FOREIGN KEY (BETREFT_DIENSTTYPE_ID) REFERENCES DIENSTTYPE (DIENSTTYPE_ID);
--- BETREFT (1..* to 1..1, Connector_ID: 1744)
+ALTER TABLE aanvraagtype ADD CONSTRAINT fk_aanvraagtype_betreft FOREIGN KEY (betreft_diensttype_id) REFERENCES diensttype (diensttype_id);
+-- betreft (1..* to 1..1, Connector_ID: 11917)
 
-ALTER TABLE AANVRAAGTYPE ADD CONSTRAINT FK_AANVRAAGTYPE_BESCHRIJFT FOREIGN KEY (BESCHRIJFT_AANVRAAG_ID) REFERENCES AANVRAAG (AANVRAAG_ID);
--- BESCHRIJFT (0..* to 1..1, Connector_ID: 1746)
+ALTER TABLE aanvraagtype ADD CONSTRAINT fk_aanvraagtype_beschrijft FOREIGN KEY (beschrijft_aanvraag_id) REFERENCES aanvraag (aanvraag_id);
+-- beschrijft (0..* to 1..1, Connector_ID: 11919)
 
-ALTER TABLE AANVRAAG ADD CONSTRAINT FK_AANVRAAG_LEIDT_TOT FOREIGN KEY (LEIDT_TOT_BESLUIT_ID) REFERENCES BESLUIT (BESLUIT_ID);
--- LEIDT_TOT (0..1 to 1..1, Connector_ID: 1747)
+ALTER TABLE aanvraag ADD CONSTRAINT fk_aanvraag_leidt_tot FOREIGN KEY (leidt_tot_besluit_id) REFERENCES besluit (besluit_id);
+-- leidt_tot (0..1 to 1..1, Connector_ID: 11920)
 

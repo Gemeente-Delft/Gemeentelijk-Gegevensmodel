@@ -1,261 +1,139 @@
-CREATE TABLE [NATUURLIJKPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [AANDUIDINGNAAMGEBRUIK] VARCHAR(50),
-    [AANHEFAANSCHRIJVING] VARCHAR(50),
-    [ACADEMISCHETITEL] VARCHAR(80),
-    [ACHTERNAAM] VARCHAR(100),
-    [ADELLIJKETITELOFPREDIKAAT] VARCHAR(255),
-    [ANUMMER] VARCHAR(20),
-    [BIJZONDERNEDERLANDERSCHAP] VARCHAR(50),
-    [BURGERSERVICENUMMER] VARCHAR(255),
-    [DATUMGEBOORTE] DATE,
-    [DATUMOVERLIJDEN] DATE,
-    [GEBOORTELAND] VARCHAR(255),
-    [GEBOORTEPLAATS] VARCHAR(200),
-    [GESLACHTSAANDUIDING] VARCHAR(255),
-    [GESLACHTSNAAM] VARCHAR(200),
-    [GESLACHTSNAAMAANSCHRIJVING] VARCHAR(200),
-    [HANDLICHTING] VARCHAR(50),
-    [INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID] INT,
-    [INDICATIEOVERLEDEN_ENUM_ID] INT,
-    [LANDOVERLIJDEN] VARCHAR(255),
-    [NATIONALITEIT] VARCHAR(100),
-    [OVERLIJDENSPLAATS] VARCHAR(200),
-    [VOORLETTERSAANSCHRIJVING] VARCHAR(20),
-    [VOORNAMEN] VARCHAR(200),
-    [VOORNAMENAANSCHRIJVING] VARCHAR(200),
-    [VOORVOEGSELGESLACHTSNAAM] VARCHAR(80)
+CREATE TABLE [beschikking] (
+    [beschikking_id] INT PRIMARY KEY,
+    [client_id] INT,
+    [code] NVARCHAR(20),
+    [commentaar] NVARCHAR(200),
+    [datum_afgifte] DATE,
+    [geeft_af_clientbegeleider_id] INT,
+    [grondslagen] INT,
+    [wet_enum_id] INT
 );
 
-CREATE TABLE [MEDEWERKER] (
-    [MEDEWERKER_ID] INT PRIMARY KEY,
-    [ACHTERNAAM] VARCHAR(200),
-    [DATUMINDIENST] DATE,
-    [DATUMUITDIENST] DATE,
-    [EMAILADRES] VARCHAR(255),
-    [EXTERN_ENUM_ID] INT,
-    [FUNCTIE] VARCHAR(50),
-    [GESLACHTSAANDUIDING] VARCHAR(255),
-    [MEDEWERKERIDENTIFICATIE] VARCHAR(255),
-    [MEDEWERKERTOELICHTING] VARCHAR(255),
-    [ROEPNAAM] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20),
-    [VOORLETTERS] VARCHAR(20),
-    [VOORVOEGSELACHTERNAAM] VARCHAR(255)
+CREATE TABLE [beschikte_voorziening] (
+    [beschikte_voorziening_id] INT PRIMARY KEY,
+    [code] NVARCHAR(20),
+    [datum_einde] DATE,
+    [datum_einde_oorspronkelijk] DATE,
+    [datum_start] DATE,
+    [eenheid_enum_id] INT,
+    [frequentie_enum_id] INT,
+    [heeft_leveringsvorm_id] INT,
+    [heeft_voorzieningen_beschikking_id] INT,
+    [is_voorziening_voorziening_id] INT,
+    [leveringsvorm_enum_id] INT,
+    [omvang] INT,
+    [reden_einde] NVARCHAR(100),
+    [status] NVARCHAR(50),
+    [toegewezen_product_toewijzing_id] INT,
+    [wet_enum_id] INT
 );
 
-CREATE TABLE [DECLARATIEREGEL] (
-    [DECLARATIEREGEL_ID] INT PRIMARY KEY,
-    [BEDRAG] DECIMAL(10,2),
-    [BETREFT_CLIENT_ID] INT,
-    [CODE] VARCHAR(20),
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [IS_VOOR_BESCHIKKING_ID] INT,
-    [VALT_BINNEN_DECLARATIE_ID] INT
+CREATE TABLE [boolean_enum] (
+    [boolean_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [INGESCHREVENPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [ADRESHERKOMST] VARCHAR(255),
-    [ANUMMER] VARCHAR(20),
-    [BESCHRIJVINGLOCATIE] VARCHAR(200),
-    [BUITENLANDSREISDOCUMENT] VARCHAR(80),
-    [BURGERLIJKESTAAT] VARCHAR(255),
-    [DATUMBEGINGELDIGHEIDVERBLIJFPLAATS] DATE,
-    [DATUMEINDEGELDIGHEIDVERBLIJFSPLAATS] DATE,
-    [DATUMINSCHRIJVINGGEMEENTE] DATE,
-    [DATUMOPSCHORTINGBIJHOUDING] DATE,
-    [DATUMVERTREKUITNEDERLAND] DATE,
-    [DATUMVESTIGINGNEDERLAND] DATE,
-    [GEMEENTEVANINSCHRIJVING] VARCHAR(80),
-    [GEZINSRELATIE] VARCHAR(255),
-    [INDICATIEGEHEIM_ENUM_ID] INT,
-    [INGEZETENE_ENUM_ID] INT,
-    [LANDWAARNAARVERTROKKEN] VARCHAR(255),
-    [LANDWAARVANDAANINGESCHREVEN] VARCHAR(255),
-    [OUDER1] VARCHAR(255),
-    [OUDER2] VARCHAR(255),
-    [OUDER_1_INGESCHREVENPERSOON_ID] INT,
-    [OUDER_2_INGESCHREVENPERSOON_ID] INT,
-    [PARTNERID] VARCHAR(255),
-    [REDENEINDEBEWONING] DATE,
-    [REDENOPSCHORTINGBIJHOUDING] VARCHAR(200),
-    [SIGNALERINGREISDOCUMENT_ENUM_ID] INT,
-    [VERBLIJFSTITEL] VARCHAR(255)
-);
-
-CREATE TABLE [EENHEID_ENUM] (
-    [EENHEID_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [EENHEID_ENUM] ([EENHEID_ENUM_ID], VALUE) VALUES
-    (1, 'DAGDEEL_4_UUR_'),
-    (2, 'ETMAAL'),
-    (3, 'EUROS'),
-    (4, 'LEEG'),
-    (5, 'MINUUT'),
-    (6, 'ONBEKEND'),
-    (7, 'STUKS'),
-    (8, 'UUR');
-
-CREATE TABLE [VOORZIENING] (
-    [VOORZIENING_ID] INT PRIMARY KEY,
-    [AFHANDELWIJZE] VARCHAR(200),
-    [CODE] VARCHAR(20),
-    [HEEFT_TARIEF_ID] INT,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [PRODUCTCODE] VARCHAR(255),
-    [VALT_BINNEN_VOORZIENINGSOORT_ID] INT,
-    [WET_ENUM_ID] INT
-);
-
-CREATE TABLE [PGB_TOEKENNING] (
-    [PGB_TOEKENNING_ID] INT PRIMARY KEY,
-    [BETREFT_BESCHIKTE_VOORZIENING_ID] INT,
-    [BETREFT_BUDGETUITPUTTING_ID] INT,
-    [BUDGET] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMTOEKENNING] DATE
-);
-
-CREATE TABLE [LEVERINGSVORM_293] (
-    [LEVERINGSVORM_293_ID] INT PRIMARY KEY,
-    [LEVERINGSVORMCODE] VARCHAR(20),
-    [NAAM] VARCHAR(255),
-    [WET_ENUM_ID] INT
-);
-
-CREATE TABLE [CLIENT] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(80),
-    [GEZAGSDRAGERGEKEND_ENUM_ID] INT,
-    [JURIDISCHESTATUS] VARCHAR(80),
-    [WETTELIJKEVERTEGENWOORDIGING] VARCHAR(80)
-);
-
-CREATE TABLE [LEVERING] (
-    [LEVERING_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(20),
-    [DATUMSTART] DATE,
-    [DATUMSTOP] DATE,
-    [EENHEID_ENUM_ID] INT,
-    [FREQUENTIE_ENUM_ID] INT,
-    [GELEVERDE_PRESTATIE_BESCHIKKING_ID] INT,
-    [GELEVERDE_ZORG_TOEWIJZING_ID] INT,
-    [OMVANG] INT,
-    [PRESTATIE_VOOR_CLIENT_ID] INT,
-    [STOPREDEN] NVARCHAR(MAX),
-    [VOORZIENING_VOORZIENING_ID] INT
-);
-
-CREATE TABLE [CONTRACT] (
-    [CONTRACT_ID] INT PRIMARY KEY,
-    [AUTORISATIEGROEP] VARCHAR(200),
-    [BESCHRIJVING] NVARCHAR(MAX),
-    [BEVAT_TARIEF_ID] INT,
-    [BOVENLIGGEND_CONTRACT_ID] INT,
-    [CATEGORIE] VARCHAR(80),
-    [CLASSIFICATIE] VARCHAR(80),
-    [CONTRACTREVISIE] INT,
-    [DATUMCREATIE] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [GROEP] VARCHAR(80),
-    [INTERNCONTRACTID] VARCHAR(255),
-    [INTERNCONTRACTREVISIE] INT,
-    [OPMERKINGEN] NVARCHAR(MAX),
-    [STATUS] VARCHAR(80),
-    [TYPE] VARCHAR(80),
-    [VOORWAARDE] VARCHAR(80),
-    [ZOEKWOORDEN] VARCHAR(255)
-);
-
-CREATE TABLE [BOOLEAN_ENUM] (
-    [BOOLEAN_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID], VALUE) VALUES
+INSERT INTO [boolean_enum] ([boolean_enum_id], value) VALUES
     (1, 'JA'),
     (2, 'LEEG'),
     (3, 'NEE'),
     (4, 'ONBEKEND');
 
-CREATE TABLE [LEVERINGSVORM_309_ENUM] (
-    [LEVERINGSVORM_309_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [budgetuitputting] (
+    [budgetuitputting_id] INT PRIMARY KEY,
+    [betreft_pgb_toekenning_id] INT,
+    [datum] DATE,
+    [uitgenut_bedrag] DECIMAL(10,2)
 );
 
-INSERT INTO [LEVERINGSVORM_309_ENUM] ([LEVERINGSVORM_309_ENUM_ID], VALUE) VALUES
+CREATE TABLE [client] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [code] NVARCHAR(80),
+    [gezagsdrager_gekend_enum_id] INT,
+    [juridische_status] NVARCHAR(80),
+    [wettelijke_vertegenwoordiging] NVARCHAR(80)
+);
+
+CREATE TABLE [clientbegeleider] (
+    [medewerker_id] INT PRIMARY KEY,
+    [begeleiderscode] NVARCHAR(20)
+);
+
+CREATE TABLE [contract] (
+    [contract_id] INT PRIMARY KEY,
+    [autorisatiegroep] NVARCHAR(200),
+    [beschrijving] NVARCHAR(MAX),
+    [bovenliggend_contract_id] INT,
+    [categorie] NVARCHAR(80),
+    [classificatie] NVARCHAR(80),
+    [contract_revisie] INT,
+    [datum_creatie] DATE,
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [groep] NVARCHAR(80),
+    [heeft_leverancier_id] INT,
+    [intern_contract_id] NVARCHAR(40),
+    [intern_contract_revisie] INT,
+    [opmerkingen] NVARCHAR(MAX),
+    [status] NVARCHAR(80),
+    [type] NVARCHAR(80),
+    [voorwaarde] NVARCHAR(80),
+    [zoekwoorden] NVARCHAR(300)
+);
+
+CREATE TABLE [declaratie] (
+    [declaratie_id] INT PRIMARY KEY,
+    [datum_declaratie] DATE,
+    [declaratie_bedrag] DECIMAL(10,2),
+    [declaratie_status] INT,
+    [ingediend_door_leverancier_id] INT
+);
+
+CREATE TABLE [declaratieregel] (
+    [declaratieregel_id] INT PRIMARY KEY,
+    [bedrag] DECIMAL(10,2),
+    [betreft_client_id] INT,
+    [code] NVARCHAR(20),
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [is_op_basis_van_toewijzing_id] INT,
+    [is_voor_beschikking_id] INT,
+    [valt_binnen_declaratie_id] INT
+);
+
+CREATE TABLE [eenheid_enum] (
+    [eenheid_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [eenheid_enum] ([eenheid_enum_id], value) VALUES
+    (1, 'DAGDEEL_4_UUR_'),
+    (2, 'ETMAAL'),
+    (3, 'EURO_S'),
+    (4, 'LEEG'),
+    (5, 'MINUUT'),
+    (6, 'ONBEKEND'),
+    (7, 'STUKS_INSPANNING_'),
+    (8, 'STUKS_OUTPUT_'),
+    (9, 'UUR');
+
+CREATE TABLE [enum_leveringsvorm_enum] (
+    [enum_leveringsvorm_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [enum_leveringsvorm_enum] ([enum_leveringsvorm_enum_id], value) VALUES
     (1, 'LEEG'),
     (2, 'ONBEKEND'),
     (3, 'PGB'),
     (4, 'ZIN');
 
-CREATE TABLE [CLIENTBEGELEIDER] (
-    [MEDEWERKER_ID] INT PRIMARY KEY,
-    [BEGELEIDERSCODE] VARCHAR(20),
-    [GEEFT_AF_BESCHIKKING_ID] INT
+CREATE TABLE [frequentie_enum] (
+    [frequentie_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [TARIEF] (
-    [TARIEF_ID] INT PRIMARY KEY,
-    [BEDRAG] DECIMAL(10,2),
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [EENHEID_ENUM_ID] INT,
-    [HEEFT_LEVERANCIER_ID] INT,
-    [WET_ENUM_ID] INT
-);
-
-CREATE TABLE [KP_CLNTBGLDR_CLNT] (
-    [KP_CLNTBGLDR_CLNT_ID] INT PRIMARY KEY,
-    [CLIENTBEGELEIDER_ID] INT,
-    [CLIENT_ID] INT
-);
-
-CREATE TABLE [RECHTSPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [ADRESBINNENLAND] VARCHAR(255),
-    [ADRESBUITENLAND] VARCHAR(255),
-    [ADRESCORRESPONDENTIE] VARCHAR(100),
-    [EMAILADRES] VARCHAR(80),
-    [FAXNUMMER] VARCHAR(20),
-    [IDENTIFICATIE] VARCHAR(255),
-    [KVKNUMMER] VARCHAR(20),
-    [NAAM] VARCHAR(200),
-    [RECHTSVORM] VARCHAR(100),
-    [REKENINGNUMMER] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20)
-);
-
-CREATE TABLE [TOEWIJZING] (
-    [TOEWIJZING_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(20),
-    [COMMENTAAR] NVARCHAR(MAX),
-    [DATUMAANSCHAF] DATE,
-    [DATUMEINDETOEWIJZING] DATE,
-    [DATUMSTARTTOEWIJZING] DATE,
-    [DATUMTOEWIJZING] DATE,
-    [EENHEID_ENUM_ID] INT,
-    [FREQUENTIE_ENUM_ID] INT,
-    [IS_OP_BASIS_VAN_DECLARATIEREGEL_ID] INT,
-    [LEVERT_VOORZIENING_LEVERANCIER_ID] INT,
-    [OMVANG] VARCHAR(255),
-    [REDENWIJZIGING] INT,
-    [TOEWIJZINGNUMMER] VARCHAR(255),
-    [WET_ENUM_ID] INT
-);
-
-CREATE TABLE [FREQUENTIE_ENUM] (
-    [FREQUENTIE_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [FREQUENTIE_ENUM] ([FREQUENTIE_ENUM_ID], VALUE) VALUES
+INSERT INTO [frequentie_enum] ([frequentie_enum_id], value) VALUES
     (1, 'BINNEN_GELDIGHEID_BESCHIKKING'),
     (2, 'LEEG'),
     (3, 'ONBEKEND'),
@@ -265,87 +143,156 @@ INSERT INTO [FREQUENTIE_ENUM] ([FREQUENTIE_ENUM_ID], VALUE) VALUES
     (7, 'PER_MAAND'),
     (8, 'PER_WEEK');
 
-CREATE TABLE [DECLARATIE] (
-    [DECLARATIE_ID] INT PRIMARY KEY,
-    [DATUMDECLARATIE] DATE,
-    [DECLARATIEBEDRAG] DECIMAL(10,2),
-    [DECLARATIESTATUS] INT,
-    [INGEDIEND_DOOR_LEVERANCIER_ID] INT
+CREATE TABLE [ingeschreven_persoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [adres_herkomst] NVARCHAR(1),
+    [anummer] NVARCHAR(20),
+    [beschrijving_locatie] NVARCHAR(200),
+    [buitenlands_reisdocument] NVARCHAR(80),
+    [burgerlijke_staat] INT,
+    [datum_begin_geldigheid_verblijfplaats] DATE,
+    [datum_einde_geldigheid_verblijfsplaats] DATE,
+    [datum_inschrijving_gemeente] DATE,
+    [datum_opschorting_bijhouding] DATE,
+    [datum_vertrek_uit_nederland] CHAR(8),
+    [datum_vestiging_nederland] CHAR(8),
+    [gemeente_van_inschrijving] NVARCHAR(80),
+    [gezinsrelatie] NVARCHAR(255),
+    [indicatie_geheim_enum_id] INT,
+    [ingezetene_enum_id] INT,
+    [land_waarnaar_vertrokken] NVARCHAR(255),
+    [land_waarvandaan_ingeschreven] NVARCHAR(255),
+    [ouder1] NVARCHAR(40),
+    [ouder2] NVARCHAR(40),
+    [ouder_1_ingeschreven_persoon_id] INT,
+    [ouder_2_ingeschreven_persoon_id] INT,
+    [partner_id] NVARCHAR(40),
+    [reden_einde_bewoning] NVARCHAR(200),
+    [reden_opschorting_bijhouding] NVARCHAR(200),
+    [signalering_reisdocument_enum_id] INT,
+    [verblijfstitel] NVARCHAR(255)
 );
 
-CREATE TABLE [WET_ENUM] (
-    [WET_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [kp_clntbgldr_clnt] (
+    [kp_clntbgldr_clnt_id] INT PRIMARY KEY,
+    [clientbegeleider_id] INT,
+    [client_id] INT
 );
 
-INSERT INTO [WET_ENUM] ([WET_ENUM_ID], VALUE) VALUES
-    (1, 'ANDERE_WET'),
-    (2, 'BIJZONDERE_BIJSTAND'),
-    (3, 'I_O_A_W_I_O_A_Z_'),
-    (4, 'JEUGDWET'),
-    (5, 'LEEG'),
-    (6, 'NIET_VAN_TOEPASSING'),
-    (7, 'ONBEKEND'),
-    (8, 'PARTICIPATIEWET_PW_I'),
-    (9, 'WMO');
-
-CREATE TABLE [VERZOEK_OM_TOEWIJZING] (
-    [VERZOEK_OM_TOEWIJZING_ID] INT PRIMARY KEY,
-    [BESCHIKKINGSNUMMER] VARCHAR(255),
-    [BETREFT_CLIENT_ID] INT,
-    [BETREFT_VOORZIENING_ID] INT,
-    [COMMENTAAR] NVARCHAR(MAX),
-    [DATUMEINDETOEWIJZING] DATE,
-    [DATUMINGANGBESCHIKKING] DATE,
-    [DATUMINGANGTOEWIJZING] DATE,
-    [DATUMONTVANGST] DATE,
-    [EENHEID_ENUM_ID] INT,
-    [FREQUENTIE_ENUM_ID] INT,
-    [LEIDT_TOT_BESCHIKKING_ID] INT,
-    [LEVERANCIER_LEVERANCIER_ID] INT,
-    [RAAMCONTRACT_ENUM_ID] INT,
-    [REFERENTIEAANBIEDER] VARCHAR(255),
-    [SOORTVERWIJZER_ENUM_ID] INT,
-    [VERWIJZER] VARCHAR(200),
-    [VOLUME] INT
+CREATE TABLE [leverancier] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [agb_code] NVARCHAR(40),
+    [leverancierscode] NVARCHAR(8),
+    [naam] NVARCHAR(200),
+    [soort_leverancier] NVARCHAR(80),
+    [soort_leverancier_code] NVARCHAR(8)
 );
 
-CREATE TABLE [VOORZIENINGSOORT] (
-    [VOORZIENINGSOORT_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(20),
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [PRODUCTCATEGORIE] VARCHAR(200),
-    [PRODUCTCATEGORIECODE] VARCHAR(20),
-    [PRODUCTCODE] VARCHAR(20),
-    [WET_ENUM_ID] INT
+CREATE TABLE [levering] (
+    [levering_id] INT PRIMARY KEY,
+    [code] NVARCHAR(20),
+    [datum_start] DATE,
+    [datum_stop] DATE,
+    [eenheid_enum_id] INT,
+    [frequentie_enum_id] INT,
+    [geleverde_prestatie_beschikking_id] INT,
+    [geleverde_zorg_toewijzing_id] INT,
+    [leverde_prestatie_leverancier_id] INT,
+    [omvang] INT,
+    [prestatie_voor_client_id] INT,
+    [stopreden] NVARCHAR(MAX),
+    [voorziening_voorziening_id] INT
 );
 
-CREATE TABLE [MELDING_EIGEN_BIJDRAGE] (
-    [MELDING_EIGEN_BIJDRAGE_ID] INT PRIMARY KEY,
-    [BETREFT_BESCHIKKING_ID] INT,
-    [DATUMSTART] DATE,
-    [DATUMSTOP] DATE
+CREATE TABLE [leveringsvorm] (
+    [leveringsvorm_id] INT PRIMARY KEY,
+    [leveringsvorm_code] NVARCHAR(20),
+    [naam] NVARCHAR(3),
+    [wet_enum_id] INT
 );
 
-CREATE TABLE [BESCHIKKING] (
-    [BESCHIKKING_ID] INT PRIMARY KEY,
-    [CLIENT_ID] INT,
-    [CODE] VARCHAR(20),
-    [COMMENTAAR] VARCHAR(200),
-    [DATUMAFGIFTE] DATE,
-    [GRONDSLAGEN] INT,
-    [HEEFT_VOORZIENINGEN_BESCHIKTE_VOORZIENING_ID] INT,
-    [TOEWIJZING_TOEWIJZING_ID] INT,
-    [WET_ENUM_ID] INT
+CREATE TABLE [medewerker] (
+    [medewerker_id] INT PRIMARY KEY,
+    [achternaam] NVARCHAR(200),
+    [datum_in_dienst] DATE,
+    [datum_uit_dienst] DATE,
+    [emailadres] NVARCHAR(254),
+    [extern] NVARCHAR(MAX),
+    [functie] NVARCHAR(50),
+    [geslachtsaanduiding] NVARCHAR(1),
+    [medewerker_identificatie] NVARCHAR(24),
+    [medewerker_toelichting] NVARCHAR(1000),
+    [roepnaam] NVARCHAR(30),
+    [telefoonnummer] NVARCHAR(20),
+    [voorletters] NVARCHAR(20),
+    [voorvoegsel_achternaam] NVARCHAR(10)
 );
 
-CREATE TABLE [SOORT_VERWIJZER_ENUM] (
-    [SOORT_VERWIJZER_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [melding_eigen_bijdrage] (
+    [melding_eigen_bijdrage_id] INT PRIMARY KEY,
+    [betreft_beschikking_id] INT,
+    [datum_start] DATE,
+    [datum_stop] DATE
 );
 
-INSERT INTO [SOORT_VERWIJZER_ENUM] ([SOORT_VERWIJZER_ENUM_ID], VALUE) VALUES
+CREATE TABLE [natuurlijk_persoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [aanduiding_naamgebruik] NVARCHAR(50),
+    [aanhef_aanschrijving] NVARCHAR(50),
+    [academische_titel] NVARCHAR(80),
+    [achternaam] NVARCHAR(100),
+    [adellijke_titel_of_predikaat] NVARCHAR(255),
+    [anummer] NVARCHAR(20),
+    [bijzonder_nederlanderschap] NVARCHAR(50),
+    [burgerservicenummer] NVARCHAR(9),
+    [datum_geboorte] CHAR(8),
+    [datum_overlijden] CHAR(8),
+    [geboorteland] NVARCHAR(255),
+    [geboorteplaats] NVARCHAR(200),
+    [geslachtsaanduiding] NVARCHAR(1),
+    [geslachtsnaam] NVARCHAR(200),
+    [geslachtsnaam_aanschrijving] NVARCHAR(200),
+    [handlichting] NVARCHAR(50),
+    [indicatie_afscherming_persoonsgegevens_enum_id] INT,
+    [indicatie_overleden_enum_id] INT,
+    [land_overlijden] NVARCHAR(255),
+    [nationaliteit] NVARCHAR(100),
+    [overlijdensplaats] NVARCHAR(200),
+    [voorletters_aanschrijving] NVARCHAR(20),
+    [voornamen] NVARCHAR(200),
+    [voornamen_aanschrijving] NVARCHAR(200),
+    [voorvoegsel_geslachtsnaam] NVARCHAR(80)
+);
+
+CREATE TABLE [pgb_toekenning] (
+    [pgb_toekenning_id] INT PRIMARY KEY,
+    [betreft_beschikte_voorziening_id] INT,
+    [budget] DECIMAL(10,2),
+    [datum_einde] DATE,
+    [datum_toekenning] DATE
+);
+
+CREATE TABLE [rechtspersoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [adres_binnenland] NVARCHAR(255),
+    [adres_buitenland] NVARCHAR(149),
+    [adres_correspondentie] NVARCHAR(100),
+    [emailadres] NVARCHAR(80),
+    [faxnummer] NVARCHAR(20),
+    [identificatie] NVARCHAR(17),
+    [kvk_nummer] NVARCHAR(20),
+    [naam] NVARCHAR(200),
+    [rechtsvorm] NVARCHAR(100),
+    [rekeningnummer] NVARCHAR(34),
+    [telefoonnummer] NVARCHAR(20)
+);
+
+CREATE TABLE [soort_verwijzer_enum] (
+    [soort_verwijzer_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [soort_verwijzer_enum] ([soort_verwijzer_enum_id], value) VALUES
     (1, 'GECERTIFICEERDE_INSTELLING'),
     (2, 'GEMEENTE'),
     (3, 'HUISARTS'),
@@ -356,236 +303,287 @@ INSERT INTO [SOORT_VERWIJZER_ENUM] ([SOORT_VERWIJZER_ENUM_ID], VALUE) VALUES
     (8, 'RECHTER_OFFICIER_VAN_JUSTITIE_FUNCTIONARIS_JUSTITIËLE_JEUGDINRICHTING'),
     (9, 'ZELFVERWIJZER_GEEN_VERWIJZER');
 
-CREATE TABLE [BESCHIKTE_VOORZIENING] (
-    [BESCHIKTE_VOORZIENING_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(20),
-    [DATUMEINDE] DATE,
-    [DATUMEINDEOORSPRONKELIJK] DATE,
-    [DATUMSTART] DATE,
-    [EENHEID_ENUM_ID] INT,
-    [FREQUENTIE_ENUM_ID] INT,
-    [HEEFT_LEVERINGSVORM_293_ID] INT,
-    [IS_VOORZIENING_VOORZIENING_ID] INT,
-    [LEVERINGSVORM_287_ENUM_ID] INT,
-    [OMVANG] INT,
-    [REDENEINDE] DATE,
-    [STATUS] VARCHAR(50),
-    [TOEGEWEZEN_PRODUCT_TOEWIJZING_ID] INT,
-    [WET_ENUM_ID] INT
+CREATE TABLE [tarief] (
+    [tarief_id] INT PRIMARY KEY,
+    [bedrag] DECIMAL(10,2),
+    [bevat_contract_id] INT,
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [eenheid_enum_id] INT,
+    [heeft_leverancier_id] INT,
+    [heeft_voorziening_id] INT,
+    [wet_enum_id] INT
 );
 
-CREATE TABLE [LEVERANCIER] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [AGBCODE] VARCHAR(255),
-    [HEEFT_CONTRACT_ID] INT,
-    [LEVERANCIERSCODE] VARCHAR(255),
-    [LEVERDE_PRESTATIE_LEVERING_ID] INT,
-    [NAAM] VARCHAR(200),
-    [SOORTLEVERANCIER] VARCHAR(80),
-    [SOORTLEVERANCIERCODE] VARCHAR(255)
+CREATE TABLE [toewijzing] (
+    [toewijzing_id] INT PRIMARY KEY,
+    [code] NVARCHAR(20),
+    [commentaar] NVARCHAR(MAX),
+    [datum_aanschaf] DATE,
+    [datum_einde_toewijzing] DATE,
+    [datum_start_toewijzing] DATE,
+    [datum_toewijzing] DATE,
+    [eenheid_enum_id] INT,
+    [frequentie_enum_id] INT,
+    [levert_voorziening_leverancier_id] INT,
+    [omvang] INT,
+    [reden_wijziging] INT,
+    [toewijzingnummer] INT,
+    [toewijzing_beschikking_id] INT,
+    [wet_enum_id] INT
 );
 
-CREATE TABLE [BUDGETUITPUTTING] (
-    [BUDGETUITPUTTING_ID] INT PRIMARY KEY,
-    [DATUM] DATE,
-    [UITGENUTBEDRAG] DECIMAL(10,2)
+CREATE TABLE [verzoek_om_toewijzing] (
+    [verzoek_om_toewijzing_id] INT PRIMARY KEY,
+    [beschikkingsnummer] NVARCHAR(40),
+    [betreft_client_id] INT,
+    [betreft_voorziening_id] INT,
+    [commentaar] NVARCHAR(MAX),
+    [datum_einde_toewijzing] DATE,
+    [datum_ingang_beschikking] DATE,
+    [datum_ingang_toewijzing] DATE,
+    [datum_ontvangst] DATE,
+    [eenheid_enum_id] INT,
+    [frequentie_enum_id] INT,
+    [leidt_tot_beschikking_id] INT,
+    [leverancier_leverancier_id] INT,
+    [raamcontract_enum_id] INT,
+    [referentie_aanbieder] NVARCHAR(40),
+    [soortverwijzer_enum_id] INT,
+    [verwijzer] NVARCHAR(200),
+    [volume] INT
 );
 
-ALTER TABLE [CLIENT] ADD CONSTRAINT FK_CLIENT_GEN_INGESCHREVENPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [INGESCHREVENPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to INGESCHREVENPERSOON
+CREATE TABLE [voorziening] (
+    [voorziening_id] INT PRIMARY KEY,
+    [afhandelwijze] NVARCHAR(200),
+    [code] NVARCHAR(20),
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX),
+    [productcode] NVARCHAR(5),
+    [valt_binnen_voorzieningsoort_id] INT,
+    [wet_enum_id] INT
+);
 
-ALTER TABLE [CLIENTBEGELEIDER] ADD CONSTRAINT FK_CLIENTBEGELEIDER_GEN_MEDEWERKER FOREIGN KEY ([MEDEWERKER_ID]) REFERENCES [MEDEWERKER] ([MEDEWERKER_ID]);
--- Generalization to MEDEWERKER
+CREATE TABLE [voorzieningsoort] (
+    [voorzieningsoort_id] INT PRIMARY KEY,
+    [code] NVARCHAR(20),
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX),
+    [productcategorie] NVARCHAR(200),
+    [productcategoriecode] NVARCHAR(20),
+    [productcode] NVARCHAR(20),
+    [wet_enum_id] INT
+);
 
-ALTER TABLE [LEVERANCIER] ADD CONSTRAINT FK_LEVERANCIER_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+CREATE TABLE [wet_enum] (
+    [wet_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
 
-ALTER TABLE [NATUURLIJKPERSOON] ADD CONSTRAINT FK_NATUURLIJKPERSOON_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+INSERT INTO [wet_enum] ([wet_enum_id], value) VALUES
+    (1, 'ANDERE_WET'),
+    (2, 'BIJZONDERE_BIJSTAND'),
+    (3, 'I_O_A_W_I_O_A_Z_'),
+    (4, 'JEUGDWET'),
+    (5, 'LEEG'),
+    (6, 'NIET_VAN_TOEPASSING'),
+    (7, 'ONBEKEND'),
+    (8, 'PARTICIPATIEWET_PW_I'),
+    (9, 'WMO');
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_GEN_NATUURLIJKPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [NATUURLIJKPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to NATUURLIJKPERSOON
+ALTER TABLE [client] ADD CONSTRAINT fk_client_gen_ingeschreven_persoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [ingeschreven_persoon] ([rechtspersoon_id]);
+-- Generalization to ingeschreven_persoon
 
-ALTER TABLE [KP_CLNTBGLDR_CLNT] ADD CONSTRAINT FK_KP_CLNTBGLDR_CLNT_1 FOREIGN KEY ([CLIENTBEGELEIDER_ID]) REFERENCES [CLIENTBEGELEIDER] ([MEDEWERKER_ID]);
--- CLIENTBEGELEIDER (many-to-many junction, Connector_ID: 941)
+ALTER TABLE [clientbegeleider] ADD CONSTRAINT fk_clientbegeleider_gen_medewerker FOREIGN KEY ([medewerker_id]) REFERENCES [medewerker] ([medewerker_id]);
+-- Generalization to medewerker
 
-ALTER TABLE [KP_CLNTBGLDR_CLNT] ADD CONSTRAINT FK_KP_CLNTBGLDR_CLNT_2 FOREIGN KEY ([CLIENT_ID]) REFERENCES [CLIENT] ([RECHTSPERSOON_ID]);
--- CLIENT (many-to-many junction, Connector_ID: 941)
+ALTER TABLE [leverancier] ADD CONSTRAINT fk_leverancier_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [CONTRACT] ADD CONSTRAINT FK_CONTRACT_BOVENLIGGEND FOREIGN KEY ([BOVENLIGGEND_CONTRACT_ID]) REFERENCES [CONTRACT] ([CONTRACT_ID]);
--- BOVENLIGGEND (0..* to 0..1, Connector_ID: 405)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_gen_natuurlijk_persoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [natuurlijk_persoon] ([rechtspersoon_id]);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE [LEVERANCIER] ADD CONSTRAINT FK_LEVERANCIER_HEEFT FOREIGN KEY ([HEEFT_CONTRACT_ID]) REFERENCES [CONTRACT] ([CONTRACT_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 926)
+ALTER TABLE [natuurlijk_persoon] ADD CONSTRAINT fk_natuurlijk_persoon_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [VOORZIENING] ADD CONSTRAINT FK_VOORZIENING_VALT_BINNEN FOREIGN KEY ([VALT_BINNEN_VOORZIENINGSOORT_ID]) REFERENCES [VOORZIENINGSOORT] ([VOORZIENINGSOORT_ID]);
--- VALT_BINNEN (0..* to 1, Connector_ID: 1031)
+ALTER TABLE [kp_clntbgldr_clnt] ADD CONSTRAINT fk_kp_clntbgldr_clnt_1 FOREIGN KEY ([clientbegeleider_id]) REFERENCES [clientbegeleider] ([medewerker_id]);
+-- clientbegeleider (many-to-many junction, Connector_ID: 11736)
 
-ALTER TABLE [VERZOEK_OM_TOEWIJZING] ADD CONSTRAINT FK_VERZOEK_OM_TOEWIJZING_BETREFT FOREIGN KEY ([BETREFT_CLIENT_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- BETREFT (0..* to 1, Connector_ID: 1032)
+ALTER TABLE [kp_clntbgldr_clnt] ADD CONSTRAINT fk_kp_clntbgldr_clnt_2 FOREIGN KEY ([client_id]) REFERENCES [client] ([rechtspersoon_id]);
+-- client (many-to-many junction, Connector_ID: 11736)
 
-ALTER TABLE [VERZOEK_OM_TOEWIJZING] ADD CONSTRAINT FK_VERZOEK_OM_TOEWIJZING_LEVERANCIER FOREIGN KEY ([LEVERANCIER_LEVERANCIER_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- LEVERANCIER (0..* to 1, Connector_ID: 1033)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_ouder_1 FOREIGN KEY ([ouder_1_ingeschreven_persoon_id]) REFERENCES [ingeschreven_persoon] ([rechtspersoon_id]);
+-- ouder_1 (1 to 1, Connector_ID: 10948)
 
-ALTER TABLE [VERZOEK_OM_TOEWIJZING] ADD CONSTRAINT FK_VERZOEK_OM_TOEWIJZING_BETREFT_2 FOREIGN KEY ([BETREFT_VOORZIENING_ID]) REFERENCES [VOORZIENING] ([VOORZIENING_ID]);
--- BETREFT (0..* to 1, Connector_ID: 1034)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_ouder_2 FOREIGN KEY ([ouder_2_ingeschreven_persoon_id]) REFERENCES [ingeschreven_persoon] ([rechtspersoon_id]);
+-- ouder_2 (1 to 1, Connector_ID: 10949)
 
-ALTER TABLE [TOEWIJZING] ADD CONSTRAINT FK_TOEWIJZING_LEVERT_VOORZIENING FOREIGN KEY ([LEVERT_VOORZIENING_LEVERANCIER_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- LEVERT_VOORZIENING (0..* to 0..1, Connector_ID: 1038)
+ALTER TABLE [contract] ADD CONSTRAINT fk_contract_bovenliggend FOREIGN KEY ([bovenliggend_contract_id]) REFERENCES [contract] ([contract_id]);
+-- bovenliggend (0..* to 0..1, Connector_ID: 11193)
 
-ALTER TABLE [VOORZIENING] ADD CONSTRAINT FK_VOORZIENING_HEEFT FOREIGN KEY ([HEEFT_TARIEF_ID]) REFERENCES [TARIEF] ([TARIEF_ID]);
--- HEEFT (1 to 1..*, Connector_ID: 1040)
+ALTER TABLE [contract] ADD CONSTRAINT fk_contract_heeft FOREIGN KEY ([heeft_leverancier_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- heeft (1 to 0..*, Connector_ID: 11724)
 
-ALTER TABLE [CONTRACT] ADD CONSTRAINT FK_CONTRACT_BEVAT FOREIGN KEY ([BEVAT_TARIEF_ID]) REFERENCES [TARIEF] ([TARIEF_ID]);
--- BEVAT (1 to 0..*, Connector_ID: 1041)
+ALTER TABLE [voorziening] ADD CONSTRAINT fk_voorziening_valt_binnen FOREIGN KEY ([valt_binnen_voorzieningsoort_id]) REFERENCES [voorzieningsoort] ([voorzieningsoort_id]);
+-- valt_binnen (0..* to 1, Connector_ID: 11962)
 
-ALTER TABLE [TARIEF] ADD CONSTRAINT FK_TARIEF_HEEFT FOREIGN KEY ([HEEFT_LEVERANCIER_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- HEEFT (0..* to 1, Connector_ID: 1042)
+ALTER TABLE [verzoek_om_toewijzing] ADD CONSTRAINT fk_verzoek_om_toewijzing_betreft FOREIGN KEY ([betreft_client_id]) REFERENCES [client] ([rechtspersoon_id]);
+-- betreft (0..* to 1, Connector_ID: 11963)
 
-ALTER TABLE [LEVERANCIER] ADD CONSTRAINT FK_LEVERANCIER_LEVERDE_PRESTATIE FOREIGN KEY ([LEVERDE_PRESTATIE_LEVERING_ID]) REFERENCES [LEVERING] ([LEVERING_ID]);
--- LEVERDE_PRESTATIE (1 to 0..*, Connector_ID: 1046)
+ALTER TABLE [verzoek_om_toewijzing] ADD CONSTRAINT fk_verzoek_om_toewijzing_leverancier FOREIGN KEY ([leverancier_leverancier_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- leverancier (0..* to 1, Connector_ID: 11964)
 
-ALTER TABLE [LEVERING] ADD CONSTRAINT FK_LEVERING_VOORZIENING FOREIGN KEY ([VOORZIENING_VOORZIENING_ID]) REFERENCES [VOORZIENING] ([VOORZIENING_ID]);
--- VOORZIENING (0..* to 1, Connector_ID: 1047)
+ALTER TABLE [verzoek_om_toewijzing] ADD CONSTRAINT fk_verzoek_om_toewijzing_betreft_2 FOREIGN KEY ([betreft_voorziening_id]) REFERENCES [voorziening] ([voorziening_id]);
+-- betreft (0..* to 1, Connector_ID: 11965)
 
-ALTER TABLE [LEVERING] ADD CONSTRAINT FK_LEVERING_GELEVERDE_ZORG FOREIGN KEY ([GELEVERDE_ZORG_TOEWIJZING_ID]) REFERENCES [TOEWIJZING] ([TOEWIJZING_ID]);
--- GELEVERDE_ZORG (0..* to 0..1, Connector_ID: 1048)
+ALTER TABLE [toewijzing] ADD CONSTRAINT fk_toewijzing_levert_voorziening FOREIGN KEY ([levert_voorziening_leverancier_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- levert_voorziening (0..* to 0..1, Connector_ID: 11969)
 
-ALTER TABLE [LEVERING] ADD CONSTRAINT FK_LEVERING_PRESTATIE_VOOR FOREIGN KEY ([PRESTATIE_VOOR_CLIENT_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- PRESTATIE_VOOR (0..* to 0..1, Connector_ID: 1049)
+ALTER TABLE [tarief] ADD CONSTRAINT fk_tarief_heeft FOREIGN KEY ([heeft_voorziening_id]) REFERENCES [voorziening] ([voorziening_id]);
+-- heeft (1 to 1..*, Connector_ID: 11971)
 
-ALTER TABLE [TOEWIJZING] ADD CONSTRAINT FK_TOEWIJZING_IS_OP_BASIS_VAN FOREIGN KEY ([IS_OP_BASIS_VAN_DECLARATIEREGEL_ID]) REFERENCES [DECLARATIEREGEL] ([DECLARATIEREGEL_ID]);
--- IS_OP_BASIS_VAN (1 to 0..*, Connector_ID: 1052)
+ALTER TABLE [tarief] ADD CONSTRAINT fk_tarief_bevat FOREIGN KEY ([bevat_contract_id]) REFERENCES [contract] ([contract_id]);
+-- bevat (1 to 0..*, Connector_ID: 11972)
 
-ALTER TABLE [DECLARATIEREGEL] ADD CONSTRAINT FK_DECLARATIEREGEL_BETREFT FOREIGN KEY ([BETREFT_CLIENT_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- BETREFT (0..* to 1, Connector_ID: 1053)
+ALTER TABLE [tarief] ADD CONSTRAINT fk_tarief_heeft_2 FOREIGN KEY ([heeft_leverancier_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- heeft (0..* to 1, Connector_ID: 11973)
 
-ALTER TABLE [DECLARATIEREGEL] ADD CONSTRAINT FK_DECLARATIEREGEL_VALT_BINNEN FOREIGN KEY ([VALT_BINNEN_DECLARATIE_ID]) REFERENCES [DECLARATIE] ([DECLARATIE_ID]);
--- VALT_BINNEN (0..* to 1, Connector_ID: 1054)
+ALTER TABLE [levering] ADD CONSTRAINT fk_levering_leverde_prestatie FOREIGN KEY ([leverde_prestatie_leverancier_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- leverde_prestatie (1 to 0..*, Connector_ID: 11977)
 
-ALTER TABLE [DECLARATIE] ADD CONSTRAINT FK_DECLARATIE_INGEDIEND_DOOR FOREIGN KEY ([INGEDIEND_DOOR_LEVERANCIER_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- INGEDIEND_DOOR (0..* to 1, Connector_ID: 1055)
+ALTER TABLE [levering] ADD CONSTRAINT fk_levering_voorziening FOREIGN KEY ([voorziening_voorziening_id]) REFERENCES [voorziening] ([voorziening_id]);
+-- voorziening (0..* to 1, Connector_ID: 11978)
 
-ALTER TABLE [PGB_TOEKENNING] ADD CONSTRAINT FK_PGB_TOEKENNING_BETREFT FOREIGN KEY ([BETREFT_BUDGETUITPUTTING_ID]) REFERENCES [BUDGETUITPUTTING] ([BUDGETUITPUTTING_ID]);
--- BETREFT (1 to 0..*, Connector_ID: 1056)
+ALTER TABLE [levering] ADD CONSTRAINT fk_levering_geleverde_zorg FOREIGN KEY ([geleverde_zorg_toewijzing_id]) REFERENCES [toewijzing] ([toewijzing_id]);
+-- geleverde_zorg (0..* to 0..1, Connector_ID: 11979)
 
-ALTER TABLE [PGB_TOEKENNING] ADD CONSTRAINT FK_PGB_TOEKENNING_BETREFT_2 FOREIGN KEY ([BETREFT_BESCHIKTE_VOORZIENING_ID]) REFERENCES [BESCHIKTE_VOORZIENING] ([BESCHIKTE_VOORZIENING_ID]);
--- BETREFT (0..* to 1, Connector_ID: 1058)
+ALTER TABLE [levering] ADD CONSTRAINT fk_levering_prestatie_voor FOREIGN KEY ([prestatie_voor_client_id]) REFERENCES [client] ([rechtspersoon_id]);
+-- prestatie_voor (0..* to 0..1, Connector_ID: 11980)
 
-ALTER TABLE [BESCHIKTE_VOORZIENING] ADD CONSTRAINT FK_BESCHIKTE_VOORZIENING_HEEFT FOREIGN KEY ([HEEFT_LEVERINGSVORM_293_ID]) REFERENCES [LEVERINGSVORM_293] ([LEVERINGSVORM_293_ID]);
--- HEEFT (0..* to 1, Connector_ID: 1059)
+ALTER TABLE [declaratieregel] ADD CONSTRAINT fk_declaratieregel_is_op_basis_van FOREIGN KEY ([is_op_basis_van_toewijzing_id]) REFERENCES [toewijzing] ([toewijzing_id]);
+-- is_op_basis_van (1 to 0..*, Connector_ID: 11983)
 
-ALTER TABLE [BESCHIKTE_VOORZIENING] ADD CONSTRAINT FK_BESCHIKTE_VOORZIENING_TOEGEWEZEN_PRODUCT FOREIGN KEY ([TOEGEWEZEN_PRODUCT_TOEWIJZING_ID]) REFERENCES [TOEWIJZING] ([TOEWIJZING_ID]);
--- TOEGEWEZEN_PRODUCT (1..* to 0..1, Connector_ID: 1060)
+ALTER TABLE [declaratieregel] ADD CONSTRAINT fk_declaratieregel_betreft FOREIGN KEY ([betreft_client_id]) REFERENCES [client] ([rechtspersoon_id]);
+-- betreft (0..* to 1, Connector_ID: 11984)
 
-ALTER TABLE [BESCHIKTE_VOORZIENING] ADD CONSTRAINT FK_BESCHIKTE_VOORZIENING_IS_VOORZIENING FOREIGN KEY ([IS_VOORZIENING_VOORZIENING_ID]) REFERENCES [VOORZIENING] ([VOORZIENING_ID]);
--- IS_VOORZIENING (0..* to 1, Connector_ID: 1061)
+ALTER TABLE [declaratieregel] ADD CONSTRAINT fk_declaratieregel_valt_binnen FOREIGN KEY ([valt_binnen_declaratie_id]) REFERENCES [declaratie] ([declaratie_id]);
+-- valt_binnen (0..* to 1, Connector_ID: 11985)
 
-ALTER TABLE [VERZOEK_OM_TOEWIJZING] ADD CONSTRAINT FK_VERZOEK_OM_TOEWIJZING_LEIDT_TOT FOREIGN KEY ([LEIDT_TOT_BESCHIKKING_ID]) REFERENCES [BESCHIKKING] ([BESCHIKKING_ID]);
--- LEIDT_TOT (0..* to 0..1, Connector_ID: 1062)
+ALTER TABLE [declaratie] ADD CONSTRAINT fk_declaratie_ingediend_door FOREIGN KEY ([ingediend_door_leverancier_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- ingediend_door (0..* to 1, Connector_ID: 11986)
 
-ALTER TABLE [DECLARATIEREGEL] ADD CONSTRAINT FK_DECLARATIEREGEL_IS_VOOR FOREIGN KEY ([IS_VOOR_BESCHIKKING_ID]) REFERENCES [BESCHIKKING] ([BESCHIKKING_ID]);
--- IS_VOOR (0..* to 1, Connector_ID: 1063)
+ALTER TABLE [budgetuitputting] ADD CONSTRAINT fk_budgetuitputting_betreft FOREIGN KEY ([betreft_pgb_toekenning_id]) REFERENCES [pgb_toekenning] ([pgb_toekenning_id]);
+-- betreft (1 to 0..*, Connector_ID: 11987)
 
-ALTER TABLE [CLIENTBEGELEIDER] ADD CONSTRAINT FK_CLIENTBEGELEIDER_GEEFT_AF FOREIGN KEY ([GEEFT_AF_BESCHIKKING_ID]) REFERENCES [BESCHIKKING] ([BESCHIKKING_ID]);
--- GEEFT_AF (1 to 0..*, Connector_ID: 1064)
+ALTER TABLE [pgb_toekenning] ADD CONSTRAINT fk_pgb_toekenning_betreft FOREIGN KEY ([betreft_beschikte_voorziening_id]) REFERENCES [beschikte_voorziening] ([beschikte_voorziening_id]);
+-- betreft (0..* to 1, Connector_ID: 11989)
 
-ALTER TABLE [LEVERING] ADD CONSTRAINT FK_LEVERING_GELEVERDE_PRESTATIE FOREIGN KEY ([GELEVERDE_PRESTATIE_BESCHIKKING_ID]) REFERENCES [BESCHIKKING] ([BESCHIKKING_ID]);
--- GELEVERDE_PRESTATIE (0..* to 0..1, Connector_ID: 1065)
+ALTER TABLE [beschikte_voorziening] ADD CONSTRAINT fk_beschikte_voorziening_heeft FOREIGN KEY ([heeft_leveringsvorm_id]) REFERENCES [leveringsvorm] ([leveringsvorm_id]);
+-- heeft (0..* to 1, Connector_ID: 11990)
 
-ALTER TABLE [MELDING_EIGEN_BIJDRAGE] ADD CONSTRAINT FK_MELDING_EIGEN_BIJDRAGE_BETREFT FOREIGN KEY ([BETREFT_BESCHIKKING_ID]) REFERENCES [BESCHIKKING] ([BESCHIKKING_ID]);
--- BETREFT (0..* to 1, Connector_ID: 1066)
+ALTER TABLE [beschikte_voorziening] ADD CONSTRAINT fk_beschikte_voorziening_toegewezen_product FOREIGN KEY ([toegewezen_product_toewijzing_id]) REFERENCES [toewijzing] ([toewijzing_id]);
+-- toegewezen_product (1..* to 0..1, Connector_ID: 11991)
 
-ALTER TABLE [BESCHIKKING] ADD CONSTRAINT FK_BESCHIKKING_TOEWIJZING FOREIGN KEY ([TOEWIJZING_TOEWIJZING_ID]) REFERENCES [TOEWIJZING] ([TOEWIJZING_ID]);
--- TOEWIJZING (1 to 0..*, Connector_ID: 1067)
+ALTER TABLE [beschikte_voorziening] ADD CONSTRAINT fk_beschikte_voorziening_is_voorziening FOREIGN KEY ([is_voorziening_voorziening_id]) REFERENCES [voorziening] ([voorziening_id]);
+-- is_voorziening (0..* to 1, Connector_ID: 11992)
 
-ALTER TABLE [BESCHIKKING] ADD CONSTRAINT FK_BESCHIKKING_HEEFT_VOORZIENINGEN FOREIGN KEY ([HEEFT_VOORZIENINGEN_BESCHIKTE_VOORZIENING_ID]) REFERENCES [BESCHIKTE_VOORZIENING] ([BESCHIKTE_VOORZIENING_ID]);
--- HEEFT_VOORZIENINGEN (1 to 1..*, Connector_ID: 1068)
+ALTER TABLE [verzoek_om_toewijzing] ADD CONSTRAINT fk_verzoek_om_toewijzing_leidt_tot FOREIGN KEY ([leidt_tot_beschikking_id]) REFERENCES [beschikking] ([beschikking_id]);
+-- leidt_tot (0..* to 0..1, Connector_ID: 11993)
 
-ALTER TABLE [BESCHIKKING] ADD CONSTRAINT FK_BESCHIKKING_CLIENT FOREIGN KEY ([CLIENT_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- unnamed (0..* to 1, Connector_ID: 1069)
+ALTER TABLE [declaratieregel] ADD CONSTRAINT fk_declaratieregel_is_voor FOREIGN KEY ([is_voor_beschikking_id]) REFERENCES [beschikking] ([beschikking_id]);
+-- is_voor (0..* to 1, Connector_ID: 11994)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_1 FOREIGN KEY ([OUDER_1_INGESCHREVENPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- OUDER_1 (1 to 1, Connector_ID: 1871)
+ALTER TABLE [beschikking] ADD CONSTRAINT fk_beschikking_geeft_af FOREIGN KEY ([geeft_af_clientbegeleider_id]) REFERENCES [clientbegeleider] ([medewerker_id]);
+-- geeft_af (1 to 0..*, Connector_ID: 11995)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_2 FOREIGN KEY ([OUDER_2_INGESCHREVENPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- OUDER_2 (1 to 1, Connector_ID: 1873)
+ALTER TABLE [levering] ADD CONSTRAINT fk_levering_geleverde_prestatie FOREIGN KEY ([geleverde_prestatie_beschikking_id]) REFERENCES [beschikking] ([beschikking_id]);
+-- geleverde_prestatie (0..* to 0..1, Connector_ID: 11996)
 
-ALTER TABLE [BESCHIKKING] ADD CONSTRAINT FK_BESCHIKKING_WET_ENUM_ID FOREIGN KEY ([WET_ENUM_ID]) REFERENCES [WET_ENUM] ([WET_ENUM_ID]);
--- WET_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [melding_eigen_bijdrage] ADD CONSTRAINT fk_melding_eigen_bijdrage_betreft FOREIGN KEY ([betreft_beschikking_id]) REFERENCES [beschikking] ([beschikking_id]);
+-- betreft (0..* to 1, Connector_ID: 11997)
 
-ALTER TABLE [BESCHIKTE_VOORZIENING] ADD CONSTRAINT FK_BESCHIKTE_VOORZIENING_FREQUENTIE_ENUM_ID FOREIGN KEY ([FREQUENTIE_ENUM_ID]) REFERENCES [FREQUENTIE_ENUM] ([FREQUENTIE_ENUM_ID]);
--- FREQUENTIE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [toewijzing] ADD CONSTRAINT fk_toewijzing_toewijzing FOREIGN KEY ([toewijzing_beschikking_id]) REFERENCES [beschikking] ([beschikking_id]);
+-- toewijzing (1 to 0..*, Connector_ID: 11998)
 
-ALTER TABLE [BESCHIKTE_VOORZIENING] ADD CONSTRAINT FK_BESCHIKTE_VOORZIENING_LEVERINGSVORM_287_ENUM_ID FOREIGN KEY ([LEVERINGSVORM_287_ENUM_ID]) REFERENCES [LEVERINGSVORM_309_ENUM] ([LEVERINGSVORM_309_ENUM_ID]);
--- LEVERINGSVORM_287_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [beschikte_voorziening] ADD CONSTRAINT fk_beschikte_voorziening_heeft_voorzieningen FOREIGN KEY ([heeft_voorzieningen_beschikking_id]) REFERENCES [beschikking] ([beschikking_id]);
+-- heeft_voorzieningen (1 to 1..*, Connector_ID: 11999)
 
-ALTER TABLE [BESCHIKTE_VOORZIENING] ADD CONSTRAINT FK_BESCHIKTE_VOORZIENING_WET_ENUM_ID FOREIGN KEY ([WET_ENUM_ID]) REFERENCES [WET_ENUM] ([WET_ENUM_ID]);
--- WET_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [beschikking] ADD CONSTRAINT fk_beschikking_client FOREIGN KEY ([client_id]) REFERENCES [client] ([rechtspersoon_id]);
+-- unnamed (0..* to 1, Connector_ID: 12000)
 
-ALTER TABLE [BESCHIKTE_VOORZIENING] ADD CONSTRAINT FK_BESCHIKTE_VOORZIENING_EENHEID_ENUM_ID FOREIGN KEY ([EENHEID_ENUM_ID]) REFERENCES [EENHEID_ENUM] ([EENHEID_ENUM_ID]);
--- EENHEID_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [beschikking] ADD CONSTRAINT fk_beschikking_wet_enum_id FOREIGN KEY ([wet_enum_id]) REFERENCES [wet_enum] ([wet_enum_id]);
+-- wet_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [LEVERING] ADD CONSTRAINT FK_LEVERING_FREQUENTIE_ENUM_ID FOREIGN KEY ([FREQUENTIE_ENUM_ID]) REFERENCES [FREQUENTIE_ENUM] ([FREQUENTIE_ENUM_ID]);
--- FREQUENTIE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [beschikte_voorziening] ADD CONSTRAINT fk_beschikte_voorziening_eenheid_enum_id FOREIGN KEY ([eenheid_enum_id]) REFERENCES [eenheid_enum] ([eenheid_enum_id]);
+-- eenheid_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [LEVERING] ADD CONSTRAINT FK_LEVERING_EENHEID_ENUM_ID FOREIGN KEY ([EENHEID_ENUM_ID]) REFERENCES [EENHEID_ENUM] ([EENHEID_ENUM_ID]);
--- EENHEID_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [beschikte_voorziening] ADD CONSTRAINT fk_beschikte_voorziening_frequentie_enum_id FOREIGN KEY ([frequentie_enum_id]) REFERENCES [frequentie_enum] ([frequentie_enum_id]);
+-- frequentie_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [LEVERINGSVORM_293] ADD CONSTRAINT FK_LEVERINGSVORM_293_WET_ENUM_ID FOREIGN KEY ([WET_ENUM_ID]) REFERENCES [WET_ENUM] ([WET_ENUM_ID]);
--- WET_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [beschikte_voorziening] ADD CONSTRAINT fk_beschikte_voorziening_leveringsvorm_enum_id FOREIGN KEY ([leveringsvorm_enum_id]) REFERENCES [enum_leveringsvorm_enum] ([enum_leveringsvorm_enum_id]);
+-- leveringsvorm_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [TARIEF] ADD CONSTRAINT FK_TARIEF_WET_ENUM_ID FOREIGN KEY ([WET_ENUM_ID]) REFERENCES [WET_ENUM] ([WET_ENUM_ID]);
--- WET_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [beschikte_voorziening] ADD CONSTRAINT fk_beschikte_voorziening_wet_enum_id FOREIGN KEY ([wet_enum_id]) REFERENCES [wet_enum] ([wet_enum_id]);
+-- wet_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [TARIEF] ADD CONSTRAINT FK_TARIEF_EENHEID_ENUM_ID FOREIGN KEY ([EENHEID_ENUM_ID]) REFERENCES [EENHEID_ENUM] ([EENHEID_ENUM_ID]);
--- EENHEID_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [levering] ADD CONSTRAINT fk_levering_eenheid_enum_id FOREIGN KEY ([eenheid_enum_id]) REFERENCES [eenheid_enum] ([eenheid_enum_id]);
+-- eenheid_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [TOEWIJZING] ADD CONSTRAINT FK_TOEWIJZING_FREQUENTIE_ENUM_ID FOREIGN KEY ([FREQUENTIE_ENUM_ID]) REFERENCES [FREQUENTIE_ENUM] ([FREQUENTIE_ENUM_ID]);
--- FREQUENTIE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [levering] ADD CONSTRAINT fk_levering_frequentie_enum_id FOREIGN KEY ([frequentie_enum_id]) REFERENCES [frequentie_enum] ([frequentie_enum_id]);
+-- frequentie_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [TOEWIJZING] ADD CONSTRAINT FK_TOEWIJZING_WET_ENUM_ID FOREIGN KEY ([WET_ENUM_ID]) REFERENCES [WET_ENUM] ([WET_ENUM_ID]);
--- WET_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [leveringsvorm] ADD CONSTRAINT fk_leveringsvorm_wet_enum_id FOREIGN KEY ([wet_enum_id]) REFERENCES [wet_enum] ([wet_enum_id]);
+-- wet_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [TOEWIJZING] ADD CONSTRAINT FK_TOEWIJZING_EENHEID_ENUM_ID FOREIGN KEY ([EENHEID_ENUM_ID]) REFERENCES [EENHEID_ENUM] ([EENHEID_ENUM_ID]);
--- EENHEID_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [tarief] ADD CONSTRAINT fk_tarief_eenheid_enum_id FOREIGN KEY ([eenheid_enum_id]) REFERENCES [eenheid_enum] ([eenheid_enum_id]);
+-- eenheid_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VERZOEK_OM_TOEWIJZING] ADD CONSTRAINT FK_VERZOEK_OM_TOEWIJZING_RAAMCONTRACT_ENUM_ID FOREIGN KEY ([RAAMCONTRACT_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- RAAMCONTRACT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [tarief] ADD CONSTRAINT fk_tarief_wet_enum_id FOREIGN KEY ([wet_enum_id]) REFERENCES [wet_enum] ([wet_enum_id]);
+-- wet_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VERZOEK_OM_TOEWIJZING] ADD CONSTRAINT FK_VERZOEK_OM_TOEWIJZING_FREQUENTIE_ENUM_ID FOREIGN KEY ([FREQUENTIE_ENUM_ID]) REFERENCES [FREQUENTIE_ENUM] ([FREQUENTIE_ENUM_ID]);
--- FREQUENTIE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [toewijzing] ADD CONSTRAINT fk_toewijzing_eenheid_enum_id FOREIGN KEY ([eenheid_enum_id]) REFERENCES [eenheid_enum] ([eenheid_enum_id]);
+-- eenheid_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VERZOEK_OM_TOEWIJZING] ADD CONSTRAINT FK_VERZOEK_OM_TOEWIJZING_SOORTVERWIJZER_ENUM_ID FOREIGN KEY ([SOORTVERWIJZER_ENUM_ID]) REFERENCES [SOORT_VERWIJZER_ENUM] ([SOORT_VERWIJZER_ENUM_ID]);
--- SOORTVERWIJZER_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [toewijzing] ADD CONSTRAINT fk_toewijzing_frequentie_enum_id FOREIGN KEY ([frequentie_enum_id]) REFERENCES [frequentie_enum] ([frequentie_enum_id]);
+-- frequentie_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VERZOEK_OM_TOEWIJZING] ADD CONSTRAINT FK_VERZOEK_OM_TOEWIJZING_EENHEID_ENUM_ID FOREIGN KEY ([EENHEID_ENUM_ID]) REFERENCES [EENHEID_ENUM] ([EENHEID_ENUM_ID]);
--- EENHEID_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [toewijzing] ADD CONSTRAINT fk_toewijzing_wet_enum_id FOREIGN KEY ([wet_enum_id]) REFERENCES [wet_enum] ([wet_enum_id]);
+-- wet_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VOORZIENING] ADD CONSTRAINT FK_VOORZIENING_WET_ENUM_ID FOREIGN KEY ([WET_ENUM_ID]) REFERENCES [WET_ENUM] ([WET_ENUM_ID]);
--- WET_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [verzoek_om_toewijzing] ADD CONSTRAINT fk_verzoek_om_toewijzing_eenheid_enum_id FOREIGN KEY ([eenheid_enum_id]) REFERENCES [eenheid_enum] ([eenheid_enum_id]);
+-- eenheid_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VOORZIENINGSOORT] ADD CONSTRAINT FK_VOORZIENINGSOORT_WET_ENUM_ID FOREIGN KEY ([WET_ENUM_ID]) REFERENCES [WET_ENUM] ([WET_ENUM_ID]);
--- WET_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [verzoek_om_toewijzing] ADD CONSTRAINT fk_verzoek_om_toewijzing_frequentie_enum_id FOREIGN KEY ([frequentie_enum_id]) REFERENCES [frequentie_enum] ([frequentie_enum_id]);
+-- frequentie_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [CLIENT] ADD CONSTRAINT FK_CLIENT_GEZAGSDRAGERGEKEND_ENUM_ID FOREIGN KEY ([GEZAGSDRAGERGEKEND_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GEZAGSDRAGERGEKEND_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [verzoek_om_toewijzing] ADD CONSTRAINT fk_verzoek_om_toewijzing_raamcontract_enum_id FOREIGN KEY ([raamcontract_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- raamcontract_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [MEDEWERKER] ADD CONSTRAINT FK_MEDEWERKER_EXTERN_ENUM_ID FOREIGN KEY ([EXTERN_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- EXTERN_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [verzoek_om_toewijzing] ADD CONSTRAINT fk_verzoek_om_toewijzing_soortverwijzer_enum_id FOREIGN KEY ([soortverwijzer_enum_id]) REFERENCES [soort_verwijzer_enum] ([soort_verwijzer_enum_id]);
+-- soortverwijzer_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NATUURLIJKPERSOON] ADD CONSTRAINT FK_NATUURLIJKPERSOON_INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID FOREIGN KEY ([INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [voorziening] ADD CONSTRAINT fk_voorziening_wet_enum_id FOREIGN KEY ([wet_enum_id]) REFERENCES [wet_enum] ([wet_enum_id]);
+-- wet_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NATUURLIJKPERSOON] ADD CONSTRAINT FK_NATUURLIJKPERSOON_INDICATIEOVERLEDEN_ENUM_ID FOREIGN KEY ([INDICATIEOVERLEDEN_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INDICATIEOVERLEDEN_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [voorzieningsoort] ADD CONSTRAINT fk_voorzieningsoort_wet_enum_id FOREIGN KEY ([wet_enum_id]) REFERENCES [wet_enum] ([wet_enum_id]);
+-- wet_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_SIGNALERINGREISDOCUMENT_ENUM_ID FOREIGN KEY ([SIGNALERINGREISDOCUMENT_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- SIGNALERINGREISDOCUMENT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [client] ADD CONSTRAINT fk_client_gezagsdrager_gekend_enum_id FOREIGN KEY ([gezagsdrager_gekend_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- gezagsdrager_gekend_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_INGEZETENE_ENUM_ID FOREIGN KEY ([INGEZETENE_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INGEZETENE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_indicatie_geheim_enum_id FOREIGN KEY ([indicatie_geheim_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- indicatie_geheim_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_INDICATIEGEHEIM_ENUM_ID FOREIGN KEY ([INDICATIEGEHEIM_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INDICATIEGEHEIM_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_ingezetene_enum_id FOREIGN KEY ([ingezetene_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- ingezetene_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_signalering_reisdocument_enum_id FOREIGN KEY ([signalering_reisdocument_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- signalering_reisdocument_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [natuurlijk_persoon] ADD CONSTRAINT fk_natuurlijk_persoon_indicatie_afscherming_persoonsgegevens_enum_id FOREIGN KEY ([indicatie_afscherming_persoonsgegevens_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- indicatie_afscherming_persoonsgegevens_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [natuurlijk_persoon] ADD CONSTRAINT fk_natuurlijk_persoon_indicatie_overleden_enum_id FOREIGN KEY ([indicatie_overleden_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- indicatie_overleden_enum_id (1 to 1, Connector_ID: enum_ref)
 

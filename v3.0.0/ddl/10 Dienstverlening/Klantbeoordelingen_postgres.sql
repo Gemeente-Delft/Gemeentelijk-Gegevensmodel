@@ -1,137 +1,137 @@
-CREATE TABLE PRODUCTOFDIENST (
-    PRODUCTOFDIENST_ID INTEGER PRIMARY KEY,
-    AFHANDELTIJD TIMESTAMP,
-    INGEBRUIK BOOLEAN,
-    NAAM VARCHAR(80)
+CREATE TABLE organisatorische_eenheid (
+    organisatorische_eenheid_id INTEGER PRIMARY KEY,
+    datum_ontstaan DATE,
+    datum_opheffing DATE,
+    emailadres VARCHAR(254),
+    faxnummer VARCHAR(20),
+    formatie VARCHAR(255),
+    is_deel_van_organisatorische_eenheid_id INTEGER,
+    naam VARCHAR(50),
+    naam_verkort VARCHAR(25),
+    omschrijving VARCHAR(80),
+    organisatie_identificatie VARCHAR(24),
+    telefoonnummer VARCHAR(20),
+    toelichting VARCHAR(1000)
 );
 
-CREATE TABLE KLANTBEOORDELINGREDEN (
-    KLANTBEOORDELINGREDEN_ID INTEGER PRIMARY KEY,
-    REDEN VARCHAR(100)
+CREATE TABLE product_of_dienst (
+    product_of_dienst_id INTEGER PRIMARY KEY,
+    afhandeltijd INTEGER,
+    ingebruik BOOLEAN,
+    naam VARCHAR(80)
 );
 
-CREATE TABLE ORGANISATORISCHEEENHEID (
-    ORGANISATORISCHEEENHEID_ID INTEGER PRIMARY KEY,
-    DATUMONTSTAAN DATE,
-    DATUMOPHEFFING DATE,
-    EMAILADRES VARCHAR(255),
-    FAXNUMMER VARCHAR(20),
-    FORMATIE VARCHAR(255),
-    IS_DEEL_VAN_ORGANISATORISCHEEENHEID_ID INTEGER,
-    NAAM VARCHAR(50),
-    NAAMVERKORT VARCHAR(255),
-    OMSCHRIJVING VARCHAR(80),
-    ORGANISATIEIDENTIFICATIE VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20),
-    TOELICHTING VARCHAR(255)
+CREATE TABLE betrokkene (
+    betrokkene_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_buitenland VARCHAR(200),
+    identificatie VARCHAR(50),
+    is_organisatorische_eenheid_id INTEGER,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE KLANTBEOORDELING (
-    KLANTBEOORDELING_ID INTEGER PRIMARY KEY,
-    BEOORDELING VARCHAR(255),
-    CATEGORIE VARCHAR(50),
-    CONTACTOPNEMEN BOOLEAN,
-    DDBEOORDELING DATE,
-    HEEFT_KLANTBEOORDELINGREDEN_ID INTEGER,
-    KANAAL VARCHAR(100),
-    ONDERWERP VARCHAR(50),
-    SUBCATEGORIE VARCHAR(50)
+CREATE TABLE klantbeoordeling (
+    klantbeoordeling_id INTEGER PRIMARY KEY,
+    beoordeling VARCHAR(10),
+    categorie VARCHAR(50),
+    contact_opnemen BOOLEAN,
+    dd_beoordeling DATE,
+    doet_betrokkene_id INTEGER,
+    kanaal VARCHAR(100),
+    onderwerp VARCHAR(50),
+    sub_categorie VARCHAR(50)
 );
 
-CREATE TABLE ZAAK (
-    ZAAK_ID INTEGER PRIMARY KEY,
-    ARCHIEFNOMINATIE VARCHAR(255),
-    DATUMEINDE DATE,
-    DATUMEINDEGEPLAND DATE,
-    DATUMEINDEUITERLIJKEAFDOENING DATE,
-    DATUMLAATSTEBETALING DATE,
-    DATUMPUBLICATIE DATE,
-    DATUMREGISTRATIE DATE,
-    DATUMSTART DATE,
-    DATUMVERNIETIGINGDOSSIER DATE,
-    DUURVERLENGING VARCHAR(255),
-    HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID INTEGER,
-    HEEFT_KLANTBEOORDELING_ID INTEGER,
-    INDICATIEBETALING VARCHAR(255),
-    INDICATIEDEELZAKEN BOOLEAN,
-    INDICATIEOPSCHORTING VARCHAR(255),
-    IS_DEELZAAK_VAN_ZAAK_ID INTEGER,
-    LEGES VARCHAR(100),
-    OMSCHRIJVING VARCHAR(80),
-    OMSCHRIJVINGRESULTAAT VARCHAR(80),
-    REDENOPSCHORTING VARCHAR(200),
-    REDENVERLENGING VARCHAR(200),
-    TOELICHTING VARCHAR(255),
-    TOELICHTINGRESULTAAT VARCHAR(255),
-    VERTROUWELIJKHEID VARCHAR(255),
-    ZAAKIDENTIFICATIE VARCHAR(255),
-    ZAAKNIVEAU VARCHAR(255)
+CREATE TABLE klantbeoordelingreden (
+    klantbeoordelingreden_id INTEGER PRIMARY KEY,
+    heeft_klantbeoordeling_id INTEGER,
+    reden VARCHAR(100)
 );
 
-CREATE TABLE KP_PRDCTFDNST_KLNTBRDLNG (
-    KP_PRDCTFDNST_KLNTBRDLNG_ID INTEGER PRIMARY KEY,
-    PRODUCTOFDIENST_ID INTEGER,
-    KLANTBEOORDELING_ID INTEGER
+CREATE TABLE kp_orgnstrschnhd_klntbrdlng (
+    kp_orgnstrschnhd_klntbrdlng_id INTEGER PRIMARY KEY,
+    organisatorische_eenheid_id INTEGER,
+    klantbeoordeling_id INTEGER
 );
 
-CREATE TABLE KP_ORGNSTRSCHNHD_KLNTBRDLNG (
-    KP_ORGNSTRSCHNHD_KLNTBRDLNG_ID INTEGER PRIMARY KEY,
-    ORGANISATORISCHEEENHEID_ID INTEGER,
-    KLANTBEOORDELING_ID INTEGER
+CREATE TABLE kp_prdctfdnst_klntbrdlng (
+    kp_prdctfdnst_klntbrdlng_id INTEGER PRIMARY KEY,
+    product_of_dienst_id INTEGER,
+    klantbeoordeling_id INTEGER
 );
 
-CREATE TABLE BETROKKENE (
-    BETROKKENE_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESBUITENLAND VARCHAR(200),
-    DOET_KLANTBEOORDELING_ID INTEGER,
-    IDENTIFICATIE VARCHAR(50),
-    IS_ORGANISATORISCHEEENHEID_ID INTEGER,
-    NAAM VARCHAR(200)
+CREATE TABLE zaak (
+    zaak_id INTEGER PRIMARY KEY,
+    archiefnominatie VARCHAR(1),
+    datum_einde DATE,
+    datum_einde_gepland DATE,
+    datum_einde_uiterlijke_afdoening DATE,
+    datum_laatste_betaling DATE,
+    datum_publicatie DATE,
+    datum_registratie DATE,
+    datum_start DATE,
+    datum_vernietiging_dossier DATE,
+    duur_verlenging INTEGER,
+    heeft_betrekking_op_andere_zaak_id INTEGER,
+    heeft_klantbeoordeling_id INTEGER,
+    indicatie_betaling VARCHAR(12),
+    indicatie_deelzaken BOOLEAN,
+    indicatie_opschorting VARCHAR(1),
+    is_deelzaak_van_zaak_id INTEGER,
+    leges VARCHAR(100),
+    omschrijving VARCHAR(80),
+    omschrijving_resultaat VARCHAR(80),
+    reden_opschorting VARCHAR(200),
+    reden_verlenging VARCHAR(200),
+    toelichting VARCHAR(1000),
+    toelichting_resultaat VARCHAR(1000),
+    vertrouwelijkheid VARCHAR(40),
+    zaakidentificatie VARCHAR(40),
+    zaakniveau INTEGER
 );
 
-CREATE TABLE KP_BTRKKN_ZK (
-    KP_BTRKKN_ZK_ID INTEGER PRIMARY KEY,
-    BETROKKENE_ID INTEGER,
-    ZAAK_ID INTEGER
+CREATE TABLE kp_btrkkn_zk (
+    kp_btrkkn_zk_id INTEGER PRIMARY KEY,
+    betrokkene_id INTEGER,
+    zaak_id INTEGER
 );
 
-ALTER TABLE KP_PRDCTFDNST_KLNTBRDLNG ADD CONSTRAINT FK_KP_PRDCTFDNST_KLNTBRDLNG_1 FOREIGN KEY (PRODUCTOFDIENST_ID) REFERENCES PRODUCTOFDIENST (PRODUCTOFDIENST_ID);
--- PRODUCTOFDIENST (many-to-many junction, Connector_ID: 364)
+ALTER TABLE kp_btrkkn_zk ADD CONSTRAINT fk_kp_btrkkn_zk_1 FOREIGN KEY (betrokkene_id) REFERENCES betrokkene (betrokkene_id);
+-- betrokkene (many-to-many junction, Connector_ID: 11067)
 
-ALTER TABLE KP_PRDCTFDNST_KLNTBRDLNG ADD CONSTRAINT FK_KP_PRDCTFDNST_KLNTBRDLNG_2 FOREIGN KEY (KLANTBEOORDELING_ID) REFERENCES KLANTBEOORDELING (KLANTBEOORDELING_ID);
--- KLANTBEOORDELING (many-to-many junction, Connector_ID: 364)
+ALTER TABLE kp_btrkkn_zk ADD CONSTRAINT fk_kp_btrkkn_zk_2 FOREIGN KEY (zaak_id) REFERENCES zaak (zaak_id);
+-- zaak (many-to-many junction, Connector_ID: 11067)
 
-ALTER TABLE KP_ORGNSTRSCHNHD_KLNTBRDLNG ADD CONSTRAINT FK_KP_ORGNSTRSCHNHD_KLNTBRDLNG_1 FOREIGN KEY (ORGANISATORISCHEEENHEID_ID) REFERENCES ORGANISATORISCHEEENHEID (ORGANISATORISCHEEENHEID_ID);
--- ORGANISATORISCHEEENHEID (many-to-many junction, Connector_ID: 2064)
+ALTER TABLE kp_prdctfdnst_klntbrdlng ADD CONSTRAINT fk_kp_prdctfdnst_klntbrdlng_1 FOREIGN KEY (product_of_dienst_id) REFERENCES product_of_dienst (product_of_dienst_id);
+-- product_of_dienst (many-to-many junction, Connector_ID: 11152)
 
-ALTER TABLE KP_ORGNSTRSCHNHD_KLNTBRDLNG ADD CONSTRAINT FK_KP_ORGNSTRSCHNHD_KLNTBRDLNG_2 FOREIGN KEY (KLANTBEOORDELING_ID) REFERENCES KLANTBEOORDELING (KLANTBEOORDELING_ID);
--- KLANTBEOORDELING (many-to-many junction, Connector_ID: 2064)
+ALTER TABLE kp_prdctfdnst_klntbrdlng ADD CONSTRAINT fk_kp_prdctfdnst_klntbrdlng_2 FOREIGN KEY (klantbeoordeling_id) REFERENCES klantbeoordeling (klantbeoordeling_id);
+-- klantbeoordeling (many-to-many junction, Connector_ID: 11152)
 
-ALTER TABLE KP_BTRKKN_ZK ADD CONSTRAINT FK_KP_BTRKKN_ZK_1 FOREIGN KEY (BETROKKENE_ID) REFERENCES BETROKKENE (BETROKKENE_ID);
--- BETROKKENE (many-to-many junction, Connector_ID: 2164)
+ALTER TABLE kp_orgnstrschnhd_klntbrdlng ADD CONSTRAINT fk_kp_orgnstrschnhd_klntbrdlng_1 FOREIGN KEY (organisatorische_eenheid_id) REFERENCES organisatorische_eenheid (organisatorische_eenheid_id);
+-- organisatorische_eenheid (many-to-many junction, Connector_ID: 11154)
 
-ALTER TABLE KP_BTRKKN_ZK ADD CONSTRAINT FK_KP_BTRKKN_ZK_2 FOREIGN KEY (ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- ZAAK (many-to-many junction, Connector_ID: 2164)
+ALTER TABLE kp_orgnstrschnhd_klntbrdlng ADD CONSTRAINT fk_kp_orgnstrschnhd_klntbrdlng_2 FOREIGN KEY (klantbeoordeling_id) REFERENCES klantbeoordeling (klantbeoordeling_id);
+-- klantbeoordeling (many-to-many junction, Connector_ID: 11154)
 
-ALTER TABLE KLANTBEOORDELING ADD CONSTRAINT FK_KLANTBEOORDELING_HEEFT FOREIGN KEY (HEEFT_KLANTBEOORDELINGREDEN_ID) REFERENCES KLANTBEOORDELINGREDEN (KLANTBEOORDELINGREDEN_ID);
--- HEEFT (1 to 0..*, Connector_ID: 367)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_heeft_betrekking_op_andere FOREIGN KEY (heeft_betrekking_op_andere_zaak_id) REFERENCES zaak (zaak_id);
+-- heeft_betrekking_op_andere (1 to 0..*, Connector_ID: 11020)
 
-ALTER TABLE ORGANISATORISCHEEENHEID ADD CONSTRAINT FK_ORGANISATORISCHEEENHEID_IS_DEEL_VAN FOREIGN KEY (IS_DEEL_VAN_ORGANISATORISCHEEENHEID_ID) REFERENCES ORGANISATORISCHEEENHEID (ORGANISATORISCHEEENHEID_ID);
--- IS_DEEL_VAN (1 to 0..1, Connector_ID: 2059)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_is_deelzaak_van FOREIGN KEY (is_deelzaak_van_zaak_id) REFERENCES zaak (zaak_id);
+-- is_deelzaak_van (1 to 0..1, Connector_ID: 11022)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_HEEFT_BETREKKING_OP_ANDERE FOREIGN KEY (HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- HEEFT_BETREKKING_OP_ANDERE (1 to 0..*, Connector_ID: 2108)
+ALTER TABLE organisatorische_eenheid ADD CONSTRAINT fk_organisatorische_eenheid_is_deel_van FOREIGN KEY (is_deel_van_organisatorische_eenheid_id) REFERENCES organisatorische_eenheid (organisatorische_eenheid_id);
+-- is_deel_van (1 to 0..1, Connector_ID: 11027)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_HEEFT FOREIGN KEY (HEEFT_KLANTBEOORDELING_ID) REFERENCES KLANTBEOORDELING (KLANTBEOORDELING_ID);
--- HEEFT (1 to 0..1, Connector_ID: 2116)
+ALTER TABLE betrokkene ADD CONSTRAINT fk_betrokkene_is FOREIGN KEY (is_organisatorische_eenheid_id) REFERENCES organisatorische_eenheid (organisatorische_eenheid_id);
+-- IS (0..1 to 1, Connector_ID: 11065)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_IS_DEELZAAK_VAN FOREIGN KEY (IS_DEELZAAK_VAN_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- IS_DEELZAAK_VAN (1 to 0..1, Connector_ID: 2121)
+ALTER TABLE klantbeoordeling ADD CONSTRAINT fk_klantbeoordeling_doet FOREIGN KEY (doet_betrokkene_id) REFERENCES betrokkene (betrokkene_id);
+-- doet (1 to 0..*, Connector_ID: 11151)
 
-ALTER TABLE BETROKKENE ADD CONSTRAINT FK_BETROKKENE_DOET FOREIGN KEY (DOET_KLANTBEOORDELING_ID) REFERENCES KLANTBEOORDELING (KLANTBEOORDELING_ID);
--- DOET (1 to 0..*, Connector_ID: 2160)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_heeft FOREIGN KEY (heeft_klantbeoordeling_id) REFERENCES klantbeoordeling (klantbeoordeling_id);
+-- heeft (1 to 0..1, Connector_ID: 11153)
 
-ALTER TABLE BETROKKENE ADD CONSTRAINT FK_BETROKKENE_IS FOREIGN KEY (IS_ORGANISATORISCHEEENHEID_ID) REFERENCES ORGANISATORISCHEEENHEID (ORGANISATORISCHEEENHEID_ID);
--- IS (0..1 to 1, Connector_ID: 2161)
+ALTER TABLE klantbeoordelingreden ADD CONSTRAINT fk_klantbeoordelingreden_heeft FOREIGN KEY (heeft_klantbeoordeling_id) REFERENCES klantbeoordeling (klantbeoordeling_id);
+-- heeft (1 to 0..*, Connector_ID: 11155)
 

@@ -1,28 +1,28 @@
-CREATE TABLE DOCUMENT (
-    DOCUMENT_ID INTEGER PRIMARY KEY,
-    COCUMENTBESCHRIJVING VARCHAR(255),
-    DATUMCREATIEDOCUMENT DATE,
-    DATUMONTVANGSTDOCUMENT DATE,
-    DATUMVERZENDINGDOCUMENT DATE,
-    DOCUMENTAUTEUR VARCHAR(200),
-    DOCUMENTIDENTIFICATIE VARCHAR(255),
-    DOCUMENTTITEL VARCHAR(200),
-    VERTROUWELIJKAANDUIDING VARCHAR(20)
+CREATE TABLE document (
+    document_id INTEGER PRIMARY KEY,
+    datum_creatie_document DATE,
+    datum_ontvangstdocument DATE,
+    datum_verzending_document DATE,
+    document_auteur VARCHAR(200),
+    document_beschrijving VARCHAR(1000),
+    document_identificatie VARCHAR(40),
+    document_titel VARCHAR(200),
+    vertrouwelijk_aanduiding VARCHAR(20)
 );
 
-CREATE TABLE VERKEERSBESLUIT (
-    VERKEERSBESLUIT_ID INTEGER PRIMARY KEY,
-    DATUMBESLUIT DATE,
-    DATUMEINDE DATE,
-    DATUMSTART DATE,
-    HUISNUMMER VARCHAR(255),
-    IS_VASTGELEGD_IN_DOCUMENT_ID INTEGER,
-    POSTCODE VARCHAR(255),
-    REFERENTIENUMMER VARCHAR(80),
-    STRAAT VARCHAR(200),
-    TITEL VARCHAR(255)
+CREATE TABLE verkeersbesluit (
+    verkeersbesluit_id INTEGER PRIMARY KEY,
+    datum_besluit DATE,
+    datum_einde TIMESTAMP,
+    datum_start TIMESTAMP,
+    huisnummer VARCHAR(40),
+    is_vastgelegd_in_document_id INTEGER,
+    postcode VARCHAR(6),
+    referentienummer VARCHAR(80),
+    straat VARCHAR(200),
+    titel VARCHAR(250)
 );
 
-ALTER TABLE VERKEERSBESLUIT ADD CONSTRAINT FK_VERKEERSBESLUIT_IS_VASTGELEGD_IN FOREIGN KEY (IS_VASTGELEGD_IN_DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- IS_VASTGELEGD_IN (1 to 1, Connector_ID: 1263)
+ALTER TABLE verkeersbesluit ADD CONSTRAINT fk_verkeersbesluit_is_vastgelegd_in FOREIGN KEY (is_vastgelegd_in_document_id) REFERENCES document (document_id);
+-- is_vastgelegd_in (1 to 1, Connector_ID: 12217)
 

@@ -1,0 +1,385 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Woningbouwprojecten",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Woningbouwprojecten",
+  "$defs": {
+    "Omgevingsvergunning": {
+      "title": "Omgevingsvergunning",
+      "description": "Vergunning als bedoeld in afdeling 5.1 van de Omgevingswet",
+      "type": "object",
+      "properties": {}
+    },
+    "Gebouw": {
+      "title": "Gebouw",
+      "description": "Een complex van ruimten uitsluitend bedoeld voor de huisvesting van een afzonderlijk huishouden",
+      "type": "object",
+      "properties": {
+        "aantal": {
+          "type": "integer"
+        },
+        "aantalAdressen": {
+          "type": "integer"
+        },
+        "aantalKamers": {
+          "type": "integer"
+        },
+        "duurzaam": {
+          "type": "boolean"
+        },
+        "natuurinclusief": {
+          "type": "boolean"
+        },
+        "regenwater": {
+          "type": "boolean"
+        },
+        "aardgasloos": {
+          "type": "boolean"
+        },
+        "energielabel": {
+          "type": "string",
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            "F"
+          ],
+          "description": "Enumeratie: Energielabel"
+        },
+        "oppervlakte": {
+          "type": "string",
+          "enum": [
+            "100 - 124 m2",
+            "125 - 149 m2",
+            "15 - 49 m2",
+            "150 en groter",
+            "50 - 74 m2",
+            "75 - 99 m2",
+            "kleiner dan 15 m2"
+          ],
+          "description": "Enumeratie: OppervlakteWoning"
+        }
+      }
+    },
+    "Huurwoningen": {
+      "title": "Huurwoningen",
+      "description": "Wen woning die de bewoner huurt van de eigenaar, veelal een woningcorporatie of een particulier.",
+      "type": "object",
+      "properties": {
+        "huurprijs": {
+          "type": "number"
+        }
+      }
+    },
+    "Koopwoningen": {
+      "title": "Koopwoningen",
+      "description": "Een woning die eigendom is van een particulier (in het algemeen de bewoner van de woning).",
+      "type": "object",
+      "properties": {
+        "koopprijs": {
+          "type": "number"
+        }
+      }
+    },
+    "Plan": {
+      "title": "Plan",
+      "description": "Project waarin woningen worden gerealiseerd",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "aardgasloos": {
+          "type": "boolean"
+        },
+        "gebiedstransformatie": {
+          "type": "boolean"
+        },
+        "intentie": {
+          "type": "boolean"
+        },
+        "bestemmingGoedgekeurd": {
+          "type": "boolean"
+        },
+        "onherroepelijk": {
+          "type": "boolean"
+        },
+        "eigendomGemeente": {
+          "type": "boolean"
+        },
+        "70ProcentVerkocht": {
+          "type": "boolean"
+        },
+        "startVerkoop": {
+          "type": "string",
+          "format": "date"
+        },
+        "startbouw": {
+          "type": "string",
+          "format": "date"
+        },
+        "eersteOplevering": {
+          "type": "string",
+          "format": "date"
+        },
+        "laatsteOplevering": {
+          "type": "string",
+          "format": "date"
+        },
+        "percelen": {
+          "type": "string",
+          "description": "Geometrie (GM_MultiSurface) als WKT of GeoJSON"
+        }
+      }
+    },
+    "Projectleider": {
+      "title": "Projectleider",
+      "description": "De persoon die een project aanstuurt",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Projectontwikkelaar": {
+      "title": "Projectontwikkelaar",
+      "description": "Een persoon of een firma die een project ontwikkelt voor financieel gewin.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "adres": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "Studentenwoningen": {
+      "title": "Studentenwoningen",
+      "description": "Een woning waar uitsluitend (meerdere) studenten (of soms ook werkende jongeren) een woongemeenschap vorme",
+      "type": "object",
+      "properties": {
+        "zelfstandig": {
+          "type": "boolean"
+        },
+        "huurprijs": {
+          "type": "number"
+        }
+      }
+    },
+    "Programma": {
+      "title": "Programma",
+      "description": "Een tijdelijke, flexibele organisatiestructuur, die is opgezet om de implementatie van een verzameling met elkaar samenhangende projecten en activiteiten te co√∂rdineren, te sturen en te controleren teneinde te zorgen voor de realisatie van de eindresultaten en benefits die zijn gerelateerd aan de strategische doelstellingen van de organisatie.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "NatuurlijkPersoon": {
+      "title": "NatuurlijkPersoon",
+      "description": "Een INGESCHREVEN PERSOON of ANDER NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "aanduidingNaamgebruik": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Een aanduiding voor de wijze van aanschrijving van de ingeschrevene."
+        },
+        "geslachtsnaamAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De geslachtsnaam waarmee de persoon aangeschreven wil worden."
+        },
+        "voornamen": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De verzameling namen die, gescheiden door spaties, aan de\ngeslachtsnaam voorafgaat.."
+        },
+        "academischeTitel": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De ACADEMISCHE TITELs van een NATUURLIJK PERSOON."
+        },
+        "datumGeboorte": {
+          "type": "string",
+          "description": "De datum waarop de ander natuurljjk persoon is geboren.",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de ingeschreven persoon is geboren."
+        },
+        "geslachtsnaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De (geslachts)naam waarvan de eventueel aanwezige voorvoegsels en adellijke titel/predikaat zijn afgesplitst."
+        },
+        "overlijdensplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de persoon is overleden"
+        },
+        "voorlettersAanschrijving": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "De voorletters waarmee een persoon aangeschreven wil worden."
+        },
+        "datumOverlijden": {
+          "type": "string",
+          "description": "De datum van overlijden van een ANDER NATUURLIJK PERSOON",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteland": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is geboren."
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een aanduiding die aangeeft dat de ingeschrevene een man of een vrouw is, of dat het geslacht (nog) onbekend is."
+        },
+        "landOverlijden": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is overleden."
+        },
+        "voornamenAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De voornamen waarmee een persoon aangeschreven wil worden."
+        },
+        "voorvoegselGeslachtsnaam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Dat deel van de geslachtsnaam dat voorkomt in GBA Tabel 36, Voorvoegseltabel en, gescheiden door een spatie, vooraf gaat aan de rest van de geslachtsnaam."
+        },
+        "aanhefAanschrijving": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De aanhef waarmee de persoon aangeschreven wil worden."
+        },
+        "adellijkeTitelOfPredikaat": {
+          "type": "string",
+          "description": "Een omschrijving die aangeeft welke titel of welk predikaat behoort tot de naam (bij adellijke titel geslachtsnaam, bij predikaat voornaam)."
+        },
+        "burgerservicenummer": {
+          "type": "string",
+          "maxLength": 9
+        },
+        "handlichting": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Geeft aan of de rechter handlichting heeft verleend aan: - De Natuurlijk Persoon als eigenaar van een MaatschappelijkeActiviteit - De Natuurlijk Persoon als aansprakelijke"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "nationaliteit": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "bijzonderNederlanderschap": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "anummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Het administratienummer van het kind, bedoeld in de Wet BRP."
+        },
+        "indicatieOverleden": {
+          "type": "boolean",
+          "description": "Indicatie Overleden is een indicatie of de persoon al dan niet overleden is.\n\nDeze indicatie is enkel van belang als de gegevens uit de BRP niet beschikbaar zijn De datum van overlijden is soms niet bekend, maar wel dat iemand overleden is."
+        },
+        "indicatieAfschermingPersoonsgegevens": {
+          "type": "boolean",
+          "description": "Indicatie Afscherming Persoonsgegevens is een indicatie om aan te geven dat de gegevens van een persoon zijn afgeschermd."
+        }
+      }
+    },
+    "NietNatuurlijkPersoon": {
+      "title": "NietNatuurlijkPersoon",
+      "description": "Een INGESCHREVEN NIET-NATUURLIJK PERSOON of een ANDER BUITENLANDS NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "NNPID": {
+          "type": "integer",
+          "description": "Een in het handelsregister over een NIET-NATUURLIJK PERSOON opgenomen, door de Kamer van Koophandel toegekend, uniek nummer. De attribuutsoort kent onder meer historie omdat het mogelijk is dat de NNP-ID van een ingeschreven niet-natuurlijk persoon wijzigt, met name vanwege &lsquo;ambtelijke&rsquo; correcties."
+        },
+        "statutaireNaam": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Naam van de niet-natuurlijke persoon zoals deze is vastgelegd in de statuten (rechtspersoon) of in de vennootschapsovereenkomst is overeengekomen (Vennootschap onder firma of Commanditaire vennootschap)."
+        },
+        "datumAanvang": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "description": "Aanduiding van de vorm die in rechte bekend is van de INGESCHREVEN NIET-NATUURLIJKE PERSOON"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "statutaireZetel": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "De plaats waar de INGESCHREVEN NIET-NATUURLIJKE PERSOON volgens haar statuten gevestigd is."
+        },
+        "datumVoortzetting": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 8,
+          "description": "Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT behorend bij een SUBJECT zoals toegewezen door de Kamer van Koophandel (KvK)."
+        },
+        "ingeschreven": {
+          "type": "boolean"
+        },
+        "RSINNummer": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "datumUitschrijving": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum dat de de Niet-Natuurlijk persoon is uitgeschreven."
+        },
+        "websiteURL": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Het label of etiket dat aan de specifieke informatiebron, zoals een webpagina, een bestand of een plaatje op internet is toegewezen waar het SUBJECT in de regel op het internet vindbaar is."
+        },
+        "inOprichting": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

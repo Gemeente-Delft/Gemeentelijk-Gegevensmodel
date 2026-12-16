@@ -1,366 +1,366 @@
-CREATE TABLE PAND (
-    PAND_ID INTEGER PRIMARY KEY,
-    BEGINGELDIGHEID VARCHAR(255),
-    BRUTOINHOUDPAND VARCHAR(255),
-    DATUMEINDE DATE,
-    DATUMINGANG DATE,
-    DOCUMENTDATUM DATE,
-    DOCUMENTNUMMER VARCHAR(255),
-    EINDGELDIGHEID DATE,
-    GECONSTATEERD BOOLEAN,
-    GEOMETRIEBOVENAANZICHT GEOMETRY,
-    GEOMETRIEMAAIVELD GEOMETRY,
-    GEOMETRIEPUNT GEOMETRY,
-    HOOGSTEBOUWLAAG VARCHAR(255),
-    IDENTIFICATIE VARCHAR(255),
-    LAAGSTEBOUWLAAG VARCHAR(255),
-    OORSPRONKELIJKBOUWJAAR VARCHAR(255),
-    OPPERVLAKTE VARCHAR(255),
-    RELATIEVEHOOGTELIGGING VARCHAR(255),
-    STATUS VARCHAR(255),
-    STATUSVOORTGANGBOUW VARCHAR(255),
-    VERSIE INTEGER,
-    ZONDER_VERBLIJFSOBJECT_LIGT_IN_BUURT_ID INTEGER
+CREATE TABLE buurt (
+    buurt_id INTEGER PRIMARY KEY,
+    begin_geldigheid DATE,
+    code VARCHAR(2),
+    datum_einde DATE,
+    datum_ingang DATE,
+    eind_geldigheid DATE,
+    geconstateerd BOOLEAN,
+    geometrie GEOMETRY,
+    identificatie TEXT,
+    is_object_id INTEGER,
+    ligt_in_openbare_ruimte_id INTEGER,
+    naam VARCHAR(40),
+    status VARCHAR(255),
+    versie INTEGER
 );
 
-CREATE TABLE LIGPLAATS (
-    LIGPLAATS_ID INTEGER PRIMARY KEY,
-    BEGINGELDIGHEID DATE,
-    DATUMEINDE DATE,
-    DATUMINGANG DATE,
-    DOCUMENTDATUM DATE,
-    DOCUMENTNUMMER INTEGER,
-    EINDGELDIGHEID DATE,
-    GECONSTATEERD BOOLEAN,
-    GEOMETRIE GEOMETRY,
-    IDENTIFICATIE VARCHAR(255),
-    STATUS VARCHAR(255),
-    VERSIE VARCHAR(255)
+CREATE TABLE inrichtingselement (
+    inrichtingselement_id INTEGER PRIMARY KEY,
+    datum_begin_geldigheid_inrichtingselement DATE,
+    datum_einde_geldigheid_inrichtingselement DATE,
+    geometrie_inrichtingselement GEOMETRY,
+    identificatie_inrichtingselement VARCHAR(255),
+    is_object_id INTEGER,
+    lod0_geometrie_inrichtingselement GEOMETRY,
+    plus_type_inrichtingselement VARCHAR(255),
+    relatieve_hoogteligging_inrichtingselement INTEGER,
+    status_inrichtingselement VARCHAR(255),
+    type_inrichtingselement VARCHAR(255)
 );
 
-CREATE TABLE KADASTRAALPERCEEL (
-    OBJECT_ID INTEGER PRIMARY KEY,
-    AANDUIDINGSOORTGROOTTE VARCHAR(255),
-    BEGRENZINGPERCEEL VARCHAR(255),
-    GROOTTEPERCEEL VARCHAR(255),
-    INDICATIEDEELPERCEEL BOOLEAN,
-    OMSCHRIJVINGDEELPERCEEL VARCHAR(20),
-    PLAATSCOORDINATENPERCEEL GEOMETRY
+CREATE TABLE kadastraal_perceel (
+    object_id INTEGER PRIMARY KEY,
+    aanduiding_soort_grootte VARCHAR(255),
+    begrenzing_perceel GEOMETRY,
+    grootte_perceel DECIMAL(10,2),
+    indicatie_deelperceel BOOLEAN,
+    is_object_id INTEGER,
+    omschrijving_deelperceel VARCHAR(20),
+    plaatscoordinaten_perceel GEOMETRY
 );
 
-CREATE TABLE NIETNATUURLIJKPERSOON (
-    NIETNATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    DATUMAANVANG DATE,
-    DATUMEINDE DATE,
-    DATUMUITSCHRIJVING DATE,
-    DATUMVOORTZETTING DATE,
-    FAXNUMMER VARCHAR(20),
-    INGESCHREVEN BOOLEAN,
-    INOPRICHTING BOOLEAN,
-    KVKNUMMER VARCHAR(255),
-    NNPID VARCHAR(255),
-    RECHTSVORM VARCHAR(255),
-    RSINNUMMER VARCHAR(255),
-    STATUTAIRENAAM VARCHAR(255),
-    STATUTAIREZETEL VARCHAR(255),
-    WEBSITEURL VARCHAR(200)
+CREATE TABLE kadastrale_onroerende_zaak (
+    object_id INTEGER PRIMARY KEY,
+    appartementsrechtvolgnummer INTEGER,
+    begrenzing GEOMETRY,
+    cultuurcode_onbebouwd VARCHAR(255),
+    datum_begin_geldigheid DATE,
+    datum_einde_geldigheid DATE,
+    gerelateerd_kadastrale_onroerende_zaak_id INTEGER,
+    identificatie VARCHAR(250),
+    is_object_id INTEGER,
+    kadastrale_gemeente VARCHAR(20),
+    kadastrale_gemeentecode VARCHAR(20),
+    koopjaar INTEGER,
+    koopsom DECIMAL(10,2),
+    land_inrichting_rente_bedrag DECIMAL(10,2),
+    land_inrichting_rente_eindejaar INTEGER,
+    ligging GEOMETRY,
+    locatie_omschrijving VARCHAR(1000),
+    oppervlakte INTEGER,
+    perceelnummer INTEGER,
+    sectie VARCHAR(2),
+    valutacode VARCHAR(255)
 );
 
-CREATE TABLE KADASTRALEONROERENDEZAAK (
-    OBJECT_ID INTEGER PRIMARY KEY,
-    APPARTEMENTSRECHTVOLGNUMMER VARCHAR(255),
-    BEGRENZING VARCHAR(255),
-    CULTUURCODEONBEBOUWD VARCHAR(255),
-    DATUMBEGINGELDIGHEID DATE,
-    DATUMEINDEGELDIGHEID DATE,
-    GERELATEERD_KADASTRALEONROERENDEZAAK_ID INTEGER,
-    IDENTIFICATIE VARCHAR(255),
-    KADASTRALEGEMEENTE VARCHAR(20),
-    KADASTRALEGEMEENTECODE VARCHAR(20),
-    KOOPJAAR INTEGER,
-    KOOPSOM VARCHAR(255),
-    LANDINRICHTINGRENTEBEDRAG DECIMAL(10,2),
-    LANDINRICHTINGRENTEEINDEJAAR DATE,
-    LIGGING VARCHAR(255),
-    LOCATIEOMSCHRIJVING VARCHAR(255),
-    OPPERVLAKTE INTEGER,
-    PERCEELNUMMER VARCHAR(255),
-    SECTIE VARCHAR(255),
-    VALUTACODE VARCHAR(255)
+CREATE TABLE kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij (
+    kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_id INTEGER PRIMARY KEY,
+    is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_1_id INTEGER,
+    is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_2_id INTEGER
 );
 
-CREATE TABLE INRICHTINGSELEMENT (
-    INRICHTINGSELEMENT_ID INTEGER PRIMARY KEY,
-    DATUMBEGINGELDIGHEIDINRICHTINGSELEMENT DATE,
-    DATUMEINDEGELDIGHEIDINRICHTINGSELEMENT DATE,
-    GEOMETRIEINRICHTINGSELEMENT GEOMETRY,
-    IDENTIFICATIEINRICHTINGSELEMENT VARCHAR(255),
-    LOD0GEOMETRIEINRICHTINGSELEMENT GEOMETRY,
-    PLUSTYPEINRICHTINGSELEMENT VARCHAR(255),
-    RELATIEVEHOOGTELIGGINGINRICHTINGSELEMENT VARCHAR(255),
-    STATUSINRICHTINGSELEMENT VARCHAR(255),
-    TYPEINRICHTINGSELEMENT VARCHAR(255)
+CREATE TABLE kp_ntntrljkprsn_ntrljkprsn (
+    kp_ntntrljkprsn_ntrljkprsn_id INTEGER PRIMARY KEY,
+    niet_natuurlijk_persoon_id INTEGER,
+    natuurlijk_persoon_id INTEGER
 );
 
-CREATE TABLE KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ (
-    KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_ID INTEGER PRIMARY KEY,
-    IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_1_ID INTEGER,
-    IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_2_ID INTEGER
+CREATE TABLE kunstwerkdeel (
+    kunstwerkdeel_id INTEGER PRIMARY KEY,
+    datum_begin_geldigheid_kunstwerkdeel DATE,
+    datum_einde_geldigheid_kunstwerkdeel DATE,
+    geometrie_kunstwerkdeel VARCHAR(255),
+    identificatie_kunstwerkdeel VARCHAR(255),
+    is_object_id INTEGER,
+    lod0_geometrie_kunstwerkdeel GEOMETRY,
+    lod1_geometrie_kunstwerkdeel GEOMETRY,
+    lod2_geometrie_kunstwerkdeel GEOMETRY,
+    lod3_geometrie_kunstwerkdeel GEOMETRY,
+    relatieve_hoogteligging_kunstwerkdeel INTEGER,
+    status_kunstwerkdeel VARCHAR(255)
 );
 
-CREATE TABLE KP_NTNTRLJKPRSN_NTRLJKPRSN (
-    KP_NTNTRLJKPRSN_NTRLJKPRSN_ID INTEGER PRIMARY KEY,
-    NIETNATUURLIJKPERSOON_ID INTEGER,
-    NATUURLIJKPERSOON_ID INTEGER
+CREATE TABLE ligplaats (
+    ligplaats_id INTEGER PRIMARY KEY,
+    begin_geldigheid DATE,
+    datum_einde DATE,
+    datum_ingang DATE,
+    documentdatum DATE,
+    documentnummer INTEGER,
+    eind_geldigheid DATE,
+    geconstateerd BOOLEAN,
+    geometrie GEOMETRY,
+    identificatie TEXT,
+    is_object_id INTEGER,
+    status VARCHAR(255),
+    versie INTEGER
 );
 
-CREATE TABLE OBJECT (
-    OBJECT_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESBUITENLAND VARCHAR(200),
-    DOMEIN VARCHAR(200),
-    GEOMETRIE GEOMETRY,
-    IDENTIFICATIE VARCHAR(50),
-    INDICATIERISICO BOOLEAN,
-    IS_BUURT_ID INTEGER,
-    IS_INRICHTINGSELEMENT_ID INTEGER,
-    IS_KADASTRAALPERCEEL_ID INTEGER,
-    IS_KADASTRALEONROERENDEZAAK_ID INTEGER,
-    IS_KUNSTWERKDEEL_ID INTEGER,
-    IS_LIGPLAATS_ID INTEGER,
-    IS_MAATSCHAPPELIJKEACTIVITEIT_ID INTEGER,
-    IS_NATUURLIJKPERSOON_ID INTEGER,
-    IS_NIETNATUURLIJKPERSOON_ID INTEGER,
-    IS_OPENBARERUIMTE_ID INTEGER,
-    IS_PAND_ID INTEGER,
-    IS_STANDPLAATS_ID INTEGER,
-    IS_VAARTUIG_ID INTEGER,
-    IS_VOERTUIG_ID INTEGER,
-    IS_WATERDEEL_ID INTEGER,
-    KADASTRALEAANDUIDING VARCHAR(255),
-    NAAM VARCHAR(200),
-    OBJECTTYPE VARCHAR(255),
-    TOELICHTING VARCHAR(255)
+CREATE TABLE maatschappelijke_activiteit (
+    maatschappelijke_activiteit_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_correspondentie VARCHAR(100),
+    datum_aanvang DATE,
+    datum_einde_geldig DATE,
+    datum_faillisement DATE,
+    indicatie_economisch_actief BOOLEAN,
+    is_functionaris_van_natuurlijk_persoon_id INTEGER,
+    is_object_id INTEGER,
+    kvk_nummer VARCHAR(8),
+    rechtsvorm VARCHAR(100),
+    rsin VARCHAR(10),
+    statutaire_naam VARCHAR(100),
+    telefoonnummer VARCHAR(20),
+    url VARCHAR(100)
 );
 
-CREATE TABLE WATERDEEL (
-    WATERDEEL_ID INTEGER PRIMARY KEY,
-    DATUMBEGINGELDIGHEIDWATERDEEL DATE,
-    DATUMEINDEGELDIGHEIDWATERDEEL DATE,
-    GEOMETRIEWATERDEEL GEOMETRY,
-    IDENTIFICATIEWATERDEEL VARCHAR(255),
-    PLUSTYPEWATERDEEL VARCHAR(255),
-    RELATIEVEHOOGTELIGGINGWATERDEEL VARCHAR(255),
-    STATUSWATERDEEL VARCHAR(255),
-    TYPEWATERDEEL VARCHAR(255)
+CREATE TABLE natuurlijk_persoon (
+    natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    aanduiding_naamgebruik VARCHAR(50),
+    aanhef_aanschrijving VARCHAR(50),
+    academische_titel VARCHAR(80),
+    achternaam VARCHAR(100),
+    adellijke_titel_of_predikaat VARCHAR(255),
+    anummer VARCHAR(20),
+    bijzonder_nederlanderschap VARCHAR(50),
+    burgerservicenummer VARCHAR(9),
+    datum_geboorte CHAR(8),
+    datum_overlijden CHAR(8),
+    geboorteland VARCHAR(255),
+    geboorteplaats VARCHAR(200),
+    geslachtsaanduiding VARCHAR(1),
+    geslachtsnaam VARCHAR(200),
+    geslachtsnaam_aanschrijving VARCHAR(200),
+    handlichting VARCHAR(50),
+    indicatie_afscherming_persoonsgegevens BOOLEAN,
+    indicatie_overleden BOOLEAN,
+    is_object_id INTEGER,
+    land_overlijden VARCHAR(255),
+    nationaliteit VARCHAR(100),
+    overlijdensplaats VARCHAR(200),
+    voorletters_aanschrijving VARCHAR(20),
+    voornamen VARCHAR(200),
+    voornamen_aanschrijving VARCHAR(200),
+    voorvoegsel_geslachtsnaam VARCHAR(80)
 );
 
-CREATE TABLE VAARTUIG (
-    VAARTUIG_ID INTEGER PRIMARY KEY,
-    BREEDTE INTEGER,
-    HOOGTE INTEGER,
-    KLEUR VARCHAR(20),
-    LENGTE INTEGER,
-    NAAMVAARTUIG VARCHAR(255),
-    REGISTRATIENUMMER VARCHAR(80)
+CREATE TABLE niet_natuurlijk_persoon (
+    niet_natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    datum_aanvang DATE,
+    datum_einde DATE,
+    datum_uitschrijving DATE,
+    datum_voortzetting DATE,
+    faxnummer VARCHAR(20),
+    ingeschreven BOOLEAN,
+    in_oprichting BOOLEAN,
+    is_object_id INTEGER,
+    kvk_nummer VARCHAR(8),
+    nnpid INTEGER,
+    rechtsvorm VARCHAR(255),
+    rsin_nummer VARCHAR(8),
+    statutaire_naam VARCHAR(500),
+    statutaire_zetel VARCHAR(40),
+    website_url VARCHAR(200)
 );
 
-CREATE TABLE STANDPLAATS (
-    STANDPLAATS_ID INTEGER PRIMARY KEY,
-    DATUM_BEGIN_GELDIGHEID DATE,
-    DATUM_EINDE DATE,
-    DATUM_EINDE_GELDIGHEID DATE,
-    DATUM_INGANG DATE,
-    DOCUMENTDATUM DATE,
-    DOCUMENTNUMMER INTEGER,
-    GECONSTATEERD BOOLEAN,
-    GEOMETRIE GEOMETRY,
-    IDENTIFICATIE VARCHAR(255),
-    STATUS VARCHAR(255),
-    VERSIE INTEGER
+CREATE TABLE object (
+    object_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_buitenland VARCHAR(200),
+    domein VARCHAR(200),
+    geometrie GEOMETRY,
+    identificatie VARCHAR(50),
+    indicatie_risico BOOLEAN,
+    is_vaartuig_id INTEGER,
+    is_voertuig_id INTEGER,
+    kadastrale_aanduiding VARCHAR(30),
+    naam VARCHAR(200),
+    objecttype VARCHAR(3),
+    toelichting TEXT
 );
 
-CREATE TABLE VOERTUIG (
-    VOERTUIG_ID INTEGER PRIMARY KEY,
-    KENTEKEN VARCHAR(255),
-    KLEUR VARCHAR(200),
-    LAND VARCHAR(200),
-    MERK VARCHAR(200),
-    TYPE VARCHAR(200)
+CREATE TABLE openbare_ruimte (
+    openbare_ruimte_id INTEGER PRIMARY KEY,
+    begin_geldigheid DATE,
+    datum_einde DATE,
+    datum_ingang DATE,
+    documentdatum TIMESTAMP,
+    documentnummer INTEGER,
+    eind_geldigheid DATE,
+    geconstateerd BOOLEAN,
+    geometrie GEOMETRY,
+    huisnummerrange_even_en_oneven_nummers VARCHAR(11),
+    huisnummerrange_even_nummers VARCHAR(11),
+    huisnummerrange_oneven_nummers VARCHAR(11),
+    identificatie TEXT,
+    is_object_id INTEGER,
+    label_naam VARCHAR(80),
+    naam_openbareruimte VARCHAR(80),
+    status VARCHAR(255),
+    straatcode VARCHAR(80),
+    straatnaam VARCHAR(24),
+    type_openbareruimte VARCHAR(255),
+    versie INTEGER,
+    wegsegment GEOMETRY
 );
 
-CREATE TABLE KUNSTWERKDEEL (
-    KUNSTWERKDEEL_ID INTEGER PRIMARY KEY,
-    DATUMBEGINGELDIGHEIDKUNSTWERKDEEL DATE,
-    DATUMEINDEGELDIGHEIDKUNSTWERKDEEL DATE,
-    GEOMETRIEKUNSTWERKDEEL GEOMETRY,
-    IDENTIFICATIEKUNSTWERKDEEL VARCHAR(255),
-    LOD0GEOMETRIEKUNSTWERKDEEL GEOMETRY,
-    LOD1GEOMETRIEKUNSTWERKDEEL GEOMETRY,
-    LOD2GEOMETRIEKUNSTWERKDEEL GEOMETRY,
-    LOD3GEOMETRIEKUNSTWERKDEEL GEOMETRY,
-    RELATIEVEHOOGTELIGGINGKUNSTWERKDEEL VARCHAR(255),
-    STATUSKUNSTWERKDEEL VARCHAR(255)
+CREATE TABLE pand (
+    pand_id INTEGER PRIMARY KEY,
+    begin_geldigheid DATE,
+    bruto_inhoud_pand INTEGER,
+    datum_einde DATE,
+    datum_ingang DATE,
+    documentdatum TIMESTAMP,
+    documentnummer TEXT,
+    eind_geldigheid DATE,
+    geconstateerd BOOLEAN,
+    geometrie_bovenaanzicht GEOMETRY,
+    geometrie_maaiveld GEOMETRY,
+    geometrie_punt GEOMETRY,
+    hoogste_bouwlaag INTEGER,
+    identificatie TEXT,
+    is_object_id INTEGER,
+    laagste_bouwlaag INTEGER,
+    oorspronkelijk_bouwjaar INTEGER,
+    oppervlakte INTEGER,
+    relatieve_hoogteligging INTEGER,
+    status VARCHAR(255),
+    status_voortgang_bouw VARCHAR(255),
+    versie INTEGER,
+    zonder_verblijfsobject_ligt_in_buurt_id INTEGER
 );
 
-CREATE TABLE NATUURLIJKPERSOON (
-    NATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    AANDUIDINGNAAMGEBRUIK VARCHAR(50),
-    AANHEFAANSCHRIJVING VARCHAR(50),
-    ACADEMISCHETITEL VARCHAR(80),
-    ACHTERNAAM VARCHAR(100),
-    ADELLIJKETITELOFPREDIKAAT VARCHAR(255),
-    ANUMMER VARCHAR(20),
-    BIJZONDERNEDERLANDERSCHAP VARCHAR(50),
-    BURGERSERVICENUMMER VARCHAR(255),
-    DATUMGEBOORTE DATE,
-    DATUMOVERLIJDEN DATE,
-    GEBOORTELAND VARCHAR(255),
-    GEBOORTEPLAATS VARCHAR(200),
-    GESLACHTSAANDUIDING VARCHAR(255),
-    GESLACHTSNAAM VARCHAR(200),
-    GESLACHTSNAAMAANSCHRIJVING VARCHAR(200),
-    HANDLICHTING VARCHAR(50),
-    INDICATIEAFSCHERMINGPERSOONSGEGEVENS BOOLEAN,
-    INDICATIEOVERLEDEN BOOLEAN,
-    LANDOVERLIJDEN VARCHAR(255),
-    NATIONALITEIT VARCHAR(100),
-    OVERLIJDENSPLAATS VARCHAR(200),
-    VOORLETTERSAANSCHRIJVING VARCHAR(20),
-    VOORNAMEN VARCHAR(200),
-    VOORNAMENAANSCHRIJVING VARCHAR(200),
-    VOORVOEGSELGESLACHTSNAAM VARCHAR(80)
+CREATE TABLE standplaats (
+    standplaats_id INTEGER PRIMARY KEY,
+    begin_geldigheid DATE,
+    datum_einde DATE,
+    datum_ingang DATE,
+    documentdatum DATE,
+    documentnummer INTEGER,
+    eind_geldigheid DATE,
+    geconstateerd BOOLEAN,
+    geometrie GEOMETRY,
+    identificatie TEXT,
+    is_object_id INTEGER,
+    status VARCHAR(255),
+    versie INTEGER
 );
 
-CREATE TABLE BUURT (
-    BUURT_ID INTEGER PRIMARY KEY,
-    BEGINGELDIGHEID VARCHAR(255),
-    CODE VARCHAR(255),
-    DATUMEINDE DATE,
-    DATUMINGANG DATE,
-    EINDGELDIGHEID DATE,
-    GECONSTATEERD BOOLEAN,
-    GEOMETRIE GEOMETRY,
-    IDENTIFICATIE VARCHAR(255),
-    NAAM VARCHAR(255),
-    STATUS VARCHAR(255),
-    VERSIE INTEGER
+CREATE TABLE vaartuig (
+    vaartuig_id INTEGER PRIMARY KEY,
+    breedte INTEGER,
+    hoogte INTEGER,
+    kleur VARCHAR(20),
+    lengte INTEGER,
+    naam_vaartuig VARCHAR(250),
+    registratienummer VARCHAR(80)
 );
 
-CREATE TABLE OPENBARERUIMTE (
-    OPENBARERUIMTE_ID INTEGER PRIMARY KEY,
-    BEGINGELDIGHEID VARCHAR(255),
-    DATUMEINDE DATE,
-    DATUMINGANG DATE,
-    DOCUMENTDATUM DATE,
-    DOCUMENTNUMMER INTEGER,
-    EINDGELDIGHEID DATE,
-    GECONSTATEERD BOOLEAN,
-    GEOMETRIE GEOMETRY,
-    HUISNUMMERRANGE_EVEN_EN_ONEVEN_NUMMERS VARCHAR(255),
-    HUISNUMMERRANGE_EVEN_NUMMERS VARCHAR(255),
-    HUISNUMMERRANGE_ONEVEN_NUMMERS VARCHAR(255),
-    IDENTIFICATIE VARCHAR(255),
-    LABELNAAM VARCHAR(80),
-    LIGT_IN_BUURT_ID INTEGER,
-    NAAMOPENBARERUIMTE VARCHAR(80),
-    STATUS VARCHAR(255),
-    STRAATCODE VARCHAR(80),
-    STRAATNAAM VARCHAR(255),
-    TYPEOPENBARERUIMTE VARCHAR(255),
-    VERSIE INTEGER,
-    WEGSEGMENT VARCHAR(255)
+CREATE TABLE voertuig (
+    voertuig_id INTEGER PRIMARY KEY,
+    kenteken VARCHAR(12),
+    kleur VARCHAR(200),
+    land VARCHAR(200),
+    merk VARCHAR(200),
+    type VARCHAR(200)
 );
 
-CREATE TABLE MAATSCHAPPELIJKEACTIVITEIT (
-    MAATSCHAPPELIJKEACTIVITEIT_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESCORRESPONDENTIE VARCHAR(100),
-    DATUMAANVANG DATE,
-    DATUMEINDEGELDIG DATE,
-    DATUMFAILLISEMENT DATE,
-    INDICATIEECONOMISCHACTIEF BOOLEAN,
-    IS_FUNCTIONARIS_VAN_NATUURLIJKPERSOON_ID INTEGER,
-    KVKNUMMER VARCHAR(255),
-    RECHTSVORM VARCHAR(100),
-    RSIN VARCHAR(255),
-    STATUTAIRENAAM VARCHAR(100),
-    TELEFOONNUMMER VARCHAR(20),
-    URL VARCHAR(100)
+CREATE TABLE waterdeel (
+    waterdeel_id INTEGER PRIMARY KEY,
+    datum_begin_geldigheid_waterdeel DATE,
+    datum_einde_geldigheid_waterdeel DATE,
+    geometrie_waterdeel GEOMETRY,
+    identificatie_waterdeel VARCHAR(255),
+    is_object_id INTEGER,
+    plus_type_waterdeel VARCHAR(255),
+    relatieve_hoogteligging_waterdeel INTEGER,
+    status_waterdeel VARCHAR(255),
+    type_waterdeel VARCHAR(255)
 );
 
-ALTER TABLE KADASTRAALPERCEEL ADD CONSTRAINT FK_KADASTRAALPERCEEL_GEN_KADASTRALEONROERENDEZAAK FOREIGN KEY (OBJECT_ID) REFERENCES KADASTRALEONROERENDEZAAK (OBJECT_ID);
--- Generalization to KADASTRALEONROERENDEZAAK
+ALTER TABLE kadastraal_perceel ADD CONSTRAINT fk_kadastraal_perceel_gen_kadastrale_onroerende_zaak FOREIGN KEY (object_id) REFERENCES kadastrale_onroerende_zaak (object_id);
+-- Generalization to kadastrale_onroerende_zaak
 
-ALTER TABLE KADASTRALEONROERENDEZAAK ADD CONSTRAINT FK_KADASTRALEONROERENDEZAAK_GEN_OBJECT FOREIGN KEY (OBJECT_ID) REFERENCES OBJECT (OBJECT_ID);
--- Generalization to OBJECT
+ALTER TABLE kadastrale_onroerende_zaak ADD CONSTRAINT fk_kadastrale_onroerende_zaak_gen_object FOREIGN KEY (object_id) REFERENCES object (object_id);
+-- Generalization to object
 
-ALTER TABLE KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ ADD CONSTRAINT FK_KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_1 FOREIGN KEY (IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_1_ID) REFERENCES KADASTRALEONROERENDEZAAK (OBJECT_ID);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 1933)
+ALTER TABLE kp_ntntrljkprsn_ntrljkprsn ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_1 FOREIGN KEY (niet_natuurlijk_persoon_id) REFERENCES niet_natuurlijk_persoon (niet_natuurlijk_persoon_id);
+-- niet_natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ ADD CONSTRAINT FK_KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_2 FOREIGN KEY (IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_2_ID) REFERENCES KADASTRALEONROERENDEZAAK (OBJECT_ID);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 1933)
+ALTER TABLE kp_ntntrljkprsn_ntrljkprsn ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_2 FOREIGN KEY (natuurlijk_persoon_id) REFERENCES natuurlijk_persoon (natuurlijk_persoon_id);
+-- natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE KP_NTNTRLJKPRSN_NTRLJKPRSN ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_1 FOREIGN KEY (NIETNATUURLIJKPERSOON_ID) REFERENCES NIETNATUURLIJKPERSOON (NIETNATUURLIJKPERSOON_ID);
--- NIETNATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij ADD CONSTRAINT fk_kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_1 FOREIGN KEY (is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_1_id) REFERENCES kadastrale_onroerende_zaak (object_id);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 10956)
 
-ALTER TABLE KP_NTNTRLJKPRSN_NTRLJKPRSN ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_2 FOREIGN KEY (NATUURLIJKPERSOON_ID) REFERENCES NATUURLIJKPERSOON (NATUURLIJKPERSOON_ID);
--- NATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij ADD CONSTRAINT fk_kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_2 FOREIGN KEY (is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_2_id) REFERENCES kadastrale_onroerende_zaak (object_id);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 10956)
 
-ALTER TABLE KADASTRALEONROERENDEZAAK ADD CONSTRAINT FK_KADASTRALEONROERENDEZAAK_GERELATEERD FOREIGN KEY (GERELATEERD_KADASTRALEONROERENDEZAAK_ID) REFERENCES OBJECT (OBJECT_ID);
--- GERELATEERD (1 to 0..*, Connector_ID: 1938)
+ALTER TABLE maatschappelijke_activiteit ADD CONSTRAINT fk_maatschappelijke_activiteit_is_functionaris_van FOREIGN KEY (is_functionaris_van_natuurlijk_persoon_id) REFERENCES natuurlijk_persoon (natuurlijk_persoon_id);
+-- is_functionaris_van (0..* to 1.., Connector_ID: 10942)
 
-ALTER TABLE MAATSCHAPPELIJKEACTIVITEIT ADD CONSTRAINT FK_MAATSCHAPPELIJKEACTIVITEIT_IS_FUNCTIONARIS_VAN FOREIGN KEY (IS_FUNCTIONARIS_VAN_NATUURLIJKPERSOON_ID) REFERENCES NATUURLIJKPERSOON (NATUURLIJKPERSOON_ID);
--- IS_FUNCTIONARIS_VAN (0..* to 1.., Connector_ID: 1962)
+ALTER TABLE kadastrale_onroerende_zaak ADD CONSTRAINT fk_kadastrale_onroerende_zaak_gerelateerd FOREIGN KEY (gerelateerd_kadastrale_onroerende_zaak_id) REFERENCES kadastrale_onroerende_zaak (object_id);
+-- gerelateerd (1 to 0..*, Connector_ID: 10959)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS FOREIGN KEY (IS_NATUURLIJKPERSOON_ID) REFERENCES NATUURLIJKPERSOON (NATUURLIJKPERSOON_ID);
--- IS (0..1 to 0..*, Connector_ID: 2069)
+ALTER TABLE natuurlijk_persoon ADD CONSTRAINT fk_natuurlijk_persoon_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11030)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_2 FOREIGN KEY (IS_KUNSTWERKDEEL_ID) REFERENCES KUNSTWERKDEEL (KUNSTWERKDEEL_ID);
--- IS (0..1 to 0..*, Connector_ID: 2074)
+ALTER TABLE kunstwerkdeel ADD CONSTRAINT fk_kunstwerkdeel_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11033)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_3 FOREIGN KEY (IS_VOERTUIG_ID) REFERENCES VOERTUIG (VOERTUIG_ID);
--- IS (0..1 to 0..1, Connector_ID: 2075)
+ALTER TABLE kadastrale_onroerende_zaak ADD CONSTRAINT fk_kadastrale_onroerende_zaak_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11035)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_4 FOREIGN KEY (IS_KADASTRALEONROERENDEZAAK_ID) REFERENCES OBJECT (OBJECT_ID);
--- IS (0..1 to 0..*, Connector_ID: 2077)
+ALTER TABLE kadastraal_perceel ADD CONSTRAINT fk_kadastraal_perceel_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11038)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_5 FOREIGN KEY (IS_VAARTUIG_ID) REFERENCES VAARTUIG (VAARTUIG_ID);
--- IS (0..1 to 0..1, Connector_ID: 2081)
+ALTER TABLE waterdeel ADD CONSTRAINT fk_waterdeel_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11039)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_6 FOREIGN KEY (IS_KADASTRALEONROERENDEZAAK_ID) REFERENCES OBJECT (OBJECT_ID);
--- IS (0..1 to 0..*, Connector_ID: 2082)
+ALTER TABLE inrichtingselement ADD CONSTRAINT fk_inrichtingselement_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11043)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_7 FOREIGN KEY (IS_WATERDEEL_ID) REFERENCES WATERDEEL (WATERDEEL_ID);
--- IS (0..1 to 0..*, Connector_ID: 2084)
+ALTER TABLE niet_natuurlijk_persoon ADD CONSTRAINT fk_niet_natuurlijk_persoon_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11044)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_8 FOREIGN KEY (IS_INRICHTINGSELEMENT_ID) REFERENCES INRICHTINGSELEMENT (INRICHTINGSELEMENT_ID);
--- IS (0..1 to 0..*, Connector_ID: 2087)
+ALTER TABLE maatschappelijke_activiteit ADD CONSTRAINT fk_maatschappelijke_activiteit_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11045)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_9 FOREIGN KEY (IS_NIETNATUURLIJKPERSOON_ID) REFERENCES NIETNATUURLIJKPERSOON (NIETNATUURLIJKPERSOON_ID);
--- IS (0..1 to 0..*, Connector_ID: 2088)
+ALTER TABLE standplaats ADD CONSTRAINT fk_standplaats_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11100)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_10 FOREIGN KEY (IS_MAATSCHAPPELIJKEACTIVITEIT_ID) REFERENCES MAATSCHAPPELIJKEACTIVITEIT (MAATSCHAPPELIJKEACTIVITEIT_ID);
--- IS (0..1 to 0..*, Connector_ID: 2089)
+ALTER TABLE pand ADD CONSTRAINT fk_pand_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11103)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_11 FOREIGN KEY (IS_OPENBARERUIMTE_ID) REFERENCES OPENBARERUIMTE (OPENBARERUIMTE_ID);
--- IS (0..1 to 0..*, Connector_ID: 2236)
+ALTER TABLE openbare_ruimte ADD CONSTRAINT fk_openbare_ruimte_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11108)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_12 FOREIGN KEY (IS_STANDPLAATS_ID) REFERENCES STANDPLAATS (STANDPLAATS_ID);
--- IS (0..1 to 0..*, Connector_ID: 2250)
+ALTER TABLE ligplaats ADD CONSTRAINT fk_ligplaats_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11117)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_13 FOREIGN KEY (IS_LIGPLAATS_ID) REFERENCES LIGPLAATS (LIGPLAATS_ID);
--- IS (0..1 to 0..*, Connector_ID: 2254)
+ALTER TABLE pand ADD CONSTRAINT fk_pand_zonder_verblijfsobject_ligt_in FOREIGN KEY (zonder_verblijfsobject_ligt_in_buurt_id) REFERENCES buurt (buurt_id);
+-- zonder_verblijfsobject_ligt_in (0..* to 0..1, Connector_ID: 11122)
 
-ALTER TABLE OPENBARERUIMTE ADD CONSTRAINT FK_OPENBARERUIMTE_LIGT_IN FOREIGN KEY (LIGT_IN_BUURT_ID) REFERENCES BUURT (BUURT_ID);
--- LIGT_IN (1 to 1..*, Connector_ID: 2264)
+ALTER TABLE buurt ADD CONSTRAINT fk_buurt_ligt_in FOREIGN KEY (ligt_in_openbare_ruimte_id) REFERENCES openbare_ruimte (openbare_ruimte_id);
+-- ligt_in (1 to 1..*, Connector_ID: 11123)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_14 FOREIGN KEY (IS_BUURT_ID) REFERENCES BUURT (BUURT_ID);
--- IS (0..1 to 0..*, Connector_ID: 2266)
+ALTER TABLE buurt ADD CONSTRAINT fk_buurt_is FOREIGN KEY (is_object_id) REFERENCES object (object_id);
+-- IS (0..1 to 0..*, Connector_ID: 11124)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS_15 FOREIGN KEY (IS_PAND_ID) REFERENCES PAND (PAND_ID);
--- IS (0..1 to 0..*, Connector_ID: 2299)
+ALTER TABLE object ADD CONSTRAINT fk_object_is FOREIGN KEY (is_voertuig_id) REFERENCES voertuig (voertuig_id);
+-- IS (0..1 to 0..1, Connector_ID: 12191)
 
-ALTER TABLE PAND ADD CONSTRAINT FK_PAND_ZONDER_VERBLIJFSOBJECT_LIGT_IN FOREIGN KEY (ZONDER_VERBLIJFSOBJECT_LIGT_IN_BUURT_ID) REFERENCES BUURT (BUURT_ID);
--- ZONDER_VERBLIJFSOBJECT_LIGT_IN (0..* to 0..1, Connector_ID: 2300)
+ALTER TABLE object ADD CONSTRAINT fk_object_is_2 FOREIGN KEY (is_vaartuig_id) REFERENCES vaartuig (vaartuig_id);
+-- IS (0..1 to 0..1, Connector_ID: 12237)
 

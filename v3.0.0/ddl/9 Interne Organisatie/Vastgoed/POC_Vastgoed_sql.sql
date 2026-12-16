@@ -1,146 +1,55 @@
-CREATE TABLE `KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ` (
-    `KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_ID` INT PRIMARY KEY,
-    `IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_1_ID` INT,
-    `IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_2_ID` INT
+CREATE TABLE `adresaanduiding` (
+    `adresaanduiding_id` INT PRIMARY KEY,
+    `adres` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VASTGOEDOBJECT` (
-    `VASTGOEDOBJECT_ID` INT PRIMARY KEY,
-    `AANTALETAGES` INT,
-    `AANTALPARKEERPLAATSEN` INT,
-    `AANTALRIOLERINGEN` INT,
-    `ADRESAANDUIDING` VARCHAR(255),
-    `AFGEKOCHTEERFPACHT` BOOLEAN,
-    `AFGESPROKENCONDITIESCORE` VARCHAR(255),
-    `AFKOOPWAARDE` VARCHAR(255),
-    `ASBESTRAPPORTAGEAANWEZIG` BOOLEAN,
-    `BEDRAGAANKOOP` DECIMAL(10,2),
-    `BESTEMMINGSPLAN` VARCHAR(200),
-    `BOEKWAARDE` VARCHAR(255),
-    `BOUWJAAR` INT,
-    `BOUWWERK` VARCHAR(80),
-    `BOVENLIGGENDNIVEAU` VARCHAR(80),
-    `BOVENLIGGENDNIVEAUCODE` VARCHAR(20),
-    `BRUTOVLOEROPPERVLAKTE` INT,
-    `CO2UITSTOOT` INT,
-    `CONDITIESCORE` VARCHAR(255),
-    `DATUMAFSTOTEN` DATE,
-    `DATUMBEREKENINGOPPERVLAK` DATE,
-    `DATUMEIGENDOM` DATE,
-    `DATUMVERKOOP` DATE,
-    `DEELPORTEFEUILLE` VARCHAR(80),
-    `ENERGIEKOSTEN` DECIMAL(10,2),
-    `ENERGIELABEL` VARCHAR(255),
-    `ENERGIEVERBRUIK` INT,
-    `FISCALEWAARDE` VARCHAR(255),
-    `FOTO` VARCHAR(255),
-    `GEARCHIVEERD` BOOLEAN,
-    `HEEFT_VERHUURBAAR_EENHEID_ID` INT,
-    `HERBOUWWAARDE` VARCHAR(255),
-    `HOOFDSTUK` VARCHAR(80),
-    `IDENTIFICATIE` VARCHAR(80),
-    `JAARLAATSTERENOVATIE` VARCHAR(255),
-    `KOSTENPLAATS` DECIMAL(10,2),
-    `LOCATIE` VARCHAR(255),
-    `MARKTWAARDE` VARCHAR(255),
-    `MONUMENT_ENUM_ID` INT,
-    `NAAM` VARCHAR(80),
-    `OBJECTSTATUS` VARCHAR(255),
-    `OBJECTSTATUSCODE` VARCHAR(255),
-    `OBJECTTYPE` VARCHAR(80),
-    `OBJECTTYPECODE` VARCHAR(255),
-    `OMSCHRIJVING` VARCHAR(80),
-    `ONDERHOUDSCATEGORIE` VARCHAR(80),
-    `OPPERVLAKTEKANTOOR` INT,
-    `PORTEFEUILLE` VARCHAR(80),
-    `PORTEFEUILLECODE` VARCHAR(255),
-    `PROVINCIE` VARCHAR(255),
-    `TOELICHTING` TEXT,
-    `VERHUURBAARVLOEROPPERVLAK` INT,
-    `VERKOOPBAARHEID` VARCHAR(80),
-    `VERKOOPBEDRAG` DECIMAL(10,2),
-    `VERZEKERDEWAARDE` VARCHAR(255),
-    `WAARDEGROND` VARCHAR(255),
-    `WAARDEOPSTAL` VARCHAR(255),
-    `WIJK` VARCHAR(255),
-    `WOZWAARDE` VARCHAR(255)
+CREATE TABLE `kadastrale_onroerende_zaak` (
+    `kadastrale_onroerende_zaak_id` INT PRIMARY KEY,
+    `appartementsrechtvolgnummer` INT,
+    `begrenzing` GEOMETRY,
+    `cultuurcode_onbebouwd` VARCHAR(255),
+    `datum_begin_geldigheid` DATE,
+    `datum_einde_geldigheid` DATE,
+    `gerelateerd_kadastrale_onroerende_zaak_id` INT,
+    `identificatie` VARCHAR(250),
+    `kadastrale_gemeente` VARCHAR(20),
+    `kadastrale_gemeentecode` VARCHAR(20),
+    `koopjaar` INT,
+    `koopsom` DECIMAL(10,2),
+    `land_inrichting_rente_bedrag` DECIMAL(10,2),
+    `land_inrichting_rente_eindejaar` INT,
+    `ligging` GEOMETRY,
+    `locatie_omschrijving` VARCHAR(1000),
+    `oppervlakte` INT,
+    `perceelnummer` INT,
+    `sectie` VARCHAR(2),
+    `valutacode` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ZAKELIJKRECHT` (
-    `ZAKELIJKRECHT_ID` INT PRIMARY KEY,
-    `AARDZAKELIJKRECHT` VARCHAR(255),
-    `DATUMEINDERECHT` DATE,
-    `DATUMINGANGRECHT` DATE,
-    `IDENTIFICATIEZAKELIJKRECHT` VARCHAR(255),
-    `IS_BELAST_MET_ZAKELIJKRECHT_ID` INT,
-    `RUST_OP_KADASTRALEONROERENDEZAAK_ID` INT,
-    `TOELICHTINGBEWAARDER` VARCHAR(100)
+CREATE TABLE `kp_kdstrlnrrndzk_adrsnddng` (
+    `kp_kdstrlnrrndzk_adrsnddng_id` INT PRIMARY KEY,
+    `kadastrale_onroerende_zaak_id` INT,
+    `adresaanduiding_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KADASTRALEONROERENDEZAAK` (
-    `KADASTRALEONROERENDEZAAK_ID` INT PRIMARY KEY,
-    `APPARTEMENTSRECHTVOLGNUMMER` VARCHAR(255),
-    `BEGRENZING` VARCHAR(255),
-    `CULTUURCODEONBEBOUWD` VARCHAR(255),
-    `DATUMBEGINGELDIGHEID` DATE,
-    `DATUMEINDEGELDIGHEID` DATE,
-    `GERELATEERD_KADASTRALEONROERENDEZAAK_ID` INT,
-    `IDENTIFICATIE` VARCHAR(255),
-    `KADASTRALEGEMEENTE` VARCHAR(20),
-    `KADASTRALEGEMEENTECODE` VARCHAR(20),
-    `KOOPJAAR` INT,
-    `KOOPSOM` VARCHAR(255),
-    `LANDINRICHTINGRENTEBEDRAG` DECIMAL(10,2),
-    `LANDINRICHTINGRENTEEINDEJAAR` DATE,
-    `LIGGING` VARCHAR(255),
-    `LOCATIEOMSCHRIJVING` VARCHAR(255),
-    `OPPERVLAKTE` INT,
-    `PERCEELNUMMER` VARCHAR(255),
-    `SECTIE` VARCHAR(255),
-    `VALUTACODE` VARCHAR(255)
+CREATE TABLE `kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij` (
+    `kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_id` INT PRIMARY KEY,
+    `is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_1_id` INT,
+    `is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_2_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VERHUURBAAR_EENHEID` (
-    `VERHUURBAAR_EENHEID_ID` INT PRIMARY KEY,
-    `ADRES` VARCHAR(255),
-    `AFMETING` INT,
-    `BEZETTING` INT,
-    `DATUMEINDE` DATE,
-    `DATUMSTART` DATE,
-    `DATUMWERKELIJKBEGIN` DATE,
-    `DATUMWERKELIJKEINDE` DATE,
-    `HUURPRIJS` DECIMAL(10,2),
-    `IDENTIFICATIE` VARCHAR(80),
-    `NAAM` VARCHAR(80),
-    `NETTOOMTREK` INT,
-    `NETTOOPPERVLAK` INT,
-    `OPMERKINGEN` TEXT,
-    `TYPE` VARCHAR(80)
+CREATE TABLE `kp_vstgdbjct_kdstrlnrrndzk` (
+    `kp_vstgdbjct_kdstrlnrrndzk_id` INT PRIMARY KEY,
+    `vastgoedobject_id` INT,
+    `kadastrale_onroerende_zaak_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_VSTGDBJCT_KDSTRLNRRNDZK` (
-    `KP_VSTGDBJCT_KDSTRLNRRNDZK_ID` INT PRIMARY KEY,
-    `VASTGOEDOBJECT_ID` INT,
-    `KADASTRALEONROERENDEZAAK_ID` INT
+CREATE TABLE `monumenttypering_enum` (
+    `monumenttypering_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_KDSTRLNRRNDZK_ADRSNDDNG` (
-    `KP_KDSTRLNRRNDZK_ADRSNDDNG_ID` INT PRIMARY KEY,
-    `KADASTRALEONROERENDEZAAK_ID` INT,
-    `ADRESAANDUIDING_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `ADRESAANDUIDING` (
-    `ADRESAANDUIDING_ID` INT PRIMARY KEY,
-    `ADRES` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `MONUMENTTYPERING_ENUM` (
-    `MONUMENTTYPERING_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `MONUMENTTYPERING_ENUM` (`MONUMENTTYPERING_ENUM_ID`, VALUE) VALUES
+INSERT INTO `monumenttypering_enum` (`monumenttypering_enum_id`, value) VALUES
     (1, 'BESCHERMD_STADSGEZICHT'),
     (2, 'DEELS_RIJKSMONUMENT'),
     (3, 'GEEN_MONUMENT'),
@@ -151,51 +60,142 @@ INSERT INTO `MONUMENTTYPERING_ENUM` (`MONUMENTTYPERING_ENUM_ID`, VALUE) VALUES
     (8, 'ONBEKEND'),
     (9, 'RIJKSMONUMENT');
 
-CREATE TABLE `RECHTSPERSOON` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `ADRESBINNENLAND` VARCHAR(255),
-    `ADRESBUITENLAND` VARCHAR(255),
-    `ADRESCORRESPONDENTIE` VARCHAR(100),
-    `EMAILADRES` VARCHAR(80),
-    `FAXNUMMER` VARCHAR(20),
-    `IDENTIFICATIE` VARCHAR(255),
-    `KVKNUMMER` VARCHAR(20),
-    `NAAM` VARCHAR(200),
-    `RECHTSVORM` VARCHAR(100),
-    `REKENINGNUMMER` VARCHAR(255),
-    `TELEFOONNUMMER` VARCHAR(20)
+CREATE TABLE `rechtspersoon` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `adres_binnenland` VARCHAR(255),
+    `adres_buitenland` VARCHAR(149),
+    `adres_correspondentie` VARCHAR(100),
+    `emailadres` VARCHAR(80),
+    `faxnummer` VARCHAR(20),
+    `identificatie` VARCHAR(17),
+    `kvk_nummer` VARCHAR(20),
+    `naam` VARCHAR(200),
+    `rechtsvorm` VARCHAR(100),
+    `rekeningnummer` VARCHAR(34),
+    `telefoonnummer` VARCHAR(20)
 ) ENGINE=InnoDB;
 
-ALTER TABLE `KP_VSTGDBJCT_KDSTRLNRRNDZK` ADD CONSTRAINT FK_KP_VSTGDBJCT_KDSTRLNRRNDZK_1 FOREIGN KEY (`VASTGOEDOBJECT_ID`) REFERENCES `VASTGOEDOBJECT` (`VASTGOEDOBJECT_ID`);
--- VASTGOEDOBJECT (many-to-many junction, Connector_ID: 548)
+CREATE TABLE `vastgoedobject` (
+    `vastgoedobject_id` INT PRIMARY KEY,
+    `aantal_etages` INT,
+    `aantal_parkeerplaatsen` INT,
+    `aantal_rioleringen` INT,
+    `adresaanduiding` VARCHAR(255),
+    `afgekochte_erfpacht` BOOLEAN,
+    `afgesproken_conditiescore` VARCHAR(255),
+    `afkoopwaarde` DECIMAL(10,2),
+    `asbestrapportage_aanwezig` BOOLEAN,
+    `bedrag_aankoop` DECIMAL(10,2),
+    `bestemmingsplan` VARCHAR(200),
+    `boekwaarde` DECIMAL(10,2),
+    `bouwjaar` INT,
+    `bouwwerk` VARCHAR(80),
+    `bovenliggend_niveau` VARCHAR(80),
+    `bovenliggend_niveaucode` VARCHAR(20),
+    `bruto_vloeroppervlakte` INT,
+    `co2_uitstoot` INT,
+    `conditiescore` VARCHAR(255),
+    `datum_afstoten` DATE,
+    `datum_berekening_oppervlak` DATE,
+    `datum_eigendom` DATE,
+    `datum_verkoop` DATE,
+    `deelportefeuille` VARCHAR(80),
+    `energiekosten` DECIMAL(10,2),
+    `energielabel` VARCHAR(255),
+    `energieverbruik` INT,
+    `fiscale_waarde` DECIMAL(10,2),
+    `foto` LONGBLOB,
+    `gearchiveerd` BOOLEAN,
+    `herbouwwaarde` DECIMAL(10,2),
+    `hoofdstuk` VARCHAR(80),
+    `identificatie` VARCHAR(80),
+    `jaar_laatste_renovatie` INT,
+    `kostenplaats` VARCHAR(80),
+    `locatie` GEOMETRY,
+    `marktwaarde` DECIMAL(10,2),
+    `monument_enum_id` INT,
+    `naam` VARCHAR(80),
+    `objectstatus` VARCHAR(40),
+    `objectstatuscode` VARCHAR(40),
+    `objecttype` VARCHAR(80),
+    `objecttypecode` VARCHAR(40),
+    `omschrijving` VARCHAR(80),
+    `onderhoudscategorie` VARCHAR(80),
+    `oppervlakte_kantoor` INT,
+    `portefeuille` VARCHAR(80),
+    `portefeuillecode` VARCHAR(40),
+    `provincie` VARCHAR(255),
+    `toelichting` TEXT,
+    `verhuurbaar_vloeroppervlak` INT,
+    `verkoopbaarheid` VARCHAR(80),
+    `verkoopbedrag` DECIMAL(10,2),
+    `verzekerde_waarde` DECIMAL(10,2),
+    `waarde_grond` DECIMAL(10,2),
+    `waarde_opstal` DECIMAL(10,2),
+    `wijk` VARCHAR(255),
+    `woz_waarde` DECIMAL(10,2)
+) ENGINE=InnoDB;
 
-ALTER TABLE `KP_VSTGDBJCT_KDSTRLNRRNDZK` ADD CONSTRAINT FK_KP_VSTGDBJCT_KDSTRLNRRNDZK_2 FOREIGN KEY (`KADASTRALEONROERENDEZAAK_ID`) REFERENCES `KADASTRALEONROERENDEZAAK` (`KADASTRALEONROERENDEZAAK_ID`);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 548)
+CREATE TABLE `verhuurbaar_eenheid` (
+    `verhuurbaar_eenheid_id` INT PRIMARY KEY,
+    `adres` VARCHAR(350),
+    `afmeting` INT,
+    `bezetting` INT,
+    `datum_einde` DATE,
+    `datum_start` DATE,
+    `datum_werkelijk_begin` DATE,
+    `datum_werkelijk_einde` DATE,
+    `heeft_vastgoedobject_id` INT,
+    `huurprijs` DECIMAL(10,2),
+    `identificatie` VARCHAR(80),
+    `naam` VARCHAR(80),
+    `netto_omtrek` INT,
+    `netto_oppervlak` INT,
+    `opmerkingen` TEXT,
+    `type` VARCHAR(80)
+) ENGINE=InnoDB;
 
-ALTER TABLE `KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ` ADD CONSTRAINT FK_KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_1 FOREIGN KEY (`IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_1_ID`) REFERENCES `KADASTRALEONROERENDEZAAK` (`KADASTRALEONROERENDEZAAK_ID`);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 1933)
+CREATE TABLE `zakelijk_recht` (
+    `zakelijk_recht_id` INT PRIMARY KEY,
+    `aard_zakelijk_recht` VARCHAR(255),
+    `datum_einde_recht` DATE,
+    `datum_ingang_recht` DATE,
+    `identificatie_zakelijk_recht` VARCHAR(255),
+    `is_belast_met_zakelijk_recht_id` INT,
+    `rust_op_kadastrale_onroerende_zaak_id` INT,
+    `toelichting_bewaarder` VARCHAR(100)
+) ENGINE=InnoDB;
 
-ALTER TABLE `KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ` ADD CONSTRAINT FK_KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_2 FOREIGN KEY (`IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_2_ID`) REFERENCES `KADASTRALEONROERENDEZAAK` (`KADASTRALEONROERENDEZAAK_ID`);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 1933)
+ALTER TABLE `kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij` ADD CONSTRAINT fk_kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_1 FOREIGN KEY (`is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_1_id`) REFERENCES `kadastrale_onroerende_zaak` (`kadastrale_onroerende_zaak_id`);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 10956)
 
-ALTER TABLE `KP_KDSTRLNRRNDZK_ADRSNDDNG` ADD CONSTRAINT FK_KP_KDSTRLNRRNDZK_ADRSNDDNG_1 FOREIGN KEY (`KADASTRALEONROERENDEZAAK_ID`) REFERENCES `KADASTRALEONROERENDEZAAK` (`KADASTRALEONROERENDEZAAK_ID`);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 1941)
+ALTER TABLE `kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij` ADD CONSTRAINT fk_kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_2 FOREIGN KEY (`is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_2_id`) REFERENCES `kadastrale_onroerende_zaak` (`kadastrale_onroerende_zaak_id`);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 10956)
 
-ALTER TABLE `KP_KDSTRLNRRNDZK_ADRSNDDNG` ADD CONSTRAINT FK_KP_KDSTRLNRRNDZK_ADRSNDDNG_2 FOREIGN KEY (`ADRESAANDUIDING_ID`) REFERENCES `ADRESAANDUIDING` (`ADRESAANDUIDING_ID`);
--- ADRESAANDUIDING (many-to-many junction, Connector_ID: 1941)
+ALTER TABLE `kp_vstgdbjct_kdstrlnrrndzk` ADD CONSTRAINT fk_kp_vstgdbjct_kdstrlnrrndzk_1 FOREIGN KEY (`vastgoedobject_id`) REFERENCES `vastgoedobject` (`vastgoedobject_id`);
+-- vastgoedobject (many-to-many junction, Connector_ID: 11336)
 
-ALTER TABLE `VASTGOEDOBJECT` ADD CONSTRAINT FK_VASTGOEDOBJECT_HEEFT FOREIGN KEY (`HEEFT_VERHUURBAAR_EENHEID_ID`) REFERENCES `VERHUURBAAR_EENHEID` (`VERHUURBAAR_EENHEID_ID`);
--- HEEFT (1 to 0..*, Connector_ID: 547)
+ALTER TABLE `kp_vstgdbjct_kdstrlnrrndzk` ADD CONSTRAINT fk_kp_vstgdbjct_kdstrlnrrndzk_2 FOREIGN KEY (`kadastrale_onroerende_zaak_id`) REFERENCES `kadastrale_onroerende_zaak` (`kadastrale_onroerende_zaak_id`);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 11336)
 
-ALTER TABLE `KADASTRALEONROERENDEZAAK` ADD CONSTRAINT FK_KADASTRALEONROERENDEZAAK_GERELATEERD FOREIGN KEY (`GERELATEERD_KADASTRALEONROERENDEZAAK_ID`) REFERENCES `KADASTRALEONROERENDEZAAK` (`KADASTRALEONROERENDEZAAK_ID`);
--- GERELATEERD (1 to 0..*, Connector_ID: 1938)
+ALTER TABLE `kp_kdstrlnrrndzk_adrsnddng` ADD CONSTRAINT fk_kp_kdstrlnrrndzk_adrsnddng_1 FOREIGN KEY (`kadastrale_onroerende_zaak_id`) REFERENCES `kadastrale_onroerende_zaak` (`kadastrale_onroerende_zaak_id`);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 11373)
 
-ALTER TABLE `ZAKELIJKRECHT` ADD CONSTRAINT FK_ZAKELIJKRECHT_IS_BELAST_MET FOREIGN KEY (`IS_BELAST_MET_ZAKELIJKRECHT_ID`) REFERENCES `ZAKELIJKRECHT` (`ZAKELIJKRECHT_ID`);
--- IS_BELAST_MET (0..1 to 0..*, Connector_ID: 1944)
+ALTER TABLE `kp_kdstrlnrrndzk_adrsnddng` ADD CONSTRAINT fk_kp_kdstrlnrrndzk_adrsnddng_2 FOREIGN KEY (`adresaanduiding_id`) REFERENCES `adresaanduiding` (`adresaanduiding_id`);
+-- adresaanduiding (many-to-many junction, Connector_ID: 11373)
 
-ALTER TABLE `ZAKELIJKRECHT` ADD CONSTRAINT FK_ZAKELIJKRECHT_RUST_OP FOREIGN KEY (`RUST_OP_KADASTRALEONROERENDEZAAK_ID`) REFERENCES `KADASTRALEONROERENDEZAAK` (`KADASTRALEONROERENDEZAAK_ID`);
--- RUST_OP (1..* to 0..1, Connector_ID: 1947)
+ALTER TABLE `zakelijk_recht` ADD CONSTRAINT fk_zakelijk_recht_is_belast_met FOREIGN KEY (`is_belast_met_zakelijk_recht_id`) REFERENCES `zakelijk_recht` (`zakelijk_recht_id`);
+-- is_belast_met (0..1 to 0..*, Connector_ID: 10901)
 
-ALTER TABLE `VASTGOEDOBJECT` ADD CONSTRAINT FK_VASTGOEDOBJECT_MONUMENT_ENUM_ID FOREIGN KEY (`MONUMENT_ENUM_ID`) REFERENCES `MONUMENTTYPERING_ENUM` (`MONUMENTTYPERING_ENUM_ID`);
--- MONUMENT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `zakelijk_recht` ADD CONSTRAINT fk_zakelijk_recht_rust_op FOREIGN KEY (`rust_op_kadastrale_onroerende_zaak_id`) REFERENCES `kadastrale_onroerende_zaak` (`kadastrale_onroerende_zaak_id`);
+-- rust_op (1..* to 0..1, Connector_ID: 10955)
+
+ALTER TABLE `kadastrale_onroerende_zaak` ADD CONSTRAINT fk_kadastrale_onroerende_zaak_gerelateerd FOREIGN KEY (`gerelateerd_kadastrale_onroerende_zaak_id`) REFERENCES `kadastrale_onroerende_zaak` (`kadastrale_onroerende_zaak_id`);
+-- gerelateerd (1 to 0..*, Connector_ID: 10959)
+
+ALTER TABLE `verhuurbaar_eenheid` ADD CONSTRAINT fk_verhuurbaar_eenheid_heeft FOREIGN KEY (`heeft_vastgoedobject_id`) REFERENCES `vastgoedobject` (`vastgoedobject_id`);
+-- heeft (1 to 0..*, Connector_ID: 11335)
+
+ALTER TABLE `vastgoedobject` ADD CONSTRAINT fk_vastgoedobject_monument_enum_id FOREIGN KEY (`monument_enum_id`) REFERENCES `monumenttypering_enum` (`monumenttypering_enum_id`);
+-- monument_enum_id (1 to 1, Connector_ID: enum_ref)
 

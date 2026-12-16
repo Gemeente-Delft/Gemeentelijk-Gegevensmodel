@@ -1,159 +1,159 @@
-CREATE TABLE [BOUWACTIVITEIT] (
-    [BOUWACTIVITEIT_ID] INT PRIMARY KEY,
-    [BOUWJAARKLASSE] VARCHAR(80),
-    [BOUWJAARTOT] INT,
-    [BOUWJAARVAN] INT,
-    [INDICATIE] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(255)
+CREATE TABLE [ambacht] (
+    [ambacht_id] INT PRIMARY KEY,
+    [ambachtsoort] NVARCHAR(300),
+    [jaar_ambacht_tot] INT,
+    [jaar_ambacht_vanaf] INT
 );
 
-CREATE TABLE [FOTO] (
-    [FOTO_ID] INT PRIMARY KEY,
-    [BESTANDSGROOTTE] INT,
-    [BESTANDSNAAM] VARCHAR(200),
-    [BESTANDSTYPE] VARCHAR(80),
-    [DATUMTIJD] DATETIME2,
-    [LOCATIE] VARCHAR(255),
-    [PIXELSX] INT,
-    [PIXELSY] INT
+CREATE TABLE [bouwactiviteit] (
+    [bouwactiviteit_id] INT PRIMARY KEY,
+    [bouwjaarklasse] NVARCHAR(80),
+    [bouwjaar_tot] INT,
+    [bouwjaar_van] INT,
+    [indicatie] NVARCHAR(8),
+    [omschrijving] NVARCHAR(300)
 );
 
-CREATE TABLE [OORSPRONKELIJKEFUNCTIE] (
-    [OORSPRONKELIJKEFUNCTIE_ID] INT PRIMARY KEY,
-    [FUNCTIE] VARCHAR(200),
-    [FUNCTIESOORT] VARCHAR(200),
-    [HOOFDCATEGORIE] VARCHAR(200),
-    [HOOFDFUNCTIE] BIT,
-    [SUBCATEGORIE] VARCHAR(200),
-    [TOELICHTING] NVARCHAR(MAX),
-    [VERBIJZONDERING] VARCHAR(200)
+CREATE TABLE [bouwstijl] (
+    [bouwstijl_id] INT PRIMARY KEY,
+    [hoofdstijl] NVARCHAR(200),
+    [substijl] NVARCHAR(200),
+    [toelichting] NVARCHAR(MAX),
+    [zuiverheid] NVARCHAR(200)
 );
 
-CREATE TABLE [BOUWSTIJL] (
-    [BOUWSTIJL_ID] INT PRIMARY KEY,
-    [HOOFDSTIJL] VARCHAR(200),
-    [SUBSTIJL] VARCHAR(200),
-    [TOELICHTING] NVARCHAR(MAX),
-    [ZUIVERHEID] VARCHAR(200)
+CREATE TABLE [bouwtype] (
+    [bouwtype_id] INT PRIMARY KEY,
+    [hoofdcategorie] NVARCHAR(200),
+    [subcategorie] NVARCHAR(200),
+    [toelichting] NVARCHAR(MAX)
 );
 
-CREATE TABLE [AMBACHT] (
-    [AMBACHT_ID] INT PRIMARY KEY,
-    [AMBACHTSOORT] VARCHAR(255),
-    [JAARAMBACHTTOT] INT,
-    [JAARAMBACHTVANAF] INT
+CREATE TABLE [oorspronkelijke_functie] (
+    [oorspronkelijke_functie_id] INT PRIMARY KEY,
+    [functie] NVARCHAR(200),
+    [functiesoort] NVARCHAR(200),
+    [hoofdcategorie] NVARCHAR(200),
+    [hoofdfunctie] BIT,
+    [subcategorie] NVARCHAR(200),
+    [toelichting] NVARCHAR(MAX),
+    [verbijzondering] NVARCHAR(200)
 );
 
-CREATE TABLE [TYPEMONUMENT_ENUM] (
-    [TYPEMONUMENT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [type_monument_enum] (
+    [type_monument_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-INSERT INTO [TYPEMONUMENT_ENUM] ([TYPEMONUMENT_ENUM_ID], VALUE) VALUES
+INSERT INTO [type_monument_enum] ([type_monument_enum_id], value) VALUES
     (1, 'GEMEENTELIJKMONUMENT'),
     (2, 'RIJKSMONUMENT');
 
-CREATE TABLE [BOUWTYPE] (
-    [BOUWTYPE_ID] INT PRIMARY KEY,
-    [HOOFDCATEGORIE] VARCHAR(200),
-    [SUBCATEGORIE] VARCHAR(200),
-    [TOELICHTING] NVARCHAR(MAX)
+CREATE TABLE [beschermde_status] (
+    [beschermde_status_id] INT PRIMARY KEY,
+    [bronnen] NVARCHAR(400),
+    [complex] NVARCHAR(200),
+    [datum_inschrijving_register] DATE,
+    [gemeentelijk_monument_code] NVARCHAR(80),
+    [gezichtscode] NVARCHAR(20),
+    [naam] NVARCHAR(200),
+    [omschrijving] NVARCHAR(MAX),
+    [opmerkingen] NVARCHAR(MAX),
+    [rijksmonumentcode] NVARCHAR(80),
+    [type_enum_id] INT
 );
 
-CREATE TABLE [DOCUMENT] (
-    [DOCUMENT_ID] INT PRIMARY KEY,
-    [COCUMENTBESCHRIJVING] VARCHAR(255),
-    [DATUMCREATIEDOCUMENT] DATE,
-    [DATUMONTVANGSTDOCUMENT] DATE,
-    [DATUMVERZENDINGDOCUMENT] DATE,
-    [DOCUMENTAUTEUR] VARCHAR(200),
-    [DOCUMENTIDENTIFICATIE] VARCHAR(255),
-    [DOCUMENTTITEL] VARCHAR(200),
-    [VERTROUWELIJKAANDUIDING] VARCHAR(20)
+CREATE TABLE [document] (
+    [document_id] INT PRIMARY KEY,
+    [datum_creatie_document] DATE,
+    [datum_ontvangstdocument] DATE,
+    [datum_verzending_document] DATE,
+    [documentatie_beschermde_status_id] INT,
+    [document_auteur] NVARCHAR(200),
+    [document_beschrijving] NVARCHAR(1000),
+    [document_identificatie] NVARCHAR(40),
+    [document_titel] NVARCHAR(200),
+    [vertrouwelijk_aanduiding] NVARCHAR(20)
 );
 
-CREATE TABLE [BESCHERMDE_STATUS] (
-    [BESCHERMDE_STATUS_ID] INT PRIMARY KEY,
-    [BRONNEN] VARCHAR(255),
-    [COMPLEX] VARCHAR(200),
-    [DATUMINSCHRIJVINGREGISTER] DATE,
-    [DOCUMENTATIE_DOCUMENT_ID] INT,
-    [GEMEENTELIJKMONUMENTCODE] VARCHAR(80),
-    [GEZICHTSCODE] VARCHAR(20),
-    [MONUMENT_FOTOS_FOTO_ID] INT,
-    [NAAM] VARCHAR(200),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [OPMERKINGEN] NVARCHAR(MAX),
-    [RIJKSMONUMENTCODE] VARCHAR(80),
-    [TYPE_ENUM_ID] INT
+CREATE TABLE [foto] (
+    [foto_id] INT PRIMARY KEY,
+    [bestandsgrootte] INT,
+    [bestandsnaam] NVARCHAR(200),
+    [bestandstype] NVARCHAR(80),
+    [datumtijd] DATETIME2,
+    [locatie] GEOMETRY,
+    [monument_fotos_beschermde_status_id] INT,
+    [pixels_x] INT,
+    [pixels_y] INT
 );
 
-CREATE TABLE [KP_BSCHRMD_STTS_BWTYP] (
-    [KP_BSCHRMD_STTS_BWTYP_ID] INT PRIMARY KEY,
-    [BESCHERMDE_STATUS_ID] INT,
-    [BOUWTYPE_ID] INT
+CREATE TABLE [kp_bschrmd_stts_ambcht] (
+    [kp_bschrmd_stts_ambcht_id] INT PRIMARY KEY,
+    [beschermde_status_id] INT,
+    [ambacht_id] INT
 );
 
-CREATE TABLE [KP_BSCHRMD_STTS_ORSPRNKLJKFNCT] (
-    [KP_BSCHRMD_STTS_ORSPRNKLJKFNCT_ID] INT PRIMARY KEY,
-    [BESCHERMDE_STATUS_ID] INT,
-    [OORSPRONKELIJKEFUNCTIE_ID] INT
+CREATE TABLE [kp_bschrmd_stts_bwctvtt] (
+    [kp_bschrmd_stts_bwctvtt_id] INT PRIMARY KEY,
+    [beschermde_status_id] INT,
+    [bouwactiviteit_id] INT
 );
 
-CREATE TABLE [KP_BSCHRMD_STTS_AMBCHT] (
-    [KP_BSCHRMD_STTS_AMBCHT_ID] INT PRIMARY KEY,
-    [BESCHERMDE_STATUS_ID] INT,
-    [AMBACHT_ID] INT
+CREATE TABLE [kp_bschrmd_stts_bwstjl] (
+    [kp_bschrmd_stts_bwstjl_id] INT PRIMARY KEY,
+    [beschermde_status_id] INT,
+    [bouwstijl_id] INT
 );
 
-CREATE TABLE [KP_BSCHRMD_STTS_BWCTVTT] (
-    [KP_BSCHRMD_STTS_BWCTVTT_ID] INT PRIMARY KEY,
-    [BESCHERMDE_STATUS_ID] INT,
-    [BOUWACTIVITEIT_ID] INT
+CREATE TABLE [kp_bschrmd_stts_bwtyp] (
+    [kp_bschrmd_stts_bwtyp_id] INT PRIMARY KEY,
+    [beschermde_status_id] INT,
+    [bouwtype_id] INT
 );
 
-CREATE TABLE [KP_BSCHRMD_STTS_BWSTJL] (
-    [KP_BSCHRMD_STTS_BWSTJL_ID] INT PRIMARY KEY,
-    [BESCHERMDE_STATUS_ID] INT,
-    [BOUWSTIJL_ID] INT
+CREATE TABLE [kp_bschrmd_stts_orsprnkljkfnct] (
+    [kp_bschrmd_stts_orsprnkljkfnct_id] INT PRIMARY KEY,
+    [beschermde_status_id] INT,
+    [oorspronkelijke_functie_id] INT
 );
 
-ALTER TABLE [KP_BSCHRMD_STTS_ORSPRNKLJKFNCT] ADD CONSTRAINT FK_KP_BSCHRMD_STTS_ORSPRNKLJKFNCT_1 FOREIGN KEY ([BESCHERMDE_STATUS_ID]) REFERENCES [BESCHERMDE_STATUS] ([BESCHERMDE_STATUS_ID]);
--- BESCHERMDE_STATUS (many-to-many junction, Connector_ID: 1141)
+ALTER TABLE [kp_bschrmd_stts_orsprnkljkfnct] ADD CONSTRAINT fk_kp_bschrmd_stts_orsprnkljkfnct_1 FOREIGN KEY ([beschermde_status_id]) REFERENCES [beschermde_status] ([beschermde_status_id]);
+-- beschermde_status (many-to-many junction, Connector_ID: 12073)
 
-ALTER TABLE [KP_BSCHRMD_STTS_ORSPRNKLJKFNCT] ADD CONSTRAINT FK_KP_BSCHRMD_STTS_ORSPRNKLJKFNCT_2 FOREIGN KEY ([OORSPRONKELIJKEFUNCTIE_ID]) REFERENCES [OORSPRONKELIJKEFUNCTIE] ([OORSPRONKELIJKEFUNCTIE_ID]);
--- OORSPRONKELIJKEFUNCTIE (many-to-many junction, Connector_ID: 1141)
+ALTER TABLE [kp_bschrmd_stts_orsprnkljkfnct] ADD CONSTRAINT fk_kp_bschrmd_stts_orsprnkljkfnct_2 FOREIGN KEY ([oorspronkelijke_functie_id]) REFERENCES [oorspronkelijke_functie] ([oorspronkelijke_functie_id]);
+-- oorspronkelijke_functie (many-to-many junction, Connector_ID: 12073)
 
-ALTER TABLE [KP_BSCHRMD_STTS_BWTYP] ADD CONSTRAINT FK_KP_BSCHRMD_STTS_BWTYP_1 FOREIGN KEY ([BESCHERMDE_STATUS_ID]) REFERENCES [BESCHERMDE_STATUS] ([BESCHERMDE_STATUS_ID]);
--- BESCHERMDE_STATUS (many-to-many junction, Connector_ID: 1143)
+ALTER TABLE [kp_bschrmd_stts_bwtyp] ADD CONSTRAINT fk_kp_bschrmd_stts_bwtyp_1 FOREIGN KEY ([beschermde_status_id]) REFERENCES [beschermde_status] ([beschermde_status_id]);
+-- beschermde_status (many-to-many junction, Connector_ID: 12075)
 
-ALTER TABLE [KP_BSCHRMD_STTS_BWTYP] ADD CONSTRAINT FK_KP_BSCHRMD_STTS_BWTYP_2 FOREIGN KEY ([BOUWTYPE_ID]) REFERENCES [BOUWTYPE] ([BOUWTYPE_ID]);
--- BOUWTYPE (many-to-many junction, Connector_ID: 1143)
+ALTER TABLE [kp_bschrmd_stts_bwtyp] ADD CONSTRAINT fk_kp_bschrmd_stts_bwtyp_2 FOREIGN KEY ([bouwtype_id]) REFERENCES [bouwtype] ([bouwtype_id]);
+-- bouwtype (many-to-many junction, Connector_ID: 12075)
 
-ALTER TABLE [KP_BSCHRMD_STTS_BWCTVTT] ADD CONSTRAINT FK_KP_BSCHRMD_STTS_BWCTVTT_1 FOREIGN KEY ([BESCHERMDE_STATUS_ID]) REFERENCES [BESCHERMDE_STATUS] ([BESCHERMDE_STATUS_ID]);
--- BESCHERMDE_STATUS (many-to-many junction, Connector_ID: 1145)
+ALTER TABLE [kp_bschrmd_stts_bwctvtt] ADD CONSTRAINT fk_kp_bschrmd_stts_bwctvtt_1 FOREIGN KEY ([beschermde_status_id]) REFERENCES [beschermde_status] ([beschermde_status_id]);
+-- beschermde_status (many-to-many junction, Connector_ID: 12077)
 
-ALTER TABLE [KP_BSCHRMD_STTS_BWCTVTT] ADD CONSTRAINT FK_KP_BSCHRMD_STTS_BWCTVTT_2 FOREIGN KEY ([BOUWACTIVITEIT_ID]) REFERENCES [BOUWACTIVITEIT] ([BOUWACTIVITEIT_ID]);
--- BOUWACTIVITEIT (many-to-many junction, Connector_ID: 1145)
+ALTER TABLE [kp_bschrmd_stts_bwctvtt] ADD CONSTRAINT fk_kp_bschrmd_stts_bwctvtt_2 FOREIGN KEY ([bouwactiviteit_id]) REFERENCES [bouwactiviteit] ([bouwactiviteit_id]);
+-- bouwactiviteit (many-to-many junction, Connector_ID: 12077)
 
-ALTER TABLE [KP_BSCHRMD_STTS_BWSTJL] ADD CONSTRAINT FK_KP_BSCHRMD_STTS_BWSTJL_1 FOREIGN KEY ([BESCHERMDE_STATUS_ID]) REFERENCES [BESCHERMDE_STATUS] ([BESCHERMDE_STATUS_ID]);
--- BESCHERMDE_STATUS (many-to-many junction, Connector_ID: 1149)
+ALTER TABLE [kp_bschrmd_stts_bwstjl] ADD CONSTRAINT fk_kp_bschrmd_stts_bwstjl_1 FOREIGN KEY ([beschermde_status_id]) REFERENCES [beschermde_status] ([beschermde_status_id]);
+-- beschermde_status (many-to-many junction, Connector_ID: 12081)
 
-ALTER TABLE [KP_BSCHRMD_STTS_BWSTJL] ADD CONSTRAINT FK_KP_BSCHRMD_STTS_BWSTJL_2 FOREIGN KEY ([BOUWSTIJL_ID]) REFERENCES [BOUWSTIJL] ([BOUWSTIJL_ID]);
--- BOUWSTIJL (many-to-many junction, Connector_ID: 1149)
+ALTER TABLE [kp_bschrmd_stts_bwstjl] ADD CONSTRAINT fk_kp_bschrmd_stts_bwstjl_2 FOREIGN KEY ([bouwstijl_id]) REFERENCES [bouwstijl] ([bouwstijl_id]);
+-- bouwstijl (many-to-many junction, Connector_ID: 12081)
 
-ALTER TABLE [KP_BSCHRMD_STTS_AMBCHT] ADD CONSTRAINT FK_KP_BSCHRMD_STTS_AMBCHT_1 FOREIGN KEY ([BESCHERMDE_STATUS_ID]) REFERENCES [BESCHERMDE_STATUS] ([BESCHERMDE_STATUS_ID]);
--- BESCHERMDE_STATUS (many-to-many junction, Connector_ID: 1150)
+ALTER TABLE [kp_bschrmd_stts_ambcht] ADD CONSTRAINT fk_kp_bschrmd_stts_ambcht_1 FOREIGN KEY ([beschermde_status_id]) REFERENCES [beschermde_status] ([beschermde_status_id]);
+-- beschermde_status (many-to-many junction, Connector_ID: 12082)
 
-ALTER TABLE [KP_BSCHRMD_STTS_AMBCHT] ADD CONSTRAINT FK_KP_BSCHRMD_STTS_AMBCHT_2 FOREIGN KEY ([AMBACHT_ID]) REFERENCES [AMBACHT] ([AMBACHT_ID]);
--- AMBACHT (many-to-many junction, Connector_ID: 1150)
+ALTER TABLE [kp_bschrmd_stts_ambcht] ADD CONSTRAINT fk_kp_bschrmd_stts_ambcht_2 FOREIGN KEY ([ambacht_id]) REFERENCES [ambacht] ([ambacht_id]);
+-- ambacht (many-to-many junction, Connector_ID: 12082)
 
-ALTER TABLE [BESCHERMDE_STATUS] ADD CONSTRAINT FK_BESCHERMDE_STATUS_DOCUMENTATIE FOREIGN KEY ([DOCUMENTATIE_DOCUMENT_ID]) REFERENCES [DOCUMENT] ([DOCUMENT_ID]);
--- DOCUMENTATIE (0..1 to 0..*, Connector_ID: 116)
+ALTER TABLE [document] ADD CONSTRAINT fk_document_documentatie FOREIGN KEY ([documentatie_beschermde_status_id]) REFERENCES [beschermde_status] ([beschermde_status_id]);
+-- documentatie (0..1 to 0..*, Connector_ID: 10894)
 
-ALTER TABLE [BESCHERMDE_STATUS] ADD CONSTRAINT FK_BESCHERMDE_STATUS_MONUMENT_FOTOS FOREIGN KEY ([MONUMENT_FOTOS_FOTO_ID]) REFERENCES [FOTO] ([FOTO_ID]);
--- MONUMENT_FOTOS (1 to 0..*, Connector_ID: 1148)
+ALTER TABLE [foto] ADD CONSTRAINT fk_foto_monument_fotos FOREIGN KEY ([monument_fotos_beschermde_status_id]) REFERENCES [beschermde_status] ([beschermde_status_id]);
+-- monument_fotos (1 to 0..*, Connector_ID: 12080)
 
-ALTER TABLE [BESCHERMDE_STATUS] ADD CONSTRAINT FK_BESCHERMDE_STATUS_TYPE_ENUM_ID FOREIGN KEY ([TYPE_ENUM_ID]) REFERENCES [TYPEMONUMENT_ENUM] ([TYPEMONUMENT_ENUM_ID]);
--- TYPE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [beschermde_status] ADD CONSTRAINT fk_beschermde_status_type_enum_id FOREIGN KEY ([type_enum_id]) REFERENCES [type_monument_enum] ([type_monument_enum_id]);
+-- type_enum_id (1 to 1, Connector_ID: enum_ref)
 

@@ -1,0 +1,398 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Basismodel CMDB-Items",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Basismodel CMDB-Items",
+  "$defs": {
+    "Applicatie": {
+      "title": "Applicatie",
+      "description": "Een applicatiecomponent die gericht is op het ondersteunen van eindgebruikers.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 255
+        },
+        "beheerstatus": {
+          "type": "integer"
+        },
+        "packagingstatus": {
+          "type": "integer"
+        },
+        "applicatieURL": {
+          "type": "string",
+          "maxLength": 255
+        },
+        "guid": {
+          "type": "string",
+          "maxLength": 36,
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "beleidsdomein": {
+          "type": "string",
+          "maxLength": 255
+        },
+        "categorie": {
+          "type": "string",
+          "enum": [
+            "BBA",
+            "Beheer en systeem",
+            "KA Basis",
+            "KA Extra",
+            "Kernapplicatie",
+            "Niet ingedeeld"
+          ],
+          "description": "Enumeratie: Applicatiecategorie"
+        }
+      }
+    },
+    "CMDBItem": {
+      "title": "CMDBItem",
+      "description": "Item in een Configuratie Management DataBase",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 255
+        },
+        "beschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Database": {
+      "title": "Database",
+      "description": "Een applicatiecomponent die een dataset bevat.",
+      "type": "object",
+      "properties": {
+        "databaseInstantie": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "DBMS": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "architectuur": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "OTAP": {
+          "type": "boolean"
+        },
+        "databaseVersie": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "vlan": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Gebruikerrol": {
+      "title": "Gebruikerrol",
+      "description": "Een samenhangende set van taken, bevoegdheden en verantwoordelijkheden van een gebruiker.",
+      "type": "object",
+      "properties": {
+        "rol": {
+          "type": "string",
+          "enum": [
+            "Eigenaar",
+            "Functioneel beheerder",
+            "Gebruiker",
+            "Gegevensbeheerder",
+            "Superuser"
+          ],
+          "description": "Enumeratie: EnumGebruikerrol"
+        }
+      }
+    },
+    "Koppeling": {
+      "title": "Koppeling",
+      "description": "Verbinding tussen twee systemen",
+      "type": "object",
+      "properties": {
+        "direct": {
+          "type": "boolean"
+        },
+        "beschrijving": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "toelichting": {
+          "type": "string"
+        }
+      }
+    },
+    "LinkbaarCMDBItem": {
+      "title": "LinkbaarCMDBItem",
+      "description": "CMDB-item dat via een koppeling met andere CMDB-items verbonden kan worden, zoals een server, database of applicatie.",
+      "type": "object",
+      "properties": {}
+    },
+    "Log": {
+      "title": "Log",
+      "description": "Registratie van gegevens.",
+      "type": "object",
+      "properties": {
+        "tijd": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "korteOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Notitie": {
+      "title": "Notitie",
+      "description": "Korte, zakelijke uiteenzetting op schrift",
+      "type": "object",
+      "properties": {
+        "datum": {
+          "type": "string",
+          "format": "date"
+        },
+        "inhoud": {
+          "type": "string"
+        }
+      }
+    },
+    "Package": {
+      "title": "Package",
+      "description": "Een samengesteld bestand of een directory die een aantal bestanden bevat, maar welke als één bestand aan de gebruiker getoond word",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "proces": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "project": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "toelichting": {
+          "type": "string"
+        }
+      }
+    },
+    "Server": {
+      "title": "Server",
+      "description": "Computer die in een netwerk een ondersteunende taak vervult.",
+      "type": "object",
+      "properties": {
+        "organisatie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "IPAdres": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "vlan": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "serienummer": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "locatie": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "actief": {
+          "type": "boolean"
+        },
+        "servertype": {
+          "type": "string",
+          "enum": [
+            "niet virtueel",
+            "virtueel"
+          ],
+          "description": "Enumeratie: Servertypes"
+        }
+      }
+    },
+    "Versie": {
+      "title": "Versie",
+      "description": "De versie-aanduiding van een object.",
+      "type": "object",
+      "properties": {
+        "versienummer": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "datumEindeSupport": {
+          "type": "string",
+          "format": "date"
+        },
+        "licentie": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "aantal": {
+          "type": "integer"
+        },
+        "kosten": {
+          "type": "number"
+        }
+      }
+    },
+    "Leverancier": {
+      "title": "Leverancier",
+      "description": "Een niet-natuurlijk persoon die een product of dienst levert aan de organisatie",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Document": {
+      "title": "Document",
+      "description": "Geheel van gegevens met een eigen identiteit ongeacht zijn vorm, met de bijbehorende metadata ontvangen of opgemaakt door een natuurlijke en/of rechtspersoon bij de uitvoering van taken, zijnde een ENKELVOUDIG DOCUMENT of een SAMENGESTELD DOCUMENT.",
+      "type": "object",
+      "properties": {
+        "documentIdentificatie": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">Een binnen een gegeven context ondubbelzinnige referentie naar het document.</font>\n<font color=\"#610e6a\">Bijvoorbeeld potsregistratienummer</font>"
+        },
+        "datumCreatieDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een datum of een gebeurtenis in de levenscyclus van het document.</font>"
+        },
+        "datumOntvangstdocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het DOCUMENT ontvangen is.</font>"
+        },
+        "documentTitel": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De naam waaronder het document formeel bekend is.</font>"
+        },
+        "documentBeschrijving": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een generieke beschrijving van de inhoud van het document.</font>"
+        },
+        "datumVerzendingDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het DOCUMENT verzonden is.</font>"
+        },
+        "vertrouwelijkAanduiding": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Aanduiding van de mate waarin het DOCUMENT voor de openbaarheid bestemd is.</font>"
+        },
+        "documentAuteur": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De persoon of organisatie die in de eerste plaats verantwoordelijk is voor het creëren van de inhoud van het document.</font>"
+        }
+      }
+    },
+    "Medewerker": {
+      "title": "Medewerker",
+      "description": "Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID.",
+      "type": "object",
+      "properties": {
+        "medewerkerIdentificatie": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "<font color=\"#610e6a\">Een korte unieke aanduiding van de medewerker.</font>"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De achternaam zoals de medewerker die in het dagelijkse verkeer gebruikt.</font>"
+        },
+        "datumUitDienst": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een aanduiding van de datum waarop de arbeidsplaatsvervulling eindigt.</font>"
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "<font color=\"#610e6a\">Elektronisch postadres waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "functie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De aanduiding van de taken, rechten en plichten die de medewerker heeft of heeft gehad binnen de zaakbehandelende organisatie.</font>"
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Een aanduiding die aangeeft of de persoon een man of een vrouw is, of dat het geslacht nog onbekend is.</font>"
+        },
+        "medewerkerToelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij en/of over de medewerker.</font>"
+        },
+        "roepnaam": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "<font color=\"#610e6a\">Naam waarmee de werknemer wordt aangesproken.</font>"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Telefoonnummer waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "voorletters": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">De verzameling letters die gevormd wordt door de eerste letter van alle in volgorde voorkomende voornamen.</font>"
+        },
+        "voorvoegselAchternaam": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "<font color=\"#610e6a\">Dat deel van de geslachtsnaam dat voorkomt in Tabel 36 (GBA), voorvoegseltabel, en door een spatie van de geslachtsnaam is</font>\n<font color=\"#610e6a\">gescheiden.</font>"
+        },
+        "extern": {
+          "type": "string",
+          "description": "Medewerker is een externe?"
+        },
+        "datumInDienst": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    }
+  }
+}

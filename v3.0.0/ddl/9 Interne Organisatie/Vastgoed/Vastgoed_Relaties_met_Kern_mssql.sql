@@ -1,45 +1,45 @@
-CREATE TABLE [RECHTSPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [ADRESBINNENLAND] VARCHAR(255),
-    [ADRESBUITENLAND] VARCHAR(255),
-    [ADRESCORRESPONDENTIE] VARCHAR(100),
-    [EMAILADRES] VARCHAR(80),
-    [FAXNUMMER] VARCHAR(20),
-    [IDENTIFICATIE] VARCHAR(255),
-    [KVKNUMMER] VARCHAR(20),
-    [NAAM] VARCHAR(200),
-    [RECHTSVORM] VARCHAR(100),
-    [REKENINGNUMMER] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20)
+CREATE TABLE [rechtspersoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [adres_binnenland] NVARCHAR(255),
+    [adres_buitenland] NVARCHAR(149),
+    [adres_correspondentie] NVARCHAR(100),
+    [emailadres] NVARCHAR(80),
+    [faxnummer] NVARCHAR(20),
+    [identificatie] NVARCHAR(17),
+    [kvk_nummer] NVARCHAR(20),
+    [naam] NVARCHAR(200),
+    [rechtsvorm] NVARCHAR(100),
+    [rekeningnummer] NVARCHAR(34),
+    [telefoonnummer] NVARCHAR(20)
 );
 
-CREATE TABLE [PACHTER] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY
+CREATE TABLE [eigenaar] (
+    [rechtspersoon_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [EIGENAAR] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY
+CREATE TABLE [huurder] (
+    [rechtspersoon_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [HUURDER] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY
+CREATE TABLE [leverancier] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(200),
+    [nummer] NVARCHAR(40)
 );
 
-CREATE TABLE [LEVERANCIER] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(200),
-    [NUMMER] VARCHAR(255)
+CREATE TABLE [pachter] (
+    [rechtspersoon_id] INT PRIMARY KEY
 );
 
-ALTER TABLE [EIGENAAR] ADD CONSTRAINT FK_EIGENAAR_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [eigenaar] ADD CONSTRAINT fk_eigenaar_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [HUURDER] ADD CONSTRAINT FK_HUURDER_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [huurder] ADD CONSTRAINT fk_huurder_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [PACHTER] ADD CONSTRAINT FK_PACHTER_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [pachter] ADD CONSTRAINT fk_pachter_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [LEVERANCIER] ADD CONSTRAINT FK_LEVERANCIER_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [leverancier] ADD CONSTRAINT fk_leverancier_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 

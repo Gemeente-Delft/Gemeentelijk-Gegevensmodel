@@ -1,0 +1,278 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagram Basismodel Inkomen",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Diagram Basismodel Inkomen",
+  "$defs": {
+    "Component": {
+      "title": "Component",
+      "description": "Een Component is een afzonderlijk onderdeel waaruit een uitkering is opgebouwd. Dit omvat zowel de posten die de samenstelling van de uitkering bepalen (zoals basisnorm, toeslagen en inhoudingen) als de automatisch berekende tussen- en eindresultaten die voortkomen uit een uitkeringsrun.",
+      "type": "object",
+      "properties": {
+        "bedrag": {
+          "type": "number"
+        },
+        "begindatumBetrekkingop": {
+          "type": "string",
+          "format": "date"
+        },
+        "eindatumBetrekkingop": {
+          "type": "string",
+          "format": "date"
+        },
+        "debetCredit": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "rekeningNummer": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "grootboekcode": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "grootboekomschrijving": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "kostenplaats": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "groep": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "toelichting": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "groepcode": {
+          "type": "string",
+          "maxLength": 20
+        }
+      }
+    },
+    "ComponentSoort": {
+      "title": "ComponentSoort",
+      "description": "*ComponentSoort* is de classificatie of het type van een inkomenscomponent binnen een inkomen- of financiële administratie, waarmee wordt bepaald welke categorie of soort een specifieke component behoort.",
+      "type": "object",
+      "properties": {
+        "regelingcode": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "regeling": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "kolom": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "kolomcode": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "componentcode": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Inkomensvoorziening": {
+      "title": "Inkomensvoorziening",
+      "description": "Een voorziening die voorziet in inkomen conform landelijke wetgeving, zoals bijstand, bijzondere bijstand, IOAW of IOAZ. Een inkomensvoorziening is opgebouwd uit componenten en gekoppeld aan een cli&#235;nt via een regeling.",
+      "type": "object",
+      "properties": {
+        "ingangsdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "einddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "toekenningsdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "bedrag": {
+          "type": "number"
+        },
+        "eenmalig": {
+          "type": "boolean"
+        },
+        "groep": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "administratieveEinddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "administratieveStartdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "betalingsmomentcode": {
+          "type": "string",
+          "maxLength": 4
+        },
+        "code": {
+          "type": "string",
+          "maxLength": 4
+        },
+        "datumToekenning": {
+          "type": "string",
+          "format": "date"
+        },
+        "indicatieBlokkering": {
+          "type": "boolean"
+        },
+        "indicatieStudietoeslag": {
+          "type": "boolean"
+        },
+        "indicatieUitkeringSplitsen": {
+          "type": "boolean"
+        },
+        "indicatieUitkeringsspecificatie": {
+          "type": "boolean"
+        },
+        "versterkkingsvorm": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "verwerktTotEnMetDatum": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Inkomensvoorzieningsoort": {
+      "title": "Inkomensvoorzieningsoort",
+      "description": "Typering van een inkomensvoorziening",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "wet": {
+          "type": "string"
+        },
+        "vergoeding": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "vergoedingscode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "regeling": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "regelingscode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "code": {
+          "type": "string",
+          "maxLength": 20
+        }
+      }
+    },
+    "Regeling": {
+      "title": "Regeling",
+      "description": "Een Regeling is gekoppeld aan een ingeschreven persoon (client) en beschrijft de specifieke afspraken of voorwaarden waaronder inkomensondersteuning wordt verleend. Een regeling heeft altijd een relatie met een RegelingSoort, die het type regeling specificeert.",
+      "type": "object",
+      "properties": {
+        "startdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "einddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "toekenningsdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Regelingsoort": {
+      "title": "Regelingsoort",
+      "description": "Typologie van een regeling",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "UitkeringsRun": {
+      "title": "UitkeringsRun",
+      "description": "Een *UitkeringsRun* is een geautomatiseerde verwerking in een financieel of administratief systeem waarbij **een groep uitkeringen of betalingen tegelijk wordt berekend en uitgevoerd** als onderdeel van een periodieke batch-verwerking.",
+      "type": "object",
+      "properties": {
+        "datumRun": {
+          "type": "string",
+          "format": "date"
+        },
+        "periodeRun": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "soortRun": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "frequentie": {
+          "type": "string",
+          "maxLength": 20
+        }
+      }
+    },
+    "Client": {
+      "title": "Client",
+      "description": "Een ingeschreven persoon die gebruik maakt van producten en diensten van de gemeente.",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "gezagsdragerGekend": {
+          "type": "boolean"
+        },
+        "juridischeStatus": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "wettelijkeVertegenwoordiging": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    }
+  }
+}

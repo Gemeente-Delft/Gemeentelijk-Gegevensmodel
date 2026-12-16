@@ -1,153 +1,153 @@
-CREATE TABLE `ARBEIDSVERHOUDING` (
-    `ARBEIDSVERHOUDING_ID` INT PRIMARY KEY,
-    `ARBEIDSPERIODE_ID` INT,
-    `DATUM_AANVRAAG_ARBEIDSVERHOUDING` DATE,
-    `DATUM_EINDE_ARBEIDSVERHOUDING` DATE,
-    `WERKZOEKENDE_ID` INT
+CREATE TABLE `arbeidsmarktkwalificaties` (
+    `arbeidsmarktkwalificaties_id` INT PRIMARY KEY,
+    `code_taalbeheersing_mondeling_enum_id` INT,
+    `code_taalbeheersing_schriftelijk_enum_id` INT,
+    `code_werk_en_denkniveau_enum_id` INT,
+    `klant_typering` TEXT,
+    `toelichting_arbeidsmarkt_kwalificaties` TEXT,
+    `werkzoekende_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BESCHIKBAARVOORARBEID` (
-    `BESCHIKBAARVOORARBEID_ID` INT PRIMARY KEY,
-    `AANTALURENPWBESCHIKBAAR` INT,
-    `DAGBESCHIKBAARHEID_ENUM_ID` INT,
-    `EINDDATUMBESCHIKBAARHEID` DATE,
-    `EINDTIJDDAGBESCHIKBAARHEID` DATETIME,
-    `INDICATIE_NOG_WERKZAAM` VARCHAR(255),
-    `INTERVAL_OPZEGTERMIJN` VARCHAR(255),
-    `STARTDAGBESCHIKBAARHEID` DATE,
-    `STARTDATUMBESCHIKBAARHEID` DATE,
-    `TOELICHTINGBESCHIKBAARHEID` VARCHAR(255),
-    `WAARDEOPZEGTERMIJN` INT
+CREATE TABLE `arbeidsperiode` (
+    `arbeidsperiode_id` INT PRIMARY KEY,
+    `arbeidsverhouding_id` INT,
+    `contact_email` TEXT,
+    `contact_persoon` TEXT,
+    `contact_telefoon` VARCHAR(10),
+    `datum_aanvang_arbeidsperiode` DATE,
+    `datum_einde_arbeidsperiode` DATE,
+    `functienaam` TEXT,
+    `functieomschrijving` TEXT,
+    `gemiddeld_aantal_uur_per_week` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VRIJSTELLINGARBEIDSPLICHT` (
-    `VRIJSTELLINGARBEIDSPLICHT_ID` INT PRIMARY KEY,
-    `CODEREDENVRIJHEIDSTELLING` INT,
-    `CODEVRIJSTELLING` INT,
-    `DATUMEINDE` DATE,
-    `DATUMSTART` DATE,
-    `INDICATIEVRIJSTELLING` VARCHAR(255)
+CREATE TABLE `arbeidsverhouding` (
+    `arbeidsverhouding_id` INT PRIMARY KEY,
+    `datum_aanvraag_arbeidsverhouding` DATE,
+    `datum_einde_arbeidsverhouding` DATE,
+    `werkzoekende_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VERVOERMIDDEL_ENUM` (
-    `VERVOERMIDDEL_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `arbeidsvermogen` (
+    `arbeidsvermogen_id` INT PRIMARY KEY,
+    `code_arbeidsvermogen` VARCHAR(255),
+    `werkzoekende_id` INT
 ) ENGINE=InnoDB;
 
-INSERT INTO `VERVOERMIDDEL_ENUM` (`VERVOERMIDDEL_ENUM_ID`, VALUE) VALUES
-    (1, 'ANDERS'),
-    (2, 'AUTO'),
-    (3, 'BROMFIETS_SCOOTER'),
-    (4, 'FIETS'),
-    (5, 'GEEN'),
-    (6, 'LOPEN'),
-    (7, 'MOTORFIETS'),
-    (8, 'OPENBAAR_VERVOER'),
-    (9, 'OPENBAAR_VERVOER_WEEKEND_OV_'),
-    (10, 'OPENBAAR_VERVOER_WEEK_OV_');
-
-CREATE TABLE `FLEXIBLITEIT` (
-    `FLEXIBLITEIT_ID` INT PRIMARY KEY,
-    `INDICATIEBEREIDBUITENBEROEPSWENS` VARCHAR(255),
-    `INDICATIEBEREIDHEIDONREGELMATIGWERK` VARCHAR(255),
-    `INDICATIEBEREIDHEIDZOEKENONDERNIVEAU` VARCHAR(255),
-    `INDICATIEBEREIDHEIDZWAARWERK` VARCHAR(255),
-    `INGESCHREVENBIJUITZENDBUREAU` VARCHAR(255)
+CREATE TABLE `bemiddelingsactiviteit` (
+    `bemiddelingsactiviteit_id` INT PRIMARY KEY,
+    `datum_bemiddeling` DATE,
+    `datum_verwijzing_vacature` DATE,
+    `indicatie_plaatsing` BOOLEAN,
+    `omschrijving_resultaatbemiddeling` TEXT,
+    `omschrijving_soort_contactbemiddeling_enum_id` INT,
+    `omschrijving_statusbemiddeling` TEXT,
+    `werkzoekende_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KANAAL_CONTACTMOMENT__ENUM` (
-    `KANAAL_CONTACTMOMENT__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `bemiddelingsberoep` (
+    `bemiddelingsberoep_id` INT PRIMARY KEY,
+    `toelichtingberoep` VARCHAR(255),
+    `werkzoekende_id` INT
 ) ENGINE=InnoDB;
 
-INSERT INTO `KANAAL_CONTACTMOMENT__ENUM` (`KANAAL_CONTACTMOMENT__ENUM_ID`, VALUE) VALUES
-    (1, 'BERICHTEN_VIA_THOMAS'),
-    (2, 'FYSIEK_GESPREK'),
-    (3, 'MAIL'),
-    (4, 'ONTVANGEN_CORRESPONDENTIE'),
-    (5, 'TELEFONISCH_GESPREK');
-
-CREATE TABLE `OPLEIDING` (
-    `OPLEIDING_ID` INT PRIMARY KEY,
-    `AANTALJARENOPLEIDING` INT,
-    `CODELEERWEGMBO_ENUM_ID` INT,
-    `CODENIVEAUOPLEIDING_ENUM_ID` INT,
-    `CODESTATUSOPLEIDING_ENUM_ID` INT,
-    `CODETIJDSBESLAGOPLEIDING` DATETIME,
-    `DATUMAANVANG` DATE,
-    `DATUMDIPLOMA` DATE,
-    `DATUMEINDE` DATE,
-    `INDICATIEBUITENLANDSEOPLEIDING` VARCHAR(255),
-    `INDICATIEDEELTIJDOPLEIDING` DATETIME,
-    `INDICATIEDIPLOMA` VARCHAR(255),
-    `INSTITUUTNAAM` TEXT,
-    `OPLEIDINGSNAAM_ID` INT,
-    `OPLEIDINGSRICHTING_ENUM_ID` INT,
-    `OPLEIDINGSTYPE_ENUM_ID` INT,
-    `TOELICHTINGBEEINDIGENOPLEIDING` DATE,
-    `TOELICHTINGOPLEIDING` VARCHAR(255)
+CREATE TABLE `beschikbaar_voor_arbeid` (
+    `beschikbaar_voor_arbeid_id` INT PRIMARY KEY,
+    `aantal_urenpw_beschikbaar` INT,
+    `dagbeschikbaarheid_enum_id` INT,
+    `einddatum_beschikbaarheid` DATE,
+    `eindtijd_dag_beschikbaarheid` DATETIME,
+    `indicatie_nog_werkzaam` BOOLEAN,
+    `interval_opzegtermijn_enum_id` INT,
+    `startdag_beschikbaarheid` DATE,
+    `startdatum_beschikbaarheid` DATE,
+    `toelichting_beschikbaarheid` TEXT,
+    `waarde_opzegtermijn` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `CODE_TIJDSBESLAG_OPLEIDING__ENUM` (
-    `CODE_TIJDSBESLAG_OPLEIDING__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `beschikbaar_voor_bemiddeling` (
+    `beschikbaar_voor_bemiddeling_id` INT PRIMARY KEY,
+    `datum_einde` DATE,
+    `indicatie_direct_bemiddelbaar` BOOLEAN,
+    `werkzoekende_id` INT
 ) ENGINE=InnoDB;
 
-INSERT INTO `CODE_TIJDSBESLAG_OPLEIDING__ENUM` (`CODE_TIJDSBESLAG_OPLEIDING__ENUM_ID`, VALUE) VALUES
-    (1, 'ANDERS'),
-    (2, 'AVONDOPLEIDING'),
-    (3, 'DAGOPLEIDING'),
-    (4, 'DAG_AVONDOPLEIDING'),
-    (5, 'ONBEKEND'),
-    (6, 'SCHRIFTELIJK');
-
-CREATE TABLE `BEMIDDELINGSBEROEP` (
-    `BEMIDDELINGSBEROEP_ID` INT PRIMARY KEY,
-    `TOELICHTINGBEROEP` VARCHAR(255),
-    `WERKZOEKENDE_ID` INT
+CREATE TABLE `code_leerweg_mbo_enum` (
+    `code_leerweg_mbo_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `DOELREINTEGRATIEVOORZIENING` (
-    `DOELREINTEGRATIEVOORZIENING_ID` INT PRIMARY KEY,
-    `CODEDOELREINTEGRATIEVOORZIENING` INT
+INSERT INTO `code_leerweg_mbo_enum` (`code_leerweg_mbo_enum_id`, value) VALUES
+    (1, 'BBL_BEROEPSBEGELEIDENDE_LEERWEG'),
+    (2, 'BOL_BEROEPSOPLEIDENDE_LEERWEG'),
+    (3, 'CBL_COMBINATIE_BEROEPSBEGELEIDENDE_LEERWEG'),
+    (4, 'COL_COMBINATIE_BEROEPSOPLEIDENDE_LEERWEG'),
+    (5, 'OVO_OVERIG_ONDERWIJS_NIET_BEKOSTIGD_');
+
+CREATE TABLE `code_niveau_opleiding_enum` (
+    `code_niveau_opleiding_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `CODESTATUSOPLEIDING_ENUM` (
-    `CODESTATUSOPLEIDING_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+INSERT INTO `code_niveau_opleiding_enum` (`code_niveau_opleiding_enum_id`, value) VALUES
+    (1, 'BASISONDERWIJS'),
+    (2, 'HAVO_VWO'),
+    (3, 'HBO_BACHELOR'),
+    (4, 'MBO'),
+    (5, 'VMBO_MBO_1'),
+    (6, 'WO_MASTER');
+
+CREATE TABLE `code_opleidingsnaam_enum` (
+    `code_opleidingsnaam_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-INSERT INTO `CODESTATUSOPLEIDING_ENUM` (`CODESTATUSOPLEIDING_ENUM_ID`, VALUE) VALUES
+INSERT INTO `code_opleidingsnaam_enum` (`code_opleidingsnaam_enum_id`, value) VALUES
+    (1, 'REFERENTIEOPLEIDING'),
+    (2, 'SYNONIEM');
+
+CREATE TABLE `code_status_opleiding_enum` (
+    `code_status_opleiding_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `code_status_opleiding_enum` (`code_status_opleiding_enum_id`, value) VALUES
     (1, 'AFGEBROKEN'),
     (2, 'LOPEND'),
     (3, 'ONBEKEND'),
     (4, 'SUCCESVOL_AFGEROND');
 
-CREATE TABLE `ONTHEFFING` (
-    `ONTHEFFING_ID` INT PRIMARY KEY,
-    `AANVRAAGDATUMONTHEFFING` DATE,
-    `BIJLAGENBIJAANVRAAG` VARCHAR(255),
-    `BIJLAGENBIJHERZIENINGSBESLUIT` VARCHAR(255),
-    `BIJLAGENBIJONTHEFFINGSBESLUIT` VARCHAR(255),
-    `EINDDATUMONTHEFFING` DATE,
-    `HERZIENINGSDATUMONTHEFFING` DATE,
-    `INGANGSDATUMONTHEFFING` DATE,
-    `MOTIVATIEHERZIENINGSBESLUIT` VARCHAR(255),
-    `MOTIVATIEONTHEFFINGSBESLUIT` VARCHAR(255),
-    `ONTHEFFENVERPLICHTINGEN` VARCHAR(255),
-    `ONTHEFFINGSBESLUIT` VARCHAR(255),
-    `REDENAANVRAAG` VARCHAR(255),
-    `RESULTAATINSTRUMENTBEOORDELING` VARCHAR(255),
-    `SOORTONTHEFFING` VARCHAR(255),
-    `VERSIENUMMERAANVRAAG` INT
+CREATE TABLE `code_arbeidsvermogen_enum` (
+    `code_arbeidsvermogen_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `CODE_OPLEIDINGSNIVEAU_CLIËNT__ENUM` (
-    `CODE_OPLEIDINGSNIVEAU_CLIËNT__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+INSERT INTO `code_arbeidsvermogen_enum` (`code_arbeidsvermogen_enum_id`, value) VALUES
+    (1, 'MET_HULP_WML_OF_HOGER'),
+    (2, 'NOG_NIET_BEKEND'),
+    (3, 'ONDER_WML'),
+    (4, 'TIJDELIJK_GEEN_ARBEIDSVERMOGEN'),
+    (5, 'ZELFSTANDIG_WML_OF_HOGER');
+
+CREATE TABLE `code_mtschppljk_context_wrkzmhdn_anders_dan_in_arbdsvrhdng_enum` (
+    `code_mtschppljk_cntxt_wrkzmhdn_anders_dan_in_arbdsvrhdng_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-INSERT INTO `CODE_OPLEIDINGSNIVEAU_CLIËNT__ENUM` (`CODE_OPLEIDINGSNIVEAU_CLIËNT__ENUM_ID`, VALUE) VALUES
+INSERT INTO `code_mtschppljk_context_wrkzmhdn_anders_dan_in_arbdsvrhdng_enum` (`code_mtschppljk_cntxt_wrkzmhdn_anders_dan_in_arbdsvrhdng_enum_id`, value) VALUES
+    (1, 'WERKZAAMHEDEN_ALS_FREELANCER'),
+    (2, 'WERKZAAMHEDEN_ALS_MANTELZORGER'),
+    (3, 'WERKZAAMHEDEN_ALS_VRIJWILLIGER'),
+    (4, 'WERKZAAMHEDEN_ALS_ZELFSTANDIGE'),
+    (5, 'WERKZAAMHEDEN_IN_EEN_NIET_NADER_GESPECIFICEERDE_CONTEXT_NIET_ZIJNDE_EEN_ARBEIDSVERHOUDING'),
+    (6, 'WERKZAAMHEDEN_IN_EEN_POLITIEKE_FUNCTIE');
+
+CREATE TABLE `code_opleidingsniveau_cliënt_enum` (
+    `code_opleidingsniveau_cliënt_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `code_opleidingsniveau_cliënt_enum` (`code_opleidingsniveau_cliënt_enum_id`, value) VALUES
     (1, 'BASISNIVEAU'),
     (2, 'GEEN_BASISOPLEIDING'),
     (3, 'HBO_NIVEAU'),
@@ -157,17 +157,52 @@ INSERT INTO `CODE_OPLEIDINGSNIVEAU_CLIËNT__ENUM` (`CODE_OPLEIDINGSNIVEAU_CLIËN
     (7, 'WETENSCHAPPELIJK_ONDERWIJS'),
     (8, '_NOG_NIET_BEKEND');
 
-CREATE TABLE `ARBEIDSVERMOGEN` (
-    `ARBEIDSVERMOGEN_ID` INT PRIMARY KEY,
-    `CODEARBEIDSVERMOGEN` VARCHAR(255)
+CREATE TABLE `code_tijdsbeslag_opleiding_enum` (
+    `code_tijdsbeslag_opleiding_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `DOMEIN_VAN_ZELFREDZAAMHEID__ENUM` (
-    `DOMEIN_VAN_ZELFREDZAAMHEID__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+INSERT INTO `code_tijdsbeslag_opleiding_enum` (`code_tijdsbeslag_opleiding_enum_id`, value) VALUES
+    (1, 'ANDERS'),
+    (2, 'AVONDOPLEIDING'),
+    (3, 'DAGOPLEIDING'),
+    (4, 'DAG_AVONDOPLEIDING'),
+    (5, 'ONBEKEND'),
+    (6, 'SCHRIFTELIJK');
+
+CREATE TABLE `dag_beschikbaarheid_enum` (
+    `dag_beschikbaarheid_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-INSERT INTO `DOMEIN_VAN_ZELFREDZAAMHEID__ENUM` (`DOMEIN_VAN_ZELFREDZAAMHEID__ENUM_ID`, VALUE) VALUES
+INSERT INTO `dag_beschikbaarheid_enum` (`dag_beschikbaarheid_enum_id`, value) VALUES
+    (1, 'DINSDAG'),
+    (2, 'DONDERDAG'),
+    (3, 'MAANDAG'),
+    (4, 'VRIJDAG'),
+    (5, 'WOENSDAG'),
+    (6, 'ZATERDAG'),
+    (7, 'ZONDAG');
+
+CREATE TABLE `doelgroepenregister` (
+    `doelgroepenregister_id` INT PRIMARY KEY,
+    `advies_uwv` VARCHAR(255),
+    `baanafspraak_enum_id` INT,
+    `indicatie_doelgroepen_register_enum_id` INT,
+    `werkzoekende_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `doel_reintegratievoorziening` (
+    `doel_reintegratievoorziening_id` INT PRIMARY KEY,
+    `code_doel_reintegratievoorziening` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `domein_van_zelfredzaamheid_enum` (
+    `domein_van_zelfredzaamheid_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `domein_van_zelfredzaamheid_enum` (`domein_van_zelfredzaamheid_enum_id`, value) VALUES
     (1, 'BASALE_ADL_ACTIVITEITEN_DAGELIJKS_LEVEN_'),
     (2, 'FINANCIËN'),
     (3, 'GEESTELIJKE_GEZONDHEID'),
@@ -182,46 +217,211 @@ INSERT INTO `DOMEIN_VAN_ZELFREDZAAMHEID__ENUM` (`DOMEIN_VAN_ZELFREDZAAMHEID__ENU
     (12, 'TIJDSBESTEDING'),
     (13, 'WERK_OPLEIDING');
 
-CREATE TABLE `SOORT_ONTHEFFING__ENUM` (
-    `SOORT_ONTHEFFING__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `flexibiliteit` (
+    `flexibiliteit_id` INT PRIMARY KEY,
+    `indicatie_bereid_buiten_beroepswens` BOOLEAN,
+    `indicatie_bereidheid_onregelmatig_werk` BOOLEAN,
+    `indicatie_bereidheid_zoeken_onder_niveau` BOOLEAN,
+    `indicatie_bereidheid_zwaar_werk` BOOLEAN,
+    `ingeschrevenbij_uitzendbureau` BOOLEAN
 ) ENGINE=InnoDB;
 
-INSERT INTO `SOORT_ONTHEFFING__ENUM` (`SOORT_ONTHEFFING__ENUM_ID`, VALUE) VALUES
-    (1, 'OUDER_MET_KIND_5'),
-    (2, 'SOCIAAL_MEDISCH_PERMANENT_'),
-    (3, 'SOCIAAL_MEDISCH_TIJDELIJK_');
-
-CREATE TABLE `MOBILITEIT` (
-    `MOBILITEIT_ID` INT PRIMARY KEY,
-    `CODEVERVOERMIDDEL_ENUM_ID` INT,
-    `INDICATIEBEREIDHEIDVERHUIZEN` VARCHAR(255),
-    `MAXIMALEREISTIJD` DATETIME,
-    `TOELICHTINGMAXIMALEREISTIJD` DATETIME,
-    `TOELICHTINGVERVOERMIDDEL` VARCHAR(255)
+CREATE TABLE `hulp_aanwezig_enum` (
+    `hulp_aanwezig_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OPLEIDINGSNAAMONGECODEERD` (
-    `OPLEIDINGSNAAM_ID` INT PRIMARY KEY,
-    `NAAMOPLEIDINGONGECODEERD` VARCHAR(255)
+INSERT INTO `hulp_aanwezig_enum` (`hulp_aanwezig_enum_id`, value) VALUES
+    (1, 'JA_FORMEEL'),
+    (2, 'JA_INFORMEEL'),
+    (3, 'NEE');
+
+CREATE TABLE `indicatie_doelgroepenregister_enum` (
+    `indicatie_doelgroepenregister_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ONTHEFFINGSVERPLICHTING__ENUM` (
-    `ONTHEFFINGSVERPLICHTING__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+INSERT INTO `indicatie_doelgroepenregister_enum` (`indicatie_doelgroepenregister_enum_id`, value) VALUES
+    (1, 'JA'),
+    (2, 'NEE'),
+    (3, 'VERMOEDELIJK');
+
+CREATE TABLE `indicatie_mate_van_vaardigheid_enum` (
+    `indicatie_mate_van_vaardigheid_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-INSERT INTO `ONTHEFFINGSVERPLICHTING__ENUM` (`ONTHEFFINGSVERPLICHTING__ENUM_ID`, VALUE) VALUES
+INSERT INTO `indicatie_mate_van_vaardigheid_enum` (`indicatie_mate_van_vaardigheid_enum_id`, value) VALUES
+    (1, 'GOED'),
+    (2, 'NIET'),
+    (3, 'NIET_VAN_TOEPASSING'),
+    (4, 'ONDERZOEK_NOODZAKELIJK'),
+    (5, 'ONVOLDOENDE'),
+    (6, 'VOLDOENDE');
+
+CREATE TABLE `interval_opzegtermijn_enum` (
+    `interval_opzegtermijn_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `interval_opzegtermijn_enum` (`interval_opzegtermijn_enum_id`, value) VALUES
+    (1, 'DAG'),
+    (2, 'MAAND'),
+    (3, 'UUR'),
+    (4, 'WEEK');
+
+CREATE TABLE `kanaal_contactmoment_enum` (
+    `kanaal_contactmoment_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `kanaal_contactmoment_enum` (`kanaal_contactmoment_enum_id`, value) VALUES
+    (1, 'BERICHTEN_VIA_THOMAS'),
+    (2, 'FYSIEK_GESPREK'),
+    (3, 'MAIL'),
+    (4, 'ONTVANGEN_CORRESPONDENTIE'),
+    (5, 'TELEFONISCH_GESPREK');
+
+CREATE TABLE `loonkostensubsidie` (
+    `loonkostensubsidie_id` INT PRIMARY KEY,
+    `percentage_loonwaarde_wml` DECIMAL(5,2)
+) ENGINE=InnoDB;
+
+CREATE TABLE `mobiliteit` (
+    `mobiliteit_id` INT PRIMARY KEY,
+    `code_vervoermiddel_enum_id` INT,
+    `indicatie_bereidheid_verhuizen` BOOLEAN,
+    `maximale_reistijd` INT,
+    `toelichting_maximale_reistijd` TEXT,
+    `toelichting_vervoermiddel` TEXT
+) ENGINE=InnoDB;
+
+CREATE TABLE `ontheffing` (
+    `ontheffing_id` INT PRIMARY KEY,
+    `aanvraagdatum_ontheffing` DATE,
+    `bijlagen_bij_aanvraag` VARCHAR(255),
+    `bijlagen_bij_herzieningsbesluit` VARCHAR(255),
+    `bijlagen_bij_ontheffingsbesluit` VARCHAR(255),
+    `einddatum_ontheffing` DATE,
+    `herzieningsdatum_ontheffing` DATE,
+    `ingangsdatum_ontheffing` DATE,
+    `motivatie_herzieningsbesluit` VARCHAR(255),
+    `motivatie_ontheffingsbesluit` VARCHAR(255),
+    `ontheffen_verplichtingen_enum_id` INT,
+    `ontheffingsbesluit` VARCHAR(255),
+    `reden_aanvraag` TEXT,
+    `resultaat_instrumentbeoordeling` VARCHAR(255),
+    `soort_ontheffing` VARCHAR(255),
+    `versie_nummer_aanvraag` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `ontheffingsverplichting_enum` (
+    `ontheffingsverplichting_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `ontheffingsverplichting_enum` (`ontheffingsverplichting_enum_id`, value) VALUES
     (1, 'A_'),
     (2, 'A_B_C'),
     (3, 'A_C_');
 
-CREATE TABLE `SETU_JOB_CATEGORY_ENUM` (
-    `SETU_JOB_CATEGORY_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `opleiding` (
+    `opleiding_id` INT PRIMARY KEY,
+    `aantal_jaren_opleiding` INT,
+    `code_leerweg_mbo_enum_id` INT,
+    `code_niveau_opleiding_enum_id` INT,
+    `code_status_opleiding_enum_id` INT,
+    `code_tijds_beslag_opleiding_enum_id` INT,
+    `datum_aanvang` DATE,
+    `datum_diploma` DATE,
+    `datum_einde` DATE,
+    `indicatiebuitenlandseopleiding` BOOLEAN,
+    `indicatie_deeltijdopleiding` BOOLEAN,
+    `indicatie_diploma` BOOLEAN,
+    `instituutnaam` TEXT,
+    `opleidingsnaam_id` INT,
+    `opleidingsniveau_id` INT,
+    `opleidingsrichting_enum_id` INT,
+    `opleidingstype_enum_id` INT,
+    `toelichting_beeindigen_opleiding` TEXT,
+    `toelichting_opleiding` TEXT
 ) ENGINE=InnoDB;
 
-INSERT INTO `SETU_JOB_CATEGORY_ENUM` (`SETU_JOB_CATEGORY_ENUM_ID`, VALUE) VALUES
+CREATE TABLE `opleidingsnaam` (
+    `opleidingsnaam_id` INT PRIMARY KEY,
+    `naam_opleiding` TEXT
+) ENGINE=InnoDB;
+
+CREATE TABLE `opleidingsnaam_gecodeerd` (
+    `opleidingsnaam_id` INT PRIMARY KEY,
+    `code_opleidingsnaam_enum_id` INT,
+    `code_soort_opleidingsnaam` VARCHAR(255),
+    `heeft_synoniem_opleidingsnaam_gecodeerd_id` INT,
+    `indicatie_opleidingsnaam_actief` BOOLEAN,
+    `omschrijving_opleidingsnaam` TEXT
+) ENGINE=InnoDB;
+
+CREATE TABLE `opleidingsnaam_ongecodeerd` (
+    `opleidingsnaam_id` INT PRIMARY KEY,
+    `naam_opleiding_ongecodeerd` TEXT
+) ENGINE=InnoDB;
+
+CREATE TABLE `opleidingsniveau` (
+    `opleidingsniveau_id` INT PRIMARY KEY,
+    `code_opleidingsniveau_client_enum_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `opleidingsrichting_enum` (
+    `opleidingsrichting_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `opleidingsrichting_enum` (`opleidingsrichting_enum_id`, value) VALUES
+    (1, 'HOGER_ONDERWIJS_DERDE_FASE'),
+    (2, 'HOGER_ONDERWIJS_EERSTE_FASE'),
+    (3, 'HOGER_ONDERWIJS_TWEEDE_FASE'),
+    (4, 'ONDERWIJS_AAN_KLEUTERS'),
+    (5, 'PRIMAIR_ONDERWIJS'),
+    (6, 'SECUNDAIR_ONDERWIJS_EERSTE_FASE'),
+    (7, 'SECUNDAIR_ONDERWIJS_TWEEDE_FASE');
+
+CREATE TABLE `reintegratievoorziening` (
+    `reintegratievoorziening_id` INT PRIMARY KEY,
+    `code_type` INT,
+    `datum_einde` DATE,
+    `datum_einde_verlengde_beslistermijn` DATE,
+    `datum_ingebruikname` DATE,
+    `datum_inname` DATE,
+    `datum_start` DATE,
+    `datum_start_voorlopige_toekenning` DATE,
+    `datum_verwacht_einde` DATE,
+    `loonkostensubsidie_id` INT,
+    `omschrijving` TEXT,
+    `omschrijving_type` TEXT,
+    `registratienummer_reintegratievoorziening` INT,
+    `toelichting_omschrijving` TEXT,
+    `werkzoekende_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `rijbewijs_certificaat` (
+    `rijbewijs_certificaat_id` INT PRIMARY KEY,
+    `beschrijving` TEXT,
+    `code_soort_rijbewijs` VARCHAR(12),
+    `geldig_tot` DATE,
+    `geldig_vanaf` DATE,
+    `indicatie_geldigheid_rijbewijs` BOOLEAN,
+    `naam_certificaat` VARCHAR(255),
+    `nummer_certificaat` TEXT,
+    `verstrekkende_partij` VARCHAR(255),
+    `werkzoekende_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `setu_job_category_enum` (
+    `setu_job_category_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `setu_job_category_enum` (`setu_job_category_enum_id`, value) VALUES
     (1, 'ADMINISTRATIEVE_SECRETARIAT'),
     (2, 'AGRICULTURAL_CATTLE_BREEDING_ANIMAL_CARE_NATURE_CONSERVATION'),
     (3, 'BUILDING_INDUSTRY'),
@@ -249,12 +449,73 @@ INSERT INTO `SETU_JOB_CATEGORY_ENUM` (`SETU_JOB_CATEGORY_ENUM_ID`, VALUE) VALUES
     (25, 'SPORT_RELAXATION'),
     (26, 'TECHNOLOGY_ENGINEERING');
 
-CREATE TABLE `VERVOERSMOGELIJKHEDEN__ENUM` (
-    `VERVOERSMOGELIJKHEDEN__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `soort_werk_enum` (
+    `soort_werk_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-INSERT INTO `VERVOERSMOGELIJKHEDEN__ENUM` (`VERVOERSMOGELIJKHEDEN__ENUM_ID`, VALUE) VALUES
+INSERT INTO `soort_werk_enum` (`soort_werk_enum_id`, value) VALUES
+    (1, 'AANPAKKEN'),
+    (2, 'HELPEN'),
+    (3, 'MAKEN'),
+    (4, 'VERKOPEN'),
+    (5, 'VERVOEREN');
+
+CREATE TABLE `soort_ontheffing_enum` (
+    `soort_ontheffing_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `soort_ontheffing_enum` (`soort_ontheffing_enum_id`, value) VALUES
+    (1, 'OUDER_MET_KIND_5'),
+    (2, 'SOCIAAL_MEDISCH_PERMANENT_'),
+    (3, 'SOCIAAL_MEDISCH_TIJDELIJK_');
+
+CREATE TABLE `taalbeheersing` (
+    `taalbeheersing_id` INT PRIMARY KEY,
+    `leesvaardigheid_enum_id` INT,
+    `moedertaal` BOOLEAN,
+    `schrijfvaardigheid_enum_id` INT,
+    `spreekvaardigheid_enum_id` INT,
+    `taalcode` TEXT,
+    `taalnaam` TEXT,
+    `werkzoekende_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `taalbeheersing_nederlands` (
+    `taalbeheersing_nederlands_id` INT PRIMARY KEY,
+    `gespreksvaardigheid_nederlands_enum_id` INT,
+    `leesvaardigheid_nederlands_enum_id` INT,
+    `luistervaardigheid_nederlands_enum_id` INT,
+    `ontheffing_taaleis` BOOLEAN,
+    `schrijfvaardigheid_nederlands_enum_id` INT,
+    `spreeksvaardigheid_nederlands_enum_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `taalvaardigheid_enum` (
+    `taalvaardigheid_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `taalvaardigheid_enum` (`taalvaardigheid_enum_id`, value) VALUES
+    (1, 'ARM'),
+    (2, 'GOED'),
+    (3, 'MIDDELMATIG'),
+    (4, 'UITSTEKEND'),
+    (5, 'VOLDOENDE');
+
+CREATE TABLE `vaardigheidsvaststelling` (
+    `vaardigheidsvaststelling_id` INT PRIMARY KEY,
+    `datum_laatste_vaststelling` DATE,
+    `indicatie_mate_van_vaardigheid_enum_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `vervoermiddel_enum` (
+    `vervoermiddel_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `vervoermiddel_enum` (`vervoermiddel_enum_id`, value) VALUES
     (1, 'ANDERS'),
     (2, 'AUTO'),
     (3, 'BROMFIETS_SCOOTER'),
@@ -266,499 +527,301 @@ INSERT INTO `VERVOERSMOGELIJKHEDEN__ENUM` (`VERVOERSMOGELIJKHEDEN__ENUM_ID`, VAL
     (9, 'OPENBAAR_VERVOER_WEEKEND_OV_'),
     (10, 'OPENBAAR_VERVOER_WEEK_OV_');
 
-CREATE TABLE `ZELFREDZAAMHEIDSCORE` (
-    `ZELFREDZAAMHEIDSCORE_ID` INT PRIMARY KEY,
-    `DATUMBEOORDELING` DATE,
-    `DOMEIN_VAN_ZELFREDZAAMHEID` VARCHAR(255),
-    `INDICATIEHULPAANWEZIG` BOOLEAN,
-    `KENMERKBEOORDELAAR` VARCHAR(200),
-    `WOONGEMEENTE` VARCHAR(255),
-    `ZRM_SCORE` VARCHAR(255)
+CREATE TABLE `vervoersmogelijkheden_enum` (
+    `vervoersmogelijkheden_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `CODELEERWEGMBO_ENUM` (
-    `CODELEERWEGMBO_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+INSERT INTO `vervoersmogelijkheden_enum` (`vervoersmogelijkheden_enum_id`, value) VALUES
+    (1, 'ANDERS'),
+    (2, 'AUTO'),
+    (3, 'BROMFIETS_SCOOTER'),
+    (4, 'FIETS'),
+    (5, 'GEEN'),
+    (6, 'LOPEN'),
+    (7, 'MOTORFIETS'),
+    (8, 'OPENBAAR_VERVOER'),
+    (9, 'OPENBAAR_VERVOER_WEEKEND_OV_'),
+    (10, 'OPENBAAR_VERVOER_WEEK_OV_');
+
+CREATE TABLE `voorkeur` (
+    `voorkeur_id` INT PRIMARY KEY,
+    `bezit_persoonlijke_ov_kaart` BOOLEAN,
+    `branche_code` INT,
+    `branche_naam` TEXT,
+    `gegevens_werklocatie` VARCHAR(255),
+    `nummer_ovk` INT,
+    `soort_baan_enum_id` INT,
+    `soort_werk_enum_id` INT,
+    `toelichting_vervoersmiddel` TEXT,
+    `verloopdatum_ovk` DATE,
+    `vervoermiddel_enum_id` INT,
+    `werkzoekende_id` INT
 ) ENGINE=InnoDB;
 
-INSERT INTO `CODELEERWEGMBO_ENUM` (`CODELEERWEGMBO_ENUM_ID`, VALUE) VALUES
-    (1, 'BBL_BEROEPSBEGELEIDENDE_LEERWEG'),
-    (2, 'BOL_BEROEPSOPLEIDENDE_LEERWEG'),
-    (3, 'CBL_COMBINATIE_BEROEPSBEGELEIDENDE_LEERWEG'),
-    (4, 'COL_COMBINATIE_BEROEPSOPLEIDENDE_LEERWEG'),
-    (5, 'OVO_OVERIG_ONDERWIJS_NIET_BEKOSTIGD_');
-
-CREATE TABLE `WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING` (
-    `WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING_ID` INT PRIMARY KEY,
-    `AANTALURENGEMIDDELDWEEK` INT,
-    `BEDRAG_NETTO_INKOMSTEN_UIT_WADIA` DECIMAL(10,2),
-    `CODE_MAATSCHAPPELIJKE_CONTEXT` VARCHAR(255),
-    `DATUM_AANVANG_WERKZAAMHEDEN` DATE,
-    `DATUM_EINDE_WERKZAAMHEDEN` DATE,
-    `FUNCTIENAAM` VARCHAR(255),
-    `OMSCHRIJVING_REDEN_EINDE_WERKZAAMHEDEN` DATE,
-    `OMSCHRIJVING_WERKZAAMHEDEN` VARCHAR(255),
-    `PERSOONORGANISATIEWAARBIJ` VARCHAR(255)
+CREATE TABLE `vrijstelling_arbeidsplicht` (
+    `vrijstelling_arbeidsplicht_id` INT PRIMARY KEY,
+    `code_reden_vrijheidstelling` INT,
+    `code_vrijstelling` INT,
+    `datum_einde` DATE,
+    `datum_start` DATE,
+    `indicatie_vrijstelling` BOOLEAN
 ) ENGINE=InnoDB;
 
-CREATE TABLE `INDICATIE_MATE_VAN_VAARDIGHEID__ENUM` (
-    `INDICATIE_MATE_VAN_VAARDIGHEID__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `werkervaring` (
+    `werkervaring_id` INT PRIMARY KEY,
+    `aantal_jaren_werkzaam_in_beroep` INT,
+    `toelichting_beroep` TEXT,
+    `werkzoekende_id` INT
 ) ENGINE=InnoDB;
 
-INSERT INTO `INDICATIE_MATE_VAN_VAARDIGHEID__ENUM` (`INDICATIE_MATE_VAN_VAARDIGHEID__ENUM_ID`, VALUE) VALUES
-    (1, 'GOED'),
-    (2, 'NIET'),
-    (3, 'NIET_VAN_TOEPASSING'),
-    (4, 'ONDERZOEK_NOODZAKELIJK'),
-    (5, 'ONVOLDOENDE'),
-    (6, 'VOLDOENDE');
-
-CREATE TABLE `REINTEGRATIEVOORZIENING` (
-    `REINTEGRATIEVOORZIENING_ID` INT PRIMARY KEY,
-    `CODETYPE` INT,
-    `DATUMEINDE` DATE,
-    `DATUMEINDEVERLENGDEBESLISTERMIJN` DATE,
-    `DATUMINGEBRUIKNAME` DATE,
-    `DATUMINNAME` DATE,
-    `DATUMSTART` DATE,
-    `DATUMSTARTVOORLOPIGETOEKENNING` DATE,
-    `DATUMVERWACHTEINDE` DATE,
-    `LOONKOSTENSUBSIDIE_ID` INT,
-    `OMSCHRIJVING` VARCHAR(255),
-    `OMSCHRIJVINGTYPE` VARCHAR(255),
-    `REGISTRATIENUMMERREINTEGRATIEVOORZIENING` INT,
-    `TOELICHTINGOMSCHRIJVING` VARCHAR(255)
+CREATE TABLE `werkzaamheden_als_mantelzorger` (
+    `werkzaamheden_anders_dan_in_arbeidsverhouding_id` INT PRIMARY KEY,
+    `andere_mantelzorgtaken` BOOLEAN,
+    `hulp_bij_medicatie` BOOLEAN,
+    `mantelzorgovereenkomst_afgesloten` BOOLEAN,
+    `mantelzorgverkalring_verstrekt` BOOLEAN,
+    `omschrijving_andere_mantelzorgtaken` TEXT,
+    `te_bespreken_mantelzorgtaken` TEXT,
+    `toezicht_houden` BOOLEAN,
+    `vervoer_en_begeleiding` BOOLEAN,
+    `verzorgde_actviteiten` BOOLEAN
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ARBEIDSPERIODE` (
-    `ARBEIDSPERIODE_ID` INT PRIMARY KEY,
-    `CONTACT_EMAIL` VARCHAR(255),
-    `CONTACT_PERSOON` VARCHAR(255),
-    `CONTACT_TELEFOON` VARCHAR(255),
-    `DATUM_AANVANG_ARBEIDSPERIODE` DATE,
-    `DATUM_EINDE_ARBEIDSPERIODE` DATE,
-    `FUNCTIENAAM` VARCHAR(255),
-    `FUNCTIEOMSCHRIJVING` VARCHAR(255),
-    `GEMIDDELD_AANTAL_UUR_PER_WEEK` INT
+CREATE TABLE `werkzaamheden_anders_dan_in_arbeidsverhouding` (
+    `werkzaamheden_anders_dan_in_arbeidsverhouding_id` INT PRIMARY KEY,
+    `aantal_uren_gemiddeld_week` INT,
+    `bedrag_netto_inkomsten_uit_wadia` DECIMAL(10,2),
+    `code_maatschappelijke_context_enum_id` INT,
+    `datum_aanvang_werkzaamheden` DATE,
+    `datum_einde_werkzaamheden` DATE,
+    `functienaam` TEXT,
+    `omschrijving_reden_einde_werkzaamheden` TEXT,
+    `omschrijving_werkzaamheden` TEXT,
+    `persoon_organisatie_waarbij` TEXT,
+    `werkzoekende_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `DOELGROEPENREGISTER` (
-    `DOELGROEPENREGISTER_ID` INT PRIMARY KEY,
-    `ADVIESUWV` VARCHAR(255),
-    `BAANAFSPRAAK_ENUM_ID` INT,
-    `INDICATIEDOELGROEPENREGISTER` VARCHAR(255)
+CREATE TABLE `werkzoekende` (
+    `werkzoekende_id` INT PRIMARY KEY,
+    `beschikbaar_voor_arbeid_id` INT,
+    `datum_aanvang_werkzoekende` DATE,
+    `datum_einde_werkzoekende` DATE,
+    `doel_reintegratievoorziening_id` INT,
+    `flexibiliteit_id` INT,
+    `mobiliteit_id` INT,
+    `ontheffing_id` INT,
+    `opleidingsniveau_id` INT,
+    `taalbeheersing_nederlands_id` INT,
+    `vrijstelling_arbeidsplicht_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `CODE_ARBEIDSVERMOGEN__ENUM` (
-    `CODE_ARBEIDSVERMOGEN__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `zelfredzaamheid_score` (
+    `zelfredzaamheid_score_id` INT PRIMARY KEY,
+    `datum_beoordeling` DATE,
+    `domein_van_zelfredzaamheid_enum_id` INT,
+    `indicatie_hulp_aanwezig` BOOLEAN,
+    `kenmerk_beoordelaar` VARCHAR(200),
+    `werkzoekende_id` INT,
+    `woongemeente` VARCHAR(255),
+    `zrm_score` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-INSERT INTO `CODE_ARBEIDSVERMOGEN__ENUM` (`CODE_ARBEIDSVERMOGEN__ENUM_ID`, VALUE) VALUES
-    (1, 'MET_HULP_WML_OF_HOGER'),
-    (2, 'NOG_NIET_BEKEND'),
-    (3, 'ONDER_WML'),
-    (4, 'TIJDELIJK_GEEN_ARBEIDSVERMOGEN'),
-    (5, 'ZELFSTANDIG_WML_OF_HOGER');
-
-CREATE TABLE `CODEOPLEIDINGSNAAM_ENUM` (
-    `CODEOPLEIDINGSNAAM_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `zrm_score_enum` (
+    `zrm_score_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-INSERT INTO `CODEOPLEIDINGSNAAM_ENUM` (`CODEOPLEIDINGSNAAM_ENUM_ID`, VALUE) VALUES
-    (1, 'REFERENTIEOPLEIDING'),
-    (2, 'SYNONIEM');
-
-CREATE TABLE `WERKERVARING` (
-    `WERKERVARING_ID` INT PRIMARY KEY,
-    `AANTAL_JAREN_WERKZAAM_IN_BEROEP` DATE,
-    `TOELICHTING_BEROEP` VARCHAR(255)
-) ENGINE=InnoDB;
-
-CREATE TABLE `HULP_AANWEZIG_ENUM` (
-    `HULP_AANWEZIG_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `HULP_AANWEZIG_ENUM` (`HULP_AANWEZIG_ENUM_ID`, VALUE) VALUES
-    (1, 'JA_FORMEEL'),
-    (2, 'JA_INFORMEEL'),
-    (3, 'NEE');
-
-CREATE TABLE `BEMIDDELINGSTRAJECT` (
-    `BEMIDDELINGSTRAJECT_ID` INT PRIMARY KEY,
-    `DATUMBEMIDDELING` DATE,
-    `DATUMVACATURE` DATE,
-    `INDICATIEPLAATSING` VARCHAR(255),
-    `OMSCHRIJVINGCONTACTBEMIDDELING` TEXT,
-    `OMSCHRIJVINGRESULTAATBEMIDDELING` TEXT,
-    `OMSCHRIJVINGSTATUSBEMIDDELING` TEXT
-) ENGINE=InnoDB;
-
-CREATE TABLE `INDICATIE_DOELGROEPENREGISTER__ENUM` (
-    `INDICATIE_DOELGROEPENREGISTER__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `INDICATIE_DOELGROEPENREGISTER__ENUM` (`INDICATIE_DOELGROEPENREGISTER__ENUM_ID`, VALUE) VALUES
-    (1, 'JA'),
-    (2, 'NEE'),
-    (3, 'VERMOEDELIJK');
-
-CREATE TABLE `CODENIVEAUOPLEIDING_ENUM` (
-    `CODENIVEAUOPLEIDING_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `CODENIVEAUOPLEIDING_ENUM` (`CODENIVEAUOPLEIDING_ENUM_ID`, VALUE) VALUES
-    (1, 'BASISONDERWIJS'),
-    (2, 'HAVO_VWO'),
-    (3, 'HBO_BACHELOR'),
-    (4, 'MBO'),
-    (5, 'VMBO_MBO_1'),
-    (6, 'WO_MASTER');
-
-CREATE TABLE `OPLEIDINGSRICHTING_ENUM` (
-    `OPLEIDINGSRICHTING_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `OPLEIDINGSRICHTING_ENUM` (`OPLEIDINGSRICHTING_ENUM_ID`, VALUE) VALUES
-    (1, 'HOGER_ONDERWIJS_DERDE_FASE'),
-    (2, 'HOGER_ONDERWIJS_EERSTE_FASE'),
-    (3, 'HOGER_ONDERWIJS_TWEEDE_FASE'),
-    (4, 'ONDERWIJS_AAN_KLEUTERS'),
-    (5, 'PRIMAIR_ONDERWIJS'),
-    (6, 'SECUNDAIR_ONDERWIJS_EERSTE_FASE'),
-    (7, 'SECUNDAIR_ONDERWIJS_TWEEDE_FASE');
-
-CREATE TABLE `LOONKOSTENSUBSIDIE` (
-    `LOONKOSTENSUBSIDIE_ID` INT PRIMARY KEY,
-    `PERCENTAGELOONWAARDEWML` VARCHAR(255)
-) ENGINE=InnoDB;
-
-CREATE TABLE `ARBEIDSMARKTKWALIFICATIES` (
-    `ARBEIDSMARKTKWALIFICATIES_ID` INT PRIMARY KEY,
-    `CODE_TAALBEHEERSING_MONDELING` VARCHAR(255),
-    `CODE_TAALBEHEERSING_SCHRIFTELIJK` VARCHAR(255),
-    `CODE_WERK_EN_DENKNIVEAU` VARCHAR(255),
-    `KLANTTYPERING` VARCHAR(255),
-    `TOELICHTINGARBEIDSMARKTKWALIFICATIES` VARCHAR(255)
-) ENGINE=InnoDB;
-
-CREATE TABLE `TAALVAARDIGHEID__ENUM` (
-    `TAALVAARDIGHEID__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `TAALVAARDIGHEID__ENUM` (`TAALVAARDIGHEID__ENUM_ID`, VALUE) VALUES
-    (1, 'ARM'),
-    (2, 'GOED'),
-    (3, 'MIDDELMATIG'),
-    (4, 'UITSTEKEND'),
-    (5, 'VOLDOENDE');
-
-CREATE TABLE `TAALBEHEERSING` (
-    `TAALBEHEERSING_ID` INT PRIMARY KEY,
-    `LEESVAARDIGHEID` VARCHAR(255),
-    `MOEDERTAAL` VARCHAR(255),
-    `SCHRIJFVAARDIGHEID` VARCHAR(255),
-    `SPREEKVAARDIGHEID` VARCHAR(255),
-    `TAALCODE` VARCHAR(255),
-    `TAALNAAM` VARCHAR(255)
-) ENGINE=InnoDB;
-
-CREATE TABLE `WERKZAAMHEDEN_ALS_MANTELZORGER` (
-    `WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING_ID` INT PRIMARY KEY,
-    `ANDERE_MANTELZORGTAKEN` VARCHAR(255),
-    `HULP_BIJ_MEDICATIE` VARCHAR(255),
-    `MANTELZORGOVEREENKOMST_AFGESLOTEN` VARCHAR(255),
-    `MANTELZORGVERKALRING_VERSTREKT` VARCHAR(255),
-    `OMSCHRIJVING_ANDERE_MANTELZORGTAKEN` VARCHAR(255),
-    `TE_BESPREKEN_MANTELZORGTAKEN` VARCHAR(255),
-    `TOEZICHT_HOUDEN` VARCHAR(255),
-    `VERVOER_EN_BEGELEIDING` VARCHAR(255),
-    `VERZORGDE_ACTVITEITEN` VARCHAR(255)
-) ENGINE=InnoDB;
-
-CREATE TABLE `VOORKEUR` (
-    `VOORKEUR_ID` INT PRIMARY KEY,
-    `BEZITPERSOONLIJKEOVKAART` VARCHAR(255),
-    `BRANCHECODE` INT,
-    `BRANCHENAAM` VARCHAR(255),
-    `GEGEVENSWERKLOCATIE` VARCHAR(255),
-    `NUMMEROVK` INT,
-    `SOORTBAAN_ENUM_ID` INT,
-    `SOORTWERK` VARCHAR(255),
-    `TOELICHTINGVERVOERSMIDDEL` VARCHAR(255),
-    `VERLOOPDATUMOVK` DATE,
-    `VERVOERMIDDEL_ENUM_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `OPLEIDINGSNAAMGECODEERD` (
-    `OPLEIDINGSNAAM_ID` INT PRIMARY KEY,
-    `CODEOPLEIDINGSNAAM_ENUM_ID` INT,
-    `CODESOORTOPLEIDINGSNAAM` VARCHAR(255),
-    `HEEFT_SYNONIEM_OPLEIDINGSNAAMGECODEERD_ID` INT,
-    `INDICATIEOPLEIDINGSNAAMACTIEF` VARCHAR(255),
-    `OMSCHRIJVINGOPLEIDINGSNAAM` VARCHAR(255)
-) ENGINE=InnoDB;
-
-CREATE TABLE `CODE_MAATSCHAPPELIJKE_CONTEXT_WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING__ENUM` (
-    `CODE_MAATSCHAPPELIJKE_CONTEXT_WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `CODE_MAATSCHAPPELIJKE_CONTEXT_WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING__ENUM` (`CODE_MAATSCHAPPELIJKE_CONTEXT_WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING__ENUM_ID`, VALUE) VALUES
-    (1, 'WERKZAAMHEDEN_ALS_FREELANCER'),
-    (2, 'WERKZAAMHEDEN_ALS_MANTELZORGER'),
-    (3, 'WERKZAAMHEDEN_ALS_VRIJWILLIGER'),
-    (4, 'WERKZAAMHEDEN_ALS_ZELFSTANDIGE'),
-    (5, 'WERKZAAMHEDEN_IN_EEN_NIET_NADER_GESPECIFICEERDE_CONTEXT_NIET_ZIJNDE_EEN_ARBEIDSVERHOUDING'),
-    (6, 'WERKZAAMHEDEN_IN_EEN_POLITIEKE_FUNCTIE');
-
-CREATE TABLE `BESCHIKBAARVOORBEMIDDELING` (
-    `BESCHIKBAARVOORBEMIDDELING_ID` INT PRIMARY KEY,
-    `DATUMEINDE` DATE,
-    `INDICATIEDIRECTBEMIDDELBAAR` VARCHAR(255)
-) ENGINE=InnoDB;
-
-CREATE TABLE `RIJBEWIJS_CERTIFICAAT` (
-    `RIJBEWIJS_CERTIFICAAT_ID` INT PRIMARY KEY,
-    `BESCHRIJVING` VARCHAR(255),
-    `CODESOORTRIJBEWIJS` VARCHAR(255),
-    `GELDIGTOT` DATE,
-    `GELDIGVANAF` DATE,
-    `INDICATIEGELDIGHEIDRIJBEWIJS` VARCHAR(255),
-    `NAAMCERTIFICAAT` VARCHAR(255),
-    `NUMMERCERTIFICAAT` VARCHAR(255),
-    `VERSTREKKENDEPARTIJ` VARCHAR(255)
-) ENGINE=InnoDB;
-
-CREATE TABLE `TAALBEHEERSINGNEDERLANDS` (
-    `TAALBEHEERSINGNEDERLANDS_ID` INT PRIMARY KEY,
-    `GESPREKSVAARDIGHEIDNEDERLANDS` VARCHAR(255),
-    `LEESVAARDIGHEIDNEDERLANDS` VARCHAR(255),
-    `LUISTERVAARDIGHEIDNEDERLANDS` VARCHAR(255),
-    `ONTHEFFINGTAALEIS` VARCHAR(255),
-    `SCHRIJFVAARDIGHEIDNEDERLANDS` VARCHAR(255),
-    `SPREEKSVAARDIGHEIDNEDERLANDS` VARCHAR(255)
-) ENGINE=InnoDB;
-
-CREATE TABLE `VAARDIGHEIDSVASTSTELLING` (
-    `VAARDIGHEIDSVASTSTELLING_ID` INT PRIMARY KEY,
-    `DATUMLAATSTEVASTSTELLING` DATE,
-    `INDICATIE_MATE_VAN_VAARDIGHEID` VARCHAR(255)
-) ENGINE=InnoDB;
-
-CREATE TABLE `ZRM_SCORE__ENUM` (
-    `ZRM_SCORE__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `ZRM_SCORE__ENUM` (`ZRM_SCORE__ENUM_ID`, VALUE) VALUES
+INSERT INTO `zrm_score_enum` (`zrm_score_enum_id`, value) VALUES
     (1, 'ACUTE_PROBLEMATIEK'),
     (2, 'BEPERKT_ZELFREDZAAM'),
     (3, 'NIET_ZELFREDZAAM'),
     (4, 'VOLDOENDE_ZELFREDZAAM'),
     (5, 'VOLLEDIG_ZELFREDZAAM');
 
-CREATE TABLE `SOORTWERK_ENUM` (
-    `SOORTWERK_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
+ALTER TABLE `opleidingsnaam_gecodeerd` ADD CONSTRAINT fk_opleidingsnaam_gecodeerd_gen_opleidingsnaam FOREIGN KEY (`opleidingsnaam_id`) REFERENCES `opleidingsnaam` (`opleidingsnaam_id`);
+-- Generalization to opleidingsnaam
 
-INSERT INTO `SOORTWERK_ENUM` (`SOORTWERK_ENUM_ID`, VALUE) VALUES
-    (1, 'AANPAKKEN'),
-    (2, 'HELPEN'),
-    (3, 'MAKEN'),
-    (4, 'VERKOPEN'),
-    (5, 'VERVOEREN');
+ALTER TABLE `opleidingsnaam_ongecodeerd` ADD CONSTRAINT fk_opleidingsnaam_ongecodeerd_gen_opleidingsnaam FOREIGN KEY (`opleidingsnaam_id`) REFERENCES `opleidingsnaam` (`opleidingsnaam_id`);
+-- Generalization to opleidingsnaam
 
-CREATE TABLE `OPLEIDINGSNIVEAU` (
-    `OPLEIDINGSNIVEAU_ID` INT PRIMARY KEY,
-    `CODEOPLEIDINGSNIVEAUCLIENT` VARCHAR(255),
-    `OPLEIDING_ID` INT
-) ENGINE=InnoDB;
+ALTER TABLE `werkzaamheden_als_mantelzorger` ADD CONSTRAINT fk_wrkzmhdn_als_mntlzrgr_gen_wrkzmhdn_anders_dan_in_arbdsvrhdng FOREIGN KEY (`werkzaamheden_anders_dan_in_arbeidsverhouding_id`) REFERENCES `werkzaamheden_anders_dan_in_arbeidsverhouding` (`werkzaamheden_anders_dan_in_arbeidsverhouding_id`);
+-- Generalization to werkzaamheden_anders_dan_in_arbeidsverhouding
 
-CREATE TABLE `WERKZOEKENDE` (
-    `WERKZOEKENDE_ID` INT PRIMARY KEY,
-    `ARBEIDSMARKTKWALIFICATIES_ID` INT,
-    `ARBEIDSVERMOGEN_ID` INT,
-    `BEMIDDELINGSTRAJECT_ID` INT,
-    `BESCHIKBAARVOORARBEID_ID` INT,
-    `BESCHIKBAARVOORBEMIDDELING_ID` INT,
-    `DATUMAANVANGWERKZOEKENDE` DATE,
-    `DATUMEINDEWERKZOEKENDE` DATE,
-    `DOELGROEPENREGISTER_ID` INT,
-    `DOELREINTEGRATIEVOORZIENING_ID` INT,
-    `FLEXIBLITEIT_ID` INT,
-    `MOBILITEIT_ID` INT,
-    `ONTHEFFING_ID` INT,
-    `OPLEIDINGSNIVEAU_ID` INT,
-    `REINTEGRATIEVOORZIENING_ID` INT,
-    `RIJBEWIJS_CERTIFICAAT_ID` INT,
-    `TAALBEHEERSINGNEDERLANDS_ID` INT,
-    `TAALBEHEERSING_ID` INT,
-    `VOORKEUR_ID` INT,
-    `VRIJSTELLINGARBEIDSPLICHT_ID` INT,
-    `WERKERVARING_ID` INT,
-    `WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING_ID` INT,
-    `ZELFREDZAAMHEIDSCORE_ID` INT
-) ENGINE=InnoDB;
+ALTER TABLE `zelfredzaamheid_score` ADD CONSTRAINT fk_zelfredzaamheid_score_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 1..*, Connector_ID: 11625)
 
-CREATE TABLE `DAG_BESCHIKBAARHEID_ENUM` (
-    `DAG_BESCHIKBAARHEID_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
+ALTER TABLE `werkzaamheden_anders_dan_in_arbeidsverhouding` ADD CONSTRAINT fk_werkzaamheden_anders_dan_in_arbeidsverhouding_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 0..*, Connector_ID: 11627)
 
-INSERT INTO `DAG_BESCHIKBAARHEID_ENUM` (`DAG_BESCHIKBAARHEID_ENUM_ID`, VALUE) VALUES
-    (1, 'DINSDAG'),
-    (2, 'DONDERDAG'),
-    (3, 'MAANDAG'),
-    (4, 'VRIJDAG'),
-    (5, 'WOENSDAG'),
-    (6, 'ZATERDAG'),
-    (7, 'ZONDAG');
+ALTER TABLE `werkervaring` ADD CONSTRAINT fk_werkervaring_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 0..*, Connector_ID: 11629)
 
-CREATE TABLE `OPLEIDINGSNAAM` (
-    `OPLEIDINGSNAAM_ID` INT PRIMARY KEY,
-    `NAAMOPLEIDING` VARCHAR(255)
-) ENGINE=InnoDB;
+ALTER TABLE `werkzoekende` ADD CONSTRAINT fk_werkzoekende_vrijstelling_arbeidsplicht FOREIGN KEY (`vrijstelling_arbeidsplicht_id`) REFERENCES `vrijstelling_arbeidsplicht` (`vrijstelling_arbeidsplicht_id`);
+-- unnamed (1 to 0..1, Connector_ID: 11630)
 
-CREATE TABLE `INTERVAL_OPZEGTERMIJN__ENUM` (
-    `INTERVAL_OPZEGTERMIJN__ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
+ALTER TABLE `voorkeur` ADD CONSTRAINT fk_voorkeur_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 0..*, Connector_ID: 11631)
 
-INSERT INTO `INTERVAL_OPZEGTERMIJN__ENUM` (`INTERVAL_OPZEGTERMIJN__ENUM_ID`, VALUE) VALUES
-    (1, 'DAG'),
-    (2, 'MAAND'),
-    (3, 'UUR'),
-    (4, 'WEEK');
+ALTER TABLE `werkzoekende` ADD CONSTRAINT fk_werkzoekende_taalbeheersing_nederlands FOREIGN KEY (`taalbeheersing_nederlands_id`) REFERENCES `taalbeheersing_nederlands` (`taalbeheersing_nederlands_id`);
+-- unnamed (1 to 1, Connector_ID: 11632)
 
-ALTER TABLE `OPLEIDINGSNAAMGECODEERD` ADD CONSTRAINT FK_OPLEIDINGSNAAMGECODEERD_GEN_OPLEIDINGSNAAM FOREIGN KEY (`OPLEIDINGSNAAM_ID`) REFERENCES `OPLEIDINGSNAAM` (`OPLEIDINGSNAAM_ID`);
--- Generalization to OPLEIDINGSNAAM
+ALTER TABLE `taalbeheersing` ADD CONSTRAINT fk_taalbeheersing_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 1..*, Connector_ID: 11633)
 
-ALTER TABLE `OPLEIDINGSNAAMONGECODEERD` ADD CONSTRAINT FK_OPLEIDINGSNAAMONGECODEERD_GEN_OPLEIDINGSNAAM FOREIGN KEY (`OPLEIDINGSNAAM_ID`) REFERENCES `OPLEIDINGSNAAM` (`OPLEIDINGSNAAM_ID`);
--- Generalization to OPLEIDINGSNAAM
+ALTER TABLE `rijbewijs_certificaat` ADD CONSTRAINT fk_rijbewijs_certificaat_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 0..*, Connector_ID: 11634)
 
-ALTER TABLE `WERKZAAMHEDEN_ALS_MANTELZORGER` ADD CONSTRAINT FK_WERKZAAMHEDEN_ALS_MANTELZORGER_GEN_WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING FOREIGN KEY (`WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING_ID`) REFERENCES `WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING` (`WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING_ID`);
--- Generalization to WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING
+ALTER TABLE `reintegratievoorziening` ADD CONSTRAINT fk_reintegratievoorziening_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 0..*, Connector_ID: 11635)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_ZELFREDZAAMHEIDSCORE FOREIGN KEY (`ZELFREDZAAMHEIDSCORE_ID`) REFERENCES `ZELFREDZAAMHEIDSCORE` (`ZELFREDZAAMHEIDSCORE_ID`);
--- unnamed (`1 to 1..*, Connector_ID: 1563)
+ALTER TABLE `werkzoekende` ADD CONSTRAINT fk_werkzoekende_opleidingsniveau FOREIGN KEY (`opleidingsniveau_id`) REFERENCES `opleidingsniveau` (`opleidingsniveau_id`);
+-- unnamed (1 to 0..1, Connector_ID: 11636)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING FOREIGN KEY (`WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING_ID`) REFERENCES `WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING` (`WERKZAAMHEDEN_ANDERS_DAN_IN_ARBEIDSVERHOUDING_ID`);
--- unnamed (1 to 0..*, Connector_ID: 1565)
+ALTER TABLE `opleidingsnaam_gecodeerd` ADD CONSTRAINT fk_opleidingsnaam_gecodeerd_heeft_synoniem FOREIGN KEY (`heeft_synoniem_opleidingsnaam_gecodeerd_id`) REFERENCES `opleidingsnaam_gecodeerd` (`opleidingsnaam_id`);
+-- heeft_synoniem (0..* to 1, Connector_ID: 11638)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_WERKERVARING FOREIGN KEY (`WERKERVARING_ID`) REFERENCES `WERKERVARING` (`WERKERVARING_ID`);
--- unnamed (1 to 0..*, Connector_ID: 1567)
+ALTER TABLE `opleiding` ADD CONSTRAINT fk_opleiding_opleidingsniveau FOREIGN KEY (`opleidingsniveau_id`) REFERENCES `opleidingsniveau` (`opleidingsniveau_id`);
+-- unnamed (1 to 0..*, Connector_ID: 11640)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_VRIJSTELLINGARBEIDSPLICHT FOREIGN KEY (`VRIJSTELLINGARBEIDSPLICHT_ID`) REFERENCES `VRIJSTELLINGARBEIDSPLICHT` (`VRIJSTELLINGARBEIDSPLICHT_ID`);
--- unnamed (`1 to 0..1, Connector_ID: 1568)
+ALTER TABLE `opleiding` ADD CONSTRAINT fk_opleiding_opleidingsnaam FOREIGN KEY (`opleidingsnaam_id`) REFERENCES `opleidingsnaam` (`opleidingsnaam_id`);
+-- unnamed (1 to 1, Connector_ID: 11641)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_VOORKEUR FOREIGN KEY (`VOORKEUR_ID`) REFERENCES `VOORKEUR` (`VOORKEUR_ID`);
--- unnamed (1 to 0..*, Connector_ID: 1569)
+ALTER TABLE `werkzoekende` ADD CONSTRAINT fk_werkzoekende_ontheffing FOREIGN KEY (`ontheffing_id`) REFERENCES `ontheffing` (`ontheffing_id`);
+-- unnamed (1 to 0..1, Connector_ID: 11642)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_TAALBEHEERSINGNEDERLANDS FOREIGN KEY (`TAALBEHEERSINGNEDERLANDS_ID`) REFERENCES `TAALBEHEERSINGNEDERLANDS` (`TAALBEHEERSINGNEDERLANDS_ID`);
--- unnamed (1 to 1, Connector_ID: 1570)
+ALTER TABLE `werkzoekende` ADD CONSTRAINT fk_werkzoekende_mobiliteit FOREIGN KEY (`mobiliteit_id`) REFERENCES `mobiliteit` (`mobiliteit_id`);
+-- unnamed (1 to 0..1, Connector_ID: 11643)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_TAALBEHEERSING FOREIGN KEY (`TAALBEHEERSING_ID`) REFERENCES `TAALBEHEERSING` (`TAALBEHEERSING_ID`);
--- unnamed (1 to 1..*, Connector_ID: 1571)
+ALTER TABLE `reintegratievoorziening` ADD CONSTRAINT fk_reintegratievoorziening_loonkostensubsidie FOREIGN KEY (`loonkostensubsidie_id`) REFERENCES `loonkostensubsidie` (`loonkostensubsidie_id`);
+-- unnamed (0..1 to 0..1, Connector_ID: 11644)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_RIJBEWIJS_CERTIFICAAT FOREIGN KEY (`RIJBEWIJS_CERTIFICAAT_ID`) REFERENCES `RIJBEWIJS_CERTIFICAAT` (`RIJBEWIJS_CERTIFICAAT_ID`);
--- unnamed (1 to 0..*, Connector_ID: 1572)
+ALTER TABLE `werkzoekende` ADD CONSTRAINT fk_werkzoekende_flexibiliteit FOREIGN KEY (`flexibiliteit_id`) REFERENCES `flexibiliteit` (`flexibiliteit_id`);
+-- unnamed (1 to 0..1, Connector_ID: 11645)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_REINTEGRATIEVOORZIENING FOREIGN KEY (`REINTEGRATIEVOORZIENING_ID`) REFERENCES `REINTEGRATIEVOORZIENING` (`REINTEGRATIEVOORZIENING_ID`);
--- unnamed (1 to 0..*, Connector_ID: 1573)
+ALTER TABLE `werkzoekende` ADD CONSTRAINT fk_werkzoekende_doel_reintegratievoorziening FOREIGN KEY (`doel_reintegratievoorziening_id`) REFERENCES `doel_reintegratievoorziening` (`doel_reintegratievoorziening_id`);
+-- unnamed (1 to 0..1, Connector_ID: 11646)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_OPLEIDINGSNIVEAU FOREIGN KEY (`OPLEIDINGSNIVEAU_ID`) REFERENCES `OPLEIDINGSNIVEAU` (`OPLEIDINGSNIVEAU_ID`);
--- unnamed (1 to 0..1, Connector_ID: 1574)
+ALTER TABLE `doelgroepenregister` ADD CONSTRAINT fk_doelgroepenregister_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 1..*, Connector_ID: 11647)
 
-ALTER TABLE `OPLEIDINGSNAAMGECODEERD` ADD CONSTRAINT FK_OPLEIDINGSNAAMGECODEERD_HEEFT_SYNONIEM FOREIGN KEY (`HEEFT_SYNONIEM_OPLEIDINGSNAAMGECODEERD_ID`) REFERENCES `OPLEIDINGSNAAM` (`OPLEIDINGSNAAM_ID`);
--- HEEFT_SYNONIEM (0..* to 1, Connector_ID: 1576)
+ALTER TABLE `beschikbaar_voor_bemiddeling` ADD CONSTRAINT fk_beschikbaar_voor_bemiddeling_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 0..*, Connector_ID: 11648)
 
-ALTER TABLE `OPLEIDINGSNIVEAU` ADD CONSTRAINT FK_OPLEIDINGSNIVEAU_OPLEIDING FOREIGN KEY (`OPLEIDING_ID`) REFERENCES `OPLEIDING` (`OPLEIDING_ID`);
--- unnamed (1 to 0..*, Connector_ID: 1578)
+ALTER TABLE `werkzoekende` ADD CONSTRAINT fk_werkzoekende_beschikbaar_voor_arbeid FOREIGN KEY (`beschikbaar_voor_arbeid_id`) REFERENCES `beschikbaar_voor_arbeid` (`beschikbaar_voor_arbeid_id`);
+-- unnamed (1 to 0..1, Connector_ID: 11649)
 
-ALTER TABLE `OPLEIDING` ADD CONSTRAINT FK_OPLEIDING_OPLEIDINGSNAAM FOREIGN KEY (`OPLEIDINGSNAAM_ID`) REFERENCES `OPLEIDINGSNAAM` (`OPLEIDINGSNAAM_ID`);
--- unnamed (1 to 1, Connector_ID: 1579)
+ALTER TABLE `bemiddelingsactiviteit` ADD CONSTRAINT fk_bemiddelingsactiviteit_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 0..*, Connector_ID: 11650)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_ONTHEFFING FOREIGN KEY (`ONTHEFFING_ID`) REFERENCES `ONTHEFFING` (`ONTHEFFING_ID`);
--- unnamed (1 to 0..1, Connector_ID: 1580)
+ALTER TABLE `bemiddelingsberoep` ADD CONSTRAINT fk_bemiddelingsberoep_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (0..* to 1, Connector_ID: 11651)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_MOBILITEIT FOREIGN KEY (`MOBILITEIT_ID`) REFERENCES `MOBILITEIT` (`MOBILITEIT_ID`);
--- unnamed (1 to 0..1, Connector_ID: 1581)
+ALTER TABLE `arbeidsvermogen` ADD CONSTRAINT fk_arbeidsvermogen_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 1..*, Connector_ID: 11652)
 
-ALTER TABLE `REINTEGRATIEVOORZIENING` ADD CONSTRAINT FK_REINTEGRATIEVOORZIENING_LOONKOSTENSUBSIDIE FOREIGN KEY (`LOONKOSTENSUBSIDIE_ID`) REFERENCES `LOONKOSTENSUBSIDIE` (`LOONKOSTENSUBSIDIE_ID`);
--- unnamed (0..1 to 0..1, Connector_ID: 1582)
+ALTER TABLE `arbeidsverhouding` ADD CONSTRAINT fk_arbeidsverhouding_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (0..* to 1, Connector_ID: 11653)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_FLEXIBLITEIT FOREIGN KEY (`FLEXIBLITEIT_ID`) REFERENCES `FLEXIBLITEIT` (`FLEXIBLITEIT_ID`);
--- unnamed (1 to 0..1, Connector_ID: 1583)
+ALTER TABLE `arbeidsperiode` ADD CONSTRAINT fk_arbeidsperiode_arbeidsverhouding FOREIGN KEY (`arbeidsverhouding_id`) REFERENCES `arbeidsverhouding` (`arbeidsverhouding_id`);
+-- unnamed (1 to 1..*, Connector_ID: 11654)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_DOELREINTEGRATIEVOORZIENING FOREIGN KEY (`DOELREINTEGRATIEVOORZIENING_ID`) REFERENCES `DOELREINTEGRATIEVOORZIENING` (`DOELREINTEGRATIEVOORZIENING_ID`);
--- unnamed (1 to 0..1, Connector_ID: 1584)
+ALTER TABLE `arbeidsmarktkwalificaties` ADD CONSTRAINT fk_arbeidsmarktkwalificaties_werkzoekende FOREIGN KEY (`werkzoekende_id`) REFERENCES `werkzoekende` (`werkzoekende_id`);
+-- unnamed (1 to 1..*, Connector_ID: 11655)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_DOELGROEPENREGISTER FOREIGN KEY (`DOELGROEPENREGISTER_ID`) REFERENCES `DOELGROEPENREGISTER` (`DOELGROEPENREGISTER_ID`);
--- unnamed (1 to 1..*, Connector_ID: 1585)
+ALTER TABLE `arbeidsmarktkwalificaties` ADD CONSTRAINT fk_arbdsmrktkwlfcts_code_taalbeheersing_mondeling_enum_id FOREIGN KEY (`code_taalbeheersing_mondeling_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- code_taalbeheersing_mondeling_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_BESCHIKBAARVOORBEMIDDELING FOREIGN KEY (`BESCHIKBAARVOORBEMIDDELING_ID`) REFERENCES `BESCHIKBAARVOORBEMIDDELING` (`BESCHIKBAARVOORBEMIDDELING_ID`);
--- unnamed (1 to 0..*, Connector_ID: 1587)
+ALTER TABLE `arbeidsmarktkwalificaties` ADD CONSTRAINT fk_arbdsmrktkwlfcts_code_taalbeheersing_schriftelijk_enum_id FOREIGN KEY (`code_taalbeheersing_schriftelijk_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- code_taalbeheersing_schriftelijk_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_BESCHIKBAARVOORARBEID FOREIGN KEY (`BESCHIKBAARVOORARBEID_ID`) REFERENCES `BESCHIKBAARVOORARBEID` (`BESCHIKBAARVOORARBEID_ID`);
--- unnamed (1 to 0..1, Connector_ID: 1588)
+ALTER TABLE `arbeidsmarktkwalificaties` ADD CONSTRAINT fk_arbeidsmarktkwalificaties_code_werk_en_denkniveau_enum_id FOREIGN KEY (`code_werk_en_denkniveau_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- code_werk_en_denkniveau_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_BEMIDDELINGSTRAJECT FOREIGN KEY (`BEMIDDELINGSTRAJECT_ID`) REFERENCES `BEMIDDELINGSTRAJECT` (`BEMIDDELINGSTRAJECT_ID`);
--- unnamed (1 to 0..*, Connector_ID: 1589)
+ALTER TABLE `bemiddelingsactiviteit` ADD CONSTRAINT fk_bmddlngsctvtt_omschrijving_soort_contactbemiddeling_enum_id FOREIGN KEY (`omschrijving_soort_contactbemiddeling_enum_id`) REFERENCES `kanaal_contactmoment_enum` (`kanaal_contactmoment_enum_id`);
+-- omschrijving_soort_contactbemiddeling_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `BEMIDDELINGSBEROEP` ADD CONSTRAINT FK_BEMIDDELINGSBEROEP_WERKZOEKENDE FOREIGN KEY (`WERKZOEKENDE_ID`) REFERENCES `WERKZOEKENDE` (`WERKZOEKENDE_ID`);
--- unnamed (0..* to 1, Connector_ID: 1590)
+ALTER TABLE `beschikbaar_voor_arbeid` ADD CONSTRAINT fk_beschikbaar_voor_arbeid_dagbeschikbaarheid_enum_id FOREIGN KEY (`dagbeschikbaarheid_enum_id`) REFERENCES `dag_beschikbaarheid_enum` (`dag_beschikbaarheid_enum_id`);
+-- dagbeschikbaarheid_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_ARBEIDSVERMOGEN FOREIGN KEY (`ARBEIDSVERMOGEN_ID`) REFERENCES `ARBEIDSVERMOGEN` (`ARBEIDSVERMOGEN_ID`);
--- unnamed (1 to 1..*, Connector_ID: 1591)
+ALTER TABLE `beschikbaar_voor_arbeid` ADD CONSTRAINT fk_beschikbaar_voor_arbeid_interval_opzegtermijn_enum_id FOREIGN KEY (`interval_opzegtermijn_enum_id`) REFERENCES `interval_opzegtermijn_enum` (`interval_opzegtermijn_enum_id`);
+-- interval_opzegtermijn_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `ARBEIDSVERHOUDING` ADD CONSTRAINT FK_ARBEIDSVERHOUDING_WERKZOEKENDE FOREIGN KEY (`WERKZOEKENDE_ID`) REFERENCES `WERKZOEKENDE` (`WERKZOEKENDE_ID`);
--- unnamed (0..* to 1, Connector_ID: 1592)
+ALTER TABLE `doelgroepenregister` ADD CONSTRAINT fk_doelgroepenregister_baanafspraak_enum_id FOREIGN KEY (`baanafspraak_enum_id`) REFERENCES `soort_werk_enum` (`soort_werk_enum_id`);
+-- baanafspraak_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `ARBEIDSVERHOUDING` ADD CONSTRAINT FK_ARBEIDSVERHOUDING_ARBEIDSPERIODE FOREIGN KEY (`ARBEIDSPERIODE_ID`) REFERENCES `ARBEIDSPERIODE` (`ARBEIDSPERIODE_ID`);
--- unnamed (1 to 1..*, Connector_ID: 1593)
+ALTER TABLE `doelgroepenregister` ADD CONSTRAINT fk_doelgroepenregister_indicatie_doelgroepen_register_enum_id FOREIGN KEY (`indicatie_doelgroepen_register_enum_id`) REFERENCES `indicatie_doelgroepenregister_enum` (`indicatie_doelgroepenregister_enum_id`);
+-- indicatie_doelgroepen_register_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_ARBEIDSMARKTKWALIFICATIES FOREIGN KEY (`ARBEIDSMARKTKWALIFICATIES_ID`) REFERENCES `ARBEIDSMARKTKWALIFICATIES` (`ARBEIDSMARKTKWALIFICATIES_ID`);
--- unnamed (1 to 1..*, Connector_ID: 1594)
+ALTER TABLE `mobiliteit` ADD CONSTRAINT fk_mobiliteit_code_vervoermiddel_enum_id FOREIGN KEY (`code_vervoermiddel_enum_id`) REFERENCES `vervoermiddel_enum` (`vervoermiddel_enum_id`);
+-- code_vervoermiddel_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `BESCHIKBAARVOORARBEID` ADD CONSTRAINT FK_BESCHIKBAARVOORARBEID_DAGBESCHIKBAARHEID_ENUM_ID FOREIGN KEY (`DAGBESCHIKBAARHEID_ENUM_ID`) REFERENCES `DAG_BESCHIKBAARHEID_ENUM` (`DAG_BESCHIKBAARHEID_ENUM_ID`);
--- DAGBESCHIKBAARHEID_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `ontheffing` ADD CONSTRAINT fk_ontheffing_ontheffen_verplichtingen_enum_id FOREIGN KEY (`ontheffen_verplichtingen_enum_id`) REFERENCES `ontheffingsverplichting_enum` (`ontheffingsverplichting_enum_id`);
+-- ontheffen_verplichtingen_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `DOELGROEPENREGISTER` ADD CONSTRAINT FK_DOELGROEPENREGISTER_BAANAFSPRAAK_ENUM_ID FOREIGN KEY (`BAANAFSPRAAK_ENUM_ID`) REFERENCES `SOORTWERK_ENUM` (`SOORTWERK_ENUM_ID`);
--- BAANAFSPRAAK_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `opleiding` ADD CONSTRAINT fk_opleiding_code_leerweg_mbo_enum_id FOREIGN KEY (`code_leerweg_mbo_enum_id`) REFERENCES `code_leerweg_mbo_enum` (`code_leerweg_mbo_enum_id`);
+-- code_leerweg_mbo_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `MOBILITEIT` ADD CONSTRAINT FK_MOBILITEIT_CODEVERVOERMIDDEL_ENUM_ID FOREIGN KEY (`CODEVERVOERMIDDEL_ENUM_ID`) REFERENCES `VERVOERMIDDEL_ENUM` (`VERVOERMIDDEL_ENUM_ID`);
--- CODEVERVOERMIDDEL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `opleiding` ADD CONSTRAINT fk_opleiding_code_niveau_opleiding_enum_id FOREIGN KEY (`code_niveau_opleiding_enum_id`) REFERENCES `code_niveau_opleiding_enum` (`code_niveau_opleiding_enum_id`);
+-- code_niveau_opleiding_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `OPLEIDING` ADD CONSTRAINT FK_OPLEIDING_OPLEIDINGSTYPE_ENUM_ID FOREIGN KEY (`OPLEIDINGSTYPE_ENUM_ID`) REFERENCES `OPLEIDINGSRICHTING_ENUM` (`OPLEIDINGSRICHTING_ENUM_ID`);
--- OPLEIDINGSTYPE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `opleiding` ADD CONSTRAINT fk_opleiding_code_status_opleiding_enum_id FOREIGN KEY (`code_status_opleiding_enum_id`) REFERENCES `code_status_opleiding_enum` (`code_status_opleiding_enum_id`);
+-- code_status_opleiding_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `OPLEIDING` ADD CONSTRAINT FK_OPLEIDING_OPLEIDINGSRICHTING_ENUM_ID FOREIGN KEY (`OPLEIDINGSRICHTING_ENUM_ID`) REFERENCES `OPLEIDINGSRICHTING_ENUM` (`OPLEIDINGSRICHTING_ENUM_ID`);
--- OPLEIDINGSRICHTING_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `opleiding` ADD CONSTRAINT fk_opleiding_code_tijds_beslag_opleiding_enum_id FOREIGN KEY (`code_tijds_beslag_opleiding_enum_id`) REFERENCES `code_tijdsbeslag_opleiding_enum` (`code_tijdsbeslag_opleiding_enum_id`);
+-- code_tijds_beslag_opleiding_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `OPLEIDING` ADD CONSTRAINT FK_OPLEIDING_CODENIVEAUOPLEIDING_ENUM_ID FOREIGN KEY (`CODENIVEAUOPLEIDING_ENUM_ID`) REFERENCES `CODENIVEAUOPLEIDING_ENUM` (`CODENIVEAUOPLEIDING_ENUM_ID`);
--- CODENIVEAUOPLEIDING_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `opleiding` ADD CONSTRAINT fk_opleiding_opleidingsrichting_enum_id FOREIGN KEY (`opleidingsrichting_enum_id`) REFERENCES `opleidingsrichting_enum` (`opleidingsrichting_enum_id`);
+-- opleidingsrichting_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `OPLEIDING` ADD CONSTRAINT FK_OPLEIDING_CODELEERWEGMBO_ENUM_ID FOREIGN KEY (`CODELEERWEGMBO_ENUM_ID`) REFERENCES `CODELEERWEGMBO_ENUM` (`CODELEERWEGMBO_ENUM_ID`);
--- CODELEERWEGMBO_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `opleiding` ADD CONSTRAINT fk_opleiding_opleidingstype_enum_id FOREIGN KEY (`opleidingstype_enum_id`) REFERENCES `opleidingsrichting_enum` (`opleidingsrichting_enum_id`);
+-- opleidingstype_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `OPLEIDING` ADD CONSTRAINT FK_OPLEIDING_CODESTATUSOPLEIDING_ENUM_ID FOREIGN KEY (`CODESTATUSOPLEIDING_ENUM_ID`) REFERENCES `CODESTATUSOPLEIDING_ENUM` (`CODESTATUSOPLEIDING_ENUM_ID`);
--- CODESTATUSOPLEIDING_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `opleidingsnaam_gecodeerd` ADD CONSTRAINT fk_opleidingsnaam_gecodeerd_code_opleidingsnaam_enum_id FOREIGN KEY (`code_opleidingsnaam_enum_id`) REFERENCES `code_opleidingsnaam_enum` (`code_opleidingsnaam_enum_id`);
+-- code_opleidingsnaam_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `OPLEIDINGSNAAMGECODEERD` ADD CONSTRAINT FK_OPLEIDINGSNAAMGECODEERD_CODEOPLEIDINGSNAAM_ENUM_ID FOREIGN KEY (`CODEOPLEIDINGSNAAM_ENUM_ID`) REFERENCES `CODEOPLEIDINGSNAAM_ENUM` (`CODEOPLEIDINGSNAAM_ENUM_ID`);
--- CODEOPLEIDINGSNAAM_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `opleidingsniveau` ADD CONSTRAINT fk_opleidingsniveau_code_opleidingsniveau_client_enum_id FOREIGN KEY (`code_opleidingsniveau_client_enum_id`) REFERENCES `code_opleidingsniveau_cliënt_enum` (`code_opleidingsniveau_cliënt_enum_id`);
+-- code_opleidingsniveau_client_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `VOORKEUR` ADD CONSTRAINT FK_VOORKEUR_SOORTBAAN_ENUM_ID FOREIGN KEY (`SOORTBAAN_ENUM_ID`) REFERENCES `SETU_JOB_CATEGORY_ENUM` (`SETU_JOB_CATEGORY_ENUM_ID`);
--- SOORTBAAN_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `taalbeheersing` ADD CONSTRAINT fk_taalbeheersing_leesvaardigheid_enum_id FOREIGN KEY (`leesvaardigheid_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- leesvaardigheid_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `VOORKEUR` ADD CONSTRAINT FK_VOORKEUR_VERVOERMIDDEL_ENUM_ID FOREIGN KEY (`VERVOERMIDDEL_ENUM_ID`) REFERENCES `VERVOERMIDDEL_ENUM` (`VERVOERMIDDEL_ENUM_ID`);
--- VERVOERMIDDEL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `taalbeheersing` ADD CONSTRAINT fk_taalbeheersing_schrijfvaardigheid_enum_id FOREIGN KEY (`schrijfvaardigheid_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- schrijfvaardigheid_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `taalbeheersing` ADD CONSTRAINT fk_taalbeheersing_spreekvaardigheid_enum_id FOREIGN KEY (`spreekvaardigheid_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- spreekvaardigheid_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `taalbeheersing_nederlands` ADD CONSTRAINT fk_taalbeheersing_nederlands_gsprksvrdghd_nederlands_enum_id FOREIGN KEY (`gespreksvaardigheid_nederlands_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- gespreksvaardigheid_nederlands_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `taalbeheersing_nederlands` ADD CONSTRAINT fk_taalbeheersing_nederlands_leesvaardigheid_nederlands_enum_id FOREIGN KEY (`leesvaardigheid_nederlands_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- leesvaardigheid_nederlands_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `taalbeheersing_nederlands` ADD CONSTRAINT fk_taalbeheersing_nederlands_lstrvrdghd_nederlands_enum_id FOREIGN KEY (`luistervaardigheid_nederlands_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- luistervaardigheid_nederlands_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `taalbeheersing_nederlands` ADD CONSTRAINT fk_taalbeheersing_nederlands_schrjfvrdghd_nederlands_enum_id FOREIGN KEY (`schrijfvaardigheid_nederlands_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- schrijfvaardigheid_nederlands_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `taalbeheersing_nederlands` ADD CONSTRAINT fk_taalbeheersing_nederlands_sprksvrdghd_nederlands_enum_id FOREIGN KEY (`spreeksvaardigheid_nederlands_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- spreeksvaardigheid_nederlands_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `vaardigheidsvaststelling` ADD CONSTRAINT fk_vrdghdsvststllng_indicatie_mate_van_vaardigheid_enum_id FOREIGN KEY (`indicatie_mate_van_vaardigheid_enum_id`) REFERENCES `taalvaardigheid_enum` (`taalvaardigheid_enum_id`);
+-- indicatie_mate_van_vaardigheid_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `voorkeur` ADD CONSTRAINT fk_voorkeur_soort_baan_enum_id FOREIGN KEY (`soort_baan_enum_id`) REFERENCES `setu_job_category_enum` (`setu_job_category_enum_id`);
+-- soort_baan_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `voorkeur` ADD CONSTRAINT fk_voorkeur_soort_werk_enum_id FOREIGN KEY (`soort_werk_enum_id`) REFERENCES `soort_werk_enum` (`soort_werk_enum_id`);
+-- soort_werk_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `voorkeur` ADD CONSTRAINT fk_voorkeur_vervoermiddel_enum_id FOREIGN KEY (`vervoermiddel_enum_id`) REFERENCES `vervoermiddel_enum` (`vervoermiddel_enum_id`);
+-- vervoermiddel_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `werkzaamheden_anders_dan_in_arbeidsverhouding` ADD CONSTRAINT fk_wrkzmhdn_andrs_dan_in_arbdsvrhdng_cd_mtschppljk_cntxt_enum_id FOREIGN KEY (`code_maatschappelijke_context_enum_id`) REFERENCES `code_mtschppljk_context_wrkzmhdn_anders_dan_in_arbdsvrhdng_enum` (`code_mtschppljk_cntxt_wrkzmhdn_anders_dan_in_arbdsvrhdng_enum_id`);
+-- code_maatschappelijke_context_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `zelfredzaamheid_score` ADD CONSTRAINT fk_zelfredzaamheid_score_domein_van_zelfredzaamheid_enum_id FOREIGN KEY (`domein_van_zelfredzaamheid_enum_id`) REFERENCES `domein_van_zelfredzaamheid_enum` (`domein_van_zelfredzaamheid_enum_id`);
+-- domein_van_zelfredzaamheid_enum_id (1 to 1, Connector_ID: enum_ref)
 

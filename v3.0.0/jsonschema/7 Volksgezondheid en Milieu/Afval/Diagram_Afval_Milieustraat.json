@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagram Afval Milieustraat",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Diagram Afval Milieustraat",
+  "$defs": {
+    "Fractie": {
+      "title": "Fractie",
+      "description": "Onderdeel, deeltje",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Milieustraat": {
+      "title": "Milieustraat",
+      "description": "Een locatie die specifiek bestemd is voor het brengen van gescheiden huishoudelijk afval en grofvuil.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "adresaanduiding": {
+          "type": "string"
+        }
+      }
+    },
+    "Pas": {
+      "title": "Pas",
+      "description": "klein kaartje met je naam en soms je foto erop, dat je toegang geeft tot bepaalde diensten",
+      "type": "object",
+      "properties": {
+        "pasnummer": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "adresaanduiding": {
+          "type": "string"
+        }
+      }
+    },
+    "Prijsregel": {
+      "title": "Prijsregel",
+      "description": "Een *prijsregel* is een **regel die aangeeft hoe de prijs van een product, dienst of prestatie wordt vastgesteld of toegepast**, bijvoorbeeld binnen een declaratie- of tariefstructuur.",
+      "type": "object",
+      "properties": {
+        "bedrag": {
+          "type": "number"
+        },
+        "credit": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Storting": {
+      "title": "Storting",
+      "description": "Activiteit, inhoudende a. het zich ontdoen van stoffen",
+      "type": "object",
+      "properties": {
+        "datumtijd": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "gewicht": {
+          "type": "integer",
+          "description": "Gewicht in kilo's"
+        }
+      }
+    }
+  }
+}

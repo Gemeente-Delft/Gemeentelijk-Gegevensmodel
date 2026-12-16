@@ -1,223 +1,263 @@
-CREATE TABLE APPLICATIE (
-    APPLICATIE_ID INTEGER PRIMARY KEY,
-    APPLICATIEURL VARCHAR(255),
-    BEHEERSTATUS INTEGER,
-    BELEIDSDOMEIN VARCHAR(255),
-    CATEGORIE VARCHAR(255),
-    GUID VARCHAR(255),
-    HEEFT_HERKOMST_BATCH_ID INTEGER,
-    NAAM VARCHAR(255),
-    OMSCHRIJVING TEXT,
-    PACKAGINGSTATUS INTEGER
+CREATE TABLE applicatie (
+    applicatie_id INTEGER PRIMARY KEY,
+    applicatie_url VARCHAR(255),
+    beheerstatus INTEGER,
+    beleidsdomein VARCHAR(255),
+    categorie VARCHAR(255),
+    guid VARCHAR(36),
+    naam VARCHAR(255),
+    omschrijving TEXT,
+    packagingstatus INTEGER
 );
 
-CREATE TABLE WERKORDER (
-    WERKORDER_ID INTEGER PRIMARY KEY,
-    CODE VARCHAR(20),
-    DOCUMENTNUMMER INTEGER,
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT,
-    WERKORDERTYPE VARCHAR(80)
+CREATE TABLE bankrekening (
+    bankrekening_id INTEGER PRIMARY KEY,
+    bank VARCHAR(80),
+    nummer VARCHAR(14),
+    tennaamstelling VARCHAR(80)
 );
 
-CREATE TABLE HOOFDREKENING (
-    HOOFDREKENING_ID INTEGER PRIMARY KEY,
-    HEEFT_SUBREKENING_ID INTEGER,
-    HEEFT_WERKORDER_ID INTEGER,
-    NAAM VARCHAR(80),
-    NUMMER VARCHAR(255),
-    OMSCHRIJVING VARCHAR(200),
-    PIAHOOFCATEGORIEOMSCHRIJVING VARCHAR(80),
-    PIAHOOFDCATEGORIECODE VARCHAR(20),
-    SUBCODE VARCHAR(20),
-    SUBCODEOMSCHRIJVING VARCHAR(80),
-    VALT_BINNEN_HOOFDREKENING_ID INTEGER
+CREATE TABLE externe_bron (
+    externe_bron_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE KOSTENPLAATS (
-    KOSTENPLAATS_ID INTEGER PRIMARY KEY,
-    BTWCODE VARCHAR(255),
-    BTWOMSCHRIJVING VARCHAR(80),
-    HEEFT_SUBREKENING_ID INTEGER,
-    HEEFT_WERKORDER_ID INTEGER,
-    KOSTENPLAATSSOORTCODE DECIMAL(10,2),
-    KOSTENPLAATSSOORTOMSCHRIJVING DECIMAL(10,2),
-    KOSTENPLAATSTYPECODE DECIMAL(10,2),
-    KOSTENPLAATSTYPEOMSCHRIJVING DECIMAL(10,2),
-    NAAM VARCHAR(80),
-    OMSCHRIJVING VARCHAR(200)
+CREATE TABLE kostenplaats (
+    kostenplaats_id INTEGER PRIMARY KEY,
+    btw_code VARCHAR(40),
+    btw_omschrijving VARCHAR(80),
+    indicatie_hulpkostenplaats BOOLEAN,
+    kostenplaatssoort_code VARCHAR(20),
+    kostenplaatssoort_omschrijving VARCHAR(80),
+    kostenplaatstype_code VARCHAR(20),
+    kostenplaatstype_omschrijving VARCHAR(80),
+    naam VARCHAR(80),
+    omschrijving VARCHAR(200)
 );
 
-CREATE TABLE KP_HFDRKNNG_KSTNPLTS (
-    KP_HFDRKNNG_KSTNPLTS_ID INTEGER PRIMARY KEY,
-    HOOFDREKENING_ID INTEGER,
-    KOSTENPLAATS_ID INTEGER
+CREATE TABLE referentiegrootboekrekening (
+    referentiegrootboekrekening_id INTEGER PRIMARY KEY,
+    niveau INTEGER,
+    omschrijving VARCHAR(300),
+    omslagcode VARCHAR(20),
+    referentiecode VARCHAR(20),
+    referentiegrootboeknummer VARCHAR(20),
+    versie_rgs VARCHAR(10)
 );
 
-CREATE TABLE BANKAFSCHRIFT (
-    BANKAFSCHRIFT_ID INTEGER PRIMARY KEY,
-    DATUM DATE,
-    HEEFT_BANKAFSCHRIFTREGEL_ID INTEGER,
-    NUMMER VARCHAR(255)
+CREATE TABLE verbijzonderingsoort (
+    verbijzonderingsoort_id INTEGER PRIMARY KEY,
+    code VARCHAR(20),
+    naam VARCHAR(80),
+    omschrijving TEXT,
+    waardelijst VARCHAR(2048)
 );
 
-CREATE TABLE MUTATIE (
-    MUTATIE_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    DATUM DATE,
-    HEEFT_BETREKKING_OP_KOSTENPLAATS_ID INTEGER,
-    NAAR_HOOFDREKENING_ID INTEGER,
-    VAN_HOOFDREKENING_ID INTEGER
+CREATE TABLE bankafschrift (
+    bankafschrift_id INTEGER PRIMARY KEY,
+    datum DATE,
+    heeft_bankrekening_id INTEGER,
+    nummer INTEGER
 );
 
-CREATE TABLE BETALING (
-    BETALING_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    DATUMTIJD TIMESTAMP,
-    KOMT_VOOR_OP_BANKAFSCHRIFTREGEL_ID INTEGER,
-    OMSCHRIJVING VARCHAR(200),
-    VALUTA VARCHAR(255)
+CREATE TABLE batch (
+    batch_id INTEGER PRIMARY KEY,
+    datum DATE,
+    heeft_herkomst_applicatie_id INTEGER,
+    heeft_herkomst_externe_bron_id INTEGER,
+    nummer INTEGER,
+    tijd TIME
 );
 
-CREATE TABLE EXTERNEBRON (
-    EXTERNEBRON_ID INTEGER PRIMARY KEY
+CREATE TABLE factuur (
+    factuur_id INTEGER PRIMARY KEY,
+    betaalbaar_per DATE,
+    betaaltermijn INTEGER,
+    code VARCHAR(40),
+    datum_factuur DATE,
+    factuurbedrag_btw DECIMAL(10,2),
+    factuurbedrag_exclusief_btw DECIMAL(10,2),
+    factuurstatus TEXT,
+    geaccordeerd_op DATE,
+    geexporteerd_op DATE,
+    omschrijving VARCHAR(200),
+    schrijft_op_kostenplaats_id INTEGER
 );
 
-CREATE TABLE FACTUURREGEL (
-    FACTUURREGEL_ID INTEGER PRIMARY KEY,
-    AANTAL VARCHAR(255),
-    BEDRAGBTW DECIMAL(10,2),
-    BEDRAGEXBTW DECIMAL(10,2),
-    BTWPERCENTAGE VARCHAR(255),
-    LEIDT_TOT_MUTATIE_ID INTEGER,
-    NUMMER VARCHAR(255),
-    OMSCHRIJVING VARCHAR(80)
+CREATE TABLE hoofdrekening (
+    hoofdrekening_id INTEGER PRIMARY KEY,
+    is_van_soort_referentiegrootboekrekening_id INTEGER,
+    naam VARCHAR(80),
+    nummer VARCHAR(8),
+    omschrijving VARCHAR(200),
+    pia_hoofcategorie_omschrijving VARCHAR(80),
+    pia_hoofdcategorie_code VARCHAR(20),
+    subcode VARCHAR(20),
+    subcode_omschrijving VARCHAR(80),
+    valt_binnen_hoofdrekening_id INTEGER
 );
 
-CREATE TABLE FACTUUR (
-    FACTUUR_ID INTEGER PRIMARY KEY,
-    BETAALBAARPER DATE,
-    BETAALTERMIJN VARCHAR(255),
-    CODE VARCHAR(255),
-    DATUMFACTUUR DATE,
-    FACTUURBEDRAGBTW DECIMAL(10,2),
-    FACTUURBEDRAGEXCLUSIEFBTW DECIMAL(10,2),
-    HEEFT_FACTUURREGEL_ID INTEGER,
-    OMSCHRIJVING VARCHAR(200),
-    SCHRIJFT_OP_KOSTENPLAATS_ID INTEGER
+CREATE TABLE kp_hfdrknng_kstnplts (
+    kp_hfdrknng_kstnplts_id INTEGER PRIMARY KEY,
+    hoofdrekening_id INTEGER,
+    kostenplaats_id INTEGER
 );
 
-CREATE TABLE BATCH (
-    BATCH_ID INTEGER PRIMARY KEY,
-    DATUM DATE,
-    HEEFT_BATCHREGEL_ID INTEGER,
-    HEEFT_HERKOMST_EXTERNEBRON_ID INTEGER,
-    NUMMER VARCHAR(255),
-    TIJD TIMESTAMP
+CREATE TABLE mutatie (
+    mutatie_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    datum DATE,
+    heeft_betrekking_op_kostenplaats_id INTEGER,
+    naar_hoofdrekening_id INTEGER,
+    van_hoofdrekening_id INTEGER
 );
 
-CREATE TABLE BATCHREGEL (
-    BATCHREGEL_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    DATUMBETALING DATE,
-    LEIDT_TOT_MUTATIE_ID INTEGER,
-    OMSCHRIJVING VARCHAR(200),
-    REKENINGNAAR VARCHAR(255),
-    REKENINGVAN VARCHAR(255)
+CREATE TABLE subrekening (
+    subrekening_id INTEGER PRIMARY KEY,
+    heeft_hoofdrekening_id INTEGER,
+    heeft_kostenplaats_id INTEGER,
+    naam VARCHAR(80),
+    nummer VARCHAR(20),
+    omschrijving TEXT
 );
 
-CREATE TABLE SUBREKENING (
-    SUBREKENING_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(80),
-    NUMMER VARCHAR(20),
-    OMSCHRIJVING TEXT
+CREATE TABLE werkorder (
+    werkorder_id INTEGER PRIMARY KEY,
+    code VARCHAR(20),
+    documentnummer INTEGER,
+    heeft_hoofdrekening_id INTEGER,
+    heeft_kostenplaats_id INTEGER,
+    naam VARCHAR(80),
+    omschrijving TEXT,
+    werkordertype VARCHAR(80)
 );
 
-CREATE TABLE BANKAFSCHRIFTREGEL (
-    BANKAFSCHRIFTREGEL_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    BIJ BOOLEAN,
-    DATUM DATE,
-    LEIDT_TOT_MUTATIE_ID INTEGER,
-    REKENINGVAN VARCHAR(255)
+CREATE TABLE bankafschriftregel (
+    bankafschriftregel_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    bij BOOLEAN,
+    datum DATE,
+    heeft_bankafschrift_id INTEGER,
+    leidt_tot_mutatie_id INTEGER,
+    rekening_van VARCHAR(14)
 );
 
-CREATE TABLE BANKREKENING (
-    BANKREKENING_ID INTEGER PRIMARY KEY,
-    BANK VARCHAR(80),
-    HEEFT_BANKAFSCHRIFT_ID INTEGER,
-    NAAR_BETALING_ID INTEGER,
-    NUMMER VARCHAR(255),
-    TENNAAMSTELLING VARCHAR(80),
-    VAN_BETALING_ID INTEGER
+CREATE TABLE batchregel (
+    batchregel_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    datum_betaling DATE,
+    heeft_batch_id INTEGER,
+    leidt_tot_mutatie_id INTEGER,
+    omschrijving VARCHAR(200),
+    rekening_naar VARCHAR(14),
+    rekening_van VARCHAR(14)
 );
 
-ALTER TABLE KP_HFDRKNNG_KSTNPLTS ADD CONSTRAINT FK_KP_HFDRKNNG_KSTNPLTS_1 FOREIGN KEY (HOOFDREKENING_ID) REFERENCES HOOFDREKENING (HOOFDREKENING_ID);
--- HOOFDREKENING (many-to-many junction, Connector_ID: 505)
+CREATE TABLE factuurregel (
+    factuurregel_id INTEGER PRIMARY KEY,
+    aantal INTEGER,
+    bedrag_btw DECIMAL(10,2),
+    bedrag_ex_btw DECIMAL(10,2),
+    btw_percentage INTEGER,
+    heeft_factuur_id INTEGER,
+    leidt_tot_mutatie_id INTEGER,
+    nummer INTEGER,
+    omschrijving VARCHAR(80)
+);
 
-ALTER TABLE KP_HFDRKNNG_KSTNPLTS ADD CONSTRAINT FK_KP_HFDRKNNG_KSTNPLTS_2 FOREIGN KEY (KOSTENPLAATS_ID) REFERENCES KOSTENPLAATS (KOSTENPLAATS_ID);
--- KOSTENPLAATS (many-to-many junction, Connector_ID: 505)
+CREATE TABLE verbijzondering (
+    verbijzondering_id INTEGER PRIMARY KEY,
+    heeft_mutatie_id INTEGER,
+    is_van_soort_verbijzonderingsoort_id INTEGER,
+    omschrijving TEXT,
+    waarde VARCHAR(200)
+);
 
-ALTER TABLE MUTATIE ADD CONSTRAINT FK_MUTATIE_HEEFT_BETREKKING_OP FOREIGN KEY (HEEFT_BETREKKING_OP_KOSTENPLAATS_ID) REFERENCES KOSTENPLAATS (KOSTENPLAATS_ID);
--- HEEFT_BETREKKING_OP (0..* to 1, Connector_ID: 483)
+CREATE TABLE betaling (
+    betaling_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    datumtijd TIMESTAMP,
+    komt_voor_op_bankafschriftregel_id INTEGER,
+    naar_bankrekening_id INTEGER,
+    omschrijving VARCHAR(200),
+    valuta VARCHAR(3),
+    van_bankrekening_id INTEGER
+);
 
-ALTER TABLE KOSTENPLAATS ADD CONSTRAINT FK_KOSTENPLAATS_HEEFT FOREIGN KEY (HEEFT_SUBREKENING_ID) REFERENCES SUBREKENING (SUBREKENING_ID);
--- HEEFT (1 to 0..*, Connector_ID: 488)
+ALTER TABLE kp_hfdrknng_kstnplts ADD CONSTRAINT fk_kp_hfdrknng_kstnplts_1 FOREIGN KEY (hoofdrekening_id) REFERENCES hoofdrekening (hoofdrekening_id);
+-- hoofdrekening (many-to-many junction, Connector_ID: 11293)
 
-ALTER TABLE KOSTENPLAATS ADD CONSTRAINT FK_KOSTENPLAATS_HEEFT_2 FOREIGN KEY (HEEFT_WERKORDER_ID) REFERENCES WERKORDER (WERKORDER_ID);
--- HEEFT (1 to 0..*, Connector_ID: 489)
+ALTER TABLE kp_hfdrknng_kstnplts ADD CONSTRAINT fk_kp_hfdrknng_kstnplts_2 FOREIGN KEY (kostenplaats_id) REFERENCES kostenplaats (kostenplaats_id);
+-- kostenplaats (many-to-many junction, Connector_ID: 11293)
 
-ALTER TABLE MUTATIE ADD CONSTRAINT FK_MUTATIE_NAAR FOREIGN KEY (NAAR_HOOFDREKENING_ID) REFERENCES HOOFDREKENING (HOOFDREKENING_ID);
--- NAAR (0..* to 1, Connector_ID: 500)
+ALTER TABLE mutatie ADD CONSTRAINT fk_mutatie_heeft_betrekking_op FOREIGN KEY (heeft_betrekking_op_kostenplaats_id) REFERENCES kostenplaats (kostenplaats_id);
+-- heeft_betrekking_op (0..* to 1, Connector_ID: 11271)
 
-ALTER TABLE MUTATIE ADD CONSTRAINT FK_MUTATIE_VAN FOREIGN KEY (VAN_HOOFDREKENING_ID) REFERENCES HOOFDREKENING (HOOFDREKENING_ID);
--- VAN (0..* to 1, Connector_ID: 501)
+ALTER TABLE subrekening ADD CONSTRAINT fk_subrekening_heeft FOREIGN KEY (heeft_kostenplaats_id) REFERENCES kostenplaats (kostenplaats_id);
+-- heeft (1 to 0..*, Connector_ID: 11276)
 
-ALTER TABLE HOOFDREKENING ADD CONSTRAINT FK_HOOFDREKENING_HEEFT FOREIGN KEY (HEEFT_WERKORDER_ID) REFERENCES WERKORDER (WERKORDER_ID);
--- HEEFT (1 to 0..*, Connector_ID: 502)
+ALTER TABLE werkorder ADD CONSTRAINT fk_werkorder_heeft FOREIGN KEY (heeft_kostenplaats_id) REFERENCES kostenplaats (kostenplaats_id);
+-- heeft (1 to 0..*, Connector_ID: 11277)
 
-ALTER TABLE HOOFDREKENING ADD CONSTRAINT FK_HOOFDREKENING_HEEFT_2 FOREIGN KEY (HEEFT_SUBREKENING_ID) REFERENCES SUBREKENING (SUBREKENING_ID);
--- HEEFT (1 to 0..*, Connector_ID: 503)
+ALTER TABLE mutatie ADD CONSTRAINT fk_mutatie_naar FOREIGN KEY (naar_hoofdrekening_id) REFERENCES hoofdrekening (hoofdrekening_id);
+-- naar (0..* to 1, Connector_ID: 11288)
 
-ALTER TABLE HOOFDREKENING ADD CONSTRAINT FK_HOOFDREKENING_VALT_BINNEN FOREIGN KEY (VALT_BINNEN_HOOFDREKENING_ID) REFERENCES HOOFDREKENING (HOOFDREKENING_ID);
--- VALT_BINNEN (1 to 0..*, Connector_ID: 504)
+ALTER TABLE mutatie ADD CONSTRAINT fk_mutatie_van FOREIGN KEY (van_hoofdrekening_id) REFERENCES hoofdrekening (hoofdrekening_id);
+-- van (0..* to 1, Connector_ID: 11289)
 
-ALTER TABLE FACTUURREGEL ADD CONSTRAINT FK_FACTUURREGEL_LEIDT_TOT FOREIGN KEY (LEIDT_TOT_MUTATIE_ID) REFERENCES MUTATIE (MUTATIE_ID);
--- LEIDT_TOT (0..1 to 0..1, Connector_ID: 506)
+ALTER TABLE werkorder ADD CONSTRAINT fk_werkorder_heeft_2 FOREIGN KEY (heeft_hoofdrekening_id) REFERENCES hoofdrekening (hoofdrekening_id);
+-- heeft (1 to 0..*, Connector_ID: 11290)
 
-ALTER TABLE FACTUUR ADD CONSTRAINT FK_FACTUUR_HEEFT FOREIGN KEY (HEEFT_FACTUURREGEL_ID) REFERENCES FACTUURREGEL (FACTUURREGEL_ID);
--- HEEFT (1 to 1..*, Connector_ID: 508)
+ALTER TABLE subrekening ADD CONSTRAINT fk_subrekening_heeft_2 FOREIGN KEY (heeft_hoofdrekening_id) REFERENCES hoofdrekening (hoofdrekening_id);
+-- heeft (1 to 0..*, Connector_ID: 11291)
 
-ALTER TABLE FACTUUR ADD CONSTRAINT FK_FACTUUR_SCHRIJFT_OP FOREIGN KEY (SCHRIJFT_OP_KOSTENPLAATS_ID) REFERENCES KOSTENPLAATS (KOSTENPLAATS_ID);
--- SCHRIJFT_OP (0..* to 0..1, Connector_ID: 510)
+ALTER TABLE hoofdrekening ADD CONSTRAINT fk_hoofdrekening_valt_binnen FOREIGN KEY (valt_binnen_hoofdrekening_id) REFERENCES hoofdrekening (hoofdrekening_id);
+-- valt_binnen (1 to 0..*, Connector_ID: 11292)
 
-ALTER TABLE BATCHREGEL ADD CONSTRAINT FK_BATCHREGEL_LEIDT_TOT FOREIGN KEY (LEIDT_TOT_MUTATIE_ID) REFERENCES MUTATIE (MUTATIE_ID);
--- LEIDT_TOT (0..1 to 0..1, Connector_ID: 523)
+ALTER TABLE factuurregel ADD CONSTRAINT fk_factuurregel_leidt_tot FOREIGN KEY (leidt_tot_mutatie_id) REFERENCES mutatie (mutatie_id);
+-- leidt_tot (0..1 to 0..1, Connector_ID: 11294)
 
-ALTER TABLE BATCH ADD CONSTRAINT FK_BATCH_HEEFT FOREIGN KEY (HEEFT_BATCHREGEL_ID) REFERENCES BATCHREGEL (BATCHREGEL_ID);
--- HEEFT (1 to 0..*, Connector_ID: 524)
+ALTER TABLE factuurregel ADD CONSTRAINT fk_factuurregel_heeft FOREIGN KEY (heeft_factuur_id) REFERENCES factuur (factuur_id);
+-- heeft (1 to 1..*, Connector_ID: 11296)
 
-ALTER TABLE BATCH ADD CONSTRAINT FK_BATCH_HEEFT_HERKOMST FOREIGN KEY (HEEFT_HERKOMST_EXTERNEBRON_ID) REFERENCES EXTERNEBRON (EXTERNEBRON_ID);
--- HEEFT_HERKOMST (0..* to 1, Connector_ID: 525)
+ALTER TABLE factuur ADD CONSTRAINT fk_factuur_schrijft_op FOREIGN KEY (schrijft_op_kostenplaats_id) REFERENCES kostenplaats (kostenplaats_id);
+-- schrijft_op (0..* to 0..1, Connector_ID: 11298)
 
-ALTER TABLE BANKREKENING ADD CONSTRAINT FK_BANKREKENING_NAAR FOREIGN KEY (NAAR_BETALING_ID) REFERENCES BETALING (BETALING_ID);
--- NAAR (1 to 0..*, Connector_ID: 526)
+ALTER TABLE batchregel ADD CONSTRAINT fk_batchregel_leidt_tot FOREIGN KEY (leidt_tot_mutatie_id) REFERENCES mutatie (mutatie_id);
+-- leidt_tot (0..1 to 0..1, Connector_ID: 11311)
 
-ALTER TABLE BANKREKENING ADD CONSTRAINT FK_BANKREKENING_VAN FOREIGN KEY (VAN_BETALING_ID) REFERENCES BETALING (BETALING_ID);
--- VAN (1 to 0..*, Connector_ID: 527)
+ALTER TABLE batchregel ADD CONSTRAINT fk_batchregel_heeft FOREIGN KEY (heeft_batch_id) REFERENCES batch (batch_id);
+-- heeft (1 to 0..*, Connector_ID: 11312)
 
-ALTER TABLE BANKAFSCHRIFTREGEL ADD CONSTRAINT FK_BANKAFSCHRIFTREGEL_LEIDT_TOT FOREIGN KEY (LEIDT_TOT_MUTATIE_ID) REFERENCES MUTATIE (MUTATIE_ID);
--- LEIDT_TOT (0..1 to 0..1, Connector_ID: 529)
+ALTER TABLE batch ADD CONSTRAINT fk_batch_heeft_herkomst FOREIGN KEY (heeft_herkomst_externe_bron_id) REFERENCES externe_bron (externe_bron_id);
+-- heeft_herkomst (0..* to 1, Connector_ID: 11313)
 
-ALTER TABLE BANKREKENING ADD CONSTRAINT FK_BANKREKENING_HEEFT FOREIGN KEY (HEEFT_BANKAFSCHRIFT_ID) REFERENCES BANKAFSCHRIFT (BANKAFSCHRIFT_ID);
--- HEEFT (1 to 0..*, Connector_ID: 530)
+ALTER TABLE betaling ADD CONSTRAINT fk_betaling_naar FOREIGN KEY (naar_bankrekening_id) REFERENCES bankrekening (bankrekening_id);
+-- naar (1 to 0..*, Connector_ID: 11314)
 
-ALTER TABLE BANKAFSCHRIFT ADD CONSTRAINT FK_BANKAFSCHRIFT_HEEFT FOREIGN KEY (HEEFT_BANKAFSCHRIFTREGEL_ID) REFERENCES BANKAFSCHRIFTREGEL (BANKAFSCHRIFTREGEL_ID);
--- HEEFT (1 to 0..*, Connector_ID: 531)
+ALTER TABLE betaling ADD CONSTRAINT fk_betaling_van FOREIGN KEY (van_bankrekening_id) REFERENCES bankrekening (bankrekening_id);
+-- van (1 to 0..*, Connector_ID: 11315)
 
-ALTER TABLE APPLICATIE ADD CONSTRAINT FK_APPLICATIE_HEEFT_HERKOMST FOREIGN KEY (HEEFT_HERKOMST_BATCH_ID) REFERENCES BATCH (BATCH_ID);
--- HEEFT_HERKOMST (1 to 0..*, Connector_ID: 644)
+ALTER TABLE betaling ADD CONSTRAINT fk_betaling_komt_voor_op FOREIGN KEY (komt_voor_op_bankafschriftregel_id) REFERENCES bankafschriftregel (bankafschriftregel_id);
+-- komt_voor_op (0..* to 0..1, Connector_ID: 11316)
 
-ALTER TABLE BETALING ADD CONSTRAINT FK_BETALING_KOMT_VOOR_OP FOREIGN KEY (KOMT_VOOR_OP_BANKAFSCHRIFTREGEL_ID) REFERENCES BANKAFSCHRIFTREGEL (BANKAFSCHRIFTREGEL_ID);
--- KOMT_VOOR_OP (0..* to 0..1, Connector_ID: 2045)
+ALTER TABLE bankafschriftregel ADD CONSTRAINT fk_bankafschriftregel_leidt_tot FOREIGN KEY (leidt_tot_mutatie_id) REFERENCES mutatie (mutatie_id);
+-- leidt_tot (0..1 to 0..1, Connector_ID: 11317)
+
+ALTER TABLE bankafschrift ADD CONSTRAINT fk_bankafschrift_heeft FOREIGN KEY (heeft_bankrekening_id) REFERENCES bankrekening (bankrekening_id);
+-- heeft (1 to 0..*, Connector_ID: 11318)
+
+ALTER TABLE bankafschriftregel ADD CONSTRAINT fk_bankafschriftregel_heeft FOREIGN KEY (heeft_bankafschrift_id) REFERENCES bankafschrift (bankafschrift_id);
+-- heeft (1 to 0..*, Connector_ID: 11319)
+
+ALTER TABLE batch ADD CONSTRAINT fk_batch_heeft_herkomst_2 FOREIGN KEY (heeft_herkomst_applicatie_id) REFERENCES applicatie (applicatie_id);
+-- heeft_herkomst (1 to 0..*, Connector_ID: 11432)
+
+ALTER TABLE verbijzondering ADD CONSTRAINT fk_verbijzondering_heeft FOREIGN KEY (heeft_mutatie_id) REFERENCES mutatie (mutatie_id);
+-- heeft (1 to 0..*, Connector_ID: 12314)
+
+ALTER TABLE verbijzondering ADD CONSTRAINT fk_verbijzondering_is_van_soort FOREIGN KEY (is_van_soort_verbijzonderingsoort_id) REFERENCES verbijzonderingsoort (verbijzonderingsoort_id);
+-- is_van_soort (0..* to 1, Connector_ID: 12315)
+
+ALTER TABLE hoofdrekening ADD CONSTRAINT fk_hoofdrekening_is_van_soort FOREIGN KEY (is_van_soort_referentiegrootboekrekening_id) REFERENCES referentiegrootboekrekening (referentiegrootboekrekening_id);
+-- is_van_soort (0..* to 0..1, Connector_ID: 12320)
 

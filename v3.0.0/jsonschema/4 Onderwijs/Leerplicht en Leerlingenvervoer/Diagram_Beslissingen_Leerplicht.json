@@ -1,0 +1,437 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagram Beslissingen Leerplicht",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Diagram Beslissingen Leerplicht",
+  "$defs": {
+    "AanvraagOfMelding13127": {
+      "title": "AanvraagOfMelding13127",
+      "description": "Komt overeen met een VJV",
+      "type": "object",
+      "properties": {
+        "datum": {
+          "type": "string",
+          "format": "date"
+        },
+        "opmerkingen": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "reden": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "soortVerzuimOfAanvraag": {
+          "type": "string",
+          "enum": [
+            "absoluut",
+            "relatief"
+          ],
+          "description": "Enumeratie: Verzuimsoort"
+        }
+      }
+    },
+    "AanvraagVrijstelling": {
+      "title": "AanvraagVrijstelling",
+      "description": "Vrijstelling van een aanvraag voor leerlingenvervoer",
+      "type": "object",
+      "properties": {
+        "datumAanvraag": {
+          "type": "string",
+          "format": "date"
+        },
+        "buitenlandseSchoollocatie": {
+          "type": "string",
+          "maxLength": 300
+        }
+      }
+    },
+    "BeschikkingLeerlingenvervoer": {
+      "title": "BeschikkingLeerlingenvervoer",
+      "description": "Een formeel besluit dat genomen wordt door een bevoegde instantie over het al dan niet toekennen van leerlingenvervoer aan een bepaalde leerling.",
+      "type": "object",
+      "properties": {}
+    },
+    "Beslissing": {
+      "title": "Beslissing",
+      "description": "Selectie van een voorstelbare werkelijkheid (voorkeursvariant) uit een aantal mogelijke werkelijkheden (varianten) op basis van een verzameling van criteria.",
+      "type": "object",
+      "properties": {
+        "datum": {
+          "type": "string",
+          "format": "date"
+        },
+        "reden": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "opmerkingen": {
+          "type": "string"
+        }
+      }
+    },
+    "DoorgeleidingOM": {
+      "title": "DoorgeleidingOM",
+      "description": "De overdracht van een leerplichtzaak aan het Openbaar Ministerie voor juridische vervolging.",
+      "type": "object",
+      "properties": {
+        "afdoening": {
+          "type": "string",
+          "maxLength": 300
+        }
+      }
+    },
+    "HALTVerwijzing": {
+      "title": "HALTVerwijzing",
+      "description": "Jongeren van 12 tot 18 jaar die strafbare feiten plegen, zoals bijvoorbeeld: winkeldiefstal, vernieling, openbaar dronkenschap of oplichting kunnen naar Halt worden verwezen. In sommige gevallen is daarvoor toestemming nodig van het Openbaar Ministerie.",
+      "type": "object",
+      "properties": {
+        "afdoening": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "datumRetour": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumMutatie": {
+          "type": "string",
+          "format": "date"
+        },
+        "memo": {
+          "type": "string"
+        }
+      }
+    },
+    "KlachtLeerlingenvervoer": {
+      "title": "KlachtLeerlingenvervoer",
+      "description": "Een uiting van ontevredenheid over het vervoer van leerlingen.",
+      "type": "object",
+      "properties": {}
+    },
+    "Leerplichtambtenaar": {
+      "title": "Leerplichtambtenaar",
+      "description": "Ambtenaar die toezicht houdt op de uitvoering van de leerplichtwet.",
+      "type": "object",
+      "properties": {}
+    },
+    "ProcesverbaalOnderwijs": {
+      "title": "ProcesverbaalOnderwijs",
+      "description": "Een officieel document dat een overtreding van de leerplichtwet vastlegt.",
+      "type": "object",
+      "properties": {
+        "reden": {
+          "type": "string",
+          "maxLength": 255
+        },
+        "opmerkingen": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "datumIngelicht": {
+          "type": "string",
+          "format": "date"
+        },
+        "sanctiesoort": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "uitspraak": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "proeftijd": {
+          "type": "integer",
+          "description": "Proeftijd in dagen"
+        },
+        "geldboete": {
+          "type": "number"
+        },
+        "datumZitting": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumAfgehandeld": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumUitspraak": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeProeftijd": {
+          "type": "string",
+          "format": "date"
+        },
+        "geldboeteVoorwaardelijk": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        },
+        "verzuimsoort": {
+          "type": "string",
+          "enum": [
+            "absoluut",
+            "relatief"
+          ],
+          "description": "Enumeratie: Verzuimsoort"
+        }
+      }
+    },
+    "Verlofaanvraag": {
+      "title": "Verlofaanvraag",
+      "description": "Een verzoek om toestemming te krijgen iets te doen, bijvoorbeeld vakantie of studie",
+      "type": "object",
+      "properties": {
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumTot": {
+          "type": "string",
+          "format": "date"
+        },
+        "soortVerlof": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "Vervoerder": {
+      "title": "Vervoerder",
+      "description": "Degene die openbaar vervoer of besloten busvervoer verricht, niet in de hoedanigheid van bestuurder van een auto, bus, trein, metro, tram of een via een geleidesysteem voortbewogen voertuig.",
+      "type": "object",
+      "properties": {}
+    },
+    "Verzuimmelding": {
+      "title": "Verzuimmelding",
+      "description": "Een melding dat een leerling niet op school verschijnt. De school moet actie ondernemen naar de leerling (en zijn ouders). Een school moet het verzuim melden bij de gemeente.",
+      "type": "object",
+      "properties": {
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "voorstelSchool": {
+          "type": "string",
+          "maxLength": 300
+        }
+      }
+    },
+    "Vrijstelling": {
+      "title": "Vrijstelling",
+      "description": "Een formeel besluit waarbij een leerling wordt ontheven van de leerplicht.",
+      "type": "object",
+      "properties": {
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "buitenlandseSchoollocatie": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "aanvraagToegekend": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        },
+        "verzuimsoort": {
+          "type": "string",
+          "enum": [
+            "absoluut",
+            "relatief"
+          ],
+          "description": "Enumeratie: Verzuimsoort"
+        }
+      }
+    },
+    "ZiekmeldingLeerlingenvervoer": {
+      "title": "ZiekmeldingLeerlingenvervoer",
+      "description": "Een melding van een zieke leerling die recht heeft op vervoer van en naar onderwijs.",
+      "type": "object",
+      "properties": {}
+    },
+    "Leerling": {
+      "title": "Leerling",
+      "description": "Mens die een opleiding volgt, heeft gevolgd of gaat volgen of opgaat of is opgegaan voor een toets. (Bron: KOI)",
+      "type": "object",
+      "properties": {
+        "kwetsbareJongere": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    },
+    "OuderOfVerzorger": {
+      "title": "OuderOfVerzorger",
+      "description": "Een persoon die wettelijk verantwoordelijk is voor de zorg en opvoeding van een kind.",
+      "type": "object",
+      "properties": {}
+    },
+    "School": {
+      "title": "School",
+      "description": "Gebouw in gebruik voor basis, middelbaar of hoger onderwijs.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "Leverancier": {
+      "title": "Leverancier",
+      "description": "Een niet-natuurlijk persoon die een product of dienst levert aan de organisatie",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "AanvraagOfMelding14298": {
+      "title": "AanvraagOfMelding14298",
+      "description": "Komt overeen met een VJV\n\nBron: GEM_VJV (Distinct op REQ_ID)\nID: REQ_ID",
+      "type": "object",
+      "properties": {
+        "kanaal": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "soort": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Sluit aan op soorten uit Suite4Omgevingsdiensten: aanvraag, melding...."
+        },
+        "datumAfhandeling": {
+          "type": "string",
+          "format": "date"
+        },
+        "categorie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "onderwerp": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "subcategorie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "datumAanmaak": {
+          "type": "string",
+          "format": "date"
+        },
+        "categoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumBeginStatus": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeStatus": {
+          "type": "string",
+          "format": "date"
+        },
+        "hoofdcategorie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "hoofdcategoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "onderwerpcode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "statuscode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "statusVolgorde": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "subcategoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumEersteReactie": {
+          "type": "string",
+          "format": "date-time",
+          "description": "De datum en tijd waarop een behandelaar een eerste reactie op de aanvraag of melding heeft gegeven."
+        },
+        "datumNormAfhandeling": {
+          "type": "string",
+          "format": "date-time",
+          "description": "De datum en tijd waarop volgens de geldende servicenorm redelijkerwijs verwacht mag worden dat de aanvraag of melding is behandeld (normtijd)."
+        },
+        "resultaat": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Het uiteindelijke resultaat van de aanvraag of melding, zoals opgelost of buiten behandeling gelaten."
+        },
+        "afgehandeld": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        },
+        "indicatieHogePrioriteit": {
+          "type": "string",
+          "enum": [
+            "Ja",
+            "Leeg",
+            "Nee",
+            "Onbekend"
+          ],
+          "description": "Enumeratie: Boolean"
+        }
+      }
+    }
+  }
+}

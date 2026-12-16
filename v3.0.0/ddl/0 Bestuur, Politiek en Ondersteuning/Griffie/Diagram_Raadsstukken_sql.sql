@@ -1,61 +1,61 @@
-CREATE TABLE `TAAKVELD` (
-    `TAAKVELD_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(255)
+CREATE TABLE `categorie` (
+    `categorie_id` INT PRIMARY KEY,
+    `naam` VARCHAR(250)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `DOSSIER` (
-    `DOSSIER_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(255)
+CREATE TABLE `dossier` (
+    `dossier_id` INT PRIMARY KEY,
+    `naam` VARCHAR(250)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `PROGRAMMA` (
-    `PROGRAMMA_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(255)
+CREATE TABLE `programma` (
+    `programma_id` INT PRIMARY KEY,
+    `naam` VARCHAR(250)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `RAADSSTUK` (
-    `RAADSSTUK_ID` INT PRIMARY KEY,
-    `BESLOTEN` BOOLEAN,
-    `DATUMEXPIRATIE` DATE,
-    `DATUMPUBLICATIE` DATE,
-    `DATUMREGISTRATIE` DATE,
-    `HEEFT_TAAKVELD_ID` INT,
-    `TYPERAADSSTUK` VARCHAR(80)
+CREATE TABLE `taakveld` (
+    `taakveld_id` INT PRIMARY KEY,
+    `naam` VARCHAR(250)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_DSSR_RDSSTK` (
-    `KP_DSSR_RDSSTK_ID` INT PRIMARY KEY,
-    `DOSSIER_ID` INT,
-    `RAADSSTUK_ID` INT
+CREATE TABLE `raadsstuk` (
+    `raadsstuk_id` INT PRIMARY KEY,
+    `besloten` BOOLEAN,
+    `datum_expiratie` DATETIME,
+    `datum_publicatie` DATETIME,
+    `datum_registratie` DATETIME,
+    `heeft_categorie_id` INT,
+    `heeft_taakveld_id` INT,
+    `type_raadsstuk` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_RDSSTK_PRGRMM` (
-    `KP_RDSSTK_PRGRMM_ID` INT PRIMARY KEY,
-    `RAADSSTUK_ID` INT,
-    `PROGRAMMA_ID` INT
+CREATE TABLE `kp_dssr_rdsstk` (
+    `kp_dssr_rdsstk_id` INT PRIMARY KEY,
+    `dossier_id` INT,
+    `raadsstuk_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `CATEGORIE` (
-    `CATEGORIE_ID` INT PRIMARY KEY,
-    `HEEFT_RAADSSTUK_ID` INT,
-    `NAAM` VARCHAR(255)
+CREATE TABLE `kp_rdsstk_prgrmm` (
+    `kp_rdsstk_prgrmm_id` INT PRIMARY KEY,
+    `raadsstuk_id` INT,
+    `programma_id` INT
 ) ENGINE=InnoDB;
 
-ALTER TABLE `KP_RDSSTK_PRGRMM` ADD CONSTRAINT FK_KP_RDSSTK_PRGRMM_1 FOREIGN KEY (`RAADSSTUK_ID`) REFERENCES `RAADSSTUK` (`RAADSSTUK_ID`);
--- RAADSSTUK (many-to-many junction, Connector_ID: 1341)
+ALTER TABLE `kp_rdsstk_prgrmm` ADD CONSTRAINT fk_kp_rdsstk_prgrmm_1 FOREIGN KEY (`raadsstuk_id`) REFERENCES `raadsstuk` (`raadsstuk_id`);
+-- raadsstuk (many-to-many junction, Connector_ID: 12275)
 
-ALTER TABLE `KP_RDSSTK_PRGRMM` ADD CONSTRAINT FK_KP_RDSSTK_PRGRMM_2 FOREIGN KEY (`PROGRAMMA_ID`) REFERENCES `PROGRAMMA` (`PROGRAMMA_ID`);
--- PROGRAMMA (many-to-many junction, Connector_ID: 1341)
+ALTER TABLE `kp_rdsstk_prgrmm` ADD CONSTRAINT fk_kp_rdsstk_prgrmm_2 FOREIGN KEY (`programma_id`) REFERENCES `programma` (`programma_id`);
+-- programma (many-to-many junction, Connector_ID: 12275)
 
-ALTER TABLE `KP_DSSR_RDSSTK` ADD CONSTRAINT FK_KP_DSSR_RDSSTK_1 FOREIGN KEY (`DOSSIER_ID`) REFERENCES `DOSSIER` (`DOSSIER_ID`);
--- DOSSIER (many-to-many junction, Connector_ID: 1345)
+ALTER TABLE `kp_dssr_rdsstk` ADD CONSTRAINT fk_kp_dssr_rdsstk_1 FOREIGN KEY (`dossier_id`) REFERENCES `dossier` (`dossier_id`);
+-- dossier (many-to-many junction, Connector_ID: 12279)
 
-ALTER TABLE `KP_DSSR_RDSSTK` ADD CONSTRAINT FK_KP_DSSR_RDSSTK_2 FOREIGN KEY (`RAADSSTUK_ID`) REFERENCES `RAADSSTUK` (`RAADSSTUK_ID`);
--- RAADSSTUK (many-to-many junction, Connector_ID: 1345)
+ALTER TABLE `kp_dssr_rdsstk` ADD CONSTRAINT fk_kp_dssr_rdsstk_2 FOREIGN KEY (`raadsstuk_id`) REFERENCES `raadsstuk` (`raadsstuk_id`);
+-- raadsstuk (many-to-many junction, Connector_ID: 12279)
 
-ALTER TABLE `RAADSSTUK` ADD CONSTRAINT FK_RAADSSTUK_HEEFT FOREIGN KEY (`HEEFT_TAAKVELD_ID`) REFERENCES `TAAKVELD` (`TAAKVELD_ID`);
--- HEEFT (0..* to 0..1, Connector_ID: 1335)
+ALTER TABLE `raadsstuk` ADD CONSTRAINT fk_raadsstuk_heeft FOREIGN KEY (`heeft_taakveld_id`) REFERENCES `taakveld` (`taakveld_id`);
+-- heeft (0..* to 0..1, Connector_ID: 12269)
 
-ALTER TABLE `CATEGORIE` ADD CONSTRAINT FK_CATEGORIE_HEEFT FOREIGN KEY (`HEEFT_RAADSSTUK_ID`) REFERENCES `RAADSSTUK` (`RAADSSTUK_ID`);
--- HEEFT (0..1 to 0..*, Connector_ID: 1348)
+ALTER TABLE `raadsstuk` ADD CONSTRAINT fk_raadsstuk_heeft_2 FOREIGN KEY (`heeft_categorie_id`) REFERENCES `categorie` (`categorie_id`);
+-- heeft (0..1 to 0..*, Connector_ID: 12282)
 

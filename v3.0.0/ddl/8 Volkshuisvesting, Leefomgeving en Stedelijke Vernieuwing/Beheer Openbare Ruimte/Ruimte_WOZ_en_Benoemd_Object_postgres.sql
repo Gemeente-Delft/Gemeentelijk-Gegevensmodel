@@ -1,154 +1,154 @@
-CREATE TABLE KADASTRALEONROERENDEZAAK (
-    KADASTRALEONROERENDEZAAK_ID INTEGER PRIMARY KEY,
-    APPARTEMENTSRECHTVOLGNUMMER VARCHAR(255),
-    BEGRENZING VARCHAR(255),
-    CULTUURCODEONBEBOUWD VARCHAR(255),
-    DATUMBEGINGELDIGHEID DATE,
-    DATUMEINDEGELDIGHEID DATE,
-    GERELATEERD_KADASTRALEONROERENDEZAAK_ID INTEGER,
-    IDENTIFICATIE VARCHAR(255),
-    KADASTRALEGEMEENTE VARCHAR(20),
-    KADASTRALEGEMEENTECODE VARCHAR(20),
-    KOOPJAAR INTEGER,
-    KOOPSOM VARCHAR(255),
-    LANDINRICHTINGRENTEBEDRAG DECIMAL(10,2),
-    LANDINRICHTINGRENTEEINDEJAAR DATE,
-    LIGGING VARCHAR(255),
-    LOCATIEOMSCHRIJVING VARCHAR(255),
-    OPPERVLAKTE INTEGER,
-    PERCEELNUMMER VARCHAR(255),
-    SECTIE VARCHAR(255),
-    VALUTACODE VARCHAR(255)
+CREATE TABLE adresseerbaar_object (
+    adresseerbaar_object_id INTEGER PRIMARY KEY,
+    identificatie TEXT,
+    type_adresseerbaar_object VARCHAR(255),
+    versie INTEGER
 );
 
-CREATE TABLE ADRESSEERBAAROBJECT (
-    ADRESSEERBAAROBJECT_ID INTEGER PRIMARY KEY,
-    IDENTIFICATIE VARCHAR(255),
-    TYPEADRESSEERBAAROBJECT VARCHAR(255),
-    VERSIE INTEGER
+CREATE TABLE appartementsrecht (
+    kadastrale_onroerende_zaak_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE RECHTSPERSOON (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESBUITENLAND VARCHAR(255),
-    ADRESCORRESPONDENTIE VARCHAR(100),
-    EMAILADRES VARCHAR(80),
-    FAXNUMMER VARCHAR(20),
-    IDENTIFICATIE VARCHAR(255),
-    KVKNUMMER VARCHAR(20),
-    NAAM VARCHAR(200),
-    RECHTSVORM VARCHAR(100),
-    REKENINGNUMMER VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20)
+CREATE TABLE document (
+    document_id INTEGER PRIMARY KEY,
+    datum_creatie_document DATE,
+    datum_ontvangstdocument DATE,
+    datum_verzending_document DATE,
+    document_auteur VARCHAR(200),
+    document_beschrijving VARCHAR(1000),
+    document_identificatie VARCHAR(40),
+    document_titel VARCHAR(200),
+    vertrouwelijk_aanduiding VARCHAR(20)
 );
 
-CREATE TABLE KP_KDSTRLMTT_KDSTRLNRRNDZK (
-    KP_KDSTRLMTT_KDSTRLNRRNDZK_ID INTEGER PRIMARY KEY,
-    KADASTRALEMUTATIE_ID INTEGER,
-    KADASTRALEONROERENDEZAAK_ID INTEGER
+CREATE TABLE kadastraal_perceel (
+    kadastrale_onroerende_zaak_id INTEGER PRIMARY KEY,
+    aanduiding_soort_grootte VARCHAR(255),
+    begrenzing_perceel GEOMETRY,
+    grootte_perceel DECIMAL(10,2),
+    indicatie_deelperceel BOOLEAN,
+    omschrijving_deelperceel VARCHAR(20),
+    plaatscoordinaten_perceel GEOMETRY
 );
 
-CREATE TABLE KP_RCHTSPRSN_KDSTRLMTT (
-    KP_RCHTSPRSN_KDSTRLMTT_ID INTEGER PRIMARY KEY,
-    RECHTSPERSOON_ID INTEGER,
-    KADASTRALEMUTATIE_ID INTEGER
+CREATE TABLE kadastrale_mutatie (
+    kadastrale_mutatie_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE ZAKELIJKRECHT (
-    ZAKELIJKRECHT_ID INTEGER PRIMARY KEY,
-    AARDZAKELIJKRECHT VARCHAR(255),
-    DATUMEINDERECHT DATE,
-    DATUMINGANGRECHT DATE,
-    IDENTIFICATIEZAKELIJKRECHT VARCHAR(255),
-    IS_BELAST_MET_ZAKELIJKRECHT_ID INTEGER,
-    RUST_OP_KADASTRALEONROERENDEZAAK_ID INTEGER,
-    TOELICHTINGBEWAARDER VARCHAR(100)
+CREATE TABLE kadastrale_onroerende_zaak (
+    kadastrale_onroerende_zaak_id INTEGER PRIMARY KEY,
+    appartementsrechtvolgnummer INTEGER,
+    begrenzing GEOMETRY,
+    cultuurcode_onbebouwd VARCHAR(255),
+    datum_begin_geldigheid DATE,
+    datum_einde_geldigheid DATE,
+    gerelateerd_kadastrale_onroerende_zaak_id INTEGER,
+    identificatie VARCHAR(250),
+    kadastrale_gemeente VARCHAR(20),
+    kadastrale_gemeentecode VARCHAR(20),
+    koopjaar INTEGER,
+    koopsom DECIMAL(10,2),
+    land_inrichting_rente_bedrag DECIMAL(10,2),
+    land_inrichting_rente_eindejaar INTEGER,
+    ligging GEOMETRY,
+    locatie_omschrijving VARCHAR(1000),
+    oppervlakte INTEGER,
+    perceelnummer INTEGER,
+    sectie VARCHAR(2),
+    valutacode VARCHAR(255)
 );
 
-CREATE TABLE DOCUMENT (
-    DOCUMENT_ID INTEGER PRIMARY KEY,
-    COCUMENTBESCHRIJVING VARCHAR(255),
-    DATUMCREATIEDOCUMENT DATE,
-    DATUMONTVANGSTDOCUMENT DATE,
-    DATUMVERZENDINGDOCUMENT DATE,
-    DOCUMENTAUTEUR VARCHAR(200),
-    DOCUMENTIDENTIFICATIE VARCHAR(255),
-    DOCUMENTTITEL VARCHAR(200),
-    VERTROUWELIJKAANDUIDING VARCHAR(20)
+CREATE TABLE kadastrale_onroerende_zaak_aantekening (
+    kadastrale_onroerende_zaak_aantekening_id INTEGER PRIMARY KEY,
+    aard_aantekening_kadastraal_object VARCHAR(255),
+    beschrijving_aantekening_kadastraal_object VARCHAR(24),
+    datum_begin_aantekening_kadastraal_object DATE,
+    datum_einde_aantekening_kadastraal_object DATE,
+    heeft_betrekking_op_kadastrale_onroerende_zaak_id INTEGER,
+    kadaster_identificatie_aantekening VARCHAR(255)
 );
 
-CREATE TABLE KADASTRALEMUTATIE (
-    KADASTRALEMUTATIE_ID INTEGER PRIMARY KEY,
-    HEEFT_BETREKKING_OP_ZAKELIJKRECHT_ID INTEGER
+CREATE TABLE kp_kdstrlmtt_kdstrlnrrndzk (
+    kp_kdstrlmtt_kdstrlnrrndzk_id INTEGER PRIMARY KEY,
+    kadastrale_mutatie_id INTEGER,
+    kadastrale_onroerende_zaak_id INTEGER
 );
 
-CREATE TABLE KADASTRAALPERCEEL (
-    KADASTRALEONROERENDEZAAK_ID INTEGER PRIMARY KEY,
-    AANDUIDINGSOORTGROOTTE VARCHAR(255),
-    BEGRENZINGPERCEEL VARCHAR(255),
-    GROOTTEPERCEEL VARCHAR(255),
-    INDICATIEDEELPERCEEL BOOLEAN,
-    OMSCHRIJVINGDEELPERCEEL VARCHAR(20),
-    PLAATSCOORDINATENPERCEEL GEOMETRY
+CREATE TABLE kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij (
+    kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_id INTEGER PRIMARY KEY,
+    is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_1_id INTEGER,
+    is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_2_id INTEGER
 );
 
-CREATE TABLE APPARTEMENTSRECHT (
-    KADASTRALEONROERENDEZAAK_ID INTEGER PRIMARY KEY
+CREATE TABLE kp_rchtsprsn_kdstrlmtt (
+    kp_rchtsprsn_kdstrlmtt_id INTEGER PRIMARY KEY,
+    rechtspersoon_id INTEGER,
+    kadastrale_mutatie_id INTEGER
 );
 
-CREATE TABLE KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ (
-    KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_ID INTEGER PRIMARY KEY,
-    IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_1_ID INTEGER,
-    IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_2_ID INTEGER
+CREATE TABLE rechtspersoon (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_buitenland VARCHAR(149),
+    adres_correspondentie VARCHAR(100),
+    emailadres VARCHAR(80),
+    faxnummer VARCHAR(20),
+    identificatie VARCHAR(17),
+    kvk_nummer VARCHAR(20),
+    naam VARCHAR(200),
+    rechtsvorm VARCHAR(100),
+    rekeningnummer VARCHAR(34),
+    telefoonnummer VARCHAR(20)
 );
 
-CREATE TABLE KADASTRALEONROERENDEZAAKAANTEKENING (
-    KADASTRALEONROERENDEZAAKAANTEKENING_ID INTEGER PRIMARY KEY,
-    AARDAANTEKENINGKADASTRAALOBJECT VARCHAR(255),
-    BESCHRIJVINGAANTEKENINGKADASTRAALOBJECT VARCHAR(255),
-    DATUMBEGINAANTEKENINGKADASTRAALOBJECT DATE,
-    DATUMEINDEAANTEKENINGKADASTRAALOBJECT DATE,
-    HEEFT_BETREKKING_OP_KADASTRALEONROERENDEZAAK_ID INTEGER,
-    KADASTERIDENTIFICATIEAANTEKENING VARCHAR(255)
+CREATE TABLE zakelijk_recht (
+    zakelijk_recht_id INTEGER PRIMARY KEY,
+    aard_zakelijk_recht VARCHAR(255),
+    datum_einde_recht DATE,
+    datum_ingang_recht DATE,
+    heeft_betrekking_op_kadastrale_mutatie_id INTEGER,
+    identificatie_zakelijk_recht VARCHAR(255),
+    is_belast_met_zakelijk_recht_id INTEGER,
+    rust_op_kadastrale_onroerende_zaak_id INTEGER,
+    toelichting_bewaarder VARCHAR(100)
 );
 
-ALTER TABLE KADASTRAALPERCEEL ADD CONSTRAINT FK_KADASTRAALPERCEEL_GEN_KADASTRALEONROERENDEZAAK FOREIGN KEY (KADASTRALEONROERENDEZAAK_ID) REFERENCES KADASTRALEONROERENDEZAAK (KADASTRALEONROERENDEZAAK_ID);
--- Generalization to KADASTRALEONROERENDEZAAK
+ALTER TABLE appartementsrecht ADD CONSTRAINT fk_appartementsrecht_gen_kadastrale_onroerende_zaak FOREIGN KEY (kadastrale_onroerende_zaak_id) REFERENCES kadastrale_onroerende_zaak (kadastrale_onroerende_zaak_id);
+-- Generalization to kadastrale_onroerende_zaak
 
-ALTER TABLE APPARTEMENTSRECHT ADD CONSTRAINT FK_APPARTEMENTSRECHT_GEN_KADASTRALEONROERENDEZAAK FOREIGN KEY (KADASTRALEONROERENDEZAAK_ID) REFERENCES KADASTRALEONROERENDEZAAK (KADASTRALEONROERENDEZAAK_ID);
--- Generalization to KADASTRALEONROERENDEZAAK
+ALTER TABLE kadastraal_perceel ADD CONSTRAINT fk_kadastraal_perceel_gen_kadastrale_onroerende_zaak FOREIGN KEY (kadastrale_onroerende_zaak_id) REFERENCES kadastrale_onroerende_zaak (kadastrale_onroerende_zaak_id);
+-- Generalization to kadastrale_onroerende_zaak
 
-ALTER TABLE KP_KDSTRLMTT_KDSTRLNRRNDZK ADD CONSTRAINT FK_KP_KDSTRLMTT_KDSTRLNRRNDZK_1 FOREIGN KEY (KADASTRALEMUTATIE_ID) REFERENCES KADASTRALEMUTATIE (KADASTRALEMUTATIE_ID);
--- KADASTRALEMUTATIE (many-to-many junction, Connector_ID: 740)
+ALTER TABLE kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij ADD CONSTRAINT fk_kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_1 FOREIGN KEY (is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_1_id) REFERENCES kadastrale_onroerende_zaak (kadastrale_onroerende_zaak_id);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 10956)
 
-ALTER TABLE KP_KDSTRLMTT_KDSTRLNRRNDZK ADD CONSTRAINT FK_KP_KDSTRLMTT_KDSTRLNRRNDZK_2 FOREIGN KEY (KADASTRALEONROERENDEZAAK_ID) REFERENCES KADASTRALEONROERENDEZAAK (KADASTRALEONROERENDEZAAK_ID);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 740)
+ALTER TABLE kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij ADD CONSTRAINT fk_kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_2 FOREIGN KEY (is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_2_id) REFERENCES kadastrale_onroerende_zaak (kadastrale_onroerende_zaak_id);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 10956)
 
-ALTER TABLE KP_RCHTSPRSN_KDSTRLMTT ADD CONSTRAINT FK_KP_RCHTSPRSN_KDSTRLMTT_1 FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- RECHTSPERSOON (many-to-many junction, Connector_ID: 1909)
+ALTER TABLE kp_rchtsprsn_kdstrlmtt ADD CONSTRAINT fk_kp_rchtsprsn_kdstrlmtt_1 FOREIGN KEY (rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- rechtspersoon (many-to-many junction, Connector_ID: 11527)
 
-ALTER TABLE KP_RCHTSPRSN_KDSTRLMTT ADD CONSTRAINT FK_KP_RCHTSPRSN_KDSTRLMTT_2 FOREIGN KEY (KADASTRALEMUTATIE_ID) REFERENCES KADASTRALEMUTATIE (KADASTRALEMUTATIE_ID);
--- KADASTRALEMUTATIE (many-to-many junction, Connector_ID: 1909)
+ALTER TABLE kp_rchtsprsn_kdstrlmtt ADD CONSTRAINT fk_kp_rchtsprsn_kdstrlmtt_2 FOREIGN KEY (kadastrale_mutatie_id) REFERENCES kadastrale_mutatie (kadastrale_mutatie_id);
+-- kadastrale_mutatie (many-to-many junction, Connector_ID: 11527)
 
-ALTER TABLE KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ ADD CONSTRAINT FK_KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_1 FOREIGN KEY (IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_1_ID) REFERENCES KADASTRALEONROERENDEZAAK (KADASTRALEONROERENDEZAAK_ID);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 1933)
+ALTER TABLE kp_kdstrlmtt_kdstrlnrrndzk ADD CONSTRAINT fk_kp_kdstrlmtt_kdstrlnrrndzk_1 FOREIGN KEY (kadastrale_mutatie_id) REFERENCES kadastrale_mutatie (kadastrale_mutatie_id);
+-- kadastrale_mutatie (many-to-many junction, Connector_ID: 11528)
 
-ALTER TABLE KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ ADD CONSTRAINT FK_KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_2 FOREIGN KEY (IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_2_ID) REFERENCES KADASTRALEONROERENDEZAAK (KADASTRALEONROERENDEZAAK_ID);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 1933)
+ALTER TABLE kp_kdstrlmtt_kdstrlnrrndzk ADD CONSTRAINT fk_kp_kdstrlmtt_kdstrlnrrndzk_2 FOREIGN KEY (kadastrale_onroerende_zaak_id) REFERENCES kadastrale_onroerende_zaak (kadastrale_onroerende_zaak_id);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 11528)
 
-ALTER TABLE KADASTRALEMUTATIE ADD CONSTRAINT FK_KADASTRALEMUTATIE_HEEFT_BETREKKING_OP FOREIGN KEY (HEEFT_BETREKKING_OP_ZAKELIJKRECHT_ID) REFERENCES ZAKELIJKRECHT (ZAKELIJKRECHT_ID);
--- HEEFT_BETREKKING_OP (1 to 0..*, Connector_ID: 741)
+ALTER TABLE zakelijk_recht ADD CONSTRAINT fk_zakelijk_recht_is_belast_met FOREIGN KEY (is_belast_met_zakelijk_recht_id) REFERENCES zakelijk_recht (zakelijk_recht_id);
+-- is_belast_met (0..1 to 0..*, Connector_ID: 10901)
 
-ALTER TABLE KADASTRALEONROERENDEZAAK ADD CONSTRAINT FK_KADASTRALEONROERENDEZAAK_GERELATEERD FOREIGN KEY (GERELATEERD_KADASTRALEONROERENDEZAAK_ID) REFERENCES KADASTRALEONROERENDEZAAK (KADASTRALEONROERENDEZAAK_ID);
--- GERELATEERD (1 to 0..*, Connector_ID: 1938)
+ALTER TABLE kadastrale_onroerende_zaak_aantekening ADD CONSTRAINT fk_kadastrale_onroerende_zaak_aantekening_heeft_betrekking_op FOREIGN KEY (heeft_betrekking_op_kadastrale_onroerende_zaak_id) REFERENCES kadastrale_onroerende_zaak (kadastrale_onroerende_zaak_id);
+-- heeft_betrekking_op (0..* to 1, Connector_ID: 10953)
 
-ALTER TABLE ZAKELIJKRECHT ADD CONSTRAINT FK_ZAKELIJKRECHT_IS_BELAST_MET FOREIGN KEY (IS_BELAST_MET_ZAKELIJKRECHT_ID) REFERENCES ZAKELIJKRECHT (ZAKELIJKRECHT_ID);
--- IS_BELAST_MET (0..1 to 0..*, Connector_ID: 1944)
+ALTER TABLE zakelijk_recht ADD CONSTRAINT fk_zakelijk_recht_rust_op FOREIGN KEY (rust_op_kadastrale_onroerende_zaak_id) REFERENCES kadastrale_onroerende_zaak (kadastrale_onroerende_zaak_id);
+-- rust_op (1..* to 0..1, Connector_ID: 10955)
 
-ALTER TABLE ZAKELIJKRECHT ADD CONSTRAINT FK_ZAKELIJKRECHT_RUST_OP FOREIGN KEY (RUST_OP_KADASTRALEONROERENDEZAAK_ID) REFERENCES KADASTRALEONROERENDEZAAK (KADASTRALEONROERENDEZAAK_ID);
--- RUST_OP (1..* to 0..1, Connector_ID: 1947)
+ALTER TABLE kadastrale_onroerende_zaak ADD CONSTRAINT fk_kadastrale_onroerende_zaak_gerelateerd FOREIGN KEY (gerelateerd_kadastrale_onroerende_zaak_id) REFERENCES kadastrale_onroerende_zaak (kadastrale_onroerende_zaak_id);
+-- gerelateerd (1 to 0..*, Connector_ID: 10959)
 
-ALTER TABLE KADASTRALEONROERENDEZAAKAANTEKENING ADD CONSTRAINT FK_KADASTRALEONROERENDEZAAKAANTEKENING_HEEFT_BETREKKING_OP FOREIGN KEY (HEEFT_BETREKKING_OP_KADASTRALEONROERENDEZAAK_ID) REFERENCES KADASTRALEONROERENDEZAAK (KADASTRALEONROERENDEZAAK_ID);
--- HEEFT_BETREKKING_OP (0..* to 1, Connector_ID: 1989)
+ALTER TABLE zakelijk_recht ADD CONSTRAINT fk_zakelijk_recht_heeft_betrekking_op FOREIGN KEY (heeft_betrekking_op_kadastrale_mutatie_id) REFERENCES kadastrale_mutatie (kadastrale_mutatie_id);
+-- heeft_betrekking_op (1 to 0..*, Connector_ID: 11529)
 

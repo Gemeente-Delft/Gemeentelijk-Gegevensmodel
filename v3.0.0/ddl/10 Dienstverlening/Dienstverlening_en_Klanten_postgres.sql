@@ -1,172 +1,177 @@
-CREATE TABLE NIETNATUURLIJKPERSOON (
-    NIETNATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    DATUMAANVANG DATE,
-    DATUMEINDE DATE,
-    DATUMUITSCHRIJVING DATE,
-    DATUMVOORTZETTING DATE,
-    FAXNUMMER VARCHAR(20),
-    INGESCHREVEN BOOLEAN,
-    INOPRICHTING BOOLEAN,
-    KVKNUMMER VARCHAR(255),
-    NNPID VARCHAR(255),
-    RECHTSVORM VARCHAR(255),
-    RSINNUMMER VARCHAR(255),
-    STATUTAIRENAAM VARCHAR(255),
-    STATUTAIREZETEL VARCHAR(255),
-    WEBSITEURL VARCHAR(200)
+CREATE TABLE aanvraag_of_melding (
+    aanvraag_of_melding_id INTEGER PRIMARY KEY,
+    afgehandeld BOOLEAN,
+    categorie VARCHAR(200),
+    categoriecode VARCHAR(80),
+    datum_aanmaak DATE,
+    datum_afhandeling DATE,
+    datum_begin_status DATE,
+    datum_eerste_reactie TIMESTAMP,
+    datum_einde_status DATE,
+    datum_norm_afhandeling TIMESTAMP,
+    hoofdcategorie VARCHAR(80),
+    hoofdcategoriecode VARCHAR(80),
+    identificatie VARCHAR(40),
+    indicatie_hoge_prioriteit BOOLEAN,
+    kanaal VARCHAR(80),
+    kan_leiden_tot_klantcontact_id INTEGER,
+    onderwerp VARCHAR(200),
+    onderwerpcode VARCHAR(80),
+    resultaat VARCHAR(80),
+    soort VARCHAR(80),
+    status VARCHAR(80),
+    statuscode VARCHAR(80),
+    status_volgorde VARCHAR(80),
+    subcategorie VARCHAR(200),
+    subcategoriecode VARCHAR(80)
 );
 
-CREATE TABLE NATUURLIJKPERSOON (
-    NATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    AANDUIDINGNAAMGEBRUIK VARCHAR(50),
-    AANHEFAANSCHRIJVING VARCHAR(50),
-    ACADEMISCHETITEL VARCHAR(80),
-    ACHTERNAAM VARCHAR(100),
-    ADELLIJKETITELOFPREDIKAAT VARCHAR(255),
-    ANUMMER VARCHAR(20),
-    BIJZONDERNEDERLANDERSCHAP VARCHAR(50),
-    BURGERSERVICENUMMER VARCHAR(255),
-    DATUMGEBOORTE DATE,
-    DATUMOVERLIJDEN DATE,
-    GEBOORTELAND VARCHAR(255),
-    GEBOORTEPLAATS VARCHAR(200),
-    GESLACHTSAANDUIDING VARCHAR(255),
-    GESLACHTSNAAM VARCHAR(200),
-    GESLACHTSNAAMAANSCHRIJVING VARCHAR(200),
-    HANDLICHTING VARCHAR(50),
-    INDICATIEAFSCHERMINGPERSOONSGEGEVENS BOOLEAN,
-    INDICATIEOVERLEDEN BOOLEAN,
-    LANDOVERLIJDEN VARCHAR(255),
-    NATIONALITEIT VARCHAR(100),
-    OVERLIJDENSPLAATS VARCHAR(200),
-    VOORLETTERSAANSCHRIJVING VARCHAR(20),
-    VOORNAMEN VARCHAR(200),
-    VOORNAMENAANSCHRIJVING VARCHAR(200),
-    VOORVOEGSELGESLACHTSNAAM VARCHAR(80)
+CREATE TABLE betrokkene (
+    betrokkene_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_buitenland VARCHAR(200),
+    identificatie VARCHAR(50),
+    is_natuurlijk_persoon_id INTEGER,
+    is_niet_natuurlijk_persoon_id INTEGER,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE ZAAK (
-    ZAAK_ID INTEGER PRIMARY KEY,
-    ARCHIEFNOMINATIE VARCHAR(255),
-    DATUMEINDE DATE,
-    DATUMEINDEGEPLAND DATE,
-    DATUMEINDEUITERLIJKEAFDOENING DATE,
-    DATUMLAATSTEBETALING DATE,
-    DATUMPUBLICATIE DATE,
-    DATUMREGISTRATIE DATE,
-    DATUMSTART DATE,
-    DATUMVERNIETIGINGDOSSIER DATE,
-    DUURVERLENGING VARCHAR(255),
-    HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID INTEGER,
-    INDICATIEBETALING VARCHAR(255),
-    INDICATIEDEELZAKEN BOOLEAN,
-    INDICATIEOPSCHORTING VARCHAR(255),
-    IS_DEELZAAK_VAN_ZAAK_ID INTEGER,
-    LEGES VARCHAR(100),
-    OMSCHRIJVING VARCHAR(80),
-    OMSCHRIJVINGRESULTAAT VARCHAR(80),
-    REDENOPSCHORTING VARCHAR(200),
-    REDENVERLENGING VARCHAR(200),
-    TOELICHTING VARCHAR(255),
-    TOELICHTINGRESULTAAT VARCHAR(255),
-    VERTROUWELIJKHEID VARCHAR(255),
-    ZAAKIDENTIFICATIE VARCHAR(255),
-    ZAAKNIVEAU VARCHAR(255)
+CREATE TABLE klantcontact (
+    klantcontact_id INTEGER PRIMARY KEY,
+    eindtijd TIMESTAMP,
+    heeft_betrekking_op_zaak_id INTEGER,
+    heeft_klantcontacten_betrokkene_id INTEGER,
+    kanaal VARCHAR(20),
+    notitie TEXT,
+    soort VARCHAR(255),
+    starttijd TIMESTAMP,
+    tijdsduur INTEGER,
+    toelichting TEXT,
+    wachttijd_totaal INTEGER
 );
 
-CREATE TABLE KP_NTNTRLJKPRSN_NTRLJKPRSN (
-    KP_NTNTRLJKPRSN_NTRLJKPRSN_ID INTEGER PRIMARY KEY,
-    NIETNATUURLIJKPERSOON_ID INTEGER,
-    NATUURLIJKPERSOON_ID INTEGER
+CREATE TABLE kp_btrkkn_zk (
+    kp_btrkkn_zk_id INTEGER PRIMARY KEY,
+    betrokkene_id INTEGER,
+    zaak_id INTEGER
 );
 
-CREATE TABLE BETROKKENE (
-    BETROKKENE_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESBUITENLAND VARCHAR(200),
-    IDENTIFICATIE VARCHAR(50),
-    IS_NATUURLIJKPERSOON_ID INTEGER,
-    IS_NIETNATUURLIJKPERSOON_ID INTEGER,
-    NAAM VARCHAR(200)
+CREATE TABLE kp_ntntrljkprsn_ntrljkprsn (
+    kp_ntntrljkprsn_ntrljkprsn_id INTEGER PRIMARY KEY,
+    niet_natuurlijk_persoon_id INTEGER,
+    natuurlijk_persoon_id INTEGER
 );
 
-CREATE TABLE AANVRAAGOFMELDING (
-    AANVRAAGOFMELDING_ID INTEGER PRIMARY KEY,
-    AFGEHANDELD BOOLEAN,
-    CATEGORIE VARCHAR(200),
-    CATEGORIECODE VARCHAR(80),
-    DATUMAANMAAK DATE,
-    DATUMAFHANDELING DATE,
-    DATUMBEGINSTATUS DATE,
-    DATUMEINDESTATUS DATE,
-    HOOFDCATEGORIE VARCHAR(80),
-    HOOFDCATEGORIECODE VARCHAR(80),
-    IDENTIFICATIE VARCHAR(255),
-    KANAAL VARCHAR(80),
-    KAN_LEIDEN_TOT_ZAAK_ID INTEGER,
-    ONDERWERP VARCHAR(200),
-    ONDERWERPCODE VARCHAR(80),
-    SOORT VARCHAR(80),
-    STATUS VARCHAR(80),
-    STATUSCODE VARCHAR(80),
-    STATUSVOLGORDE VARCHAR(80),
-    SUBCATEGORIE VARCHAR(200),
-    SUBCATEGORIECODE VARCHAR(80)
+CREATE TABLE natuurlijk_persoon (
+    natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    aanduiding_naamgebruik VARCHAR(50),
+    aanhef_aanschrijving VARCHAR(50),
+    academische_titel VARCHAR(80),
+    achternaam VARCHAR(100),
+    adellijke_titel_of_predikaat VARCHAR(255),
+    anummer VARCHAR(20),
+    bijzonder_nederlanderschap VARCHAR(50),
+    burgerservicenummer VARCHAR(9),
+    datum_geboorte CHAR(8),
+    datum_overlijden CHAR(8),
+    geboorteland VARCHAR(255),
+    geboorteplaats VARCHAR(200),
+    geslachtsaanduiding VARCHAR(1),
+    geslachtsnaam VARCHAR(200),
+    geslachtsnaam_aanschrijving VARCHAR(200),
+    handlichting VARCHAR(50),
+    indicatie_afscherming_persoonsgegevens BOOLEAN,
+    indicatie_overleden BOOLEAN,
+    land_overlijden VARCHAR(255),
+    nationaliteit VARCHAR(100),
+    overlijdensplaats VARCHAR(200),
+    voorletters_aanschrijving VARCHAR(20),
+    voornamen VARCHAR(200),
+    voornamen_aanschrijving VARCHAR(200),
+    voorvoegsel_geslachtsnaam VARCHAR(80)
 );
 
-CREATE TABLE KP_BTRKKN_ZK (
-    KP_BTRKKN_ZK_ID INTEGER PRIMARY KEY,
-    BETROKKENE_ID INTEGER,
-    ZAAK_ID INTEGER
+CREATE TABLE niet_natuurlijk_persoon (
+    niet_natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    datum_aanvang DATE,
+    datum_einde DATE,
+    datum_uitschrijving DATE,
+    datum_voortzetting DATE,
+    faxnummer VARCHAR(20),
+    ingeschreven BOOLEAN,
+    in_oprichting BOOLEAN,
+    kvk_nummer VARCHAR(8),
+    nnpid INTEGER,
+    rechtsvorm VARCHAR(255),
+    rsin_nummer VARCHAR(8),
+    statutaire_naam VARCHAR(500),
+    statutaire_zetel VARCHAR(40),
+    website_url VARCHAR(200)
 );
 
-CREATE TABLE KLANTCONTACT (
-    KLANTCONTACT_ID INTEGER PRIMARY KEY,
-    EINDTIJD TIMESTAMP,
-    HEEFT_BETREKKING_OP_ZAAK_ID INTEGER,
-    HEEFT_KLANTCONTACTEN_BETROKKENE_ID INTEGER,
-    KANAAL VARCHAR(20),
-    KAN_LEIDEN_TOT_AANVRAAGOFMELDING_ID INTEGER,
-    NOTITIE TEXT,
-    STARTTIJD TIMESTAMP,
-    TIJDSDUUR TIMESTAMP,
-    TOELICHTING TEXT,
-    WACHTTIJDTOTAAL TIMESTAMP
+CREATE TABLE zaak (
+    zaak_id INTEGER PRIMARY KEY,
+    archiefnominatie VARCHAR(1),
+    datum_einde DATE,
+    datum_einde_gepland DATE,
+    datum_einde_uiterlijke_afdoening DATE,
+    datum_laatste_betaling DATE,
+    datum_publicatie DATE,
+    datum_registratie DATE,
+    datum_start DATE,
+    datum_vernietiging_dossier DATE,
+    duur_verlenging INTEGER,
+    heeft_betrekking_op_andere_zaak_id INTEGER,
+    indicatie_betaling VARCHAR(12),
+    indicatie_deelzaken BOOLEAN,
+    indicatie_opschorting VARCHAR(1),
+    is_deelzaak_van_zaak_id INTEGER,
+    kan_leiden_tot_aanvraag_of_melding_id INTEGER,
+    leges VARCHAR(100),
+    omschrijving VARCHAR(80),
+    omschrijving_resultaat VARCHAR(80),
+    reden_opschorting VARCHAR(200),
+    reden_verlenging VARCHAR(200),
+    toelichting VARCHAR(1000),
+    toelichting_resultaat VARCHAR(1000),
+    vertrouwelijkheid VARCHAR(40),
+    zaakidentificatie VARCHAR(40),
+    zaakniveau INTEGER
 );
 
-ALTER TABLE KP_NTNTRLJKPRSN_NTRLJKPRSN ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_1 FOREIGN KEY (NIETNATUURLIJKPERSOON_ID) REFERENCES NIETNATUURLIJKPERSOON (NIETNATUURLIJKPERSOON_ID);
--- NIETNATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE kp_ntntrljkprsn_ntrljkprsn ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_1 FOREIGN KEY (niet_natuurlijk_persoon_id) REFERENCES niet_natuurlijk_persoon (niet_natuurlijk_persoon_id);
+-- niet_natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE KP_NTNTRLJKPRSN_NTRLJKPRSN ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_2 FOREIGN KEY (NATUURLIJKPERSOON_ID) REFERENCES NATUURLIJKPERSOON (NATUURLIJKPERSOON_ID);
--- NATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE kp_ntntrljkprsn_ntrljkprsn ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_2 FOREIGN KEY (natuurlijk_persoon_id) REFERENCES natuurlijk_persoon (natuurlijk_persoon_id);
+-- natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE KP_BTRKKN_ZK ADD CONSTRAINT FK_KP_BTRKKN_ZK_1 FOREIGN KEY (BETROKKENE_ID) REFERENCES BETROKKENE (BETROKKENE_ID);
--- BETROKKENE (many-to-many junction, Connector_ID: 2164)
+ALTER TABLE kp_btrkkn_zk ADD CONSTRAINT fk_kp_btrkkn_zk_1 FOREIGN KEY (betrokkene_id) REFERENCES betrokkene (betrokkene_id);
+-- betrokkene (many-to-many junction, Connector_ID: 11067)
 
-ALTER TABLE KP_BTRKKN_ZK ADD CONSTRAINT FK_KP_BTRKKN_ZK_2 FOREIGN KEY (ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- ZAAK (many-to-many junction, Connector_ID: 2164)
+ALTER TABLE kp_btrkkn_zk ADD CONSTRAINT fk_kp_btrkkn_zk_2 FOREIGN KEY (zaak_id) REFERENCES zaak (zaak_id);
+-- zaak (many-to-many junction, Connector_ID: 11067)
 
-ALTER TABLE AANVRAAGOFMELDING ADD CONSTRAINT FK_AANVRAAGOFMELDING_KAN_LEIDEN_TOT FOREIGN KEY (KAN_LEIDEN_TOT_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- KAN_LEIDEN_TOT (0..1 to 0..*, Connector_ID: 380)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_heeft_betrekking_op_andere FOREIGN KEY (heeft_betrekking_op_andere_zaak_id) REFERENCES zaak (zaak_id);
+-- heeft_betrekking_op_andere (1 to 0..*, Connector_ID: 11020)
 
-ALTER TABLE KLANTCONTACT ADD CONSTRAINT FK_KLANTCONTACT_KAN_LEIDEN_TOT FOREIGN KEY (KAN_LEIDEN_TOT_AANVRAAGOFMELDING_ID) REFERENCES AANVRAAGOFMELDING (AANVRAAGOFMELDING_ID);
--- KAN_LEIDEN_TOT (0..1 to 0..*, Connector_ID: 2057)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_is_deelzaak_van FOREIGN KEY (is_deelzaak_van_zaak_id) REFERENCES zaak (zaak_id);
+-- is_deelzaak_van (1 to 0..1, Connector_ID: 11022)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_HEEFT_BETREKKING_OP_ANDERE FOREIGN KEY (HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- HEEFT_BETREKKING_OP_ANDERE (1 to 0..*, Connector_ID: 2108)
+ALTER TABLE klantcontact ADD CONSTRAINT fk_klantcontact_heeft_betrekking_op FOREIGN KEY (heeft_betrekking_op_zaak_id) REFERENCES zaak (zaak_id);
+-- heeft_betrekking_op (0..* to 0..1, Connector_ID: 11054)
 
-ALTER TABLE KLANTCONTACT ADD CONSTRAINT FK_KLANTCONTACT_HEEFT_BETREKKING_OP FOREIGN KEY (HEEFT_BETREKKING_OP_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- HEEFT_BETREKKING_OP (0..* to 0..1, Connector_ID: 2115)
+ALTER TABLE klantcontact ADD CONSTRAINT fk_klantcontact_heeft_klantcontacten FOREIGN KEY (heeft_klantcontacten_betrokkene_id) REFERENCES betrokkene (betrokkene_id);
+-- heeft_klantcontacten (0..* to 0..1, Connector_ID: 11062)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_IS_DEELZAAK_VAN FOREIGN KEY (IS_DEELZAAK_VAN_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- IS_DEELZAAK_VAN (1 to 0..1, Connector_ID: 2121)
+ALTER TABLE betrokkene ADD CONSTRAINT fk_betrokkene_is FOREIGN KEY (is_niet_natuurlijk_persoon_id) REFERENCES niet_natuurlijk_persoon (niet_natuurlijk_persoon_id);
+-- IS (0..1 to 1, Connector_ID: 11064)
 
-ALTER TABLE BETROKKENE ADD CONSTRAINT FK_BETROKKENE_IS FOREIGN KEY (IS_NIETNATUURLIJKPERSOON_ID) REFERENCES NIETNATUURLIJKPERSOON (NIETNATUURLIJKPERSOON_ID);
--- IS (0..1 to 1, Connector_ID: 2159)
+ALTER TABLE betrokkene ADD CONSTRAINT fk_betrokkene_is_2 FOREIGN KEY (is_natuurlijk_persoon_id) REFERENCES natuurlijk_persoon (natuurlijk_persoon_id);
+-- IS (0..1 to 1, Connector_ID: 11066)
 
-ALTER TABLE KLANTCONTACT ADD CONSTRAINT FK_KLANTCONTACT_HEEFT_KLANTCONTACTEN FOREIGN KEY (HEEFT_KLANTCONTACTEN_BETROKKENE_ID) REFERENCES BETROKKENE (BETROKKENE_ID);
--- HEEFT_KLANTCONTACTEN (0..* to 0..1, Connector_ID: 2162)
+ALTER TABLE aanvraag_of_melding ADD CONSTRAINT fk_aanvraag_of_melding_kan_leiden_tot FOREIGN KEY (kan_leiden_tot_klantcontact_id) REFERENCES klantcontact (klantcontact_id);
+-- kan_leiden_tot (0..1 to 0..*, Connector_ID: 11164)
 
-ALTER TABLE BETROKKENE ADD CONSTRAINT FK_BETROKKENE_IS_2 FOREIGN KEY (IS_NATUURLIJKPERSOON_ID) REFERENCES NATUURLIJKPERSOON (NATUURLIJKPERSOON_ID);
--- IS (0..1 to 1, Connector_ID: 2163)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_kan_leiden_tot FOREIGN KEY (kan_leiden_tot_aanvraag_of_melding_id) REFERENCES aanvraag_of_melding (aanvraag_of_melding_id);
+-- kan_leiden_tot (0..1 to 0..*, Connector_ID: 11168)
 

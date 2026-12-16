@@ -1,55 +1,55 @@
-CREATE TABLE HUISHOUDEN (
-    HUISHOUDEN_ID INTEGER PRIMARY KEY,
-    SOORT VARCHAR(255)
+CREATE TABLE huishouden (
+    huishouden_id INTEGER PRIMARY KEY,
+    soort VARCHAR(255)
 );
 
-CREATE TABLE RELATIESOORT (
-    RELATIESOORT_ID INTEGER PRIMARY KEY,
-    OMSCHRIJVING VARCHAR(255)
+CREATE TABLE relatiesoort (
+    relatiesoort_id INTEGER PRIMARY KEY,
+    omschrijving VARCHAR(500)
 );
 
-CREATE TABLE CLIENT (
-    CLIENT_ID INTEGER PRIMARY KEY,
-    CODE VARCHAR(80),
-    GEZAGSDRAGERGEKEND BOOLEAN,
-    JURIDISCHESTATUS VARCHAR(80),
-    MAAKT_ONDERDEEL_UIT_VAN_HUISHOUDEN_ID INTEGER,
-    WETTELIJKEVERTEGENWOORDIGING VARCHAR(80)
+CREATE TABLE client (
+    client_id INTEGER PRIMARY KEY,
+    code VARCHAR(80),
+    gezagsdrager_gekend BOOLEAN,
+    juridische_status VARCHAR(80),
+    maakt_onderdeel_uit_van_huishouden_id INTEGER,
+    wettelijke_vertegenwoordiging VARCHAR(80)
 );
 
-CREATE TABLE RELATIE (
-    RELATIE_ID INTEGER PRIMARY KEY,
-    IS_SOORT_RELATIESOORT_ID INTEGER,
-    RELATIESOORT INTEGER
+CREATE TABLE relatie (
+    relatie_id INTEGER PRIMARY KEY,
+    is_soort_relatiesoort_id INTEGER,
+    relatiesoort INTEGER
 );
 
-CREATE TABLE KP_RLT_HSHDN (
-    KP_RLT_HSHDN_ID INTEGER PRIMARY KEY,
-    RELATIE_ID INTEGER,
-    HUISHOUDEN_ID INTEGER
+CREATE TABLE kp_clnt_rlt (
+    kp_clnt_rlt_id INTEGER PRIMARY KEY,
+    client_id INTEGER,
+    relatie_id INTEGER
 );
 
-CREATE TABLE KP_CLNT_RLT (
-    KP_CLNT_RLT_ID INTEGER PRIMARY KEY,
-    CLIENT_ID INTEGER,
-    RELATIE_ID INTEGER
+CREATE TABLE kp_rlt_hshdn (
+    kp_rlt_hshdn_id INTEGER PRIMARY KEY,
+    relatie_id INTEGER,
+    huishouden_id INTEGER
 );
 
-ALTER TABLE KP_RLT_HSHDN ADD CONSTRAINT FK_KP_RLT_HSHDN_1 FOREIGN KEY (RELATIE_ID) REFERENCES RELATIE (RELATIE_ID);
--- RELATIE (many-to-many junction, Connector_ID: 929)
+ALTER TABLE kp_rlt_hshdn ADD CONSTRAINT fk_kp_rlt_hshdn_1 FOREIGN KEY (relatie_id) REFERENCES relatie (relatie_id);
+-- relatie (many-to-many junction, Connector_ID: 11727)
 
-ALTER TABLE KP_RLT_HSHDN ADD CONSTRAINT FK_KP_RLT_HSHDN_2 FOREIGN KEY (HUISHOUDEN_ID) REFERENCES HUISHOUDEN (HUISHOUDEN_ID);
--- HUISHOUDEN (many-to-many junction, Connector_ID: 929)
+ALTER TABLE kp_rlt_hshdn ADD CONSTRAINT fk_kp_rlt_hshdn_2 FOREIGN KEY (huishouden_id) REFERENCES huishouden (huishouden_id);
+-- huishouden (many-to-many junction, Connector_ID: 11727)
 
-ALTER TABLE KP_CLNT_RLT ADD CONSTRAINT FK_KP_CLNT_RLT_1 FOREIGN KEY (CLIENT_ID) REFERENCES CLIENT (CLIENT_ID);
--- CLIENT (many-to-many junction, Connector_ID: 954)
+ALTER TABLE kp_clnt_rlt ADD CONSTRAINT fk_kp_clnt_rlt_1 FOREIGN KEY (client_id) REFERENCES client (client_id);
+-- client (many-to-many junction, Connector_ID: 11741)
 
-ALTER TABLE KP_CLNT_RLT ADD CONSTRAINT FK_KP_CLNT_RLT_2 FOREIGN KEY (RELATIE_ID) REFERENCES RELATIE (RELATIE_ID);
--- RELATIE (many-to-many junction, Connector_ID: 954)
+ALTER TABLE kp_clnt_rlt ADD CONSTRAINT fk_kp_clnt_rlt_2 FOREIGN KEY (relatie_id) REFERENCES relatie (relatie_id);
+-- relatie (many-to-many junction, Connector_ID: 11741)
 
-ALTER TABLE RELATIE ADD CONSTRAINT FK_RELATIE_IS_SOORT FOREIGN KEY (IS_SOORT_RELATIESOORT_ID) REFERENCES RELATIESOORT (RELATIESOORT_ID);
--- IS_SOORT (0..* to 1, Connector_ID: 922)
+ALTER TABLE relatie ADD CONSTRAINT fk_relatie_is_soort FOREIGN KEY (is_soort_relatiesoort_id) REFERENCES relatiesoort (relatiesoort_id);
+-- is_soort (0..* to 1, Connector_ID: 11720)
 
-ALTER TABLE CLIENT ADD CONSTRAINT FK_CLIENT_MAAKT_ONDERDEEL_UIT_VAN FOREIGN KEY (MAAKT_ONDERDEEL_UIT_VAN_HUISHOUDEN_ID) REFERENCES HUISHOUDEN (HUISHOUDEN_ID);
--- MAAKT_ONDERDEEL_UIT_VAN (0..* to 1, Connector_ID: 949)
+ALTER TABLE client ADD CONSTRAINT fk_client_maakt_onderdeel_uit_van FOREIGN KEY (maakt_onderdeel_uit_van_huishouden_id) REFERENCES huishouden (huishouden_id);
+-- maakt_onderdeel_uit_van (0..* to 1, Connector_ID: 11740)
 

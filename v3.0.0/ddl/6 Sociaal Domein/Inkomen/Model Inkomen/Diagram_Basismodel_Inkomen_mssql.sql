@@ -1,133 +1,133 @@
-CREATE TABLE [INKOMENSVOORZIENING] (
-    [INKOMENSVOORZIENING_ID] INT PRIMARY KEY,
-    [ADMINISTRATIEVEEINDDATUM] DATE,
-    [ADMINISTRATIEVESTARTDATUM] DATE,
-    [BEDRAG] DECIMAL(10,2),
-    [BETALINGSMOMENTCODE] VARCHAR(255),
-    [CODE] VARCHAR(255),
-    [DATUMTOEKENNING] DATE,
-    [EENMALIG] BIT,
-    [EINDDATUM] DATE,
-    [GROEP] VARCHAR(255),
-    [INDICATIEBLOKKERING] BIT,
-    [INDICATIESTUDIETOESLAG] BIT,
-    [INDICATIEUITKERINGSPLITSEN] BIT,
-    [INDICATIEUITKERINGSSPECIFICATIE] BIT,
-    [INGANGSDATUM] DATE,
-    [IS_OPGEBOUWD_UIT_COMPONENT_ID] INT,
-    [TOEKENNINGSDATUM] DATE,
-    [VERSTERKKINGSVORM] VARCHAR(255),
-    [VERWERKTTOTENMETDATUM] DATE
+CREATE TABLE [component_soort] (
+    [component_soort_id] INT PRIMARY KEY,
+    [componentcode] NVARCHAR(50),
+    [kolom] NVARCHAR(50),
+    [kolomcode] NVARCHAR(50),
+    [omschrijving] NVARCHAR(MAX),
+    [regeling] NVARCHAR(100),
+    [regelingcode] NVARCHAR(50)
 );
 
-CREATE TABLE [COMPONENT] (
-    [COMPONENT_ID] INT PRIMARY KEY,
-    [BEDRAG] DECIMAL(10,2),
-    [BEGINDATUMBETREKKINGOP] DATE,
-    [DEBETCREDIT] VARCHAR(255),
-    [EINDATUMBETREKKINGOP] DATE,
-    [GROEP] VARCHAR(255),
-    [GROEPCODE] VARCHAR(255),
-    [GROOTBOEKCODE] VARCHAR(255),
-    [GROOTBOEKOMSCHRIJVING] VARCHAR(255),
-    [HEEFT_UITKERINGSRUN_ID] INT,
-    [IS_VAN_SOORT_COMPONENTSOORT_ID] INT,
-    [KOSTENPLAATS] DECIMAL(10,2),
-    [OMSCHRIJVING] VARCHAR(255),
-    [REKENINGNUMMER] VARCHAR(255),
-    [TOELICHTING] VARCHAR(255)
+CREATE TABLE [inkomensvoorzieningsoort] (
+    [inkomensvoorzieningsoort_id] INT PRIMARY KEY,
+    [code] NVARCHAR(20),
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX),
+    [regeling] NVARCHAR(200),
+    [regelingscode] NVARCHAR(20),
+    [vergoeding] NVARCHAR(200),
+    [vergoedingscode] NVARCHAR(20),
+    [wet] NVARCHAR(255)
 );
 
-CREATE TABLE [INKOMENSVOORZIENINGSOORT] (
-    [INKOMENSVOORZIENINGSOORT_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(255),
-    [IS_SOORT_VOORZIENING_INKOMENSVOORZIENING_ID] INT,
-    [NAAM] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(255),
-    [REGELING] VARCHAR(255),
-    [REGELINGSCODE] VARCHAR(255),
-    [VERGOEDING] VARCHAR(255),
-    [VERGOEDINGSCODE] VARCHAR(255),
-    [WET] VARCHAR(255)
+CREATE TABLE [regelingsoort] (
+    [regelingsoort_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [CLIENT] (
-    [CLIENT_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(80),
-    [GEZAGSDRAGERGEKEND] BIT,
-    [HEEFT_REGELING_REGELING_ID] INT,
-    [HEEFT_VOORZIENING_INKOMENSVOORZIENING_ID] INT,
-    [IS_PARTNER_VAN_INKOMENSVOORZIENING_ID] INT,
-    [JURIDISCHESTATUS] VARCHAR(80),
-    [WETTELIJKEVERTEGENWOORDIGING] VARCHAR(80)
+CREATE TABLE [uitkerings_run] (
+    [uitkerings_run_id] INT PRIMARY KEY,
+    [datum_run] DATE,
+    [frequentie] NVARCHAR(20),
+    [periode_run] NVARCHAR(20),
+    [soort_run] NVARCHAR(50)
 );
 
-CREATE TABLE [COMPONENTSOORT] (
-    [COMPONENTSOORT_ID] INT PRIMARY KEY,
-    [COMPONENTCODE] VARCHAR(255),
-    [KOLOM] VARCHAR(255),
-    [KOLOMCODE] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(255),
-    [REGELING] VARCHAR(255),
-    [REGELINGCODE] VARCHAR(255)
+CREATE TABLE [inkomensvoorziening] (
+    [inkomensvoorziening_id] INT PRIMARY KEY,
+    [administratieve_einddatum] DATE,
+    [administratieve_startdatum] DATE,
+    [bedrag] DECIMAL(10,2),
+    [betalingsmomentcode] NVARCHAR(4),
+    [code] NVARCHAR(4),
+    [datum_toekenning] DATE,
+    [eenmalig] BIT,
+    [einddatum] DATE,
+    [groep] NVARCHAR(100),
+    [indicatie_blokkering] BIT,
+    [indicatie_studietoeslag] BIT,
+    [indicatie_uitkering_splitsen] BIT,
+    [indicatie_uitkeringsspecificatie] BIT,
+    [ingangsdatum] DATE,
+    [is_soort_voorziening_inkomensvoorzieningsoort_id] INT,
+    [toekenningsdatum] DATE,
+    [versterkkingsvorm] NVARCHAR(200),
+    [verwerkt_tot_en_met_datum] DATE
 );
 
-CREATE TABLE [REGELING] (
-    [REGELING_ID] INT PRIMARY KEY,
-    [EINDDATUM] DATE,
-    [IS_REGELINGSOORT_REGELINGSOORT_ID] INT,
-    [OMSCHRIJVING] VARCHAR(255),
-    [STARTDATUM] DATE,
-    [TOEKENNINGSDATUM] DATE
+CREATE TABLE [client] (
+    [client_id] INT PRIMARY KEY,
+    [code] NVARCHAR(80),
+    [gezagsdrager_gekend] BIT,
+    [heeft_voorziening_inkomensvoorziening_id] INT,
+    [is_partner_van_inkomensvoorziening_id] INT,
+    [juridische_status] NVARCHAR(80),
+    [wettelijke_vertegenwoordiging] NVARCHAR(80)
 );
 
-CREATE TABLE [UITKERINGSRUN] (
-    [UITKERINGSRUN_ID] INT PRIMARY KEY,
-    [DATUMRUN] DATE,
-    [FREQUENTIE] VARCHAR(255),
-    [PERIODERUN] VARCHAR(255),
-    [SOORTRUN] VARCHAR(255)
+CREATE TABLE [component] (
+    [component_id] INT PRIMARY KEY,
+    [bedrag] DECIMAL(10,2),
+    [begindatum_betrekkingop] DATE,
+    [debet_credit] NVARCHAR(50),
+    [eindatum_betrekkingop] DATE,
+    [groep] NVARCHAR(50),
+    [groepcode] NVARCHAR(20),
+    [grootboekcode] NVARCHAR(50),
+    [grootboekomschrijving] NVARCHAR(100),
+    [heeft_uitkerings_run_id] INT,
+    [is_opgebouwd_uit_inkomensvoorziening_id] INT,
+    [is_van_soort_component_soort_id] INT,
+    [kostenplaats] NVARCHAR(50),
+    [omschrijving] NVARCHAR(100),
+    [rekening_nummer] NVARCHAR(50),
+    [toelichting] NVARCHAR(50)
 );
 
-CREATE TABLE [REGELINGSOORT] (
-    [REGELINGSOORT_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(255)
+CREATE TABLE [kp_clnt_inkmnsvrznng] (
+    [kp_clnt_inkmnsvrznng_id] INT PRIMARY KEY,
+    [client_id] INT,
+    [inkomensvoorziening_id] INT
 );
 
-CREATE TABLE [KP_CLNT_INKMNSVRZNNG] (
-    [KP_CLNT_INKMNSVRZNNG_ID] INT PRIMARY KEY,
-    [CLIENT_ID] INT,
-    [INKOMENSVOORZIENING_ID] INT
+CREATE TABLE [regeling] (
+    [regeling_id] INT PRIMARY KEY,
+    [einddatum] DATE,
+    [heeft_regeling_client_id] INT,
+    [is_regelingsoort_regelingsoort_id] INT,
+    [omschrijving] NVARCHAR(MAX),
+    [startdatum] DATE,
+    [toekenningsdatum] DATE
 );
 
-ALTER TABLE [KP_CLNT_INKMNSVRZNNG] ADD CONSTRAINT FK_KP_CLNT_INKMNSVRZNNG_1 FOREIGN KEY ([CLIENT_ID]) REFERENCES [CLIENT] ([CLIENT_ID]);
--- CLIENT (many-to-many junction, Connector_ID: 1707)
+ALTER TABLE [kp_clnt_inkmnsvrznng] ADD CONSTRAINT fk_kp_clnt_inkmnsvrznng_1 FOREIGN KEY ([client_id]) REFERENCES [client] ([client_id]);
+-- client (many-to-many junction, Connector_ID: 11880)
 
-ALTER TABLE [KP_CLNT_INKMNSVRZNNG] ADD CONSTRAINT FK_KP_CLNT_INKMNSVRZNNG_2 FOREIGN KEY ([INKOMENSVOORZIENING_ID]) REFERENCES [INKOMENSVOORZIENING] ([INKOMENSVOORZIENING_ID]);
--- INKOMENSVOORZIENING (many-to-many junction, Connector_ID: 1707)
+ALTER TABLE [kp_clnt_inkmnsvrznng] ADD CONSTRAINT fk_kp_clnt_inkmnsvrznng_2 FOREIGN KEY ([inkomensvoorziening_id]) REFERENCES [inkomensvoorziening] ([inkomensvoorziening_id]);
+-- inkomensvoorziening (many-to-many junction, Connector_ID: 11880)
 
-ALTER TABLE [CLIENT] ADD CONSTRAINT FK_CLIENT_HEEFT_REGELING FOREIGN KEY ([HEEFT_REGELING_REGELING_ID]) REFERENCES [REGELING] ([REGELING_ID]);
--- HEEFT_REGELING (1 to 0..*, Connector_ID: 1701)
+ALTER TABLE [regeling] ADD CONSTRAINT fk_regeling_heeft_regeling FOREIGN KEY ([heeft_regeling_client_id]) REFERENCES [client] ([client_id]);
+-- heeft_regeling (1 to 0..*, Connector_ID: 11874)
 
-ALTER TABLE [REGELING] ADD CONSTRAINT FK_REGELING_IS_REGELINGSOORT FOREIGN KEY ([IS_REGELINGSOORT_REGELINGSOORT_ID]) REFERENCES [REGELINGSOORT] ([REGELINGSOORT_ID]);
--- IS_REGELINGSOORT (0..* to 1, Connector_ID: 1703)
+ALTER TABLE [regeling] ADD CONSTRAINT fk_regeling_is_regelingsoort FOREIGN KEY ([is_regelingsoort_regelingsoort_id]) REFERENCES [regelingsoort] ([regelingsoort_id]);
+-- is_regelingsoort (0..* to 1, Connector_ID: 11876)
 
-ALTER TABLE [CLIENT] ADD CONSTRAINT FK_CLIENT_HEEFT_VOORZIENING FOREIGN KEY ([HEEFT_VOORZIENING_INKOMENSVOORZIENING_ID]) REFERENCES [INKOMENSVOORZIENING] ([INKOMENSVOORZIENING_ID]);
--- HEEFT_VOORZIENING (1 to 1, Connector_ID: 1704)
+ALTER TABLE [client] ADD CONSTRAINT fk_client_heeft_voorziening FOREIGN KEY ([heeft_voorziening_inkomensvoorziening_id]) REFERENCES [inkomensvoorziening] ([inkomensvoorziening_id]);
+-- heeft_voorziening (1 to 1, Connector_ID: 11877)
 
-ALTER TABLE [INKOMENSVOORZIENINGSOORT] ADD CONSTRAINT FK_INKOMENSVOORZIENINGSOORT_IS_SOORT_VOORZIENING FOREIGN KEY ([IS_SOORT_VOORZIENING_INKOMENSVOORZIENING_ID]) REFERENCES [INKOMENSVOORZIENING] ([INKOMENSVOORZIENING_ID]);
--- IS_SOORT_VOORZIENING (1 to 0..*, Connector_ID: 1705)
+ALTER TABLE [inkomensvoorziening] ADD CONSTRAINT fk_inkomensvoorziening_is_soort_voorziening FOREIGN KEY ([is_soort_voorziening_inkomensvoorzieningsoort_id]) REFERENCES [inkomensvoorzieningsoort] ([inkomensvoorzieningsoort_id]);
+-- is_soort_voorziening (1 to 0..*, Connector_ID: 11878)
 
-ALTER TABLE [CLIENT] ADD CONSTRAINT FK_CLIENT_IS_PARTNER_VAN FOREIGN KEY ([IS_PARTNER_VAN_INKOMENSVOORZIENING_ID]) REFERENCES [INKOMENSVOORZIENING] ([INKOMENSVOORZIENING_ID]);
--- IS_PARTNER_VAN (0 to 1, Connector_ID: 1709)
+ALTER TABLE [client] ADD CONSTRAINT fk_client_is_partner_van FOREIGN KEY ([is_partner_van_inkomensvoorziening_id]) REFERENCES [inkomensvoorziening] ([inkomensvoorziening_id]);
+-- is_partner_van (0 to 1, Connector_ID: 11882)
 
-ALTER TABLE [INKOMENSVOORZIENING] ADD CONSTRAINT FK_INKOMENSVOORZIENING_IS_OPGEBOUWD_UIT FOREIGN KEY ([IS_OPGEBOUWD_UIT_COMPONENT_ID]) REFERENCES [COMPONENT] ([COMPONENT_ID]);
--- IS_OPGEBOUWD_UIT (1 to 1..*, Connector_ID: 1714)
+ALTER TABLE [component] ADD CONSTRAINT fk_component_is_opgebouwd_uit FOREIGN KEY ([is_opgebouwd_uit_inkomensvoorziening_id]) REFERENCES [inkomensvoorziening] ([inkomensvoorziening_id]);
+-- is_opgebouwd_uit (1 to 1..*, Connector_ID: 11887)
 
-ALTER TABLE [COMPONENT] ADD CONSTRAINT FK_COMPONENT_HEEFT FOREIGN KEY ([HEEFT_UITKERINGSRUN_ID]) REFERENCES [UITKERINGSRUN] ([UITKERINGSRUN_ID]);
--- HEEFT (1..* to 1, Connector_ID: 1715)
+ALTER TABLE [component] ADD CONSTRAINT fk_component_heeft FOREIGN KEY ([heeft_uitkerings_run_id]) REFERENCES [uitkerings_run] ([uitkerings_run_id]);
+-- heeft (1..* to 1, Connector_ID: 11888)
 
-ALTER TABLE [COMPONENT] ADD CONSTRAINT FK_COMPONENT_IS_VAN_SOORT FOREIGN KEY ([IS_VAN_SOORT_COMPONENTSOORT_ID]) REFERENCES [COMPONENTSOORT] ([COMPONENTSOORT_ID]);
--- IS_VAN_SOORT (1..* to 1, Connector_ID: 1716)
+ALTER TABLE [component] ADD CONSTRAINT fk_component_is_van_soort FOREIGN KEY ([is_van_soort_component_soort_id]) REFERENCES [component_soort] ([component_soort_id]);
+-- is_van_soort (1..* to 1, Connector_ID: 11889)
 

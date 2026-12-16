@@ -1,128 +1,131 @@
-CREATE TABLE [DOCUMENT] (
-    [DOCUMENT_ID] INT PRIMARY KEY,
-    [COCUMENTBESCHRIJVING] VARCHAR(255),
-    [DATUMCREATIEDOCUMENT] DATE,
-    [DATUMONTVANGSTDOCUMENT] DATE,
-    [DATUMVERZENDINGDOCUMENT] DATE,
-    [DOCUMENTAUTEUR] VARCHAR(200),
-    [DOCUMENTIDENTIFICATIE] VARCHAR(255),
-    [DOCUMENTTITEL] VARCHAR(200),
-    [VERTROUWELIJKAANDUIDING] VARCHAR(20)
+CREATE TABLE [document] (
+    [document_id] INT PRIMARY KEY,
+    [datum_creatie_document] DATE,
+    [datum_ontvangstdocument] DATE,
+    [datum_verzending_document] DATE,
+    [document_auteur] NVARCHAR(200),
+    [document_beschrijving] NVARCHAR(1000),
+    [document_identificatie] NVARCHAR(40),
+    [document_titel] NVARCHAR(200),
+    [vertrouwelijk_aanduiding] NVARCHAR(20)
 );
 
-CREATE TABLE [OPBREKING] (
-    [OPBREKING_ID] INT PRIMARY KEY
+CREATE TABLE [omgevingsvergunning] (
+    [omgevingsvergunning_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [OMGEVINGSVERGUNNING] (
-    [OMGEVINGSVERGUNNING_ID] INT PRIMARY KEY
+CREATE TABLE [rechtspersoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [adres_binnenland] NVARCHAR(255),
+    [adres_buitenland] NVARCHAR(149),
+    [adres_correspondentie] NVARCHAR(100),
+    [emailadres] NVARCHAR(80),
+    [faxnummer] NVARCHAR(20),
+    [identificatie] NVARCHAR(17),
+    [kvk_nummer] NVARCHAR(20),
+    [naam] NVARCHAR(200),
+    [rechtsvorm] NVARCHAR(100),
+    [rekeningnummer] NVARCHAR(34),
+    [telefoonnummer] NVARCHAR(20)
 );
 
-CREATE TABLE [RECHTSPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [ADRESBINNENLAND] VARCHAR(255),
-    [ADRESBUITENLAND] VARCHAR(255),
-    [ADRESCORRESPONDENTIE] VARCHAR(100),
-    [EMAILADRES] VARCHAR(80),
-    [FAXNUMMER] VARCHAR(20),
-    [IDENTIFICATIE] VARCHAR(255),
-    [KVKNUMMER] VARCHAR(20),
-    [NAAM] VARCHAR(200),
-    [RECHTSVORM] VARCHAR(100),
-    [REKENINGNUMMER] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20)
+CREATE TABLE [grondbeheerder] (
+    [rechtspersoon_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [PROCES_VERBAAL_MOOR_MELDING] (
-    [PROCES_VERBAAL_MOOR_MELDING_ID] INT PRIMARY KEY,
-    [DATUM] DATE,
-    [GOEDKEURING] BIT,
-    [HEEFT_DOCUMENT_ID] INT,
-    [OPMERKINGEN] NVARCHAR(MAX)
+CREATE TABLE [leverancier] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(200),
+    [nummer] NVARCHAR(40)
 );
 
-CREATE TABLE [MOOR_MELDING] (
-    [MOOR_MELDING_ID] INT PRIMARY KEY,
-    [ADRESAANDUIDING] VARCHAR(255),
-    [BETREFT_OPBREKING_ID] INT,
-    [BETREFT_PROCES_VERBAAL_MOOR_MELDING_ID] INT,
-    [DATUMAANMELDING] DATE,
-    [DATUMGOEDKEURING] DATE,
-    [EINDTIJD] DATETIME2,
-    [GOEDGEKEURD] BIT,
-    [HERSTELWERKZAAMHEDENVEREIST] BIT,
-    [OMSCHRIJVINGHERSTELWERKZAAMHEDEN] NVARCHAR(MAX),
-    [PUBLICEREN] BIT,
-    [STARTTIJD] DATETIME2,
-    [VERPLICHT_TOT_OMGEVINGSVERGUNNING_ID] INT,
-    [WEGBEHEERDER] VARCHAR(80)
+CREATE TABLE [uitvoerder_graafwerkzaamheden] (
+    [rechtspersoon_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [LEVERANCIER] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(200),
-    [NUMMER] VARCHAR(255)
+CREATE TABLE [medewerker] (
+    [medewerker_id] INT PRIMARY KEY,
+    [achternaam] NVARCHAR(200),
+    [datum_in_dienst] DATE,
+    [datum_uit_dienst] DATE,
+    [emailadres] NVARCHAR(254),
+    [extern] NVARCHAR(MAX),
+    [functie] NVARCHAR(50),
+    [geleverd_via_leverancier_id] INT,
+    [geslachtsaanduiding] NVARCHAR(1),
+    [medewerker_identificatie] NVARCHAR(24),
+    [medewerker_toelichting] NVARCHAR(1000),
+    [roepnaam] NVARCHAR(30),
+    [telefoonnummer] NVARCHAR(20),
+    [voorletters] NVARCHAR(20),
+    [voorvoegsel_achternaam] NVARCHAR(10)
 );
 
-CREATE TABLE [GRONDBEHEERDER] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY
+CREATE TABLE [opbreking] (
+    [opbreking_id] INT PRIMARY KEY,
+    [maakt_uitvoerder_graafwerkzaamheden_id] INT
 );
 
-CREATE TABLE [UITVOERDER_GRAAFWERKZAAMHEDEN] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [DOET_MOOR_MELDING_ID] INT,
-    [MAAKT_OPBREKING_ID] INT
+CREATE TABLE [moor_melding] (
+    [moor_melding_id] INT PRIMARY KEY,
+    [adresaanduiding] NVARCHAR(255),
+    [betreft_opbreking_id] INT,
+    [datum_aanmelding] DATETIME2,
+    [datum_goedkeuring] DATETIME2,
+    [doet_uitvoerder_graafwerkzaamheden_id] INT,
+    [eindtijd] DATETIME2,
+    [goedgekeurd] BIT,
+    [herstelwerkzaamheden_vereist] BIT,
+    [omschrijving_herstelwerkzaamheden] NVARCHAR(MAX),
+    [publiceren] BIT,
+    [starttijd] DATETIME2,
+    [verplicht_tot_omgevingsvergunning_id] INT,
+    [wegbeheerder] NVARCHAR(80)
 );
 
-CREATE TABLE [MEDEWERKER] (
-    [MEDEWERKER_ID] INT PRIMARY KEY,
-    [ACHTERNAAM] VARCHAR(200),
-    [DATUMINDIENST] DATE,
-    [DATUMUITDIENST] DATE,
-    [EMAILADRES] VARCHAR(255),
-    [EXTERN] BIT,
-    [FUNCTIE] VARCHAR(50),
-    [GELEVERD_VIA_LEVERANCIER_ID] INT,
-    [GESLACHTSAANDUIDING] VARCHAR(255),
-    [MEDEWERKERIDENTIFICATIE] VARCHAR(255),
-    [MEDEWERKERTOELICHTING] VARCHAR(255),
-    [ROEPNAAM] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20),
-    [VERLEENT_PROCES_VERBAAL_MOOR_MELDING_ID] INT,
-    [VOORLETTERS] VARCHAR(20),
-    [VOORVOEGSELACHTERNAAM] VARCHAR(255)
+CREATE TABLE [proces_verbaal_moor_melding] (
+    [proces_verbaal_moor_melding_id] INT PRIMARY KEY,
+    [betreft_moor_melding_id] INT,
+    [datum] DATETIME2,
+    [goedkeuring] BIT,
+    [heeft_document_id] INT,
+    [opmerkingen] NVARCHAR(MAX),
+    [verleent_medewerker_id] INT
 );
 
-ALTER TABLE [GRONDBEHEERDER] ADD CONSTRAINT FK_GRONDBEHEERDER_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [grondbeheerder] ADD CONSTRAINT fk_grondbeheerder_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [UITVOERDER_GRAAFWERKZAAMHEDEN] ADD CONSTRAINT FK_UITVOERDER_GRAAFWERKZAAMHEDEN_GEN_GRONDBEHEERDER FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [GRONDBEHEERDER] ([RECHTSPERSOON_ID]);
--- Generalization to GRONDBEHEERDER
+ALTER TABLE [uitvoerder_graafwerkzaamheden] ADD CONSTRAINT fk_uitvoerder_graafwerkzaamheden_gen_grondbeheerder FOREIGN KEY ([rechtspersoon_id]) REFERENCES [grondbeheerder] ([rechtspersoon_id]);
+-- Generalization to grondbeheerder
 
-ALTER TABLE [LEVERANCIER] ADD CONSTRAINT FK_LEVERANCIER_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [uitvoerder_graafwerkzaamheden] ADD CONSTRAINT fk_uitvoerder_graafwerkzaamheden_gen_leverancier FOREIGN KEY ([rechtspersoon_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- Generalization to leverancier
 
-ALTER TABLE [PROCES_VERBAAL_MOOR_MELDING] ADD CONSTRAINT FK_PROCES_VERBAAL_MOOR_MELDING_HEEFT FOREIGN KEY ([HEEFT_DOCUMENT_ID]) REFERENCES [DOCUMENT] ([DOCUMENT_ID]);
--- HEEFT (0..* to 0..1, Connector_ID: 725)
+ALTER TABLE [leverancier] ADD CONSTRAINT fk_leverancier_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [UITVOERDER_GRAAFWERKZAAMHEDEN] ADD CONSTRAINT FK_UITVOERDER_GRAAFWERKZAAMHEDEN_MAAKT FOREIGN KEY ([MAAKT_OPBREKING_ID]) REFERENCES [OPBREKING] ([OPBREKING_ID]);
--- MAAKT (1.. to 0..*, Connector_ID: 726)
+ALTER TABLE [medewerker] ADD CONSTRAINT fk_medewerker_geleverd_via FOREIGN KEY ([geleverd_via_leverancier_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- geleverd_via (0..* to 0..1, Connector_ID: 11176)
 
-ALTER TABLE [UITVOERDER_GRAAFWERKZAAMHEDEN] ADD CONSTRAINT FK_UITVOERDER_GRAAFWERKZAAMHEDEN_DOET FOREIGN KEY ([DOET_MOOR_MELDING_ID]) REFERENCES [MOOR_MELDING] ([MOOR_MELDING_ID]);
--- DOET (1 to 0..*, Connector_ID: 728)
+ALTER TABLE [proces_verbaal_moor_melding] ADD CONSTRAINT fk_proces_verbaal_moor_melding_verleent FOREIGN KEY ([verleent_medewerker_id]) REFERENCES [medewerker] ([medewerker_id]);
+-- verleent (1 to 0..*, Connector_ID: 11512)
 
-ALTER TABLE [MOOR_MELDING] ADD CONSTRAINT FK_MOOR_MELDING_VERPLICHT_TOT FOREIGN KEY ([VERPLICHT_TOT_OMGEVINGSVERGUNNING_ID]) REFERENCES [OMGEVINGSVERGUNNING] ([OMGEVINGSVERGUNNING_ID]);
--- VERPLICHT_TOT (0..* to 0..1, Connector_ID: 729)
+ALTER TABLE [proces_verbaal_moor_melding] ADD CONSTRAINT fk_proces_verbaal_moor_melding_heeft FOREIGN KEY ([heeft_document_id]) REFERENCES [document] ([document_id]);
+-- heeft (0..* to 0..1, Connector_ID: 11513)
 
-ALTER TABLE [MOOR_MELDING] ADD CONSTRAINT FK_MOOR_MELDING_BETREFT FOREIGN KEY ([BETREFT_OPBREKING_ID]) REFERENCES [OPBREKING] ([OPBREKING_ID]);
--- BETREFT (0..1 to 1, Connector_ID: 730)
+ALTER TABLE [opbreking] ADD CONSTRAINT fk_opbreking_maakt FOREIGN KEY ([maakt_uitvoerder_graafwerkzaamheden_id]) REFERENCES [uitvoerder_graafwerkzaamheden] ([rechtspersoon_id]);
+-- maakt (1.. to 0..*, Connector_ID: 11514)
 
-ALTER TABLE [MOOR_MELDING] ADD CONSTRAINT FK_MOOR_MELDING_BETREFT_2 FOREIGN KEY ([BETREFT_PROCES_VERBAAL_MOOR_MELDING_ID]) REFERENCES [PROCES_VERBAAL_MOOR_MELDING] ([PROCES_VERBAAL_MOOR_MELDING_ID]);
--- BETREFT (1 to 0..*, Connector_ID: 731)
+ALTER TABLE [moor_melding] ADD CONSTRAINT fk_moor_melding_doet FOREIGN KEY ([doet_uitvoerder_graafwerkzaamheden_id]) REFERENCES [uitvoerder_graafwerkzaamheden] ([rechtspersoon_id]);
+-- doet (1 to 0..*, Connector_ID: 11516)
 
-ALTER TABLE [MEDEWERKER] ADD CONSTRAINT FK_MEDEWERKER_VERLEENT FOREIGN KEY ([VERLEENT_PROCES_VERBAAL_MOOR_MELDING_ID]) REFERENCES [PROCES_VERBAAL_MOOR_MELDING] ([PROCES_VERBAAL_MOOR_MELDING_ID]);
--- VERLEENT (1 to 0..*, Connector_ID: 2183)
+ALTER TABLE [moor_melding] ADD CONSTRAINT fk_moor_melding_verplicht_tot FOREIGN KEY ([verplicht_tot_omgevingsvergunning_id]) REFERENCES [omgevingsvergunning] ([omgevingsvergunning_id]);
+-- verplicht_tot (0..* to 0..1, Connector_ID: 11517)
 
-ALTER TABLE [MEDEWERKER] ADD CONSTRAINT FK_MEDEWERKER_GELEVERD_VIA FOREIGN KEY ([GELEVERD_VIA_LEVERANCIER_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- GELEVERD_VIA (0..* to 0..1, Connector_ID: 2194)
+ALTER TABLE [moor_melding] ADD CONSTRAINT fk_moor_melding_betreft FOREIGN KEY ([betreft_opbreking_id]) REFERENCES [opbreking] ([opbreking_id]);
+-- betreft (0..1 to 1, Connector_ID: 11518)
+
+ALTER TABLE [proces_verbaal_moor_melding] ADD CONSTRAINT fk_proces_verbaal_moor_melding_betreft FOREIGN KEY ([betreft_moor_melding_id]) REFERENCES [moor_melding] ([moor_melding_id]);
+-- betreft (1 to 0..*, Connector_ID: 11519)
 

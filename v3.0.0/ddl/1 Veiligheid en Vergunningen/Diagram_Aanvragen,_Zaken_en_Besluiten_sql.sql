@@ -1,120 +1,124 @@
-CREATE TABLE `ZAAK` (
-    `ZAAK_ID` INT PRIMARY KEY,
-    `ARCHIEFNOMINATIE` VARCHAR(255),
-    `DATUMEINDE` DATE,
-    `DATUMEINDEGEPLAND` DATE,
-    `DATUMEINDEUITERLIJKEAFDOENING` DATE,
-    `DATUMLAATSTEBETALING` DATE,
-    `DATUMPUBLICATIE` DATE,
-    `DATUMREGISTRATIE` DATE,
-    `DATUMSTART` DATE,
-    `DATUMVERNIETIGINGDOSSIER` DATE,
-    `DUURVERLENGING` VARCHAR(255),
-    `HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID` INT,
-    `INDICATIEBETALING` VARCHAR(255),
-    `INDICATIEDEELZAKEN` BOOLEAN,
-    `INDICATIEOPSCHORTING` VARCHAR(255),
-    `IS_DEELZAAK_VAN_ZAAK_ID` INT,
-    `LEGES` VARCHAR(100),
-    `OMSCHRIJVING` VARCHAR(80),
-    `OMSCHRIJVINGRESULTAAT` VARCHAR(80),
-    `REDENOPSCHORTING` VARCHAR(200),
-    `REDENVERLENGING` VARCHAR(200),
-    `TOELICHTING` VARCHAR(255),
-    `TOELICHTINGRESULTAAT` VARCHAR(255),
-    `VERTROUWELIJKHEID` VARCHAR(255),
-    `ZAAKIDENTIFICATIE` VARCHAR(255),
-    `ZAAKNIVEAU` VARCHAR(255)
+CREATE TABLE `aanvraag_of_melding` (
+    `aanvraag_of_melding_id` INT PRIMARY KEY,
+    `afgehandeld` BOOLEAN,
+    `categorie` VARCHAR(200),
+    `categoriecode` VARCHAR(80),
+    `datum_aanmaak` DATE,
+    `datum_afhandeling` DATE,
+    `datum_begin_status` DATE,
+    `datum_eerste_reactie` DATETIME,
+    `datum_einde_status` DATE,
+    `datum_norm_afhandeling` DATETIME,
+    `hoofdcategorie` VARCHAR(80),
+    `hoofdcategoriecode` VARCHAR(80),
+    `identificatie` VARCHAR(40),
+    `indicatie_hoge_prioriteit` BOOLEAN,
+    `kanaal` VARCHAR(80),
+    `onderwerp` VARCHAR(200),
+    `onderwerpcode` VARCHAR(80),
+    `resultaat` VARCHAR(80),
+    `soort` VARCHAR(80),
+    `status` VARCHAR(80),
+    `statuscode` VARCHAR(80),
+    `status_volgorde` VARCHAR(80),
+    `subcategorie` VARCHAR(200),
+    `subcategoriecode` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BESLUIT` (
-    `BESLUIT_ID` INT PRIMARY KEY,
-    `BESLUITIDENTIFICATIE` VARCHAR(50),
-    `BESLUITTOELICHTING` VARCHAR(255),
-    `DATUMBESLUIT` DATE,
-    `DATUMPUBLICATIE` DATE,
-    `DATUMSTART` DATE,
-    `DATUMUITERLIJKEREACTIE` DATE,
-    `DATUMVERVAL` DATE,
-    `DATUMVERZENDING` DATE,
-    `IS_UITKOMST_VAN_ZAAK_ID` INT,
-    `OMSCHRIJVING` VARCHAR(200),
-    `REDENVERVAL` VARCHAR(255)
+CREATE TABLE `vom_aanvraag_of_melding` (
+    `aanvraag_of_melding_id` INT PRIMARY KEY,
+    `activiteiten` VARCHAR(500),
+    `adres` VARCHAR(500),
+    `bagid` VARCHAR(255),
+    `dossiernummer` VARCHAR(200),
+    `intaketype` VARCHAR(80),
+    `intern_nummer` VARCHAR(80),
+    `kadastrale_aanduiding` VARCHAR(30),
+    `kenmerk` VARCHAR(80),
+    `locatie` GEOMETRY,
+    `locatie_omschrijving` VARCHAR(300),
+    `toelichting` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `AANVRAAGOFMELDING` (
-    `AANVRAAGOFMELDING_ID` INT PRIMARY KEY,
-    `AFGEHANDELD` BOOLEAN,
-    `CATEGORIE` VARCHAR(200),
-    `CATEGORIECODE` VARCHAR(80),
-    `DATUMAANMAAK` DATE,
-    `DATUMAFHANDELING` DATE,
-    `DATUMBEGINSTATUS` DATE,
-    `DATUMEINDESTATUS` DATE,
-    `HOOFDCATEGORIE` VARCHAR(80),
-    `HOOFDCATEGORIECODE` VARCHAR(80),
-    `IDENTIFICATIE` VARCHAR(255),
-    `KANAAL` VARCHAR(80),
-    `KAN_LEIDEN_TOT_ZAAK_ID` INT,
-    `ONDERWERP` VARCHAR(200),
-    `ONDERWERPCODE` VARCHAR(80),
-    `SOORT` VARCHAR(80),
-    `STATUS` VARCHAR(80),
-    `STATUSCODE` VARCHAR(80),
-    `STATUSVOLGORDE` VARCHAR(80),
-    `SUBCATEGORIE` VARCHAR(200),
-    `SUBCATEGORIECODE` VARCHAR(80)
+CREATE TABLE `zaak` (
+    `zaak_id` INT PRIMARY KEY,
+    `archiefnominatie` VARCHAR(1),
+    `datum_einde` DATE,
+    `datum_einde_gepland` DATE,
+    `datum_einde_uiterlijke_afdoening` DATE,
+    `datum_laatste_betaling` DATE,
+    `datum_publicatie` DATE,
+    `datum_registratie` DATE,
+    `datum_start` DATE,
+    `datum_vernietiging_dossier` DATE,
+    `duur_verlenging` INT,
+    `heeft_betrekking_op_andere_zaak_id` INT,
+    `indicatie_betaling` VARCHAR(12),
+    `indicatie_deelzaken` BOOLEAN,
+    `indicatie_opschorting` VARCHAR(1),
+    `is_deelzaak_van_zaak_id` INT,
+    `kan_leiden_tot_aanvraag_of_melding_id` INT,
+    `leges` VARCHAR(100),
+    `omschrijving` VARCHAR(80),
+    `omschrijving_resultaat` VARCHAR(80),
+    `reden_opschorting` VARCHAR(200),
+    `reden_verlenging` VARCHAR(200),
+    `toelichting` VARCHAR(1000),
+    `toelichting_resultaat` VARCHAR(1000),
+    `vertrouwelijkheid` VARCHAR(40),
+    `zaakidentificatie` VARCHAR(40),
+    `zaakniveau` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OBJECT` (
-    `OBJECT_ID` INT PRIMARY KEY,
-    `ADRESBINNENLAND` VARCHAR(255),
-    `ADRESBUITENLAND` VARCHAR(200),
-    `BETREFT_ZAAK_ID` INT,
-    `DOMEIN` VARCHAR(200),
-    `GEOMETRIE` GEOMETRY,
-    `IDENTIFICATIE` VARCHAR(50),
-    `INDICATIERISICO` BOOLEAN,
-    `IS_BESLUIT_ID` INT,
-    `KADASTRALEAANDUIDING` VARCHAR(255),
-    `NAAM` VARCHAR(200),
-    `OBJECTTYPE` VARCHAR(255),
-    `TOELICHTING` VARCHAR(255)
+CREATE TABLE `besluit` (
+    `besluit_id` INT PRIMARY KEY,
+    `besluitidentificatie` VARCHAR(50),
+    `besluittoelichting` VARCHAR(1000),
+    `datum_besluit` DATE,
+    `datum_publicatie` DATE,
+    `datum_start` DATE,
+    `datum_uiterlijke_reactie` DATE,
+    `datum_verval` DATE,
+    `datum_verzending` DATE,
+    `is_uitkomst_van_zaak_id` INT,
+    `omschrijving` VARCHAR(200),
+    `reden_verval` VARCHAR(40)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VOMAANVRAAGOFMELDING` (
-    `AANVRAAGOFMELDING_ID` INT PRIMARY KEY,
-    `ACTIVITEITEN` VARCHAR(255),
-    `ADRES` VARCHAR(255),
-    `BAGID` VARCHAR(255),
-    `DOSSIERNUMMER` VARCHAR(200),
-    `INTAKETYPE` VARCHAR(80),
-    `INTERNNUMMER` VARCHAR(80),
-    `KADASTRALEAANDUIDING` VARCHAR(255),
-    `KENMERK` VARCHAR(80),
-    `LOCATIE` VARCHAR(255),
-    `LOCATIEOMSCHRIJVING` VARCHAR(255),
-    `TOELICHTING` TEXT
+CREATE TABLE `object` (
+    `object_id` INT PRIMARY KEY,
+    `adres_binnenland` VARCHAR(255),
+    `adres_buitenland` VARCHAR(200),
+    `betreft_zaak_id` INT,
+    `domein` VARCHAR(200),
+    `geometrie` GEOMETRY,
+    `identificatie` VARCHAR(50),
+    `indicatie_risico` BOOLEAN,
+    `is_besluit_id` INT,
+    `kadastrale_aanduiding` VARCHAR(30),
+    `naam` VARCHAR(200),
+    `objecttype` VARCHAR(3),
+    `toelichting` TEXT
 ) ENGINE=InnoDB;
 
-ALTER TABLE `VOMAANVRAAGOFMELDING` ADD CONSTRAINT FK_VOMAANVRAAGOFMELDING_GEN_AANVRAAGOFMELDING FOREIGN KEY (`AANVRAAGOFMELDING_ID`) REFERENCES `AANVRAAGOFMELDING` (`AANVRAAGOFMELDING_ID`);
--- Generalization to AANVRAAGOFMELDING
+ALTER TABLE `vom_aanvraag_of_melding` ADD CONSTRAINT fk_vom_aanvraag_of_melding_gen_aanvraag_of_melding FOREIGN KEY (`aanvraag_of_melding_id`) REFERENCES `aanvraag_of_melding` (`aanvraag_of_melding_id`);
+-- Generalization to aanvraag_of_melding
 
-ALTER TABLE `AANVRAAGOFMELDING` ADD CONSTRAINT FK_AANVRAAGOFMELDING_KAN_LEIDEN_TOT FOREIGN KEY (`KAN_LEIDEN_TOT_ZAAK_ID`) REFERENCES `ZAAK` (`ZAAK_ID`);
--- KAN_LEIDEN_TOT (0..1 to 0..*, Connector_ID: 380)
+ALTER TABLE `zaak` ADD CONSTRAINT fk_zaak_heeft_betrekking_op_andere FOREIGN KEY (`heeft_betrekking_op_andere_zaak_id`) REFERENCES `zaak` (`zaak_id`);
+-- heeft_betrekking_op_andere (1 to 0..*, Connector_ID: 11020)
 
-ALTER TABLE `OBJECT` ADD CONSTRAINT FK_OBJECT_IS FOREIGN KEY (`IS_BESLUIT_ID`) REFERENCES `BESLUIT` (`BESLUIT_ID`);
--- IS (0..1 to 1.., Connector_ID: 2071)
+ALTER TABLE `zaak` ADD CONSTRAINT fk_zaak_is_deelzaak_van FOREIGN KEY (`is_deelzaak_van_zaak_id`) REFERENCES `zaak` (`zaak_id`);
+-- is_deelzaak_van (1 to 0..1, Connector_ID: 11022)
 
-ALTER TABLE `ZAAK` ADD CONSTRAINT FK_ZAAK_HEEFT_BETREKKING_OP_ANDERE FOREIGN KEY (`HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID`) REFERENCES `ZAAK` (`ZAAK_ID`);
--- HEEFT_BETREKKING_OP_ANDERE (1 to 0..*, Connector_ID: 2108)
+ALTER TABLE `object` ADD CONSTRAINT fk_object_betreft FOREIGN KEY (`betreft_zaak_id`) REFERENCES `zaak` (`zaak_id`);
+-- betreft (0..1 to 1, Connector_ID: 11041)
 
-ALTER TABLE `BESLUIT` ADD CONSTRAINT FK_BESLUIT_IS_UITKOMST_VAN FOREIGN KEY (`IS_UITKOMST_VAN_ZAAK_ID`) REFERENCES `ZAAK` (`ZAAK_ID`);
--- IS_UITKOMST_VAN (0..* to 1, Connector_ID: 2112)
+ALTER TABLE `object` ADD CONSTRAINT fk_object_is FOREIGN KEY (`is_besluit_id`) REFERENCES `besluit` (`besluit_id`);
+-- IS (0..1 to 1.., Connector_ID: 11070)
 
-ALTER TABLE `OBJECT` ADD CONSTRAINT FK_OBJECT_BETREFT FOREIGN KEY (`BETREFT_ZAAK_ID`) REFERENCES `ZAAK` (`ZAAK_ID`);
--- BETREFT (0..1 to 1, Connector_ID: 2117)
+ALTER TABLE `besluit` ADD CONSTRAINT fk_besluit_is_uitkomst_van FOREIGN KEY (`is_uitkomst_van_zaak_id`) REFERENCES `zaak` (`zaak_id`);
+-- is_uitkomst_van (0..* to 1, Connector_ID: 11072)
 
-ALTER TABLE `ZAAK` ADD CONSTRAINT FK_ZAAK_IS_DEELZAAK_VAN FOREIGN KEY (`IS_DEELZAAK_VAN_ZAAK_ID`) REFERENCES `ZAAK` (`ZAAK_ID`);
--- IS_DEELZAAK_VAN (1 to 0..1, Connector_ID: 2121)
+ALTER TABLE `zaak` ADD CONSTRAINT fk_zaak_kan_leiden_tot FOREIGN KEY (`kan_leiden_tot_aanvraag_of_melding_id`) REFERENCES `aanvraag_of_melding` (`aanvraag_of_melding_id`);
+-- kan_leiden_tot (0..1 to 0..*, Connector_ID: 11168)
 

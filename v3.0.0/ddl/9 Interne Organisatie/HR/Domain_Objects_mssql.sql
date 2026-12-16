@@ -1,391 +1,389 @@
-CREATE TABLE [FUNCTIEHUIS] (
-    [FUNCTIEHUIS_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [aanstellingscontract] (
+    [aanstellingscontract_id] INT PRIMARY KEY,
+    [aanstellingssoort] NVARCHAR(255),
+    [conform_functie_functie_id] INT,
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [heeft_aanstellingscontract_werknemer_id] INT,
+    [uren_per_week] DECIMAL(5,2)
 );
 
-CREATE TABLE [KEUZEBUDGETBESTEDING] (
-    [KEUZEBUDGETBESTEDING_ID] INT PRIMARY KEY,
-    [BEDRAG] DECIMAL(10,2),
-    [DATUM] DATE,
-    [SOORT_BESTEDING_KEUZEBUDGETBESTEDINGSOORT_ID] INT
+CREATE TABLE [beoordeling] (
+    [beoordeling_id] INT PRIMARY KEY,
+    [beoordeeld_door_werknemer_id] INT,
+    [beoordeling_van_werknemer_id] INT,
+    [datum] DATE,
+    [omschrijving] NVARCHAR(MAX),
+    [oordeel] NVARCHAR(80)
 );
 
-CREATE TABLE [VERZUIM] (
-    [VERZUIM_ID] INT PRIMARY KEY,
-    [DATUMTIJDEINDE] DATETIME2,
-    [DATUMTIJDSTART] DATETIME2,
-    [SOORT_VERZUIM_VERZUIMSOORT_ID] INT
+CREATE TABLE [declaratie] (
+    [declaratie_id] INT PRIMARY KEY,
+    [bedrag] DECIMAL(10,2),
+    [betreft] NVARCHAR(80),
+    [datum_declaratie] DATE,
+    [datum_indiening] DATE,
+    [dient_in_werknemer_id] INT,
+    [omschrijving] NVARCHAR(MAX),
+    [soort_declaratie_declaratiesoort_id] INT
 );
 
-CREATE TABLE [KP_OPLDNG_ONDRWJSNSTTT] (
-    [KP_OPLDNG_ONDRWJSNSTTT_ID] INT PRIMARY KEY,
-    [OPLEIDING_ID] INT,
-    [ONDERWIJSINSTITUUT_ID] INT
+CREATE TABLE [declaratiesoort] (
+    [declaratiesoort_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [ORGANISATORISCHEEENHEIDHR] (
-    [ORGANISATORISCHEEENHEID_ID] INT PRIMARY KEY,
-    [NAAM] INT,
-    [TYPE] INT
+CREATE TABLE [disciplinaire_maatregel] (
+    [disciplinaire_maatregel_id] INT PRIMARY KEY,
+    [datum_geconstateerd] DATE,
+    [datum_opgelegd] DATE,
+    [heeft_maatregel_werknemer_id] INT,
+    [omschrijving] NVARCHAR(MAX),
+    [reden] NVARCHAR(MAX),
+    [soort_maatregel_soort_disciplinaire_maatregel_id] INT
 );
 
-CREATE TABLE [DISCIPLINAIRE_MAATREGEL] (
-    [DISCIPLINAIRE_MAATREGEL_ID] INT PRIMARY KEY,
-    [DATUMGECONSTATEERD] DATE,
-    [DATUMOPGELEGD] DATE,
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [REDEN] NVARCHAR(MAX),
-    [SOORT_MAATREGEL_SOORTDISCIPLINAIREMAATREGEL_ID] INT
+CREATE TABLE [formatieplaats] (
+    [formatieplaats_id] INT PRIMARY KEY,
+    [datum_begin] DATE,
+    [datum_einde] DATE,
+    [onderdeel_van_organisatorische_eenheid_hr_id] INT,
+    [uren_per_week] DECIMAL(5,2)
 );
 
-CREATE TABLE [VERLOFSOORT] (
-    [VERLOFSOORT_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [functie] (
+    [functie_id] INT PRIMARY KEY,
+    [code] NVARCHAR(50),
+    [gebaseerd_op_norm_profiel_id] INT,
+    [leidinggevend] BIT,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX),
+    [schaal] INT,
+    [taken] NVARCHAR(MAX),
+    [werkomgeving] NVARCHAR(255)
 );
 
-CREATE TABLE [OPLEIDING] (
-    [OPLEIDING_ID] INT PRIMARY KEY,
-    [INSTITUUT] VARCHAR(80),
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [PRIJS] DECIMAL(10,2)
+CREATE TABLE [functiehuis] (
+    [functiehuis_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [WERKNEMER] (
-    [WERKNEMER_ID] INT PRIMARY KEY,
-    [BEOORDEELD_DOOR_BEOORDELING_ID] INT,
-    [BEOORDELING_VAN_BEOORDELING_ID] INT,
-    [DIENT_IN_DECLARATIE_ID] INT,
-    [GEBOORTEDATUM] DATE,
-    [HEEFT_GENOTEN_GENOTENOPLEIDING_ID] INT,
-    [HEEFT_MAATREGEL_DISCIPLINAIRE_MAATREGEL_ID] INT,
-    [HEEFT_ONDERGAAN_GEWELDSINCIDENT_ID] INT,
-    [HEEFT_VERLOF_VERLOF_ID] INT,
-    [HEEFT_VERZUIM_VERZUIM_ID] INT,
-    [IS_PARTNER_VAN_RELATIE_ID] INT,
-    [MEDEWERKER_HEEFT_DIENSTVERBAND_DIENSTVERBAND_ID] INT,
-    [NAAM] VARCHAR(80),
-    [VOORNAAM] VARCHAR(255),
-    [WOONPLAATS] VARCHAR(50)
+CREATE TABLE [genoten_opleiding] (
+    [genoten_opleiding_id] INT PRIMARY KEY,
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [datum_toewijzing] DATE,
+    [heeft_genoten_werknemer_id] INT,
+    [prijs] DECIMAL(10,2),
+    [soort_opleiding_opleiding_id] INT,
+    [verrekenen] BIT
 );
 
-CREATE TABLE [DECLARATIE] (
-    [DECLARATIE_ID] INT PRIMARY KEY,
-    [BEDRAG] DECIMAL(10,2),
-    [BETREFT] VARCHAR(80),
-    [DATUMDECLARATIE] DATE,
-    [DATUMINDIENING] DATE,
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [SOORT_DECLARATIE_DECLARATIESOORT_ID] INT
+CREATE TABLE [geweldsincident] (
+    [geweldsincident_id] INT PRIMARY KEY,
+    [agressiesoort] NVARCHAR(255),
+    [datum] DATE,
+    [omschrijving] NVARCHAR(MAX),
+    [veroorzaker] NVARCHAR(255)
 );
 
-CREATE TABLE [FORMATIEPLAATS] (
-    [FORMATIEPLAATS_ID] INT PRIMARY KEY,
-    [ONDERDEEL_VAN_ORGANISATORISCHEEENHEIDHR_ID] INT,
-    [UREN_PER_WEEK] VARCHAR(100)
+CREATE TABLE [individueel_keuzebudget] (
+    [individueel_keuzebudget_id] INT PRIMARY KEY,
+    [bedrag] DECIMAL(10,2),
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [datum_toekenning] DATE,
+    [heeft_individueel_keuzebudget_werknemer_id] INT
 );
 
-CREATE TABLE [KP_DNSTVRBND_ORGNSTRSCHNHDHR] (
-    [KP_DNSTVRBND_ORGNSTRSCHNHDHR_ID] INT PRIMARY KEY,
-    [DIENSTVERBAND_ID] INT,
-    [ORGANISATORISCHEEENHEIDHR_ID] INT
+CREATE TABLE [inzet] (
+    [inzet_id] INT PRIMARY KEY,
+    [bestemming] NVARCHAR(255),
+    [datum_begin] DATE,
+    [datum_einde] DATE,
+    [heeft_inzet_aanstellingscontract_id] INT,
+    [inzet_bij_organisatorische_eenheid_hr_id] INT,
+    [inzet_voor_functie_functie_id] INT,
+    [percentage] DECIMAL(5,2),
+    [schaal] INT,
+    [uren] DECIMAL(5,2)
 );
 
-CREATE TABLE [VESTIGINGVANZAAKBEHANDELENDEORGANISATIE] (
-    [VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID] INT PRIMARY KEY
+CREATE TABLE [keuzebudget_besteding] (
+    [keuzebudget_besteding_id] INT PRIMARY KEY,
+    [bedrag] DECIMAL(10,2),
+    [besteding_individueel_keuzebudget_id] INT,
+    [datum] DATE,
+    [soort_besteding_keuzebudget_bestedingsoort_id] INT
 );
 
-CREATE TABLE [KEUZEBUDGETBESTEDINGSOORT] (
-    [KEUZEBUDGETBESTEDINGSOORT_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [keuzebudget_bestedingsoort] (
+    [keuzebudget_bestedingsoort_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [VERLOF] (
-    [VERLOF_ID] INT PRIMARY KEY,
-    [DATUMAANVRAAG] DATE,
-    [DATUMTIJDEINDE] DATETIME2,
-    [DATUMTIJDSTART] DATETIME2,
-    [DATUMTOEKENNING] DATE,
-    [GOEDGEKEURD] BIT,
-    [SOORT_VERLOF_VERLOFSOORT_ID] INT
+CREATE TABLE [kp_anstllngscntrct_orgnstrschnhdhr] (
+    [kp_anstllngscntrct_orgnstrschnhdhr_id] INT PRIMARY KEY,
+    [aanstellingscontract_id] INT,
+    [organisatorische_eenheid_hr_id] INT
 );
 
-CREATE TABLE [KP_DNSTVRBND_VSTGNGVNZKBHNDLNDRGNST] (
-    [KP_DNSTVRBND_VSTGNGVNZKBHNDLNDRGNST_ID] INT PRIMARY KEY,
-    [DIENSTVERBAND_ID] INT,
-    [VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID] INT
+CREATE TABLE [kp_anstllngscntrct_vstgngvnzkbhndlndrgnst] (
+    [kp_anstllngscntrct_vstgngvnzkbhndlndrgnst_id] INT PRIMARY KEY,
+    [aanstellingscontract_id] INT,
+    [vestiging_van_zaakbehandelende_organisatie_id] INT
 );
 
-CREATE TABLE [KP_FRMTPLTS_FNCT] (
-    [KP_FRMTPLTS_FNCT_ID] INT PRIMARY KEY,
-    [FORMATIEPLAATS_ID] INT,
-    [FUNCTIE_ID] INT
+CREATE TABLE [kp_frmtplts_anstllngscntrct] (
+    [kp_frmtplts_anstllngscntrct_id] INT PRIMARY KEY,
+    [formatieplaats_id] INT,
+    [aanstellingscontract_id] INT
 );
 
-CREATE TABLE [VERZUIMSOORT] (
-    [VERZUIMSOORT_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [kp_frmtplts_fnct] (
+    [kp_frmtplts_fnct_id] INT PRIMARY KEY,
+    [formatieplaats_id] INT,
+    [functie_id] INT
 );
 
-CREATE TABLE [BEOORDELING] (
-    [BEOORDELING_ID] INT PRIMARY KEY,
-    [DATUM] DATE,
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [OORDEEL] VARCHAR(80)
+CREATE TABLE [kp_opldng_ondrwjsnsttt] (
+    [kp_opldng_ondrwjsnsttt_id] INT PRIMARY KEY,
+    [opleiding_id] INT,
+    [onderwijsinstituut_id] INT
 );
 
-CREATE TABLE [GENOTENOPLEIDING] (
-    [GENOTENOPLEIDING_ID] INT PRIMARY KEY,
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [DATUMTOEWIJZING] DATE,
-    [PRIJS] DECIMAL(10,2),
-    [SOORT_OPLEIDING_OPLEIDING_ID] INT,
-    [VERREKENEN] BIT
+CREATE TABLE [kp_wrknmr_gwldsncdnt] (
+    [kp_wrknmr_gwldsncdnt_id] INT PRIMARY KEY,
+    [werknemer_id] INT,
+    [geweldsincident_id] INT
 );
 
-CREATE TABLE [INZET] (
-    [INZET_ID] INT PRIMARY KEY,
-    [AANTAL_VOLGENS_INZET_DIENSTVERBAND_ID] INT,
-    [DATUMBEGIN] DATE,
-    [DATUMEINDE] DATE,
-    [INZET_BIJ_ORGANISATORISCHEEENHEIDHR_ID] INT,
-    [INZET_VOOR_FUNCTIE_FUNCTIE_ID] INT,
-    [PERCENTAGE] VARCHAR(20),
-    [UREN] VARCHAR(20)
+CREATE TABLE [kp_wrknmr_rol] (
+    [kp_wrknmr_rol_id] INT PRIMARY KEY,
+    [werknemer_id] INT,
+    [rol_id] INT
 );
 
-CREATE TABLE [KP_FRMTPLTS_DNSTVRBND] (
-    [KP_FRMTPLTS_DNSTVRBND_ID] INT PRIMARY KEY,
-    [FORMATIEPLAATS_ID] INT,
-    [DIENSTVERBAND_ID] INT
+CREATE TABLE [norm_profiel] (
+    [norm_profiel_id] INT PRIMARY KEY,
+    [code] NVARCHAR(10),
+    [omschrijving] NVARCHAR(100),
+    [onderdeel_van_functiehuis_id] INT,
+    [schaal] INT
 );
 
-CREATE TABLE [DIENSTVERBAND] (
-    [DIENSTVERBAND_ID] INT PRIMARY KEY,
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [DIENSTVERBAND_CONFORM_FUNCTIE_FUNCTIE_ID] INT,
-    [PERIODIEK] INT,
-    [SALARIS] VARCHAR(255),
-    [SCHAAL] INT,
-    [URENPERWEEK] INT
+CREATE TABLE [onderwijsinstituut] (
+    [onderwijsinstituut_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [ROL] (
-    [ROL_ID] INT PRIMARY KEY,
-    [DATUMBEGIN] DATE,
-    [DATUMEINDE] DATE,
-    [HOORT_BIJ_ORGANISATORISCHEEENHEIDHR_ID] INT,
-    [OMSCHRIJVING] VARCHAR(50)
+CREATE TABLE [opleiding] (
+    [opleiding_id] INT PRIMARY KEY,
+    [instituut] NVARCHAR(80),
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX),
+    [prijs] DECIMAL(10,2)
 );
 
-CREATE TABLE [ONDERWIJSINSTITUUT] (
-    [ONDERWIJSINSTITUUT_ID] INT PRIMARY KEY
+CREATE TABLE [organisatorische_eenheid] (
+    [organisatorische_eenheid_id] INT PRIMARY KEY,
+    [datum_ontstaan] DATE,
+    [datum_opheffing] DATE,
+    [emailadres] NVARCHAR(254),
+    [faxnummer] NVARCHAR(20),
+    [formatie] NVARCHAR(255),
+    [is_deel_van_organisatorische_eenheid_id] INT,
+    [is_gehuisvest_in_vestiging_van_zaakbehandelende_organisatie_id] INT,
+    [naam] NVARCHAR(50),
+    [naam_verkort] NVARCHAR(25),
+    [omschrijving] NVARCHAR(80),
+    [organisatie_identificatie] NVARCHAR(24),
+    [telefoonnummer] NVARCHAR(20),
+    [toelichting] NVARCHAR(1000)
 );
 
-CREATE TABLE [INDIVIDUEEL_KEUZEBUDGET] (
-    [INDIVIDUEEL_KEUZEBUDGET_ID] INT PRIMARY KEY,
-    [BEDRAG] DECIMAL(10,2),
-    [BESTEDING_KEUZEBUDGETBESTEDING_ID] INT,
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [DATUMTOEKENNING] DATE,
-    [HEEFT_INDIVIDUEEL_KEUZEBUDGET_WERKNEMER_ID] INT
+CREATE TABLE [organisatorische_eenheid_hr] (
+    [organisatorische_eenheid_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [type] NVARCHAR(255)
 );
 
-CREATE TABLE [SOORTDISCIPLINAIREMAATREGEL] (
-    [SOORTDISCIPLINAIREMAATREGEL_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [relatie] (
+    [relatie_id] INT PRIMARY KEY,
+    [is_kind_van_werknemer_id] INT
 );
 
-CREATE TABLE [RELATIE] (
-    [RELATIE_ID] INT PRIMARY KEY,
-    [IS_KIND_VAN_WERKNEMER_ID] INT
+CREATE TABLE [rol] (
+    [rol_id] INT PRIMARY KEY,
+    [datum_begin] DATE,
+    [datum_einde] DATE,
+    [hoort_bij_organisatorische_eenheid_hr_id] INT,
+    [omschrijving] NVARCHAR(50),
+    [rolsoort] NVARCHAR(255)
 );
 
-CREATE TABLE [GEWELDSINCIDENT] (
-    [GEWELDSINCIDENT_ID] INT PRIMARY KEY,
-    [DATUM] DATE,
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [TYPE] VARCHAR(80)
+CREATE TABLE [soort_disciplinaire_maatregel] (
+    [soort_disciplinaire_maatregel_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [ORGANISATORISCHEEENHEID] (
-    [ORGANISATORISCHEEENHEID_ID] INT PRIMARY KEY,
-    [DATUMONTSTAAN] DATE,
-    [DATUMOPHEFFING] DATE,
-    [EMAILADRES] VARCHAR(255),
-    [FAXNUMMER] VARCHAR(20),
-    [FORMATIE] VARCHAR(255),
-    [IS_DEEL_VAN_ORGANISATORISCHEEENHEID_ID] INT,
-    [IS_GEHUISVEST_IN_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID] INT,
-    [NAAM] VARCHAR(50),
-    [NAAMVERKORT] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(80),
-    [ORGANISATIEIDENTIFICATIE] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20),
-    [TOELICHTING] VARCHAR(255)
+CREATE TABLE [verlof] (
+    [verlof_id] INT PRIMARY KEY,
+    [datum_aanvraag] DATE,
+    [datumtijd_einde] DATETIME2,
+    [datumtijd_start] DATETIME2,
+    [datum_toekenning] DATE,
+    [goedgekeurd] BIT,
+    [heeft_verlof_werknemer_id] INT,
+    [verlofsoort] NVARCHAR(255)
 );
 
-CREATE TABLE [FUNCTIE] (
-    [FUNCTIE_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(50),
-    [GEBASEERD_OP_NORMPROFIEL_ID] INT,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [SCHAAL] VARCHAR(20),
-    [TAKEN] NVARCHAR(MAX)
+CREATE TABLE [verzuim] (
+    [verzuim_id] INT PRIMARY KEY,
+    [datumtijd_einde] DATETIME2,
+    [datumtijd_start] DATETIME2,
+    [heeft_verzuim_werknemer_id] INT,
+    [percentage_arbeidsongeschiktheid] DECIMAL(5,2),
+    [reden_einde] NVARCHAR(255),
+    [verzuimsoort] NVARCHAR(255)
 );
 
-CREATE TABLE [KP_WRKNMR_ROL] (
-    [KP_WRKNMR_ROL_ID] INT PRIMARY KEY,
-    [WERKNEMER_ID] INT,
-    [ROL_ID] INT
+CREATE TABLE [vestiging_van_zaakbehandelende_organisatie] (
+    [vestiging_van_zaakbehandelende_organisatie_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [DECLARATIESOORT] (
-    [DECLARATIESOORT_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [werknemer] (
+    [werknemer_id] INT PRIMARY KEY,
+    [geboortedatum] DATE,
+    [is_partner_van_relatie_id] INT,
+    [naam] NVARCHAR(80),
+    [voornaam] NVARCHAR(40),
+    [woonplaats] NVARCHAR(50)
 );
 
-CREATE TABLE [NORMPROFIEL] (
-    [NORMPROFIEL_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(100),
-    [ONDERDEEL_VAN_FUNCTIEHUIS_ID] INT,
-    [SCHAAL] VARCHAR(255)
-);
+ALTER TABLE [organisatorische_eenheid_hr] ADD CONSTRAINT fk_organisatorische_eenheid_hr_gen_organisatorische_eenheid FOREIGN KEY ([organisatorische_eenheid_id]) REFERENCES [organisatorische_eenheid] ([organisatorische_eenheid_id]);
+-- Generalization to organisatorische_eenheid
 
-ALTER TABLE [ORGANISATORISCHEEENHEIDHR] ADD CONSTRAINT FK_ORGANISATORISCHEEENHEIDHR_GEN_ORGANISATORISCHEEENHEID FOREIGN KEY ([ORGANISATORISCHEEENHEID_ID]) REFERENCES [ORGANISATORISCHEEENHEID] ([ORGANISATORISCHEEENHEID_ID]);
--- Generalization to ORGANISATORISCHEEENHEID
+ALTER TABLE [kp_wrknmr_rol] ADD CONSTRAINT fk_kp_wrknmr_rol_1 FOREIGN KEY ([werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- werknemer (many-to-many junction, Connector_ID: 11231)
 
-ALTER TABLE [KP_WRKNMR_ROL] ADD CONSTRAINT FK_KP_WRKNMR_ROL_1 FOREIGN KEY ([WERKNEMER_ID]) REFERENCES [WERKNEMER] ([WERKNEMER_ID]);
--- WERKNEMER (many-to-many junction, Connector_ID: 443)
+ALTER TABLE [kp_wrknmr_rol] ADD CONSTRAINT fk_kp_wrknmr_rol_2 FOREIGN KEY ([rol_id]) REFERENCES [rol] ([rol_id]);
+-- rol (many-to-many junction, Connector_ID: 11231)
 
-ALTER TABLE [KP_WRKNMR_ROL] ADD CONSTRAINT FK_KP_WRKNMR_ROL_2 FOREIGN KEY ([ROL_ID]) REFERENCES [ROL] ([ROL_ID]);
--- ROL (many-to-many junction, Connector_ID: 443)
+ALTER TABLE [kp_opldng_ondrwjsnsttt] ADD CONSTRAINT fk_kp_opldng_ondrwjsnsttt_1 FOREIGN KEY ([opleiding_id]) REFERENCES [opleiding] ([opleiding_id]);
+-- opleiding (many-to-many junction, Connector_ID: 11237)
 
-ALTER TABLE [KP_OPLDNG_ONDRWJSNSTTT] ADD CONSTRAINT FK_KP_OPLDNG_ONDRWJSNSTTT_1 FOREIGN KEY ([OPLEIDING_ID]) REFERENCES [OPLEIDING] ([OPLEIDING_ID]);
--- OPLEIDING (many-to-many junction, Connector_ID: 449)
+ALTER TABLE [kp_opldng_ondrwjsnsttt] ADD CONSTRAINT fk_kp_opldng_ondrwjsnsttt_2 FOREIGN KEY ([onderwijsinstituut_id]) REFERENCES [onderwijsinstituut] ([onderwijsinstituut_id]);
+-- onderwijsinstituut (many-to-many junction, Connector_ID: 11237)
 
-ALTER TABLE [KP_OPLDNG_ONDRWJSNSTTT] ADD CONSTRAINT FK_KP_OPLDNG_ONDRWJSNSTTT_2 FOREIGN KEY ([ONDERWIJSINSTITUUT_ID]) REFERENCES [ONDERWIJSINSTITUUT] ([ONDERWIJSINSTITUUT_ID]);
--- ONDERWIJSINSTITUUT (many-to-many junction, Connector_ID: 449)
+ALTER TABLE [kp_wrknmr_gwldsncdnt] ADD CONSTRAINT fk_kp_wrknmr_gwldsncdnt_1 FOREIGN KEY ([werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- werknemer (many-to-many junction, Connector_ID: 11243)
 
-ALTER TABLE [KP_FRMTPLTS_FNCT] ADD CONSTRAINT FK_KP_FRMTPLTS_FNCT_1 FOREIGN KEY ([FORMATIEPLAATS_ID]) REFERENCES [FORMATIEPLAATS] ([FORMATIEPLAATS_ID]);
--- FORMATIEPLAATS (many-to-many junction, Connector_ID: 462)
+ALTER TABLE [kp_wrknmr_gwldsncdnt] ADD CONSTRAINT fk_kp_wrknmr_gwldsncdnt_2 FOREIGN KEY ([geweldsincident_id]) REFERENCES [geweldsincident] ([geweldsincident_id]);
+-- geweldsincident (many-to-many junction, Connector_ID: 11243)
 
-ALTER TABLE [KP_FRMTPLTS_FNCT] ADD CONSTRAINT FK_KP_FRMTPLTS_FNCT_2 FOREIGN KEY ([FUNCTIE_ID]) REFERENCES [FUNCTIE] ([FUNCTIE_ID]);
--- FUNCTIE (many-to-many junction, Connector_ID: 462)
+ALTER TABLE [kp_frmtplts_fnct] ADD CONSTRAINT fk_kp_frmtplts_fnct_1 FOREIGN KEY ([formatieplaats_id]) REFERENCES [formatieplaats] ([formatieplaats_id]);
+-- formatieplaats (many-to-many junction, Connector_ID: 11250)
 
-ALTER TABLE [KP_FRMTPLTS_DNSTVRBND] ADD CONSTRAINT FK_KP_FRMTPLTS_DNSTVRBND_1 FOREIGN KEY ([FORMATIEPLAATS_ID]) REFERENCES [FORMATIEPLAATS] ([FORMATIEPLAATS_ID]);
--- FORMATIEPLAATS (many-to-many junction, Connector_ID: 466)
+ALTER TABLE [kp_frmtplts_fnct] ADD CONSTRAINT fk_kp_frmtplts_fnct_2 FOREIGN KEY ([functie_id]) REFERENCES [functie] ([functie_id]);
+-- functie (many-to-many junction, Connector_ID: 11250)
 
-ALTER TABLE [KP_FRMTPLTS_DNSTVRBND] ADD CONSTRAINT FK_KP_FRMTPLTS_DNSTVRBND_2 FOREIGN KEY ([DIENSTVERBAND_ID]) REFERENCES [DIENSTVERBAND] ([DIENSTVERBAND_ID]);
--- DIENSTVERBAND (many-to-many junction, Connector_ID: 466)
+ALTER TABLE [kp_frmtplts_anstllngscntrct] ADD CONSTRAINT fk_kp_frmtplts_anstllngscntrct_1 FOREIGN KEY ([formatieplaats_id]) REFERENCES [formatieplaats] ([formatieplaats_id]);
+-- formatieplaats (many-to-many junction, Connector_ID: 11254)
 
-ALTER TABLE [KP_DNSTVRBND_VSTGNGVNZKBHNDLNDRGNST] ADD CONSTRAINT FK_KP_DNSTVRBND_VSTGNGVNZKBHNDLNDRGNST_1 FOREIGN KEY ([DIENSTVERBAND_ID]) REFERENCES [DIENSTVERBAND] ([DIENSTVERBAND_ID]);
--- DIENSTVERBAND (many-to-many junction, Connector_ID: 470)
+ALTER TABLE [kp_frmtplts_anstllngscntrct] ADD CONSTRAINT fk_kp_frmtplts_anstllngscntrct_2 FOREIGN KEY ([aanstellingscontract_id]) REFERENCES [aanstellingscontract] ([aanstellingscontract_id]);
+-- aanstellingscontract (many-to-many junction, Connector_ID: 11254)
 
-ALTER TABLE [KP_DNSTVRBND_VSTGNGVNZKBHNDLNDRGNST] ADD CONSTRAINT FK_KP_DNSTVRBND_VSTGNGVNZKBHNDLNDRGNST_2 FOREIGN KEY ([VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID]) REFERENCES [VESTIGINGVANZAAKBEHANDELENDEORGANISATIE] ([VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID]);
--- VESTIGINGVANZAAKBEHANDELENDEORGANISATIE (many-to-many junction, Connector_ID: 470)
+ALTER TABLE [kp_anstllngscntrct_vstgngvnzkbhndlndrgnst] ADD CONSTRAINT fk_kp_anstllngscntrct_vstgngvnzkbhndlndrgnst_1 FOREIGN KEY ([aanstellingscontract_id]) REFERENCES [aanstellingscontract] ([aanstellingscontract_id]);
+-- aanstellingscontract (many-to-many junction, Connector_ID: 11258)
 
-ALTER TABLE [KP_DNSTVRBND_ORGNSTRSCHNHDHR] ADD CONSTRAINT FK_KP_DNSTVRBND_ORGNSTRSCHNHDHR_1 FOREIGN KEY ([DIENSTVERBAND_ID]) REFERENCES [DIENSTVERBAND] ([DIENSTVERBAND_ID]);
--- DIENSTVERBAND (many-to-many junction, Connector_ID: 472)
+ALTER TABLE [kp_anstllngscntrct_vstgngvnzkbhndlndrgnst] ADD CONSTRAINT fk_kp_anstllngscntrct_vstgngvnzkbhndlndrgnst_2 FOREIGN KEY ([vestiging_van_zaakbehandelende_organisatie_id]) REFERENCES [vestiging_van_zaakbehandelende_organisatie] ([vestiging_van_zaakbehandelende_organisatie_id]);
+-- vestiging_van_zaakbehandelende_organisatie (many-to-many junction, Connector_ID: 11258)
 
-ALTER TABLE [KP_DNSTVRBND_ORGNSTRSCHNHDHR] ADD CONSTRAINT FK_KP_DNSTVRBND_ORGNSTRSCHNHDHR_2 FOREIGN KEY ([ORGANISATORISCHEEENHEIDHR_ID]) REFERENCES [ORGANISATORISCHEEENHEIDHR] ([ORGANISATORISCHEEENHEID_ID]);
--- ORGANISATORISCHEEENHEIDHR (many-to-many junction, Connector_ID: 472)
+ALTER TABLE [kp_anstllngscntrct_orgnstrschnhdhr] ADD CONSTRAINT fk_kp_anstllngscntrct_orgnstrschnhdhr_1 FOREIGN KEY ([aanstellingscontract_id]) REFERENCES [aanstellingscontract] ([aanstellingscontract_id]);
+-- aanstellingscontract (many-to-many junction, Connector_ID: 11260)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_HEEFT_VERZUIM FOREIGN KEY ([HEEFT_VERZUIM_VERZUIM_ID]) REFERENCES [VERZUIM] ([VERZUIM_ID]);
--- HEEFT_VERZUIM (1 to 0..*, Connector_ID: 432)
+ALTER TABLE [kp_anstllngscntrct_orgnstrschnhdhr] ADD CONSTRAINT fk_kp_anstllngscntrct_orgnstrschnhdhr_2 FOREIGN KEY ([organisatorische_eenheid_hr_id]) REFERENCES [organisatorische_eenheid_hr] ([organisatorische_eenheid_id]);
+-- organisatorische_eenheid_hr (many-to-many junction, Connector_ID: 11260)
 
-ALTER TABLE [VERZUIM] ADD CONSTRAINT FK_VERZUIM_SOORT_VERZUIM FOREIGN KEY ([SOORT_VERZUIM_VERZUIMSOORT_ID]) REFERENCES [VERZUIMSOORT] ([VERZUIMSOORT_ID]);
--- SOORT_VERZUIM (0..* to 1, Connector_ID: 433)
+ALTER TABLE [organisatorische_eenheid] ADD CONSTRAINT fk_organisatorische_eenheid_is_deel_van FOREIGN KEY ([is_deel_van_organisatorische_eenheid_id]) REFERENCES [organisatorische_eenheid] ([organisatorische_eenheid_id]);
+-- is_deel_van (1 to 0..1, Connector_ID: 11027)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_HEEFT_VERLOF FOREIGN KEY ([HEEFT_VERLOF_VERLOF_ID]) REFERENCES [VERLOF] ([VERLOF_ID]);
--- HEEFT_VERLOF (1 to 0..*, Connector_ID: 434)
+ALTER TABLE [organisatorische_eenheid] ADD CONSTRAINT fk_organisatorische_eenheid_is_gehuisvest_in FOREIGN KEY ([is_gehuisvest_in_vestiging_van_zaakbehandelende_organisatie_id]) REFERENCES [vestiging_van_zaakbehandelende_organisatie] ([vestiging_van_zaakbehandelende_organisatie_id]);
+-- is_gehuisvest_in (1..* to 1, Connector_ID: 11029)
 
-ALTER TABLE [VERLOF] ADD CONSTRAINT FK_VERLOF_SOORT_VERLOF FOREIGN KEY ([SOORT_VERLOF_VERLOFSOORT_ID]) REFERENCES [VERLOFSOORT] ([VERLOFSOORT_ID]);
--- SOORT_VERLOF (0..* to 1, Connector_ID: 435)
+ALTER TABLE [verzuim] ADD CONSTRAINT fk_verzuim_heeft_verzuim FOREIGN KEY ([heeft_verzuim_werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- heeft_verzuim (1 to 0..*, Connector_ID: 11220)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_IS_PARTNER_VAN FOREIGN KEY ([IS_PARTNER_VAN_RELATIE_ID]) REFERENCES [RELATIE] ([RELATIE_ID]);
--- IS_PARTNER_VAN (1 to 0..1, Connector_ID: 444)
+ALTER TABLE [verlof] ADD CONSTRAINT fk_verlof_heeft_verlof FOREIGN KEY ([heeft_verlof_werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- heeft_verlof (1 to 0..*, Connector_ID: 11222)
 
-ALTER TABLE [RELATIE] ADD CONSTRAINT FK_RELATIE_IS_KIND_VAN FOREIGN KEY ([IS_KIND_VAN_WERKNEMER_ID]) REFERENCES [WERKNEMER] ([WERKNEMER_ID]);
--- IS_KIND_VAN (0..* to 1, Connector_ID: 445)
+ALTER TABLE [werknemer] ADD CONSTRAINT fk_werknemer_is_partner_van FOREIGN KEY ([is_partner_van_relatie_id]) REFERENCES [relatie] ([relatie_id]);
+-- is_partner_van (1 to 0..1, Connector_ID: 11232)
 
-ALTER TABLE [ROL] ADD CONSTRAINT FK_ROL_HOORT_BIJ FOREIGN KEY ([HOORT_BIJ_ORGANISATORISCHEEENHEIDHR_ID]) REFERENCES [ORGANISATORISCHEEENHEID] ([ORGANISATORISCHEEENHEID_ID]);
--- HOORT_BIJ (0..* to 0..1, Connector_ID: 447)
+ALTER TABLE [relatie] ADD CONSTRAINT fk_relatie_is_kind_van FOREIGN KEY ([is_kind_van_werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- is_kind_van (0..* to 1, Connector_ID: 11233)
 
-ALTER TABLE [KEUZEBUDGETBESTEDING] ADD CONSTRAINT FK_KEUZEBUDGETBESTEDING_SOORT_BESTEDING FOREIGN KEY ([SOORT_BESTEDING_KEUZEBUDGETBESTEDINGSOORT_ID]) REFERENCES [KEUZEBUDGETBESTEDINGSOORT] ([KEUZEBUDGETBESTEDINGSOORT_ID]);
--- SOORT_BESTEDING (0..* to 1, Connector_ID: 451)
+ALTER TABLE [rol] ADD CONSTRAINT fk_rol_hoort_bij FOREIGN KEY ([hoort_bij_organisatorische_eenheid_hr_id]) REFERENCES [organisatorische_eenheid_hr] ([organisatorische_eenheid_id]);
+-- hoort_bij (0..* to 0..1, Connector_ID: 11235)
 
-ALTER TABLE [INZET] ADD CONSTRAINT FK_INZET_INZET_BIJ FOREIGN KEY ([INZET_BIJ_ORGANISATORISCHEEENHEIDHR_ID]) REFERENCES [ORGANISATORISCHEEENHEID] ([ORGANISATORISCHEEENHEID_ID]);
--- INZET_BIJ (0..* to 1, Connector_ID: 452)
+ALTER TABLE [keuzebudget_besteding] ADD CONSTRAINT fk_keuzebudget_besteding_soort_besteding FOREIGN KEY ([soort_besteding_keuzebudget_bestedingsoort_id]) REFERENCES [keuzebudget_bestedingsoort] ([keuzebudget_bestedingsoort_id]);
+-- soort_besteding (0..* to 1, Connector_ID: 11239)
 
-ALTER TABLE [INDIVIDUEEL_KEUZEBUDGET] ADD CONSTRAINT FK_INDIVIDUEEL_KEUZEBUDGET_BESTEDING FOREIGN KEY ([BESTEDING_KEUZEBUDGETBESTEDING_ID]) REFERENCES [KEUZEBUDGETBESTEDING] ([KEUZEBUDGETBESTEDING_ID]);
--- BESTEDING (1 to 0..*, Connector_ID: 453)
+ALTER TABLE [inzet] ADD CONSTRAINT fk_inzet_inzet_bij FOREIGN KEY ([inzet_bij_organisatorische_eenheid_hr_id]) REFERENCES [organisatorische_eenheid_hr] ([organisatorische_eenheid_id]);
+-- inzet_bij (0..* to 1, Connector_ID: 11240)
 
-ALTER TABLE [INDIVIDUEEL_KEUZEBUDGET] ADD CONSTRAINT FK_INDIVIDUEEL_KEUZEBUDGET_HEEFT_INDIVIDUEEL_KEUZEBUDGET FOREIGN KEY ([HEEFT_INDIVIDUEEL_KEUZEBUDGET_WERKNEMER_ID]) REFERENCES [WERKNEMER] ([WERKNEMER_ID]);
--- HEEFT_INDIVIDUEEL_KEUZEBUDGET (0..* to 1, Connector_ID: 454)
+ALTER TABLE [keuzebudget_besteding] ADD CONSTRAINT fk_keuzebudget_besteding_besteding FOREIGN KEY ([besteding_individueel_keuzebudget_id]) REFERENCES [individueel_keuzebudget] ([individueel_keuzebudget_id]);
+-- besteding (1 to 0..*, Connector_ID: 11241)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_HEEFT_ONDERGAAN FOREIGN KEY ([HEEFT_ONDERGAAN_GEWELDSINCIDENT_ID]) REFERENCES [GEWELDSINCIDENT] ([GEWELDSINCIDENT_ID]);
--- HEEFT_ONDERGAAN (0..* to 1, Connector_ID: 455)
+ALTER TABLE [individueel_keuzebudget] ADD CONSTRAINT fk_individueel_keuzebudget_heeft_individueel_keuzebudget FOREIGN KEY ([heeft_individueel_keuzebudget_werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- heeft_individueel_keuzebudget (0..* to 1, Connector_ID: 11242)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_HEEFT_GENOTEN FOREIGN KEY ([HEEFT_GENOTEN_GENOTENOPLEIDING_ID]) REFERENCES [GENOTENOPLEIDING] ([GENOTENOPLEIDING_ID]);
--- HEEFT_GENOTEN (1 to 0..*, Connector_ID: 456)
+ALTER TABLE [genoten_opleiding] ADD CONSTRAINT fk_genoten_opleiding_heeft_genoten FOREIGN KEY ([heeft_genoten_werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- heeft_genoten (1 to 0..*, Connector_ID: 11244)
 
-ALTER TABLE [GENOTENOPLEIDING] ADD CONSTRAINT FK_GENOTENOPLEIDING_SOORT_OPLEIDING FOREIGN KEY ([SOORT_OPLEIDING_OPLEIDING_ID]) REFERENCES [OPLEIDING] ([OPLEIDING_ID]);
--- SOORT_OPLEIDING (0..* to 1, Connector_ID: 457)
+ALTER TABLE [genoten_opleiding] ADD CONSTRAINT fk_genoten_opleiding_soort_opleiding FOREIGN KEY ([soort_opleiding_opleiding_id]) REFERENCES [opleiding] ([opleiding_id]);
+-- soort_opleiding (0..* to 1, Connector_ID: 11245)
 
-ALTER TABLE [NORMPROFIEL] ADD CONSTRAINT FK_NORMPROFIEL_ONDERDEEL_VAN FOREIGN KEY ([ONDERDEEL_VAN_FUNCTIEHUIS_ID]) REFERENCES [FUNCTIEHUIS] ([FUNCTIEHUIS_ID]);
--- ONDERDEEL_VAN (1..* to 1, Connector_ID: 458)
+ALTER TABLE [norm_profiel] ADD CONSTRAINT fk_norm_profiel_onderdeel_van FOREIGN KEY ([onderdeel_van_functiehuis_id]) REFERENCES [functiehuis] ([functiehuis_id]);
+-- onderdeel_van (1..* to 1, Connector_ID: 11246)
 
-ALTER TABLE [INZET] ADD CONSTRAINT FK_INZET_INZET_VOOR_FUNCTIE FOREIGN KEY ([INZET_VOOR_FUNCTIE_FUNCTIE_ID]) REFERENCES [FUNCTIE] ([FUNCTIE_ID]);
--- INZET_VOOR_FUNCTIE (1 to 1, Connector_ID: 459)
+ALTER TABLE [inzet] ADD CONSTRAINT fk_inzet_inzet_voor_functie FOREIGN KEY ([inzet_voor_functie_functie_id]) REFERENCES [functie] ([functie_id]);
+-- inzet_voor_functie (0..* to 1, Connector_ID: 11247)
 
-ALTER TABLE [FUNCTIE] ADD CONSTRAINT FK_FUNCTIE_GEBASEERD_OP FOREIGN KEY ([GEBASEERD_OP_NORMPROFIEL_ID]) REFERENCES [NORMPROFIEL] ([NORMPROFIEL_ID]);
--- GEBASEERD_OP (1 to 1, Connector_ID: 461)
+ALTER TABLE [functie] ADD CONSTRAINT fk_functie_gebaseerd_op FOREIGN KEY ([gebaseerd_op_norm_profiel_id]) REFERENCES [norm_profiel] ([norm_profiel_id]);
+-- gebaseerd_op (0..* to 0..1, Connector_ID: 11249)
 
-ALTER TABLE [FORMATIEPLAATS] ADD CONSTRAINT FK_FORMATIEPLAATS_ONDERDEEL_VAN FOREIGN KEY ([ONDERDEEL_VAN_ORGANISATORISCHEEENHEIDHR_ID]) REFERENCES [ORGANISATORISCHEEENHEID] ([ORGANISATORISCHEEENHEID_ID]);
--- ONDERDEEL_VAN (1 to 0..1, Connector_ID: 463)
+ALTER TABLE [formatieplaats] ADD CONSTRAINT fk_formatieplaats_onderdeel_van FOREIGN KEY ([onderdeel_van_organisatorische_eenheid_hr_id]) REFERENCES [organisatorische_eenheid_hr] ([organisatorische_eenheid_id]);
+-- onderdeel_van (0..* to 1, Connector_ID: 11251)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_HEEFT_MAATREGEL FOREIGN KEY ([HEEFT_MAATREGEL_DISCIPLINAIRE_MAATREGEL_ID]) REFERENCES [DISCIPLINAIRE_MAATREGEL] ([DISCIPLINAIRE_MAATREGEL_ID]);
--- HEEFT_MAATREGEL (1 to 0..*, Connector_ID: 464)
+ALTER TABLE [disciplinaire_maatregel] ADD CONSTRAINT fk_disciplinaire_maatregel_heeft_maatregel FOREIGN KEY ([heeft_maatregel_werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- heeft_maatregel (1 to 0..*, Connector_ID: 11252)
 
-ALTER TABLE [DISCIPLINAIRE_MAATREGEL] ADD CONSTRAINT FK_DISCIPLINAIRE_MAATREGEL_SOORT_MAATREGEL FOREIGN KEY ([SOORT_MAATREGEL_SOORTDISCIPLINAIREMAATREGEL_ID]) REFERENCES [SOORTDISCIPLINAIREMAATREGEL] ([SOORTDISCIPLINAIREMAATREGEL_ID]);
--- SOORT_MAATREGEL (0..* to 1, Connector_ID: 465)
+ALTER TABLE [disciplinaire_maatregel] ADD CONSTRAINT fk_disciplinaire_maatregel_soort_maatregel FOREIGN KEY ([soort_maatregel_soort_disciplinaire_maatregel_id]) REFERENCES [soort_disciplinaire_maatregel] ([soort_disciplinaire_maatregel_id]);
+-- soort_maatregel (0..* to 1, Connector_ID: 11253)
 
-ALTER TABLE [INZET] ADD CONSTRAINT FK_INZET_AANTAL_VOLGENS_INZET FOREIGN KEY ([AANTAL_VOLGENS_INZET_DIENSTVERBAND_ID]) REFERENCES [DIENSTVERBAND] ([DIENSTVERBAND_ID]);
--- AANTAL_VOLGENS_INZET (1 to 0..*, Connector_ID: 467)
+ALTER TABLE [inzet] ADD CONSTRAINT fk_inzet_heeft_inzet FOREIGN KEY ([heeft_inzet_aanstellingscontract_id]) REFERENCES [aanstellingscontract] ([aanstellingscontract_id]);
+-- heeft_inzet (1 to 0..*, Connector_ID: 11255)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_MEDEWERKER_HEEFT_DIENSTVERBAND FOREIGN KEY ([MEDEWERKER_HEEFT_DIENSTVERBAND_DIENSTVERBAND_ID]) REFERENCES [DIENSTVERBAND] ([DIENSTVERBAND_ID]);
--- MEDEWERKER_HEEFT_DIENSTVERBAND (1 to 1..*, Connector_ID: 468)
+ALTER TABLE [aanstellingscontract] ADD CONSTRAINT fk_aanstellingscontract_heeft_aanstellingscontract FOREIGN KEY ([heeft_aanstellingscontract_werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- heeft_aanstellingscontract (1 to 1..*, Connector_ID: 11256)
 
-ALTER TABLE [DIENSTVERBAND] ADD CONSTRAINT FK_DIENSTVERBAND_DIENSTVERBAND_CONFORM_FUNCTIE FOREIGN KEY ([DIENSTVERBAND_CONFORM_FUNCTIE_FUNCTIE_ID]) REFERENCES [FUNCTIE] ([FUNCTIE_ID]);
--- DIENSTVERBAND_CONFORM_FUNCTIE (0..* to 1, Connector_ID: 471)
+ALTER TABLE [aanstellingscontract] ADD CONSTRAINT fk_aanstellingscontract_conform_functie FOREIGN KEY ([conform_functie_functie_id]) REFERENCES [functie] ([functie_id]);
+-- conform_functie (0..* to 0..1, Connector_ID: 11259)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_DIENT_IN FOREIGN KEY ([DIENT_IN_DECLARATIE_ID]) REFERENCES [DECLARATIE] ([DECLARATIE_ID]);
--- DIENT_IN (1 to 0..*, Connector_ID: 473)
+ALTER TABLE [declaratie] ADD CONSTRAINT fk_declaratie_dient_in FOREIGN KEY ([dient_in_werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- dient_in (1 to 0..*, Connector_ID: 11261)
 
-ALTER TABLE [DECLARATIE] ADD CONSTRAINT FK_DECLARATIE_SOORT_DECLARATIE FOREIGN KEY ([SOORT_DECLARATIE_DECLARATIESOORT_ID]) REFERENCES [DECLARATIESOORT] ([DECLARATIESOORT_ID]);
--- SOORT_DECLARATIE (0..* to 1, Connector_ID: 474)
+ALTER TABLE [declaratie] ADD CONSTRAINT fk_declaratie_soort_declaratie FOREIGN KEY ([soort_declaratie_declaratiesoort_id]) REFERENCES [declaratiesoort] ([declaratiesoort_id]);
+-- soort_declaratie (0..* to 1, Connector_ID: 11262)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_BEOORDELING_VAN FOREIGN KEY ([BEOORDELING_VAN_BEOORDELING_ID]) REFERENCES [BEOORDELING] ([BEOORDELING_ID]);
--- BEOORDELING_VAN (1 to 0..*, Connector_ID: 475)
+ALTER TABLE [beoordeling] ADD CONSTRAINT fk_beoordeling_beoordeling_van FOREIGN KEY ([beoordeling_van_werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- beoordeling_van (1 to 0..*, Connector_ID: 11263)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_BEOORDEELD_DOOR FOREIGN KEY ([BEOORDEELD_DOOR_BEOORDELING_ID]) REFERENCES [BEOORDELING] ([BEOORDELING_ID]);
--- BEOORDEELD_DOOR (1 to 0..*, Connector_ID: 476)
-
-ALTER TABLE [ORGANISATORISCHEEENHEID] ADD CONSTRAINT FK_ORGANISATORISCHEEENHEID_IS_DEEL_VAN FOREIGN KEY ([IS_DEEL_VAN_ORGANISATORISCHEEENHEID_ID]) REFERENCES [ORGANISATORISCHEEENHEID] ([ORGANISATORISCHEEENHEID_ID]);
--- IS_DEEL_VAN (1 to 0..1, Connector_ID: 2059)
-
-ALTER TABLE [ORGANISATORISCHEEENHEID] ADD CONSTRAINT FK_ORGANISATORISCHEEENHEID_IS_GEHUISVEST_IN FOREIGN KEY ([IS_GEHUISVEST_IN_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID]) REFERENCES [VESTIGINGVANZAAKBEHANDELENDEORGANISATIE] ([VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID]);
--- IS_GEHUISVEST_IN (1..* to 1, Connector_ID: 2062)
+ALTER TABLE [beoordeling] ADD CONSTRAINT fk_beoordeling_beoordeeld_door FOREIGN KEY ([beoordeeld_door_werknemer_id]) REFERENCES [werknemer] ([werknemer_id]);
+-- beoordeeld_door (1 to 0..*, Connector_ID: 11264)
 

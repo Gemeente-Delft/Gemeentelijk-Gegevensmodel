@@ -1,304 +1,311 @@
-CREATE TABLE `VERVOERDER` (
-    `LEVERANCIER_ID` INT PRIMARY KEY
+CREATE TABLE `aanvraag_of_melding_13127` (
+    `aanvraag_of_melding_14298_id` INT PRIMARY KEY,
+    `betreft_leerling_id` INT,
+    `betreft_school_id` INT,
+    `datum` DATE,
+    `leidt_tot_beslissing_id` INT,
+    `opmerkingen` VARCHAR(300),
+    `reden` VARCHAR(300),
+    `soort_verzuim_of_aanvraag_enum_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ZIEKMELDING_LEERLINGENVERVOER` (
-    `ZIEKMELDING_LEERLINGENVERVOER_ID` INT PRIMARY KEY
+CREATE TABLE `aanvraag_of_melding_14298` (
+    `aanvraag_of_melding_14298_id` INT PRIMARY KEY,
+    `afgehandeld_enum_id` INT,
+    `categorie` VARCHAR(200),
+    `categoriecode` VARCHAR(80),
+    `datum_aanmaak` DATE,
+    `datum_afhandeling` DATE,
+    `datum_begin_status` DATE,
+    `datum_eerste_reactie` DATETIME,
+    `datum_einde_status` DATE,
+    `datum_norm_afhandeling` DATETIME,
+    `hoofdcategorie` VARCHAR(80),
+    `hoofdcategoriecode` VARCHAR(80),
+    `identificatie` VARCHAR(40),
+    `indicatie_hoge_prioriteit_enum_id` INT,
+    `kanaal` VARCHAR(80),
+    `onderwerp` VARCHAR(200),
+    `onderwerpcode` VARCHAR(80),
+    `resultaat` VARCHAR(80),
+    `soort` VARCHAR(80),
+    `status` VARCHAR(80),
+    `statuscode` VARCHAR(80),
+    `status_volgorde` VARCHAR(80),
+    `subcategorie` VARCHAR(200),
+    `subcategoriecode` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KLACHT_LEERLINGENVERVOER` (
-    `KLACHT_LEERLINGENVERVOER_ID` INT PRIMARY KEY,
-    `BETREFT_LEERLING_ID` INT,
-    `BETREFT_VERVOERDER_ID` INT
+CREATE TABLE `aanvraag_vrijstelling` (
+    `aanvraag_of_melding_14298_id` INT PRIMARY KEY,
+    `buitenlandse_schoollocatie` VARCHAR(300),
+    `datum_aanvraag` DATE
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_PRCSVRBL_ONDRWJS_ODR_OF_VRZRGR` (
-    `KP_PRCSVRBL_ONDRWJS_ODR_OF_VRZRGR_ID` INT PRIMARY KEY,
-    `PROCESVERBAAL_ONDERWIJS_ID` INT,
-    `OUDER_OF_VERZORGER_ID` INT
+CREATE TABLE `beschikking_leerlingenvervoer` (
+    `beslissing_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VERZUIMSOORT_ENUM` (
-    `VERZUIMSOORT_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `beslissing` (
+    `beslissing_id` INT PRIMARY KEY,
+    `behandelaar_leerplichtambtenaar_id` INT,
+    `betreft_leerling_id` INT,
+    `betreft_school_id` INT,
+    `datum` DATE,
+    `opmerkingen` TEXT,
+    `reden` VARCHAR(200)
 ) ENGINE=InnoDB;
 
-INSERT INTO `VERZUIMSOORT_ENUM` (`VERZUIMSOORT_ENUM_ID`, VALUE) VALUES
-    (1, 'ABSOLUUT'),
-    (2, 'RELATIEF');
-
-CREATE TABLE `VERZUIMMELDING` (
-    `AANVRAAGOFMELDING_1020_ID` INT PRIMARY KEY,
-    `DATUMEINDE` DATE,
-    `DATUMSTART` DATE,
-    `HEEFT_SCHOOL_ID` INT,
-    `VOORSTELSCHOOL` VARCHAR(255)
+CREATE TABLE `boolean_enum` (
+    `boolean_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `PROCESVERBAAL_ONDERWIJS` (
-    `BESLISSING_ID` INT PRIMARY KEY,
-    `DATUMAFGEHANDELD` DATE,
-    `DATUMEINDEPROEFTIJD` DATETIME,
-    `DATUMINGELICHT` DATE,
-    `DATUMUITSPRAAK` DATE,
-    `DATUMZITTING` DATE,
-    `GELDBOETE` VARCHAR(255),
-    `GELDBOETEVOORWAARDELIJK_ENUM_ID` INT,
-    `OPMERKINGEN` VARCHAR(255),
-    `PROEFTIJD` DATETIME,
-    `REDEN` VARCHAR(255),
-    `SANCTIESOORT` VARCHAR(100),
-    `UITSPRAAK` VARCHAR(255),
-    `VERZUIMSOORT_ENUM_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `KP_BSCHKKNG_LRLNGNVRVR_VRVRDR` (
-    `KP_BSCHKKNG_LRLNGNVRVR_VRVRDR_ID` INT PRIMARY KEY,
-    `BESCHIKKING_LEERLINGENVERVOER_ID` INT,
-    `VERVOERDER_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `AANVRAAGOFMELDING_116` (
-    `AANVRAAGOFMELDING_1020_ID` INT PRIMARY KEY,
-    `BETREFT_LEERLING_ID` INT,
-    `BETREFT_SCHOOL_ID` INT,
-    `DATUM` DATE,
-    `LEIDT_TOT_BESLISSING_ID` INT,
-    `OPMERKINGEN` VARCHAR(255),
-    `REDEN` VARCHAR(255),
-    `SOORTVERZUIMOFAANVRAAG_ENUM_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `LEERPLICHTAMBTENAAR` (
-    `LEERPLICHTAMBTENAAR_ID` INT PRIMARY KEY,
-    `OPGELEGD_DOOR_PROCESVERBAAL_ONDERWIJS_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `VRIJSTELLING` (
-    `BESLISSING_ID` INT PRIMARY KEY,
-    `AANVRAAGTOEGEKEND_ENUM_ID` INT,
-    `BUITENLANDSESCHOOLLOCATIE` VARCHAR(255),
-    `DATUMEINDE` DATE,
-    `DATUMSTART` DATE,
-    `HEEFT_SCHOOL_ID` INT,
-    `VERZUIMSOORT_ENUM_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `KP_DRGLDNG_OM_ODR_OF_VRZRGR` (
-    `KP_DRGLDNG_OM_ODR_OF_VRZRGR_ID` INT PRIMARY KEY,
-    `DOORGELEIDING_OM_ID` INT,
-    `OUDER_OF_VERZORGER_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `BOOLEAN_ENUM` (
-    `BOOLEAN_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`, VALUE) VALUES
+INSERT INTO `boolean_enum` (`boolean_enum_id`, value) VALUES
     (1, 'JA'),
     (2, 'LEEG'),
     (3, 'NEE'),
     (4, 'ONBEKEND');
 
-CREATE TABLE `DOORGELEIDING_OM` (
-    `BESLISSING_ID` INT PRIMARY KEY,
-    `AFDOENING` VARCHAR(255)
+CREATE TABLE `doorgeleiding_om` (
+    `beslissing_id` INT PRIMARY KEY,
+    `afdoening` VARCHAR(300)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `LEERLING` (
-    `LEERLING_ID` INT PRIMARY KEY,
-    `BETREFT_LEERLING_PROCESVERBAAL_ONDERWIJS_ID` INT,
-    `BETREFT_ZIEKMELDING_LEERLINGENVERVOER_ID` INT,
-    `HEEFT_VERZUIMMELDING_ID` INT,
-    `HEEFT_VRIJSTELLING_ID` INT,
-    `KWETSBAREJONGERE_ENUM_ID` INT
+CREATE TABLE `halt_verwijzing` (
+    `beslissing_id` INT PRIMARY KEY,
+    `afdoening` VARCHAR(300),
+    `datum_mutatie` DATE,
+    `datum_retour` DATE,
+    `memo` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BESCHIKKING_LEERLINGENVERVOER` (
-    `BESLISSING_ID` INT PRIMARY KEY
+CREATE TABLE `klacht_leerlingenvervoer` (
+    `klacht_leerlingenvervoer_id` INT PRIMARY KEY,
+    `betreft_leerling_id` INT,
+    `betreft_vervoerder_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BESLISSING` (
-    `BESLISSING_ID` INT PRIMARY KEY,
-    `BEHANDELAAR_LEERPLICHTAMBTENAAR_ID` INT,
-    `BETREFT_LEERLING_ID` INT,
-    `BETREFT_SCHOOL_ID` INT,
-    `DATUM` DATE,
-    `OPMERKINGEN` TEXT,
-    `REDEN` VARCHAR(200)
+CREATE TABLE `kp_bschkkng_lrlngnvrvr_vrvrdr` (
+    `kp_bschkkng_lrlngnvrvr_vrvrdr_id` INT PRIMARY KEY,
+    `beschikking_leerlingenvervoer_id` INT,
+    `vervoerder_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `AANVRAAGOFMELDING_1020` (
-    `AANVRAAGOFMELDING_1020_ID` INT PRIMARY KEY,
-    `AFGEHANDELD_ENUM_ID` INT,
-    `CATEGORIE` VARCHAR(200),
-    `CATEGORIECODE` VARCHAR(80),
-    `DATUMAANMAAK` DATE,
-    `DATUMAFHANDELING` DATE,
-    `DATUMBEGINSTATUS` DATE,
-    `DATUMEINDESTATUS` DATE,
-    `HOOFDCATEGORIE` VARCHAR(80),
-    `HOOFDCATEGORIECODE` VARCHAR(80),
-    `IDENTIFICATIE` VARCHAR(255),
-    `KANAAL` VARCHAR(80),
-    `ONDERWERP` VARCHAR(200),
-    `ONDERWERPCODE` VARCHAR(80),
-    `SOORT` VARCHAR(80),
-    `STATUS` VARCHAR(80),
-    `STATUSCODE` VARCHAR(80),
-    `STATUSVOLGORDE` VARCHAR(80),
-    `SUBCATEGORIE` VARCHAR(200),
-    `SUBCATEGORIECODE` VARCHAR(80)
+CREATE TABLE `kp_drgldng_om_odr_of_vrzrgr` (
+    `kp_drgldng_om_odr_of_vrzrgr_id` INT PRIMARY KEY,
+    `doorgeleiding_om_id` INT,
+    `ouder_of_verzorger_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OUDER_OF_VERZORGER` (
-    `OUDER_OF_VERZORGER_ID` INT PRIMARY KEY
+CREATE TABLE `kp_prcsvrbl_ondrwjs_odr_of_vrzrgr` (
+    `kp_prcsvrbl_ondrwjs_odr_of_vrzrgr_id` INT PRIMARY KEY,
+    `procesverbaal_onderwijs_id` INT,
+    `ouder_of_verzorger_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VERLOFAANVRAAG` (
-    `AANVRAAGOFMELDING_1020_ID` INT PRIMARY KEY,
-    `DATUMSTART` DATE,
-    `DATUMTOT` DATE,
-    `SOORTVERLOF` VARCHAR(200)
+CREATE TABLE `leerling` (
+    `leerling_id` INT PRIMARY KEY,
+    `kwetsbare_jongere_enum_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `LEVERANCIER` (
-    `LEVERANCIER_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(200),
-    `NUMMER` VARCHAR(255)
+CREATE TABLE `leerplichtambtenaar` (
+    `leerplichtambtenaar_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `AANVRAAGVRIJSTELLING` (
-    `AANVRAAGOFMELDING_1020_ID` INT PRIMARY KEY,
-    `BUITENLANDSESCHOOLLOCATIE` VARCHAR(255),
-    `DATUMAANVRAAG` DATE
+CREATE TABLE `leverancier` (
+    `leverancier_id` INT PRIMARY KEY,
+    `naam` VARCHAR(200),
+    `nummer` VARCHAR(40)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `HALT_VERWIJZING` (
-    `BESLISSING_ID` INT PRIMARY KEY,
-    `AFDOENING` VARCHAR(255),
-    `DATUMMUTATIE` DATE,
-    `DATUMRETOUR` DATE,
-    `MEMO` TEXT
+CREATE TABLE `ouder_of_verzorger` (
+    `ouder_of_verzorger_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `SCHOOL` (
-    `SCHOOL_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(200)
+CREATE TABLE `procesverbaal_onderwijs` (
+    `beslissing_id` INT PRIMARY KEY,
+    `betreft_leerling_leerling_id` INT,
+    `datum_afgehandeld` DATE,
+    `datum_einde_proeftijd` DATE,
+    `datum_ingelicht` DATE,
+    `datum_uitspraak` DATE,
+    `datum_zitting` DATE,
+    `geldboete` DECIMAL(10,2),
+    `geldboete_voorwaardelijk_enum_id` INT,
+    `opgelegd_door_leerplichtambtenaar_id` INT,
+    `opmerkingen` VARCHAR(1000),
+    `proeftijd` INT,
+    `reden` VARCHAR(255),
+    `sanctiesoort` VARCHAR(100),
+    `uitspraak` VARCHAR(500),
+    `verzuimsoort_enum_id` INT
 ) ENGINE=InnoDB;
 
-ALTER TABLE `AANVRAAGOFMELDING_116` ADD CONSTRAINT FK_AANVRAAGOFMELDING_116_GEN_AANVRAAGOFMELDING_1020 FOREIGN KEY (`AANVRAAGOFMELDING_1020_ID`) REFERENCES `AANVRAAGOFMELDING_1020` (`AANVRAAGOFMELDING_1020_ID`);
--- Generalization to AANVRAAGOFMELDING_1020
+CREATE TABLE `school` (
+    `school_id` INT PRIMARY KEY,
+    `naam` VARCHAR(200)
+) ENGINE=InnoDB;
 
-ALTER TABLE `AANVRAAGVRIJSTELLING` ADD CONSTRAINT FK_AANVRAAGVRIJSTELLING_GEN_AANVRAAGOFMELDING_116 FOREIGN KEY (`AANVRAAGOFMELDING_1020_ID`) REFERENCES `AANVRAAGOFMELDING_116` (`AANVRAAGOFMELDING_1020_ID`);
--- Generalization to AANVRAAGOFMELDING_116
+CREATE TABLE `verlofaanvraag` (
+    `aanvraag_of_melding_14298_id` INT PRIMARY KEY,
+    `datum_start` DATE,
+    `datum_tot` DATE,
+    `soort_verlof` VARCHAR(200)
+) ENGINE=InnoDB;
 
-ALTER TABLE `BESCHIKKING_LEERLINGENVERVOER` ADD CONSTRAINT FK_BESCHIKKING_LEERLINGENVERVOER_GEN_BESLISSING FOREIGN KEY (`BESLISSING_ID`) REFERENCES `BESLISSING` (`BESLISSING_ID`);
--- Generalization to BESLISSING
+CREATE TABLE `vervoerder` (
+    `leverancier_id` INT PRIMARY KEY
+) ENGINE=InnoDB;
 
-ALTER TABLE `DOORGELEIDING_OM` ADD CONSTRAINT FK_DOORGELEIDING_OM_GEN_BESLISSING FOREIGN KEY (`BESLISSING_ID`) REFERENCES `BESLISSING` (`BESLISSING_ID`);
--- Generalization to BESLISSING
+CREATE TABLE `verzuimmelding` (
+    `aanvraag_of_melding_14298_id` INT PRIMARY KEY,
+    `datum_einde` DATE,
+    `datum_start` DATE,
+    `heeft_leerling_id` INT,
+    `heeft_school_id` INT,
+    `voorstel_school` VARCHAR(300)
+) ENGINE=InnoDB;
 
-ALTER TABLE `HALT_VERWIJZING` ADD CONSTRAINT FK_HALT_VERWIJZING_GEN_BESLISSING FOREIGN KEY (`BESLISSING_ID`) REFERENCES `BESLISSING` (`BESLISSING_ID`);
--- Generalization to BESLISSING
+CREATE TABLE `verzuimsoort_enum` (
+    `verzuimsoort_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
 
-ALTER TABLE `PROCESVERBAAL_ONDERWIJS` ADD CONSTRAINT FK_PROCESVERBAAL_ONDERWIJS_GEN_BESLISSING FOREIGN KEY (`BESLISSING_ID`) REFERENCES `BESLISSING` (`BESLISSING_ID`);
--- Generalization to BESLISSING
+INSERT INTO `verzuimsoort_enum` (`verzuimsoort_enum_id`, value) VALUES
+    (1, 'ABSOLUUT'),
+    (2, 'RELATIEF');
 
-ALTER TABLE `VERLOFAANVRAAG` ADD CONSTRAINT FK_VERLOFAANVRAAG_GEN_AANVRAAGOFMELDING_116 FOREIGN KEY (`AANVRAAGOFMELDING_1020_ID`) REFERENCES `AANVRAAGOFMELDING_116` (`AANVRAAGOFMELDING_1020_ID`);
--- Generalization to AANVRAAGOFMELDING_116
+CREATE TABLE `vrijstelling` (
+    `beslissing_id` INT PRIMARY KEY,
+    `aanvraag_toegekend_enum_id` INT,
+    `buitenlandse_schoollocatie` VARCHAR(500),
+    `datum_einde` DATE,
+    `datum_start` DATE,
+    `heeft_leerling_id` INT,
+    `heeft_school_id` INT,
+    `verzuimsoort_enum_id` INT
+) ENGINE=InnoDB;
 
-ALTER TABLE `VERVOERDER` ADD CONSTRAINT FK_VERVOERDER_GEN_LEVERANCIER FOREIGN KEY (`LEVERANCIER_ID`) REFERENCES `LEVERANCIER` (`LEVERANCIER_ID`);
--- Generalization to LEVERANCIER
+CREATE TABLE `ziekmelding_leerlingenvervoer` (
+    `ziekmelding_leerlingenvervoer_id` INT PRIMARY KEY,
+    `betreft_leerling_id` INT
+) ENGINE=InnoDB;
 
-ALTER TABLE `VERZUIMMELDING` ADD CONSTRAINT FK_VERZUIMMELDING_GEN_AANVRAAGOFMELDING_116 FOREIGN KEY (`AANVRAAGOFMELDING_1020_ID`) REFERENCES `AANVRAAGOFMELDING_116` (`AANVRAAGOFMELDING_1020_ID`);
--- Generalization to AANVRAAGOFMELDING_116
+ALTER TABLE `aanvraag_of_melding_13127` ADD CONSTRAINT fk_aanvraag_of_melding_13127_gen_aanvraag_of_melding_14298 FOREIGN KEY (`aanvraag_of_melding_14298_id`) REFERENCES `aanvraag_of_melding_14298` (`aanvraag_of_melding_14298_id`);
+-- Generalization to aanvraag_of_melding_14298
 
-ALTER TABLE `VRIJSTELLING` ADD CONSTRAINT FK_VRIJSTELLING_GEN_BESLISSING FOREIGN KEY (`BESLISSING_ID`) REFERENCES `BESLISSING` (`BESLISSING_ID`);
--- Generalization to BESLISSING
+ALTER TABLE `aanvraag_vrijstelling` ADD CONSTRAINT fk_aanvraag_vrijstelling_gen_aanvraag_of_melding_13127 FOREIGN KEY (`aanvraag_of_melding_14298_id`) REFERENCES `aanvraag_of_melding_13127` (`aanvraag_of_melding_14298_id`);
+-- Generalization to aanvraag_of_melding_13127
 
-ALTER TABLE `KP_PRCSVRBL_ONDRWJS_ODR_OF_VRZRGR` ADD CONSTRAINT FK_KP_PRCSVRBL_ONDRWJS_ODR_OF_VRZRGR_1 FOREIGN KEY (`PROCESVERBAAL_ONDERWIJS_ID`) REFERENCES `PROCESVERBAAL_ONDERWIJS` (`BESLISSING_ID`);
--- PROCESVERBAAL_ONDERWIJS (many-to-many junction, Connector_ID: 1231)
+ALTER TABLE `beschikking_leerlingenvervoer` ADD CONSTRAINT fk_beschikking_leerlingenvervoer_gen_beslissing FOREIGN KEY (`beslissing_id`) REFERENCES `beslissing` (`beslissing_id`);
+-- Generalization to beslissing
 
-ALTER TABLE `KP_PRCSVRBL_ONDRWJS_ODR_OF_VRZRGR` ADD CONSTRAINT FK_KP_PRCSVRBL_ONDRWJS_ODR_OF_VRZRGR_2 FOREIGN KEY (`OUDER_OF_VERZORGER_ID`) REFERENCES `OUDER_OF_VERZORGER` (`OUDER_OF_VERZORGER_ID`);
--- OUDER_OF_VERZORGER (many-to-many junction, Connector_ID: 1231)
+ALTER TABLE `doorgeleiding_om` ADD CONSTRAINT fk_doorgeleiding_om_gen_beslissing FOREIGN KEY (`beslissing_id`) REFERENCES `beslissing` (`beslissing_id`);
+-- Generalization to beslissing
 
-ALTER TABLE `KP_DRGLDNG_OM_ODR_OF_VRZRGR` ADD CONSTRAINT FK_KP_DRGLDNG_OM_ODR_OF_VRZRGR_1 FOREIGN KEY (`DOORGELEIDING_OM_ID`) REFERENCES `DOORGELEIDING_OM` (`BESLISSING_ID`);
--- DOORGELEIDING_OM (many-to-many junction, Connector_ID: 1238)
+ALTER TABLE `halt_verwijzing` ADD CONSTRAINT fk_halt_verwijzing_gen_beslissing FOREIGN KEY (`beslissing_id`) REFERENCES `beslissing` (`beslissing_id`);
+-- Generalization to beslissing
 
-ALTER TABLE `KP_DRGLDNG_OM_ODR_OF_VRZRGR` ADD CONSTRAINT FK_KP_DRGLDNG_OM_ODR_OF_VRZRGR_2 FOREIGN KEY (`OUDER_OF_VERZORGER_ID`) REFERENCES `OUDER_OF_VERZORGER` (`OUDER_OF_VERZORGER_ID`);
--- OUDER_OF_VERZORGER (many-to-many junction, Connector_ID: 1238)
+ALTER TABLE `procesverbaal_onderwijs` ADD CONSTRAINT fk_procesverbaal_onderwijs_gen_beslissing FOREIGN KEY (`beslissing_id`) REFERENCES `beslissing` (`beslissing_id`);
+-- Generalization to beslissing
 
-ALTER TABLE `KP_BSCHKKNG_LRLNGNVRVR_VRVRDR` ADD CONSTRAINT FK_KP_BSCHKKNG_LRLNGNVRVR_VRVRDR_1 FOREIGN KEY (`BESCHIKKING_LEERLINGENVERVOER_ID`) REFERENCES `BESCHIKKING_LEERLINGENVERVOER` (`BESLISSING_ID`);
--- BESCHIKKING_LEERLINGENVERVOER (many-to-many junction, Connector_ID: 1243)
+ALTER TABLE `verlofaanvraag` ADD CONSTRAINT fk_verlofaanvraag_gen_aanvraag_of_melding_13127 FOREIGN KEY (`aanvraag_of_melding_14298_id`) REFERENCES `aanvraag_of_melding_13127` (`aanvraag_of_melding_14298_id`);
+-- Generalization to aanvraag_of_melding_13127
 
-ALTER TABLE `KP_BSCHKKNG_LRLNGNVRVR_VRVRDR` ADD CONSTRAINT FK_KP_BSCHKKNG_LRLNGNVRVR_VRVRDR_2 FOREIGN KEY (`VERVOERDER_ID`) REFERENCES `VERVOERDER` (`LEVERANCIER_ID`);
--- VERVOERDER (many-to-many junction, Connector_ID: 1243)
+ALTER TABLE `vervoerder` ADD CONSTRAINT fk_vervoerder_gen_leverancier FOREIGN KEY (`leverancier_id`) REFERENCES `leverancier` (`leverancier_id`);
+-- Generalization to leverancier
 
-ALTER TABLE `LEERLING` ADD CONSTRAINT FK_LEERLING_BETREFT FOREIGN KEY (`BETREFT_ZIEKMELDING_LEERLINGENVERVOER_ID`) REFERENCES `ZIEKMELDING_LEERLINGENVERVOER` (`ZIEKMELDING_LEERLINGENVERVOER_ID`);
--- BETREFT (1 to 0..*, Connector_ID: 1221)
+ALTER TABLE `verzuimmelding` ADD CONSTRAINT fk_verzuimmelding_gen_aanvraag_of_melding_13127 FOREIGN KEY (`aanvraag_of_melding_14298_id`) REFERENCES `aanvraag_of_melding_13127` (`aanvraag_of_melding_14298_id`);
+-- Generalization to aanvraag_of_melding_13127
 
-ALTER TABLE `LEERLING` ADD CONSTRAINT FK_LEERLING_HEEFT FOREIGN KEY (`HEEFT_VRIJSTELLING_ID`) REFERENCES `BESLISSING` (`BESLISSING_ID`);
--- HEEFT (1 to 0..*, Connector_ID: 1222)
+ALTER TABLE `vrijstelling` ADD CONSTRAINT fk_vrijstelling_gen_beslissing FOREIGN KEY (`beslissing_id`) REFERENCES `beslissing` (`beslissing_id`);
+-- Generalization to beslissing
 
-ALTER TABLE `VRIJSTELLING` ADD CONSTRAINT FK_VRIJSTELLING_HEEFT FOREIGN KEY (`HEEFT_SCHOOL_ID`) REFERENCES `SCHOOL` (`SCHOOL_ID`);
--- HEEFT (0..* to 1, Connector_ID: 1223)
+ALTER TABLE `kp_prcsvrbl_ondrwjs_odr_of_vrzrgr` ADD CONSTRAINT fk_kp_prcsvrbl_ondrwjs_odr_of_vrzrgr_1 FOREIGN KEY (`procesverbaal_onderwijs_id`) REFERENCES `procesverbaal_onderwijs` (`beslissing_id`);
+-- procesverbaal_onderwijs (many-to-many junction, Connector_ID: 12163)
 
-ALTER TABLE `LEERLING` ADD CONSTRAINT FK_LEERLING_HEEFT_2 FOREIGN KEY (`HEEFT_VERZUIMMELDING_ID`) REFERENCES `AANVRAAGOFMELDING_1020` (`AANVRAAGOFMELDING_1020_ID`);
--- HEEFT (1 to 0..*, Connector_ID: 1225)
+ALTER TABLE `kp_prcsvrbl_ondrwjs_odr_of_vrzrgr` ADD CONSTRAINT fk_kp_prcsvrbl_ondrwjs_odr_of_vrzrgr_2 FOREIGN KEY (`ouder_of_verzorger_id`) REFERENCES `ouder_of_verzorger` (`ouder_of_verzorger_id`);
+-- ouder_of_verzorger (many-to-many junction, Connector_ID: 12163)
 
-ALTER TABLE `VERZUIMMELDING` ADD CONSTRAINT FK_VERZUIMMELDING_HEEFT FOREIGN KEY (`HEEFT_SCHOOL_ID`) REFERENCES `SCHOOL` (`SCHOOL_ID`);
--- HEEFT (0..* to 1, Connector_ID: 1226)
+ALTER TABLE `kp_drgldng_om_odr_of_vrzrgr` ADD CONSTRAINT fk_kp_drgldng_om_odr_of_vrzrgr_1 FOREIGN KEY (`doorgeleiding_om_id`) REFERENCES `doorgeleiding_om` (`beslissing_id`);
+-- doorgeleiding_om (many-to-many junction, Connector_ID: 12170)
 
-ALTER TABLE `LEERLING` ADD CONSTRAINT FK_LEERLING_BETREFT_LEERLING FOREIGN KEY (`BETREFT_LEERLING_PROCESVERBAAL_ONDERWIJS_ID`) REFERENCES `BESLISSING` (`BESLISSING_ID`);
--- BETREFT_LEERLING (1 to 0..*, Connector_ID: 1230)
+ALTER TABLE `kp_drgldng_om_odr_of_vrzrgr` ADD CONSTRAINT fk_kp_drgldng_om_odr_of_vrzrgr_2 FOREIGN KEY (`ouder_of_verzorger_id`) REFERENCES `ouder_of_verzorger` (`ouder_of_verzorger_id`);
+-- ouder_of_verzorger (many-to-many junction, Connector_ID: 12170)
 
-ALTER TABLE `LEERPLICHTAMBTENAAR` ADD CONSTRAINT FK_LEERPLICHTAMBTENAAR_OPGELEGD_DOOR FOREIGN KEY (`OPGELEGD_DOOR_PROCESVERBAAL_ONDERWIJS_ID`) REFERENCES `BESLISSING` (`BESLISSING_ID`);
--- OPGELEGD_DOOR (1 to 0..*, Connector_ID: 1233)
+ALTER TABLE `kp_bschkkng_lrlngnvrvr_vrvrdr` ADD CONSTRAINT fk_kp_bschkkng_lrlngnvrvr_vrvrdr_1 FOREIGN KEY (`beschikking_leerlingenvervoer_id`) REFERENCES `beschikking_leerlingenvervoer` (`beslissing_id`);
+-- beschikking_leerlingenvervoer (many-to-many junction, Connector_ID: 12175)
 
-ALTER TABLE `KLACHT_LEERLINGENVERVOER` ADD CONSTRAINT FK_KLACHT_LEERLINGENVERVOER_BETREFT FOREIGN KEY (`BETREFT_VERVOERDER_ID`) REFERENCES `LEVERANCIER` (`LEVERANCIER_ID`);
--- BETREFT (0..* to 1, Connector_ID: 1235)
+ALTER TABLE `kp_bschkkng_lrlngnvrvr_vrvrdr` ADD CONSTRAINT fk_kp_bschkkng_lrlngnvrvr_vrvrdr_2 FOREIGN KEY (`vervoerder_id`) REFERENCES `vervoerder` (`leverancier_id`);
+-- vervoerder (many-to-many junction, Connector_ID: 12175)
 
-ALTER TABLE `KLACHT_LEERLINGENVERVOER` ADD CONSTRAINT FK_KLACHT_LEERLINGENVERVOER_BETREFT_2 FOREIGN KEY (`BETREFT_LEERLING_ID`) REFERENCES `LEERLING` (`LEERLING_ID`);
--- BETREFT (0..* to 1, Connector_ID: 1236)
+ALTER TABLE `ziekmelding_leerlingenvervoer` ADD CONSTRAINT fk_ziekmelding_leerlingenvervoer_betreft FOREIGN KEY (`betreft_leerling_id`) REFERENCES `leerling` (`leerling_id`);
+-- betreft (1 to 0..*, Connector_ID: 12153)
 
-ALTER TABLE `BESLISSING` ADD CONSTRAINT FK_BESLISSING_BETREFT FOREIGN KEY (`BETREFT_SCHOOL_ID`) REFERENCES `SCHOOL` (`SCHOOL_ID`);
--- BETREFT (0..* to 0..1, Connector_ID: 1240)
+ALTER TABLE `vrijstelling` ADD CONSTRAINT fk_vrijstelling_heeft FOREIGN KEY (`heeft_leerling_id`) REFERENCES `leerling` (`leerling_id`);
+-- heeft (1 to 0..*, Connector_ID: 12154)
 
-ALTER TABLE `BESLISSING` ADD CONSTRAINT FK_BESLISSING_BEHANDELAAR FOREIGN KEY (`BEHANDELAAR_LEERPLICHTAMBTENAAR_ID`) REFERENCES `LEERPLICHTAMBTENAAR` (`LEERPLICHTAMBTENAAR_ID`);
--- BEHANDELAAR (0..* to 1, Connector_ID: 1241)
+ALTER TABLE `vrijstelling` ADD CONSTRAINT fk_vrijstelling_heeft_2 FOREIGN KEY (`heeft_school_id`) REFERENCES `school` (`school_id`);
+-- heeft (0..* to 1, Connector_ID: 12155)
 
-ALTER TABLE `BESLISSING` ADD CONSTRAINT FK_BESLISSING_BETREFT_2 FOREIGN KEY (`BETREFT_LEERLING_ID`) REFERENCES `LEERLING` (`LEERLING_ID`);
--- BETREFT (0..* to 1, Connector_ID: 1242)
+ALTER TABLE `verzuimmelding` ADD CONSTRAINT fk_verzuimmelding_heeft FOREIGN KEY (`heeft_leerling_id`) REFERENCES `leerling` (`leerling_id`);
+-- heeft (1 to 0..*, Connector_ID: 12157)
 
-ALTER TABLE `AANVRAAGOFMELDING_116` ADD CONSTRAINT FK_AANVRAAGOFMELDING_116_BETREFT FOREIGN KEY (`BETREFT_SCHOOL_ID`) REFERENCES `SCHOOL` (`SCHOOL_ID`);
--- BETREFT (0..* to 0..1, Connector_ID: 1246)
+ALTER TABLE `verzuimmelding` ADD CONSTRAINT fk_verzuimmelding_heeft_2 FOREIGN KEY (`heeft_school_id`) REFERENCES `school` (`school_id`);
+-- heeft (0..* to 1, Connector_ID: 12158)
 
-ALTER TABLE `AANVRAAGOFMELDING_116` ADD CONSTRAINT FK_AANVRAAGOFMELDING_116_LEIDT_TOT FOREIGN KEY (`LEIDT_TOT_BESLISSING_ID`) REFERENCES `BESLISSING` (`BESLISSING_ID`);
--- LEIDT_TOT (0..1 to 0..1, Connector_ID: 1247)
+ALTER TABLE `procesverbaal_onderwijs` ADD CONSTRAINT fk_procesverbaal_onderwijs_betreft_leerling FOREIGN KEY (`betreft_leerling_leerling_id`) REFERENCES `leerling` (`leerling_id`);
+-- betreft_leerling (1 to 0..*, Connector_ID: 12162)
 
-ALTER TABLE `AANVRAAGOFMELDING_116` ADD CONSTRAINT FK_AANVRAAGOFMELDING_116_BETREFT_2 FOREIGN KEY (`BETREFT_LEERLING_ID`) REFERENCES `LEERLING` (`LEERLING_ID`);
--- BETREFT (0..* to 1, Connector_ID: 1248)
+ALTER TABLE `procesverbaal_onderwijs` ADD CONSTRAINT fk_procesverbaal_onderwijs_opgelegd_door FOREIGN KEY (`opgelegd_door_leerplichtambtenaar_id`) REFERENCES `leerplichtambtenaar` (`leerplichtambtenaar_id`);
+-- opgelegd_door (1 to 0..*, Connector_ID: 12165)
 
-ALTER TABLE `AANVRAAGOFMELDING_116` ADD CONSTRAINT FK_AANVRAAGOFMELDING_116_SOORTVERZUIMOFAANVRAAG_ENUM_ID FOREIGN KEY (`SOORTVERZUIMOFAANVRAAG_ENUM_ID`) REFERENCES `VERZUIMSOORT_ENUM` (`VERZUIMSOORT_ENUM_ID`);
--- SOORTVERZUIMOFAANVRAAG_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `klacht_leerlingenvervoer` ADD CONSTRAINT fk_klacht_leerlingenvervoer_betreft FOREIGN KEY (`betreft_vervoerder_id`) REFERENCES `vervoerder` (`leverancier_id`);
+-- betreft (0..* to 1, Connector_ID: 12167)
 
-ALTER TABLE `PROCESVERBAAL_ONDERWIJS` ADD CONSTRAINT FK_PROCESVERBAAL_ONDERWIJS_VERZUIMSOORT_ENUM_ID FOREIGN KEY (`VERZUIMSOORT_ENUM_ID`) REFERENCES `VERZUIMSOORT_ENUM` (`VERZUIMSOORT_ENUM_ID`);
--- VERZUIMSOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `klacht_leerlingenvervoer` ADD CONSTRAINT fk_klacht_leerlingenvervoer_betreft_2 FOREIGN KEY (`betreft_leerling_id`) REFERENCES `leerling` (`leerling_id`);
+-- betreft (0..* to 1, Connector_ID: 12168)
 
-ALTER TABLE `PROCESVERBAAL_ONDERWIJS` ADD CONSTRAINT FK_PROCESVERBAAL_ONDERWIJS_GELDBOETEVOORWAARDELIJK_ENUM_ID FOREIGN KEY (`GELDBOETEVOORWAARDELIJK_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- GELDBOETEVOORWAARDELIJK_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `beslissing` ADD CONSTRAINT fk_beslissing_betreft FOREIGN KEY (`betreft_school_id`) REFERENCES `school` (`school_id`);
+-- betreft (0..* to 0..1, Connector_ID: 12172)
 
-ALTER TABLE `VRIJSTELLING` ADD CONSTRAINT FK_VRIJSTELLING_AANVRAAGTOEGEKEND_ENUM_ID FOREIGN KEY (`AANVRAAGTOEGEKEND_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- AANVRAAGTOEGEKEND_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `beslissing` ADD CONSTRAINT fk_beslissing_behandelaar FOREIGN KEY (`behandelaar_leerplichtambtenaar_id`) REFERENCES `leerplichtambtenaar` (`leerplichtambtenaar_id`);
+-- behandelaar (0..* to 1, Connector_ID: 12173)
 
-ALTER TABLE `VRIJSTELLING` ADD CONSTRAINT FK_VRIJSTELLING_VERZUIMSOORT_ENUM_ID FOREIGN KEY (`VERZUIMSOORT_ENUM_ID`) REFERENCES `VERZUIMSOORT_ENUM` (`VERZUIMSOORT_ENUM_ID`);
--- VERZUIMSOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `beslissing` ADD CONSTRAINT fk_beslissing_betreft_2 FOREIGN KEY (`betreft_leerling_id`) REFERENCES `leerling` (`leerling_id`);
+-- betreft (0..* to 1, Connector_ID: 12174)
 
-ALTER TABLE `LEERLING` ADD CONSTRAINT FK_LEERLING_KWETSBAREJONGERE_ENUM_ID FOREIGN KEY (`KWETSBAREJONGERE_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- KWETSBAREJONGERE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `aanvraag_of_melding_13127` ADD CONSTRAINT fk_aanvraag_of_melding_13127_betreft FOREIGN KEY (`betreft_school_id`) REFERENCES `school` (`school_id`);
+-- betreft (0..* to 0..1, Connector_ID: 12178)
 
-ALTER TABLE `AANVRAAGOFMELDING_1020` ADD CONSTRAINT FK_AANVRAAGOFMELDING_1020_AFGEHANDELD_ENUM_ID FOREIGN KEY (`AFGEHANDELD_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- AFGEHANDELD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `aanvraag_of_melding_13127` ADD CONSTRAINT fk_aanvraag_of_melding_13127_leidt_tot FOREIGN KEY (`leidt_tot_beslissing_id`) REFERENCES `beslissing` (`beslissing_id`);
+-- leidt_tot (0..1 to 0..1, Connector_ID: 12179)
+
+ALTER TABLE `aanvraag_of_melding_13127` ADD CONSTRAINT fk_aanvraag_of_melding_13127_betreft_2 FOREIGN KEY (`betreft_leerling_id`) REFERENCES `leerling` (`leerling_id`);
+-- betreft (0..* to 1, Connector_ID: 12180)
+
+ALTER TABLE `aanvraag_of_melding_13127` ADD CONSTRAINT fk_aanvraag_of_melding_13127_soort_verzuim_of_aanvraag_enum_id FOREIGN KEY (`soort_verzuim_of_aanvraag_enum_id`) REFERENCES `verzuimsoort_enum` (`verzuimsoort_enum_id`);
+-- soort_verzuim_of_aanvraag_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `procesverbaal_onderwijs` ADD CONSTRAINT fk_procesverbaal_onderwijs_geldboete_voorwaardelijk_enum_id FOREIGN KEY (`geldboete_voorwaardelijk_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- geldboete_voorwaardelijk_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `procesverbaal_onderwijs` ADD CONSTRAINT fk_procesverbaal_onderwijs_verzuimsoort_enum_id FOREIGN KEY (`verzuimsoort_enum_id`) REFERENCES `verzuimsoort_enum` (`verzuimsoort_enum_id`);
+-- verzuimsoort_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `vrijstelling` ADD CONSTRAINT fk_vrijstelling_aanvraag_toegekend_enum_id FOREIGN KEY (`aanvraag_toegekend_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- aanvraag_toegekend_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `vrijstelling` ADD CONSTRAINT fk_vrijstelling_verzuimsoort_enum_id FOREIGN KEY (`verzuimsoort_enum_id`) REFERENCES `verzuimsoort_enum` (`verzuimsoort_enum_id`);
+-- verzuimsoort_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `leerling` ADD CONSTRAINT fk_leerling_kwetsbare_jongere_enum_id FOREIGN KEY (`kwetsbare_jongere_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- kwetsbare_jongere_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `aanvraag_of_melding_14298` ADD CONSTRAINT fk_aanvraag_of_melding_14298_afgehandeld_enum_id FOREIGN KEY (`afgehandeld_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- afgehandeld_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `aanvraag_of_melding_14298` ADD CONSTRAINT fk_aanvraag_of_melding_14298_indicatie_hoge_prioriteit_enum_id FOREIGN KEY (`indicatie_hoge_prioriteit_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- indicatie_hoge_prioriteit_enum_id (1 to 1, Connector_ID: enum_ref)
 

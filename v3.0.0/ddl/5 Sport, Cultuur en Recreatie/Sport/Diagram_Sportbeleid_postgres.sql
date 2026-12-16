@@ -1,172 +1,173 @@
-CREATE TABLE VELD (
-    VELD_ID INTEGER PRIMARY KEY
+CREATE TABLE aantal (
+    aantal_id INTEGER PRIMARY KEY,
+    aantal_materiaal INTEGER
 );
 
-CREATE TABLE SPORTMATERIAAL (
-    SPORTMATERIAAL_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200)
+CREATE TABLE belijning (
+    belijning_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE SPORTLOCATIE (
-    SPORTLOCATIE_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200)
+CREATE TABLE niet_natuurlijk_persoon (
+    niet_natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    datum_aanvang DATE,
+    datum_einde DATE,
+    datum_uitschrijving DATE,
+    datum_voortzetting DATE,
+    faxnummer VARCHAR(20),
+    ingeschreven BOOLEAN,
+    in_oprichting BOOLEAN,
+    kvk_nummer VARCHAR(8),
+    nnpid INTEGER,
+    rechtsvorm VARCHAR(255),
+    rsin_nummer VARCHAR(8),
+    statutaire_naam VARCHAR(500),
+    statutaire_zetel VARCHAR(40),
+    website_url VARCHAR(200)
 );
 
-CREATE TABLE SPORT (
-    SPORT_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200)
+CREATE TABLE sport (
+    sport_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE NIETNATUURLIJKPERSOON (
-    NIETNATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    DATUMAANVANG DATE,
-    DATUMEINDE DATE,
-    DATUMUITSCHRIJVING DATE,
-    DATUMVOORTZETTING DATE,
-    FAXNUMMER VARCHAR(20),
-    INGESCHREVEN BOOLEAN,
-    INOPRICHTING BOOLEAN,
-    KVKNUMMER VARCHAR(255),
-    NNPID VARCHAR(255),
-    RECHTSVORM VARCHAR(255),
-    RSINNUMMER VARCHAR(255),
-    STATUTAIRENAAM VARCHAR(255),
-    STATUTAIREZETEL VARCHAR(255),
-    WEBSITEURL VARCHAR(200)
+CREATE TABLE sportlocatie (
+    sportlocatie_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE AANTAL (
-    AANTAL_ID INTEGER PRIMARY KEY,
-    AANTALMATERIAAL INTEGER
+CREATE TABLE sportmateriaal (
+    sportmateriaal_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE BELIJNING (
-    BELIJNING_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200)
+CREATE TABLE school (
+    niet_natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE SPORTPARK (
-    SPORTLOCATIE_ID INTEGER PRIMARY KEY,
-    HEEFT_VELD_ID INTEGER
+CREATE TABLE sportvereniging (
+    niet_natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    aantal_norm_teams DECIMAL(18,6),
+    adres VARCHAR(255),
+    binnensport BOOLEAN,
+    buitensport BOOLEAN,
+    email VARCHAR(80),
+    ledenaantal INTEGER,
+    naam VARCHAR(200),
+    type_sport VARCHAR(200)
 );
 
-CREATE TABLE BINNENLOCATIE (
-    SPORTLOCATIE_ID INTEGER PRIMARY KEY,
-    ADRES VARCHAR(255),
-    BOUWJAAR VARCHAR(255),
-    GEMEENTELIJK BOOLEAN,
-    GESCHATTEKOSTENPERJAAR DECIMAL(10,2),
-    GYMZAAL BOOLEAN,
-    KLOKURENONDERWIJS VARCHAR(255),
-    KLOKURENVERENIGINGEN VARCHAR(255),
-    LOCATIE VARCHAR(255),
-    ONDERHOUDSNIVEAU VARCHAR(80),
-    ONDERHOUDSSTATUS INTEGER,
-    SPORTHAL BOOLEAN,
-    VLOEROPPERVLAKTE INTEGER
+CREATE TABLE binnenlocatie (
+    sportlocatie_id INTEGER PRIMARY KEY,
+    adres VARCHAR(255),
+    bouwjaar INTEGER,
+    gemeentelijk BOOLEAN,
+    geschatte_kosten_per_jaar DECIMAL(10,2),
+    gymzaal BOOLEAN,
+    klokuren_onderwijs DECIMAL(18,6),
+    klokuren_verenigingen DECIMAL(18,6),
+    locatie GEOMETRY,
+    onderhoudsniveau VARCHAR(80),
+    onderhoudsstatus INTEGER,
+    sporthal BOOLEAN,
+    vloeroppervlakte INTEGER
 );
 
-CREATE TABLE SPORTVERENIGING (
-    NIETNATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    AANTALNORMTEAMS VARCHAR(255),
-    ADRES VARCHAR(255),
-    BINNENSPORT BOOLEAN,
-    BUITENSPORT BOOLEAN,
-    EMAIL VARCHAR(80),
-    LEDENAANTAL INTEGER,
-    NAAM VARCHAR(200),
-    TYPESPORT VARCHAR(200)
+CREATE TABLE sportpark (
+    sportlocatie_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE SCHOOL (
-    NIETNATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200)
+CREATE TABLE kp_schl_sprtlct (
+    kp_schl_sprtlct_id INTEGER PRIMARY KEY,
+    school_id INTEGER,
+    sportlocatie_id INTEGER
 );
 
-CREATE TABLE KP_VLD_BLJNNG (
-    KP_VLD_BLJNNG_ID INTEGER PRIMARY KEY,
-    VELD_ID INTEGER,
-    BELIJNING_ID INTEGER
+CREATE TABLE kp_sprtvrngng_sprt (
+    kp_sprtvrngng_sprt_id INTEGER PRIMARY KEY,
+    sportvereniging_id INTEGER,
+    sport_id INTEGER
 );
 
-CREATE TABLE KP_BNNNLCT_BLJNNG (
-    KP_BNNNLCT_BLJNNG_ID INTEGER PRIMARY KEY,
-    BINNENLOCATIE_ID INTEGER,
-    BELIJNING_ID INTEGER
+CREATE TABLE kp_sprtvrngng_sprtlct (
+    kp_sprtvrngng_sprtlct_id INTEGER PRIMARY KEY,
+    sportvereniging_id INTEGER,
+    sportlocatie_id INTEGER
 );
 
-CREATE TABLE KP_BNNNLCT_SPRTMTRL (
-    KP_BNNNLCT_SPRTMTRL_ID INTEGER PRIMARY KEY,
-    BINNENLOCATIE_ID INTEGER,
-    SPORTMATERIAAL_ID INTEGER
+CREATE TABLE kp_bnnnlct_bljnng (
+    kp_bnnnlct_bljnng_id INTEGER PRIMARY KEY,
+    binnenlocatie_id INTEGER,
+    belijning_id INTEGER
 );
 
-CREATE TABLE KP_SPRTVRNGNG_SPRTLCT (
-    KP_SPRTVRNGNG_SPRTLCT_ID INTEGER PRIMARY KEY,
-    SPORTVERENIGING_ID INTEGER,
-    SPORTLOCATIE_ID INTEGER
+CREATE TABLE kp_bnnnlct_sprtmtrl (
+    kp_bnnnlct_sprtmtrl_id INTEGER PRIMARY KEY,
+    binnenlocatie_id INTEGER,
+    sportmateriaal_id INTEGER
 );
 
-CREATE TABLE KP_SPRTVRNGNG_SPRT (
-    KP_SPRTVRNGNG_SPRT_ID INTEGER PRIMARY KEY,
-    SPORTVERENIGING_ID INTEGER,
-    SPORT_ID INTEGER
+CREATE TABLE veld (
+    veld_id INTEGER PRIMARY KEY,
+    heeft_sportpark_id INTEGER,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE KP_SCHL_SPRTLCT (
-    KP_SCHL_SPRTLCT_ID INTEGER PRIMARY KEY,
-    SCHOOL_ID INTEGER,
-    SPORTLOCATIE_ID INTEGER
+CREATE TABLE kp_vld_bljnng (
+    kp_vld_bljnng_id INTEGER PRIMARY KEY,
+    veld_id INTEGER,
+    belijning_id INTEGER
 );
 
-ALTER TABLE SCHOOL ADD CONSTRAINT FK_SCHOOL_GEN_NIETNATUURLIJKPERSOON FOREIGN KEY (NIETNATUURLIJKPERSOON_ID) REFERENCES NIETNATUURLIJKPERSOON (NIETNATUURLIJKPERSOON_ID);
--- Generalization to NIETNATUURLIJKPERSOON
+ALTER TABLE school ADD CONSTRAINT fk_school_gen_niet_natuurlijk_persoon FOREIGN KEY (niet_natuurlijk_persoon_id) REFERENCES niet_natuurlijk_persoon (niet_natuurlijk_persoon_id);
+-- Generalization to niet_natuurlijk_persoon
 
-ALTER TABLE BINNENLOCATIE ADD CONSTRAINT FK_BINNENLOCATIE_GEN_SPORTLOCATIE FOREIGN KEY (SPORTLOCATIE_ID) REFERENCES SPORTLOCATIE (SPORTLOCATIE_ID);
--- Generalization to SPORTLOCATIE
+ALTER TABLE binnenlocatie ADD CONSTRAINT fk_binnenlocatie_gen_sportlocatie FOREIGN KEY (sportlocatie_id) REFERENCES sportlocatie (sportlocatie_id);
+-- Generalization to sportlocatie
 
-ALTER TABLE SPORTPARK ADD CONSTRAINT FK_SPORTPARK_GEN_SPORTLOCATIE FOREIGN KEY (SPORTLOCATIE_ID) REFERENCES SPORTLOCATIE (SPORTLOCATIE_ID);
--- Generalization to SPORTLOCATIE
+ALTER TABLE sportpark ADD CONSTRAINT fk_sportpark_gen_sportlocatie FOREIGN KEY (sportlocatie_id) REFERENCES sportlocatie (sportlocatie_id);
+-- Generalization to sportlocatie
 
-ALTER TABLE SPORTVERENIGING ADD CONSTRAINT FK_SPORTVERENIGING_GEN_NIETNATUURLIJKPERSOON FOREIGN KEY (NIETNATUURLIJKPERSOON_ID) REFERENCES NIETNATUURLIJKPERSOON (NIETNATUURLIJKPERSOON_ID);
--- Generalization to NIETNATUURLIJKPERSOON
+ALTER TABLE sportvereniging ADD CONSTRAINT fk_sportvereniging_gen_niet_natuurlijk_persoon FOREIGN KEY (niet_natuurlijk_persoon_id) REFERENCES niet_natuurlijk_persoon (niet_natuurlijk_persoon_id);
+-- Generalization to niet_natuurlijk_persoon
 
-ALTER TABLE KP_SPRTVRNGNG_SPRTLCT ADD CONSTRAINT FK_KP_SPRTVRNGNG_SPRTLCT_1 FOREIGN KEY (SPORTVERENIGING_ID) REFERENCES SPORTVERENIGING (NIETNATUURLIJKPERSOON_ID);
--- SPORTVERENIGING (many-to-many junction, Connector_ID: 1087)
+ALTER TABLE kp_sprtvrngng_sprtlct ADD CONSTRAINT fk_kp_sprtvrngng_sprtlct_1 FOREIGN KEY (sportvereniging_id) REFERENCES sportvereniging (niet_natuurlijk_persoon_id);
+-- sportvereniging (many-to-many junction, Connector_ID: 12019)
 
-ALTER TABLE KP_SPRTVRNGNG_SPRTLCT ADD CONSTRAINT FK_KP_SPRTVRNGNG_SPRTLCT_2 FOREIGN KEY (SPORTLOCATIE_ID) REFERENCES SPORTLOCATIE (SPORTLOCATIE_ID);
--- SPORTLOCATIE (many-to-many junction, Connector_ID: 1087)
+ALTER TABLE kp_sprtvrngng_sprtlct ADD CONSTRAINT fk_kp_sprtvrngng_sprtlct_2 FOREIGN KEY (sportlocatie_id) REFERENCES sportlocatie (sportlocatie_id);
+-- sportlocatie (many-to-many junction, Connector_ID: 12019)
 
-ALTER TABLE KP_SPRTVRNGNG_SPRT ADD CONSTRAINT FK_KP_SPRTVRNGNG_SPRT_1 FOREIGN KEY (SPORTVERENIGING_ID) REFERENCES SPORTVERENIGING (NIETNATUURLIJKPERSOON_ID);
--- SPORTVERENIGING (many-to-many junction, Connector_ID: 1088)
+ALTER TABLE kp_sprtvrngng_sprt ADD CONSTRAINT fk_kp_sprtvrngng_sprt_1 FOREIGN KEY (sportvereniging_id) REFERENCES sportvereniging (niet_natuurlijk_persoon_id);
+-- sportvereniging (many-to-many junction, Connector_ID: 12020)
 
-ALTER TABLE KP_SPRTVRNGNG_SPRT ADD CONSTRAINT FK_KP_SPRTVRNGNG_SPRT_2 FOREIGN KEY (SPORT_ID) REFERENCES SPORT (SPORT_ID);
--- SPORT (many-to-many junction, Connector_ID: 1088)
+ALTER TABLE kp_sprtvrngng_sprt ADD CONSTRAINT fk_kp_sprtvrngng_sprt_2 FOREIGN KEY (sport_id) REFERENCES sport (sport_id);
+-- sport (many-to-many junction, Connector_ID: 12020)
 
-ALTER TABLE KP_BNNNLCT_SPRTMTRL ADD CONSTRAINT FK_KP_BNNNLCT_SPRTMTRL_1 FOREIGN KEY (BINNENLOCATIE_ID) REFERENCES BINNENLOCATIE (SPORTLOCATIE_ID);
--- BINNENLOCATIE (many-to-many junction, Connector_ID: 1092)
+ALTER TABLE kp_bnnnlct_sprtmtrl ADD CONSTRAINT fk_kp_bnnnlct_sprtmtrl_1 FOREIGN KEY (binnenlocatie_id) REFERENCES binnenlocatie (sportlocatie_id);
+-- binnenlocatie (many-to-many junction, Connector_ID: 12024)
 
-ALTER TABLE KP_BNNNLCT_SPRTMTRL ADD CONSTRAINT FK_KP_BNNNLCT_SPRTMTRL_2 FOREIGN KEY (SPORTMATERIAAL_ID) REFERENCES SPORTMATERIAAL (SPORTMATERIAAL_ID);
--- SPORTMATERIAAL (many-to-many junction, Connector_ID: 1092)
+ALTER TABLE kp_bnnnlct_sprtmtrl ADD CONSTRAINT fk_kp_bnnnlct_sprtmtrl_2 FOREIGN KEY (sportmateriaal_id) REFERENCES sportmateriaal (sportmateriaal_id);
+-- sportmateriaal (many-to-many junction, Connector_ID: 12024)
 
-ALTER TABLE KP_VLD_BLJNNG ADD CONSTRAINT FK_KP_VLD_BLJNNG_1 FOREIGN KEY (VELD_ID) REFERENCES VELD (VELD_ID);
--- VELD (many-to-many junction, Connector_ID: 1096)
+ALTER TABLE kp_vld_bljnng ADD CONSTRAINT fk_kp_vld_bljnng_1 FOREIGN KEY (veld_id) REFERENCES veld (veld_id);
+-- veld (many-to-many junction, Connector_ID: 12028)
 
-ALTER TABLE KP_VLD_BLJNNG ADD CONSTRAINT FK_KP_VLD_BLJNNG_2 FOREIGN KEY (BELIJNING_ID) REFERENCES BELIJNING (BELIJNING_ID);
--- BELIJNING (many-to-many junction, Connector_ID: 1096)
+ALTER TABLE kp_vld_bljnng ADD CONSTRAINT fk_kp_vld_bljnng_2 FOREIGN KEY (belijning_id) REFERENCES belijning (belijning_id);
+-- belijning (many-to-many junction, Connector_ID: 12028)
 
-ALTER TABLE KP_BNNNLCT_BLJNNG ADD CONSTRAINT FK_KP_BNNNLCT_BLJNNG_1 FOREIGN KEY (BINNENLOCATIE_ID) REFERENCES BINNENLOCATIE (SPORTLOCATIE_ID);
--- BINNENLOCATIE (many-to-many junction, Connector_ID: 1097)
+ALTER TABLE kp_bnnnlct_bljnng ADD CONSTRAINT fk_kp_bnnnlct_bljnng_1 FOREIGN KEY (binnenlocatie_id) REFERENCES binnenlocatie (sportlocatie_id);
+-- binnenlocatie (many-to-many junction, Connector_ID: 12029)
 
-ALTER TABLE KP_BNNNLCT_BLJNNG ADD CONSTRAINT FK_KP_BNNNLCT_BLJNNG_2 FOREIGN KEY (BELIJNING_ID) REFERENCES BELIJNING (BELIJNING_ID);
--- BELIJNING (many-to-many junction, Connector_ID: 1097)
+ALTER TABLE kp_bnnnlct_bljnng ADD CONSTRAINT fk_kp_bnnnlct_bljnng_2 FOREIGN KEY (belijning_id) REFERENCES belijning (belijning_id);
+-- belijning (many-to-many junction, Connector_ID: 12029)
 
-ALTER TABLE KP_SCHL_SPRTLCT ADD CONSTRAINT FK_KP_SCHL_SPRTLCT_1 FOREIGN KEY (SCHOOL_ID) REFERENCES SCHOOL (NIETNATUURLIJKPERSOON_ID);
--- SCHOOL (many-to-many junction, Connector_ID: 1205)
+ALTER TABLE kp_schl_sprtlct ADD CONSTRAINT fk_kp_schl_sprtlct_1 FOREIGN KEY (school_id) REFERENCES school (niet_natuurlijk_persoon_id);
+-- school (many-to-many junction, Connector_ID: 12137)
 
-ALTER TABLE KP_SCHL_SPRTLCT ADD CONSTRAINT FK_KP_SCHL_SPRTLCT_2 FOREIGN KEY (SPORTLOCATIE_ID) REFERENCES SPORTLOCATIE (SPORTLOCATIE_ID);
--- SPORTLOCATIE (many-to-many junction, Connector_ID: 1205)
+ALTER TABLE kp_schl_sprtlct ADD CONSTRAINT fk_kp_schl_sprtlct_2 FOREIGN KEY (sportlocatie_id) REFERENCES sportlocatie (sportlocatie_id);
+-- sportlocatie (many-to-many junction, Connector_ID: 12137)
 
-ALTER TABLE SPORTPARK ADD CONSTRAINT FK_SPORTPARK_HEEFT FOREIGN KEY (HEEFT_VELD_ID) REFERENCES VELD (VELD_ID);
--- HEEFT (0..1 to 0..*, Connector_ID: 1085)
+ALTER TABLE veld ADD CONSTRAINT fk_veld_heeft FOREIGN KEY (heeft_sportpark_id) REFERENCES sportpark (sportlocatie_id);
+-- heeft (0..1 to 0..*, Connector_ID: 12017)
 

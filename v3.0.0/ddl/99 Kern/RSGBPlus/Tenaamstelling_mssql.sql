@@ -1,27 +1,27 @@
-CREATE TABLE [AANTEKENING] (
-    [AANTEKENING_ID] INT PRIMARY KEY,
-    [AARD] VARCHAR(100),
-    [BEGRENZING] VARCHAR(255),
-    [BETREFTGEDEELTEVANPERCEEL] BIT,
-    [DATUMEINDE] DATE,
-    [DATUMEINDERECHT] DATE,
-    [IDENTIFICATIE] VARCHAR(100),
-    [OMSCHRIJVING] VARCHAR(200)
+CREATE TABLE [aantekening] (
+    [aantekening_id] INT PRIMARY KEY,
+    [aard] NVARCHAR(100),
+    [begrenzing] GEOMETRY,
+    [betreft_gedeelte_van_perceel] BIT,
+    [datum_einde] DATE,
+    [datum_einde_recht] DATE,
+    [identificatie] NVARCHAR(100),
+    [omschrijving] NVARCHAR(200),
+    [tenaamstelling_id] INT
 );
 
-CREATE TABLE [TENAAMSTELLING] (
-    [TENAAMSTELLING_ID] INT PRIMARY KEY,
-    [AANDEELINRECHT] VARCHAR(255),
-    [AANTEKENING_ID] INT,
-    [BURGERLIJKESTAATTENTIJDEVANVERKRIJGING] DATETIME2,
-    [DATUMBEGINGELDIGHEID] DATE,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [EXPLOITANTCODE] VARCHAR(255),
-    [IDENTIFICATIETENAAMSTELLING] VARCHAR(255),
-    [VERKLARINGINZAKEDERDENBESCHERMING] VARCHAR(100),
-    [VERKREGENNAMENSSAMENWERKINGSVERBAND] VARCHAR(255)
+CREATE TABLE [tenaamstelling] (
+    [tenaamstelling_id] INT PRIMARY KEY,
+    [aandeel_in_recht] NVARCHAR(255),
+    [burgerlijke_staat_ten_tijde_van_verkrijging] NVARCHAR(255),
+    [datum_begin_geldigheid] DATE,
+    [datum_einde_geldigheid] DATE,
+    [exploitantcode] NVARCHAR(255),
+    [identificatie_tenaamstelling] NVARCHAR(255),
+    [verklaring_inzake_derden_bescherming] NVARCHAR(100),
+    [verkregen_namens_samenwerkingsverband] NVARCHAR(255)
 );
 
-ALTER TABLE [TENAAMSTELLING] ADD CONSTRAINT FK_TENAAMSTELLING_AANTEKENING FOREIGN KEY ([AANTEKENING_ID]) REFERENCES [AANTEKENING] ([AANTEKENING_ID]);
--- unnamed (1 to 0..*, Connector_ID: 1981)
+ALTER TABLE [aantekening] ADD CONSTRAINT fk_aantekening_tenaamstelling FOREIGN KEY ([tenaamstelling_id]) REFERENCES [tenaamstelling] ([tenaamstelling_id]);
+-- unnamed (1 to 0..*, Connector_ID: 10974)
 

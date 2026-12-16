@@ -1,9 +1,24 @@
-CREATE TABLE [OBJECTRELATIEROL_ENUM] (
-    [OBJECTRELATIEROL_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [aanbesteding] (
+    [aanbesteding_id] INT PRIMARY KEY,
+    [datum_publicatie] DATETIME2,
+    [datum_start] DATE,
+    [digitaal] BIT,
+    [naam] NVARCHAR(200),
+    [procedure] NVARCHAR(255),
+    [referentienummer] NVARCHAR(80),
+    [score_maximaal] INT,
+    [status] NVARCHAR(80),
+    [tenderned_kenmerk] NVARCHAR(80),
+    [type] NVARCHAR(255),
+    [volgende_sluiting] DATETIME2
 );
 
-INSERT INTO [OBJECTRELATIEROL_ENUM] ([OBJECTRELATIEROL_ENUM_ID], VALUE) VALUES
+CREATE TABLE [objectrelatierol_enum] (
+    [objectrelatierol_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [objectrelatierol_enum] ([objectrelatierol_enum_id], value) VALUES
     (1, 'ACCOUNTMANAGER'),
     (2, 'ACCOUNTMANAGER_VERKOOP_JURIST_'),
     (3, 'BEHEERDER'),
@@ -11,154 +26,139 @@ INSERT INTO [OBJECTRELATIEROL_ENUM] ([OBJECTRELATIEROL_ENUM_ID], VALUE) VALUES
     (5, 'TAXATEUR'),
     (6, 'TECHNISCH_BEHEERDER');
 
-CREATE TABLE [AANBESTEDING] (
-    [AANBESTEDING_ID] INT PRIMARY KEY,
-    [DATUMPUBLICATIE] DATE,
-    [DATUMSTART] DATE,
-    [DIGITAAL] BIT,
-    [NAAM] VARCHAR(200),
-    [PROCEDURE] VARCHAR(255),
-    [REFERENTIENUMMER] VARCHAR(80),
-    [SCOREMAXIMAAL] INT,
-    [STATUS] VARCHAR(80),
-    [TENDERNEDKENMERK] VARCHAR(80),
-    [TYPE] VARCHAR(255),
-    [VOLGENDESLUITING] VARCHAR(255)
+CREATE TABLE [rechtspersoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [adres_binnenland] NVARCHAR(255),
+    [adres_buitenland] NVARCHAR(149),
+    [adres_correspondentie] NVARCHAR(100),
+    [emailadres] NVARCHAR(80),
+    [faxnummer] NVARCHAR(20),
+    [identificatie] NVARCHAR(17),
+    [kvk_nummer] NVARCHAR(20),
+    [naam] NVARCHAR(200),
+    [rechtsvorm] NVARCHAR(100),
+    [rekeningnummer] NVARCHAR(34),
+    [telefoonnummer] NVARCHAR(20)
 );
 
-CREATE TABLE [OBJECTRELATIE] (
-    [OBJECTRELATIE_ID] INT PRIMARY KEY,
-    [ROL_ENUM_ID] INT
+CREATE TABLE [vastgoedobject] (
+    [vastgoedobject_id] INT PRIMARY KEY,
+    [aantal_etages] INT,
+    [aantal_parkeerplaatsen] INT,
+    [aantal_rioleringen] INT,
+    [adresaanduiding] NVARCHAR(255),
+    [afgekochte_erfpacht] BIT,
+    [afgesproken_conditiescore] NVARCHAR(255),
+    [afkoopwaarde] DECIMAL(10,2),
+    [asbestrapportage_aanwezig] BIT,
+    [bedrag_aankoop] DECIMAL(10,2),
+    [bestemmingsplan] NVARCHAR(200),
+    [boekwaarde] DECIMAL(10,2),
+    [bouwjaar] INT,
+    [bouwwerk] NVARCHAR(80),
+    [bovenliggend_niveau] NVARCHAR(80),
+    [bovenliggend_niveaucode] NVARCHAR(20),
+    [bruto_vloeroppervlakte] INT,
+    [co2_uitstoot] INT,
+    [conditiescore] NVARCHAR(255),
+    [datum_afstoten] DATE,
+    [datum_berekening_oppervlak] DATE,
+    [datum_eigendom] DATE,
+    [datum_verkoop] DATE,
+    [deelportefeuille] NVARCHAR(80),
+    [energiekosten] DECIMAL(10,2),
+    [energielabel] NVARCHAR(255),
+    [energieverbruik] INT,
+    [fiscale_waarde] DECIMAL(10,2),
+    [foto] VARBINARY(MAX),
+    [gearchiveerd] BIT,
+    [herbouwwaarde] DECIMAL(10,2),
+    [hoofdstuk] NVARCHAR(80),
+    [identificatie] NVARCHAR(80),
+    [jaar_laatste_renovatie] INT,
+    [kostenplaats] NVARCHAR(80),
+    [locatie] GEOMETRY,
+    [marktwaarde] DECIMAL(10,2),
+    [monument] NVARCHAR(255),
+    [naam] NVARCHAR(80),
+    [objectstatus] NVARCHAR(40),
+    [objectstatuscode] NVARCHAR(40),
+    [objecttype] NVARCHAR(80),
+    [objecttypecode] NVARCHAR(40),
+    [omschrijving] NVARCHAR(80),
+    [onderhoudscategorie] NVARCHAR(80),
+    [oppervlakte_kantoor] INT,
+    [portefeuille] NVARCHAR(80),
+    [portefeuillecode] NVARCHAR(40),
+    [provincie] NVARCHAR(255),
+    [toelichting] NVARCHAR(MAX),
+    [verhuurbaar_vloeroppervlak] INT,
+    [verkoopbaarheid] NVARCHAR(80),
+    [verkoopbedrag] DECIMAL(10,2),
+    [verzekerde_waarde] DECIMAL(10,2),
+    [waarde_grond] DECIMAL(10,2),
+    [waarde_opstal] DECIMAL(10,2),
+    [wijk] NVARCHAR(255),
+    [woz_waarde] DECIMAL(10,2)
 );
 
-CREATE TABLE [VASTGOEDOBJECT] (
-    [VASTGOEDOBJECT_ID] INT PRIMARY KEY,
-    [AANTALETAGES] INT,
-    [AANTALPARKEERPLAATSEN] INT,
-    [AANTALRIOLERINGEN] INT,
-    [ADRESAANDUIDING] VARCHAR(255),
-    [AFGEKOCHTEERFPACHT] BIT,
-    [AFGESPROKENCONDITIESCORE] VARCHAR(255),
-    [AFKOOPWAARDE] VARCHAR(255),
-    [ASBESTRAPPORTAGEAANWEZIG] BIT,
-    [BEDRAGAANKOOP] DECIMAL(10,2),
-    [BESTEMMINGSPLAN] VARCHAR(200),
-    [BOEKWAARDE] VARCHAR(255),
-    [BOUWJAAR] INT,
-    [BOUWWERK] VARCHAR(80),
-    [BOVENLIGGENDNIVEAU] VARCHAR(80),
-    [BOVENLIGGENDNIVEAUCODE] VARCHAR(20),
-    [BRUTOVLOEROPPERVLAKTE] INT,
-    [CO2UITSTOOT] INT,
-    [CONDITIESCORE] VARCHAR(255),
-    [DATUMAFSTOTEN] DATE,
-    [DATUMBEREKENINGOPPERVLAK] DATE,
-    [DATUMEIGENDOM] DATE,
-    [DATUMVERKOOP] DATE,
-    [DEELPORTEFEUILLE] VARCHAR(80),
-    [ENERGIEKOSTEN] DECIMAL(10,2),
-    [ENERGIELABEL] VARCHAR(255),
-    [ENERGIEVERBRUIK] INT,
-    [FISCALEWAARDE] VARCHAR(255),
-    [FOTO] VARCHAR(255),
-    [GEARCHIVEERD] BIT,
-    [HEEFT_OBJECTRELATIE_ID] INT,
-    [HERBOUWWAARDE] VARCHAR(255),
-    [HOOFDSTUK] VARCHAR(80),
-    [IDENTIFICATIE] VARCHAR(80),
-    [JAARLAATSTERENOVATIE] VARCHAR(255),
-    [KOSTENPLAATS] DECIMAL(10,2),
-    [LOCATIE] VARCHAR(255),
-    [MARKTWAARDE] VARCHAR(255),
-    [MONUMENT] VARCHAR(255),
-    [NAAM] VARCHAR(80),
-    [OBJECTSTATUS] VARCHAR(255),
-    [OBJECTSTATUSCODE] VARCHAR(255),
-    [OBJECTTYPE] VARCHAR(80),
-    [OBJECTTYPECODE] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(80),
-    [ONDERHOUDSCATEGORIE] VARCHAR(80),
-    [OPPERVLAKTEKANTOOR] INT,
-    [PORTEFEUILLE] VARCHAR(80),
-    [PORTEFEUILLECODE] VARCHAR(255),
-    [PROVINCIE] VARCHAR(255),
-    [TOELICHTING] NVARCHAR(MAX),
-    [VERHUURBAARVLOEROPPERVLAK] INT,
-    [VERKOOPBAARHEID] VARCHAR(80),
-    [VERKOOPBEDRAG] DECIMAL(10,2),
-    [VERZEKERDEWAARDE] VARCHAR(255),
-    [WAARDEGROND] VARCHAR(255),
-    [WAARDEOPSTAL] VARCHAR(255),
-    [WIJK] VARCHAR(255),
-    [WOZWAARDE] VARCHAR(255)
+CREATE TABLE [aanbesteding_vastgoed] (
+    [aanbesteding_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [RECHTSPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [ADRESBINNENLAND] VARCHAR(255),
-    [ADRESBUITENLAND] VARCHAR(255),
-    [ADRESCORRESPONDENTIE] VARCHAR(100),
-    [EMAILADRES] VARCHAR(80),
-    [FAXNUMMER] VARCHAR(20),
-    [HEEFT_OBJECTRELATIE_ID] INT,
-    [IDENTIFICATIE] VARCHAR(255),
-    [KVKNUMMER] VARCHAR(20),
-    [NAAM] VARCHAR(200),
-    [RECHTSVORM] VARCHAR(100),
-    [REKENINGNUMMER] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20)
+CREATE TABLE [leverancier] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(200),
+    [nummer] NVARCHAR(40)
 );
 
-CREATE TABLE [WERKBON] (
-    [WERKBON_ID] INT PRIMARY KEY,
-    [BETREFT_VASTGOEDOBJECT_ID] INT
+CREATE TABLE [objectrelatie] (
+    [objectrelatie_id] INT PRIMARY KEY,
+    [heeft_rechtspersoon_id] INT,
+    [heeft_vastgoedobject_id] INT,
+    [rol_enum_id] INT
 );
 
-CREATE TABLE [AANBESTEDING_VASTGOED] (
-    [AANBESTEDING_ID] INT PRIMARY KEY,
-    [UITVOERING_VAN_WERKBON_ID] INT
+CREATE TABLE [kp_lvrncr_anbstdng_vstgd] (
+    [kp_lvrncr_anbstdng_vstgd_id] INT PRIMARY KEY,
+    [leverancier_id] INT,
+    [aanbesteding_vastgoed_id] INT
 );
 
-CREATE TABLE [LEVERANCIER] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(200),
-    [NUMMER] VARCHAR(255),
-    [VOERT_WERK_UIT_CONFORM_WERKBON_ID] INT
+CREATE TABLE [werkbon] (
+    [werkbon_id] INT PRIMARY KEY,
+    [betreft_vastgoedobject_id] INT,
+    [uitvoering_van_aanbesteding_vastgoed_id] INT,
+    [voert_werk_uit_conform_leverancier_id] INT
 );
 
-CREATE TABLE [KP_LVRNCR_ANBSTDNG_VSTGD] (
-    [KP_LVRNCR_ANBSTDNG_VSTGD_ID] INT PRIMARY KEY,
-    [LEVERANCIER_ID] INT,
-    [AANBESTEDING_VASTGOED_ID] INT
-);
+ALTER TABLE [aanbesteding_vastgoed] ADD CONSTRAINT fk_aanbesteding_vastgoed_gen_aanbesteding FOREIGN KEY ([aanbesteding_id]) REFERENCES [aanbesteding] ([aanbesteding_id]);
+-- Generalization to aanbesteding
 
-ALTER TABLE [AANBESTEDING_VASTGOED] ADD CONSTRAINT FK_AANBESTEDING_VASTGOED_GEN_AANBESTEDING FOREIGN KEY ([AANBESTEDING_ID]) REFERENCES [AANBESTEDING] ([AANBESTEDING_ID]);
--- Generalization to AANBESTEDING
+ALTER TABLE [leverancier] ADD CONSTRAINT fk_leverancier_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [LEVERANCIER] ADD CONSTRAINT FK_LEVERANCIER_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [kp_lvrncr_anbstdng_vstgd] ADD CONSTRAINT fk_kp_lvrncr_anbstdng_vstgd_1 FOREIGN KEY ([leverancier_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- leverancier (many-to-many junction, Connector_ID: 11374)
 
-ALTER TABLE [KP_LVRNCR_ANBSTDNG_VSTGD] ADD CONSTRAINT FK_KP_LVRNCR_ANBSTDNG_VSTGD_1 FOREIGN KEY ([LEVERANCIER_ID]) REFERENCES [LEVERANCIER] ([RECHTSPERSOON_ID]);
--- LEVERANCIER (many-to-many junction, Connector_ID: 586)
+ALTER TABLE [kp_lvrncr_anbstdng_vstgd] ADD CONSTRAINT fk_kp_lvrncr_anbstdng_vstgd_2 FOREIGN KEY ([aanbesteding_vastgoed_id]) REFERENCES [aanbesteding_vastgoed] ([aanbesteding_id]);
+-- aanbesteding_vastgoed (many-to-many junction, Connector_ID: 11374)
 
-ALTER TABLE [KP_LVRNCR_ANBSTDNG_VSTGD] ADD CONSTRAINT FK_KP_LVRNCR_ANBSTDNG_VSTGD_2 FOREIGN KEY ([AANBESTEDING_VASTGOED_ID]) REFERENCES [AANBESTEDING_VASTGOED] ([AANBESTEDING_ID]);
--- AANBESTEDING_VASTGOED (many-to-many junction, Connector_ID: 586)
+ALTER TABLE [werkbon] ADD CONSTRAINT fk_werkbon_voert_werk_uit_conform FOREIGN KEY ([voert_werk_uit_conform_leverancier_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- voert_werk_uit_conform (1 to 0..*, Connector_ID: 11326)
 
-ALTER TABLE [LEVERANCIER] ADD CONSTRAINT FK_LEVERANCIER_VOERT_WERK_UIT_CONFORM FOREIGN KEY ([VOERT_WERK_UIT_CONFORM_WERKBON_ID]) REFERENCES [WERKBON] ([WERKBON_ID]);
--- VOERT_WERK_UIT_CONFORM (1 to 0..*, Connector_ID: 538)
+ALTER TABLE [werkbon] ADD CONSTRAINT fk_werkbon_betreft FOREIGN KEY ([betreft_vastgoedobject_id]) REFERENCES [vastgoedobject] ([vastgoedobject_id]);
+-- betreft (0..* to 1, Connector_ID: 11330)
 
-ALTER TABLE [WERKBON] ADD CONSTRAINT FK_WERKBON_BETREFT FOREIGN KEY ([BETREFT_VASTGOEDOBJECT_ID]) REFERENCES [VASTGOEDOBJECT] ([VASTGOEDOBJECT_ID]);
--- BETREFT (0..* to 1, Connector_ID: 542)
+ALTER TABLE [objectrelatie] ADD CONSTRAINT fk_objectrelatie_heeft FOREIGN KEY ([heeft_rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- heeft (1 to 0..*, Connector_ID: 11343)
 
-ALTER TABLE [VASTGOEDOBJECT] ADD CONSTRAINT FK_VASTGOEDOBJECT_HEEFT FOREIGN KEY ([HEEFT_OBJECTRELATIE_ID]) REFERENCES [OBJECTRELATIE] ([OBJECTRELATIE_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 556)
+ALTER TABLE [objectrelatie] ADD CONSTRAINT fk_objectrelatie_heeft_2 FOREIGN KEY ([heeft_vastgoedobject_id]) REFERENCES [vastgoedobject] ([vastgoedobject_id]);
+-- heeft (1 to 0..*, Connector_ID: 11344)
 
-ALTER TABLE [AANBESTEDING_VASTGOED] ADD CONSTRAINT FK_AANBESTEDING_VASTGOED_UITVOERING_VAN FOREIGN KEY ([UITVOERING_VAN_WERKBON_ID]) REFERENCES [WERKBON] ([WERKBON_ID]);
--- UITVOERING_VAN (0..1 to 0..*, Connector_ID: 587)
+ALTER TABLE [werkbon] ADD CONSTRAINT fk_werkbon_uitvoering_van FOREIGN KEY ([uitvoering_van_aanbesteding_vastgoed_id]) REFERENCES [aanbesteding_vastgoed] ([aanbesteding_id]);
+-- uitvoering_van (0..1 to 0..*, Connector_ID: 11375)
 
-ALTER TABLE [RECHTSPERSOON] ADD CONSTRAINT FK_RECHTSPERSOON_HEEFT FOREIGN KEY ([HEEFT_OBJECTRELATIE_ID]) REFERENCES [OBJECTRELATIE] ([OBJECTRELATIE_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 1902)
-
-ALTER TABLE [OBJECTRELATIE] ADD CONSTRAINT FK_OBJECTRELATIE_ROL_ENUM_ID FOREIGN KEY ([ROL_ENUM_ID]) REFERENCES [OBJECTRELATIEROL_ENUM] ([OBJECTRELATIEROL_ENUM_ID]);
--- ROL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [objectrelatie] ADD CONSTRAINT fk_objectrelatie_rol_enum_id FOREIGN KEY ([rol_enum_id]) REFERENCES [objectrelatierol_enum] ([objectrelatierol_enum_id]);
+-- rol_enum_id (1 to 1, Connector_ID: enum_ref)
 

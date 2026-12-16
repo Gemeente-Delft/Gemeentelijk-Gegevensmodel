@@ -1,0 +1,315 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Relaties met Kern",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Relaties met Kern",
+  "$defs": {
+    "Onderwijsinstituut": {
+      "title": "Onderwijsinstituut",
+      "description": "Een instituut waar onderwijs wordt gegeven.",
+      "type": "object",
+      "properties": {}
+    },
+    "Relatie": {
+      "title": "Relatie",
+      "description": "Betrekking waarin personen, zaken, begrippen of grootheden van nature tot elkaar staan.",
+      "type": "object",
+      "properties": {}
+    },
+    "Sollicitant": {
+      "title": "Sollicitant",
+      "description": "Persoon die werk zoekt",
+      "type": "object",
+      "properties": {}
+    },
+    "Werknemer": {
+      "title": "Werknemer",
+      "description": "Een persoon die op grond van een aanstellingscontract werkzaamheden verricht voor de organisatie.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De achternaam van de werknemer."
+        },
+        "voornaam": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "De voornaam of roepnaam van de werknemer."
+        },
+        "geboortedatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de werknemer is geboren."
+        },
+        "woonplaats": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De plaats waar de werknemer woont."
+        }
+      }
+    },
+    "Medewerker": {
+      "title": "Medewerker",
+      "description": "Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID.",
+      "type": "object",
+      "properties": {
+        "medewerkerIdentificatie": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "<font color=\"#610e6a\">Een korte unieke aanduiding van de medewerker.</font>"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De achternaam zoals de medewerker die in het dagelijkse verkeer gebruikt.</font>"
+        },
+        "datumUitDienst": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een aanduiding van de datum waarop de arbeidsplaatsvervulling eindigt.</font>"
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "<font color=\"#610e6a\">Elektronisch postadres waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "functie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De aanduiding van de taken, rechten en plichten die de medewerker heeft of heeft gehad binnen de zaakbehandelende organisatie.</font>"
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Een aanduiding die aangeeft of de persoon een man of een vrouw is, of dat het geslacht nog onbekend is.</font>"
+        },
+        "medewerkerToelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij en/of over de medewerker.</font>"
+        },
+        "roepnaam": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "<font color=\"#610e6a\">Naam waarmee de werknemer wordt aangesproken.</font>"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Telefoonnummer waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "voorletters": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">De verzameling letters die gevormd wordt door de eerste letter van alle in volgorde voorkomende voornamen.</font>"
+        },
+        "voorvoegselAchternaam": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "<font color=\"#610e6a\">Dat deel van de geslachtsnaam dat voorkomt in Tabel 36 (GBA), voorvoegseltabel, en door een spatie van de geslachtsnaam is</font>\n<font color=\"#610e6a\">gescheiden.</font>"
+        },
+        "extern": {
+          "type": "string",
+          "description": "Medewerker is een externe?"
+        },
+        "datumInDienst": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "NatuurlijkPersoon": {
+      "title": "NatuurlijkPersoon",
+      "description": "Een INGESCHREVEN PERSOON of ANDER NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "aanduidingNaamgebruik": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Een aanduiding voor de wijze van aanschrijving van de ingeschrevene."
+        },
+        "geslachtsnaamAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De geslachtsnaam waarmee de persoon aangeschreven wil worden."
+        },
+        "voornamen": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De verzameling namen die, gescheiden door spaties, aan de\ngeslachtsnaam voorafgaat.."
+        },
+        "academischeTitel": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De ACADEMISCHE TITELs van een NATUURLIJK PERSOON."
+        },
+        "datumGeboorte": {
+          "type": "string",
+          "description": "De datum waarop de ander natuurljjk persoon is geboren.",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de ingeschreven persoon is geboren."
+        },
+        "geslachtsnaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De (geslachts)naam waarvan de eventueel aanwezige voorvoegsels en adellijke titel/predikaat zijn afgesplitst."
+        },
+        "overlijdensplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de persoon is overleden"
+        },
+        "voorlettersAanschrijving": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "De voorletters waarmee een persoon aangeschreven wil worden."
+        },
+        "datumOverlijden": {
+          "type": "string",
+          "description": "De datum van overlijden van een ANDER NATUURLIJK PERSOON",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteland": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is geboren."
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een aanduiding die aangeeft dat de ingeschrevene een man of een vrouw is, of dat het geslacht (nog) onbekend is."
+        },
+        "landOverlijden": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is overleden."
+        },
+        "voornamenAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De voornamen waarmee een persoon aangeschreven wil worden."
+        },
+        "voorvoegselGeslachtsnaam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Dat deel van de geslachtsnaam dat voorkomt in GBA Tabel 36, Voorvoegseltabel en, gescheiden door een spatie, vooraf gaat aan de rest van de geslachtsnaam."
+        },
+        "aanhefAanschrijving": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De aanhef waarmee de persoon aangeschreven wil worden."
+        },
+        "adellijkeTitelOfPredikaat": {
+          "type": "string",
+          "description": "Een omschrijving die aangeeft welke titel of welk predikaat behoort tot de naam (bij adellijke titel geslachtsnaam, bij predikaat voornaam)."
+        },
+        "burgerservicenummer": {
+          "type": "string",
+          "maxLength": 9
+        },
+        "handlichting": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Geeft aan of de rechter handlichting heeft verleend aan: - De Natuurlijk Persoon als eigenaar van een MaatschappelijkeActiviteit - De Natuurlijk Persoon als aansprakelijke"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "nationaliteit": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "bijzonderNederlanderschap": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "anummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Het administratienummer van het kind, bedoeld in de Wet BRP."
+        },
+        "indicatieOverleden": {
+          "type": "boolean",
+          "description": "Indicatie Overleden is een indicatie of de persoon al dan niet overleden is.\n\nDeze indicatie is enkel van belang als de gegevens uit de BRP niet beschikbaar zijn De datum van overlijden is soms niet bekend, maar wel dat iemand overleden is."
+        },
+        "indicatieAfschermingPersoonsgegevens": {
+          "type": "boolean",
+          "description": "Indicatie Afscherming Persoonsgegevens is een indicatie om aan te geven dat de gegevens van een persoon zijn afgeschermd."
+        }
+      }
+    },
+    "NietNatuurlijkPersoon": {
+      "title": "NietNatuurlijkPersoon",
+      "description": "Een INGESCHREVEN NIET-NATUURLIJK PERSOON of een ANDER BUITENLANDS NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "NNPID": {
+          "type": "integer",
+          "description": "Een in het handelsregister over een NIET-NATUURLIJK PERSOON opgenomen, door de Kamer van Koophandel toegekend, uniek nummer. De attribuutsoort kent onder meer historie omdat het mogelijk is dat de NNP-ID van een ingeschreven niet-natuurlijk persoon wijzigt, met name vanwege &lsquo;ambtelijke&rsquo; correcties."
+        },
+        "statutaireNaam": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Naam van de niet-natuurlijke persoon zoals deze is vastgelegd in de statuten (rechtspersoon) of in de vennootschapsovereenkomst is overeengekomen (Vennootschap onder firma of Commanditaire vennootschap)."
+        },
+        "datumAanvang": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "description": "Aanduiding van de vorm die in rechte bekend is van de INGESCHREVEN NIET-NATUURLIJKE PERSOON"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "statutaireZetel": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "De plaats waar de INGESCHREVEN NIET-NATUURLIJKE PERSOON volgens haar statuten gevestigd is."
+        },
+        "datumVoortzetting": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 8,
+          "description": "Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT behorend bij een SUBJECT zoals toegewezen door de Kamer van Koophandel (KvK)."
+        },
+        "ingeschreven": {
+          "type": "boolean"
+        },
+        "RSINNummer": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "datumUitschrijving": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum dat de de Niet-Natuurlijk persoon is uitgeschreven."
+        },
+        "websiteURL": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Het label of etiket dat aan de specifieke informatiebron, zoals een webpagina, een bestand of een plaatje op internet is toegewezen waar het SUBJECT in de regel op het internet vindbaar is."
+        },
+        "inOprichting": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

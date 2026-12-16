@@ -1,0 +1,368 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Entiteiten Klantcontact",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Entiteiten Klantcontact",
+  "$defs": {
+    "Aanvraagdata": {
+      "title": "Aanvraagdata",
+      "description": "Bron: GEN_REQ_DATA\nID: REQ_DATA icm VELD_NAAM",
+      "type": "object",
+      "properties": {
+        "veld": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "data": {
+          "type": "string"
+        }
+      }
+    },
+    "AanvraagOfMelding": {
+      "title": "AanvraagOfMelding",
+      "description": "Komt overeen met een VJV\n\nBron: GEM_VJV (Distinct op REQ_ID)\nID: REQ_ID",
+      "type": "object",
+      "properties": {
+        "afgehandeld": {
+          "type": "boolean"
+        },
+        "kanaal": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "soort": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Sluit aan op soorten uit Suite4Omgevingsdiensten: aanvraag, melding...."
+        },
+        "datumAfhandeling": {
+          "type": "string",
+          "format": "date"
+        },
+        "categorie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "onderwerp": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "subcategorie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "datumAanmaak": {
+          "type": "string",
+          "format": "date"
+        },
+        "categoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumBeginStatus": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeStatus": {
+          "type": "string",
+          "format": "date"
+        },
+        "hoofdcategorie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "hoofdcategoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "onderwerpcode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "statuscode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "statusVolgorde": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "subcategoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumEersteReactie": {
+          "type": "string",
+          "format": "date-time",
+          "description": "De datum en tijd waarop een behandelaar een eerste reactie op de aanvraag of melding heeft gegeven."
+        },
+        "indicatieHogePrioriteit": {
+          "type": "boolean",
+          "description": "Indicatie of de aanvraag of melding met spoed opgepakt dient te worden."
+        },
+        "datumNormAfhandeling": {
+          "type": "string",
+          "format": "date-time",
+          "description": "De datum en tijd waarop volgens de geldende servicenorm redelijkerwijs verwacht mag worden dat de aanvraag of melding is behandeld (normtijd)."
+        },
+        "resultaat": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Het uiteindelijke resultaat van de aanvraag of melding, zoals opgelost of buiten behandeling gelaten."
+        }
+      }
+    },
+    "Afspraakstatus": {
+      "title": "Afspraakstatus",
+      "description": "de toestand van de afspraak",
+      "type": "object",
+      "properties": {
+        "status": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Balieafspraak": {
+      "title": "Balieafspraak",
+      "description": "Balieafspraken zijn afspraken voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden of gaat plaatsvinden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden.",
+      "type": "object",
+      "properties": {
+        "starttijdGepland": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "tijdAangemaakt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "toelichting": {
+          "type": "string"
+        },
+        "tijdsduurGepland": {
+          "type": "integer",
+          "description": "Werkelijke tijdsduur in minuten"
+        },
+        "wachttijdTotaal": {
+          "type": "integer",
+          "description": "Wachttijd inclusief de tijd dat iemand te vroeg voor de afspraak verschijnt en de tijd dat iemand moet wachten na de geplande starttijd van de afspraak"
+        },
+        "eindtijdGepland": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "wachttijdVoorStartAfspraak": {
+          "type": "integer",
+          "description": "Tijdsduur dat iemand te vroeg is voor de afspraak"
+        },
+        "wachttijdNaStartAfspraak": {
+          "type": "integer",
+          "description": "Tijdsduur die iemand moet wachten na de starttijd van de afspraak"
+        },
+        "werkelijkeTijdsduur": {
+          "type": "integer"
+        },
+        "notitie": {
+          "type": "string"
+        }
+      }
+    },
+    "Formuliersoort": {
+      "title": "Formuliersoort",
+      "description": "Bron: GEM_FORM\nID: FORM_ID",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "onderwerp": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "ingebruik": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Formuliersoortveld": {
+      "title": "Formuliersoortveld",
+      "description": "Bron: GEM_VELD\nID: FORM_ID en VELD_NAAM",
+      "type": "object",
+      "properties": {
+        "veldnaam": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "veldtype": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "helptekst": {
+          "type": "string"
+        },
+        "maxLengte": {
+          "type": "integer"
+        },
+        "isVerplicht": {
+          "type": "boolean"
+        },
+        "label": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Onderwerp": {
+      "title": "Onderwerp",
+      "description": "Bron: GEM_VJV_ONDERWERP\nID: ONDERWERP_ID",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "toelichting": {
+          "type": "string"
+        },
+        "isActief": {
+          "type": "boolean"
+        }
+      }
+    },
+    "ProductOfDienst": {
+      "title": "ProductOfDienst",
+      "description": "Bron: QP_CALENDAR.CFM_SERVICES",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "afhandeltijd": {
+          "type": "integer",
+          "description": "Standaard afhandeltijd in minuten"
+        },
+        "ingebruik": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Telefoononderwerp": {
+      "title": "Telefoononderwerp",
+      "description": "Onderwerp waarover het telefooncontact gaat",
+      "type": "object",
+      "properties": {
+        "onderwerp": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Telefoonstatus": {
+      "title": "Telefoonstatus",
+      "description": "ABANDONEDALERTING: “Opgehangen tijdens overgaan telefoon”\n DROPPEDCANCELED: “Opgehangen door systeem”\n ABANDONEDQUEUED: “Opgehangen tijdens wachten, zonder boodschap. ”\n CONNECTEDDIRECT: “Direct verbonden”\n CONNECTEDQUEUEDANNOUNCE: “Verbonden na wachtrij met boodschap”\n AbandonedQUEUEDANNOUNCE: “Opgehangen in wachtrij met boodschap”\n DroppedBusy: “Opgehangen door systeem, te druk”\n REJECTED: “Geweigerd door systeem”\n Droppedoverload: “Opgehangen door systeem vanwege overbelasting”",
+      "type": "object",
+      "properties": {
+        "contactConnectionState": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 20
+        }
+      }
+    },
+    "Telefoontje": {
+      "title": "Telefoontje",
+      "description": "De telefoontgesprekken zijn alle keren dat iemand naar de gemeente belt en het telefoonsysteem neemt deze telefoongesprekken aan. Ongeacht of iemand daarna ophangt, door het systeem uit de wachtrij wordt gezet, doorverbonden wordt met een derde partij of er werkelijk wordt opgenomen.",
+      "type": "object",
+      "properties": {
+        "starttijd": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Het moment dat de telefooncentrale een telefoontje in behandeling neemt. Dit ligt voor de starttijd van het klantcontact"
+        },
+        "eindtijd": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Het moment dat de telefooncentrale het telefoontjes beeindigd"
+        },
+        "totaleTijdsduur": {
+          "type": "integer",
+          "description": "Tijd tussen start- en eindtijd van telefoontje"
+        },
+        "trackID": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "totaleWachttijd": {
+          "type": "integer",
+          "description": "De tijd tussen de starttijd van het telefoontje en het moment dat het telefoontje voor het eerst wordt opgenomen, of het telefoontje wordt afgesloten"
+        },
+        "totaleSpreektijd": {
+          "type": "integer",
+          "description": "De totale tijd dat met een (of meer) medewerkers van de gemeente wordt gebeld."
+        },
+        "totaleOnHoldTijd": {
+          "type": "integer",
+          "description": "De totale tijd dat een beller tussen klantcontacten \"on hold\" wordt gezet."
+        },
+        "afhandeltijdNaGesprek": {
+          "type": "integer",
+          "description": "De tijd die de medewerker nodig heeft om het telefoontje af te handelen totdat hij/zij klaar is voor een volgend telefoontje"
+        },
+        "deltaISDNConnectie": {
+          "type": "integer",
+          "description": "De totale tijd dat er een teelfoonverbinding was minus totale wachttijd, spreektijd en on hold-tijd."
+        }
+      }
+    },
+    "Klantcontact": {
+      "title": "Klantcontact",
+      "description": "Klantcontacten zijn contactmomenten die werkelijk hebben plaatsgevonden, terwijl Balieafspraken afspraken zijn voor een klantcontact. Dit ongeacht of deze werkelijk heeft plaatsgevonden, soms liggen deze in de toekomst of is iemand niet op komen dagen, of iets anders waardoor het klantcontact nog niet heeft plaatsgevonden.\n\nHetzelfde geldt voor de telefoontjes, de klantcontacten komen uit levelOneData, dat zijn alle telefoontjes die werkelijk met een medewerker (of een gedelegeerde) hebben plaatsgevonden (soms zelfs meerdere binnen 1 telefoontje).",
+      "type": "object",
+      "properties": {
+        "eindtijd": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Werkelijke eindtijd van het klantcontact. Het moment dat de conversatie ten einde is.\nBij digitaal klantcontact (het indienen van een webformulier) zijn start- en eindtijd aan elkaar gelijk"
+        },
+        "starttijd": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Werkelijke starttijd van het klantcontact, dus het moment dat klant en medewerker van de gemeente elkaar spreken.\n\nBij digitaal klantcontact (het indienen van een webformulier) zijn start- en eindtijd aan elkaar gelijk"
+        },
+        "tijdsduur": {
+          "type": "integer",
+          "description": "Werkelijke tijdsduur in seconden"
+        },
+        "wachttijdTotaal": {
+          "type": "integer",
+          "description": "De totale wachttijd voor de starttijd van het klantcontact. Dit inclusief eventueel te vroeg verschijnen op een afspraak"
+        },
+        "kanaal": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "toelichting": {
+          "type": "string"
+        },
+        "notitie": {
+          "type": "string"
+        },
+        "soort": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

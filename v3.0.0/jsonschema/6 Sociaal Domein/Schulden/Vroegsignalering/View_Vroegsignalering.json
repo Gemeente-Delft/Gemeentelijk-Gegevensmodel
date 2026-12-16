@@ -1,0 +1,778 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "View Vroegsignalering",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: View Vroegsignalering",
+  "$defs": {
+    "Contactpoging": {
+      "title": "Contactpoging",
+      "description": "Een Contactpoging is de actie die de gemeente onderneemt om in contact te treden met de inwoner naar aanleiding van een vroegsignaal. Een contactpoging maakt onderdeel uit van de vroegsignaalzaak en kan verschillende vormen aannemen, zoals een telefoongesprek, huisbezoek, brief of digitaal bericht. Van elke contactpoging wordt vastgelegd wanneer deze is gedaan, op welke wijze, met welk doel en wat het resultaat was (bijvoorbeeld: geen gehoor, gesprek gevoerd, brief retour ontvangen).",
+      "type": "object",
+      "properties": {
+        "bereikt": {
+          "type": "boolean",
+          "description": "Er is succesvol contact met de client gemaakt."
+        },
+        "datum": {
+          "type": "string",
+          "format": "date"
+        },
+        "dagdeel": {
+          "type": "string",
+          "enum": [
+            "Avond",
+            "Middag",
+            "Ochtend"
+          ],
+          "description": "Enumeratie: EnumDagdeel"
+        },
+        "soort": {
+          "type": "string",
+          "enum": [
+            "Administratief",
+            "Afspraak op locatie",
+            "Brief",
+            "Huisbezoek",
+            "Kaartje",
+            "Mail",
+            "SMS/Whatsapp",
+            "Telefoon"
+          ],
+          "description": "Enumeratie: EnumContactsoort"
+        }
+      }
+    },
+    "Signaalpartner": {
+      "title": "Signaalpartner",
+      "description": "Een signaalpartner is een organisatie die op grond van artikel 2.2.1 van de Wet gemeentelijke schuldhulpverlening (Wgs) bevoegd is om signalen van betalingsachterstanden door te geven aan de gemeente met het doel vroegtijdige hulpverlening bij schulden mogelijk te maken. Signaalpartners zijn dienstverleners met een maatschappelijk belang, zoals zorgverzekeraars, energieleveranciers, drinkwaterbedrijven en woningverhuurders.\n\nEen signaalpartner verstrekt een vroegsignaal aan de gemeente wanneer bij een klant of huurder sprake is van een betalingsachterstand die voldoet aan de wettelijke en/of contractuele criteria voor signalering.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "Belastingdienst",
+            "CAK Eigen bijdrage",
+            "CAK Zorgverzekeringen",
+            "DUO",
+            "Dienst Toeslagen",
+            "Energie",
+            "Huur",
+            "Hypotheek",
+            "Overige",
+            "Water",
+            "Zorg"
+          ],
+          "description": "Enumeratie: EnumSignaalpartner"
+        }
+      }
+    },
+    "Vroegsignaal": {
+      "title": "Vroegsignaal",
+      "description": "Een Vroegsignaal is een bericht dat door een signaalpartner (zoals een zorgverzekeraar, energieleverancier of verhuurder) aan de gemeente wordt verstrekt, met als doel de gemeente te informeren over een mogelijk beginnende schuldsituatie van een inwoner. Het vroegsignaal vormt het startpunt van het gemeentelijk proces van vroegsignalering van schulden.\n\nDe juridische grondslag voor het ontvangen en verwerken van vroegsignalen is vastgelegd in artikel 2.2.1 van de Wet gemeentelijke schuldhulpverlening (Wgs). Deze wet verplicht gemeenten om vroegtijdig signalen van betalingsachterstanden te ontvangen en op basis daarvan inwoners passende hulp aan te bieden.",
+      "type": "object",
+      "properties": {
+        "crisissignaal": {
+          "type": "boolean",
+          "description": "Betreft het een crisis?"
+        },
+        "warmeOverdracht": {
+          "type": "boolean",
+          "description": "Er is al contact met persoon. Betreft verzoek deze persoon op te pakken in het kader van vroegsignalering."
+        },
+        "bedrag": {
+          "type": "number"
+        },
+        "ontstaansdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "signaaldatum": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop de signaalpartner het signaal heeft verstuurd."
+        },
+        "status": {
+          "type": "string"
+        }
+      }
+    },
+    "Vroegsignaalzaak": {
+      "title": "Vroegsignaalzaak",
+      "description": "Een Vroegsignaalzaak is procesmatige eenheid binnen de gemeentelijke organisatie waarin de behandeling van &#233;&#233;n of meerdere vroegsigna(a)len is/zijn ondergebracht. De vroegsignaalzaak omvat alle handelingen die de gemeente verricht naar aanleiding van het ontvangen vroegsignaal, zoals het vastleggen van het signaal, het uitvoeren van een eerste beoordeling, het leggen van contact met de inwoner, het registreren van contactpogingen en -resultaten, en het eventueel toeleiden naar schuldhulpverlening of andere passende ondersteuning.",
+      "type": "object",
+      "properties": {
+        "matchingsdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de matching wordt uitgevoerd."
+        },
+        "startdatum_matchtingperiode": {
+          "type": "string",
+          "format": "date",
+          "description": "De matchingperiode is het tijdvak waarover de matching plaatsvindt. Hier de startdatum van de matching, die binnen de matchingsperiode valt."
+        },
+        "datum_opgepakt": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gemeente de zaak heeft opgepakt."
+        },
+        "einddatum_matchingperiode": {
+          "type": "string",
+          "format": "date",
+          "description": "De matchingperiode is het tijdvak waarover de matching plaatsvindt. Hier de einddatum van de matching, die binnen de matchingsperiode valt."
+        },
+        "resultaat": {
+          "type": "string",
+          "enum": [
+            "(Budget)advies en/of quick fix",
+            "Definitief geen contact kunnen krijgen",
+            "Geen reactie na eerder contact",
+            "Inwoner al bekend bij schuldhulpverlening",
+            "Inwoner heeft al een ander lopend traject",
+            "Inwoner heeft zelf al betaald/betalingsregeling getroffen",
+            "Inwoner hoeft geen hulp vanuit vroegsignalering",
+            "Inwoner is overleden",
+            "Niet opgepakt: andere reden",
+            "Niet opgepakt: herhaalde melding",
+            "Niet opgepakt: onterecht signaal",
+            "Persoon is geen inwoner (meer) in de gemeente",
+            "Vervolghulp en/of verwijzing financieel",
+            "Vervolghulp en/of verwijzing niet financieel",
+            "Verwijzing zonder contact"
+          ],
+          "description": "Enumeratie: EnumEindresultaat"
+        }
+      }
+    },
+    "Client": {
+      "title": "Client",
+      "description": "Een ingeschreven persoon die gebruik maakt van producten en diensten van de gemeente.",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "gezagsdragerGekend": {
+          "type": "boolean"
+        },
+        "juridischeStatus": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "wettelijkeVertegenwoordiging": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Nummeraanduiding": {
+      "title": "Nummeraanduiding",
+      "description": "Een nummeraanduiding is een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een verblijfsobject, een standplaats of een ligplaats.",
+      "type": "object",
+      "properties": {
+        "huisletter": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende toevoeging aan een huisnummer in de vorm van een alfanumeriek teken."
+        },
+        "huisnummer": {
+          "type": "integer",
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nummering."
+        },
+        "huisnummertoevoeging": {
+          "type": "string",
+          "maxLength": 4,
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nadere toevoeging aan een huisnummer of een combinatie van huisnummer en huisletter."
+        },
+        "postcode": {
+          "type": "string",
+          "maxLength": 6,
+          "description": "De door PostNL vastgestelde code behorende bij een bepaalde combinatie van een naam van een woonplaats, naam van een openbare ruimte en een huisnummer"
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nEindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.\nBeschrijving\nTot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "status": {
+          "type": "string",
+          "description": "De levenscyclus van een nummeraanduiding, waarin de betreffende nummeraanduiding zich bevindt.\n&nbsp;\n<ul>\n\t<li>Naamgeving uitgegeven</li>\n\t<li>Naamgeving ingetrokken</li>\n</ul>"
+        },
+        "geconstateerd": {
+          "type": "boolean"
+        },
+        "identificatie": {
+          "type": "string",
+          "description": "Unieke identificatiecode van het object"
+        },
+        "typeAdresseerbaarObject": {
+          "type": "string",
+          "description": "Het type addresseerbaarobject (landelijke identificatie) wat door de nummeraanduiding wordt aangeduid."
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het object is ontstaan"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "documentdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum op basis waarvan een opname of mutatie van gegevens ten aanzien van een BAG-object heeft plaatsgevonden."
+        },
+        "documentnummer": {
+          "type": "integer",
+          "description": "Het unieke nummer van het brondocument"
+        }
+      }
+    },
+    "Gemeente": {
+      "title": "Gemeente",
+      "description": "Een gedeelte van het grondgebied van Nederland, ingesteld op basis van artikel 123 van de Grondwet.",
+      "type": "object",
+      "properties": {
+        "gemeentecode": {
+          "type": "string",
+          "maxLength": 4,
+          "description": "Een numerieke aanduiding waarmee een Nederlandse gemeente uniek wordt aangeduid"
+        },
+        "gemeentenaam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De officiële door de gemeente vastgestelde gemeentenaam."
+        },
+        "gemeentenaamNEN": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "De officieel vastgestelde en waar nodig ingekorte naam van de gemeente"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "De tweedimensionale geometrische representatie van de omtrekken van het grondgebied van een gemeente."
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nBeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.\nBeschrijving\nVanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nEindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.\nBeschrijving\nTot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "identificatie": {
+          "type": "string"
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "geconstateerd": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Zaak": {
+      "title": "Zaak",
+      "description": "Een samenhangende hoeveelheid werk met een welgedefinieerde aanleiding en een welgedefinieerd eindresultaat, waarvan kwaliteit en doorlooptijd bewaakt moeten worden.",
+      "type": "object",
+      "properties": {
+        "zaakidentificatie": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">Een identificatie van de zaak.</font>"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de uitvoering van de zaak afgerond is.</font>"
+        },
+        "datumEindeGepland": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop volgens de planning verwacht wordt dat de zaak afgerond wordt.</font>"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een korte omschrijving van de zaak.</font>"
+        },
+        "omschrijvingResultaat": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een korte omschrijving wat het resultaat van de zaak inhoudt.</font>"
+        },
+        "toelichtingResultaat": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een toelichting op wat het resultaat van de zaak inhoudt.</font>"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop met de uitvoering van de zaak is gestart.</font>"
+        },
+        "toelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een toelichting op de zaak.</font>"
+        },
+        "datumEindeUiterlijkeAfdoening": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De laatste datum waarop volgens wet- en regelgeving de zaak afgerond dient te zijn.</font>"
+        },
+        "zaakniveau": {
+          "type": "integer",
+          "description": "<font color=\"#610e6a\">Het niveau van een ZAAK in de hierarchie van hoofdzaak met deelzaken.</font>"
+        },
+        "indicatieDeelzaken": {
+          "type": "boolean",
+          "description": "<font color=\"#610e6a\">De aanduiding of een ZAAK behandeld wordt in deelzaken.</font>"
+        },
+        "datumRegistratie": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de zaakbehandelende organisatie de ZAAK heeft geregistreerd</font>"
+        },
+        "datumPublicatie": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Datum waarop (het starten van) de zaak gepubliceerd is of wordt.</font>"
+        },
+        "archiefnominatie": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Indicatie of het zaakdossier (de ZAAK met alle bijbehorende DOCUMENTen) gearchiveerd dient te worden</font>"
+        },
+        "datumVernietigingDossier": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het, al dan niet gearchiveerde, zaakdossier (de ZAAK met alle bijbehorende DOCUMENTen) vernietigd mag worden.</font>"
+        },
+        "indicatieBetaling": {
+          "type": "string",
+          "maxLength": 12,
+          "description": "<font color=\"#610e6a\">Indicatie of de, met behandeling van de zaak gemoeide, kosten betaald zijn door de desbetreffende betrokkene.</font>"
+        },
+        "datumLaatsteBetaling": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de meest recente betaling is verwerkt van kosten die gemoeid zijn met behandeling van de zaak.</font>"
+        },
+        "indicatieOpschorting": {
+          "type": "string",
+          "maxLength": 1
+        },
+        "duurVerlenging": {
+          "type": "integer"
+        },
+        "redenOpschorting": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "redenVerlenging": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "vertrouwelijkheid": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "leges": {
+          "type": "string",
+          "maxLength": 100
+        }
+      }
+    },
+    "IngeschrevenPersoon": {
+      "title": "IngeschrevenPersoon",
+      "description": "Een INGEZETENE of NIET-INGEZETENE",
+      "type": "object",
+      "properties": {
+        "adresHerkomst": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Aanduiding welk adres van de INGESCHREVEN PERSOON ontleend is aan de GBA: het woonadres of het correspondentie-adres"
+        },
+        "anummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Het administratienummer, bedoeld in artikel 50 van de Wet GBA."
+        },
+        "beschrijvingLocatie": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Een geheel of gedeeltelijke omschrijving van de ligging van een object."
+        },
+        "burgerlijkeStaat": {
+          "type": "integer",
+          "description": "Aanduiding van de burgerlijke staat van de INGESCHREVEN PERSOON"
+        },
+        "indicatieGeheim": {
+          "type": "boolean",
+          "description": "Een aanduiding die aangeeft dat gegevens wel of niet verstrekt mogen worden."
+        },
+        "gemeenteVanInschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Een code die aangeeft in welke gemeente de PL zich bevindt of de gemeente waarnaar de PL is uitgeschreven of de gemeente waar de PL voor de eerste keer is opgenomen."
+        },
+        "landWaarvandaanIngeschreven": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON verblijf hield voor (her)vestiging in Nederland."
+        },
+        "landWaarnaarVertrokken": {
+          "type": "string",
+          "description": "Het LAND dat de INGESCHREVEN PERSOON opgeeft bij vertrek naar het buitenland"
+        },
+        "datumInschrijvingGemeente": {
+          "type": "string",
+          "format": "date",
+          "description": "Bij inschrijving op grond van een aangifte door de burger van zijn vestiging in een (volgende) gemeente is dit de aangiftedatum. Bij inschrijving op grond van een geboorte-akte is dit de geboortedatum. Bij ambtshalve inschrijving is dit de datum waarop de betrokkene schriftelijk van het voornemen van ambtshalve opneming mededeling is gedaan."
+        },
+        "datumBeginGeldigheidVerblijfplaats": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de INGESCHREVEN PERSOON is ingeschreven op zijn of haar laatst bekende verblijfsplaats"
+        },
+        "signaleringReisdocument": {
+          "type": "boolean",
+          "description": "Een aanduiding dat aan de ingeschrevene geen reisdocument mag worden verstrekt."
+        },
+        "buitenlandsReisdocument": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Een aanduiding dat de ingeschrevene beschikt over één of meer buitenlandse reisdocumenten of is bijgeschreven in een buitenlands reisdocument."
+        },
+        "datumVestigingNederland": {
+          "type": "string",
+          "description": "Zogenaamd afleidbaar gegeven (zie regels attribuutsoort). Bij ambtshalve inschrijving is dit de datum waarop de betrokkene schriftelijk van het voornemen tot ambtshalve inschrijving mededeling is gedaan. In andere gevallen is dit de datum waarop de aangifte is ontvangen.",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "datumVertrekUitNederland": {
+          "type": "string",
+          "description": "De datum van het vertrek naar het buitenland.",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "redenOpschortingBijhouding": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Een aanduiding van de reden waarom de bijhouding van de PL is opgeschort."
+        },
+        "datumOpschortingBijhouding": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de bijhouding van de persoonslijst is gestaakt."
+        },
+        "ingezetene": {
+          "type": "boolean"
+        },
+        "datumEindeGeldigheidVerblijfsplaats": {
+          "type": "string",
+          "format": "date"
+        },
+        "redenEindeBewoning": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "verblijfstitel": {
+          "type": "string"
+        },
+        "ouder1": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "gezinsrelatie": {
+          "type": "string"
+        },
+        "ouder2": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "partnerID": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "NatuurlijkPersoon": {
+      "title": "NatuurlijkPersoon",
+      "description": "Een INGESCHREVEN PERSOON of ANDER NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "aanduidingNaamgebruik": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Een aanduiding voor de wijze van aanschrijving van de ingeschrevene."
+        },
+        "geslachtsnaamAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De geslachtsnaam waarmee de persoon aangeschreven wil worden."
+        },
+        "voornamen": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De verzameling namen die, gescheiden door spaties, aan de\ngeslachtsnaam voorafgaat.."
+        },
+        "academischeTitel": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De ACADEMISCHE TITELs van een NATUURLIJK PERSOON."
+        },
+        "datumGeboorte": {
+          "type": "string",
+          "description": "De datum waarop de ander natuurljjk persoon is geboren.",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de ingeschreven persoon is geboren."
+        },
+        "geslachtsnaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De (geslachts)naam waarvan de eventueel aanwezige voorvoegsels en adellijke titel/predikaat zijn afgesplitst."
+        },
+        "overlijdensplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de persoon is overleden"
+        },
+        "voorlettersAanschrijving": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "De voorletters waarmee een persoon aangeschreven wil worden."
+        },
+        "datumOverlijden": {
+          "type": "string",
+          "description": "De datum van overlijden van een ANDER NATUURLIJK PERSOON",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteland": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is geboren."
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een aanduiding die aangeeft dat de ingeschrevene een man of een vrouw is, of dat het geslacht (nog) onbekend is."
+        },
+        "landOverlijden": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is overleden."
+        },
+        "voornamenAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De voornamen waarmee een persoon aangeschreven wil worden."
+        },
+        "voorvoegselGeslachtsnaam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Dat deel van de geslachtsnaam dat voorkomt in GBA Tabel 36, Voorvoegseltabel en, gescheiden door een spatie, vooraf gaat aan de rest van de geslachtsnaam."
+        },
+        "aanhefAanschrijving": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De aanhef waarmee de persoon aangeschreven wil worden."
+        },
+        "adellijkeTitelOfPredikaat": {
+          "type": "string",
+          "description": "Een omschrijving die aangeeft welke titel of welk predikaat behoort tot de naam (bij adellijke titel geslachtsnaam, bij predikaat voornaam)."
+        },
+        "burgerservicenummer": {
+          "type": "string",
+          "maxLength": 9
+        },
+        "handlichting": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Geeft aan of de rechter handlichting heeft verleend aan: - De Natuurlijk Persoon als eigenaar van een MaatschappelijkeActiviteit - De Natuurlijk Persoon als aansprakelijke"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "nationaliteit": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "bijzonderNederlanderschap": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "anummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Het administratienummer van het kind, bedoeld in de Wet BRP."
+        },
+        "indicatieOverleden": {
+          "type": "boolean",
+          "description": "Indicatie Overleden is een indicatie of de persoon al dan niet overleden is.\n\nDeze indicatie is enkel van belang als de gegevens uit de BRP niet beschikbaar zijn De datum van overlijden is soms niet bekend, maar wel dat iemand overleden is."
+        },
+        "indicatieAfschermingPersoonsgegevens": {
+          "type": "boolean",
+          "description": "Indicatie Afscherming Persoonsgegevens is een indicatie om aan te geven dat de gegevens van een persoon zijn afgeschermd."
+        }
+      }
+    },
+    "NietNatuurlijkPersoon": {
+      "title": "NietNatuurlijkPersoon",
+      "description": "Een INGESCHREVEN NIET-NATUURLIJK PERSOON of een ANDER BUITENLANDS NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "NNPID": {
+          "type": "integer",
+          "description": "Een in het handelsregister over een NIET-NATUURLIJK PERSOON opgenomen, door de Kamer van Koophandel toegekend, uniek nummer. De attribuutsoort kent onder meer historie omdat het mogelijk is dat de NNP-ID van een ingeschreven niet-natuurlijk persoon wijzigt, met name vanwege &lsquo;ambtelijke&rsquo; correcties."
+        },
+        "statutaireNaam": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Naam van de niet-natuurlijke persoon zoals deze is vastgelegd in de statuten (rechtspersoon) of in de vennootschapsovereenkomst is overeengekomen (Vennootschap onder firma of Commanditaire vennootschap)."
+        },
+        "datumAanvang": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "description": "Aanduiding van de vorm die in rechte bekend is van de INGESCHREVEN NIET-NATUURLIJKE PERSOON"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "statutaireZetel": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "De plaats waar de INGESCHREVEN NIET-NATUURLIJKE PERSOON volgens haar statuten gevestigd is."
+        },
+        "datumVoortzetting": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 8,
+          "description": "Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT behorend bij een SUBJECT zoals toegewezen door de Kamer van Koophandel (KvK)."
+        },
+        "ingeschreven": {
+          "type": "boolean"
+        },
+        "RSINNummer": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "datumUitschrijving": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum dat de de Niet-Natuurlijk persoon is uitgeschreven."
+        },
+        "websiteURL": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Het label of etiket dat aan de specifieke informatiebron, zoals een webpagina, een bestand of een plaatje op internet is toegewezen waar het SUBJECT in de regel op het internet vindbaar is."
+        },
+        "inOprichting": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Rechtspersoon": {
+      "title": "Rechtspersoon",
+      "description": "Een NATUURLIJK PERSOON of een NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "adresBinnenland": {
+          "type": "string",
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is."
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 149,
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is in het buitenland."
+        },
+        "rekeningnummer": {
+          "type": "string",
+          "maxLength": 34,
+          "pattern": "^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$",
+          "description": "Het nummer van een Nederlandse bank/girorekening, zoals dat door een bankinstelling als identificator aan een overeenkomst tussen de bank en een of meer subjecten wordt toegekend, op basis waarvan het SUBJECT in de regel financieel communiceert."
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Elektronisch postadres waaronder het subject in de regel bereikbaar is."
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 17,
+          "description": "De unieke identificatie van het SUBJECT"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De benaming van het SUBJECT"
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Bron: Handelsregister"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Telefoonnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "adresCorrespondentie": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "postbus of antwoordnummer"
+        }
+      }
+    }
+  }
+}

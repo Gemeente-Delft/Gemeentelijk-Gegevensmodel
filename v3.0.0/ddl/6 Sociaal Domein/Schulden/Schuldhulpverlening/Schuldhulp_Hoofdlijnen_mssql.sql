@@ -1,98 +1,98 @@
-CREATE TABLE [NIETNATUURLIJKPERSOON] (
-    [NIETNATUURLIJKPERSOON_ID] INT PRIMARY KEY,
-    [DATUMAANVANG] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMUITSCHRIJVING] DATE,
-    [DATUMVOORTZETTING] DATE,
-    [FAXNUMMER] VARCHAR(20),
-    [INGESCHREVEN] BIT,
-    [INOPRICHTING] BIT,
-    [KVKNUMMER] VARCHAR(255),
-    [NNPID] VARCHAR(255),
-    [RECHTSVORM] VARCHAR(255),
-    [RSINNUMMER] VARCHAR(255),
-    [STATUTAIRENAAM] VARCHAR(255),
-    [STATUTAIREZETEL] VARCHAR(255),
-    [WEBSITEURL] VARCHAR(200)
+CREATE TABLE [ingeschreven_persoon] (
+    [ingeschreven_persoon_id] INT PRIMARY KEY,
+    [adres_herkomst] NVARCHAR(1),
+    [anummer] NVARCHAR(20),
+    [beschrijving_locatie] NVARCHAR(200),
+    [buitenlands_reisdocument] NVARCHAR(80),
+    [burgerlijke_staat] INT,
+    [datum_begin_geldigheid_verblijfplaats] DATE,
+    [datum_einde_geldigheid_verblijfsplaats] DATE,
+    [datum_inschrijving_gemeente] DATE,
+    [datum_opschorting_bijhouding] DATE,
+    [datum_vertrek_uit_nederland] CHAR(8),
+    [datum_vestiging_nederland] CHAR(8),
+    [gemeente_van_inschrijving] NVARCHAR(80),
+    [gezinsrelatie] NVARCHAR(255),
+    [indicatie_geheim] BIT,
+    [ingezetene] BIT,
+    [land_waarnaar_vertrokken] NVARCHAR(255),
+    [land_waarvandaan_ingeschreven] NVARCHAR(255),
+    [ouder1] NVARCHAR(40),
+    [ouder2] NVARCHAR(40),
+    [ouder_1_ingeschreven_persoon_id] INT,
+    [ouder_2_ingeschreven_persoon_id] INT,
+    [partner_id] NVARCHAR(40),
+    [reden_einde_bewoning] NVARCHAR(200),
+    [reden_opschorting_bijhouding] NVARCHAR(200),
+    [signalering_reisdocument] BIT,
+    [verblijfstitel] NVARCHAR(255)
 );
 
-CREATE TABLE [INGESCHREVENPERSOON] (
-    [INGESCHREVENPERSOON_ID] INT PRIMARY KEY,
-    [ADRESHERKOMST] VARCHAR(255),
-    [ANUMMER] VARCHAR(20),
-    [BESCHRIJVINGLOCATIE] VARCHAR(200),
-    [BUITENLANDSREISDOCUMENT] VARCHAR(80),
-    [BURGERLIJKESTAAT] VARCHAR(255),
-    [DATUMBEGINGELDIGHEIDVERBLIJFPLAATS] DATE,
-    [DATUMEINDEGELDIGHEIDVERBLIJFSPLAATS] DATE,
-    [DATUMINSCHRIJVINGGEMEENTE] DATE,
-    [DATUMOPSCHORTINGBIJHOUDING] DATE,
-    [DATUMVERTREKUITNEDERLAND] DATE,
-    [DATUMVESTIGINGNEDERLAND] DATE,
-    [GEMEENTEVANINSCHRIJVING] VARCHAR(80),
-    [GEZINSRELATIE] VARCHAR(255),
-    [INDICATIEGEHEIM] BIT,
-    [INGEZETENE] BIT,
-    [LANDWAARNAARVERTROKKEN] VARCHAR(255),
-    [LANDWAARVANDAANINGESCHREVEN] VARCHAR(255),
-    [OUDER1] VARCHAR(255),
-    [OUDER2] VARCHAR(255),
-    [OUDER_1_INGESCHREVENPERSOON_ID] INT,
-    [OUDER_2_INGESCHREVENPERSOON_ID] INT,
-    [PARTNERID] VARCHAR(255),
-    [REDENEINDEBEWONING] DATE,
-    [REDENOPSCHORTINGBIJHOUDING] VARCHAR(200),
-    [SIGNALERINGREISDOCUMENT] BIT,
-    [VERBLIJFSTITEL] VARCHAR(255)
+CREATE TABLE [niet_natuurlijk_persoon] (
+    [niet_natuurlijk_persoon_id] INT PRIMARY KEY,
+    [datum_aanvang] DATE,
+    [datum_einde] DATE,
+    [datum_uitschrijving] DATE,
+    [datum_voortzetting] DATE,
+    [faxnummer] NVARCHAR(20),
+    [ingeschreven] BIT,
+    [in_oprichting] BIT,
+    [kvk_nummer] NVARCHAR(8),
+    [nnpid] INT,
+    [rechtsvorm] NVARCHAR(255),
+    [rsin_nummer] NVARCHAR(8),
+    [statutaire_naam] NVARCHAR(500),
+    [statutaire_zetel] NVARCHAR(40),
+    [website_url] NVARCHAR(200)
 );
 
-CREATE TABLE [SCHULDHULPORGANISATIE] (
-    [NIETNATUURLIJKPERSOON_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(200)
+CREATE TABLE [client] (
+    [ingeschreven_persoon_id] INT PRIMARY KEY,
+    [code] NVARCHAR(80),
+    [gezagsdrager_gekend] BIT,
+    [juridische_status] NVARCHAR(80),
+    [wettelijke_vertegenwoordiging] NVARCHAR(80)
 );
 
-CREATE TABLE [CLIENT] (
-    [INGESCHREVENPERSOON_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(80),
-    [GEZAGSDRAGERGEKEND] BIT,
-    [JURIDISCHESTATUS] VARCHAR(80),
-    [WETTELIJKEVERTEGENWOORDIGING] VARCHAR(80)
+CREATE TABLE [schuldhulporganisatie] (
+    [niet_natuurlijk_persoon_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(200)
 );
 
-CREATE TABLE [SCHULDHULPTRAJECT] (
-    [SCHULDHULPTRAJECT_ID] INT PRIMARY KEY,
-    [EINDDATUM] DATE,
-    [HEEFT_TRAJECT_CLIENT_ID] INT,
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [STARTDATUM] DATE,
-    [TOEKENNINGSDATUM] DATE,
-    [TOTAALSCHULDBEDRAGBIJAANVANGSCHULD] DECIMAL(10,2)
+CREATE TABLE [schuldhulptraject] (
+    [schuldhulptraject_id] INT PRIMARY KEY,
+    [einddatum] DATE,
+    [heeft_traject_client_id] INT,
+    [omschrijving] NVARCHAR(MAX),
+    [startdatum] DATE,
+    [toekenningsdatum] DATE,
+    [totaal_schuldbedrag_bij_aanvang_schuld] DECIMAL(10,2)
 );
 
-CREATE TABLE [KP_SCHLDHLPRGNST_SCHLDHLPTRJCT] (
-    [KP_SCHLDHLPRGNST_SCHLDHLPTRJCT_ID] INT PRIMARY KEY,
-    [SCHULDHULPORGANISATIE_ID] INT,
-    [SCHULDHULPTRAJECT_ID] INT
+CREATE TABLE [kp_schldhlprgnst_schldhlptrjct] (
+    [kp_schldhlprgnst_schldhlptrjct_id] INT PRIMARY KEY,
+    [schuldhulporganisatie_id] INT,
+    [schuldhulptraject_id] INT
 );
 
-ALTER TABLE [SCHULDHULPORGANISATIE] ADD CONSTRAINT FK_SCHULDHULPORGANISATIE_GEN_NIETNATUURLIJKPERSOON FOREIGN KEY ([NIETNATUURLIJKPERSOON_ID]) REFERENCES [NIETNATUURLIJKPERSOON] ([NIETNATUURLIJKPERSOON_ID]);
--- Generalization to NIETNATUURLIJKPERSOON
+ALTER TABLE [schuldhulporganisatie] ADD CONSTRAINT fk_schuldhulporganisatie_gen_niet_natuurlijk_persoon FOREIGN KEY ([niet_natuurlijk_persoon_id]) REFERENCES [niet_natuurlijk_persoon] ([niet_natuurlijk_persoon_id]);
+-- Generalization to niet_natuurlijk_persoon
 
-ALTER TABLE [CLIENT] ADD CONSTRAINT FK_CLIENT_GEN_INGESCHREVENPERSOON FOREIGN KEY ([INGESCHREVENPERSOON_ID]) REFERENCES [INGESCHREVENPERSOON] ([INGESCHREVENPERSOON_ID]);
--- Generalization to INGESCHREVENPERSOON
+ALTER TABLE [client] ADD CONSTRAINT fk_client_gen_ingeschreven_persoon FOREIGN KEY ([ingeschreven_persoon_id]) REFERENCES [ingeschreven_persoon] ([ingeschreven_persoon_id]);
+-- Generalization to ingeschreven_persoon
 
-ALTER TABLE [KP_SCHLDHLPRGNST_SCHLDHLPTRJCT] ADD CONSTRAINT FK_KP_SCHLDHLPRGNST_SCHLDHLPTRJCT_1 FOREIGN KEY ([SCHULDHULPORGANISATIE_ID]) REFERENCES [SCHULDHULPORGANISATIE] ([NIETNATUURLIJKPERSOON_ID]);
--- SCHULDHULPORGANISATIE (many-to-many junction, Connector_ID: 967)
+ALTER TABLE [kp_schldhlprgnst_schldhlptrjct] ADD CONSTRAINT fk_kp_schldhlprgnst_schldhlptrjct_1 FOREIGN KEY ([schuldhulporganisatie_id]) REFERENCES [schuldhulporganisatie] ([niet_natuurlijk_persoon_id]);
+-- schuldhulporganisatie (many-to-many junction, Connector_ID: 11761)
 
-ALTER TABLE [KP_SCHLDHLPRGNST_SCHLDHLPTRJCT] ADD CONSTRAINT FK_KP_SCHLDHLPRGNST_SCHLDHLPTRJCT_2 FOREIGN KEY ([SCHULDHULPTRAJECT_ID]) REFERENCES [SCHULDHULPTRAJECT] ([SCHULDHULPTRAJECT_ID]);
--- SCHULDHULPTRAJECT (many-to-many junction, Connector_ID: 967)
+ALTER TABLE [kp_schldhlprgnst_schldhlptrjct] ADD CONSTRAINT fk_kp_schldhlprgnst_schldhlptrjct_2 FOREIGN KEY ([schuldhulptraject_id]) REFERENCES [schuldhulptraject] ([schuldhulptraject_id]);
+-- schuldhulptraject (many-to-many junction, Connector_ID: 11761)
 
-ALTER TABLE [SCHULDHULPTRAJECT] ADD CONSTRAINT FK_SCHULDHULPTRAJECT_HEEFT_TRAJECT FOREIGN KEY ([HEEFT_TRAJECT_CLIENT_ID]) REFERENCES [INGESCHREVENPERSOON] ([INGESCHREVENPERSOON_ID]);
--- HEEFT_TRAJECT (0..* to 1..2, Connector_ID: 965)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_ouder_1 FOREIGN KEY ([ouder_1_ingeschreven_persoon_id]) REFERENCES [ingeschreven_persoon] ([ingeschreven_persoon_id]);
+-- ouder_1 (1 to 1, Connector_ID: 10948)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_1 FOREIGN KEY ([OUDER_1_INGESCHREVENPERSOON_ID]) REFERENCES [INGESCHREVENPERSOON] ([INGESCHREVENPERSOON_ID]);
--- OUDER_1 (1 to 1, Connector_ID: 1871)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_ouder_2 FOREIGN KEY ([ouder_2_ingeschreven_persoon_id]) REFERENCES [ingeschreven_persoon] ([ingeschreven_persoon_id]);
+-- ouder_2 (1 to 1, Connector_ID: 10949)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_2 FOREIGN KEY ([OUDER_2_INGESCHREVENPERSOON_ID]) REFERENCES [INGESCHREVENPERSOON] ([INGESCHREVENPERSOON_ID]);
--- OUDER_2 (1 to 1, Connector_ID: 1873)
+ALTER TABLE [schuldhulptraject] ADD CONSTRAINT fk_schuldhulptraject_heeft_traject FOREIGN KEY ([heeft_traject_client_id]) REFERENCES [client] ([ingeschreven_persoon_id]);
+-- heeft_traject (0..* to 1..2, Connector_ID: 11759)
 

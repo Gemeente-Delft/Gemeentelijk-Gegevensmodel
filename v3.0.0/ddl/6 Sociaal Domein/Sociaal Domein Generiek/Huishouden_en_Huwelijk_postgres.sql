@@ -1,169 +1,169 @@
-CREATE TABLE ONTBINDINGHUWELIJK_GEREGISTREERDPARTNERSCHAP (
-    ONTBINDINGHUWELIJK_GEREGISTREERDPARTNERSCHAP_ID INTEGER PRIMARY KEY,
-    BUITENLANDSEPLAATSEINDE DATE,
-    BUITENLANDSEREGIOEINDE DATE,
-    DATUMEINDE DATE,
-    GEMEENTEEINDE DATE,
-    LANDOFGEBIEDEINDE DATE,
-    OMSCHRIJVINGLOCATIEEINDE DATE,
-    REDENEINDE DATE
+CREATE TABLE ontbinding_huwelijk_geregistreerd_partnerschap (
+    ontbinding_huwelijk_geregistreerd_partnerschap_id INTEGER PRIMARY KEY,
+    buitenlandse_plaats_einde VARCHAR(40),
+    buitenlandse_regio_einde VARCHAR(35),
+    datum_einde DATE,
+    gemeente_einde VARCHAR(80),
+    land_of_gebied_einde VARCHAR(255),
+    omschrijving_locatie_einde VARCHAR(40),
+    reden_einde VARCHAR(255)
 );
 
-CREATE TABLE SLUITINGOFAANGAANHUWELIJKOFGEREGISTREERDPARTNERSCHAP (
-    SLUITINGOFAANGAANHUWELIJKOFGEREGISTREERDPARTNERSCHAP_ID INTEGER PRIMARY KEY,
-    BUITENLANDSEPLAATSAANVANG VARCHAR(255),
-    BUITENLANDSEREGIOAANVANG VARCHAR(255),
-    DATUMAANVANG DATE,
-    GEMEENTEAANVANG VARCHAR(80),
-    LANDOFGEBIEDAANVANG VARCHAR(255),
-    OMSCHRIJVINGLOCATIEAANVANG VARCHAR(255)
+CREATE TABLE openbare_ruimte (
+    openbare_ruimte_id INTEGER PRIMARY KEY,
+    begin_geldigheid DATE,
+    datum_einde DATE,
+    datum_ingang DATE,
+    documentdatum TIMESTAMP,
+    documentnummer INTEGER,
+    eind_geldigheid DATE,
+    geconstateerd BOOLEAN,
+    geometrie GEOMETRY,
+    huisnummerrange_even_en_oneven_nummers VARCHAR(11),
+    huisnummerrange_even_nummers VARCHAR(11),
+    huisnummerrange_oneven_nummers VARCHAR(11),
+    identificatie TEXT,
+    label_naam VARCHAR(80),
+    naam_openbareruimte VARCHAR(80),
+    status VARCHAR(255),
+    straatcode VARCHAR(80),
+    straatnaam VARCHAR(24),
+    type_openbareruimte VARCHAR(255),
+    versie INTEGER,
+    wegsegment GEOMETRY
 );
 
-CREATE TABLE OPENBARERUIMTE (
-    OPENBARERUIMTE_ID INTEGER PRIMARY KEY,
-    BEGINGELDIGHEID VARCHAR(255),
-    DATUMEINDE DATE,
-    DATUMINGANG DATE,
-    DOCUMENTDATUM DATE,
-    DOCUMENTNUMMER INTEGER,
-    EINDGELDIGHEID DATE,
-    GECONSTATEERD BOOLEAN,
-    GEOMETRIE GEOMETRY,
-    HUISNUMMERRANGE_EVEN_EN_ONEVEN_NUMMERS VARCHAR(255),
-    HUISNUMMERRANGE_EVEN_NUMMERS VARCHAR(255),
-    HUISNUMMERRANGE_ONEVEN_NUMMERS VARCHAR(255),
-    IDENTIFICATIE VARCHAR(255),
-    LABELNAAM VARCHAR(80),
-    NAAMOPENBARERUIMTE VARCHAR(80),
-    STATUS VARCHAR(255),
-    STRAATCODE VARCHAR(80),
-    STRAATNAAM VARCHAR(255),
-    TYPEOPENBARERUIMTE VARCHAR(255),
-    VERSIE INTEGER,
-    WEGSEGMENT VARCHAR(255)
+CREATE TABLE sluiting_of_aangaan_huwelijk_of_geregistreerd_partnerschap (
+    sluiting_of_aangaan_huwelijk_of_geregistreerd_partnerschap_id INTEGER PRIMARY KEY,
+    buitenlandse_plaats_aanvang VARCHAR(40),
+    buitenlandse_regio_aanvang VARCHAR(35),
+    datum_aanvang DATE,
+    gemeente_aanvang VARCHAR(80),
+    land_of_gebied_aanvang VARCHAR(255),
+    omschrijving_locatie_aanvang VARCHAR(40)
 );
 
-CREATE TABLE NUMMERAANDUIDING (
-    NUMMERAANDUIDING_ID INTEGER PRIMARY KEY,
-    BEGINGELDIGHEID VARCHAR(255),
-    DATUMEINDE DATE,
-    DATUMINGANG DATE,
-    DOCUMENTDATUM DATE,
-    DOCUMENTNUMMER INTEGER,
-    EINDEGELDIGHEID DATE,
-    GECONSTATEERD BOOLEAN,
-    GEOMETRIE GEOMETRY,
-    HUISLETTER VARCHAR(255),
-    HUISNUMMER VARCHAR(255),
-    HUISNUMMERTOEVOEGING VARCHAR(255),
-    IDENTIFICATIE VARCHAR(255),
-    LIGT_AAN_OPENBARERUIMTE_ID INTEGER,
-    POSTCODE VARCHAR(255),
-    STATUS VARCHAR(255),
-    TYPEADRESSEERBAAROBJECT VARCHAR(255),
-    VERSIE INTEGER
+CREATE TABLE nummeraanduiding (
+    nummeraanduiding_id INTEGER PRIMARY KEY,
+    begin_geldigheid DATE,
+    datum_einde DATE,
+    datum_ingang DATE,
+    documentdatum DATE,
+    documentnummer INTEGER,
+    einde_geldigheid DATE,
+    geconstateerd BOOLEAN,
+    geometrie GEOMETRY,
+    huisletter VARCHAR(1),
+    huisnummer INTEGER,
+    huisnummertoevoeging VARCHAR(4),
+    identificatie TEXT,
+    ligt_aan_openbare_ruimte_id INTEGER,
+    postcode VARCHAR(6),
+    status VARCHAR(255),
+    type_adresseerbaar_object VARCHAR(255),
+    versie INTEGER
 );
 
-CREATE TABLE HUISHOUDEN (
-    HUISHOUDEN_ID INTEGER PRIMARY KEY,
-    HEEFT_ALS_ADRES_NUMMERAANDUIDING_ID INTEGER,
-    SOORT VARCHAR(255)
+CREATE TABLE huishouden (
+    huishouden_id INTEGER PRIMARY KEY,
+    heeft_als_adres_nummeraanduiding_id INTEGER,
+    soort VARCHAR(255)
 );
 
-CREATE TABLE NATUURLIJKPERSOON (
-    NATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    AANDUIDINGNAAMGEBRUIK VARCHAR(50),
-    AANHEFAANSCHRIJVING VARCHAR(50),
-    ACADEMISCHETITEL VARCHAR(80),
-    ACHTERNAAM VARCHAR(100),
-    ADELLIJKETITELOFPREDIKAAT VARCHAR(255),
-    ANUMMER VARCHAR(20),
-    BIJZONDERNEDERLANDERSCHAP VARCHAR(50),
-    BURGERSERVICENUMMER VARCHAR(255),
-    DATUMGEBOORTE DATE,
-    DATUMOVERLIJDEN DATE,
-    GEBOORTELAND VARCHAR(255),
-    GEBOORTEPLAATS VARCHAR(200),
-    GESLACHTSAANDUIDING VARCHAR(255),
-    GESLACHTSNAAM VARCHAR(200),
-    GESLACHTSNAAMAANSCHRIJVING VARCHAR(200),
-    HANDLICHTING VARCHAR(50),
-    INDICATIEAFSCHERMINGPERSOONSGEGEVENS BOOLEAN,
-    INDICATIEOVERLEDEN BOOLEAN,
-    LANDOVERLIJDEN VARCHAR(255),
-    MAAKT_ONDERDEEL_UIT_VAN_HUISHOUDEN_ID INTEGER,
-    NATIONALITEIT VARCHAR(100),
-    OVERLIJDENSPLAATS VARCHAR(200),
-    VOORLETTERSAANSCHRIJVING VARCHAR(20),
-    VOORNAMEN VARCHAR(200),
-    VOORNAMENAANSCHRIJVING VARCHAR(200),
-    VOORVOEGSELGESLACHTSNAAM VARCHAR(80)
+CREATE TABLE natuurlijk_persoon (
+    natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    aanduiding_naamgebruik VARCHAR(50),
+    aanhef_aanschrijving VARCHAR(50),
+    academische_titel VARCHAR(80),
+    achternaam VARCHAR(100),
+    adellijke_titel_of_predikaat VARCHAR(255),
+    anummer VARCHAR(20),
+    bijzonder_nederlanderschap VARCHAR(50),
+    burgerservicenummer VARCHAR(9),
+    datum_geboorte CHAR(8),
+    datum_overlijden CHAR(8),
+    geboorteland VARCHAR(255),
+    geboorteplaats VARCHAR(200),
+    geslachtsaanduiding VARCHAR(1),
+    geslachtsnaam VARCHAR(200),
+    geslachtsnaam_aanschrijving VARCHAR(200),
+    handlichting VARCHAR(50),
+    indicatie_afscherming_persoonsgegevens BOOLEAN,
+    indicatie_overleden BOOLEAN,
+    land_overlijden VARCHAR(255),
+    maakt_onderdeel_uit_van_huishouden_id INTEGER,
+    nationaliteit VARCHAR(100),
+    overlijdensplaats VARCHAR(200),
+    voorletters_aanschrijving VARCHAR(20),
+    voornamen VARCHAR(200),
+    voornamen_aanschrijving VARCHAR(200),
+    voorvoegsel_geslachtsnaam VARCHAR(80)
 );
 
-CREATE TABLE INGESCHREVENPERSOON (
-    NATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    ADRESHERKOMST VARCHAR(255),
-    ANUMMER VARCHAR(20),
-    BESCHRIJVINGLOCATIE VARCHAR(200),
-    BUITENLANDSREISDOCUMENT VARCHAR(80),
-    BURGERLIJKESTAAT VARCHAR(255),
-    DATUMBEGINGELDIGHEIDVERBLIJFPLAATS DATE,
-    DATUMEINDEGELDIGHEIDVERBLIJFSPLAATS DATE,
-    DATUMINSCHRIJVINGGEMEENTE DATE,
-    DATUMOPSCHORTINGBIJHOUDING DATE,
-    DATUMVERTREKUITNEDERLAND DATE,
-    DATUMVESTIGINGNEDERLAND DATE,
-    GEMEENTEVANINSCHRIJVING VARCHAR(80),
-    GEZINSRELATIE VARCHAR(255),
-    HEEFT_ALS_ADRES_NUMMERAANDUIDING_ID INTEGER,
-    INDICATIEGEHEIM BOOLEAN,
-    INGEZETENE BOOLEAN,
-    LANDWAARNAARVERTROKKEN VARCHAR(255),
-    LANDWAARVANDAANINGESCHREVEN VARCHAR(255),
-    OUDER1 VARCHAR(255),
-    OUDER2 VARCHAR(255),
-    OUDER_1_INGESCHREVENPERSOON_ID INTEGER,
-    OUDER_2_INGESCHREVENPERSOON_ID INTEGER,
-    PARTNERID VARCHAR(255),
-    REDENEINDEBEWONING DATE,
-    REDENOPSCHORTINGBIJHOUDING VARCHAR(200),
-    SIGNALERINGREISDOCUMENT BOOLEAN,
-    VERBLIJFSTITEL VARCHAR(255)
+CREATE TABLE client (
+    natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    code VARCHAR(80),
+    gezagsdrager_gekend BOOLEAN,
+    juridische_status VARCHAR(80),
+    maakt_onderdeel_uit_van_huishouden_id INTEGER,
+    wettelijke_vertegenwoordiging VARCHAR(80)
 );
 
-CREATE TABLE CLIENT (
-    NATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    CODE VARCHAR(80),
-    GEZAGSDRAGERGEKEND BOOLEAN,
-    JURIDISCHESTATUS VARCHAR(80),
-    MAAKT_ONDERDEEL_UIT_VAN_HUISHOUDEN_ID INTEGER,
-    WETTELIJKEVERTEGENWOORDIGING VARCHAR(80)
+CREATE TABLE ingeschreven_persoon (
+    natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    adres_herkomst VARCHAR(1),
+    anummer VARCHAR(20),
+    beschrijving_locatie VARCHAR(200),
+    buitenlands_reisdocument VARCHAR(80),
+    burgerlijke_staat INTEGER,
+    datum_begin_geldigheid_verblijfplaats DATE,
+    datum_einde_geldigheid_verblijfsplaats DATE,
+    datum_inschrijving_gemeente DATE,
+    datum_opschorting_bijhouding DATE,
+    datum_vertrek_uit_nederland CHAR(8),
+    datum_vestiging_nederland CHAR(8),
+    gemeente_van_inschrijving VARCHAR(80),
+    gezinsrelatie VARCHAR(255),
+    heeft_als_adres_nummeraanduiding_id INTEGER,
+    indicatie_geheim BOOLEAN,
+    ingezetene BOOLEAN,
+    land_waarnaar_vertrokken VARCHAR(255),
+    land_waarvandaan_ingeschreven VARCHAR(255),
+    ouder1 VARCHAR(40),
+    ouder2 VARCHAR(40),
+    ouder_1_ingeschreven_persoon_id INTEGER,
+    ouder_2_ingeschreven_persoon_id INTEGER,
+    partner_id VARCHAR(40),
+    reden_einde_bewoning VARCHAR(200),
+    reden_opschorting_bijhouding VARCHAR(200),
+    signalering_reisdocument BOOLEAN,
+    verblijfstitel VARCHAR(255)
 );
 
-ALTER TABLE CLIENT ADD CONSTRAINT FK_CLIENT_GEN_INGESCHREVENPERSOON FOREIGN KEY (NATUURLIJKPERSOON_ID) REFERENCES INGESCHREVENPERSOON (NATUURLIJKPERSOON_ID);
--- Generalization to INGESCHREVENPERSOON
+ALTER TABLE client ADD CONSTRAINT fk_client_gen_ingeschreven_persoon FOREIGN KEY (natuurlijk_persoon_id) REFERENCES ingeschreven_persoon (natuurlijk_persoon_id);
+-- Generalization to ingeschreven_persoon
 
-ALTER TABLE INGESCHREVENPERSOON ADD CONSTRAINT FK_INGESCHREVENPERSOON_GEN_NATUURLIJKPERSOON FOREIGN KEY (NATUURLIJKPERSOON_ID) REFERENCES NATUURLIJKPERSOON (NATUURLIJKPERSOON_ID);
--- Generalization to NATUURLIJKPERSOON
+ALTER TABLE ingeschreven_persoon ADD CONSTRAINT fk_ingeschreven_persoon_gen_natuurlijk_persoon FOREIGN KEY (natuurlijk_persoon_id) REFERENCES natuurlijk_persoon (natuurlijk_persoon_id);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE HUISHOUDEN ADD CONSTRAINT FK_HUISHOUDEN_HEEFT_ALS_ADRES FOREIGN KEY (HEEFT_ALS_ADRES_NUMMERAANDUIDING_ID) REFERENCES NUMMERAANDUIDING (NUMMERAANDUIDING_ID);
--- HEEFT_ALS_ADRES (0..* to 1, Connector_ID: 931)
+ALTER TABLE ingeschreven_persoon ADD CONSTRAINT fk_ingeschreven_persoon_ouder_1 FOREIGN KEY (ouder_1_ingeschreven_persoon_id) REFERENCES ingeschreven_persoon (natuurlijk_persoon_id);
+-- ouder_1 (1 to 1, Connector_ID: 10948)
 
-ALTER TABLE CLIENT ADD CONSTRAINT FK_CLIENT_MAAKT_ONDERDEEL_UIT_VAN FOREIGN KEY (MAAKT_ONDERDEEL_UIT_VAN_HUISHOUDEN_ID) REFERENCES HUISHOUDEN (HUISHOUDEN_ID);
--- MAAKT_ONDERDEEL_UIT_VAN (0..* to 1, Connector_ID: 949)
+ALTER TABLE ingeschreven_persoon ADD CONSTRAINT fk_ingeschreven_persoon_ouder_2 FOREIGN KEY (ouder_2_ingeschreven_persoon_id) REFERENCES ingeschreven_persoon (natuurlijk_persoon_id);
+-- ouder_2 (1 to 1, Connector_ID: 10949)
 
-ALTER TABLE INGESCHREVENPERSOON ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_1 FOREIGN KEY (OUDER_1_INGESCHREVENPERSOON_ID) REFERENCES NATUURLIJKPERSOON (NATUURLIJKPERSOON_ID);
--- OUDER_1 (1 to 1, Connector_ID: 1871)
+ALTER TABLE ingeschreven_persoon ADD CONSTRAINT fk_ingeschreven_persoon_heeft_als_adres FOREIGN KEY (heeft_als_adres_nummeraanduiding_id) REFERENCES nummeraanduiding (nummeraanduiding_id);
+-- heeft_als_adres (0..* to 0..1, Connector_ID: 11129)
 
-ALTER TABLE INGESCHREVENPERSOON ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_2 FOREIGN KEY (OUDER_2_INGESCHREVENPERSOON_ID) REFERENCES NATUURLIJKPERSOON (NATUURLIJKPERSOON_ID);
--- OUDER_2 (1 to 1, Connector_ID: 1873)
+ALTER TABLE nummeraanduiding ADD CONSTRAINT fk_nummeraanduiding_ligt_aan FOREIGN KEY (ligt_aan_openbare_ruimte_id) REFERENCES openbare_ruimte (openbare_ruimte_id);
+-- ligt_aan (0..* to 1, Connector_ID: 11135)
 
-ALTER TABLE NATUURLIJKPERSOON ADD CONSTRAINT FK_NATUURLIJKPERSOON_MAAKT_ONDERDEEL_UIT_VAN FOREIGN KEY (MAAKT_ONDERDEEL_UIT_VAN_HUISHOUDEN_ID) REFERENCES HUISHOUDEN (HUISHOUDEN_ID);
--- MAAKT_ONDERDEEL_UIT_VAN (1..* to 0..1, Connector_ID: 1889)
+ALTER TABLE natuurlijk_persoon ADD CONSTRAINT fk_natuurlijk_persoon_maakt_onderdeel_uit_van FOREIGN KEY (maakt_onderdeel_uit_van_huishouden_id) REFERENCES huishouden (huishouden_id);
+-- maakt_onderdeel_uit_van (1..* to 0..1, Connector_ID: 11726)
 
-ALTER TABLE INGESCHREVENPERSOON ADD CONSTRAINT FK_INGESCHREVENPERSOON_HEEFT_ALS_ADRES FOREIGN KEY (HEEFT_ALS_ADRES_NUMMERAANDUIDING_ID) REFERENCES NUMMERAANDUIDING (NUMMERAANDUIDING_ID);
--- HEEFT_ALS_ADRES (0..* to 0..1, Connector_ID: 2273)
+ALTER TABLE huishouden ADD CONSTRAINT fk_huishouden_heeft_als_adres FOREIGN KEY (heeft_als_adres_nummeraanduiding_id) REFERENCES nummeraanduiding (nummeraanduiding_id);
+-- heeft_als_adres (0..* to 1, Connector_ID: 11729)
 
-ALTER TABLE NUMMERAANDUIDING ADD CONSTRAINT FK_NUMMERAANDUIDING_LIGT_AAN FOREIGN KEY (LIGT_AAN_OPENBARERUIMTE_ID) REFERENCES OPENBARERUIMTE (OPENBARERUIMTE_ID);
--- LIGT_AAN (0..* to 1, Connector_ID: 2281)
+ALTER TABLE client ADD CONSTRAINT fk_client_maakt_onderdeel_uit_van FOREIGN KEY (maakt_onderdeel_uit_van_huishouden_id) REFERENCES huishouden (huishouden_id);
+-- maakt_onderdeel_uit_van (0..* to 1, Connector_ID: 11740)
 

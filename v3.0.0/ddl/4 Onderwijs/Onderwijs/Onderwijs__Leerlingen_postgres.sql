@@ -1,218 +1,218 @@
-CREATE TABLE KP_SCHL_ONDRWJSSRT (
-    KP_SCHL_ONDRWJSSRT_ID INTEGER PRIMARY KEY,
-    SCHOOL_ID INTEGER,
-    ONDERWIJSSOORT_ID INTEGER
+CREATE TABLE boolean_enum (
+    boolean_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE VASTGOEDOBJECT (
-    VASTGOEDOBJECT_ID INTEGER PRIMARY KEY,
-    AANTALETAGES INTEGER,
-    AANTALPARKEERPLAATSEN INTEGER,
-    AANTALRIOLERINGEN INTEGER,
-    ADRESAANDUIDING VARCHAR(255),
-    AFGEKOCHTEERFPACHT_ENUM_ID INTEGER,
-    AFGESPROKENCONDITIESCORE VARCHAR(255),
-    AFKOOPWAARDE VARCHAR(255),
-    ASBESTRAPPORTAGEAANWEZIG_ENUM_ID INTEGER,
-    BEDRAGAANKOOP DECIMAL(10,2),
-    BESTEMMINGSPLAN VARCHAR(200),
-    BOEKWAARDE VARCHAR(255),
-    BOUWJAAR INTEGER,
-    BOUWWERK VARCHAR(80),
-    BOVENLIGGENDNIVEAU VARCHAR(80),
-    BOVENLIGGENDNIVEAUCODE VARCHAR(20),
-    BRUTOVLOEROPPERVLAKTE INTEGER,
-    CO2UITSTOOT INTEGER,
-    CONDITIESCORE VARCHAR(255),
-    DATUMAFSTOTEN DATE,
-    DATUMBEREKENINGOPPERVLAK DATE,
-    DATUMEIGENDOM DATE,
-    DATUMVERKOOP DATE,
-    DEELPORTEFEUILLE VARCHAR(80),
-    ENERGIEKOSTEN DECIMAL(10,2),
-    ENERGIELABEL VARCHAR(255),
-    ENERGIEVERBRUIK INTEGER,
-    FISCALEWAARDE VARCHAR(255),
-    FOTO VARCHAR(255),
-    GEARCHIVEERD_ENUM_ID INTEGER,
-    HERBOUWWAARDE VARCHAR(255),
-    HOOFDSTUK VARCHAR(80),
-    IDENTIFICATIE VARCHAR(80),
-    JAARLAATSTERENOVATIE VARCHAR(255),
-    KOSTENPLAATS DECIMAL(10,2),
-    LOCATIE VARCHAR(255),
-    MARKTWAARDE VARCHAR(255),
-    MONUMENT VARCHAR(255),
-    NAAM VARCHAR(80),
-    OBJECTSTATUS VARCHAR(255),
-    OBJECTSTATUSCODE VARCHAR(255),
-    OBJECTTYPE VARCHAR(80),
-    OBJECTTYPECODE VARCHAR(255),
-    OMSCHRIJVING VARCHAR(80),
-    ONDERHOUDSCATEGORIE VARCHAR(80),
-    OPPERVLAKTEKANTOOR INTEGER,
-    PORTEFEUILLE VARCHAR(80),
-    PORTEFEUILLECODE VARCHAR(255),
-    PROVINCIE VARCHAR(255),
-    TOELICHTING TEXT,
-    VERHUURBAARVLOEROPPERVLAK INTEGER,
-    VERKOOPBAARHEID VARCHAR(80),
-    VERKOOPBEDRAG DECIMAL(10,2),
-    VERZEKERDEWAARDE VARCHAR(255),
-    WAARDEGROND VARCHAR(255),
-    WAARDEOPSTAL VARCHAR(255),
-    WIJK VARCHAR(255),
-    WOZWAARDE VARCHAR(255)
-);
-
-CREATE TABLE KP_SCHL_ONDRWJSLPBN (
-    KP_SCHL_ONDRWJSLPBN_ID INTEGER PRIMARY KEY,
-    SCHOOL_ID INTEGER,
-    ONDERWIJSLOOPBAAN_ID INTEGER
-);
-
-CREATE TABLE LEERJAAR (
-    LEERJAAR_ID INTEGER PRIMARY KEY,
-    JAAREINDE DATE,
-    JAARSTART DATE
-);
-
-CREATE TABLE UITSCHRIJVING (
-    UITSCHRIJVING_ID INTEGER PRIMARY KEY,
-    DATUM DATE,
-    DIPLOMABEHAALD_ENUM_ID INTEGER
-);
-
-CREATE TABLE LEERLING (
-    LEERLING_ID INTEGER PRIMARY KEY,
-    HEEFT_INSCHRIJVING_ID INTEGER,
-    HEEFT_ONDERWIJSLOOPBAAN_ID INTEGER,
-    HEEFT_STARTKWALIFICATIE_ID INTEGER,
-    HEEFT_UITSCHRIJVING_ID INTEGER,
-    KWETSBAREJONGERE_ENUM_ID INTEGER
-);
-
-CREATE TABLE ONDERWIJSSOORT (
-    ONDERWIJSSOORT_ID INTEGER PRIMARY KEY,
-    OMSCHRIJVING VARCHAR(80),
-    ONDERWIJSTYPE_ENUM_ID INTEGER
-);
-
-CREATE TABLE LOOPBAANSTAP (
-    LOOPBAANSTAP_ID INTEGER PRIMARY KEY,
-    KLAS INTEGER,
-    ONDERWIJSTYPE_ENUM_ID INTEGER,
-    SCHOOLJAAR VARCHAR(255)
-);
-
-CREATE TABLE ONDERWIJSLOOPBAAN (
-    ONDERWIJSLOOPBAAN_ID INTEGER PRIMARY KEY,
-    LOOPBAANSTAP_ID INTEGER
-);
-
-CREATE TABLE SCHOOL (
-    SCHOOL_ID INTEGER PRIMARY KEY,
-    HEEFT_UITSCHRIJVING_ID INTEGER,
-    NAAM VARCHAR(200),
-    SCHOOL_HEEFT_LOCATIE_ID INTEGER
-);
-
-CREATE TABLE LOCATIE (
-    VASTGOEDOBJECT_ID INTEGER PRIMARY KEY,
-    ADRES VARCHAR(255)
-);
-
-CREATE TABLE BOOLEAN_ENUM (
-    BOOLEAN_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO BOOLEAN_ENUM (BOOLEAN_ENUM_ID, VALUE) VALUES
+INSERT INTO boolean_enum (boolean_enum_id, value) VALUES
     (1, 'JA'),
     (2, 'LEEG'),
     (3, 'NEE'),
     (4, 'ONBEKEND');
 
-CREATE TABLE ONDERWIJSTYPE_ENUM (
-    ONDERWIJSTYPE_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE inschrijving (
+    inschrijving_id INTEGER PRIMARY KEY,
+    datum DATE,
+    heeft_leerling_id INTEGER,
+    heeft_school_id INTEGER
 );
 
-INSERT INTO ONDERWIJSTYPE_ENUM (ONDERWIJSTYPE_ENUM_ID, VALUE) VALUES
+CREATE TABLE kp_schl_ondrwjslpbn (
+    kp_schl_ondrwjslpbn_id INTEGER PRIMARY KEY,
+    school_id INTEGER,
+    onderwijsloopbaan_id INTEGER
+);
+
+CREATE TABLE kp_schl_ondrwjssrt (
+    kp_schl_ondrwjssrt_id INTEGER PRIMARY KEY,
+    school_id INTEGER,
+    onderwijssoort_id INTEGER
+);
+
+CREATE TABLE leerjaar (
+    leerjaar_id INTEGER PRIMARY KEY,
+    jaar_einde INTEGER,
+    jaar_start INTEGER
+);
+
+CREATE TABLE leerling (
+    leerling_id INTEGER PRIMARY KEY,
+    heeft_startkwalificatie_id INTEGER,
+    kwetsbare_jongere_enum_id INTEGER
+);
+
+CREATE TABLE locatie (
+    vastgoedobject_id INTEGER PRIMARY KEY,
+    adres VARCHAR(255),
+    school_heeft_school_id INTEGER
+);
+
+CREATE TABLE loopbaanstap (
+    loopbaanstap_id INTEGER PRIMARY KEY,
+    klas INTEGER,
+    onderwijsloopbaan_id INTEGER,
+    onderwijstype_enum_id INTEGER,
+    schooljaar VARCHAR(255)
+);
+
+CREATE TABLE onderwijsloopbaan (
+    onderwijsloopbaan_id INTEGER PRIMARY KEY,
+    heeft_leerling_id INTEGER
+);
+
+CREATE TABLE onderwijssoort (
+    onderwijssoort_id INTEGER PRIMARY KEY,
+    omschrijving VARCHAR(80),
+    onderwijstype_enum_id INTEGER
+);
+
+CREATE TABLE onderwijstype_enum (
+    onderwijstype_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
+);
+
+INSERT INTO onderwijstype_enum (onderwijstype_enum_id, value) VALUES
     (1, 'HAVO'),
     (2, 'VMBO_B'),
     (3, 'VMBO_K'),
     (4, 'VMBO_T'),
     (5, 'VWO');
 
-CREATE TABLE INSCHRIJVING (
-    INSCHRIJVING_ID INTEGER PRIMARY KEY,
-    DATUM DATE,
-    HEEFT_SCHOOL_ID INTEGER
+CREATE TABLE school (
+    school_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE STARTKWALIFICATIE (
-    STARTKWALIFICATIE_ID INTEGER PRIMARY KEY,
-    DATUMBEHAALD DATE
+CREATE TABLE startkwalificatie (
+    startkwalificatie_id INTEGER PRIMARY KEY,
+    datum_behaald DATE
 );
 
-ALTER TABLE LOCATIE ADD CONSTRAINT FK_LOCATIE_GEN_VASTGOEDOBJECT FOREIGN KEY (VASTGOEDOBJECT_ID) REFERENCES VASTGOEDOBJECT (VASTGOEDOBJECT_ID);
--- Generalization to VASTGOEDOBJECT
+CREATE TABLE uitschrijving (
+    uitschrijving_id INTEGER PRIMARY KEY,
+    datum DATE,
+    diploma_behaald_enum_id INTEGER,
+    heeft_leerling_id INTEGER,
+    heeft_school_id INTEGER
+);
 
-ALTER TABLE KP_SCHL_ONDRWJSSRT ADD CONSTRAINT FK_KP_SCHL_ONDRWJSSRT_1 FOREIGN KEY (SCHOOL_ID) REFERENCES SCHOOL (SCHOOL_ID);
--- SCHOOL (many-to-many junction, Connector_ID: 1210)
+CREATE TABLE vastgoedobject (
+    vastgoedobject_id INTEGER PRIMARY KEY,
+    aantal_etages INTEGER,
+    aantal_parkeerplaatsen INTEGER,
+    aantal_rioleringen INTEGER,
+    adresaanduiding VARCHAR(255),
+    afgekochte_erfpacht_enum_id INTEGER,
+    afgesproken_conditiescore VARCHAR(255),
+    afkoopwaarde DECIMAL(10,2),
+    asbestrapportage_aanwezig_enum_id INTEGER,
+    bedrag_aankoop DECIMAL(10,2),
+    bestemmingsplan VARCHAR(200),
+    boekwaarde DECIMAL(10,2),
+    bouwjaar INTEGER,
+    bouwwerk VARCHAR(80),
+    bovenliggend_niveau VARCHAR(80),
+    bovenliggend_niveaucode VARCHAR(20),
+    bruto_vloeroppervlakte INTEGER,
+    co2_uitstoot INTEGER,
+    conditiescore VARCHAR(255),
+    datum_afstoten DATE,
+    datum_berekening_oppervlak DATE,
+    datum_eigendom DATE,
+    datum_verkoop DATE,
+    deelportefeuille VARCHAR(80),
+    energiekosten DECIMAL(10,2),
+    energielabel VARCHAR(255),
+    energieverbruik INTEGER,
+    fiscale_waarde DECIMAL(10,2),
+    foto BYTEA,
+    gearchiveerd_enum_id INTEGER,
+    herbouwwaarde DECIMAL(10,2),
+    hoofdstuk VARCHAR(80),
+    identificatie VARCHAR(80),
+    jaar_laatste_renovatie INTEGER,
+    kostenplaats VARCHAR(80),
+    locatie GEOMETRY,
+    marktwaarde DECIMAL(10,2),
+    monument VARCHAR(255),
+    naam VARCHAR(80),
+    objectstatus VARCHAR(40),
+    objectstatuscode VARCHAR(40),
+    objecttype VARCHAR(80),
+    objecttypecode VARCHAR(40),
+    omschrijving VARCHAR(80),
+    onderhoudscategorie VARCHAR(80),
+    oppervlakte_kantoor INTEGER,
+    portefeuille VARCHAR(80),
+    portefeuillecode VARCHAR(40),
+    provincie VARCHAR(255),
+    toelichting TEXT,
+    verhuurbaar_vloeroppervlak INTEGER,
+    verkoopbaarheid VARCHAR(80),
+    verkoopbedrag DECIMAL(10,2),
+    verzekerde_waarde DECIMAL(10,2),
+    waarde_grond DECIMAL(10,2),
+    waarde_opstal DECIMAL(10,2),
+    wijk VARCHAR(255),
+    woz_waarde DECIMAL(10,2)
+);
 
-ALTER TABLE KP_SCHL_ONDRWJSSRT ADD CONSTRAINT FK_KP_SCHL_ONDRWJSSRT_2 FOREIGN KEY (ONDERWIJSSOORT_ID) REFERENCES ONDERWIJSSOORT (ONDERWIJSSOORT_ID);
--- ONDERWIJSSOORT (many-to-many junction, Connector_ID: 1210)
+ALTER TABLE locatie ADD CONSTRAINT fk_locatie_gen_vastgoedobject FOREIGN KEY (vastgoedobject_id) REFERENCES vastgoedobject (vastgoedobject_id);
+-- Generalization to vastgoedobject
 
-ALTER TABLE KP_SCHL_ONDRWJSLPBN ADD CONSTRAINT FK_KP_SCHL_ONDRWJSLPBN_1 FOREIGN KEY (SCHOOL_ID) REFERENCES SCHOOL (SCHOOL_ID);
--- SCHOOL (many-to-many junction, Connector_ID: 1211)
+ALTER TABLE kp_schl_ondrwjssrt ADD CONSTRAINT fk_kp_schl_ondrwjssrt_1 FOREIGN KEY (school_id) REFERENCES school (school_id);
+-- school (many-to-many junction, Connector_ID: 12142)
 
-ALTER TABLE KP_SCHL_ONDRWJSLPBN ADD CONSTRAINT FK_KP_SCHL_ONDRWJSLPBN_2 FOREIGN KEY (ONDERWIJSLOOPBAAN_ID) REFERENCES ONDERWIJSLOOPBAAN (ONDERWIJSLOOPBAAN_ID);
--- ONDERWIJSLOOPBAAN (many-to-many junction, Connector_ID: 1211)
+ALTER TABLE kp_schl_ondrwjssrt ADD CONSTRAINT fk_kp_schl_ondrwjssrt_2 FOREIGN KEY (onderwijssoort_id) REFERENCES onderwijssoort (onderwijssoort_id);
+-- onderwijssoort (many-to-many junction, Connector_ID: 12142)
 
-ALTER TABLE SCHOOL ADD CONSTRAINT FK_SCHOOL_HEEFT FOREIGN KEY (HEEFT_UITSCHRIJVING_ID) REFERENCES UITSCHRIJVING (UITSCHRIJVING_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1206)
+ALTER TABLE kp_schl_ondrwjslpbn ADD CONSTRAINT fk_kp_schl_ondrwjslpbn_1 FOREIGN KEY (school_id) REFERENCES school (school_id);
+-- school (many-to-many junction, Connector_ID: 12143)
 
-ALTER TABLE ONDERWIJSLOOPBAAN ADD CONSTRAINT FK_ONDERWIJSLOOPBAAN_LOOPBAANSTAP FOREIGN KEY (LOOPBAANSTAP_ID) REFERENCES LOOPBAANSTAP (LOOPBAANSTAP_ID);
--- unnamed (1 to 0..*, Connector_ID: 1212)
+ALTER TABLE kp_schl_ondrwjslpbn ADD CONSTRAINT fk_kp_schl_ondrwjslpbn_2 FOREIGN KEY (onderwijsloopbaan_id) REFERENCES onderwijsloopbaan (onderwijsloopbaan_id);
+-- onderwijsloopbaan (many-to-many junction, Connector_ID: 12143)
 
-ALTER TABLE SCHOOL ADD CONSTRAINT FK_SCHOOL_SCHOOL_HEEFT FOREIGN KEY (SCHOOL_HEEFT_LOCATIE_ID) REFERENCES VASTGOEDOBJECT (VASTGOEDOBJECT_ID);
--- SCHOOL_HEEFT (0..1 to 1..*, Connector_ID: 1213)
+ALTER TABLE uitschrijving ADD CONSTRAINT fk_uitschrijving_heeft FOREIGN KEY (heeft_school_id) REFERENCES school (school_id);
+-- heeft (1 to 0..*, Connector_ID: 12138)
 
-ALTER TABLE LEERLING ADD CONSTRAINT FK_LEERLING_HEEFT FOREIGN KEY (HEEFT_UITSCHRIJVING_ID) REFERENCES UITSCHRIJVING (UITSCHRIJVING_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1215)
+ALTER TABLE loopbaanstap ADD CONSTRAINT fk_loopbaanstap_onderwijsloopbaan FOREIGN KEY (onderwijsloopbaan_id) REFERENCES onderwijsloopbaan (onderwijsloopbaan_id);
+-- unnamed (1 to 0..*, Connector_ID: 12144)
 
-ALTER TABLE LEERLING ADD CONSTRAINT FK_LEERLING_HEEFT_2 FOREIGN KEY (HEEFT_ONDERWIJSLOOPBAAN_ID) REFERENCES ONDERWIJSLOOPBAAN (ONDERWIJSLOOPBAAN_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1216)
+ALTER TABLE locatie ADD CONSTRAINT fk_locatie_school_heeft FOREIGN KEY (school_heeft_school_id) REFERENCES school (school_id);
+-- school_heeft (0..1 to 1..*, Connector_ID: 12145)
 
-ALTER TABLE LEERLING ADD CONSTRAINT FK_LEERLING_HEEFT_3 FOREIGN KEY (HEEFT_STARTKWALIFICATIE_ID) REFERENCES STARTKWALIFICATIE (STARTKWALIFICATIE_ID);
--- HEEFT (1 to 0..1, Connector_ID: 1217)
+ALTER TABLE uitschrijving ADD CONSTRAINT fk_uitschrijving_heeft_2 FOREIGN KEY (heeft_leerling_id) REFERENCES leerling (leerling_id);
+-- heeft (1 to 0..*, Connector_ID: 12147)
 
-ALTER TABLE LEERLING ADD CONSTRAINT FK_LEERLING_HEEFT_4 FOREIGN KEY (HEEFT_INSCHRIJVING_ID) REFERENCES INSCHRIJVING (INSCHRIJVING_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1219)
+ALTER TABLE onderwijsloopbaan ADD CONSTRAINT fk_onderwijsloopbaan_heeft FOREIGN KEY (heeft_leerling_id) REFERENCES leerling (leerling_id);
+-- heeft (1 to 0..*, Connector_ID: 12148)
 
-ALTER TABLE INSCHRIJVING ADD CONSTRAINT FK_INSCHRIJVING_HEEFT FOREIGN KEY (HEEFT_SCHOOL_ID) REFERENCES SCHOOL (SCHOOL_ID);
--- HEEFT (0..* to 1, Connector_ID: 1220)
+ALTER TABLE leerling ADD CONSTRAINT fk_leerling_heeft FOREIGN KEY (heeft_startkwalificatie_id) REFERENCES startkwalificatie (startkwalificatie_id);
+-- heeft (1 to 0..1, Connector_ID: 12149)
 
-ALTER TABLE LEERLING ADD CONSTRAINT FK_LEERLING_KWETSBAREJONGERE_ENUM_ID FOREIGN KEY (KWETSBAREJONGERE_ENUM_ID) REFERENCES BOOLEAN_ENUM (BOOLEAN_ENUM_ID);
--- KWETSBAREJONGERE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE inschrijving ADD CONSTRAINT fk_inschrijving_heeft FOREIGN KEY (heeft_leerling_id) REFERENCES leerling (leerling_id);
+-- heeft (1 to 0..*, Connector_ID: 12151)
 
-ALTER TABLE LOOPBAANSTAP ADD CONSTRAINT FK_LOOPBAANSTAP_ONDERWIJSTYPE_ENUM_ID FOREIGN KEY (ONDERWIJSTYPE_ENUM_ID) REFERENCES ONDERWIJSTYPE_ENUM (ONDERWIJSTYPE_ENUM_ID);
--- ONDERWIJSTYPE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE inschrijving ADD CONSTRAINT fk_inschrijving_heeft_2 FOREIGN KEY (heeft_school_id) REFERENCES school (school_id);
+-- heeft (0..* to 1, Connector_ID: 12152)
 
-ALTER TABLE ONDERWIJSSOORT ADD CONSTRAINT FK_ONDERWIJSSOORT_ONDERWIJSTYPE_ENUM_ID FOREIGN KEY (ONDERWIJSTYPE_ENUM_ID) REFERENCES ONDERWIJSTYPE_ENUM (ONDERWIJSTYPE_ENUM_ID);
--- ONDERWIJSTYPE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE leerling ADD CONSTRAINT fk_leerling_kwetsbare_jongere_enum_id FOREIGN KEY (kwetsbare_jongere_enum_id) REFERENCES boolean_enum (boolean_enum_id);
+-- kwetsbare_jongere_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE UITSCHRIJVING ADD CONSTRAINT FK_UITSCHRIJVING_DIPLOMABEHAALD_ENUM_ID FOREIGN KEY (DIPLOMABEHAALD_ENUM_ID) REFERENCES BOOLEAN_ENUM (BOOLEAN_ENUM_ID);
--- DIPLOMABEHAALD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE loopbaanstap ADD CONSTRAINT fk_loopbaanstap_onderwijstype_enum_id FOREIGN KEY (onderwijstype_enum_id) REFERENCES onderwijstype_enum (onderwijstype_enum_id);
+-- onderwijstype_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE VASTGOEDOBJECT ADD CONSTRAINT FK_VASTGOEDOBJECT_GEARCHIVEERD_ENUM_ID FOREIGN KEY (GEARCHIVEERD_ENUM_ID) REFERENCES BOOLEAN_ENUM (BOOLEAN_ENUM_ID);
--- GEARCHIVEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE onderwijssoort ADD CONSTRAINT fk_onderwijssoort_onderwijstype_enum_id FOREIGN KEY (onderwijstype_enum_id) REFERENCES onderwijstype_enum (onderwijstype_enum_id);
+-- onderwijstype_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE VASTGOEDOBJECT ADD CONSTRAINT FK_VASTGOEDOBJECT_ASBESTRAPPORTAGEAANWEZIG_ENUM_ID FOREIGN KEY (ASBESTRAPPORTAGEAANWEZIG_ENUM_ID) REFERENCES BOOLEAN_ENUM (BOOLEAN_ENUM_ID);
--- ASBESTRAPPORTAGEAANWEZIG_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE uitschrijving ADD CONSTRAINT fk_uitschrijving_diploma_behaald_enum_id FOREIGN KEY (diploma_behaald_enum_id) REFERENCES boolean_enum (boolean_enum_id);
+-- diploma_behaald_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE VASTGOEDOBJECT ADD CONSTRAINT FK_VASTGOEDOBJECT_AFGEKOCHTEERFPACHT_ENUM_ID FOREIGN KEY (AFGEKOCHTEERFPACHT_ENUM_ID) REFERENCES BOOLEAN_ENUM (BOOLEAN_ENUM_ID);
--- AFGEKOCHTEERFPACHT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE vastgoedobject ADD CONSTRAINT fk_vastgoedobject_afgekochte_erfpacht_enum_id FOREIGN KEY (afgekochte_erfpacht_enum_id) REFERENCES boolean_enum (boolean_enum_id);
+-- afgekochte_erfpacht_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE vastgoedobject ADD CONSTRAINT fk_vastgoedobject_asbestrapportage_aanwezig_enum_id FOREIGN KEY (asbestrapportage_aanwezig_enum_id) REFERENCES boolean_enum (boolean_enum_id);
+-- asbestrapportage_aanwezig_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE vastgoedobject ADD CONSTRAINT fk_vastgoedobject_gearchiveerd_enum_id FOREIGN KEY (gearchiveerd_enum_id) REFERENCES boolean_enum (boolean_enum_id);
+-- gearchiveerd_enum_id (1 to 1, Connector_ID: enum_ref)
 

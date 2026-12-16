@@ -1,9 +1,44 @@
-CREATE TABLE `DOELGROEP_ENUM` (
-    `DOELGROEP_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `asielstatushouder` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `digi_d_aangevraagd_enum_id` INT,
+    `emailadres_verblijf_azc` VARCHAR(40),
+    `is_gekoppeld_aan` VARCHAR(40),
+    `land_rijbewijs` VARCHAR(50),
+    `rijbewijs_enum_id` INT,
+    `telefoonnummer_verblijf_azc` VARCHAR(10)
 ) ENGINE=InnoDB;
 
-INSERT INTO `DOELGROEP_ENUM` (`DOELGROEP_ENUM_ID`, VALUE) VALUES
+CREATE TABLE `boolean_enum` (
+    `boolean_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `boolean_enum` (`boolean_enum_id`, value) VALUES
+    (1, 'JA'),
+    (2, 'LEEG'),
+    (3, 'NEE'),
+    (4, 'ONBEKEND');
+
+CREATE TABLE `client` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `code` VARCHAR(80),
+    `gezagsdrager_gekend_enum_id` INT,
+    `juridische_status` VARCHAR(80),
+    `wettelijke_vertegenwoordiging` VARCHAR(80)
+) ENGINE=InnoDB;
+
+CREATE TABLE `clientbegeleider` (
+    `medewerker_id` INT PRIMARY KEY,
+    `begeleiderscode` VARCHAR(20),
+    `maakt_onderdeel_uit_van_team_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `doelgroep_enum` (
+    `doelgroep_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `doelgroep_enum` (`doelgroep_enum_id`, value) VALUES
     (1, 'ASIELSTATUSHOUDER'),
     (2, 'GEESTELIJK_BEDIENAAR'),
     (3, 'GEZINSHERENIGER'),
@@ -12,258 +47,220 @@ INSERT INTO `DOELGROEP_ENUM` (`DOELGROEP_ENUM_ID`, VALUE) VALUES
     (6, 'GEZINSVORMER_MET_ASIELSTATUSHOUDER'),
     (7, 'OVERIG');
 
-CREATE TABLE `NATUURLIJKPERSOON` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `AANDUIDINGNAAMGEBRUIK` VARCHAR(50),
-    `AANHEFAANSCHRIJVING` VARCHAR(50),
-    `ACADEMISCHETITEL` VARCHAR(80),
-    `ACHTERNAAM` VARCHAR(100),
-    `ADELLIJKETITELOFPREDIKAAT` VARCHAR(255),
-    `ANUMMER` VARCHAR(20),
-    `BIJZONDERNEDERLANDERSCHAP` VARCHAR(50),
-    `BURGERSERVICENUMMER` VARCHAR(255),
-    `DATUMGEBOORTE` DATE,
-    `DATUMOVERLIJDEN` DATE,
-    `GEBOORTELAND` VARCHAR(255),
-    `GEBOORTEPLAATS` VARCHAR(200),
-    `GESLACHTSAANDUIDING` VARCHAR(255),
-    `GESLACHTSNAAM` VARCHAR(200),
-    `GESLACHTSNAAMAANSCHRIJVING` VARCHAR(200),
-    `HANDLICHTING` VARCHAR(50),
-    `INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID` INT,
-    `INDICATIEOVERLEDEN_ENUM_ID` INT,
-    `LANDOVERLIJDEN` VARCHAR(255),
-    `NATIONALITEIT` VARCHAR(100),
-    `OVERLIJDENSPLAATS` VARCHAR(200),
-    `VOORLETTERSAANSCHRIJVING` VARCHAR(20),
-    `VOORNAMEN` VARCHAR(200),
-    `VOORNAMENAANSCHRIJVING` VARCHAR(200),
-    `VOORVOEGSELGESLACHTSNAAM` VARCHAR(80)
+CREATE TABLE `gezinsmigrant_en_overige_migrant` (
+    `rechtspersoon_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_CLNTBGLDR_CLNT` (
-    `KP_CLNTBGLDR_CLNT_ID` INT PRIMARY KEY,
-    `CLIENTBEGELEIDER_ID` INT,
-    `CLIENT_ID` INT
+CREATE TABLE `inburgeraar` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `doelgroep` INT,
+    `gedetailleerde_doelgroep_enum_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_CLNT_RLT` (
-    `KP_CLNT_RLT_ID` INT PRIMARY KEY,
-    `CLIENT_ID` INT,
-    `RELATIE_ID` INT
+CREATE TABLE `ingeschreven_persoon` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `adres_herkomst` VARCHAR(1),
+    `anummer` VARCHAR(20),
+    `beschrijving_locatie` VARCHAR(200),
+    `buitenlands_reisdocument` VARCHAR(80),
+    `burgerlijke_staat` INT,
+    `datum_begin_geldigheid_verblijfplaats` DATE,
+    `datum_einde_geldigheid_verblijfsplaats` DATE,
+    `datum_inschrijving_gemeente` DATE,
+    `datum_opschorting_bijhouding` DATE,
+    `datum_vertrek_uit_nederland` CHAR(8),
+    `datum_vestiging_nederland` CHAR(8),
+    `gemeente_van_inschrijving` VARCHAR(80),
+    `gezinsrelatie` VARCHAR(255),
+    `indicatie_geheim_enum_id` INT,
+    `ingezetene_enum_id` INT,
+    `land_waarnaar_vertrokken` VARCHAR(255),
+    `land_waarvandaan_ingeschreven` VARCHAR(255),
+    `ouder1` VARCHAR(40),
+    `ouder2` VARCHAR(40),
+    `ouder_1_ingeschreven_persoon_id` INT,
+    `ouder_2_ingeschreven_persoon_id` INT,
+    `partner_id` VARCHAR(40),
+    `reden_einde_bewoning` VARCHAR(200),
+    `reden_opschorting_bijhouding` VARCHAR(200),
+    `signalering_reisdocument_enum_id` INT,
+    `verblijfstitel` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BOOLEAN_ENUM` (
-    `BOOLEAN_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `kp_clntbgldr_clnt` (
+    `kp_clntbgldr_clnt_id` INT PRIMARY KEY,
+    `clientbegeleider_id` INT,
+    `client_id` INT
 ) ENGINE=InnoDB;
 
-INSERT INTO `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`, VALUE) VALUES
-    (1, 'JA'),
-    (2, 'LEEG'),
-    (3, 'NEE'),
-    (4, 'ONBEKEND');
-
-CREATE TABLE `ASIELSTATUSHOUDER` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `DIGID_AANGEVRAAGD_ENUM_ID` INT,
-    `EMAILADRES_VERBLIJF_AZC` VARCHAR(255),
-    `IS_GEKOPPELD_AAN` VARCHAR(255),
-    `LAND_RIJBEWIJS` VARCHAR(50),
-    `RIJBEWIJS_ENUM_ID` INT,
-    `TELEFOONNUMMER_VERBLIJF_AZC` VARCHAR(255)
+CREATE TABLE `kp_clnt_rlt` (
+    `kp_clnt_rlt_id` INT PRIMARY KEY,
+    `client_id` INT,
+    `relatie_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `GEZINSMIGRANT_EN_OVERIGE_MIGRANT_` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY
+CREATE TABLE `leverancier` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `agb_code` VARCHAR(40),
+    `leverancierscode` VARCHAR(8),
+    `naam` VARCHAR(200),
+    `soort_leverancier` VARCHAR(80),
+    `soort_leverancier_code` VARCHAR(8)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `RECHTSPERSOON` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `ADRESBINNENLAND` VARCHAR(255),
-    `ADRESBUITENLAND` VARCHAR(255),
-    `ADRESCORRESPONDENTIE` VARCHAR(100),
-    `EMAILADRES` VARCHAR(80),
-    `FAXNUMMER` VARCHAR(20),
-    `IDENTIFICATIE` VARCHAR(255),
-    `KVKNUMMER` VARCHAR(20),
-    `NAAM` VARCHAR(200),
-    `RECHTSVORM` VARCHAR(100),
-    `REKENINGNUMMER` VARCHAR(255),
-    `TELEFOONNUMMER` VARCHAR(20)
+CREATE TABLE `medewerker` (
+    `medewerker_id` INT PRIMARY KEY,
+    `achternaam` VARCHAR(200),
+    `datum_in_dienst` DATE,
+    `datum_uit_dienst` DATE,
+    `emailadres` VARCHAR(254),
+    `extern` TEXT,
+    `functie` VARCHAR(50),
+    `geslachtsaanduiding` VARCHAR(1),
+    `medewerker_identificatie` VARCHAR(24),
+    `medewerker_toelichting` VARCHAR(1000),
+    `roepnaam` VARCHAR(30),
+    `telefoonnummer` VARCHAR(20),
+    `voorletters` VARCHAR(20),
+    `voorvoegsel_achternaam` VARCHAR(10)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `CLIENT` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `CODE` VARCHAR(80),
-    `GEZAGSDRAGERGEKEND_ENUM_ID` INT,
-    `JURIDISCHESTATUS` VARCHAR(80),
-    `WETTELIJKEVERTEGENWOORDIGING` VARCHAR(80)
+CREATE TABLE `natuurlijk_persoon` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `aanduiding_naamgebruik` VARCHAR(50),
+    `aanhef_aanschrijving` VARCHAR(50),
+    `academische_titel` VARCHAR(80),
+    `achternaam` VARCHAR(100),
+    `adellijke_titel_of_predikaat` VARCHAR(255),
+    `anummer` VARCHAR(20),
+    `bijzonder_nederlanderschap` VARCHAR(50),
+    `burgerservicenummer` VARCHAR(9),
+    `datum_geboorte` CHAR(8),
+    `datum_overlijden` CHAR(8),
+    `geboorteland` VARCHAR(255),
+    `geboorteplaats` VARCHAR(200),
+    `geslachtsaanduiding` VARCHAR(1),
+    `geslachtsnaam` VARCHAR(200),
+    `geslachtsnaam_aanschrijving` VARCHAR(200),
+    `handlichting` VARCHAR(50),
+    `indicatie_afscherming_persoonsgegevens_enum_id` INT,
+    `indicatie_overleden_enum_id` INT,
+    `land_overlijden` VARCHAR(255),
+    `nationaliteit` VARCHAR(100),
+    `overlijdensplaats` VARCHAR(200),
+    `voorletters_aanschrijving` VARCHAR(20),
+    `voornamen` VARCHAR(200),
+    `voornamen_aanschrijving` VARCHAR(200),
+    `voorvoegsel_geslachtsnaam` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `INGESCHREVENPERSOON` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `ADRESHERKOMST` VARCHAR(255),
-    `ANUMMER` VARCHAR(20),
-    `BESCHRIJVINGLOCATIE` VARCHAR(200),
-    `BUITENLANDSREISDOCUMENT` VARCHAR(80),
-    `BURGERLIJKESTAAT` VARCHAR(255),
-    `DATUMBEGINGELDIGHEIDVERBLIJFPLAATS` DATE,
-    `DATUMEINDEGELDIGHEIDVERBLIJFSPLAATS` DATE,
-    `DATUMINSCHRIJVINGGEMEENTE` DATE,
-    `DATUMOPSCHORTINGBIJHOUDING` DATE,
-    `DATUMVERTREKUITNEDERLAND` DATE,
-    `DATUMVESTIGINGNEDERLAND` DATE,
-    `GEMEENTEVANINSCHRIJVING` VARCHAR(80),
-    `GEZINSRELATIE` VARCHAR(255),
-    `INDICATIEGEHEIM_ENUM_ID` INT,
-    `INGEZETENE_ENUM_ID` INT,
-    `LANDWAARNAARVERTROKKEN` VARCHAR(255),
-    `LANDWAARVANDAANINGESCHREVEN` VARCHAR(255),
-    `OUDER1` VARCHAR(255),
-    `OUDER2` VARCHAR(255),
-    `OUDER_1_INGESCHREVENPERSOON_ID` INT,
-    `OUDER_2_INGESCHREVENPERSOON_ID` INT,
-    `PARTNERID` VARCHAR(255),
-    `REDENEINDEBEWONING` DATE,
-    `REDENOPSCHORTINGBIJHOUDING` VARCHAR(200),
-    `SIGNALERINGREISDOCUMENT_ENUM_ID` INT,
-    `VERBLIJFSTITEL` VARCHAR(255)
+CREATE TABLE `rechtspersoon` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `adres_binnenland` VARCHAR(255),
+    `adres_buitenland` VARCHAR(149),
+    `adres_correspondentie` VARCHAR(100),
+    `emailadres` VARCHAR(80),
+    `faxnummer` VARCHAR(20),
+    `identificatie` VARCHAR(17),
+    `kvk_nummer` VARCHAR(20),
+    `naam` VARCHAR(200),
+    `rechtsvorm` VARCHAR(100),
+    `rekeningnummer` VARCHAR(34),
+    `telefoonnummer` VARCHAR(20)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `INBURGERAAR` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `DOELGROEP` INT,
-    `GEDETAILLEERDE_DOELGROEP_ENUM_ID` INT
+CREATE TABLE `relatie` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `relatiesoort` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `MEDEWERKER` (
-    `MEDEWERKER_ID` INT PRIMARY KEY,
-    `ACHTERNAAM` VARCHAR(200),
-    `DATUMINDIENST` DATE,
-    `DATUMUITDIENST` DATE,
-    `EMAILADRES` VARCHAR(255),
-    `EXTERN_ENUM_ID` INT,
-    `FUNCTIE` VARCHAR(50),
-    `GESLACHTSAANDUIDING` VARCHAR(255),
-    `MEDEWERKERIDENTIFICATIE` VARCHAR(255),
-    `MEDEWERKERTOELICHTING` VARCHAR(255),
-    `ROEPNAAM` VARCHAR(255),
-    `TELEFOONNUMMER` VARCHAR(20),
-    `VOORLETTERS` VARCHAR(20),
-    `VOORVOEGSELACHTERNAAM` VARCHAR(255)
+CREATE TABLE `team` (
+    `team_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80),
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `RELATIE` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `RELATIESOORT` INT
+CREATE TABLE `vreemdeling` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `sociaal_referent` VARCHAR(10),
+    `v_nummer` VARCHAR(10)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `LEVERANCIER` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `AGBCODE` VARCHAR(255),
-    `LEVERANCIERSCODE` VARCHAR(255),
-    `NAAM` VARCHAR(200),
-    `SOORTLEVERANCIER` VARCHAR(80),
-    `SOORTLEVERANCIERCODE` VARCHAR(255)
-) ENGINE=InnoDB;
+ALTER TABLE `asielstatushouder` ADD CONSTRAINT fk_asielstatushouder_gen_inburgeraar FOREIGN KEY (`rechtspersoon_id`) REFERENCES `inburgeraar` (`rechtspersoon_id`);
+-- Generalization to inburgeraar
 
-CREATE TABLE `CLIENTBEGELEIDER` (
-    `MEDEWERKER_ID` INT PRIMARY KEY,
-    `BEGELEIDERSCODE` VARCHAR(20),
-    `MAAKT_ONDERDEEL_UIT_VAN_TEAM_ID` INT
-) ENGINE=InnoDB;
+ALTER TABLE `gezinsmigrant_en_overige_migrant` ADD CONSTRAINT fk_gezinsmigrant_en_overige_migrant_gen_inburgeraar FOREIGN KEY (`rechtspersoon_id`) REFERENCES `inburgeraar` (`rechtspersoon_id`);
+-- Generalization to inburgeraar
 
-CREATE TABLE `TEAM` (
-    `TEAM_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` TEXT
-) ENGINE=InnoDB;
+ALTER TABLE `inburgeraar` ADD CONSTRAINT fk_inburgeraar_gen_vreemdeling FOREIGN KEY (`rechtspersoon_id`) REFERENCES `vreemdeling` (`rechtspersoon_id`);
+-- Generalization to vreemdeling
 
-CREATE TABLE `VREEMDELING` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `SOCIAAL_REFERENT` VARCHAR(255),
-    `V_NUMMER` VARCHAR(255)
-) ENGINE=InnoDB;
+ALTER TABLE `vreemdeling` ADD CONSTRAINT fk_vreemdeling_gen_natuurlijk_persoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `natuurlijk_persoon` (`rechtspersoon_id`);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE `ASIELSTATUSHOUDER` ADD CONSTRAINT FK_ASIELSTATUSHOUDER_GEN_INBURGERAAR FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `INBURGERAAR` (`RECHTSPERSOON_ID`);
--- Generalization to INBURGERAAR
+ALTER TABLE `client` ADD CONSTRAINT fk_client_gen_ingeschreven_persoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `ingeschreven_persoon` (`rechtspersoon_id`);
+-- Generalization to ingeschreven_persoon
 
-ALTER TABLE `GEZINSMIGRANT_EN_OVERIGE_MIGRANT_` ADD CONSTRAINT FK_GEZINSMIGRANT_EN_OVERIGE_MIGRANT__GEN_INBURGERAAR FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `INBURGERAAR` (`RECHTSPERSOON_ID`);
--- Generalization to INBURGERAAR
+ALTER TABLE `clientbegeleider` ADD CONSTRAINT fk_clientbegeleider_gen_medewerker FOREIGN KEY (`medewerker_id`) REFERENCES `medewerker` (`medewerker_id`);
+-- Generalization to medewerker
 
-ALTER TABLE `INBURGERAAR` ADD CONSTRAINT FK_INBURGERAAR_GEN_VREEMDELING FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `VREEMDELING` (`RECHTSPERSOON_ID`);
--- Generalization to VREEMDELING
+ALTER TABLE `leverancier` ADD CONSTRAINT fk_leverancier_gen_rechtspersoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `rechtspersoon` (`rechtspersoon_id`);
+-- Generalization to rechtspersoon
 
-ALTER TABLE `VREEMDELING` ADD CONSTRAINT FK_VREEMDELING_GEN_NATUURLIJKPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `NATUURLIJKPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to NATUURLIJKPERSOON
+ALTER TABLE `relatie` ADD CONSTRAINT fk_relatie_gen_natuurlijk_persoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `natuurlijk_persoon` (`rechtspersoon_id`);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE `CLIENT` ADD CONSTRAINT FK_CLIENT_GEN_INGESCHREVENPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `INGESCHREVENPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to INGESCHREVENPERSOON
+ALTER TABLE `ingeschreven_persoon` ADD CONSTRAINT fk_ingeschreven_persoon_gen_natuurlijk_persoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `natuurlijk_persoon` (`rechtspersoon_id`);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE `CLIENTBEGELEIDER` ADD CONSTRAINT FK_CLIENTBEGELEIDER_GEN_MEDEWERKER FOREIGN KEY (`MEDEWERKER_ID`) REFERENCES `MEDEWERKER` (`MEDEWERKER_ID`);
--- Generalization to MEDEWERKER
+ALTER TABLE `natuurlijk_persoon` ADD CONSTRAINT fk_natuurlijk_persoon_gen_rechtspersoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `rechtspersoon` (`rechtspersoon_id`);
+-- Generalization to rechtspersoon
 
-ALTER TABLE `LEVERANCIER` ADD CONSTRAINT FK_LEVERANCIER_GEN_RECHTSPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `RECHTSPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to RECHTSPERSOON
+ALTER TABLE `kp_clntbgldr_clnt` ADD CONSTRAINT fk_kp_clntbgldr_clnt_1 FOREIGN KEY (`clientbegeleider_id`) REFERENCES `clientbegeleider` (`medewerker_id`);
+-- clientbegeleider (many-to-many junction, Connector_ID: 11736)
 
-ALTER TABLE `RELATIE` ADD CONSTRAINT FK_RELATIE_GEN_NATUURLIJKPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `NATUURLIJKPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to NATUURLIJKPERSOON
+ALTER TABLE `kp_clntbgldr_clnt` ADD CONSTRAINT fk_kp_clntbgldr_clnt_2 FOREIGN KEY (`client_id`) REFERENCES `client` (`rechtspersoon_id`);
+-- client (many-to-many junction, Connector_ID: 11736)
 
-ALTER TABLE `NATUURLIJKPERSOON` ADD CONSTRAINT FK_NATUURLIJKPERSOON_GEN_RECHTSPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `RECHTSPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to RECHTSPERSOON
+ALTER TABLE `kp_clnt_rlt` ADD CONSTRAINT fk_kp_clnt_rlt_1 FOREIGN KEY (`client_id`) REFERENCES `client` (`rechtspersoon_id`);
+-- client (many-to-many junction, Connector_ID: 11741)
 
-ALTER TABLE `INGESCHREVENPERSOON` ADD CONSTRAINT FK_INGESCHREVENPERSOON_GEN_NATUURLIJKPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `NATUURLIJKPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to NATUURLIJKPERSOON
+ALTER TABLE `kp_clnt_rlt` ADD CONSTRAINT fk_kp_clnt_rlt_2 FOREIGN KEY (`relatie_id`) REFERENCES `relatie` (`rechtspersoon_id`);
+-- relatie (many-to-many junction, Connector_ID: 11741)
 
-ALTER TABLE `KP_CLNTBGLDR_CLNT` ADD CONSTRAINT FK_KP_CLNTBGLDR_CLNT_1 FOREIGN KEY (`CLIENTBEGELEIDER_ID`) REFERENCES `CLIENTBEGELEIDER` (`MEDEWERKER_ID`);
--- CLIENTBEGELEIDER (many-to-many junction, Connector_ID: 941)
+ALTER TABLE `ingeschreven_persoon` ADD CONSTRAINT fk_ingeschreven_persoon_ouder_1 FOREIGN KEY (`ouder_1_ingeschreven_persoon_id`) REFERENCES `ingeschreven_persoon` (`rechtspersoon_id`);
+-- ouder_1 (1 to 1, Connector_ID: 10948)
 
-ALTER TABLE `KP_CLNTBGLDR_CLNT` ADD CONSTRAINT FK_KP_CLNTBGLDR_CLNT_2 FOREIGN KEY (`CLIENT_ID`) REFERENCES `CLIENT` (`RECHTSPERSOON_ID`);
--- CLIENT (many-to-many junction, Connector_ID: 941)
+ALTER TABLE `ingeschreven_persoon` ADD CONSTRAINT fk_ingeschreven_persoon_ouder_2 FOREIGN KEY (`ouder_2_ingeschreven_persoon_id`) REFERENCES `ingeschreven_persoon` (`rechtspersoon_id`);
+-- ouder_2 (1 to 1, Connector_ID: 10949)
 
-ALTER TABLE `KP_CLNT_RLT` ADD CONSTRAINT FK_KP_CLNT_RLT_1 FOREIGN KEY (`CLIENT_ID`) REFERENCES `CLIENT` (`RECHTSPERSOON_ID`);
--- CLIENT (many-to-many junction, Connector_ID: 954)
+ALTER TABLE `clientbegeleider` ADD CONSTRAINT fk_clientbegeleider_maakt_onderdeel_uit_van FOREIGN KEY (`maakt_onderdeel_uit_van_team_id`) REFERENCES `team` (`team_id`);
+-- maakt_onderdeel_uit_van (0..* to 1, Connector_ID: 11970)
 
-ALTER TABLE `KP_CLNT_RLT` ADD CONSTRAINT FK_KP_CLNT_RLT_2 FOREIGN KEY (`RELATIE_ID`) REFERENCES `RELATIE` (`RECHTSPERSOON_ID`);
--- RELATIE (many-to-many junction, Connector_ID: 954)
+ALTER TABLE `asielstatushouder` ADD CONSTRAINT fk_asielstatushouder_digi_d_aangevraagd_enum_id FOREIGN KEY (`digi_d_aangevraagd_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- digi_d_aangevraagd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `CLIENTBEGELEIDER` ADD CONSTRAINT FK_CLIENTBEGELEIDER_MAAKT_ONDERDEEL_UIT_VAN FOREIGN KEY (`MAAKT_ONDERDEEL_UIT_VAN_TEAM_ID`) REFERENCES `TEAM` (`TEAM_ID`);
--- MAAKT_ONDERDEEL_UIT_VAN (0..* to 1, Connector_ID: 1039)
+ALTER TABLE `asielstatushouder` ADD CONSTRAINT fk_asielstatushouder_rijbewijs_enum_id FOREIGN KEY (`rijbewijs_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- rijbewijs_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `INGESCHREVENPERSOON` ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_1 FOREIGN KEY (`OUDER_1_INGESCHREVENPERSOON_ID`) REFERENCES `RECHTSPERSOON` (`RECHTSPERSOON_ID`);
--- OUDER_1 (1 to 1, Connector_ID: 1871)
+ALTER TABLE `inburgeraar` ADD CONSTRAINT fk_inburgeraar_gedetailleerde_doelgroep_enum_id FOREIGN KEY (`gedetailleerde_doelgroep_enum_id`) REFERENCES `doelgroep_enum` (`doelgroep_enum_id`);
+-- gedetailleerde_doelgroep_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `INGESCHREVENPERSOON` ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_2 FOREIGN KEY (`OUDER_2_INGESCHREVENPERSOON_ID`) REFERENCES `RECHTSPERSOON` (`RECHTSPERSOON_ID`);
--- OUDER_2 (1 to 1, Connector_ID: 1873)
+ALTER TABLE `client` ADD CONSTRAINT fk_client_gezagsdrager_gekend_enum_id FOREIGN KEY (`gezagsdrager_gekend_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- gezagsdrager_gekend_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `ASIELSTATUSHOUDER` ADD CONSTRAINT FK_ASIELSTATUSHOUDER_RIJBEWIJS_ENUM_ID FOREIGN KEY (`RIJBEWIJS_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- RIJBEWIJS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `ingeschreven_persoon` ADD CONSTRAINT fk_ingeschreven_persoon_indicatie_geheim_enum_id FOREIGN KEY (`indicatie_geheim_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- indicatie_geheim_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `ASIELSTATUSHOUDER` ADD CONSTRAINT FK_ASIELSTATUSHOUDER_DIGID_AANGEVRAAGD_ENUM_ID FOREIGN KEY (`DIGID_AANGEVRAAGD_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- DIGID_AANGEVRAAGD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `ingeschreven_persoon` ADD CONSTRAINT fk_ingeschreven_persoon_ingezetene_enum_id FOREIGN KEY (`ingezetene_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- ingezetene_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `INBURGERAAR` ADD CONSTRAINT FK_INBURGERAAR_GEDETAILLEERDE_DOELGROEP_ENUM_ID FOREIGN KEY (`GEDETAILLEERDE_DOELGROEP_ENUM_ID`) REFERENCES `DOELGROEP_ENUM` (`DOELGROEP_ENUM_ID`);
--- GEDETAILLEERDE_DOELGROEP_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `ingeschreven_persoon` ADD CONSTRAINT fk_ingeschreven_persoon_signalering_reisdocument_enum_id FOREIGN KEY (`signalering_reisdocument_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- signalering_reisdocument_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `CLIENT` ADD CONSTRAINT FK_CLIENT_GEZAGSDRAGERGEKEND_ENUM_ID FOREIGN KEY (`GEZAGSDRAGERGEKEND_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- GEZAGSDRAGERGEKEND_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `natuurlijk_persoon` ADD CONSTRAINT fk_natuurlijk_persoon_indicatie_afscherming_prsnsggvns_enum_id FOREIGN KEY (`indicatie_afscherming_persoonsgegevens_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- indicatie_afscherming_persoonsgegevens_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `MEDEWERKER` ADD CONSTRAINT FK_MEDEWERKER_EXTERN_ENUM_ID FOREIGN KEY (`EXTERN_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- EXTERN_ENUM_ID (1 to 1, Connector_ID: enum_ref)
-
-ALTER TABLE `NATUURLIJKPERSOON` ADD CONSTRAINT FK_NATUURLIJKPERSOON_INDICATIEOVERLEDEN_ENUM_ID FOREIGN KEY (`INDICATIEOVERLEDEN_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- INDICATIEOVERLEDEN_ENUM_ID (1 to 1, Connector_ID: enum_ref)
-
-ALTER TABLE `NATUURLIJKPERSOON` ADD CONSTRAINT FK_NATUURLIJKPERSOON_INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID FOREIGN KEY (`INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
-
-ALTER TABLE `INGESCHREVENPERSOON` ADD CONSTRAINT FK_INGESCHREVENPERSOON_SIGNALERINGREISDOCUMENT_ENUM_ID FOREIGN KEY (`SIGNALERINGREISDOCUMENT_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- SIGNALERINGREISDOCUMENT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
-
-ALTER TABLE `INGESCHREVENPERSOON` ADD CONSTRAINT FK_INGESCHREVENPERSOON_INGEZETENE_ENUM_ID FOREIGN KEY (`INGEZETENE_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- INGEZETENE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
-
-ALTER TABLE `INGESCHREVENPERSOON` ADD CONSTRAINT FK_INGESCHREVENPERSOON_INDICATIEGEHEIM_ENUM_ID FOREIGN KEY (`INDICATIEGEHEIM_ENUM_ID`) REFERENCES `BOOLEAN_ENUM` (`BOOLEAN_ENUM_ID`);
--- INDICATIEGEHEIM_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `natuurlijk_persoon` ADD CONSTRAINT fk_natuurlijk_persoon_indicatie_overleden_enum_id FOREIGN KEY (`indicatie_overleden_enum_id`) REFERENCES `boolean_enum` (`boolean_enum_id`);
+-- indicatie_overleden_enum_id (1 to 1, Connector_ID: enum_ref)
 

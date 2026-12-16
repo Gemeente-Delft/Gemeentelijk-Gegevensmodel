@@ -1,264 +1,264 @@
-CREATE TABLE `COLLECTIE` (
-    `COLLECTIE_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` TEXT
+CREATE TABLE `belangtype` (
+    `belangtype_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80),
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `STANDPLAATS` (
-    `STANDPLAATS_ID` INT PRIMARY KEY,
-    `ADRES` VARCHAR(50),
-    `BESCHRIJVING` VARCHAR(255),
-    `NAAMINSTELLING` VARCHAR(80)
+CREATE TABLE `bruikleen` (
+    `bruikleen_id` INT PRIMARY KEY,
+    `aanvraag_door` VARCHAR(80),
+    `datum_aanvraag` DATE,
+    `datum_einde` DATE,
+    `datum_start` DATE,
+    `toestemming_door` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `TENTOONSTELLING` (
-    `TENTOONSTELLING_ID` INT PRIMARY KEY,
-    `DATUMEINDE` DATE,
-    `DATUMSTART` DATE,
-    `OMSCHRIJVING` TEXT,
-    `SUBTITEL` VARCHAR(200),
-    `TITEL` VARCHAR(80)
+CREATE TABLE `collectie` (
+    `collectie_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80),
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `INCIDENT` (
-    `INCIDENT_ID` INT PRIMARY KEY,
-    `DATUM` DATE,
-    `LOCATIE` VARCHAR(255),
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` TEXT
+CREATE TABLE `historisch_persoon` (
+    `historisch_persoon_id` INT PRIMARY KEY,
+    `beroep` VARCHAR(200),
+    `datum_geboorte` DATE,
+    `datum_overlijden` DATE,
+    `naam` VARCHAR(200),
+    `omschrijving` TEXT,
+    `publiek_toegankelijk` BOOLEAN,
+    `woonde_op` VARCHAR(50)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `RECHTSPERSOON` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `ADRESBINNENLAND` VARCHAR(255),
-    `ADRESBUITENLAND` VARCHAR(255),
-    `ADRESCORRESPONDENTIE` VARCHAR(100),
-    `EMAILADRES` VARCHAR(80),
-    `FAXNUMMER` VARCHAR(20),
-    `IDENTIFICATIE` VARCHAR(255),
-    `KVKNUMMER` VARCHAR(20),
-    `NAAM` VARCHAR(200),
-    `RECHTSVORM` VARCHAR(100),
-    `REKENINGNUMMER` VARCHAR(255),
-    `TELEFOONNUMMER` VARCHAR(20)
+CREATE TABLE `incident` (
+    `incident_id` INT PRIMARY KEY,
+    `datum` DATE,
+    `locatie` VARCHAR(300),
+    `naam` VARCHAR(80),
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BRUIKLEEN` (
-    `BRUIKLEEN_ID` INT PRIMARY KEY,
-    `AANVRAAGDOOR` VARCHAR(80),
-    `DATUMAANVRAAG` DATE,
-    `DATUMEINDE` DATE,
-    `DATUMSTART` DATE,
-    `TOESTEMMINGDOOR` VARCHAR(80)
+CREATE TABLE `medewerker` (
+    `medewerker_id` INT PRIMARY KEY,
+    `achternaam` VARCHAR(200),
+    `datum_in_dienst` DATE,
+    `datum_uit_dienst` DATE,
+    `emailadres` VARCHAR(254),
+    `extern` TEXT,
+    `functie` VARCHAR(50),
+    `geslachtsaanduiding` VARCHAR(1),
+    `medewerker_identificatie` VARCHAR(24),
+    `medewerker_toelichting` VARCHAR(1000),
+    `roepnaam` VARCHAR(30),
+    `telefoonnummer` VARCHAR(20),
+    `voorletters` VARCHAR(20),
+    `voorvoegsel_achternaam` VARCHAR(10)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `HISTORISCH_PERSOON_` (
-    `HISTORISCH_PERSOON__ID` INT PRIMARY KEY,
-    `BEROEP` VARCHAR(200),
-    `DATUMGEBOORTE` DATE,
-    `DATUMOVERLIJDEN` DATE,
-    `NAAM` VARCHAR(200),
-    `OMSCHRIJVING` TEXT,
-    `PUBLIEKTOEGANKELIJK` BOOLEAN,
-    `WOONDEOP` VARCHAR(50)
+CREATE TABLE `rechtspersoon` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `adres_binnenland` VARCHAR(255),
+    `adres_buitenland` VARCHAR(149),
+    `adres_correspondentie` VARCHAR(100),
+    `emailadres` VARCHAR(80),
+    `faxnummer` VARCHAR(20),
+    `identificatie` VARCHAR(17),
+    `kvk_nummer` VARCHAR(20),
+    `naam` VARCHAR(200),
+    `rechtsvorm` VARCHAR(100),
+    `rekeningnummer` VARCHAR(34),
+    `telefoonnummer` VARCHAR(20)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ZAAL` (
-    `ZAAL_ID` INT PRIMARY KEY,
-    `CAPACITEIT` INT,
-    `NAAM` VARCHAR(80),
-    `NUMMER` INT,
-    `OMSCHRIJVING` TEXT
+CREATE TABLE `rol` (
+    `rol_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80),
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BELANGTYPE` (
-    `BELANGTYPE_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` TEXT
+CREATE TABLE `standplaats` (
+    `standplaats_id` INT PRIMARY KEY,
+    `adres` VARCHAR(50),
+    `beschrijving` VARCHAR(300),
+    `naam_instelling` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ROL` (
-    `ROL_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` TEXT
+CREATE TABLE `tentoonstelling` (
+    `tentoonstelling_id` INT PRIMARY KEY,
+    `datum_einde` DATE,
+    `datum_start` DATE,
+    `omschrijving` TEXT,
+    `subtitel` VARCHAR(200),
+    `titel` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `MEDEWERKER` (
-    `MEDEWERKER_ID` INT PRIMARY KEY,
-    `ACHTERNAAM` VARCHAR(200),
-    `DATUMINDIENST` DATE,
-    `DATUMUITDIENST` DATE,
-    `EMAILADRES` VARCHAR(255),
-    `EXTERN` BOOLEAN,
-    `FUNCTIE` VARCHAR(50),
-    `GESLACHTSAANDUIDING` VARCHAR(255),
-    `MEDEWERKERIDENTIFICATIE` VARCHAR(255),
-    `MEDEWERKERTOELICHTING` VARCHAR(255),
-    `ROEPNAAM` VARCHAR(255),
-    `TELEFOONNUMMER` VARCHAR(20),
-    `VOORLETTERS` VARCHAR(20),
-    `VOORVOEGSELACHTERNAAM` VARCHAR(255)
+CREATE TABLE `zaal` (
+    `zaal_id` INT PRIMARY KEY,
+    `capaciteit` INT,
+    `naam` VARCHAR(80),
+    `nummer` INT,
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BELANGHEBBENDE` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `DATUMSTART` DATE,
-    `DATUMTOT` DATE
+CREATE TABLE `samensteller` (
+    `medewerker_id` INT PRIMARY KEY,
+    `rol` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `LENER` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `OPMERKINGEN` TEXT
+CREATE TABLE `belanghebbende` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `datum_start` DATE,
+    `datum_tot` DATE
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_BRKLN_TNTNSTLLNG` (
-    `KP_BRKLN_TNTNSTLLNG_ID` INT PRIMARY KEY,
-    `BRUIKLEEN_ID` INT,
-    `TENTOONSTELLING_ID` INT
+CREATE TABLE `lener` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `opmerkingen` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `MUSEUMOBJECT` (
-    `MUSEUMOBJECT_ID` INT PRIMARY KEY,
-    `AFMETING` VARCHAR(255),
-    `BETREFT_BRUIKLEEN_ID` INT,
-    `BEZITTOT` DATE,
-    `BEZITVANAF` DATE,
-    `LOCATIE_STANDPLAATS_ID` INT,
-    `MEDIUM` VARCHAR(255),
-    `VERKRIJGING` VARCHAR(255)
+CREATE TABLE `museumobject` (
+    `museumobject_id` INT PRIMARY KEY,
+    `afmeting` VARCHAR(300),
+    `betreft_bruikleen_id` INT,
+    `bezit_tot` DATE,
+    `bezit_vanaf` DATE,
+    `locatie_standplaats_id` INT,
+    `medium` VARCHAR(300),
+    `verkrijging` VARCHAR(300)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_TNTNSTLLNG_HSTRSCH_PRSN_` (
-    `KP_TNTNSTLLNG_HSTRSCH_PRSN__ID` INT PRIMARY KEY,
-    `TENTOONSTELLING_ID` INT,
-    `HISTORISCH_PERSOON__ID` INT
+CREATE TABLE `kp_brkln_tntnstllng` (
+    `kp_brkln_tntnstllng_id` INT PRIMARY KEY,
+    `bruikleen_id` INT,
+    `tentoonstelling_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_TNTNSTLLNG_ZL` (
-    `KP_TNTNSTLLNG_ZL_ID` INT PRIMARY KEY,
-    `TENTOONSTELLING_ID` INT,
-    `ZAAL_ID` INT
+CREATE TABLE `kp_tntnstllng_hstrsch_prsn` (
+    `kp_tntnstllng_hstrsch_prsn_id` INT PRIMARY KEY,
+    `tentoonstelling_id` INT,
+    `historisch_persoon_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `SAMENSTELLER` (
-    `MEDEWERKER_ID` INT PRIMARY KEY,
-    `ROL` VARCHAR(80)
+CREATE TABLE `kp_tntnstllng_zl` (
+    `kp_tntnstllng_zl_id` INT PRIMARY KEY,
+    `tentoonstelling_id` INT,
+    `zaal_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_LNR_BRKLN` (
-    `KP_LNR_BRKLN_ID` INT PRIMARY KEY,
-    `LENER_ID` INT,
-    `BRUIKLEEN_ID` INT
+CREATE TABLE `kp_smnstllr_tntnstllng` (
+    `kp_smnstllr_tntnstllng_id` INT PRIMARY KEY,
+    `samensteller_id` INT,
+    `tentoonstelling_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_CLLCT_MSMBJCT` (
-    `KP_CLLCT_MSMBJCT_ID` INT PRIMARY KEY,
-    `COLLECTIE_ID` INT,
-    `MUSEUMOBJECT_ID` INT
+CREATE TABLE `kp_lnr_brkln` (
+    `kp_lnr_brkln_id` INT PRIMARY KEY,
+    `lener_id` INT,
+    `bruikleen_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_MSMBJCT_BLNGHBBND` (
-    `KP_MSMBJCT_BLNGHBBND_ID` INT PRIMARY KEY,
-    `MUSEUMOBJECT_ID` INT,
-    `BELANGHEBBENDE_ID` INT
+CREATE TABLE `kp_cllct_msmbjct` (
+    `kp_cllct_msmbjct_id` INT PRIMARY KEY,
+    `collectie_id` INT,
+    `museumobject_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_MSMBJCT_HSTRSCH_PRSN_` (
-    `KP_MSMBJCT_HSTRSCH_PRSN__ID` INT PRIMARY KEY,
-    `MUSEUMOBJECT_ID` INT,
-    `HISTORISCH_PERSOON__ID` INT
+CREATE TABLE `kp_incdnt_msmbjct` (
+    `kp_incdnt_msmbjct_id` INT PRIMARY KEY,
+    `incident_id` INT,
+    `museumobject_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_INCDNT_MSMBJCT` (
-    `KP_INCDNT_MSMBJCT_ID` INT PRIMARY KEY,
-    `INCIDENT_ID` INT,
-    `MUSEUMOBJECT_ID` INT
+CREATE TABLE `kp_msmbjct_blnghbbnd` (
+    `kp_msmbjct_blnghbbnd_id` INT PRIMARY KEY,
+    `museumobject_id` INT,
+    `belanghebbende_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_MSMBJCT_TNTNSTLLNG` (
-    `KP_MSMBJCT_TNTNSTLLNG_ID` INT PRIMARY KEY,
-    `MUSEUMOBJECT_ID` INT,
-    `TENTOONSTELLING_ID` INT
+CREATE TABLE `kp_msmbjct_hstrsch_prsn` (
+    `kp_msmbjct_hstrsch_prsn_id` INT PRIMARY KEY,
+    `museumobject_id` INT,
+    `historisch_persoon_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_SMNSTLLR_TNTNSTLLNG` (
-    `KP_SMNSTLLR_TNTNSTLLNG_ID` INT PRIMARY KEY,
-    `SAMENSTELLER_ID` INT,
-    `TENTOONSTELLING_ID` INT
+CREATE TABLE `kp_msmbjct_tntnstllng` (
+    `kp_msmbjct_tntnstllng_id` INT PRIMARY KEY,
+    `museumobject_id` INT,
+    `tentoonstelling_id` INT
 ) ENGINE=InnoDB;
 
-ALTER TABLE `BELANGHEBBENDE` ADD CONSTRAINT FK_BELANGHEBBENDE_GEN_RECHTSPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `RECHTSPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to RECHTSPERSOON
+ALTER TABLE `belanghebbende` ADD CONSTRAINT fk_belanghebbende_gen_rechtspersoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `rechtspersoon` (`rechtspersoon_id`);
+-- Generalization to rechtspersoon
 
-ALTER TABLE `LENER` ADD CONSTRAINT FK_LENER_GEN_RECHTSPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `RECHTSPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to RECHTSPERSOON
+ALTER TABLE `lener` ADD CONSTRAINT fk_lener_gen_rechtspersoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `rechtspersoon` (`rechtspersoon_id`);
+-- Generalization to rechtspersoon
 
-ALTER TABLE `SAMENSTELLER` ADD CONSTRAINT FK_SAMENSTELLER_GEN_MEDEWERKER FOREIGN KEY (`MEDEWERKER_ID`) REFERENCES `MEDEWERKER` (`MEDEWERKER_ID`);
--- Generalization to MEDEWERKER
+ALTER TABLE `samensteller` ADD CONSTRAINT fk_samensteller_gen_medewerker FOREIGN KEY (`medewerker_id`) REFERENCES `medewerker` (`medewerker_id`);
+-- Generalization to medewerker
 
-ALTER TABLE `KP_TNTNSTLLNG_ZL` ADD CONSTRAINT FK_KP_TNTNSTLLNG_ZL_1 FOREIGN KEY (`TENTOONSTELLING_ID`) REFERENCES `TENTOONSTELLING` (`TENTOONSTELLING_ID`);
--- TENTOONSTELLING (many-to-many junction, Connector_ID: 1099)
+ALTER TABLE `kp_tntnstllng_zl` ADD CONSTRAINT fk_kp_tntnstllng_zl_1 FOREIGN KEY (`tentoonstelling_id`) REFERENCES `tentoonstelling` (`tentoonstelling_id`);
+-- tentoonstelling (many-to-many junction, Connector_ID: 12031)
 
-ALTER TABLE `KP_TNTNSTLLNG_ZL` ADD CONSTRAINT FK_KP_TNTNSTLLNG_ZL_2 FOREIGN KEY (`ZAAL_ID`) REFERENCES `ZAAL` (`ZAAL_ID`);
--- ZAAL (many-to-many junction, Connector_ID: 1099)
+ALTER TABLE `kp_tntnstllng_zl` ADD CONSTRAINT fk_kp_tntnstllng_zl_2 FOREIGN KEY (`zaal_id`) REFERENCES `zaal` (`zaal_id`);
+-- zaal (many-to-many junction, Connector_ID: 12031)
 
-ALTER TABLE `KP_SMNSTLLR_TNTNSTLLNG` ADD CONSTRAINT FK_KP_SMNSTLLR_TNTNSTLLNG_1 FOREIGN KEY (`SAMENSTELLER_ID`) REFERENCES `SAMENSTELLER` (`MEDEWERKER_ID`);
--- SAMENSTELLER (many-to-many junction, Connector_ID: 1100)
+ALTER TABLE `kp_smnstllr_tntnstllng` ADD CONSTRAINT fk_kp_smnstllr_tntnstllng_1 FOREIGN KEY (`samensteller_id`) REFERENCES `samensteller` (`medewerker_id`);
+-- samensteller (many-to-many junction, Connector_ID: 12032)
 
-ALTER TABLE `KP_SMNSTLLR_TNTNSTLLNG` ADD CONSTRAINT FK_KP_SMNSTLLR_TNTNSTLLNG_2 FOREIGN KEY (`TENTOONSTELLING_ID`) REFERENCES `TENTOONSTELLING` (`TENTOONSTELLING_ID`);
--- TENTOONSTELLING (many-to-many junction, Connector_ID: 1100)
+ALTER TABLE `kp_smnstllr_tntnstllng` ADD CONSTRAINT fk_kp_smnstllr_tntnstllng_2 FOREIGN KEY (`tentoonstelling_id`) REFERENCES `tentoonstelling` (`tentoonstelling_id`);
+-- tentoonstelling (many-to-many junction, Connector_ID: 12032)
 
-ALTER TABLE `KP_MSMBJCT_HSTRSCH_PRSN_` ADD CONSTRAINT FK_KP_MSMBJCT_HSTRSCH_PRSN__1 FOREIGN KEY (`MUSEUMOBJECT_ID`) REFERENCES `MUSEUMOBJECT` (`MUSEUMOBJECT_ID`);
--- MUSEUMOBJECT (many-to-many junction, Connector_ID: 1103)
+ALTER TABLE `kp_msmbjct_hstrsch_prsn` ADD CONSTRAINT fk_kp_msmbjct_hstrsch_prsn_1 FOREIGN KEY (`museumobject_id`) REFERENCES `museumobject` (`museumobject_id`);
+-- museumobject (many-to-many junction, Connector_ID: 12035)
 
-ALTER TABLE `KP_MSMBJCT_HSTRSCH_PRSN_` ADD CONSTRAINT FK_KP_MSMBJCT_HSTRSCH_PRSN__2 FOREIGN KEY (`HISTORISCH_PERSOON__ID`) REFERENCES `HISTORISCH_PERSOON_` (`HISTORISCH_PERSOON__ID`);
--- HISTORISCH_PERSOON_ (many-to-many junction, Connector_ID: 1103)
+ALTER TABLE `kp_msmbjct_hstrsch_prsn` ADD CONSTRAINT fk_kp_msmbjct_hstrsch_prsn_2 FOREIGN KEY (`historisch_persoon_id`) REFERENCES `historisch_persoon` (`historisch_persoon_id`);
+-- historisch_persoon (many-to-many junction, Connector_ID: 12035)
 
-ALTER TABLE `KP_MSMBJCT_TNTNSTLLNG` ADD CONSTRAINT FK_KP_MSMBJCT_TNTNSTLLNG_1 FOREIGN KEY (`MUSEUMOBJECT_ID`) REFERENCES `MUSEUMOBJECT` (`MUSEUMOBJECT_ID`);
--- MUSEUMOBJECT (many-to-many junction, Connector_ID: 1118)
+ALTER TABLE `kp_msmbjct_tntnstllng` ADD CONSTRAINT fk_kp_msmbjct_tntnstllng_1 FOREIGN KEY (`museumobject_id`) REFERENCES `museumobject` (`museumobject_id`);
+-- museumobject (many-to-many junction, Connector_ID: 12050)
 
-ALTER TABLE `KP_MSMBJCT_TNTNSTLLNG` ADD CONSTRAINT FK_KP_MSMBJCT_TNTNSTLLNG_2 FOREIGN KEY (`TENTOONSTELLING_ID`) REFERENCES `TENTOONSTELLING` (`TENTOONSTELLING_ID`);
--- TENTOONSTELLING (many-to-many junction, Connector_ID: 1118)
+ALTER TABLE `kp_msmbjct_tntnstllng` ADD CONSTRAINT fk_kp_msmbjct_tntnstllng_2 FOREIGN KEY (`tentoonstelling_id`) REFERENCES `tentoonstelling` (`tentoonstelling_id`);
+-- tentoonstelling (many-to-many junction, Connector_ID: 12050)
 
-ALTER TABLE `KP_INCDNT_MSMBJCT` ADD CONSTRAINT FK_KP_INCDNT_MSMBJCT_1 FOREIGN KEY (`INCIDENT_ID`) REFERENCES `INCIDENT` (`INCIDENT_ID`);
--- INCIDENT (many-to-many junction, Connector_ID: 1122)
+ALTER TABLE `kp_incdnt_msmbjct` ADD CONSTRAINT fk_kp_incdnt_msmbjct_1 FOREIGN KEY (`incident_id`) REFERENCES `incident` (`incident_id`);
+-- incident (many-to-many junction, Connector_ID: 12054)
 
-ALTER TABLE `KP_INCDNT_MSMBJCT` ADD CONSTRAINT FK_KP_INCDNT_MSMBJCT_2 FOREIGN KEY (`MUSEUMOBJECT_ID`) REFERENCES `MUSEUMOBJECT` (`MUSEUMOBJECT_ID`);
--- MUSEUMOBJECT (many-to-many junction, Connector_ID: 1122)
+ALTER TABLE `kp_incdnt_msmbjct` ADD CONSTRAINT fk_kp_incdnt_msmbjct_2 FOREIGN KEY (`museumobject_id`) REFERENCES `museumobject` (`museumobject_id`);
+-- museumobject (many-to-many junction, Connector_ID: 12054)
 
-ALTER TABLE `KP_CLLCT_MSMBJCT` ADD CONSTRAINT FK_KP_CLLCT_MSMBJCT_1 FOREIGN KEY (`COLLECTIE_ID`) REFERENCES `COLLECTIE` (`COLLECTIE_ID`);
--- COLLECTIE (many-to-many junction, Connector_ID: 1126)
+ALTER TABLE `kp_cllct_msmbjct` ADD CONSTRAINT fk_kp_cllct_msmbjct_1 FOREIGN KEY (`collectie_id`) REFERENCES `collectie` (`collectie_id`);
+-- collectie (many-to-many junction, Connector_ID: 12058)
 
-ALTER TABLE `KP_CLLCT_MSMBJCT` ADD CONSTRAINT FK_KP_CLLCT_MSMBJCT_2 FOREIGN KEY (`MUSEUMOBJECT_ID`) REFERENCES `MUSEUMOBJECT` (`MUSEUMOBJECT_ID`);
--- MUSEUMOBJECT (many-to-many junction, Connector_ID: 1126)
+ALTER TABLE `kp_cllct_msmbjct` ADD CONSTRAINT fk_kp_cllct_msmbjct_2 FOREIGN KEY (`museumobject_id`) REFERENCES `museumobject` (`museumobject_id`);
+-- museumobject (many-to-many junction, Connector_ID: 12058)
 
-ALTER TABLE `KP_LNR_BRKLN` ADD CONSTRAINT FK_KP_LNR_BRKLN_1 FOREIGN KEY (`LENER_ID`) REFERENCES `LENER` (`RECHTSPERSOON_ID`);
--- LENER (many-to-many junction, Connector_ID: 1128)
+ALTER TABLE `kp_lnr_brkln` ADD CONSTRAINT fk_kp_lnr_brkln_1 FOREIGN KEY (`lener_id`) REFERENCES `lener` (`rechtspersoon_id`);
+-- lener (many-to-many junction, Connector_ID: 12060)
 
-ALTER TABLE `KP_LNR_BRKLN` ADD CONSTRAINT FK_KP_LNR_BRKLN_2 FOREIGN KEY (`BRUIKLEEN_ID`) REFERENCES `BRUIKLEEN` (`BRUIKLEEN_ID`);
--- BRUIKLEEN (many-to-many junction, Connector_ID: 1128)
+ALTER TABLE `kp_lnr_brkln` ADD CONSTRAINT fk_kp_lnr_brkln_2 FOREIGN KEY (`bruikleen_id`) REFERENCES `bruikleen` (`bruikleen_id`);
+-- bruikleen (many-to-many junction, Connector_ID: 12060)
 
-ALTER TABLE `KP_BRKLN_TNTNSTLLNG` ADD CONSTRAINT FK_KP_BRKLN_TNTNSTLLNG_1 FOREIGN KEY (`BRUIKLEEN_ID`) REFERENCES `BRUIKLEEN` (`BRUIKLEEN_ID`);
--- BRUIKLEEN (many-to-many junction, Connector_ID: 1129)
+ALTER TABLE `kp_brkln_tntnstllng` ADD CONSTRAINT fk_kp_brkln_tntnstllng_1 FOREIGN KEY (`bruikleen_id`) REFERENCES `bruikleen` (`bruikleen_id`);
+-- bruikleen (many-to-many junction, Connector_ID: 12061)
 
-ALTER TABLE `KP_BRKLN_TNTNSTLLNG` ADD CONSTRAINT FK_KP_BRKLN_TNTNSTLLNG_2 FOREIGN KEY (`TENTOONSTELLING_ID`) REFERENCES `TENTOONSTELLING` (`TENTOONSTELLING_ID`);
--- TENTOONSTELLING (many-to-many junction, Connector_ID: 1129)
+ALTER TABLE `kp_brkln_tntnstllng` ADD CONSTRAINT fk_kp_brkln_tntnstllng_2 FOREIGN KEY (`tentoonstelling_id`) REFERENCES `tentoonstelling` (`tentoonstelling_id`);
+-- tentoonstelling (many-to-many junction, Connector_ID: 12061)
 
-ALTER TABLE `KP_MSMBJCT_BLNGHBBND` ADD CONSTRAINT FK_KP_MSMBJCT_BLNGHBBND_1 FOREIGN KEY (`MUSEUMOBJECT_ID`) REFERENCES `MUSEUMOBJECT` (`MUSEUMOBJECT_ID`);
--- MUSEUMOBJECT (many-to-many junction, Connector_ID: 1130)
+ALTER TABLE `kp_msmbjct_blnghbbnd` ADD CONSTRAINT fk_kp_msmbjct_blnghbbnd_1 FOREIGN KEY (`museumobject_id`) REFERENCES `museumobject` (`museumobject_id`);
+-- museumobject (many-to-many junction, Connector_ID: 12062)
 
-ALTER TABLE `KP_MSMBJCT_BLNGHBBND` ADD CONSTRAINT FK_KP_MSMBJCT_BLNGHBBND_2 FOREIGN KEY (`BELANGHEBBENDE_ID`) REFERENCES `BELANGHEBBENDE` (`RECHTSPERSOON_ID`);
--- BELANGHEBBENDE (many-to-many junction, Connector_ID: 1130)
+ALTER TABLE `kp_msmbjct_blnghbbnd` ADD CONSTRAINT fk_kp_msmbjct_blnghbbnd_2 FOREIGN KEY (`belanghebbende_id`) REFERENCES `belanghebbende` (`rechtspersoon_id`);
+-- belanghebbende (many-to-many junction, Connector_ID: 12062)
 
-ALTER TABLE `KP_TNTNSTLLNG_HSTRSCH_PRSN_` ADD CONSTRAINT FK_KP_TNTNSTLLNG_HSTRSCH_PRSN__1 FOREIGN KEY (`TENTOONSTELLING_ID`) REFERENCES `TENTOONSTELLING` (`TENTOONSTELLING_ID`);
--- TENTOONSTELLING (many-to-many junction, Connector_ID: 1152)
+ALTER TABLE `kp_tntnstllng_hstrsch_prsn` ADD CONSTRAINT fk_kp_tntnstllng_hstrsch_prsn_1 FOREIGN KEY (`tentoonstelling_id`) REFERENCES `tentoonstelling` (`tentoonstelling_id`);
+-- tentoonstelling (many-to-many junction, Connector_ID: 12084)
 
-ALTER TABLE `KP_TNTNSTLLNG_HSTRSCH_PRSN_` ADD CONSTRAINT FK_KP_TNTNSTLLNG_HSTRSCH_PRSN__2 FOREIGN KEY (`HISTORISCH_PERSOON__ID`) REFERENCES `HISTORISCH_PERSOON_` (`HISTORISCH_PERSOON__ID`);
--- HISTORISCH_PERSOON_ (many-to-many junction, Connector_ID: 1152)
+ALTER TABLE `kp_tntnstllng_hstrsch_prsn` ADD CONSTRAINT fk_kp_tntnstllng_hstrsch_prsn_2 FOREIGN KEY (`historisch_persoon_id`) REFERENCES `historisch_persoon` (`historisch_persoon_id`);
+-- historisch_persoon (many-to-many junction, Connector_ID: 12084)
 
-ALTER TABLE `MUSEUMOBJECT` ADD CONSTRAINT FK_MUSEUMOBJECT_LOCATIE FOREIGN KEY (`LOCATIE_STANDPLAATS_ID`) REFERENCES `STANDPLAATS` (`STANDPLAATS_ID`);
--- LOCATIE (0..* to 0..1, Connector_ID: 1117)
+ALTER TABLE `museumobject` ADD CONSTRAINT fk_museumobject_locatie FOREIGN KEY (`locatie_standplaats_id`) REFERENCES `standplaats` (`standplaats_id`);
+-- locatie (0..* to 0..1, Connector_ID: 12049)
 
-ALTER TABLE `MUSEUMOBJECT` ADD CONSTRAINT FK_MUSEUMOBJECT_BETREFT FOREIGN KEY (`BETREFT_BRUIKLEEN_ID`) REFERENCES `BRUIKLEEN` (`BRUIKLEEN_ID`);
--- BETREFT (0..* to 0..1, Connector_ID: 1127)
+ALTER TABLE `museumobject` ADD CONSTRAINT fk_museumobject_betreft FOREIGN KEY (`betreft_bruikleen_id`) REFERENCES `bruikleen` (`bruikleen_id`);
+-- betreft (0..* to 0..1, Connector_ID: 12059)
 

@@ -1,0 +1,409 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Aanstelling en inzet",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Aanstelling en inzet",
+  "$defs": {
+    "Arbeidsovereenkomst": {
+      "title": "Arbeidsovereenkomst",
+      "description": "De overeenkomst waarbij de werknemer zich verbindt om in dienst van de organisatie, tegen loon, gedurende zekere tijd arbeid te verrichten.",
+      "type": "object",
+      "properties": {
+        "salaris": {
+          "type": "number",
+          "description": "Het bruto salaris per maand dat volgt uit schaal en periodiek, naar rato van de overeengekomen arbeidsduur."
+        },
+        "periodiek": {
+          "type": "integer",
+          "description": "Het volgnummer van de trede binnen de salarisschaal."
+        },
+        "schaal": {
+          "type": "integer",
+          "description": "De salarisschaal waarin de werknemer is ingedeeld."
+        },
+        "contractsoort": {
+          "type": "string",
+          "description": "Aanduiding of de overeenkomst voor bepaalde of voor onbepaalde tijd is aangegaan."
+        },
+        "cao": {
+          "type": "string",
+          "description": "De collectieve arbeidsovereenkomst die op de overeenkomst van toepassing is."
+        },
+        "banenafspraak": {
+          "type": "boolean",
+          "description": "Aanduiding dat de overeenkomst meetelt voor de banenafspraak voor mensen met een arbeidsbeperking."
+        },
+        "redenEinde": {
+          "type": "string",
+          "description": "De reden waarom de overeenkomst is geëindigd."
+        }
+      }
+    },
+    "Functie": {
+      "title": "Functie",
+      "description": "Het samenstel van taken en werkzaamheden dat aan een werknemer kan worden opgedragen.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De naam van de functie."
+        },
+        "omschrijving": {
+          "type": "string",
+          "description": "Een beschrijving van de functie."
+        },
+        "taken": {
+          "type": "string",
+          "description": "De taken die bij de functie horen."
+        },
+        "schaal": {
+          "type": "integer",
+          "description": "De salarisschaal waarin de functie is gewaardeerd."
+        },
+        "code": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De code waarmee de functie in de organisatie wordt aangeduid."
+        },
+        "leidinggevend": {
+          "type": "boolean",
+          "description": "Aanduiding dat aan de functie leidinggevende taken en personele verantwoordelijkheid zijn verbonden."
+        },
+        "werkomgeving": {
+          "type": "string",
+          "description": "De omgeving waarin het werk van de functie zich hoofdzakelijk afspeelt."
+        }
+      }
+    },
+    "Inzet": {
+      "title": "Inzet",
+      "description": "De inzet van een werknemer voor een functie bij een organisatorische eenheid in een bepaalde periode, op grond van een aanstellingscontract.",
+      "type": "object",
+      "properties": {
+        "datumBegin": {
+          "type": "string",
+          "format": "date",
+          "description": "De eerste dag van de inzet."
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De laatste dag van de inzet."
+        },
+        "percentage": {
+          "type": "number",
+          "description": "Het deel van de uren van de inzet dat daadwerkelijk wordt uitgevoerd, als percentage."
+        },
+        "uren": {
+          "type": "number",
+          "description": "Het aantal uren per week van de inzet."
+        },
+        "bestemming": {
+          "type": "string",
+          "description": "Aanduiding of de inzet voor de eigen organisatie is of voor derden."
+        },
+        "schaal": {
+          "type": "integer",
+          "description": "De salarisschaal waarin de werknemer voor deze inzet is ingedeeld."
+        }
+      }
+    },
+    "OrganisatorischeEenheidHR": {
+      "title": "OrganisatorischeEenheidHR",
+      "description": "Een organisatorische eenheid zoals vastgelegd in de personeelsadministratie.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De naam van de eenheid in de personeelsadministratie."
+        },
+        "type": {
+          "type": "string",
+          "description": "Het niveau van de eenheid in de indeling van de organisatie."
+        }
+      }
+    },
+    "Rol": {
+      "title": "Rol",
+      "description": "Een taak of bevoegdheid die een werknemer in een bepaalde periode vervult binnen een organisatorische eenheid, naast of als onderdeel van zijn functie.",
+      "type": "object",
+      "properties": {
+        "datumBegin": {
+          "type": "string",
+          "format": "date",
+          "description": "De eerste dag waarop de werknemer de rol vervult."
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De laatste dag waarop de werknemer de rol vervult."
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Een vrije omschrijving van de rol."
+        },
+        "rolsoort": {
+          "type": "string",
+          "description": "De soort rol."
+        }
+      }
+    },
+    "Werknemer": {
+      "title": "Werknemer",
+      "description": "Een persoon die op grond van een aanstellingscontract werkzaamheden verricht voor de organisatie.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De achternaam van de werknemer."
+        },
+        "voornaam": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "De voornaam of roepnaam van de werknemer."
+        },
+        "geboortedatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de werknemer is geboren."
+        },
+        "woonplaats": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De plaats waar de werknemer woont."
+        }
+      }
+    },
+    "Contract": {
+      "title": "Contract",
+      "description": "Bindende overeenkomst",
+      "type": "object",
+      "properties": {
+        "contractRevisie": {
+          "type": "integer"
+        },
+        "internContractID": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "internContractRevisie": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "groep": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "type": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "categorie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "classificatie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "voorwaarde": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "beschrijving": {
+          "type": "string"
+        },
+        "zoekwoorden": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "autorisatiegroep": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "opmerkingen": {
+          "type": "string"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumCreatie": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Leverancier": {
+      "title": "Leverancier",
+      "description": "Een niet-natuurlijk persoon die een product of dienst levert aan de organisatie",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Medewerker": {
+      "title": "Medewerker",
+      "description": "Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID.",
+      "type": "object",
+      "properties": {
+        "medewerkerIdentificatie": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "<font color=\"#610e6a\">Een korte unieke aanduiding van de medewerker.</font>"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De achternaam zoals de medewerker die in het dagelijkse verkeer gebruikt.</font>"
+        },
+        "datumUitDienst": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een aanduiding van de datum waarop de arbeidsplaatsvervulling eindigt.</font>"
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "<font color=\"#610e6a\">Elektronisch postadres waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "functie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De aanduiding van de taken, rechten en plichten die de medewerker heeft of heeft gehad binnen de zaakbehandelende organisatie.</font>"
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Een aanduiding die aangeeft of de persoon een man of een vrouw is, of dat het geslacht nog onbekend is.</font>"
+        },
+        "medewerkerToelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij en/of over de medewerker.</font>"
+        },
+        "roepnaam": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "<font color=\"#610e6a\">Naam waarmee de werknemer wordt aangesproken.</font>"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Telefoonnummer waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "voorletters": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">De verzameling letters die gevormd wordt door de eerste letter van alle in volgorde voorkomende voornamen.</font>"
+        },
+        "voorvoegselAchternaam": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "<font color=\"#610e6a\">Dat deel van de geslachtsnaam dat voorkomt in Tabel 36 (GBA), voorvoegseltabel, en door een spatie van de geslachtsnaam is</font>\n<font color=\"#610e6a\">gescheiden.</font>"
+        },
+        "extern": {
+          "type": "string",
+          "description": "Medewerker is een externe?"
+        },
+        "datumInDienst": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Aanstellingscontract": {
+      "title": "Aanstellingscontract",
+      "description": "Een overeenkomst op grond waarvan een werknemer werkzaamheden verricht voor de organisatie.",
+      "type": "object",
+      "properties": {
+        "datumStart": {
+          "type": "string",
+          "format": "date",
+          "description": "De eerste dag waarop het contract geldt."
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De laatste dag waarop het contract geldt."
+        },
+        "urenPerWeek": {
+          "type": "number",
+          "description": "Het aantal uren per week dat volgens het contract wordt gewerkt."
+        },
+        "aanstellingssoort": {
+          "type": "string",
+          "description": "De soort aanstelling."
+        }
+      }
+    },
+    "Inhuurovereenkomst": {
+      "title": "Inhuurovereenkomst",
+      "description": "Een overeenkomst op grond waarvan een externe kracht werkzaamheden verricht voor de organisatie, zonder bij haar in dienst te zijn.",
+      "type": "object",
+      "properties": {
+        "kosten": {
+          "type": "number",
+          "description": "De kosten van de inhuur over de looptijd van de overeenkomst, in euro's."
+        }
+      }
+    },
+    "OverigeAanstelling": {
+      "title": "OverigeAanstelling",
+      "description": "Een aanstellingscontract dat geen arbeidsovereenkomst en geen inhuurovereenkomst is.",
+      "type": "object",
+      "properties": {}
+    },
+    "Looncomponent": {
+      "title": "Looncomponent",
+      "description": "Een bestanddeel van de loonsom van een arbeidsovereenkomst in een kalenderjaar.",
+      "type": "object",
+      "properties": {
+        "jaar": {
+          "type": "integer",
+          "description": "Het kalenderjaar waarop het bedrag betrekking heeft."
+        },
+        "looncomponentsoort": {
+          "type": "string",
+          "description": "Het bestanddeel van de loonsom."
+        },
+        "bedrag": {
+          "type": "number",
+          "description": "Het bedrag over het jaar, in euro's."
+        }
+      }
+    },
+    "Opleidingsbudget": {
+      "title": "Opleidingsbudget",
+      "description": "Het bedrag dat voor een kalenderjaar is begroot voor opleiding en ontwikkeling bij een organisatorische eenheid.",
+      "type": "object",
+      "properties": {
+        "jaar": {
+          "type": "integer",
+          "description": "Het kalenderjaar waarvoor het budget is begroot."
+        },
+        "bedrag": {
+          "type": "number",
+          "description": "Het begrote bedrag, in euro's."
+        }
+      }
+    }
+  }
+}

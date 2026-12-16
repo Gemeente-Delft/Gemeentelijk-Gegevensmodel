@@ -1,236 +1,237 @@
-CREATE TABLE KOSTENPLAATS (
-    KOSTENPLAATS_ID INTEGER PRIMARY KEY,
-    BTWCODE VARCHAR(255),
-    BTWOMSCHRIJVING VARCHAR(80),
-    KOSTENPLAATSSOORTCODE DECIMAL(10,2),
-    KOSTENPLAATSSOORTOMSCHRIJVING DECIMAL(10,2),
-    KOSTENPLAATSTYPECODE DECIMAL(10,2),
-    KOSTENPLAATSTYPEOMSCHRIJVING DECIMAL(10,2),
-    NAAM VARCHAR(80),
-    OMSCHRIJVING VARCHAR(200)
+CREATE TABLE activiteitsoort (
+    activiteitsoort_id INTEGER PRIMARY KEY,
+    naam VARCHAR(80),
+    omschrijving TEXT
 );
 
-CREATE TABLE ACTIVITEITSOORT (
-    ACTIVITEITSOORT_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT
+CREATE TABLE doelgroep (
+    doelgroep_id INTEGER PRIMARY KEY,
+    bestaat_uit_doelgroep_id INTEGER,
+    branch VARCHAR(80),
+    naam VARCHAR(80),
+    omschrijving TEXT,
+    segment VARCHAR(80)
 );
 
-CREATE TABLE MAILING (
-    MAILING_ID INTEGER PRIMARY KEY,
-    DATUM DATE,
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT
+CREATE TABLE kostenplaats (
+    kostenplaats_id INTEGER PRIMARY KEY,
+    btw_code VARCHAR(40),
+    btw_omschrijving VARCHAR(80),
+    indicatie_hulpkostenplaats BOOLEAN,
+    kostenplaatssoort_code VARCHAR(20),
+    kostenplaatssoort_omschrijving VARCHAR(80),
+    kostenplaatstype_code VARCHAR(20),
+    kostenplaatstype_omschrijving VARCHAR(80),
+    naam VARCHAR(80),
+    omschrijving VARCHAR(200)
 );
 
-CREATE TABLE TENTOONSTELLING (
-    TENTOONSTELLING_ID INTEGER PRIMARY KEY,
-    DATUMEINDE DATE,
-    DATUMSTART DATE,
-    OMSCHRIJVING TEXT,
-    SUBTITEL VARCHAR(200),
-    TITEL VARCHAR(80)
+CREATE TABLE mailing (
+    mailing_id INTEGER PRIMARY KEY,
+    datum DATE,
+    naam VARCHAR(80),
+    omschrijving TEXT
 );
 
-CREATE TABLE VOORZIENING (
-    VOORZIENING_ID INTEGER PRIMARY KEY,
-    AANTALBESCHIKBAAR INTEGER,
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT
+CREATE TABLE programmasoort (
+    programmasoort_id INTEGER PRIMARY KEY,
+    naam VARCHAR(80),
+    omschrijving TEXT
 );
 
-CREATE TABLE PROGRAMMASOORT (
-    PROGRAMMASOORT_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT
+CREATE TABLE rechtspersoon (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_buitenland VARCHAR(149),
+    adres_correspondentie VARCHAR(100),
+    emailadres VARCHAR(80),
+    faxnummer VARCHAR(20),
+    identificatie VARCHAR(17),
+    kvk_nummer VARCHAR(20),
+    naam VARCHAR(200),
+    rechtsvorm VARCHAR(100),
+    rekeningnummer VARCHAR(34),
+    telefoonnummer VARCHAR(20)
 );
 
-CREATE TABLE RECHTSPERSOON (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESBUITENLAND VARCHAR(255),
-    ADRESCORRESPONDENTIE VARCHAR(100),
-    EMAILADRES VARCHAR(80),
-    FAXNUMMER VARCHAR(20),
-    IDENTIFICATIE VARCHAR(255),
-    KVKNUMMER VARCHAR(20),
-    NAAM VARCHAR(200),
-    RECHTSVORM VARCHAR(100),
-    REKENINGNUMMER VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20)
+CREATE TABLE tentoonstelling (
+    tentoonstelling_id INTEGER PRIMARY KEY,
+    datum_einde DATE,
+    datum_start DATE,
+    omschrijving TEXT,
+    subtitel VARCHAR(200),
+    titel VARCHAR(80)
 );
 
-CREATE TABLE ZAAL (
-    ZAAL_ID INTEGER PRIMARY KEY,
-    CAPACITEIT INTEGER,
-    NAAM VARCHAR(80),
-    NUMMER INTEGER,
-    OMSCHRIJVING TEXT
+CREATE TABLE voorziening (
+    voorziening_id INTEGER PRIMARY KEY,
+    aantal_beschikbaar INTEGER,
+    naam VARCHAR(80),
+    omschrijving TEXT
 );
 
-CREATE TABLE DOELGROEP (
-    DOELGROEP_ID INTEGER PRIMARY KEY,
-    BESTAAT_UIT_DOELGROEP_ID INTEGER,
-    BRANCH VARCHAR(80),
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT,
-    SEGMENT VARCHAR(80)
+CREATE TABLE zaal (
+    zaal_id INTEGER PRIMARY KEY,
+    capaciteit INTEGER,
+    naam VARCHAR(80),
+    nummer INTEGER,
+    omschrijving TEXT
 );
 
-CREATE TABLE RONDLEIDING (
-    RONDLEIDING_ID INTEGER PRIMARY KEY,
-    EINDTIJD TIMESTAMP,
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT,
-    STARTTIJD TIMESTAMP,
-    VOOR_TENTOONSTELLING_ID INTEGER
+CREATE TABLE leverancier (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200),
+    nummer VARCHAR(40)
 );
 
-CREATE TABLE LEVERANCIER (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200),
-    NUMMER VARCHAR(255)
+CREATE TABLE museumrelatie (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    relatiesoort VARCHAR(80)
 );
 
-CREATE TABLE KP_TNTNSTLLNG_ZL (
-    KP_TNTNSTLLNG_ZL_ID INTEGER PRIMARY KEY,
-    TENTOONSTELLING_ID INTEGER,
-    ZAAL_ID INTEGER
+CREATE TABLE rondleiding (
+    rondleiding_id INTEGER PRIMARY KEY,
+    eindtijd TIMESTAMP,
+    naam VARCHAR(80),
+    omschrijving TEXT,
+    starttijd TIMESTAMP,
+    voor_tentoonstelling_id INTEGER
 );
 
-CREATE TABLE PRODUCTIE_EENHEID (
-    PRODUCTIE_EENHEID_ID INTEGER PRIMARY KEY,
-    BETREFT_LEVERANCIER_ID INTEGER
+CREATE TABLE kp_tntnstllng_zl (
+    kp_tntnstllng_zl_id INTEGER PRIMARY KEY,
+    tentoonstelling_id INTEGER,
+    zaal_id INTEGER
 );
 
-CREATE TABLE RESERVERING (
-    RESERVERING_ID INTEGER PRIMARY KEY,
-    AANTAL INTEGER,
-    BETREFT_PRODUCTIE_EENHEID_ID INTEGER,
-    BETREFT_VOORZIENING_ID INTEGER,
-    BETREFT_ZAAL_ID INTEGER,
-    BTW VARCHAR(255),
-    TIJDTOT TIMESTAMP,
-    TIJDVANAF TIMESTAMP,
-    TOTAALPRIJS DECIMAL(10,2)
+CREATE TABLE productie_eenheid (
+    productie_eenheid_id INTEGER PRIMARY KEY,
+    betreft_leverancier_id INTEGER
 );
 
-CREATE TABLE ACTIVITEIT (
-    ACTIVITEIT_ID INTEGER PRIMARY KEY,
-    AANTALPERSONEN INTEGER,
-    BESTAAT_UIT_ACTIVITEIT_ID INTEGER,
-    HEEFT_RESERVERING_ID INTEGER,
-    HEEFT_RONDLEIDING_ID INTEGER,
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT,
-    VAN_SOORT_ACTIVITEITSOORT_ID INTEGER
+CREATE TABLE kp_mlng_msmrlt (
+    kp_mlng_msmrlt_id INTEGER PRIMARY KEY,
+    mailing_id INTEGER,
+    museumrelatie_id INTEGER
 );
 
-CREATE TABLE PROGRAMMA (
-    PROGRAMMA_ID INTEGER PRIMARY KEY,
-    BESTAAT_UIT_ACTIVITEIT_ID INTEGER,
-    BTW VARCHAR(255),
-    EINDTIJD TIMESTAMP,
-    HEEFT_KOSTENPLAATS_ID INTEGER,
-    LOCATIE VARCHAR(80),
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT,
-    PRIJSEXCLUSIEFBTW DECIMAL(10,2),
-    PUBLIEKSTAAK VARCHAR(80),
-    SCHOOLNIVEAU VARCHAR(80),
-    STARTTIJD TIMESTAMP
+CREATE TABLE kp_msmrlt_dlgrp (
+    kp_msmrlt_dlgrp_id INTEGER PRIMARY KEY,
+    museumrelatie_id INTEGER,
+    doelgroep_id INTEGER
 );
 
-CREATE TABLE MUSEUMRELATIE (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    RELATIESOORT VARCHAR(80),
-    VOOR_PROGRAMMA_ID INTEGER
+CREATE TABLE programma (
+    programma_id INTEGER PRIMARY KEY,
+    btw VARCHAR(8),
+    eindtijd TIMESTAMP,
+    heeft_kostenplaats_id INTEGER,
+    locatie VARCHAR(80),
+    naam VARCHAR(80),
+    omschrijving TEXT,
+    prijs_exclusief_btw DECIMAL(10,2),
+    publiekstaak VARCHAR(80),
+    schoolniveau VARCHAR(80),
+    starttijd TIMESTAMP,
+    voor_museumrelatie_id INTEGER
 );
 
-CREATE TABLE KP_PRGRMM_PRGRMMSRT (
-    KP_PRGRMM_PRGRMMSRT_ID INTEGER PRIMARY KEY,
-    PROGRAMMA_ID INTEGER,
-    PROGRAMMASOORT_ID INTEGER
+CREATE TABLE activiteit (
+    activiteit_id INTEGER PRIMARY KEY,
+    aantal_personen INTEGER,
+    bestaat_uit_activiteit_id INTEGER,
+    bestaat_uit_programma_id INTEGER,
+    heeft_rondleiding_id INTEGER,
+    naam VARCHAR(80),
+    omschrijving TEXT,
+    van_soort_activiteitsoort_id INTEGER
 );
 
-CREATE TABLE KP_MSMRLT_DLGRP (
-    KP_MSMRLT_DLGRP_ID INTEGER PRIMARY KEY,
-    MUSEUMRELATIE_ID INTEGER,
-    DOELGROEP_ID INTEGER
+CREATE TABLE kp_prgrmm_prgrmmsrt (
+    kp_prgrmm_prgrmmsrt_id INTEGER PRIMARY KEY,
+    programma_id INTEGER,
+    programmasoort_id INTEGER
 );
 
-CREATE TABLE KP_MLNG_MSMRLT (
-    KP_MLNG_MSMRLT_ID INTEGER PRIMARY KEY,
-    MAILING_ID INTEGER,
-    MUSEUMRELATIE_ID INTEGER
+CREATE TABLE reservering (
+    reservering_id INTEGER PRIMARY KEY,
+    aantal INTEGER,
+    betreft_productie_eenheid_id INTEGER,
+    betreft_voorziening_id INTEGER,
+    betreft_zaal_id INTEGER,
+    btw VARCHAR(8),
+    heeft_activiteit_id INTEGER,
+    tijd_tot TIMESTAMP,
+    tijd_vanaf TIMESTAMP,
+    totaalprijs DECIMAL(10,2)
 );
 
-ALTER TABLE MUSEUMRELATIE ADD CONSTRAINT FK_MUSEUMRELATIE_GEN_RECHTSPERSOON FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- Generalization to RECHTSPERSOON
+ALTER TABLE museumrelatie ADD CONSTRAINT fk_museumrelatie_gen_rechtspersoon FOREIGN KEY (rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- Generalization to rechtspersoon
 
-ALTER TABLE LEVERANCIER ADD CONSTRAINT FK_LEVERANCIER_GEN_RECHTSPERSOON FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- Generalization to RECHTSPERSOON
+ALTER TABLE leverancier ADD CONSTRAINT fk_leverancier_gen_rechtspersoon FOREIGN KEY (rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- Generalization to rechtspersoon
 
-ALTER TABLE KP_TNTNSTLLNG_ZL ADD CONSTRAINT FK_KP_TNTNSTLLNG_ZL_1 FOREIGN KEY (TENTOONSTELLING_ID) REFERENCES TENTOONSTELLING (TENTOONSTELLING_ID);
--- TENTOONSTELLING (many-to-many junction, Connector_ID: 1099)
+ALTER TABLE kp_tntnstllng_zl ADD CONSTRAINT fk_kp_tntnstllng_zl_1 FOREIGN KEY (tentoonstelling_id) REFERENCES tentoonstelling (tentoonstelling_id);
+-- tentoonstelling (many-to-many junction, Connector_ID: 12031)
 
-ALTER TABLE KP_TNTNSTLLNG_ZL ADD CONSTRAINT FK_KP_TNTNSTLLNG_ZL_2 FOREIGN KEY (ZAAL_ID) REFERENCES ZAAL (ZAAL_ID);
--- ZAAL (many-to-many junction, Connector_ID: 1099)
+ALTER TABLE kp_tntnstllng_zl ADD CONSTRAINT fk_kp_tntnstllng_zl_2 FOREIGN KEY (zaal_id) REFERENCES zaal (zaal_id);
+-- zaal (many-to-many junction, Connector_ID: 12031)
 
-ALTER TABLE KP_PRGRMM_PRGRMMSRT ADD CONSTRAINT FK_KP_PRGRMM_PRGRMMSRT_1 FOREIGN KEY (PROGRAMMA_ID) REFERENCES PROGRAMMA (PROGRAMMA_ID);
--- PROGRAMMA (many-to-many junction, Connector_ID: 1107)
+ALTER TABLE kp_prgrmm_prgrmmsrt ADD CONSTRAINT fk_kp_prgrmm_prgrmmsrt_1 FOREIGN KEY (programma_id) REFERENCES programma (programma_id);
+-- programma (many-to-many junction, Connector_ID: 12039)
 
-ALTER TABLE KP_PRGRMM_PRGRMMSRT ADD CONSTRAINT FK_KP_PRGRMM_PRGRMMSRT_2 FOREIGN KEY (PROGRAMMASOORT_ID) REFERENCES PROGRAMMASOORT (PROGRAMMASOORT_ID);
--- PROGRAMMASOORT (many-to-many junction, Connector_ID: 1107)
+ALTER TABLE kp_prgrmm_prgrmmsrt ADD CONSTRAINT fk_kp_prgrmm_prgrmmsrt_2 FOREIGN KEY (programmasoort_id) REFERENCES programmasoort (programmasoort_id);
+-- programmasoort (many-to-many junction, Connector_ID: 12039)
 
-ALTER TABLE KP_MLNG_MSMRLT ADD CONSTRAINT FK_KP_MLNG_MSMRLT_1 FOREIGN KEY (MAILING_ID) REFERENCES MAILING (MAILING_ID);
--- MAILING (many-to-many junction, Connector_ID: 1120)
+ALTER TABLE kp_mlng_msmrlt ADD CONSTRAINT fk_kp_mlng_msmrlt_1 FOREIGN KEY (mailing_id) REFERENCES mailing (mailing_id);
+-- mailing (many-to-many junction, Connector_ID: 12052)
 
-ALTER TABLE KP_MLNG_MSMRLT ADD CONSTRAINT FK_KP_MLNG_MSMRLT_2 FOREIGN KEY (MUSEUMRELATIE_ID) REFERENCES MUSEUMRELATIE (RECHTSPERSOON_ID);
--- MUSEUMRELATIE (many-to-many junction, Connector_ID: 1120)
+ALTER TABLE kp_mlng_msmrlt ADD CONSTRAINT fk_kp_mlng_msmrlt_2 FOREIGN KEY (museumrelatie_id) REFERENCES museumrelatie (rechtspersoon_id);
+-- museumrelatie (many-to-many junction, Connector_ID: 12052)
 
-ALTER TABLE KP_MSMRLT_DLGRP ADD CONSTRAINT FK_KP_MSMRLT_DLGRP_1 FOREIGN KEY (MUSEUMRELATIE_ID) REFERENCES MUSEUMRELATIE (RECHTSPERSOON_ID);
--- MUSEUMRELATIE (many-to-many junction, Connector_ID: 1124)
+ALTER TABLE kp_msmrlt_dlgrp ADD CONSTRAINT fk_kp_msmrlt_dlgrp_1 FOREIGN KEY (museumrelatie_id) REFERENCES museumrelatie (rechtspersoon_id);
+-- museumrelatie (many-to-many junction, Connector_ID: 12056)
 
-ALTER TABLE KP_MSMRLT_DLGRP ADD CONSTRAINT FK_KP_MSMRLT_DLGRP_2 FOREIGN KEY (DOELGROEP_ID) REFERENCES DOELGROEP (DOELGROEP_ID);
--- DOELGROEP (many-to-many junction, Connector_ID: 1124)
+ALTER TABLE kp_msmrlt_dlgrp ADD CONSTRAINT fk_kp_msmrlt_dlgrp_2 FOREIGN KEY (doelgroep_id) REFERENCES doelgroep (doelgroep_id);
+-- doelgroep (many-to-many junction, Connector_ID: 12056)
 
-ALTER TABLE RONDLEIDING ADD CONSTRAINT FK_RONDLEIDING_VOOR FOREIGN KEY (VOOR_TENTOONSTELLING_ID) REFERENCES TENTOONSTELLING (TENTOONSTELLING_ID);
--- VOOR (0..* to 0..1, Connector_ID: 1102)
+ALTER TABLE rondleiding ADD CONSTRAINT fk_rondleiding_voor FOREIGN KEY (voor_tentoonstelling_id) REFERENCES tentoonstelling (tentoonstelling_id);
+-- voor (0..* to 0..1, Connector_ID: 12034)
 
-ALTER TABLE RESERVERING ADD CONSTRAINT FK_RESERVERING_BETREFT FOREIGN KEY (BETREFT_ZAAL_ID) REFERENCES ZAAL (ZAAL_ID);
--- BETREFT (0..* to 0..1, Connector_ID: 1104)
+ALTER TABLE reservering ADD CONSTRAINT fk_reservering_betreft FOREIGN KEY (betreft_zaal_id) REFERENCES zaal (zaal_id);
+-- betreft (0..* to 0..1, Connector_ID: 12036)
 
-ALTER TABLE RESERVERING ADD CONSTRAINT FK_RESERVERING_BETREFT_2 FOREIGN KEY (BETREFT_VOORZIENING_ID) REFERENCES VOORZIENING (VOORZIENING_ID);
--- BETREFT (0..* to 0..1, Connector_ID: 1105)
+ALTER TABLE reservering ADD CONSTRAINT fk_reservering_betreft_2 FOREIGN KEY (betreft_voorziening_id) REFERENCES voorziening (voorziening_id);
+-- betreft (0..* to 0..1, Connector_ID: 12037)
 
-ALTER TABLE PROGRAMMA ADD CONSTRAINT FK_PROGRAMMA_HEEFT FOREIGN KEY (HEEFT_KOSTENPLAATS_ID) REFERENCES KOSTENPLAATS (KOSTENPLAATS_ID);
--- HEEFT (0..* to 1, Connector_ID: 1106)
+ALTER TABLE programma ADD CONSTRAINT fk_programma_heeft FOREIGN KEY (heeft_kostenplaats_id) REFERENCES kostenplaats (kostenplaats_id);
+-- heeft (0..* to 1, Connector_ID: 12038)
 
-ALTER TABLE RESERVERING ADD CONSTRAINT FK_RESERVERING_BETREFT_3 FOREIGN KEY (BETREFT_PRODUCTIE_EENHEID_ID) REFERENCES PRODUCTIE_EENHEID (PRODUCTIE_EENHEID_ID);
--- BETREFT (0..* to 0..1, Connector_ID: 1108)
+ALTER TABLE reservering ADD CONSTRAINT fk_reservering_betreft_3 FOREIGN KEY (betreft_productie_eenheid_id) REFERENCES productie_eenheid (productie_eenheid_id);
+-- betreft (0..* to 0..1, Connector_ID: 12040)
 
-ALTER TABLE PRODUCTIE_EENHEID ADD CONSTRAINT FK_PRODUCTIE_EENHEID_BETREFT FOREIGN KEY (BETREFT_LEVERANCIER_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- BETREFT (0..* to 0..1, Connector_ID: 1109)
+ALTER TABLE productie_eenheid ADD CONSTRAINT fk_productie_eenheid_betreft FOREIGN KEY (betreft_leverancier_id) REFERENCES leverancier (rechtspersoon_id);
+-- betreft (0..* to 0..1, Connector_ID: 12041)
 
-ALTER TABLE MUSEUMRELATIE ADD CONSTRAINT FK_MUSEUMRELATIE_VOOR FOREIGN KEY (VOOR_PROGRAMMA_ID) REFERENCES PROGRAMMA (PROGRAMMA_ID);
--- VOOR (1 to 0..*, Connector_ID: 1115)
+ALTER TABLE programma ADD CONSTRAINT fk_programma_voor FOREIGN KEY (voor_museumrelatie_id) REFERENCES museumrelatie (rechtspersoon_id);
+-- voor (1 to 0..*, Connector_ID: 12047)
 
-ALTER TABLE DOELGROEP ADD CONSTRAINT FK_DOELGROEP_BESTAAT_UIT FOREIGN KEY (BESTAAT_UIT_DOELGROEP_ID) REFERENCES DOELGROEP (DOELGROEP_ID);
--- BESTAAT_UIT (1 to 0..*, Connector_ID: 1125)
+ALTER TABLE doelgroep ADD CONSTRAINT fk_doelgroep_bestaat_uit FOREIGN KEY (bestaat_uit_doelgroep_id) REFERENCES doelgroep (doelgroep_id);
+-- bestaat_uit (1 to 0..*, Connector_ID: 12057)
 
-ALTER TABLE PROGRAMMA ADD CONSTRAINT FK_PROGRAMMA_BESTAAT_UIT FOREIGN KEY (BESTAAT_UIT_ACTIVITEIT_ID) REFERENCES ACTIVITEIT (ACTIVITEIT_ID);
--- BESTAAT_UIT (1 to 0..*, Connector_ID: 1135)
+ALTER TABLE activiteit ADD CONSTRAINT fk_activiteit_bestaat_uit FOREIGN KEY (bestaat_uit_programma_id) REFERENCES programma (programma_id);
+-- bestaat_uit (1 to 0..*, Connector_ID: 12067)
 
-ALTER TABLE ACTIVITEIT ADD CONSTRAINT FK_ACTIVITEIT_HEEFT FOREIGN KEY (HEEFT_RESERVERING_ID) REFERENCES RESERVERING (RESERVERING_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1136)
+ALTER TABLE reservering ADD CONSTRAINT fk_reservering_heeft FOREIGN KEY (heeft_activiteit_id) REFERENCES activiteit (activiteit_id);
+-- heeft (1 to 0..*, Connector_ID: 12068)
 
-ALTER TABLE ACTIVITEIT ADD CONSTRAINT FK_ACTIVITEIT_VAN_SOORT FOREIGN KEY (VAN_SOORT_ACTIVITEITSOORT_ID) REFERENCES ACTIVITEITSOORT (ACTIVITEITSOORT_ID);
--- VAN_SOORT (0..* to 1, Connector_ID: 1137)
+ALTER TABLE activiteit ADD CONSTRAINT fk_activiteit_van_soort FOREIGN KEY (van_soort_activiteitsoort_id) REFERENCES activiteitsoort (activiteitsoort_id);
+-- van_soort (0..* to 1, Connector_ID: 12069)
 
-ALTER TABLE ACTIVITEIT ADD CONSTRAINT FK_ACTIVITEIT_BESTAAT_UIT FOREIGN KEY (BESTAAT_UIT_ACTIVITEIT_ID) REFERENCES ACTIVITEIT (ACTIVITEIT_ID);
--- BESTAAT_UIT (1 to 0..*, Connector_ID: 1138)
+ALTER TABLE activiteit ADD CONSTRAINT fk_activiteit_bestaat_uit_2 FOREIGN KEY (bestaat_uit_activiteit_id) REFERENCES activiteit (activiteit_id);
+-- bestaat_uit (1 to 0..*, Connector_ID: 12070)
 
-ALTER TABLE ACTIVITEIT ADD CONSTRAINT FK_ACTIVITEIT_HEEFT_2 FOREIGN KEY (HEEFT_RONDLEIDING_ID) REFERENCES RONDLEIDING (RONDLEIDING_ID);
--- HEEFT (0..* to 0..1, Connector_ID: 1139)
+ALTER TABLE activiteit ADD CONSTRAINT fk_activiteit_heeft FOREIGN KEY (heeft_rondleiding_id) REFERENCES rondleiding (rondleiding_id);
+-- heeft (0..* to 0..1, Connector_ID: 12071)
 

@@ -1,0 +1,220 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Subsidie en Kostenplaats",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Subsidie en Kostenplaats",
+  "$defs": {
+    "Betaalmoment": {
+      "title": "Betaalmoment",
+      "description": "Moment waarop er een bepaald deel van de subsidie betaald moet worden.",
+      "type": "object",
+      "properties": {
+        "bedrag": {
+          "type": "number"
+        },
+        "datum": {
+          "type": "string",
+          "format": "date"
+        },
+        "voorschot": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Subsidie": {
+      "title": "Subsidie",
+      "description": "Aan derden toegekende financiele middelen, bestemd voor het uitvoeren van bepaalde activiteiten",
+      "type": "object",
+      "properties": {
+        "niveau": {
+          "type": "string"
+        },
+        "deadlineIndiening": {
+          "type": "string",
+          "format": "date"
+        },
+        "subsidiebedrag": {
+          "type": "number"
+        },
+        "coFinanciering": {
+          "type": "number"
+        },
+        "opmerkingen": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "accountantscontrole": {
+          "type": "boolean"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumVerzendingEindeafrekening": {
+          "type": "string",
+          "format": "date"
+        },
+        "gerealiseerdeProjectkosten": {
+          "type": "number"
+        },
+        "hoogteSubsidie": {
+          "type": "number"
+        },
+        "datumBehandeltermijn": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumSubsidievaststelling": {
+          "type": "string",
+          "format": "date"
+        },
+        "subsidievaststellingBedrag": {
+          "type": "number"
+        },
+        "ontvangenBedrag": {
+          "type": "number"
+        },
+        "datumBewaartermijn": {
+          "type": "string",
+          "format": "date"
+        },
+        "onderwerp": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "subsidiesoort": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "socialReturnVerplichting": {
+          "type": "boolean"
+        },
+        "socialReturnNagekomen": {
+          "type": "boolean"
+        },
+        "socialReturnBedrag": {
+          "type": "number"
+        },
+        "verantwoordenOp": {
+          "type": "string",
+          "format": "date"
+        },
+        "uitgaandeSubsidie": {
+          "type": "boolean"
+        },
+        "prestatiesubsidie": {
+          "type": "boolean",
+          "description": "Als Nee dan is het een stimuleringssubsidie\n\nAlleen bij uitgaande subsidies, anders NULL!"
+        },
+        "doelstelling": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "opmerkingenVoorschotten": {
+          "type": "string"
+        }
+      }
+    },
+    "Subsidiecomponent": {
+      "title": "Subsidiecomponent",
+      "description": "Onderdeel van een subisidie met een eigen kostenplaats.",
+      "type": "object",
+      "properties": {
+        "toegekendBedrag": {
+          "type": "number"
+        },
+        "gereserveerdBedrag": {
+          "type": "number"
+        }
+      }
+    },
+    "Subsidieprogramma": {
+      "title": "Subsidieprogramma",
+      "description": "Programma waarin meerdere subsidies worden verleend vanuit een bepaalde samenhang",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "programmabegroting": {
+          "type": "number"
+        }
+      }
+    },
+    "Kostenplaats": {
+      "title": "Kostenplaats",
+      "description": "Rekening waaraan boekingen in een financiële administratie samen worden toegeschreven.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "kostenplaatssoortCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kostenplaatssoortOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "kostenplaatstypeCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kostenplaatstypeOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "BTWCode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "BTWOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "indicatieHulpkostenplaats": {
+          "type": "boolean",
+          "description": "Indicatie of de kostenplaats een hulpkostenplaats is waarvan de kosten via een verdeelregel over andere kostenplaatsen worden verdeeld."
+        }
+      }
+    },
+    "Mutatie": {
+      "title": "Mutatie",
+      "description": "Boeking van een bedrag van de ene hoofdrekening naar de andere op een datum, toegeschreven aan een kostenplaats. Een mutatie ontstaat uit een factuurregel, batchregel of bankafschriftregel en kan met verbijzonderingen vanuit extra perspectieven worden gerapporteerd.",
+      "type": "object",
+      "properties": {
+        "datum": {
+          "type": "string",
+          "format": "date"
+        },
+        "bedrag": {
+          "type": "number"
+        }
+      }
+    }
+  }
+}

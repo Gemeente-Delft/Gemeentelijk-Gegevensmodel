@@ -1,0 +1,484 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Schouwrondes Beheersobjecten",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Schouwrondes Beheersobjecten",
+  "$defs": {
+    "Beheerobject": {
+      "title": "Beheerobject",
+      "description": "Verzamelobject - niveau 1",
+      "type": "object",
+      "properties": {
+        "aangemaaktDoor": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Medewerker (ID) welke het beheerobject in het beheersysteem aangemaakt heeft."
+        },
+        "beginGarantieperiode": {
+          "type": "string",
+          "format": "date",
+          "description": "Jaar waarin de garantieperiode van het opgeleverde beheerobject begint.\nEenheid: mmddyyyy"
+        },
+        "beheergebied": {
+          "type": "string",
+          "description": "Aanduiding van het beheergebied waarbinnen het beheerobject ligt. Indeling in beheergebieden is organisatiespecifiek."
+        },
+        "beheerobjectMemo": {
+          "type": "string",
+          "description": "Mogelijkheid om 1 of meerdere memovelden te registreren bij een beheerobject."
+        },
+        "beschermdeFloraEnFauna": {
+          "type": "boolean",
+          "description": "Aanduiding voor aanwezigheid  beschermde plantensoort en beschermde diersoort."
+        },
+        "buurt": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de buurt waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met buurtgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "datumMutatie": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop de digitale gegevens van het beheerobject voor het laatst gewijzigd zijn.\nEenheid: mmddyyyy"
+        },
+        "datumOplevering": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het beheerobject daadwerkelijk opgeleverd is. Begin van de garantieperiode.\nEenheid: mmddyyyy"
+        },
+        "datumPublicatieLV": {
+          "type": "string",
+          "format": "date",
+          "description": "Tijdstip waarop deze instantie van het beheerobject is opgenomen in de landelijke voorziening.\nEenheid: mmddyyyy"
+        },
+        "datumVerwijdering": {
+          "type": "string",
+          "format": "date",
+          "description": "Materiële levensduur, EindeGeldigheid\nEenheid: mmddyyyy"
+        },
+        "eindeGarantieperiode": {
+          "type": "string",
+          "format": "date",
+          "description": "Jaar waarin de garantieperiode van het opgeleverde beheerobject eindigt.\nEenheid: mmddyyyy"
+        },
+        "gebiedstype": {
+          "type": "string",
+          "description": "Aanduiding van het gebiedstype waarbinnen het beheerobject ligt. Conform de indeling zoals toegepast bij de CROW Benchmark Beheerprestaties."
+        },
+        "gemeente": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Naam van de gemeente waarbinnen het beheerobject ligt."
+        },
+        "gewijzigdDoor": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Medewerker (ID) welke het beheerobject in het beheersysteem gewijzigd heeft."
+        },
+        "grondsoort": {
+          "type": "string",
+          "description": "Aanduiding van de grondsoort op de plaats van het beheerobject. Voor de CROW Systematiek Wegbeheer kunnen uitsluitend de volgende vier grondsoorten worden gebruikt: zand, klei, klei/veen, veen. Overname uit een bodemkaart met grondsoorten of uit een referentielijst."
+        },
+        "grondsoortPlus": {
+          "type": "string",
+          "description": "Verdere bijzondering van de grondsoort op de plaats van het beheerobject."
+        },
+        "objectBeginTijd": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creatiedatum van het digitale beheerobject binnen het beheersysteem of in de bovenliggende georegistratie\nEenheid: mmddyyyy"
+        },
+        "objectEindtijd": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Vervaldatum van het digitale beheerobject binnen het beheersysteem of in de bovenliggende georegistratie\nEenheid: mmddyyyy"
+        },
+        "onderhoudsplichtige": {
+          "type": "string",
+          "description": "Organisatie welke verantwoordelijk is voor het onderhoud van het beheerobject."
+        },
+        "openbareRuimte": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de openbare ruimte, zoals gedefinieerd in IMGeo of in de BAG, waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met grenzen openbare ruimtes of uit de Basisregistratie Adressen en Gebouwen (zonder begrenzing)\nToelichting: Link naar: www.definities.geostandaarden.nl        Definitie IMGeo: een openbare ruime is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorziene buitenruimte die binnen één woonplaats is gelegen."
+        },
+        "postcode": {
+          "type": "string",
+          "maxLength": 6,
+          "description": "Aanduiding van het postcodegebied waarbinnen het beheerobject ligt. Overname uit 6 positie postcodekaart"
+        },
+        "stadsdeel": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van het stadsdeel waarbinnen het beheerobject ligt.  Overname uit IMGeo-bestand met woonplaats- of stadsdeelgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "theoretischEindejaar": {
+          "type": "integer",
+          "description": "Jaar dat het beheerobject aan het theoretische einde van haar levensduur is.\nEenheid: Jaartal"
+        },
+        "tijdstipRegistratie": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Formele historie, tijdstip registratie beheerobject.\nEenheid: mmddyyyy"
+        },
+        "typeBeheerder": {
+          "type": "string",
+          "description": "Een publiekrechtelijke instantie of (rechts)persoon die toeziet op de instandhouding van o.a. een object, kunstwerk of waterstaatswerk. De typen beheerder zijn conform de indeling in bronhouders (BGT).\nToelichting: De waarde wordt gebruikt voor de duiding van het fysieke beheer. De beheerder is de organisatie die verantwoordelijk voor het beheer van het terrein. Dit hoeft niet dezelfde organisatie te zijn die de (juridisch) eigenaar is van het terrein. Beheerder en Bronhouder hebben daarmee geen overlap."
+        },
+        "typeBeheerderPlus": {
+          "type": "string",
+          "description": "Nadere aanduiding van de beheerder van het beheerobject."
+        },
+        "typeEigenaar": {
+          "type": "string",
+          "description": "(rechts)persoon die het meest  omvattend recht op een zaak heeft . De typen eigenaren zijn conform de indeling in bronhouders (BGT)."
+        },
+        "typeEigenaarPlus": {
+          "type": "string",
+          "description": "Nadere aanduiding van de eigenaar van het beheerobject."
+        },
+        "typeLigging": {
+          "type": "string",
+          "description": "Aanduiding van de ligging van het beheerobject binnen of buiten de bebouwde kom.\nToelichting: Voor de bebouwde komgrens zijn verschillende definities, vanuit verschillende wetten. Suggestie: bebouwde komgrens aanhouden zoals vastgesteld door de gemeente die de eigenaar is van het beheerobject. Zie ook: Wegenverkeerswet, Wegenwet, Omgevingswet"
+        },
+        "waterschap": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van het waterschap, waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met waterschapsgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "wijk": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de wijk waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met wijkgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "woonplaats": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de woonplaats waarbinnen het beheerobject ligt.  Overname uit IMGeo-bestand met woonplaats- of stadsdeelgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "zettingsgevoeligheid": {
+          "type": "string",
+          "description": "‘Zettingsgevoelig’ is de indicatie van de zettingsgevoeligheid van de ondergrond of bodem. Zetting is het proces waar grond onder invloed van een belasting wordt samengedrukt; ook wel het geleidelijk en min of meer gelijkmatig"
+        },
+        "zettingsgevoeligheidPlus": {
+          "type": "string",
+          "description": "Aanduiding voor de mate van zettingsgevoeligheid."
+        }
+      }
+    },
+    "Actie": {
+      "title": "Actie",
+      "description": "Kleinst mogelijke eenheid van werk die zinvol onderscheiden kan worden, uitgevoerd door een persoon of machine op 1 plek op 1 moment.",
+      "type": "object",
+      "properties": {}
+    },
+    "CROWMelding": {
+      "title": "CROWMelding",
+      "description": "BOR-MELD is een CROW-standaard voor het vastleggen van meldingen.",
+      "type": "object",
+      "properties": {
+        "kwaliteitsniveau": {
+          "type": "string",
+          "enum": [
+            "Niveau A",
+            "Niveau A+",
+            "Niveau B",
+            "Niveau C",
+            "Niveau D"
+          ],
+          "description": "Enumeratie: CROWKwaliteitsniveaus"
+        }
+      }
+    },
+    "Inspectie": {
+      "title": "Inspectie",
+      "description": "het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.",
+      "type": "object",
+      "properties": {}
+    },
+    "KwaliteitscatalogusOpenbareRuimte": {
+      "title": "KwaliteitscatalogusOpenbareRuimte",
+      "description": "Catalogus van CROW met landelijke standaard kwaliteitsniveaus voor het beheer en onderhoud van de openbare ruimte, vastgelegd in beeldmeetlatten met foto's, beschrijvingen en prestatie-eisen. Zie https://www.crow.nl/kennisproducten/kwaliteitscatalogus-openbare-ruimte-2023/",
+      "type": "object",
+      "properties": {}
+    },
+    "Logboek": {
+      "title": "Logboek",
+      "description": "Registratie waarin gebeurtenissen worden bijgehouden.",
+      "type": "object",
+      "properties": {}
+    },
+    "Melding": {
+      "title": "Melding",
+      "description": "De betekenisvolle formulering van een waargenomen feit, waaraan een waarde kan worden toegekend",
+      "type": "object",
+      "properties": {
+        "datumMelding": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "categorie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "constatering": {
+          "type": "string"
+        },
+        "opmerkingen": {
+          "type": "string"
+        },
+        "advies": {
+          "type": "string"
+        },
+        "datumAdvies": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "uitgevoerd": {
+          "type": "boolean"
+        },
+        "datumUitvoering": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "foto": {
+          "type": "string",
+          "contentEncoding": "base64"
+        },
+        "locatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        }
+      }
+    },
+    "MeldingOngeval": {
+      "title": "MeldingOngeval",
+      "description": "Aangifte vna een ongeval",
+      "type": "object",
+      "properties": {}
+    },
+    "Schouwronde": {
+      "title": "Schouwronde",
+      "description": "Activiteit om te controleren of de opdrachtnemer aan de afspraken voldoet.",
+      "type": "object",
+      "properties": {}
+    },
+    "Storing": {
+      "title": "Storing",
+      "description": "Verlies van de mogelijkheid om volgens een specificatie te werken of om het vereiste resultaat te leveren.",
+      "type": "object",
+      "properties": {}
+    },
+    "Leverancier": {
+      "title": "Leverancier",
+      "description": "Een niet-natuurlijk persoon die een product of dienst levert aan de organisatie",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Medewerker": {
+      "title": "Medewerker",
+      "description": "Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID.",
+      "type": "object",
+      "properties": {
+        "medewerkerIdentificatie": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "<font color=\"#610e6a\">Een korte unieke aanduiding van de medewerker.</font>"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De achternaam zoals de medewerker die in het dagelijkse verkeer gebruikt.</font>"
+        },
+        "datumUitDienst": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een aanduiding van de datum waarop de arbeidsplaatsvervulling eindigt.</font>"
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "<font color=\"#610e6a\">Elektronisch postadres waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "functie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De aanduiding van de taken, rechten en plichten die de medewerker heeft of heeft gehad binnen de zaakbehandelende organisatie.</font>"
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Een aanduiding die aangeeft of de persoon een man of een vrouw is, of dat het geslacht nog onbekend is.</font>"
+        },
+        "medewerkerToelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij en/of over de medewerker.</font>"
+        },
+        "roepnaam": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "<font color=\"#610e6a\">Naam waarmee de werknemer wordt aangesproken.</font>"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Telefoonnummer waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "voorletters": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">De verzameling letters die gevormd wordt door de eerste letter van alle in volgorde voorkomende voornamen.</font>"
+        },
+        "voorvoegselAchternaam": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "<font color=\"#610e6a\">Dat deel van de geslachtsnaam dat voorkomt in Tabel 36 (GBA), voorvoegseltabel, en door een spatie van de geslachtsnaam is</font>\n<font color=\"#610e6a\">gescheiden.</font>"
+        },
+        "extern": {
+          "type": "string",
+          "description": "Medewerker is een externe?"
+        },
+        "datumInDienst": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "NatuurlijkPersoon": {
+      "title": "NatuurlijkPersoon",
+      "description": "Een INGESCHREVEN PERSOON of ANDER NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "aanduidingNaamgebruik": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Een aanduiding voor de wijze van aanschrijving van de ingeschrevene."
+        },
+        "geslachtsnaamAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De geslachtsnaam waarmee de persoon aangeschreven wil worden."
+        },
+        "voornamen": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De verzameling namen die, gescheiden door spaties, aan de\ngeslachtsnaam voorafgaat.."
+        },
+        "academischeTitel": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De ACADEMISCHE TITELs van een NATUURLIJK PERSOON."
+        },
+        "datumGeboorte": {
+          "type": "string",
+          "description": "De datum waarop de ander natuurljjk persoon is geboren.",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de ingeschreven persoon is geboren."
+        },
+        "geslachtsnaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De (geslachts)naam waarvan de eventueel aanwezige voorvoegsels en adellijke titel/predikaat zijn afgesplitst."
+        },
+        "overlijdensplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de persoon is overleden"
+        },
+        "voorlettersAanschrijving": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "De voorletters waarmee een persoon aangeschreven wil worden."
+        },
+        "datumOverlijden": {
+          "type": "string",
+          "description": "De datum van overlijden van een ANDER NATUURLIJK PERSOON",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteland": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is geboren."
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een aanduiding die aangeeft dat de ingeschrevene een man of een vrouw is, of dat het geslacht (nog) onbekend is."
+        },
+        "landOverlijden": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is overleden."
+        },
+        "voornamenAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De voornamen waarmee een persoon aangeschreven wil worden."
+        },
+        "voorvoegselGeslachtsnaam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Dat deel van de geslachtsnaam dat voorkomt in GBA Tabel 36, Voorvoegseltabel en, gescheiden door een spatie, vooraf gaat aan de rest van de geslachtsnaam."
+        },
+        "aanhefAanschrijving": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De aanhef waarmee de persoon aangeschreven wil worden."
+        },
+        "adellijkeTitelOfPredikaat": {
+          "type": "string",
+          "description": "Een omschrijving die aangeeft welke titel of welk predikaat behoort tot de naam (bij adellijke titel geslachtsnaam, bij predikaat voornaam)."
+        },
+        "burgerservicenummer": {
+          "type": "string",
+          "maxLength": 9
+        },
+        "handlichting": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Geeft aan of de rechter handlichting heeft verleend aan: - De Natuurlijk Persoon als eigenaar van een MaatschappelijkeActiviteit - De Natuurlijk Persoon als aansprakelijke"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "nationaliteit": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "bijzonderNederlanderschap": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "anummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Het administratienummer van het kind, bedoeld in de Wet BRP."
+        },
+        "indicatieOverleden": {
+          "type": "boolean",
+          "description": "Indicatie Overleden is een indicatie of de persoon al dan niet overleden is.\n\nDeze indicatie is enkel van belang als de gegevens uit de BRP niet beschikbaar zijn De datum van overlijden is soms niet bekend, maar wel dat iemand overleden is."
+        },
+        "indicatieAfschermingPersoonsgegevens": {
+          "type": "boolean",
+          "description": "Indicatie Afscherming Persoonsgegevens is een indicatie om aan te geven dat de gegevens van een persoon zijn afgeschermd."
+        }
+      }
+    }
+  }
+}

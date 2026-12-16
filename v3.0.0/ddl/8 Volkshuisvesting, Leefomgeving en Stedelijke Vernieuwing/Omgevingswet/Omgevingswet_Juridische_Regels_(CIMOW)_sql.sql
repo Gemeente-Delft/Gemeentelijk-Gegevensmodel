@@ -1,281 +1,281 @@
-CREATE TABLE `GEBIEDSAANWIJZING` (
-    `GEBIEDSAANWIJZING_ID` INT PRIMARY KEY,
-    `GROEP` VARCHAR(200),
-    `NAAM` VARCHAR(200),
-    `NEN3610ID` VARCHAR(80)
+CREATE TABLE `activiteit` (
+    `activiteit_id` INT PRIMARY KEY,
+    `bovenliggende_activiteit_activiteit_id` INT,
+    `gerelateerde_activiteit_activiteit_id` INT,
+    `groep` VARCHAR(200),
+    `naam` VARCHAR(200),
+    `nen3610_id` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ACTIVITEIT` (
-    `ACTIVITEIT_ID` INT PRIMARY KEY,
-    `BOVENLIGGENDE_ACTIVITEIT_ACTIVITEIT_ID` INT,
-    `GERELATEERDE_ACTIVITEIT_ACTIVITEIT_ID` INT,
-    `GROEP` VARCHAR(200),
-    `NAAM` VARCHAR(200),
-    `NEN3610ID` VARCHAR(80)
+CREATE TABLE `gebiedsaanwijzing` (
+    `gebiedsaanwijzing_id` INT PRIMARY KEY,
+    `groep` VARCHAR(200),
+    `naam` VARCHAR(200),
+    `nen3610_id` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `NORMWAARDE` (
-    `NORMWAARDE_ID` INT PRIMARY KEY,
-    `KWALITATIEVEWAARDE` VARCHAR(80),
-    `KWANTITATIEVEWAARDEEENHEID` VARCHAR(80),
-    `KWANTITATIEVEWAARDEOMVANG` VARCHAR(255)
+CREATE TABLE `locatie` (
+    `locatie_id` INT PRIMARY KEY,
+    `hoogte` INT,
+    `naam` VARCHAR(200),
+    `nen3610_id` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `LOCATIE` (
-    `LOCATIE_ID` INT PRIMARY KEY,
-    `HOOGTE` INT,
-    `NAAM` VARCHAR(200),
-    `NEN3610ID` VARCHAR(80)
+CREATE TABLE `norm` (
+    `norm_id` INT PRIMARY KEY,
+    `nen3610_id` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `REGELTEKST` (
-    `REGELTEKST_ID` INT PRIMARY KEY,
-    `IDENTIFICATIE` VARCHAR(200),
-    `IS_GERELATEERD_REGELTEKST_ID` INT,
-    `OMSCHRIJVING` TEXT,
-    `TEKST` TEXT,
-    `WERKINGSGEBIED_REGELTEKST_ID` INT
+CREATE TABLE `regeltekst` (
+    `regeltekst_id` INT PRIMARY KEY,
+    `identificatie` VARCHAR(200),
+    `is_gerelateerd_regeltekst_id` INT,
+    `omschrijving` TEXT,
+    `tekst` TEXT,
+    `werkingsgebied_regeltekst_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `FUNCTIE` (
-    `GEBIEDSAANWIJZING_ID` INT PRIMARY KEY,
-    `GROEP` VARCHAR(200),
-    `NAAM` VARCHAR(200)
+CREATE TABLE `beperkingsgebied` (
+    `gebiedsaanwijzing_id` INT PRIMARY KEY,
+    `groep` VARCHAR(200),
+    `naam` VARCHAR(200)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BEPERKINGSGEBIED` (
-    `GEBIEDSAANWIJZING_ID` INT PRIMARY KEY,
-    `GROEP` VARCHAR(200),
-    `NAAM` VARCHAR(200)
+CREATE TABLE `functie` (
+    `gebiedsaanwijzing_id` INT PRIMARY KEY,
+    `groep` VARCHAR(200),
+    `naam` VARCHAR(200)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `NORM` (
-    `NORM_ID` INT PRIMARY KEY,
-    `BEVAT_NORMWAARDE_ID` INT,
-    `NEN3610ID` VARCHAR(80)
+CREATE TABLE `kp_actvtt_lct` (
+    `kp_actvtt_lct_id` INT PRIMARY KEY,
+    `activiteit_id` INT,
+    `locatie_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_ACTVTT_LCT` (
-    `KP_ACTVTT_LCT_ID` INT PRIMARY KEY,
-    `ACTIVITEIT_ID` INT,
-    `LOCATIE_ID` INT
+CREATE TABLE `kp_gbdsnwjzng_lct` (
+    `kp_gbdsnwjzng_lct_id` INT PRIMARY KEY,
+    `gebiedsaanwijzing_id` INT,
+    `locatie_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_GBDSNWJZNG_LCT` (
-    `KP_GBDSNWJZNG_LCT_ID` INT PRIMARY KEY,
-    `GEBIEDSAANWIJZING_ID` INT,
-    `LOCATIE_ID` INT
+CREATE TABLE `normwaarde` (
+    `normwaarde_id` INT PRIMARY KEY,
+    `bevat_norm_id` INT,
+    `kwalitatieve_waarde` VARCHAR(80),
+    `kwantitatieve_waarde_eenheid` VARCHAR(80),
+    `kwantitatieve_waarde_omvang` DECIMAL(18,6)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_NRMWRD_LCT` (
-    `KP_NRMWRD_LCT_ID` INT PRIMARY KEY,
-    `NORMWAARDE_ID` INT,
-    `LOCATIE_ID` INT
+CREATE TABLE `omgevingsnorm` (
+    `norm_id` INT PRIMARY KEY,
+    `naam` VARCHAR(200),
+    `omgevingsnorm_groep` VARCHAR(200)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `JURIDISCHE_REGEL` (
-    `JURIDISCHE_REGEL_ID` INT PRIMARY KEY,
-    `DATUMBEKEND` DATE,
-    `DATUMEINDEGELDIGHEID` DATE,
-    `DATUMINWERKING` DATE,
-    `DATUMSTART` DATE,
-    `IS_OPGENOMEN_IN_REGELTEKST_ID` INT,
-    `OMSCHRIJVING` TEXT,
-    `REGELTEKST` VARCHAR(200),
-    `THEMA` VARCHAR(200)
+CREATE TABLE `omgevingswaarde` (
+    `norm_id` INT PRIMARY KEY,
+    `naam` VARCHAR(200),
+    `omgevingswaarde_groep` VARCHAR(200)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_RGLTKST_LCT` (
-    `KP_RGLTKST_LCT_ID` INT PRIMARY KEY,
-    `REGELTEKST_ID` INT,
-    `LOCATIE_ID` INT
+CREATE TABLE `juridische_regel` (
+    `juridische_regel_id` INT PRIMARY KEY,
+    `datum_bekend` DATE,
+    `datum_einde_geldigheid` DATE,
+    `datum_in_werking` DATE,
+    `datum_start` DATE,
+    `is_opgenomen_in_regeltekst_id` INT,
+    `omschrijving` TEXT,
+    `regeltekst` VARCHAR(200),
+    `thema` VARCHAR(200)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OMGEVINGSNORM` (
-    `NORM_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(200),
-    `OMGEVINGSNORMGROEP` VARCHAR(200)
+CREATE TABLE `kp_rgltkst_lct` (
+    `kp_rgltkst_lct_id` INT PRIMARY KEY,
+    `regeltekst_id` INT,
+    `locatie_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OMGEVINGSWAARDE` (
-    `NORM_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(200),
-    `OMGEVINGSWAARDEGROEP` VARCHAR(200)
+CREATE TABLE `kp_nrmwrd_lct` (
+    `kp_nrmwrd_lct_id` INT PRIMARY KEY,
+    `normwaarde_id` INT,
+    `locatie_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_JRDSCH_RGL_ACTVTT` (
-    `KP_JRDSCH_RGL_ACTVTT_ID` INT PRIMARY KEY,
-    `JURIDISCHE_REGEL_ID` INT,
-    `ACTIVITEIT_ID` INT
+CREATE TABLE `instructieregel` (
+    `juridische_regel_id` INT PRIMARY KEY,
+    `instructieregel_instrument` VARCHAR(200),
+    `instructieregel_taakuitoefening` VARCHAR(200)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OMGEVINGSWAARDEREGEL` (
-    `JURIDISCHE_REGEL_ID` INT PRIMARY KEY,
-    `GROEP` VARCHAR(200),
-    `NAAM` VARCHAR(200)
+CREATE TABLE `kp_jrdsch_rgl_actvtt` (
+    `kp_jrdsch_rgl_actvtt_id` INT PRIMARY KEY,
+    `juridische_regel_id` INT,
+    `activiteit_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `INSTRUCTIEREGEL` (
-    `JURIDISCHE_REGEL_ID` INT PRIMARY KEY,
-    `INSTRUCTIEREGELINSTRUMENT` VARCHAR(200),
-    `INSTRUCTIEREGELTAAKUITOEFENING` VARCHAR(200)
+CREATE TABLE `kp_jrdsch_rgl_lct` (
+    `kp_jrdsch_rgl_lct_id` INT PRIMARY KEY,
+    `juridische_regel_id` INT,
+    `locatie_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_JRDSCH_RGL_LCT` (
-    `KP_JRDSCH_RGL_LCT_ID` INT PRIMARY KEY,
-    `JURIDISCHE_REGEL_ID` INT,
-    `LOCATIE_ID` INT
+CREATE TABLE `omgevingswaarderegel` (
+    `juridische_regel_id` INT PRIMARY KEY,
+    `groep` VARCHAR(200),
+    `naam` VARCHAR(200)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `REGEL_VOOR_IEDEREEN` (
-    `JURIDISCHE_REGEL_ID` INT PRIMARY KEY,
-    `ACTIVITEITREGELKWALIFICATIE` VARCHAR(200)
+CREATE TABLE `regel_voor_iedereen` (
+    `juridische_regel_id` INT PRIMARY KEY,
+    `activiteit_regel_kwalificatie` VARCHAR(200)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_OMGVNGSWRDRGL_OMGVNGSNRM` (
-    `KP_OMGVNGSWRDRGL_OMGVNGSNRM_ID` INT PRIMARY KEY,
-    `OMGEVINGSWAARDEREGEL_ID` INT,
-    `OMGEVINGSNORM_ID` INT
+CREATE TABLE `kp_instrctrgl_gbdsnwjzng` (
+    `kp_instrctrgl_gbdsnwjzng_id` INT PRIMARY KEY,
+    `instructieregel_id` INT,
+    `gebiedsaanwijzing_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_OMGVNGSWRDRGL_OMGVNGSWRD` (
-    `KP_OMGVNGSWRDRGL_OMGVNGSWRD_ID` INT PRIMARY KEY,
-    `OMGEVINGSWAARDEREGEL_ID` INT,
-    `OMGEVINGSWAARDE_ID` INT
+CREATE TABLE `kp_omgvngswrdrgl_omgvngsnrm` (
+    `kp_omgvngswrdrgl_omgvngsnrm_id` INT PRIMARY KEY,
+    `omgevingswaarderegel_id` INT,
+    `omgevingsnorm_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_INSTRCTRGL_GBDSNWJZNG` (
-    `KP_INSTRCTRGL_GBDSNWJZNG_ID` INT PRIMARY KEY,
-    `INSTRUCTIEREGEL_ID` INT,
-    `GEBIEDSAANWIJZING_ID` INT
+CREATE TABLE `kp_omgvngswrdrgl_omgvngswrd` (
+    `kp_omgvngswrdrgl_omgvngswrd_id` INT PRIMARY KEY,
+    `omgevingswaarderegel_id` INT,
+    `omgevingswaarde_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_RGL_VR_IDRN_OMGVNGSNRM` (
-    `KP_RGL_VR_IDRN_OMGVNGSNRM_ID` INT PRIMARY KEY,
-    `REGEL_VOOR_IEDEREEN_ID` INT,
-    `OMGEVINGSNORM_ID` INT
+CREATE TABLE `kp_rgl_vr_idrn_actvtt` (
+    `kp_rgl_vr_idrn_actvtt_id` INT PRIMARY KEY,
+    `regel_voor_iedereen_id` INT,
+    `activiteit_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_RGL_VR_IDRN_GBDSNWJZNG` (
-    `KP_RGL_VR_IDRN_GBDSNWJZNG_ID` INT PRIMARY KEY,
-    `REGEL_VOOR_IEDEREEN_ID` INT,
-    `GEBIEDSAANWIJZING_ID` INT
+CREATE TABLE `kp_rgl_vr_idrn_gbdsnwjzng` (
+    `kp_rgl_vr_idrn_gbdsnwjzng_id` INT PRIMARY KEY,
+    `regel_voor_iedereen_id` INT,
+    `gebiedsaanwijzing_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_RGL_VR_IDRN_ACTVTT` (
-    `KP_RGL_VR_IDRN_ACTVTT_ID` INT PRIMARY KEY,
-    `REGEL_VOOR_IEDEREEN_ID` INT,
-    `ACTIVITEIT_ID` INT
+CREATE TABLE `kp_rgl_vr_idrn_omgvngsnrm` (
+    `kp_rgl_vr_idrn_omgvngsnrm_id` INT PRIMARY KEY,
+    `regel_voor_iedereen_id` INT,
+    `omgevingsnorm_id` INT
 ) ENGINE=InnoDB;
 
-ALTER TABLE `BEPERKINGSGEBIED` ADD CONSTRAINT FK_BEPERKINGSGEBIED_GEN_GEBIEDSAANWIJZING FOREIGN KEY (`GEBIEDSAANWIJZING_ID`) REFERENCES `GEBIEDSAANWIJZING` (`GEBIEDSAANWIJZING_ID`);
--- Generalization to GEBIEDSAANWIJZING
+ALTER TABLE `beperkingsgebied` ADD CONSTRAINT fk_beperkingsgebied_gen_gebiedsaanwijzing FOREIGN KEY (`gebiedsaanwijzing_id`) REFERENCES `gebiedsaanwijzing` (`gebiedsaanwijzing_id`);
+-- Generalization to gebiedsaanwijzing
 
-ALTER TABLE `FUNCTIE` ADD CONSTRAINT FK_FUNCTIE_GEN_GEBIEDSAANWIJZING FOREIGN KEY (`GEBIEDSAANWIJZING_ID`) REFERENCES `GEBIEDSAANWIJZING` (`GEBIEDSAANWIJZING_ID`);
--- Generalization to GEBIEDSAANWIJZING
+ALTER TABLE `functie` ADD CONSTRAINT fk_functie_gen_gebiedsaanwijzing FOREIGN KEY (`gebiedsaanwijzing_id`) REFERENCES `gebiedsaanwijzing` (`gebiedsaanwijzing_id`);
+-- Generalization to gebiedsaanwijzing
 
-ALTER TABLE `INSTRUCTIEREGEL` ADD CONSTRAINT FK_INSTRUCTIEREGEL_GEN_JURIDISCHE_REGEL FOREIGN KEY (`JURIDISCHE_REGEL_ID`) REFERENCES `JURIDISCHE_REGEL` (`JURIDISCHE_REGEL_ID`);
--- Generalization to JURIDISCHE_REGEL
+ALTER TABLE `instructieregel` ADD CONSTRAINT fk_instructieregel_gen_juridische_regel FOREIGN KEY (`juridische_regel_id`) REFERENCES `juridische_regel` (`juridische_regel_id`);
+-- Generalization to juridische_regel
 
-ALTER TABLE `OMGEVINGSNORM` ADD CONSTRAINT FK_OMGEVINGSNORM_GEN_NORM FOREIGN KEY (`NORM_ID`) REFERENCES `NORM` (`NORM_ID`);
--- Generalization to NORM
+ALTER TABLE `omgevingsnorm` ADD CONSTRAINT fk_omgevingsnorm_gen_norm FOREIGN KEY (`norm_id`) REFERENCES `norm` (`norm_id`);
+-- Generalization to norm
 
-ALTER TABLE `OMGEVINGSWAARDE` ADD CONSTRAINT FK_OMGEVINGSWAARDE_GEN_NORM FOREIGN KEY (`NORM_ID`) REFERENCES `NORM` (`NORM_ID`);
--- Generalization to NORM
+ALTER TABLE `omgevingswaarde` ADD CONSTRAINT fk_omgevingswaarde_gen_norm FOREIGN KEY (`norm_id`) REFERENCES `norm` (`norm_id`);
+-- Generalization to norm
 
-ALTER TABLE `OMGEVINGSWAARDEREGEL` ADD CONSTRAINT FK_OMGEVINGSWAARDEREGEL_GEN_JURIDISCHE_REGEL FOREIGN KEY (`JURIDISCHE_REGEL_ID`) REFERENCES `JURIDISCHE_REGEL` (`JURIDISCHE_REGEL_ID`);
--- Generalization to JURIDISCHE_REGEL
+ALTER TABLE `omgevingswaarderegel` ADD CONSTRAINT fk_omgevingswaarderegel_gen_juridische_regel FOREIGN KEY (`juridische_regel_id`) REFERENCES `juridische_regel` (`juridische_regel_id`);
+-- Generalization to juridische_regel
 
-ALTER TABLE `REGEL_VOOR_IEDEREEN` ADD CONSTRAINT FK_REGEL_VOOR_IEDEREEN_GEN_JURIDISCHE_REGEL FOREIGN KEY (`JURIDISCHE_REGEL_ID`) REFERENCES `JURIDISCHE_REGEL` (`JURIDISCHE_REGEL_ID`);
--- Generalization to JURIDISCHE_REGEL
+ALTER TABLE `regel_voor_iedereen` ADD CONSTRAINT fk_regel_voor_iedereen_gen_juridische_regel FOREIGN KEY (`juridische_regel_id`) REFERENCES `juridische_regel` (`juridische_regel_id`);
+-- Generalization to juridische_regel
 
-ALTER TABLE `KP_OMGVNGSWRDRGL_OMGVNGSWRD` ADD CONSTRAINT FK_KP_OMGVNGSWRDRGL_OMGVNGSWRD_1 FOREIGN KEY (`OMGEVINGSWAARDEREGEL_ID`) REFERENCES `OMGEVINGSWAARDEREGEL` (`JURIDISCHE_REGEL_ID`);
--- OMGEVINGSWAARDEREGEL (many-to-many junction, Connector_ID: 660)
+ALTER TABLE `kp_omgvngswrdrgl_omgvngswrd` ADD CONSTRAINT fk_kp_omgvngswrdrgl_omgvngswrd_1 FOREIGN KEY (`omgevingswaarderegel_id`) REFERENCES `omgevingswaarderegel` (`juridische_regel_id`);
+-- omgevingswaarderegel (many-to-many junction, Connector_ID: 11448)
 
-ALTER TABLE `KP_OMGVNGSWRDRGL_OMGVNGSWRD` ADD CONSTRAINT FK_KP_OMGVNGSWRDRGL_OMGVNGSWRD_2 FOREIGN KEY (`OMGEVINGSWAARDE_ID`) REFERENCES `OMGEVINGSWAARDE` (`NORM_ID`);
--- OMGEVINGSWAARDE (many-to-many junction, Connector_ID: 660)
+ALTER TABLE `kp_omgvngswrdrgl_omgvngswrd` ADD CONSTRAINT fk_kp_omgvngswrdrgl_omgvngswrd_2 FOREIGN KEY (`omgevingswaarde_id`) REFERENCES `omgevingswaarde` (`norm_id`);
+-- omgevingswaarde (many-to-many junction, Connector_ID: 11448)
 
-ALTER TABLE `KP_OMGVNGSWRDRGL_OMGVNGSNRM` ADD CONSTRAINT FK_KP_OMGVNGSWRDRGL_OMGVNGSNRM_1 FOREIGN KEY (`OMGEVINGSWAARDEREGEL_ID`) REFERENCES `OMGEVINGSWAARDEREGEL` (`JURIDISCHE_REGEL_ID`);
--- OMGEVINGSWAARDEREGEL (many-to-many junction, Connector_ID: 662)
+ALTER TABLE `kp_omgvngswrdrgl_omgvngsnrm` ADD CONSTRAINT fk_kp_omgvngswrdrgl_omgvngsnrm_1 FOREIGN KEY (`omgevingswaarderegel_id`) REFERENCES `omgevingswaarderegel` (`juridische_regel_id`);
+-- omgevingswaarderegel (many-to-many junction, Connector_ID: 11450)
 
-ALTER TABLE `KP_OMGVNGSWRDRGL_OMGVNGSNRM` ADD CONSTRAINT FK_KP_OMGVNGSWRDRGL_OMGVNGSNRM_2 FOREIGN KEY (`OMGEVINGSNORM_ID`) REFERENCES `OMGEVINGSNORM` (`NORM_ID`);
--- OMGEVINGSNORM (many-to-many junction, Connector_ID: 662)
+ALTER TABLE `kp_omgvngswrdrgl_omgvngsnrm` ADD CONSTRAINT fk_kp_omgvngswrdrgl_omgvngsnrm_2 FOREIGN KEY (`omgevingsnorm_id`) REFERENCES `omgevingsnorm` (`norm_id`);
+-- omgevingsnorm (many-to-many junction, Connector_ID: 11450)
 
-ALTER TABLE `KP_RGL_VR_IDRN_OMGVNGSNRM` ADD CONSTRAINT FK_KP_RGL_VR_IDRN_OMGVNGSNRM_1 FOREIGN KEY (`REGEL_VOOR_IEDEREEN_ID`) REFERENCES `REGEL_VOOR_IEDEREEN` (`JURIDISCHE_REGEL_ID`);
--- REGEL_VOOR_IEDEREEN (many-to-many junction, Connector_ID: 663)
+ALTER TABLE `kp_rgl_vr_idrn_omgvngsnrm` ADD CONSTRAINT fk_kp_rgl_vr_idrn_omgvngsnrm_1 FOREIGN KEY (`regel_voor_iedereen_id`) REFERENCES `regel_voor_iedereen` (`juridische_regel_id`);
+-- regel_voor_iedereen (many-to-many junction, Connector_ID: 11451)
 
-ALTER TABLE `KP_RGL_VR_IDRN_OMGVNGSNRM` ADD CONSTRAINT FK_KP_RGL_VR_IDRN_OMGVNGSNRM_2 FOREIGN KEY (`OMGEVINGSNORM_ID`) REFERENCES `OMGEVINGSNORM` (`NORM_ID`);
--- OMGEVINGSNORM (many-to-many junction, Connector_ID: 663)
+ALTER TABLE `kp_rgl_vr_idrn_omgvngsnrm` ADD CONSTRAINT fk_kp_rgl_vr_idrn_omgvngsnrm_2 FOREIGN KEY (`omgevingsnorm_id`) REFERENCES `omgevingsnorm` (`norm_id`);
+-- omgevingsnorm (many-to-many junction, Connector_ID: 11451)
 
-ALTER TABLE `KP_NRMWRD_LCT` ADD CONSTRAINT FK_KP_NRMWRD_LCT_1 FOREIGN KEY (`NORMWAARDE_ID`) REFERENCES `NORMWAARDE` (`NORMWAARDE_ID`);
--- NORMWAARDE (many-to-many junction, Connector_ID: 665)
+ALTER TABLE `kp_nrmwrd_lct` ADD CONSTRAINT fk_kp_nrmwrd_lct_1 FOREIGN KEY (`normwaarde_id`) REFERENCES `normwaarde` (`normwaarde_id`);
+-- normwaarde (many-to-many junction, Connector_ID: 11453)
 
-ALTER TABLE `KP_NRMWRD_LCT` ADD CONSTRAINT FK_KP_NRMWRD_LCT_2 FOREIGN KEY (`LOCATIE_ID`) REFERENCES `LOCATIE` (`LOCATIE_ID`);
--- LOCATIE (many-to-many junction, Connector_ID: 665)
+ALTER TABLE `kp_nrmwrd_lct` ADD CONSTRAINT fk_kp_nrmwrd_lct_2 FOREIGN KEY (`locatie_id`) REFERENCES `locatie` (`locatie_id`);
+-- locatie (many-to-many junction, Connector_ID: 11453)
 
-ALTER TABLE `KP_JRDSCH_RGL_LCT` ADD CONSTRAINT FK_KP_JRDSCH_RGL_LCT_1 FOREIGN KEY (`JURIDISCHE_REGEL_ID`) REFERENCES `JURIDISCHE_REGEL` (`JURIDISCHE_REGEL_ID`);
--- JURIDISCHE_REGEL (many-to-many junction, Connector_ID: 668)
+ALTER TABLE `kp_jrdsch_rgl_lct` ADD CONSTRAINT fk_kp_jrdsch_rgl_lct_1 FOREIGN KEY (`juridische_regel_id`) REFERENCES `juridische_regel` (`juridische_regel_id`);
+-- juridische_regel (many-to-many junction, Connector_ID: 11456)
 
-ALTER TABLE `KP_JRDSCH_RGL_LCT` ADD CONSTRAINT FK_KP_JRDSCH_RGL_LCT_2 FOREIGN KEY (`LOCATIE_ID`) REFERENCES `LOCATIE` (`LOCATIE_ID`);
--- LOCATIE (many-to-many junction, Connector_ID: 668)
+ALTER TABLE `kp_jrdsch_rgl_lct` ADD CONSTRAINT fk_kp_jrdsch_rgl_lct_2 FOREIGN KEY (`locatie_id`) REFERENCES `locatie` (`locatie_id`);
+-- locatie (many-to-many junction, Connector_ID: 11456)
 
-ALTER TABLE `KP_RGL_VR_IDRN_GBDSNWJZNG` ADD CONSTRAINT FK_KP_RGL_VR_IDRN_GBDSNWJZNG_1 FOREIGN KEY (`REGEL_VOOR_IEDEREEN_ID`) REFERENCES `REGEL_VOOR_IEDEREEN` (`JURIDISCHE_REGEL_ID`);
--- REGEL_VOOR_IEDEREEN (many-to-many junction, Connector_ID: 672)
+ALTER TABLE `kp_rgl_vr_idrn_gbdsnwjzng` ADD CONSTRAINT fk_kp_rgl_vr_idrn_gbdsnwjzng_1 FOREIGN KEY (`regel_voor_iedereen_id`) REFERENCES `regel_voor_iedereen` (`juridische_regel_id`);
+-- regel_voor_iedereen (many-to-many junction, Connector_ID: 11460)
 
-ALTER TABLE `KP_RGL_VR_IDRN_GBDSNWJZNG` ADD CONSTRAINT FK_KP_RGL_VR_IDRN_GBDSNWJZNG_2 FOREIGN KEY (`GEBIEDSAANWIJZING_ID`) REFERENCES `GEBIEDSAANWIJZING` (`GEBIEDSAANWIJZING_ID`);
--- GEBIEDSAANWIJZING (many-to-many junction, Connector_ID: 672)
+ALTER TABLE `kp_rgl_vr_idrn_gbdsnwjzng` ADD CONSTRAINT fk_kp_rgl_vr_idrn_gbdsnwjzng_2 FOREIGN KEY (`gebiedsaanwijzing_id`) REFERENCES `gebiedsaanwijzing` (`gebiedsaanwijzing_id`);
+-- gebiedsaanwijzing (many-to-many junction, Connector_ID: 11460)
 
-ALTER TABLE `KP_INSTRCTRGL_GBDSNWJZNG` ADD CONSTRAINT FK_KP_INSTRCTRGL_GBDSNWJZNG_1 FOREIGN KEY (`INSTRUCTIEREGEL_ID`) REFERENCES `INSTRUCTIEREGEL` (`JURIDISCHE_REGEL_ID`);
--- INSTRUCTIEREGEL (many-to-many junction, Connector_ID: 673)
+ALTER TABLE `kp_instrctrgl_gbdsnwjzng` ADD CONSTRAINT fk_kp_instrctrgl_gbdsnwjzng_1 FOREIGN KEY (`instructieregel_id`) REFERENCES `instructieregel` (`juridische_regel_id`);
+-- instructieregel (many-to-many junction, Connector_ID: 11461)
 
-ALTER TABLE `KP_INSTRCTRGL_GBDSNWJZNG` ADD CONSTRAINT FK_KP_INSTRCTRGL_GBDSNWJZNG_2 FOREIGN KEY (`GEBIEDSAANWIJZING_ID`) REFERENCES `GEBIEDSAANWIJZING` (`GEBIEDSAANWIJZING_ID`);
--- GEBIEDSAANWIJZING (many-to-many junction, Connector_ID: 673)
+ALTER TABLE `kp_instrctrgl_gbdsnwjzng` ADD CONSTRAINT fk_kp_instrctrgl_gbdsnwjzng_2 FOREIGN KEY (`gebiedsaanwijzing_id`) REFERENCES `gebiedsaanwijzing` (`gebiedsaanwijzing_id`);
+-- gebiedsaanwijzing (many-to-many junction, Connector_ID: 11461)
 
-ALTER TABLE `KP_GBDSNWJZNG_LCT` ADD CONSTRAINT FK_KP_GBDSNWJZNG_LCT_1 FOREIGN KEY (`GEBIEDSAANWIJZING_ID`) REFERENCES `GEBIEDSAANWIJZING` (`GEBIEDSAANWIJZING_ID`);
--- GEBIEDSAANWIJZING (many-to-many junction, Connector_ID: 674)
+ALTER TABLE `kp_gbdsnwjzng_lct` ADD CONSTRAINT fk_kp_gbdsnwjzng_lct_1 FOREIGN KEY (`gebiedsaanwijzing_id`) REFERENCES `gebiedsaanwijzing` (`gebiedsaanwijzing_id`);
+-- gebiedsaanwijzing (many-to-many junction, Connector_ID: 11462)
 
-ALTER TABLE `KP_GBDSNWJZNG_LCT` ADD CONSTRAINT FK_KP_GBDSNWJZNG_LCT_2 FOREIGN KEY (`LOCATIE_ID`) REFERENCES `LOCATIE` (`LOCATIE_ID`);
--- LOCATIE (many-to-many junction, Connector_ID: 674)
+ALTER TABLE `kp_gbdsnwjzng_lct` ADD CONSTRAINT fk_kp_gbdsnwjzng_lct_2 FOREIGN KEY (`locatie_id`) REFERENCES `locatie` (`locatie_id`);
+-- locatie (many-to-many junction, Connector_ID: 11462)
 
-ALTER TABLE `KP_JRDSCH_RGL_ACTVTT` ADD CONSTRAINT FK_KP_JRDSCH_RGL_ACTVTT_1 FOREIGN KEY (`JURIDISCHE_REGEL_ID`) REFERENCES `JURIDISCHE_REGEL` (`JURIDISCHE_REGEL_ID`);
--- JURIDISCHE_REGEL (many-to-many junction, Connector_ID: 677)
+ALTER TABLE `kp_jrdsch_rgl_actvtt` ADD CONSTRAINT fk_kp_jrdsch_rgl_actvtt_1 FOREIGN KEY (`juridische_regel_id`) REFERENCES `juridische_regel` (`juridische_regel_id`);
+-- juridische_regel (many-to-many junction, Connector_ID: 11465)
 
-ALTER TABLE `KP_JRDSCH_RGL_ACTVTT` ADD CONSTRAINT FK_KP_JRDSCH_RGL_ACTVTT_2 FOREIGN KEY (`ACTIVITEIT_ID`) REFERENCES `ACTIVITEIT` (`ACTIVITEIT_ID`);
--- ACTIVITEIT (many-to-many junction, Connector_ID: 677)
+ALTER TABLE `kp_jrdsch_rgl_actvtt` ADD CONSTRAINT fk_kp_jrdsch_rgl_actvtt_2 FOREIGN KEY (`activiteit_id`) REFERENCES `activiteit` (`activiteit_id`);
+-- activiteit (many-to-many junction, Connector_ID: 11465)
 
-ALTER TABLE `KP_RGL_VR_IDRN_ACTVTT` ADD CONSTRAINT FK_KP_RGL_VR_IDRN_ACTVTT_1 FOREIGN KEY (`REGEL_VOOR_IEDEREEN_ID`) REFERENCES `REGEL_VOOR_IEDEREEN` (`JURIDISCHE_REGEL_ID`);
--- REGEL_VOOR_IEDEREEN (many-to-many junction, Connector_ID: 678)
+ALTER TABLE `kp_rgl_vr_idrn_actvtt` ADD CONSTRAINT fk_kp_rgl_vr_idrn_actvtt_1 FOREIGN KEY (`regel_voor_iedereen_id`) REFERENCES `regel_voor_iedereen` (`juridische_regel_id`);
+-- regel_voor_iedereen (many-to-many junction, Connector_ID: 11466)
 
-ALTER TABLE `KP_RGL_VR_IDRN_ACTVTT` ADD CONSTRAINT FK_KP_RGL_VR_IDRN_ACTVTT_2 FOREIGN KEY (`ACTIVITEIT_ID`) REFERENCES `ACTIVITEIT` (`ACTIVITEIT_ID`);
--- ACTIVITEIT (many-to-many junction, Connector_ID: 678)
+ALTER TABLE `kp_rgl_vr_idrn_actvtt` ADD CONSTRAINT fk_kp_rgl_vr_idrn_actvtt_2 FOREIGN KEY (`activiteit_id`) REFERENCES `activiteit` (`activiteit_id`);
+-- activiteit (many-to-many junction, Connector_ID: 11466)
 
-ALTER TABLE `KP_ACTVTT_LCT` ADD CONSTRAINT FK_KP_ACTVTT_LCT_1 FOREIGN KEY (`ACTIVITEIT_ID`) REFERENCES `ACTIVITEIT` (`ACTIVITEIT_ID`);
--- ACTIVITEIT (many-to-many junction, Connector_ID: 680)
+ALTER TABLE `kp_actvtt_lct` ADD CONSTRAINT fk_kp_actvtt_lct_1 FOREIGN KEY (`activiteit_id`) REFERENCES `activiteit` (`activiteit_id`);
+-- activiteit (many-to-many junction, Connector_ID: 11468)
 
-ALTER TABLE `KP_ACTVTT_LCT` ADD CONSTRAINT FK_KP_ACTVTT_LCT_2 FOREIGN KEY (`LOCATIE_ID`) REFERENCES `LOCATIE` (`LOCATIE_ID`);
--- LOCATIE (many-to-many junction, Connector_ID: 680)
+ALTER TABLE `kp_actvtt_lct` ADD CONSTRAINT fk_kp_actvtt_lct_2 FOREIGN KEY (`locatie_id`) REFERENCES `locatie` (`locatie_id`);
+-- locatie (many-to-many junction, Connector_ID: 11468)
 
-ALTER TABLE `KP_RGLTKST_LCT` ADD CONSTRAINT FK_KP_RGLTKST_LCT_1 FOREIGN KEY (`REGELTEKST_ID`) REFERENCES `REGELTEKST` (`REGELTEKST_ID`);
--- REGELTEKST (many-to-many junction, Connector_ID: 684)
+ALTER TABLE `kp_rgltkst_lct` ADD CONSTRAINT fk_kp_rgltkst_lct_1 FOREIGN KEY (`regeltekst_id`) REFERENCES `regeltekst` (`regeltekst_id`);
+-- regeltekst (many-to-many junction, Connector_ID: 11472)
 
-ALTER TABLE `KP_RGLTKST_LCT` ADD CONSTRAINT FK_KP_RGLTKST_LCT_2 FOREIGN KEY (`LOCATIE_ID`) REFERENCES `LOCATIE` (`LOCATIE_ID`);
--- LOCATIE (many-to-many junction, Connector_ID: 684)
+ALTER TABLE `kp_rgltkst_lct` ADD CONSTRAINT fk_kp_rgltkst_lct_2 FOREIGN KEY (`locatie_id`) REFERENCES `locatie` (`locatie_id`);
+-- locatie (many-to-many junction, Connector_ID: 11472)
 
-ALTER TABLE `NORM` ADD CONSTRAINT FK_NORM_BEVAT FOREIGN KEY (`BEVAT_NORMWAARDE_ID`) REFERENCES `NORMWAARDE` (`NORMWAARDE_ID`);
--- BEVAT (1 to 1..*, Connector_ID: 666)
+ALTER TABLE `normwaarde` ADD CONSTRAINT fk_normwaarde_bevat FOREIGN KEY (`bevat_norm_id`) REFERENCES `norm` (`norm_id`);
+-- bevat (1 to 1..*, Connector_ID: 11454)
 
-ALTER TABLE `ACTIVITEIT` ADD CONSTRAINT FK_ACTIVITEIT_BOVENLIGGENDE_ACTIVITEIT FOREIGN KEY (`BOVENLIGGENDE_ACTIVITEIT_ACTIVITEIT_ID`) REFERENCES `ACTIVITEIT` (`ACTIVITEIT_ID`);
--- BOVENLIGGENDE_ACTIVITEIT (1 to 0..1, Connector_ID: 681)
+ALTER TABLE `activiteit` ADD CONSTRAINT fk_activiteit_bovenliggende_activiteit FOREIGN KEY (`bovenliggende_activiteit_activiteit_id`) REFERENCES `activiteit` (`activiteit_id`);
+-- bovenliggende_activiteit (1 to 0..1, Connector_ID: 11469)
 
-ALTER TABLE `ACTIVITEIT` ADD CONSTRAINT FK_ACTIVITEIT_GERELATEERDE_ACTIVITEIT FOREIGN KEY (`GERELATEERDE_ACTIVITEIT_ACTIVITEIT_ID`) REFERENCES `ACTIVITEIT` (`ACTIVITEIT_ID`);
--- GERELATEERDE_ACTIVITEIT (1 to 0..1, Connector_ID: 682)
+ALTER TABLE `activiteit` ADD CONSTRAINT fk_activiteit_gerelateerde_activiteit FOREIGN KEY (`gerelateerde_activiteit_activiteit_id`) REFERENCES `activiteit` (`activiteit_id`);
+-- gerelateerde_activiteit (1 to 0..1, Connector_ID: 11470)
 
-ALTER TABLE `JURIDISCHE_REGEL` ADD CONSTRAINT FK_JURIDISCHE_REGEL_IS_OPGENOMEN_IN FOREIGN KEY (`IS_OPGENOMEN_IN_REGELTEKST_ID`) REFERENCES `REGELTEKST` (`REGELTEKST_ID`);
--- IS_OPGENOMEN_IN (1..* to 1, Connector_ID: 683)
+ALTER TABLE `juridische_regel` ADD CONSTRAINT fk_juridische_regel_is_opgenomen_in FOREIGN KEY (`is_opgenomen_in_regeltekst_id`) REFERENCES `regeltekst` (`regeltekst_id`);
+-- is_opgenomen_in (1..* to 1, Connector_ID: 11471)
 
-ALTER TABLE `REGELTEKST` ADD CONSTRAINT FK_REGELTEKST_IS_GERELATEERD FOREIGN KEY (`IS_GERELATEERD_REGELTEKST_ID`) REFERENCES `REGELTEKST` (`REGELTEKST_ID`);
--- IS_GERELATEERD (0..1 to 0..*, Connector_ID: 685)
+ALTER TABLE `regeltekst` ADD CONSTRAINT fk_regeltekst_is_gerelateerd FOREIGN KEY (`is_gerelateerd_regeltekst_id`) REFERENCES `regeltekst` (`regeltekst_id`);
+-- is_gerelateerd (0..1 to 0..*, Connector_ID: 11473)
 
-ALTER TABLE `REGELTEKST` ADD CONSTRAINT FK_REGELTEKST_WERKINGSGEBIED FOREIGN KEY (`WERKINGSGEBIED_REGELTEKST_ID`) REFERENCES `REGELTEKST` (`REGELTEKST_ID`);
--- WERKINGSGEBIED (0..1 to 0..*, Connector_ID: 687)
+ALTER TABLE `regeltekst` ADD CONSTRAINT fk_regeltekst_werkingsgebied FOREIGN KEY (`werkingsgebied_regeltekst_id`) REFERENCES `regeltekst` (`regeltekst_id`);
+-- werkingsgebied (0..1 to 0..*, Connector_ID: 11475)
 

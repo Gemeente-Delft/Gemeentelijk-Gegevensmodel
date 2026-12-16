@@ -1,103 +1,103 @@
-CREATE TABLE `DOCUMENTTYPE` (
-    `DOCUMENTTYPE_ID` INT PRIMARY KEY,
-    `DATUMBEGINGELDIGHEIDDOCUMENTTYPE` DATE,
-    `DATUMEINDEGELDIGHEIDDOCUMENTTYPE` DATE,
-    `DOCUMENTCATEGORIE` VARCHAR(80),
-    `DOCUMENTTYPEOMSCHRIJVING` VARCHAR(80),
-    `DOCUMENTTYPEOMSCHRIJVINGGENERIEK` VARCHAR(80),
-    `DOCUMENTTYPETREFWOORD` VARCHAR(255)
+CREATE TABLE `documenttype` (
+    `documenttype_id` INT PRIMARY KEY,
+    `datum_begin_geldigheid_documenttype` CHAR(8),
+    `datum_einde_geldigheid_documenttype` CHAR(8),
+    `document_categorie` VARCHAR(80),
+    `documenttype_omschrijving` VARCHAR(80),
+    `documenttype_omschrijving_generiek` VARCHAR(80),
+    `documenttype_trefwoord` VARCHAR(30)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `RECHTSPERSOON` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `ADRESBINNENLAND` VARCHAR(255),
-    `ADRESBUITENLAND` VARCHAR(255),
-    `ADRESCORRESPONDENTIE` VARCHAR(100),
-    `EMAILADRES` VARCHAR(80),
-    `FAXNUMMER` VARCHAR(20),
-    `IDENTIFICATIE` VARCHAR(255),
-    `KVKNUMMER` VARCHAR(20),
-    `NAAM` VARCHAR(200),
-    `RECHTSVORM` VARCHAR(100),
-    `REKENINGNUMMER` VARCHAR(255),
-    `TELEFOONNUMMER` VARCHAR(20)
+CREATE TABLE `identificatiekenmerk` (
+    `identificatiekenmerk_id` INT PRIMARY KEY,
+    `kenmerk` VARCHAR(20)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `IDENTIFICATIEKENMERK` (
-    `IDENTIFICATIEKENMERK_ID` INT PRIMARY KEY,
-    `KENMERK` VARCHAR(20)
+CREATE TABLE `rechtspersoon` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `adres_binnenland` VARCHAR(255),
+    `adres_buitenland` VARCHAR(149),
+    `adres_correspondentie` VARCHAR(100),
+    `emailadres` VARCHAR(80),
+    `faxnummer` VARCHAR(20),
+    `identificatie` VARCHAR(17),
+    `kvk_nummer` VARCHAR(20),
+    `naam` VARCHAR(200),
+    `rechtsvorm` VARCHAR(100),
+    `rekeningnummer` VARCHAR(34),
+    `telefoonnummer` VARCHAR(20)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `UITGEVER` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY
+CREATE TABLE `document` (
+    `document_id` INT PRIMARY KEY,
+    `datum_creatie_document` DATE,
+    `datum_ontvangstdocument` DATE,
+    `datum_verzending_document` DATE,
+    `document_auteur` VARCHAR(200),
+    `document_beschrijving` VARCHAR(1000),
+    `document_identificatie` VARCHAR(40),
+    `document_titel` VARCHAR(200),
+    `heeft_kenmerk_identificatiekenmerk_id` INT,
+    `is_van_documenttype_id` INT,
+    `vertrouwelijk_aanduiding` VARCHAR(20)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `RECHTHEBBENDE` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY
+CREATE TABLE `bezoeker` (
+    `rechtspersoon_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `NATUURLIJKPERSOON` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `AANDUIDINGNAAMGEBRUIK` VARCHAR(50),
-    `AANHEFAANSCHRIJVING` VARCHAR(50),
-    `ACADEMISCHETITEL` VARCHAR(80),
-    `ACHTERNAAM` VARCHAR(100),
-    `ADELLIJKETITELOFPREDIKAAT` VARCHAR(255),
-    `ANUMMER` VARCHAR(20),
-    `BIJZONDERNEDERLANDERSCHAP` VARCHAR(50),
-    `BURGERSERVICENUMMER` VARCHAR(255),
-    `DATUMGEBOORTE` DATE,
-    `DATUMOVERLIJDEN` DATE,
-    `GEBOORTELAND` VARCHAR(255),
-    `GEBOORTEPLAATS` VARCHAR(200),
-    `GESLACHTSAANDUIDING` VARCHAR(255),
-    `GESLACHTSNAAM` VARCHAR(200),
-    `GESLACHTSNAAMAANSCHRIJVING` VARCHAR(200),
-    `HANDLICHTING` VARCHAR(50),
-    `INDICATIEAFSCHERMINGPERSOONSGEGEVENS` BOOLEAN,
-    `INDICATIEOVERLEDEN` BOOLEAN,
-    `LANDOVERLIJDEN` VARCHAR(255),
-    `NATIONALITEIT` VARCHAR(100),
-    `OVERLIJDENSPLAATS` VARCHAR(200),
-    `VOORLETTERSAANSCHRIJVING` VARCHAR(20),
-    `VOORNAMEN` VARCHAR(200),
-    `VOORNAMENAANSCHRIJVING` VARCHAR(200),
-    `VOORVOEGSELGESLACHTSNAAM` VARCHAR(80)
+CREATE TABLE `natuurlijk_persoon` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `aanduiding_naamgebruik` VARCHAR(50),
+    `aanhef_aanschrijving` VARCHAR(50),
+    `academische_titel` VARCHAR(80),
+    `achternaam` VARCHAR(100),
+    `adellijke_titel_of_predikaat` VARCHAR(255),
+    `anummer` VARCHAR(20),
+    `bijzonder_nederlanderschap` VARCHAR(50),
+    `burgerservicenummer` VARCHAR(9),
+    `datum_geboorte` CHAR(8),
+    `datum_overlijden` CHAR(8),
+    `geboorteland` VARCHAR(255),
+    `geboorteplaats` VARCHAR(200),
+    `geslachtsaanduiding` VARCHAR(1),
+    `geslachtsnaam` VARCHAR(200),
+    `geslachtsnaam_aanschrijving` VARCHAR(200),
+    `handlichting` VARCHAR(50),
+    `indicatie_afscherming_persoonsgegevens` BOOLEAN,
+    `indicatie_overleden` BOOLEAN,
+    `land_overlijden` VARCHAR(255),
+    `nationaliteit` VARCHAR(100),
+    `overlijdensplaats` VARCHAR(200),
+    `voorletters_aanschrijving` VARCHAR(20),
+    `voornamen` VARCHAR(200),
+    `voornamen_aanschrijving` VARCHAR(200),
+    `voorvoegsel_geslachtsnaam` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BEZOEKER` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY
+CREATE TABLE `rechthebbende` (
+    `rechtspersoon_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `DOCUMENT` (
-    `DOCUMENT_ID` INT PRIMARY KEY,
-    `COCUMENTBESCHRIJVING` VARCHAR(255),
-    `DATUMCREATIEDOCUMENT` DATE,
-    `DATUMONTVANGSTDOCUMENT` DATE,
-    `DATUMVERZENDINGDOCUMENT` DATE,
-    `DOCUMENTAUTEUR` VARCHAR(200),
-    `DOCUMENTIDENTIFICATIE` VARCHAR(255),
-    `DOCUMENTTITEL` VARCHAR(200),
-    `HEEFT_KENMERK_IDENTIFICATIEKENMERK_ID` INT,
-    `IS_VAN_DOCUMENTTYPE_ID` INT,
-    `VERTROUWELIJKAANDUIDING` VARCHAR(20)
+CREATE TABLE `uitgever` (
+    `rechtspersoon_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-ALTER TABLE `BEZOEKER` ADD CONSTRAINT FK_BEZOEKER_GEN_NATUURLIJKPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `NATUURLIJKPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to NATUURLIJKPERSOON
+ALTER TABLE `bezoeker` ADD CONSTRAINT fk_bezoeker_gen_natuurlijk_persoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `natuurlijk_persoon` (`rechtspersoon_id`);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE `RECHTHEBBENDE` ADD CONSTRAINT FK_RECHTHEBBENDE_GEN_RECHTSPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `RECHTSPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to RECHTSPERSOON
+ALTER TABLE `rechthebbende` ADD CONSTRAINT fk_rechthebbende_gen_rechtspersoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `rechtspersoon` (`rechtspersoon_id`);
+-- Generalization to rechtspersoon
 
-ALTER TABLE `UITGEVER` ADD CONSTRAINT FK_UITGEVER_GEN_RECHTSPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `RECHTSPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to RECHTSPERSOON
+ALTER TABLE `uitgever` ADD CONSTRAINT fk_uitgever_gen_rechtspersoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `rechtspersoon` (`rechtspersoon_id`);
+-- Generalization to rechtspersoon
 
-ALTER TABLE `NATUURLIJKPERSOON` ADD CONSTRAINT FK_NATUURLIJKPERSOON_GEN_RECHTSPERSOON FOREIGN KEY (`RECHTSPERSOON_ID`) REFERENCES `RECHTSPERSOON` (`RECHTSPERSOON_ID`);
--- Generalization to RECHTSPERSOON
+ALTER TABLE `natuurlijk_persoon` ADD CONSTRAINT fk_natuurlijk_persoon_gen_rechtspersoon FOREIGN KEY (`rechtspersoon_id`) REFERENCES `rechtspersoon` (`rechtspersoon_id`);
+-- Generalization to rechtspersoon
 
-ALTER TABLE `DOCUMENT` ADD CONSTRAINT FK_DOCUMENT_IS_VAN FOREIGN KEY (`IS_VAN_DOCUMENTTYPE_ID`) REFERENCES `DOCUMENTTYPE` (`DOCUMENTTYPE_ID`);
--- IS_VAN (0..* to 1, Connector_ID: 2127)
+ALTER TABLE `document` ADD CONSTRAINT fk_document_is_van FOREIGN KEY (`is_van_documenttype_id`) REFERENCES `documenttype` (`documenttype_id`);
+-- is_van (0..* to 1, Connector_ID: 11059)
 
-ALTER TABLE `DOCUMENT` ADD CONSTRAINT FK_DOCUMENT_HEEFT_KENMERK FOREIGN KEY (`HEEFT_KENMERK_IDENTIFICATIEKENMERK_ID`) REFERENCES `IDENTIFICATIEKENMERK` (`IDENTIFICATIEKENMERK_ID`);
--- HEEFT_KENMERK (0..* to 1, Connector_ID: 2134)
+ALTER TABLE `document` ADD CONSTRAINT fk_document_heeft_kenmerk FOREIGN KEY (`heeft_kenmerk_identificatiekenmerk_id`) REFERENCES `identificatiekenmerk` (`identificatiekenmerk_id`);
+-- heeft_kenmerk (0..* to 1, Connector_ID: 11060)
 

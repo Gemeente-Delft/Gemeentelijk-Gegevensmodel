@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Omgevingswet Juridsiche regels en Idealisatie en Thema (CIMOW)",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Omgevingswet Juridsiche regels en Idealisatie en Thema (CIMOW)",
+  "$defs": {
+    "Regeltekst": {
+      "title": "Regeltekst",
+      "description": "De kleinste zelfstandige eenheid van (een of meer) bij elkaar horende juridische regels: een artikel en lid.",
+      "type": "object",
+      "properties": {
+        "tekst": {
+          "type": "string"
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Idealisatie": {
+      "title": "Idealisatie",
+      "description": "Vastlegging van de manier de begrenzing van Locatie voor deze Juridische regel ge&#239;nterpreteerd moet worden en door het bevoegd gezag bedoeld is.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "JuridischeRegel": {
+      "title": "JuridischeRegel",
+      "description": "De beschrijving van een regel met juridische werkingskracht. Een regel betreft binnen de Omgevingswet veelal activiteiten, en/of normen en/of functies en/of beperkingengebieden.",
+      "type": "object",
+      "properties": {
+        "omschrijving": {
+          "type": "string"
+        },
+        "thema": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "regeltekst": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Verwijzing naar lid of artikel van regeltekst"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumInWerking": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumBekend": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Thema": {
+      "title": "Thema",
+      "description": "Kernachtige weergave van de grondgedachte achter een regel.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

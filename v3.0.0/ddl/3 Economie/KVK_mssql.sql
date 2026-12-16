@@ -1,134 +1,154 @@
-CREATE TABLE [SBIACTIVITEIT] (
-    [SBIACTIVITEIT_ID] INT PRIMARY KEY,
-    [DATUMEINDESBIACTIVITEIT] DATE,
-    [DATUMINGANGSBIACTIVITEIT] DATE,
-    [HOOFDNIVEAU] VARCHAR(255),
-    [HOOFDNIVEAUOMSCHRIJVING] VARCHAR(100),
-    [NAAMACTIVITEIT] VARCHAR(255),
-    [SBICODE] VARCHAR(255),
-    [SBIGROEP] VARCHAR(255),
-    [SBIGROEPOMSCHRIJVING] VARCHAR(100)
+CREATE TABLE [adresseerbaar_object] (
+    [adresseerbaar_object_id] INT PRIMARY KEY,
+    [heeft_als_hoofdadres_nummeraanduiding_id] INT,
+    [identificatie] NVARCHAR(MAX),
+    [type_adresseerbaar_object] NVARCHAR(255),
+    [versie] INT
 );
 
-CREATE TABLE [VESTIGING] (
-    [VESTIGING_ID] INT PRIMARY KEY,
-    [COMMERCIELEVESTIGING_ENUM_ID] INT,
-    [DATUMAANVANG] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMVOORTZETTING] DATE,
-    [FULLTIMEWERKZAMEMANNEN] VARCHAR(255),
-    [FULLTIMEWERKZAMEVROUWEN] VARCHAR(255),
-    [HANDELSNAAM] VARCHAR(255),
-    [HEEFT_HOOFDLOCATIE_IN_OF_OP_ADRESSEERBAAROBJECT_ID] INT,
-    [HEEFT_NEVENLOCATIE_IN_OF_OP_ADRESSEERBAAROBJECT_ID] INT,
-    [IS_HOOFDVESTIGING_VAN_MAATSCHAPPELIJKEACTIVITEIT_ID] INT,
-    [PARTTIMEWERKZAMEMANNEN] VARCHAR(255),
-    [PARTTIMEWERKZAMEVROUWEN] VARCHAR(255),
-    [SBIACTIVITEITVESTIGING_ID] INT,
-    [TOEVOEGINGADRES] VARCHAR(100),
-    [TOTAALWERKZAMEPERSONEN] VARCHAR(255),
-    [UITOEFENING_VAN_ACTIVITEITEN_MAATSCHAPPELIJKEACTIVITEIT_ID] INT,
-    [VERKORTENAAM] VARCHAR(255),
-    [VESTIGINGSNUMMER] VARCHAR(255)
+CREATE TABLE [boolean_enum] (
+    [boolean_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [ADRESSEERBAAROBJECT] (
-    [ADRESSEERBAAROBJECT_ID] INT PRIMARY KEY,
-    [HEEFT_ALS_HOOFDADRES_NUMMERAANDUIDING_ID] INT,
-    [HEEFT_ALS_NEVENADRES_NUMMERAANDUIDING_ID] INT,
-    [IDENTIFICATIE] VARCHAR(255),
-    [TYPEADRESSEERBAAROBJECT] VARCHAR(255),
-    [VERSIE] INT
-);
-
-CREATE TABLE [NATUURLIJKPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [AANDUIDINGNAAMGEBRUIK] VARCHAR(50),
-    [AANHEFAANSCHRIJVING] VARCHAR(50),
-    [ACADEMISCHETITEL] VARCHAR(80),
-    [ACHTERNAAM] VARCHAR(100),
-    [ADELLIJKETITELOFPREDIKAAT] VARCHAR(255),
-    [ANUMMER] VARCHAR(20),
-    [BIJZONDERNEDERLANDERSCHAP] VARCHAR(50),
-    [BURGERSERVICENUMMER] VARCHAR(255),
-    [DATUMGEBOORTE] DATE,
-    [DATUMOVERLIJDEN] DATE,
-    [GEBOORTELAND] VARCHAR(255),
-    [GEBOORTEPLAATS] VARCHAR(200),
-    [GESLACHTSAANDUIDING] VARCHAR(255),
-    [GESLACHTSNAAM] VARCHAR(200),
-    [GESLACHTSNAAMAANSCHRIJVING] VARCHAR(200),
-    [HANDLICHTING] VARCHAR(50),
-    [INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID] INT,
-    [INDICATIEOVERLEDEN_ENUM_ID] INT,
-    [LANDOVERLIJDEN] VARCHAR(255),
-    [NATIONALITEIT] VARCHAR(100),
-    [OVERLIJDENSPLAATS] VARCHAR(200),
-    [VOORLETTERSAANSCHRIJVING] VARCHAR(20),
-    [VOORNAMEN] VARCHAR(200),
-    [VOORNAMENAANSCHRIJVING] VARCHAR(200),
-    [VOORVOEGSELGESLACHTSNAAM] VARCHAR(80)
-);
-
-CREATE TABLE [BOOLEAN_ENUM] (
-    [BOOLEAN_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID], VALUE) VALUES
+INSERT INTO [boolean_enum] ([boolean_enum_id], value) VALUES
     (1, 'JA'),
     (2, 'LEEG'),
     (3, 'NEE'),
     (4, 'ONBEKEND');
 
-CREATE TABLE [NUMMERAANDUIDING] (
-    [NUMMERAANDUIDING_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDEGELDIGHEID] DATE,
-    [GECONSTATEERD_ENUM_ID] INT,
-    [GEOMETRIE] GEOMETRY,
-    [HEEFT_ALS_LOCATIE_ADRES_VESTIGING_ID] INT,
-    [HUISLETTER] VARCHAR(255),
-    [HUISNUMMER] VARCHAR(255),
-    [HUISNUMMERTOEVOEGING] VARCHAR(255),
-    [IDENTIFICATIE] VARCHAR(255),
-    [POSTCODE] VARCHAR(255),
-    [STATUS] VARCHAR(255),
-    [TYPEADRESSEERBAAROBJECT] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [kp_ntntrljkprsn_ntrljkprsn] (
+    [kp_ntntrljkprsn_ntrljkprsn_id] INT PRIMARY KEY,
+    [niet_natuurlijk_persoon_id] INT,
+    [natuurlijk_persoon_id] INT
 );
 
-CREATE TABLE [RECHTSPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [ADRESBINNENLAND] VARCHAR(255),
-    [ADRESBUITENLAND] VARCHAR(255),
-    [ADRESCORRESPONDENTIE] VARCHAR(100),
-    [EMAILADRES] VARCHAR(80),
-    [FAXNUMMER] VARCHAR(20),
-    [IDENTIFICATIE] VARCHAR(255),
-    [KVKNUMMER] VARCHAR(20),
-    [NAAM] VARCHAR(200),
-    [RECHTSVORM] VARCHAR(100),
-    [REKENINGNUMMER] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20)
+CREATE TABLE [maatschappelijke_activiteit] (
+    [maatschappelijke_activiteit_id] INT PRIMARY KEY,
+    [adres_binnenland] NVARCHAR(255),
+    [adres_correspondentie] NVARCHAR(100),
+    [datum_aanvang] DATE,
+    [datum_einde_geldig] DATE,
+    [datum_faillisement] DATE,
+    [heeft_als_eigenaar_rechtspersoon_id] INT,
+    [indicatie_economisch_actief_enum_id] INT,
+    [is_functionaris_van_natuurlijk_persoon_id] INT,
+    [kvk_nummer] NVARCHAR(8),
+    [rechtsvorm] NVARCHAR(100),
+    [rsin] NVARCHAR(10),
+    [statutaire_naam] NVARCHAR(100),
+    [telefoonnummer] NVARCHAR(20),
+    [url] NVARCHAR(100)
 );
 
-CREATE TABLE [KP_NTNTRLJKPRSN_NTRLJKPRSN] (
-    [KP_NTNTRLJKPRSN_NTRLJKPRSN_ID] INT PRIMARY KEY,
-    [NIETNATUURLIJKPERSOON_ID] INT,
-    [NATUURLIJKPERSOON_ID] INT
+CREATE TABLE [natuurlijk_persoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [aanduiding_naamgebruik] NVARCHAR(50),
+    [aanhef_aanschrijving] NVARCHAR(50),
+    [academische_titel] NVARCHAR(80),
+    [achternaam] NVARCHAR(100),
+    [adellijke_titel_of_predikaat] NVARCHAR(255),
+    [anummer] NVARCHAR(20),
+    [bijzonder_nederlanderschap] NVARCHAR(50),
+    [burgerservicenummer] NVARCHAR(9),
+    [datum_geboorte] CHAR(8),
+    [datum_overlijden] CHAR(8),
+    [geboorteland] NVARCHAR(255),
+    [geboorteplaats] NVARCHAR(200),
+    [geslachtsaanduiding] NVARCHAR(1),
+    [geslachtsnaam] NVARCHAR(200),
+    [geslachtsnaam_aanschrijving] NVARCHAR(200),
+    [handlichting] NVARCHAR(50),
+    [indicatie_afscherming_persoonsgegevens_enum_id] INT,
+    [indicatie_overleden_enum_id] INT,
+    [land_overlijden] NVARCHAR(255),
+    [nationaliteit] NVARCHAR(100),
+    [overlijdensplaats] NVARCHAR(200),
+    [voorletters_aanschrijving] NVARCHAR(20),
+    [voornamen] NVARCHAR(200),
+    [voornamen_aanschrijving] NVARCHAR(200),
+    [voorvoegsel_geslachtsnaam] NVARCHAR(80)
 );
 
-CREATE TABLE [SOORTRECHTSVORM_ENUM] (
-    [SOORTRECHTSVORM_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [niet_natuurlijk_persoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [datum_aanvang] DATE,
+    [datum_einde] DATE,
+    [datum_uitschrijving] DATE,
+    [datum_voortzetting] DATE,
+    [faxnummer] NVARCHAR(20),
+    [ingeschreven_enum_id] INT,
+    [in_oprichting_enum_id] INT,
+    [kvk_nummer] NVARCHAR(8),
+    [nnpid] INT,
+    [rechtsvorm_enum_id] INT,
+    [rsin_nummer] NVARCHAR(8),
+    [statutaire_naam] NVARCHAR(500),
+    [statutaire_zetel] NVARCHAR(40),
+    [website_url] NVARCHAR(200)
 );
 
-INSERT INTO [SOORTRECHTSVORM_ENUM] ([SOORTRECHTSVORM_ENUM_ID], VALUE) VALUES
+CREATE TABLE [nummeraanduiding] (
+    [nummeraanduiding_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [einde_geldigheid] DATE,
+    [geconstateerd_enum_id] INT,
+    [geometrie] GEOMETRY,
+    [heeft_als_nevenadres_adresseerbaar_object_id] INT,
+    [huisletter] NVARCHAR(1),
+    [huisnummer] INT,
+    [huisnummertoevoeging] NVARCHAR(4),
+    [identificatie] NVARCHAR(MAX),
+    [postcode] NVARCHAR(6),
+    [status] NVARCHAR(255),
+    [type_adresseerbaar_object] NVARCHAR(255),
+    [versie] INT
+);
+
+CREATE TABLE [rechtspersoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [adres_binnenland] NVARCHAR(255),
+    [adres_buitenland] NVARCHAR(149),
+    [adres_correspondentie] NVARCHAR(100),
+    [emailadres] NVARCHAR(80),
+    [faxnummer] NVARCHAR(20),
+    [identificatie] NVARCHAR(17),
+    [kvk_nummer] NVARCHAR(20),
+    [naam] NVARCHAR(200),
+    [rechtsvorm] NVARCHAR(100),
+    [rekeningnummer] NVARCHAR(34),
+    [telefoonnummer] NVARCHAR(20)
+);
+
+CREATE TABLE [sbi_activiteit] (
+    [sbi_activiteit_id] INT PRIMARY KEY,
+    [datum_einde_sbi_activiteit] DATE,
+    [datum_ingang_sbi_activiteit] DATE,
+    [hoofdniveau] NVARCHAR(60),
+    [hoofdniveau_omschrijving] NVARCHAR(100),
+    [naam_activiteit] NVARCHAR(60),
+    [sbi_code] NVARCHAR(10),
+    [sbi_groep] NVARCHAR(10),
+    [sbi_groep_omschrijving] NVARCHAR(100)
+);
+
+CREATE TABLE [sbi_activiteit_vestiging] (
+    [sbi_activiteit_vestiging_id] INT PRIMARY KEY,
+    [indicatie_hoofdactiviteit] NVARCHAR(100),
+    [sbi_code] NVARCHAR(50),
+    [vestiging_id] INT
+);
+
+CREATE TABLE [soort_rechtsvorm_enum] (
+    [soort_rechtsvorm_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [soort_rechtsvorm_enum] ([soort_rechtsvorm_enum_id], value) VALUES
     (1, 'BESLOTEN_VENNOOTSCHAP'),
     (2, 'COMMANDITAIRE_VENNOOTSCHAP'),
     (3, 'COOPERATIE_EUROPEES_ECONOMISCHE_SAMENWERKING'),
@@ -151,115 +171,95 @@ INSERT INTO [SOORTRECHTSVORM_ENUM] ([SOORTRECHTSVORM_ENUM_ID], VALUE) VALUES
     (20, 'VERENIGING'),
     (21, 'VERENIGING_VAN_EIGENAARS');
 
-CREATE TABLE [SBIACTIVITEITVESTIGING] (
-    [SBIACTIVITEITVESTIGING_ID] INT PRIMARY KEY,
-    [INDICATIEHOOFDACTIVITEIT] VARCHAR(100),
-    [SBICODE] VARCHAR(50)
+CREATE TABLE [vestiging] (
+    [vestiging_id] INT PRIMARY KEY,
+    [commerciele_vestiging_enum_id] INT,
+    [datum_aanvang] DATE,
+    [datum_einde] DATE,
+    [datum_voortzetting] DATE,
+    [fulltime_werkzame_mannen] INT,
+    [fulltime_werkzame_vrouwen] INT,
+    [handelsnaam] NVARCHAR(625),
+    [heeft_als_locatie_adres_nummeraanduiding_id] INT,
+    [heeft_hoofdlocatie_in_of_op_adresseerbaar_object_id] INT,
+    [heeft_nevenlocatie_in_of_op_adresseerbaar_object_id] INT,
+    [heeft_niet_natuurlijk_persoon_id] INT,
+    [is_hoofdvestiging_van_maatschappelijke_activiteit_id] INT,
+    [parttime_werkzame_mannen] INT,
+    [parttime_werkzame_vrouwen] INT,
+    [toevoeging_adres] NVARCHAR(100),
+    [totaal_werkzame_personen] INT,
+    [uitoefening_van_activiteiten_maatschappelijke_activiteit_id] INT,
+    [verkorte_naam] NVARCHAR(45),
+    [vestigingsnummer] NVARCHAR(12)
 );
 
-CREATE TABLE [MAATSCHAPPELIJKEACTIVITEIT] (
-    [MAATSCHAPPELIJKEACTIVITEIT_ID] INT PRIMARY KEY,
-    [ADRESBINNENLAND] VARCHAR(255),
-    [ADRESCORRESPONDENTIE] VARCHAR(100),
-    [DATUMAANVANG] DATE,
-    [DATUMEINDEGELDIG] DATE,
-    [DATUMFAILLISEMENT] DATE,
-    [HEEFT_ALS_EIGENAAR_RECHTSPERSOON_ID] INT,
-    [INDICATIEECONOMISCHACTIEF_ENUM_ID] INT,
-    [IS_FUNCTIONARIS_VAN_NATUURLIJKPERSOON_ID] INT,
-    [KVKNUMMER] VARCHAR(255),
-    [RECHTSVORM] VARCHAR(100),
-    [RSIN] VARCHAR(255),
-    [STATUTAIRENAAM] VARCHAR(100),
-    [TELEFOONNUMMER] VARCHAR(20),
-    [URL] VARCHAR(100)
-);
+ALTER TABLE [natuurlijk_persoon] ADD CONSTRAINT fk_natuurlijk_persoon_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-CREATE TABLE [NIETNATUURLIJKPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [DATUMAANVANG] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMUITSCHRIJVING] DATE,
-    [DATUMVOORTZETTING] DATE,
-    [FAXNUMMER] VARCHAR(20),
-    [HEEFT_VESTIGING_ID] INT,
-    [INGESCHREVEN_ENUM_ID] INT,
-    [INOPRICHTING_ENUM_ID] INT,
-    [KVKNUMMER] VARCHAR(255),
-    [NNPID] VARCHAR(255),
-    [RECHTSVORM_ENUM_ID] INT,
-    [RSINNUMMER] VARCHAR(255),
-    [STATUTAIRENAAM] VARCHAR(255),
-    [STATUTAIREZETEL] VARCHAR(255),
-    [WEBSITEURL] VARCHAR(200)
-);
+ALTER TABLE [niet_natuurlijk_persoon] ADD CONSTRAINT fk_niet_natuurlijk_persoon_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [NIETNATUURLIJKPERSOON] ADD CONSTRAINT FK_NIETNATUURLIJKPERSOON_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [kp_ntntrljkprsn_ntrljkprsn] ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_1 FOREIGN KEY ([niet_natuurlijk_persoon_id]) REFERENCES [niet_natuurlijk_persoon] ([rechtspersoon_id]);
+-- niet_natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE [NATUURLIJKPERSOON] ADD CONSTRAINT FK_NATUURLIJKPERSOON_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [kp_ntntrljkprsn_ntrljkprsn] ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_2 FOREIGN KEY ([natuurlijk_persoon_id]) REFERENCES [natuurlijk_persoon] ([rechtspersoon_id]);
+-- natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE [KP_NTNTRLJKPRSN_NTRLJKPRSN] ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_1 FOREIGN KEY ([NIETNATUURLIJKPERSOON_ID]) REFERENCES [NIETNATUURLIJKPERSOON] ([RECHTSPERSOON_ID]);
--- NIETNATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE [sbi_activiteit_vestiging] ADD CONSTRAINT fk_sbi_activiteit_vestiging_vestiging FOREIGN KEY ([vestiging_id]) REFERENCES [vestiging] ([vestiging_id]);
+-- unnamed (1 to 1..*, Connector_ID: 10907)
 
-ALTER TABLE [KP_NTNTRLJKPRSN_NTRLJKPRSN] ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_2 FOREIGN KEY ([NATUURLIJKPERSOON_ID]) REFERENCES [NATUURLIJKPERSOON] ([RECHTSPERSOON_ID]);
--- NATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE [vestiging] ADD CONSTRAINT fk_vestiging_heeft FOREIGN KEY ([heeft_niet_natuurlijk_persoon_id]) REFERENCES [niet_natuurlijk_persoon] ([rechtspersoon_id]);
+-- heeft (1 to 0..*, Connector_ID: 10921)
 
-ALTER TABLE [VESTIGING] ADD CONSTRAINT FK_VESTIGING_SBIACTIVITEITVESTIGING FOREIGN KEY ([SBIACTIVITEITVESTIGING_ID]) REFERENCES [SBIACTIVITEITVESTIGING] ([SBIACTIVITEITVESTIGING_ID]);
--- unnamed (1 to 1..*, Connector_ID: 1861)
+ALTER TABLE [vestiging] ADD CONSTRAINT fk_vestiging_is_hoofdvestiging_van FOREIGN KEY ([is_hoofdvestiging_van_maatschappelijke_activiteit_id]) REFERENCES [maatschappelijke_activiteit] ([maatschappelijke_activiteit_id]);
+-- is_hoofdvestiging_van (0..1 to 0..1, Connector_ID: 10939)
 
-ALTER TABLE [VESTIGING] ADD CONSTRAINT FK_VESTIGING_IS_HOOFDVESTIGING_VAN FOREIGN KEY ([IS_HOOFDVESTIGING_VAN_MAATSCHAPPELIJKEACTIVITEIT_ID]) REFERENCES [MAATSCHAPPELIJKEACTIVITEIT] ([MAATSCHAPPELIJKEACTIVITEIT_ID]);
--- IS_HOOFDVESTIGING_VAN (0..1 to 0..1, Connector_ID: 1959)
+ALTER TABLE [vestiging] ADD CONSTRAINT fk_vestiging_uitoefening_van_activiteiten FOREIGN KEY ([uitoefening_van_activiteiten_maatschappelijke_activiteit_id]) REFERENCES [maatschappelijke_activiteit] ([maatschappelijke_activiteit_id]);
+-- uitoefening_van_activiteiten (0..* to 1, Connector_ID: 10940)
 
-ALTER TABLE [MAATSCHAPPELIJKEACTIVITEIT] ADD CONSTRAINT FK_MAATSCHAPPELIJKEACTIVITEIT_HEEFT_ALS_EIGENAAR FOREIGN KEY ([HEEFT_ALS_EIGENAAR_RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- HEEFT_ALS_EIGENAAR (0..1 to 1, Connector_ID: 1960)
+ALTER TABLE [maatschappelijke_activiteit] ADD CONSTRAINT fk_maatschappelijke_activiteit_heeft_als_eigenaar FOREIGN KEY ([heeft_als_eigenaar_rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- heeft_als_eigenaar (0..1 to 1, Connector_ID: 10941)
 
-ALTER TABLE [VESTIGING] ADD CONSTRAINT FK_VESTIGING_UITOEFENING_VAN_ACTIVITEITEN FOREIGN KEY ([UITOEFENING_VAN_ACTIVITEITEN_MAATSCHAPPELIJKEACTIVITEIT_ID]) REFERENCES [MAATSCHAPPELIJKEACTIVITEIT] ([MAATSCHAPPELIJKEACTIVITEIT_ID]);
--- UITOEFENING_VAN_ACTIVITEITEN (0..* to 1, Connector_ID: 1961)
+ALTER TABLE [maatschappelijke_activiteit] ADD CONSTRAINT fk_maatschappelijke_activiteit_is_functionaris_van FOREIGN KEY ([is_functionaris_van_natuurlijk_persoon_id]) REFERENCES [natuurlijk_persoon] ([rechtspersoon_id]);
+-- is_functionaris_van (0..* to 1.., Connector_ID: 10942)
 
-ALTER TABLE [MAATSCHAPPELIJKEACTIVITEIT] ADD CONSTRAINT FK_MAATSCHAPPELIJKEACTIVITEIT_IS_FUNCTIONARIS_VAN FOREIGN KEY ([IS_FUNCTIONARIS_VAN_NATUURLIJKPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- IS_FUNCTIONARIS_VAN (0..* to 1.., Connector_ID: 1962)
+ALTER TABLE [vestiging] ADD CONSTRAINT fk_vestiging_heeft_hoofdlocatie_in_of_op FOREIGN KEY ([heeft_hoofdlocatie_in_of_op_adresseerbaar_object_id]) REFERENCES [adresseerbaar_object] ([adresseerbaar_object_id]);
+-- heeft_hoofdlocatie_in_of_op (0..* to 0..1, Connector_ID: 11112)
 
-ALTER TABLE [NIETNATUURLIJKPERSOON] ADD CONSTRAINT FK_NIETNATUURLIJKPERSOON_HEEFT FOREIGN KEY ([HEEFT_VESTIGING_ID]) REFERENCES [VESTIGING] ([VESTIGING_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 1968)
+ALTER TABLE [vestiging] ADD CONSTRAINT fk_vestiging_heeft_nevenlocatie_in_of_op FOREIGN KEY ([heeft_nevenlocatie_in_of_op_adresseerbaar_object_id]) REFERENCES [adresseerbaar_object] ([adresseerbaar_object_id]);
+-- heeft_nevenlocatie_in_of_op (0..* to 0..1, Connector_ID: 11113)
 
-ALTER TABLE [VESTIGING] ADD CONSTRAINT FK_VESTIGING_HEEFT_HOOFDLOCATIE_IN_OF_OP FOREIGN KEY ([HEEFT_HOOFDLOCATIE_IN_OF_OP_ADRESSEERBAAROBJECT_ID]) REFERENCES [ADRESSEERBAAROBJECT] ([ADRESSEERBAAROBJECT_ID]);
--- HEEFT_HOOFDLOCATIE_IN_OF_OP (0..* to 0..1, Connector_ID: 2240)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_heeft_als_nevenadres FOREIGN KEY ([heeft_als_nevenadres_adresseerbaar_object_id]) REFERENCES [adresseerbaar_object] ([adresseerbaar_object_id]);
+-- heeft_als_nevenadres (1 to 0..*, Connector_ID: 11127)
 
-ALTER TABLE [VESTIGING] ADD CONSTRAINT FK_VESTIGING_HEEFT_NEVENLOCATIE_IN_OF_OP FOREIGN KEY ([HEEFT_NEVENLOCATIE_IN_OF_OP_ADRESSEERBAAROBJECT_ID]) REFERENCES [ADRESSEERBAAROBJECT] ([ADRESSEERBAAROBJECT_ID]);
--- HEEFT_NEVENLOCATIE_IN_OF_OP (0..* to 0..1, Connector_ID: 2244)
+ALTER TABLE [adresseerbaar_object] ADD CONSTRAINT fk_adresseerbaar_object_heeft_als_hoofdadres FOREIGN KEY ([heeft_als_hoofdadres_nummeraanduiding_id]) REFERENCES [nummeraanduiding] ([nummeraanduiding_id]);
+-- heeft_als_hoofdadres (1 to 1, Connector_ID: 11130)
 
-ALTER TABLE [ADRESSEERBAAROBJECT] ADD CONSTRAINT FK_ADRESSEERBAAROBJECT_HEEFT_ALS_NEVENADRES FOREIGN KEY ([HEEFT_ALS_NEVENADRES_NUMMERAANDUIDING_ID]) REFERENCES [NUMMERAANDUIDING] ([NUMMERAANDUIDING_ID]);
--- HEEFT_ALS_NEVENADRES (1 to 0..*, Connector_ID: 2268)
+ALTER TABLE [vestiging] ADD CONSTRAINT fk_vestiging_heeft_als_locatie_adres FOREIGN KEY ([heeft_als_locatie_adres_nummeraanduiding_id]) REFERENCES [nummeraanduiding] ([nummeraanduiding_id]);
+-- heeft_als_locatie_adres (1 to 0..*, Connector_ID: 11136)
 
-ALTER TABLE [ADRESSEERBAAROBJECT] ADD CONSTRAINT FK_ADRESSEERBAAROBJECT_HEEFT_ALS_HOOFDADRES FOREIGN KEY ([HEEFT_ALS_HOOFDADRES_NUMMERAANDUIDING_ID]) REFERENCES [NUMMERAANDUIDING] ([NUMMERAANDUIDING_ID]);
--- HEEFT_ALS_HOOFDADRES (1 to 1, Connector_ID: 2274)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_geconstateerd_enum_id FOREIGN KEY ([geconstateerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- geconstateerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NUMMERAANDUIDING] ADD CONSTRAINT FK_NUMMERAANDUIDING_HEEFT_ALS_LOCATIE_ADRES FOREIGN KEY ([HEEFT_ALS_LOCATIE_ADRES_VESTIGING_ID]) REFERENCES [VESTIGING] ([VESTIGING_ID]);
--- HEEFT_ALS_LOCATIE_ADRES (1 to 0..*, Connector_ID: 2282)
+ALTER TABLE [maatschappelijke_activiteit] ADD CONSTRAINT fk_maatschappelijke_activiteit_indicatie_economisch_actief_enum_id FOREIGN KEY ([indicatie_economisch_actief_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- indicatie_economisch_actief_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NUMMERAANDUIDING] ADD CONSTRAINT FK_NUMMERAANDUIDING_GECONSTATEERD_ENUM_ID FOREIGN KEY ([GECONSTATEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GECONSTATEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [natuurlijk_persoon] ADD CONSTRAINT fk_natuurlijk_persoon_indicatie_afscherming_persoonsgegevens_enum_id FOREIGN KEY ([indicatie_afscherming_persoonsgegevens_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- indicatie_afscherming_persoonsgegevens_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NIETNATUURLIJKPERSOON] ADD CONSTRAINT FK_NIETNATUURLIJKPERSOON_INOPRICHTING_ENUM_ID FOREIGN KEY ([INOPRICHTING_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INOPRICHTING_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [natuurlijk_persoon] ADD CONSTRAINT fk_natuurlijk_persoon_indicatie_overleden_enum_id FOREIGN KEY ([indicatie_overleden_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- indicatie_overleden_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NIETNATUURLIJKPERSOON] ADD CONSTRAINT FK_NIETNATUURLIJKPERSOON_RECHTSVORM_ENUM_ID FOREIGN KEY ([RECHTSVORM_ENUM_ID]) REFERENCES [SOORTRECHTSVORM_ENUM] ([SOORTRECHTSVORM_ENUM_ID]);
--- RECHTSVORM_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [niet_natuurlijk_persoon] ADD CONSTRAINT fk_niet_natuurlijk_persoon_ingeschreven_enum_id FOREIGN KEY ([ingeschreven_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- ingeschreven_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NIETNATUURLIJKPERSOON] ADD CONSTRAINT FK_NIETNATUURLIJKPERSOON_INGESCHREVEN_ENUM_ID FOREIGN KEY ([INGESCHREVEN_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INGESCHREVEN_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [niet_natuurlijk_persoon] ADD CONSTRAINT fk_niet_natuurlijk_persoon_in_oprichting_enum_id FOREIGN KEY ([in_oprichting_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- in_oprichting_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [MAATSCHAPPELIJKEACTIVITEIT] ADD CONSTRAINT FK_MAATSCHAPPELIJKEACTIVITEIT_INDICATIEECONOMISCHACTIEF_ENUM_ID FOREIGN KEY ([INDICATIEECONOMISCHACTIEF_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INDICATIEECONOMISCHACTIEF_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [niet_natuurlijk_persoon] ADD CONSTRAINT fk_niet_natuurlijk_persoon_rechtsvorm_enum_id FOREIGN KEY ([rechtsvorm_enum_id]) REFERENCES [soort_rechtsvorm_enum] ([soort_rechtsvorm_enum_id]);
+-- rechtsvorm_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NATUURLIJKPERSOON] ADD CONSTRAINT FK_NATUURLIJKPERSOON_INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID FOREIGN KEY ([INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
-
-ALTER TABLE [NATUURLIJKPERSOON] ADD CONSTRAINT FK_NATUURLIJKPERSOON_INDICATIEOVERLEDEN_ENUM_ID FOREIGN KEY ([INDICATIEOVERLEDEN_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INDICATIEOVERLEDEN_ENUM_ID (1 to 1, Connector_ID: enum_ref)
-
-ALTER TABLE [VESTIGING] ADD CONSTRAINT FK_VESTIGING_COMMERCIELEVESTIGING_ENUM_ID FOREIGN KEY ([COMMERCIELEVESTIGING_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- COMMERCIELEVESTIGING_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [vestiging] ADD CONSTRAINT fk_vestiging_commerciele_vestiging_enum_id FOREIGN KEY ([commerciele_vestiging_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- commerciele_vestiging_enum_id (1 to 1, Connector_ID: enum_ref)
 

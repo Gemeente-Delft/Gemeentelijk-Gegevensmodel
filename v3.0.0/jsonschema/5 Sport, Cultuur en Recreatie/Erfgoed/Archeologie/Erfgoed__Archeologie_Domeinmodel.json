@@ -1,0 +1,653 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Erfgoed: Archeologie Domeinmodel",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Erfgoed: Archeologie Domeinmodel",
+  "$defs": {
+    "Archeologiebesluit": {
+      "title": "Archeologiebesluit",
+      "description": "Een professioneel oordeel dat gebaseerd is op algemeen aanvaarde wetenschap ten aanzien van de archeologie",
+      "type": "object",
+      "properties": {}
+    },
+    "Artefact": {
+      "title": "Artefact",
+      "description": "De benaming voor ieder verplaatsbaar object dat door de mens is vervaardigd, bewerkt en/of gebruikt.",
+      "type": "object",
+      "properties": {
+        "projectCD": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "putnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "vondstnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "artefectnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "datering": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "maten": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "type": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "beschrijving": {
+          "type": "string"
+        },
+        "determinatieniveau": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "doosnummer": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "tekeningnummer": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "dianummer": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "fotonummer": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "restauratieWenselijk": {
+          "type": "boolean"
+        },
+        "exposabel": {
+          "type": "boolean"
+        },
+        "conserveren": {
+          "type": "boolean"
+        },
+        "key": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "keyPut": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "keyMagazijnplaatsing": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "keyDoos": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "dateringComplex": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "opmerkingen": {
+          "type": "string"
+        },
+        "functie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "origine": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "literatuur": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "herkomst": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "keyVondst": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Artefactsoort": {
+      "title": "Artefactsoort",
+      "description": "Typering van artefacten",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Boring": {
+      "title": "Boring",
+      "description": "Een verticale grondmonstername binnen een project\nDe gegevens over het geheel van activiteiten, voor zover relevant voor het onderzoek, dat tot doel heeft door boren een gat in de ondergrond te maken om monsters uit de ondergrond te nemen en/of metingen aan de ondergrond te doen.\nEen middel om door boren of steken toegang te krijgen tot de ondergrond om bijvoorbeeld geroerde en/of ongeroerde monsters aan de ondergrond te ontlenen voor nader onderzoek.",
+      "type": "object",
+      "properties": {}
+    },
+    "Doos": {
+      "title": "Doos",
+      "description": "Een afsluitbaar object waar iets in wordt opgeborgen of verpakt.",
+      "type": "object",
+      "properties": {
+        "projectCD": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "doosnummer": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "inhoud": {
+          "type": "string"
+        },
+        "herkomst": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "key": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "keyMagazijnlocatie": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Kaart": {
+      "title": "Kaart",
+      "description": "De geografische weergave van een gedeelte van het aardoppervlak",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "content": {
+          "type": "string",
+          "contentEncoding": "base64"
+        }
+      }
+    },
+    "Locatie": {
+      "title": "Locatie",
+      "description": "Een specifieke plaats",
+      "type": "object",
+      "properties": {
+        "locatiePunt": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        }
+      }
+    },
+    "Magazijnlocatie": {
+      "title": "Magazijnlocatie",
+      "description": "Locatie van een magazijn",
+      "type": "object",
+      "properties": {
+        "vaknummer": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "volgletter": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "key": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "stelling": {
+          "type": "string",
+          "maxLength": 8
+        }
+      }
+    },
+    "Magazijnplaatsing": {
+      "title": "Magazijnplaatsing",
+      "description": "Het ergens neerzetten van een object in een magazijn.",
+      "type": "object",
+      "properties": {
+        "uitgeleend": {
+          "type": "boolean"
+        },
+        "beschrijving": {
+          "type": "string"
+        },
+        "datumGeplaatst": {
+          "type": "string",
+          "format": "date"
+        },
+        "key": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "keyDoos": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "keyMagazijnlocatie": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "projectCD": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "herkomst": {
+          "type": "string",
+          "maxLength": 250
+        }
+      }
+    },
+    "Project": {
+      "title": "Project",
+      "description": "Geheel van activiteiten uitgevoerd in een tijdelijk samenwerkingsverband gericht op het binnen bepaalde randvoorwaarden (bv. tijd, geld) bereiken van een vooraf gedefinieerd resultaat.",
+      "type": "object",
+      "properties": {
+        "projectCD": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "naamcode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "toponiem": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "locatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "coordinaten": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "jaarVan": {
+          "type": "integer"
+        },
+        "jaarTot": {
+          "type": "integer"
+        },
+        "trefwoorden": {
+          "type": "string",
+          "maxLength": 250
+        }
+      }
+    },
+    "Put": {
+      "title": "Put",
+      "description": "Grondspoor, veelal verstevigd en gefundeerd aangelegd, bedoeld voor de tijdelijke opslag van danwel water (waterput) danwel uitwerpselen en afval (beerput).",
+      "type": "object",
+      "properties": {
+        "projectCD": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "putnummer": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "key": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Spoor": {
+      "title": "Spoor",
+      "description": "Een blijk van eerdere aanwezigheid.",
+      "type": "object",
+      "properties": {
+        "projectCD": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "putnummer": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "vlaknummer": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "spoornummer": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "hoogteBoven": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "hoogteOnder": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "aard": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datering": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "datum": {
+          "type": "string",
+          "format": "date"
+        },
+        "vorm": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "beschrijving": {
+          "type": "string"
+        },
+        "key": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "keyVlak": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Stelling": {
+      "title": "Stelling",
+      "description": "Een systeem om goederen op te slaan die worden vervoerd en opgeslagen op pallets, in bundels of per stuk.(Wikipedia)",
+      "type": "object",
+      "properties": {
+        "stellingcode": {
+          "type": "string",
+          "maxLength": 2
+        },
+        "inhoud": {
+          "type": "string"
+        }
+      }
+    },
+    "Vindplaats": {
+      "title": "Vindplaats",
+      "description": "Een plek waar men iets gevonden heeft.",
+      "type": "object",
+      "properties": {
+        "projectcode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "locatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "vindplaatsOmschrijving": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "gemeente": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "datering": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "begindatering": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "einddatering": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "aard": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "onderzoek": {
+          "type": "string"
+        },
+        "mobilia": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "depot": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "documentatie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "bibliografie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "beschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Vlak": {
+      "title": "Vlak",
+      "description": "Plat, oneindig oppervlak of variëteit zonder enige kromming.",
+      "type": "object",
+      "properties": {
+        "projectCD": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "putnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "vlaknummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "diepteVan": {
+          "type": "integer"
+        },
+        "diepteTot": {
+          "type": "integer"
+        },
+        "key": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "keyPut": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Vondst": {
+      "title": "Vondst",
+      "description": "Overblijfsel, voorwerp of ander spoor van menselijke aanwezigheid in het verleden afkomstig van een archeologisch monument",
+      "type": "object",
+      "properties": {
+        "projectCD": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "vondstnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "putnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "vlaknummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "spoornummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "vullingnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "omstandigheden": {
+          "type": "string"
+        },
+        "omschrijving": {
+          "type": "string"
+        },
+        "key": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "keyVulling": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "datum": {
+          "type": "string",
+          "format": "date"
+        },
+        "xCoordinaat": {
+          "type": "integer"
+        },
+        "yCoordinaat": {
+          "type": "integer"
+        }
+      }
+    },
+    "Vulling": {
+      "title": "Vulling",
+      "description": "Dunne wegeringsplank gebruikt om de ruimte tussen de bovenste kimweger en de onderste balkweger op te vullen (Sopers, 1974).",
+      "type": "object",
+      "properties": {
+        "projectCD": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "putnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "vlaknummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "spoornummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "vullingnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "grondsoort": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "kleur": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "structuur": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "key": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "keySpoor": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Document": {
+      "title": "Document",
+      "description": "Geheel van gegevens met een eigen identiteit ongeacht zijn vorm, met de bijbehorende metadata ontvangen of opgemaakt door een natuurlijke en/of rechtspersoon bij de uitvoering van taken, zijnde een ENKELVOUDIG DOCUMENT of een SAMENGESTELD DOCUMENT.",
+      "type": "object",
+      "properties": {
+        "documentIdentificatie": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">Een binnen een gegeven context ondubbelzinnige referentie naar het document.</font>\n<font color=\"#610e6a\">Bijvoorbeeld potsregistratienummer</font>"
+        },
+        "datumCreatieDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een datum of een gebeurtenis in de levenscyclus van het document.</font>"
+        },
+        "datumOntvangstdocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het DOCUMENT ontvangen is.</font>"
+        },
+        "documentTitel": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De naam waaronder het document formeel bekend is.</font>"
+        },
+        "documentBeschrijving": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een generieke beschrijving van de inhoud van het document.</font>"
+        },
+        "datumVerzendingDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het DOCUMENT verzonden is.</font>"
+        },
+        "vertrouwelijkAanduiding": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Aanduiding van de mate waarin het DOCUMENT voor de openbaarheid bestemd is.</font>"
+        },
+        "documentAuteur": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De persoon of organisatie die in de eerste plaats verantwoordelijk is voor het creëren van de inhoud van het document.</font>"
+        }
+      }
+    }
+  }
+}

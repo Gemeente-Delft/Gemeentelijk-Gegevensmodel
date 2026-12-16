@@ -1,170 +1,170 @@
-CREATE TABLE `CONTACT` (
-    `CONTACT_ID` INT PRIMARY KEY,
-    `BIJ_VESTIGING_ID` INT,
-    `CONTACTSOORT` VARCHAR(80),
-    `DATUM` DATE,
-    `TEKST` TEXT
+CREATE TABLE `natuurlijk_persoon` (
+    `natuurlijk_persoon_id` INT PRIMARY KEY,
+    `aanduiding_naamgebruik` VARCHAR(50),
+    `aanhef_aanschrijving` VARCHAR(50),
+    `academische_titel` VARCHAR(80),
+    `achternaam` VARCHAR(100),
+    `adellijke_titel_of_predikaat` VARCHAR(255),
+    `anummer` VARCHAR(20),
+    `bijzonder_nederlanderschap` VARCHAR(50),
+    `burgerservicenummer` VARCHAR(9),
+    `datum_geboorte` CHAR(8),
+    `datum_overlijden` CHAR(8),
+    `geboorteland` VARCHAR(255),
+    `geboorteplaats` VARCHAR(200),
+    `geslachtsaanduiding` VARCHAR(1),
+    `geslachtsnaam` VARCHAR(200),
+    `geslachtsnaam_aanschrijving` VARCHAR(200),
+    `handlichting` VARCHAR(50),
+    `indicatie_afscherming_persoonsgegevens` BOOLEAN,
+    `indicatie_overleden` BOOLEAN,
+    `land_overlijden` VARCHAR(255),
+    `nationaliteit` VARCHAR(100),
+    `overlijdensplaats` VARCHAR(200),
+    `voorletters_aanschrijving` VARCHAR(20),
+    `voornamen` VARCHAR(200),
+    `voornamen_aanschrijving` VARCHAR(200),
+    `voorvoegsel_geslachtsnaam` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `HOTEL` (
-    `VESTIGING_ID` INT PRIMARY KEY,
-    `AANTALKAMERS` INT,
-    `HEEFT_HOTELBEZOEK_ID` INT
+CREATE TABLE `niet_natuurlijk_persoon` (
+    `niet_natuurlijk_persoon_id` INT PRIMARY KEY,
+    `datum_aanvang` DATE,
+    `datum_einde` DATE,
+    `datum_uitschrijving` DATE,
+    `datum_voortzetting` DATE,
+    `faxnummer` VARCHAR(20),
+    `ingeschreven` BOOLEAN,
+    `in_oprichting` BOOLEAN,
+    `kvk_nummer` VARCHAR(8),
+    `nnpid` INT,
+    `rechtsvorm` VARCHAR(255),
+    `rsin_nummer` VARCHAR(8),
+    `statutaire_naam` VARCHAR(500),
+    `statutaire_zetel` VARCHAR(40),
+    `website_url` VARCHAR(200)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `HOTELBEZOEK` (
-    `HOTELBEZOEK_ID` INT PRIMARY KEY,
-    `DATUMEINDE` DATE,
-    `DATUMSTART` DATE
+CREATE TABLE `werkgelegenheid` (
+    `werkgelegenheid_id` INT PRIMARY KEY,
+    `aantal_fulltime_mannen` INT,
+    `aantal_fulltime_vrouwen` INT,
+    `aantal_parttime_mannen` INT,
+    `aantal_parttime_vrouwen` INT,
+    `grootteklasse` VARCHAR(2)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_CNTCT_NTRLJKPRSN` (
-    `KP_CNTCT_NTRLJKPRSN_ID` INT PRIMARY KEY,
-    `CONTACT_ID` INT,
-    `NATUURLIJKPERSOON_ID` INT
+CREATE TABLE `maatschappelijke_activiteit` (
+    `maatschappelijke_activiteit_id` INT PRIMARY KEY,
+    `adres_binnenland` VARCHAR(255),
+    `adres_correspondentie` VARCHAR(100),
+    `datum_aanvang` DATE,
+    `datum_einde_geldig` DATE,
+    `datum_faillisement` DATE,
+    `indicatie_economisch_actief` BOOLEAN,
+    `is_functionaris_van_natuurlijk_persoon_id` INT,
+    `kvk_nummer` VARCHAR(8),
+    `rechtsvorm` VARCHAR(100),
+    `rsin` VARCHAR(10),
+    `statutaire_naam` VARCHAR(100),
+    `telefoonnummer` VARCHAR(20),
+    `url` VARCHAR(100)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `NIETNATUURLIJKPERSOON` (
-    `NIETNATUURLIJKPERSOON_ID` INT PRIMARY KEY,
-    `DATUMAANVANG` DATE,
-    `DATUMEINDE` DATE,
-    `DATUMUITSCHRIJVING` DATE,
-    `DATUMVOORTZETTING` DATE,
-    `FAXNUMMER` VARCHAR(20),
-    `HEEFT_VESTIGING_ID` INT,
-    `INGESCHREVEN` BOOLEAN,
-    `INOPRICHTING` BOOLEAN,
-    `KVKNUMMER` VARCHAR(255),
-    `NNPID` VARCHAR(255),
-    `RECHTSVORM` VARCHAR(255),
-    `RSINNUMMER` VARCHAR(255),
-    `STATUTAIRENAAM` VARCHAR(255),
-    `STATUTAIREZETEL` VARCHAR(255),
-    `WEBSITEURL` VARCHAR(200)
+CREATE TABLE `kp_ntntrljkprsn_ntrljkprsn` (
+    `kp_ntntrljkprsn_ntrljkprsn_id` INT PRIMARY KEY,
+    `niet_natuurlijk_persoon_id` INT,
+    `natuurlijk_persoon_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `NATUURLIJKPERSOON` (
-    `NATUURLIJKPERSOON_ID` INT PRIMARY KEY,
-    `AANDUIDINGNAAMGEBRUIK` VARCHAR(50),
-    `AANHEFAANSCHRIJVING` VARCHAR(50),
-    `ACADEMISCHETITEL` VARCHAR(80),
-    `ACHTERNAAM` VARCHAR(100),
-    `ADELLIJKETITELOFPREDIKAAT` VARCHAR(255),
-    `ANUMMER` VARCHAR(20),
-    `BIJZONDERNEDERLANDERSCHAP` VARCHAR(50),
-    `BURGERSERVICENUMMER` VARCHAR(255),
-    `DATUMGEBOORTE` DATE,
-    `DATUMOVERLIJDEN` DATE,
-    `GEBOORTELAND` VARCHAR(255),
-    `GEBOORTEPLAATS` VARCHAR(200),
-    `GESLACHTSAANDUIDING` VARCHAR(255),
-    `GESLACHTSNAAM` VARCHAR(200),
-    `GESLACHTSNAAMAANSCHRIJVING` VARCHAR(200),
-    `HANDLICHTING` VARCHAR(50),
-    `INDICATIEAFSCHERMINGPERSOONSGEGEVENS` BOOLEAN,
-    `INDICATIEOVERLEDEN` BOOLEAN,
-    `LANDOVERLIJDEN` VARCHAR(255),
-    `NATIONALITEIT` VARCHAR(100),
-    `OVERLIJDENSPLAATS` VARCHAR(200),
-    `VOORLETTERSAANSCHRIJVING` VARCHAR(20),
-    `VOORNAMEN` VARCHAR(200),
-    `VOORNAMENAANSCHRIJVING` VARCHAR(200),
-    `VOORVOEGSELGESLACHTSNAAM` VARCHAR(80)
+CREATE TABLE `vestiging` (
+    `vestiging_id` INT PRIMARY KEY,
+    `commerciele_vestiging` BOOLEAN,
+    `datum_aanvang` DATE,
+    `datum_einde` DATE,
+    `datum_voortzetting` DATE,
+    `fulltime_werkzame_mannen` INT,
+    `fulltime_werkzame_vrouwen` INT,
+    `handelsnaam` VARCHAR(625),
+    `heeft_niet_natuurlijk_persoon_id` INT,
+    `heeft_werkgelegenheid_id` INT,
+    `is_hoofdvestiging_van_maatschappelijke_activiteit_id` INT,
+    `parttime_werkzame_mannen` INT,
+    `parttime_werkzame_vrouwen` INT,
+    `toevoeging_adres` VARCHAR(100),
+    `totaal_werkzame_personen` INT,
+    `uitoefening_van_activiteiten_maatschappelijke_activiteit_id` INT,
+    `verkorte_naam` VARCHAR(45),
+    `vestigingsnummer` VARCHAR(12)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `WERKGELEGENHEID` (
-    `WERKGELEGENHEID_ID` INT PRIMARY KEY,
-    `AANTALFULLTIMEMANNEN` INT,
-    `AANTALFULLTIMEVROUWEN` INT,
-    `AANTALPARTTIMEMANNEN` INT,
-    `AANTALPARTTIMEVROUWEN` INT,
-    `GROOTTEKLASSE` VARCHAR(255)
+CREATE TABLE `contact` (
+    `contact_id` INT PRIMARY KEY,
+    `bij_vestiging_id` INT,
+    `contactsoort` VARCHAR(80),
+    `datum` DATE,
+    `tekst` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VERKOOPPUNT` (
-    `VESTIGING_ID` INT PRIMARY KEY,
-    `WINKELFORMULE` VARCHAR(80)
+CREATE TABLE `hotel` (
+    `vestiging_id` INT PRIMARY KEY,
+    `aantal_kamers` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_NTNTRLJKPRSN_NTRLJKPRSN` (
-    `KP_NTNTRLJKPRSN_NTRLJKPRSN_ID` INT PRIMARY KEY,
-    `NIETNATUURLIJKPERSOON_ID` INT,
-    `NATUURLIJKPERSOON_ID` INT
+CREATE TABLE `verkooppunt` (
+    `vestiging_id` INT PRIMARY KEY,
+    `winkelformule` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VESTIGING` (
-    `VESTIGING_ID` INT PRIMARY KEY,
-    `COMMERCIELEVESTIGING` BOOLEAN,
-    `DATUMAANVANG` DATE,
-    `DATUMEINDE` DATE,
-    `DATUMVOORTZETTING` DATE,
-    `FULLTIMEWERKZAMEMANNEN` VARCHAR(255),
-    `FULLTIMEWERKZAMEVROUWEN` VARCHAR(255),
-    `HANDELSNAAM` VARCHAR(255),
-    `HEEFT_WERKGELEGENHEID_ID` INT,
-    `IS_HOOFDVESTIGING_VAN_MAATSCHAPPELIJKEACTIVITEIT_ID` INT,
-    `PARTTIMEWERKZAMEMANNEN` VARCHAR(255),
-    `PARTTIMEWERKZAMEVROUWEN` VARCHAR(255),
-    `TOEVOEGINGADRES` VARCHAR(100),
-    `TOTAALWERKZAMEPERSONEN` VARCHAR(255),
-    `UITOEFENING_VAN_ACTIVITEITEN_MAATSCHAPPELIJKEACTIVITEIT_ID` INT,
-    `VERKORTENAAM` VARCHAR(255),
-    `VESTIGINGSNUMMER` VARCHAR(255)
+CREATE TABLE `kp_cntct_ntrljkprsn` (
+    `kp_cntct_ntrljkprsn_id` INT PRIMARY KEY,
+    `contact_id` INT,
+    `natuurlijk_persoon_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `MAATSCHAPPELIJKEACTIVITEIT` (
-    `MAATSCHAPPELIJKEACTIVITEIT_ID` INT PRIMARY KEY,
-    `ADRESBINNENLAND` VARCHAR(255),
-    `ADRESCORRESPONDENTIE` VARCHAR(100),
-    `DATUMAANVANG` DATE,
-    `DATUMEINDEGELDIG` DATE,
-    `DATUMFAILLISEMENT` DATE,
-    `INDICATIEECONOMISCHACTIEF` BOOLEAN,
-    `IS_FUNCTIONARIS_VAN_NATUURLIJKPERSOON_ID` INT,
-    `KVKNUMMER` VARCHAR(255),
-    `RECHTSVORM` VARCHAR(100),
-    `RSIN` VARCHAR(255),
-    `STATUTAIRENAAM` VARCHAR(100),
-    `TELEFOONNUMMER` VARCHAR(20),
-    `URL` VARCHAR(100)
+CREATE TABLE `hotelbezoek` (
+    `hotelbezoek_id` INT PRIMARY KEY,
+    `datum_einde` DATE,
+    `datum_start` DATE,
+    `heeft_hotel_id` INT
 ) ENGINE=InnoDB;
 
-ALTER TABLE `HOTEL` ADD CONSTRAINT FK_HOTEL_GEN_VESTIGING FOREIGN KEY (`VESTIGING_ID`) REFERENCES `VESTIGING` (`VESTIGING_ID`);
--- Generalization to VESTIGING
+ALTER TABLE `hotel` ADD CONSTRAINT fk_hotel_gen_vestiging FOREIGN KEY (`vestiging_id`) REFERENCES `vestiging` (`vestiging_id`);
+-- Generalization to vestiging
 
-ALTER TABLE `VERKOOPPUNT` ADD CONSTRAINT FK_VERKOOPPUNT_GEN_VESTIGING FOREIGN KEY (`VESTIGING_ID`) REFERENCES `VESTIGING` (`VESTIGING_ID`);
--- Generalization to VESTIGING
+ALTER TABLE `verkooppunt` ADD CONSTRAINT fk_verkooppunt_gen_vestiging FOREIGN KEY (`vestiging_id`) REFERENCES `vestiging` (`vestiging_id`);
+-- Generalization to vestiging
 
-ALTER TABLE `KP_CNTCT_NTRLJKPRSN` ADD CONSTRAINT FK_KP_CNTCT_NTRLJKPRSN_1 FOREIGN KEY (`CONTACT_ID`) REFERENCES `CONTACT` (`CONTACT_ID`);
--- CONTACT (many-to-many junction, Connector_ID: 1257)
+ALTER TABLE `kp_ntntrljkprsn_ntrljkprsn` ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_1 FOREIGN KEY (`niet_natuurlijk_persoon_id`) REFERENCES `niet_natuurlijk_persoon` (`niet_natuurlijk_persoon_id`);
+-- niet_natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE `KP_CNTCT_NTRLJKPRSN` ADD CONSTRAINT FK_KP_CNTCT_NTRLJKPRSN_2 FOREIGN KEY (`NATUURLIJKPERSOON_ID`) REFERENCES `NATUURLIJKPERSOON` (`NATUURLIJKPERSOON_ID`);
--- NATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1257)
+ALTER TABLE `kp_ntntrljkprsn_ntrljkprsn` ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_2 FOREIGN KEY (`natuurlijk_persoon_id`) REFERENCES `natuurlijk_persoon` (`natuurlijk_persoon_id`);
+-- natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE `KP_NTNTRLJKPRSN_NTRLJKPRSN` ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_1 FOREIGN KEY (`NIETNATUURLIJKPERSOON_ID`) REFERENCES `NIETNATUURLIJKPERSOON` (`NIETNATUURLIJKPERSOON_ID`);
--- NIETNATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE `kp_cntct_ntrljkprsn` ADD CONSTRAINT fk_kp_cntct_ntrljkprsn_1 FOREIGN KEY (`contact_id`) REFERENCES `contact` (`contact_id`);
+-- contact (many-to-many junction, Connector_ID: 12189)
 
-ALTER TABLE `KP_NTNTRLJKPRSN_NTRLJKPRSN` ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_2 FOREIGN KEY (`NATUURLIJKPERSOON_ID`) REFERENCES `NATUURLIJKPERSOON` (`NATUURLIJKPERSOON_ID`);
--- NATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE `kp_cntct_ntrljkprsn` ADD CONSTRAINT fk_kp_cntct_ntrljkprsn_2 FOREIGN KEY (`natuurlijk_persoon_id`) REFERENCES `natuurlijk_persoon` (`natuurlijk_persoon_id`);
+-- natuurlijk_persoon (many-to-many junction, Connector_ID: 12189)
 
-ALTER TABLE `HOTEL` ADD CONSTRAINT FK_HOTEL_HEEFT FOREIGN KEY (`HEEFT_HOTELBEZOEK_ID`) REFERENCES `HOTELBEZOEK` (`HOTELBEZOEK_ID`);
--- HEEFT (1 to 0..*, Connector_ID: 1254)
+ALTER TABLE `vestiging` ADD CONSTRAINT fk_vestiging_heeft FOREIGN KEY (`heeft_niet_natuurlijk_persoon_id`) REFERENCES `niet_natuurlijk_persoon` (`niet_natuurlijk_persoon_id`);
+-- heeft (1 to 0..*, Connector_ID: 10921)
 
-ALTER TABLE `CONTACT` ADD CONSTRAINT FK_CONTACT_BIJ FOREIGN KEY (`BIJ_VESTIGING_ID`) REFERENCES `VESTIGING` (`VESTIGING_ID`);
--- BIJ (0..* to 0..1, Connector_ID: 1256)
+ALTER TABLE `vestiging` ADD CONSTRAINT fk_vestiging_is_hoofdvestiging_van FOREIGN KEY (`is_hoofdvestiging_van_maatschappelijke_activiteit_id`) REFERENCES `maatschappelijke_activiteit` (`maatschappelijke_activiteit_id`);
+-- is_hoofdvestiging_van (0..1 to 0..1, Connector_ID: 10939)
 
-ALTER TABLE `VESTIGING` ADD CONSTRAINT FK_VESTIGING_HEEFT FOREIGN KEY (`HEEFT_WERKGELEGENHEID_ID`) REFERENCES `WERKGELEGENHEID` (`WERKGELEGENHEID_ID`);
--- HEEFT (1 to 0..1, Connector_ID: 1857)
+ALTER TABLE `vestiging` ADD CONSTRAINT fk_vestiging_uitoefening_van_activiteiten FOREIGN KEY (`uitoefening_van_activiteiten_maatschappelijke_activiteit_id`) REFERENCES `maatschappelijke_activiteit` (`maatschappelijke_activiteit_id`);
+-- uitoefening_van_activiteiten (0..* to 1, Connector_ID: 10940)
 
-ALTER TABLE `VESTIGING` ADD CONSTRAINT FK_VESTIGING_IS_HOOFDVESTIGING_VAN FOREIGN KEY (`IS_HOOFDVESTIGING_VAN_MAATSCHAPPELIJKEACTIVITEIT_ID`) REFERENCES `MAATSCHAPPELIJKEACTIVITEIT` (`MAATSCHAPPELIJKEACTIVITEIT_ID`);
--- IS_HOOFDVESTIGING_VAN (0..1 to 0..1, Connector_ID: 1959)
+ALTER TABLE `maatschappelijke_activiteit` ADD CONSTRAINT fk_maatschappelijke_activiteit_is_functionaris_van FOREIGN KEY (`is_functionaris_van_natuurlijk_persoon_id`) REFERENCES `natuurlijk_persoon` (`natuurlijk_persoon_id`);
+-- is_functionaris_van (0..* to 1.., Connector_ID: 10942)
 
-ALTER TABLE `VESTIGING` ADD CONSTRAINT FK_VESTIGING_UITOEFENING_VAN_ACTIVITEITEN FOREIGN KEY (`UITOEFENING_VAN_ACTIVITEITEN_MAATSCHAPPELIJKEACTIVITEIT_ID`) REFERENCES `MAATSCHAPPELIJKEACTIVITEIT` (`MAATSCHAPPELIJKEACTIVITEIT_ID`);
--- UITOEFENING_VAN_ACTIVITEITEN (0..* to 1, Connector_ID: 1961)
+ALTER TABLE `vestiging` ADD CONSTRAINT fk_vestiging_heeft_2 FOREIGN KEY (`heeft_werkgelegenheid_id`) REFERENCES `werkgelegenheid` (`werkgelegenheid_id`);
+-- heeft (1 to 0..1, Connector_ID: 12184)
 
-ALTER TABLE `MAATSCHAPPELIJKEACTIVITEIT` ADD CONSTRAINT FK_MAATSCHAPPELIJKEACTIVITEIT_IS_FUNCTIONARIS_VAN FOREIGN KEY (`IS_FUNCTIONARIS_VAN_NATUURLIJKPERSOON_ID`) REFERENCES `NATUURLIJKPERSOON` (`NATUURLIJKPERSOON_ID`);
--- IS_FUNCTIONARIS_VAN (0..* to 1.., Connector_ID: 1962)
+ALTER TABLE `hotelbezoek` ADD CONSTRAINT fk_hotelbezoek_heeft FOREIGN KEY (`heeft_hotel_id`) REFERENCES `hotel` (`vestiging_id`);
+-- heeft (1 to 0..*, Connector_ID: 12186)
 
-ALTER TABLE `NIETNATUURLIJKPERSOON` ADD CONSTRAINT FK_NIETNATUURLIJKPERSOON_HEEFT FOREIGN KEY (`HEEFT_VESTIGING_ID`) REFERENCES `VESTIGING` (`VESTIGING_ID`);
--- HEEFT (1 to 0..*, Connector_ID: 1968)
+ALTER TABLE `contact` ADD CONSTRAINT fk_contact_bij FOREIGN KEY (`bij_vestiging_id`) REFERENCES `vestiging` (`vestiging_id`);
+-- bij (0..* to 0..1, Connector_ID: 12188)
 

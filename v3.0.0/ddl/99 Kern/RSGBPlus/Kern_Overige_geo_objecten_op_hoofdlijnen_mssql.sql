@@ -1,154 +1,154 @@
-CREATE TABLE [GEO_OBJECT] (
-    [GEO_OBJECT_ID] INT PRIMARY KEY,
-    [DATUMBEGINGELDIGHEID] DATE,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [GEOMETRIESOORT] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255)
+CREATE TABLE [im_geo_object] (
+    [im_geo_object_id] INT PRIMARY KEY,
+    [datum_begin_geldigheid] DATE,
+    [datum_einde_geldigheid] DATE,
+    [geometrie_soort] NVARCHAR(40),
+    [identificatie] NVARCHAR(255)
 );
 
-CREATE TABLE [OVERIGBOUWWERK] (
-    [GEO_OBJECT_ID] INT PRIMARY KEY,
-    [DATUMBEGINGELDIGHEIDOVERIGBOUWWERK] DATE,
-    [DATUMEINDEGELDIGHEIDOVERIGBOUWWERK] DATE,
-    [GEOMETRIEOVERIGBOUWWERK] GEOMETRY,
-    [IDENTIFICATIEOVERIGBOUWWERK] VARCHAR(255),
-    [LOD0GEOMETRIEOVERIGBOUWWERK] GEOMETRY,
-    [LOD1GEOMETRIEOVERIGBOUWWERK] GEOMETRY,
-    [LOD2GEOMETRIEOVERIGBOUWWERK] GEOMETRY,
-    [LOD3GEOMETRIEOVERIGBOUWWERK] GEOMETRY,
-    [RELATIEVEHOOGTELIGGINGOVERIGBOUWWERK] VARCHAR(255),
-    [STATUSOVERIGBOUWWERK] VARCHAR(255)
+CREATE TABLE [begroeid_terreindeel] (
+    [im_geo_object_id] INT PRIMARY KEY,
+    [datum_begin_geldigheid] DATE,
+    [datum_einde_geldigheid] DATE,
+    [fysiek_voorkomen] NVARCHAR(255),
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(255),
+    [kruinlijngeometrie] GEOMETRY,
+    [lod0_geometrie] GEOMETRY,
+    [op_talud] BIT,
+    [plus_fysiek_voorkomen] NVARCHAR(255),
+    [relatieve_hoogteligging] INT,
+    [status] NVARCHAR(255)
 );
 
-CREATE TABLE [BEGROEIDTERREINDEEL] (
-    [GEO_OBJECT_ID] INT PRIMARY KEY,
-    [DATUMBEGINGELDIGHEID] DATE,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [FYSIEKVOORKOMEN] VARCHAR(255),
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [KRUINLIJNGEOMETRIE] GEOMETRY,
-    [LOD0GEOMETRIE] GEOMETRY,
-    [OPTALUD] BIT,
-    [PLUSFYSIEKVOORKOMEN] VARCHAR(255),
-    [RELATIEVEHOOGTELIGGING] VARCHAR(255),
-    [STATUS] VARCHAR(255)
+CREATE TABLE [functioneel_gebied] (
+    [im_geo_object_id] INT PRIMARY KEY,
+    [datum_begin_geldigheid_functioneel_gebied] DATE,
+    [datum_einde_geldigheid_functioneel_gebied] DATE,
+    [geometrie_functioneel_gebied] GEOMETRY,
+    [identificatie_functioneel_gebied] NVARCHAR(255),
+    [naam_functioneel_gebied] NVARCHAR(40),
+    [status_functioneel_gebied] NVARCHAR(255)
 );
 
-CREATE TABLE [SCHEIDING] (
-    [GEO_OBJECT_ID] INT PRIMARY KEY,
-    [DATUMBEGINGELDIGHEIDSCHEIDING] DATE,
-    [DATUMEINDEGELDIGHEIDSCHEIDING] DATE,
-    [GEOMETRIESCHEIDING] GEOMETRY,
-    [IDENTIFICATIESCHEIDING] VARCHAR(255),
-    [LOD0GEOMETRIESCHEIDING] GEOMETRY,
-    [LOD1GEOMETRIESCHEIDING] GEOMETRY,
-    [LOD2GEOMETRIESCHEIDING] GEOMETRY,
-    [LOD3GEOMETRIESCHEIDING] GEOMETRY,
-    [RELATIEVEHOOGTELIGGINGSCHEIDING] VARCHAR(255),
-    [STATUSSCHEIDING] VARCHAR(255)
+CREATE TABLE [gebouwinstallatie] (
+    [im_geo_object_id] INT PRIMARY KEY,
+    [datum_begin_geldigheid_gebouwinstallatie] DATE,
+    [datum_einde_geldigheid_gebouwinstallatie] DATE,
+    [geometrie_gebouwinstallatie] GEOMETRY,
+    [identificatie_gebouwinstallatie] NVARCHAR(255),
+    [lod0_geometrie_gebouwinstallatie] GEOMETRY,
+    [relatieve_hoogteligging_gebouwinstallatie] INT,
+    [status_gebouwinstallatie] NVARCHAR(255),
+    [type_gebouwinstallatie] NVARCHAR(255)
 );
 
-CREATE TABLE [ONBEGROEIDTERREINDEEL] (
-    [GEO_OBJECT_ID] INT PRIMARY KEY,
-    [DATUMBEGINGELDIGHEID] DATE,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [FYSIEKVOORKOMEN] VARCHAR(255),
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [KRUINLIJNGEOMETRIE] GEOMETRY,
-    [ONBEGROEIDTERREINDEELOPTALUD] DATE,
-    [PLUSFYSIEKVOORKOMEN] VARCHAR(255),
-    [RELATIEVEHOOGTELIGGING] VARCHAR(255),
-    [STATUS] VARCHAR(255)
+CREATE TABLE [inrichtingselement] (
+    [im_geo_object_id] INT PRIMARY KEY,
+    [datum_begin_geldigheid_inrichtingselement] DATE,
+    [datum_einde_geldigheid_inrichtingselement] DATE,
+    [geometrie_inrichtingselement] GEOMETRY,
+    [identificatie_inrichtingselement] NVARCHAR(255),
+    [lod0_geometrie_inrichtingselement] GEOMETRY,
+    [plus_type_inrichtingselement] NVARCHAR(255),
+    [relatieve_hoogteligging_inrichtingselement] INT,
+    [status_inrichtingselement] NVARCHAR(255),
+    [type_inrichtingselement] NVARCHAR(255)
 );
 
-CREATE TABLE [OVERIGESCHEIDING] (
-    [GEO_OBJECT_ID] INT PRIMARY KEY,
-    [DATUMBEGINGELDIGHEIDOVERIGESCHEIDING] DATE,
-    [DATUMEINDEGELDIGHEIDOVERIGESCHEIDING] DATE,
-    [GEOMETRIEOVERIGESCHEIDING] GEOMETRY,
-    [IDENTIFICATIEOVERIGESCHEIDING] VARCHAR(255),
-    [LOD0GEOMETRIEOVERIGESCHEIDING] GEOMETRY,
-    [LOD1GEOMETRIEOVERIGESCHEIDING] GEOMETRY,
-    [LOD2GEOMETRIEOVERIGESCHEIDING] GEOMETRY,
-    [LOD3GEOMETRIEOVERIGESCHEIDING] GEOMETRY,
-    [RELATIEVEHOOGTELIGGINGOVERIGESCHEIDING] VARCHAR(255),
-    [STATUSOVERIGESCHEIDING] VARCHAR(255),
-    [TYPEOVERIGESCHEIDING] VARCHAR(255)
+CREATE TABLE [onbegroeid_terreindeel] (
+    [im_geo_object_id] INT PRIMARY KEY,
+    [datum_begin_geldigheid] DATE,
+    [datum_einde_geldigheid] DATE,
+    [fysiek_voorkomen] NVARCHAR(255),
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(255),
+    [kruinlijngeometrie] GEOMETRY,
+    [onbegroeid_terreindeel_op_talud] BIT,
+    [plus_fysiek_voorkomen] NVARCHAR(255),
+    [relatieve_hoogteligging] INT,
+    [status] NVARCHAR(255)
 );
 
-CREATE TABLE [VEGETATIEOBJECT] (
-    [GEO_OBJECT_ID] INT PRIMARY KEY,
-    [DATUMBEGINGELDIGHEIDVEGETATIEOBJECT] DATE,
-    [DATUMEINDEGELDIGHEIDVEGETATIEOBJECT] DATE,
-    [GEOMETRIEVEGETATIEOBJECT] GEOMETRY,
-    [IDENTIFICATIEVEGETATIEOBJECT] VARCHAR(255),
-    [LOD0GEOMETRIEVEGETATIEOBJECT] GEOMETRY,
-    [RELATIEVEHOOGTELIGGINGVEGETATIEOBJECT] VARCHAR(255),
-    [STATUSVEGETATIEOBJECT] VARCHAR(255),
-    [TYPEVEGETATIEOBJECT] VARCHAR(255)
+CREATE TABLE [overig_bouwwerk] (
+    [im_geo_object_id] INT PRIMARY KEY,
+    [datum_begin_geldigheid_overig_bouwwerk] DATE,
+    [datum_einde_geldigheid_overig_bouwwerk] DATE,
+    [geometrie_overig_bouwwerk] GEOMETRY,
+    [identificatie_overig_bouwwerk] NVARCHAR(255),
+    [lod0_geometrie_overig_bouwwerk] GEOMETRY,
+    [lod1_geometrie_overig_bouwwerk] GEOMETRY,
+    [lod2_geometrie_overig_bouwwerk] GEOMETRY,
+    [lod3_geometrie_overig_bouwwerk] GEOMETRY,
+    [relatieve_hoogteligging_overig_bouwwerk] INT,
+    [status_overig_bouwwerk] NVARCHAR(255)
 );
 
-CREATE TABLE [INRICHTINGSELEMENT] (
-    [GEO_OBJECT_ID] INT PRIMARY KEY,
-    [DATUMBEGINGELDIGHEIDINRICHTINGSELEMENT] DATE,
-    [DATUMEINDEGELDIGHEIDINRICHTINGSELEMENT] DATE,
-    [GEOMETRIEINRICHTINGSELEMENT] GEOMETRY,
-    [IDENTIFICATIEINRICHTINGSELEMENT] VARCHAR(255),
-    [LOD0GEOMETRIEINRICHTINGSELEMENT] GEOMETRY,
-    [PLUSTYPEINRICHTINGSELEMENT] VARCHAR(255),
-    [RELATIEVEHOOGTELIGGINGINRICHTINGSELEMENT] VARCHAR(255),
-    [STATUSINRICHTINGSELEMENT] VARCHAR(255),
-    [TYPEINRICHTINGSELEMENT] VARCHAR(255)
+CREATE TABLE [overige_scheiding] (
+    [im_geo_object_id] INT PRIMARY KEY,
+    [datum_begin_geldigheid_overige_scheiding] DATE,
+    [datum_einde_geldigheid_overige_scheiding] DATE,
+    [geometrie_overige_scheiding] GEOMETRY,
+    [identificatie_overige_scheiding] NVARCHAR(255),
+    [lod0_geometrie_overige_scheiding] GEOMETRY,
+    [lod1_geometrie_overige_scheiding] GEOMETRY,
+    [lod2_geometrie_overige_scheiding] GEOMETRY,
+    [lod3_geometrie_overige_scheiding] GEOMETRY,
+    [relatieve_hoogteligging_overige_scheiding] INT,
+    [status_overige_scheiding] NVARCHAR(255),
+    [type_overige_scheiding] NVARCHAR(255)
 );
 
-CREATE TABLE [FUNCTIONEELGEBIED] (
-    [GEO_OBJECT_ID] INT PRIMARY KEY,
-    [DATUMBEGINGELDIGHEIDFUNCTIONEELGEBIED] DATE,
-    [DATUMEINDEGELDIGHEIDFUNCTIONEELGEBIED] DATE,
-    [GEOMETRIEFUNCTIONEELGEBIED] GEOMETRY,
-    [IDENTIFICATIEFUNCTIONEELGEBIED] VARCHAR(255),
-    [NAAMFUNCTIONEELGEBIED] VARCHAR(255),
-    [STATUSFUNCTIONEELGEBIED] VARCHAR(255)
+CREATE TABLE [scheiding] (
+    [im_geo_object_id] INT PRIMARY KEY,
+    [datum_begin_geldigheid_scheiding] DATE,
+    [datum_einde_geldigheid_scheiding] DATE,
+    [geometrie_scheiding] GEOMETRY,
+    [identificatie_scheiding] NVARCHAR(255),
+    [lod0_geometrie_scheiding] GEOMETRY,
+    [lod1_geometrie_scheiding] GEOMETRY,
+    [lod2_geometrie_scheiding] GEOMETRY,
+    [lod3_geometrie_scheiding] GEOMETRY,
+    [relatieve_hoogteligging_scheiding] INT,
+    [status_scheiding] NVARCHAR(255)
 );
 
-CREATE TABLE [GEBOUWINSTALLATIE] (
-    [GEO_OBJECT_ID] INT PRIMARY KEY,
-    [DATUMBEGINGELDIGHEIDGEBOUWINSTALLATIE] DATE,
-    [DATUMEINDEGELDIGHEIDGEBOUWINSTALLATIE] DATE,
-    [GEOMETRIEGEBOUWINSTALLATIE] GEOMETRY,
-    [IDENTIFICATIEGEBOUWINSTALLATIE] VARCHAR(255),
-    [LOD0GEOMETRIEGEBOUWINSTALLATIE] GEOMETRY,
-    [RELATIEVEHOOGTELIGGINGGEBOUWINSTALLATIE] VARCHAR(255),
-    [STATUSGEBOUWINSTALLATIE] VARCHAR(255),
-    [TYPEGEBOUWINSTALLATIE] VARCHAR(255)
+CREATE TABLE [vegetatieobject] (
+    [im_geo_object_id] INT PRIMARY KEY,
+    [datum_begin_geldigheid_vegetatieobject] DATE,
+    [datum_einde_geldigheid_vegetatieobject] DATE,
+    [geometrie_vegetatieobject] GEOMETRY,
+    [identificatie_vegetatieobject] NVARCHAR(255),
+    [lod0_geometrie_vegetatieobject] GEOMETRY,
+    [relatieve_hoogteligging_vegetatieobject] INT,
+    [status_vegetatieobject] NVARCHAR(255),
+    [type_vegetatieobject] NVARCHAR(255)
 );
 
-ALTER TABLE [OVERIGBOUWWERK] ADD CONSTRAINT FK_OVERIGBOUWWERK_GEN_GEO_OBJECT FOREIGN KEY ([GEO_OBJECT_ID]) REFERENCES [GEO_OBJECT] ([GEO_OBJECT_ID]);
--- Generalization to GEO_OBJECT
+ALTER TABLE [begroeid_terreindeel] ADD CONSTRAINT fk_begroeid_terreindeel_gen_im_geo_object FOREIGN KEY ([im_geo_object_id]) REFERENCES [im_geo_object] ([im_geo_object_id]);
+-- Generalization to im_geo_object
 
-ALTER TABLE [INRICHTINGSELEMENT] ADD CONSTRAINT FK_INRICHTINGSELEMENT_GEN_GEO_OBJECT FOREIGN KEY ([GEO_OBJECT_ID]) REFERENCES [GEO_OBJECT] ([GEO_OBJECT_ID]);
--- Generalization to GEO_OBJECT
+ALTER TABLE [functioneel_gebied] ADD CONSTRAINT fk_functioneel_gebied_gen_im_geo_object FOREIGN KEY ([im_geo_object_id]) REFERENCES [im_geo_object] ([im_geo_object_id]);
+-- Generalization to im_geo_object
 
-ALTER TABLE [GEBOUWINSTALLATIE] ADD CONSTRAINT FK_GEBOUWINSTALLATIE_GEN_GEO_OBJECT FOREIGN KEY ([GEO_OBJECT_ID]) REFERENCES [GEO_OBJECT] ([GEO_OBJECT_ID]);
--- Generalization to GEO_OBJECT
+ALTER TABLE [gebouwinstallatie] ADD CONSTRAINT fk_gebouwinstallatie_gen_im_geo_object FOREIGN KEY ([im_geo_object_id]) REFERENCES [im_geo_object] ([im_geo_object_id]);
+-- Generalization to im_geo_object
 
-ALTER TABLE [VEGETATIEOBJECT] ADD CONSTRAINT FK_VEGETATIEOBJECT_GEN_GEO_OBJECT FOREIGN KEY ([GEO_OBJECT_ID]) REFERENCES [GEO_OBJECT] ([GEO_OBJECT_ID]);
--- Generalization to GEO_OBJECT
+ALTER TABLE [inrichtingselement] ADD CONSTRAINT fk_inrichtingselement_gen_im_geo_object FOREIGN KEY ([im_geo_object_id]) REFERENCES [im_geo_object] ([im_geo_object_id]);
+-- Generalization to im_geo_object
 
-ALTER TABLE [SCHEIDING] ADD CONSTRAINT FK_SCHEIDING_GEN_GEO_OBJECT FOREIGN KEY ([GEO_OBJECT_ID]) REFERENCES [GEO_OBJECT] ([GEO_OBJECT_ID]);
--- Generalization to GEO_OBJECT
+ALTER TABLE [onbegroeid_terreindeel] ADD CONSTRAINT fk_onbegroeid_terreindeel_gen_im_geo_object FOREIGN KEY ([im_geo_object_id]) REFERENCES [im_geo_object] ([im_geo_object_id]);
+-- Generalization to im_geo_object
 
-ALTER TABLE [FUNCTIONEELGEBIED] ADD CONSTRAINT FK_FUNCTIONEELGEBIED_GEN_GEO_OBJECT FOREIGN KEY ([GEO_OBJECT_ID]) REFERENCES [GEO_OBJECT] ([GEO_OBJECT_ID]);
--- Generalization to GEO_OBJECT
+ALTER TABLE [overig_bouwwerk] ADD CONSTRAINT fk_overig_bouwwerk_gen_im_geo_object FOREIGN KEY ([im_geo_object_id]) REFERENCES [im_geo_object] ([im_geo_object_id]);
+-- Generalization to im_geo_object
 
-ALTER TABLE [ONBEGROEIDTERREINDEEL] ADD CONSTRAINT FK_ONBEGROEIDTERREINDEEL_GEN_GEO_OBJECT FOREIGN KEY ([GEO_OBJECT_ID]) REFERENCES [GEO_OBJECT] ([GEO_OBJECT_ID]);
--- Generalization to GEO_OBJECT
+ALTER TABLE [overige_scheiding] ADD CONSTRAINT fk_overige_scheiding_gen_im_geo_object FOREIGN KEY ([im_geo_object_id]) REFERENCES [im_geo_object] ([im_geo_object_id]);
+-- Generalization to im_geo_object
 
-ALTER TABLE [BEGROEIDTERREINDEEL] ADD CONSTRAINT FK_BEGROEIDTERREINDEEL_GEN_GEO_OBJECT FOREIGN KEY ([GEO_OBJECT_ID]) REFERENCES [GEO_OBJECT] ([GEO_OBJECT_ID]);
--- Generalization to GEO_OBJECT
+ALTER TABLE [scheiding] ADD CONSTRAINT fk_scheiding_gen_im_geo_object FOREIGN KEY ([im_geo_object_id]) REFERENCES [im_geo_object] ([im_geo_object_id]);
+-- Generalization to im_geo_object
 
-ALTER TABLE [OVERIGESCHEIDING] ADD CONSTRAINT FK_OVERIGESCHEIDING_GEN_GEO_OBJECT FOREIGN KEY ([GEO_OBJECT_ID]) REFERENCES [GEO_OBJECT] ([GEO_OBJECT_ID]);
--- Generalization to GEO_OBJECT
+ALTER TABLE [vegetatieobject] ADD CONSTRAINT fk_vegetatieobject_gen_im_geo_object FOREIGN KEY ([im_geo_object_id]) REFERENCES [im_geo_object] ([im_geo_object_id]);
+-- Generalization to im_geo_object
 

@@ -1,0 +1,116 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagram Adresaanduiding en BAG",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Diagram Adresaanduiding en BAG",
+  "$defs": {
+    "Nummeraanduiding": {
+      "title": "Nummeraanduiding",
+      "description": "Een nummeraanduiding is een door het bevoegde gemeentelijke orgaan als zodanig toegekende aanduiding van een verblijfsobject, een standplaats of een ligplaats.",
+      "type": "object",
+      "properties": {
+        "huisletter": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende toevoeging aan een huisnummer in de vorm van een alfanumeriek teken."
+        },
+        "huisnummer": {
+          "type": "integer",
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nummering."
+        },
+        "huisnummertoevoeging": {
+          "type": "string",
+          "maxLength": 4,
+          "description": "Een door of namens het bevoegd gemeentelijk orgaan ten aanzien van een adresseerbaar object toegekende nadere toevoeging aan een huisnummer of een combinatie van huisnummer en huisletter."
+        },
+        "postcode": {
+          "type": "string",
+          "maxLength": 6,
+          "description": "De door PostNL vastgestelde code behorende bij een bepaalde combinatie van een naam van een woonplaats, naam van een openbare ruimte en een huisnummer"
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nEindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.\nBeschrijving\nTot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "status": {
+          "type": "string",
+          "description": "De levenscyclus van een nummeraanduiding, waarin de betreffende nummeraanduiding zich bevindt.\n&nbsp;\n<ul>\n\t<li>Naamgeving uitgegeven</li>\n\t<li>Naamgeving ingetrokken</li>\n</ul>"
+        },
+        "geconstateerd": {
+          "type": "boolean"
+        },
+        "identificatie": {
+          "type": "string",
+          "description": "Unieke identificatiecode van het object"
+        },
+        "typeAdresseerbaarObject": {
+          "type": "string",
+          "description": "Het type addresseerbaarobject (landelijke identificatie) wat door de nummeraanduiding wordt aangeduid."
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het object is ontstaan"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "documentdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum op basis waarvan een opname of mutatie van gegevens ten aanzien van een BAG-object heeft plaatsgevonden."
+        },
+        "documentnummer": {
+          "type": "integer",
+          "description": "Het unieke nummer van het brondocument"
+        }
+      }
+    },
+    "Adresaanduiding": {
+      "title": "Adresaanduiding",
+      "description": "De adresaanduiding van het WOZ-OBJECT",
+      "type": "object",
+      "properties": {
+        "straatnaam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "gemeentenaam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "huisnummer": {
+          "type": "integer"
+        },
+        "huisletter": {
+          "type": "integer"
+        },
+        "huisnummertoevoeging": {
+          "type": "string",
+          "maxLength": 4
+        },
+        "postcode": {
+          "type": "string",
+          "maxLength": 6
+        },
+        "BAGID": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

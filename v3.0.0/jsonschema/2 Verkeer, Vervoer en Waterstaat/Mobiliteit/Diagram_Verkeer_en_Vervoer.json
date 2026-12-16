@@ -1,0 +1,276 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagram Verkeer en Vervoer",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Diagram Verkeer en Vervoer",
+  "$defs": {
+    "Verkeerstelling": {
+      "title": "Verkeerstelling",
+      "description": "Een onderzoek om inzicht te krijgen in het verkeer, in de hoeveelheid verkeer, de verdeling en de gereden snelheid.",
+      "type": "object",
+      "properties": {
+        "tijdVanaf": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "tijdTot": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "aantal": {
+          "type": "integer"
+        }
+      }
+    },
+    "VLogInfo": {
+      "title": "VLogInfo",
+      "description": "V-log is een open standaard voor datalogging van een verkeersregelinstallatie.",
+      "type": "object",
+      "properties": {
+        "tijdstip": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "snelheid": {
+          "type": "integer"
+        },
+        "startgroen": {
+          "type": "boolean"
+        },
+        "eindegroen": {
+          "type": "boolean"
+        },
+        "verkeerWilGroen": {
+          "type": "boolean"
+        },
+        "wachttijd": {
+          "type": "integer"
+        },
+        "detectieVerkeer": {
+          "type": "integer"
+        }
+      }
+    },
+    "Kast": {
+      "title": "Kast",
+      "description": "Constructie met een permanent karakter dat dient om iets in te bergen en te beschermen.",
+      "type": "object",
+      "properties": {
+        "aantalDeuren": {
+          "type": "integer",
+          "description": "Aantal deuren in de kast\nEenheid: Aantal"
+        },
+        "telecomadres": {
+          "type": "string",
+          "maxLength": 36,
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "description": "Identificatie van het beheerobject bij de telecommunicatieaanbieder."
+        },
+        "BAGCode": {
+          "type": "string",
+          "maxLength": 36,
+          "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$",
+          "description": "GUID van het bijbehorende beheerobject in de BAG-administratie."
+        },
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "typeSlot": {
+          "type": "string",
+          "description": "Categorisering van het slot dat het beheerobject beveiligt."
+        },
+        "aantalSloten": {
+          "type": "integer",
+          "description": "Het aantal sloten waarmee het object beveiligd kan worden."
+        },
+        "bovenOfOndergronds": {
+          "type": "string",
+          "description": "Aanduiding of een objecttype zich boven de grond, gedeeltelijk of in zijn geheel ondergronds bevindt."
+        },
+        "deurindeling": {
+          "type": "string",
+          "description": "De wijze waarop de deur(en) van de kast zijn ingericht."
+        },
+        "kastinrichting": {
+          "type": "string",
+          "description": "Nadere specificatie van de inrichting van de kast."
+        },
+        "laptopaansluiting": {
+          "type": "boolean",
+          "description": "Aanduiding of er een aansluiting voor een mobiele computer in het object aanwezig is."
+        },
+        "magBeplaktWorden": {
+          "type": "boolean",
+          "description": "Aanduiding voor het mogen beplakken van een object."
+        },
+        "meternummer": {
+          "type": "integer",
+          "description": "Het nummer van de verbruiksmeter in een kast."
+        },
+        "modelnaam": {
+          "type": "string",
+          "description": "Naam van een model of type van een objecttype."
+        },
+        "oppervlaktebehandeling": {
+          "type": "string",
+          "description": "Aanduiding voor de wijze waarop het oppervlak van het object behandeld is tegen externe invloeden."
+        },
+        "positieDeur": {
+          "type": "string",
+          "description": "Nadere specificatie van de positie van de deur of de deurindeling."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "richtingen": {
+          "type": "string",
+          "description": "Aantal kabels die constructief op de kast aangesloten kunnen worden."
+        },
+        "serienummer": {
+          "type": "string",
+          "description": "Unieke code die door de fabrikant aan dit beheerobject (een exemplaar uit een reeks producten) gegeven wordt."
+        },
+        "sleutelnummer": {
+          "type": "string",
+          "description": "Het nummer van de sleutel waarmee de kast kan worden geopend."
+        },
+        "typeAfwerking": {
+          "type": "string",
+          "description": "Categorisering van de wijze waarop het object afgewerkt is."
+        },
+        "verfoppervlakte": {
+          "type": "integer",
+          "description": "Oppervlakte van het onderdeel dat geverfd moeten worden."
+        },
+        "soortKast": {
+          "type": "string",
+          "description": "Nadere typering van Kast conform de IMBOR-objecttypen."
+        },
+        "eanCode": {
+          "type": "string",
+          "description": "Aansluiting identificatiecode."
+        },
+        "inbelgegevens": {
+          "type": "string",
+          "description": "De gegevens waarmee door middel van een mobiele verbinding contact met het beheerobject gelegd kan worden."
+        }
+      }
+    },
+    "Paal": {
+      "title": "Paal",
+      "description": "Langwerpig stuk hout, ijzer, steen enz., dat in de grond staat.",
+      "type": "object",
+      "properties": {
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "kwaliteitsniveauActueel": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "Aanduiding van het actuele kwaliteitsniveau  (na schouwen of inspecteren) conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "kwaliteitsniveauGewenst": {
+          "type": "string",
+          "description": "Aanduiding van het gewenste kwaliteitsniveau conform de CROW Kwaliteitscatalogus (A+, A, B, C, D)"
+        },
+        "materiaal": {
+          "type": "string",
+          "description": "Lijst met materialen waaruit het beheerobject opgebouwd is."
+        },
+        "botsklasse": {
+          "type": "string",
+          "description": "Botsclassificatie van de paal."
+        },
+        "botsvriendelijk": {
+          "type": "boolean",
+          "description": "Aanduiding of een object qua structuur, opbouw of materiaal goed bestand is tegen botsingen."
+        },
+        "masttopdiameter": {
+          "type": "integer",
+          "description": "Diameter van de top van de mast."
+        },
+        "oppervlaktebehandeling": {
+          "type": "string",
+          "description": "Aanduiding voor de wijze waarop het oppervlak van het object behandeld is tegen externe invloeden."
+        },
+        "typenummer": {
+          "type": "string",
+          "description": "Leverancierspecifieke aanduiding van het object in de vorm van een nummer."
+        },
+        "soortPaal": {
+          "type": "string",
+          "description": "Nadere typering van Paal conform de IMBOR-objecttypen."
+        }
+      }
+    },
+    "Sensor": {
+      "title": "Sensor",
+      "description": "Apparaat voor de meting van een fysieke grootheid (bijv. temperatuur, licht, druk, elektriciteit).",
+      "type": "object",
+      "properties": {
+        "hoogte": {
+          "type": "integer",
+          "description": "De verticale afstand van het beheerobject gemeten vanaf met de ondergrond als referentiepunt."
+        },
+        "jaarOnderhoudUitgevoerd": {
+          "type": "integer",
+          "description": "Jaar waarin het onderhoud van het beheerobject is uitgevoerd.\nEenheid: Jaartal"
+        },
+        "afstandTussenDragerEnMaaiveld": {
+          "type": "integer",
+          "description": "Afstand van de drager (lees bord, apparaat, bak, meubilair) tot maaiveld."
+        },
+        "breedte": {
+          "type": "integer",
+          "description": "De (gemiddelde) afmeting (breedte) van de kortste dimensie in het horizontale vlak van het beheerobject."
+        },
+        "lengte": {
+          "type": "integer",
+          "description": "De (gemiddelde) lengte van het beheerobject van de langste dimensie in het horizontale vlak"
+        },
+        "modelnaam": {
+          "type": "string",
+          "description": "Naam van een model of type van een objecttype."
+        },
+        "productiejaar": {
+          "type": "integer",
+          "description": "Jaar waarin het object geproduceerd is."
+        },
+        "serienummer": {
+          "type": "string",
+          "description": "Unieke code die door de fabrikant aan dit beheerobject (een exemplaar uit een reeks producten) gegeven wordt."
+        },
+        "typeBevestiging": {
+          "type": "string",
+          "description": "Aanduiding voor de wijze van bevestiging van een objecttype aan een drager."
+        },
+        "verplaatsbaar": {
+          "type": "boolean",
+          "description": "Aanduiding of het beheerobject verplaatst kan worden of vast met de aarde verbonden is."
+        },
+        "voltage": {
+          "type": "integer",
+          "description": "Spanning uitgedrukt in volt."
+        },
+        "soortSensor": {
+          "type": "string",
+          "description": "Nadere typering van Sensor conform de IMBOR-objecttypen."
+        }
+      }
+    }
+  }
+}

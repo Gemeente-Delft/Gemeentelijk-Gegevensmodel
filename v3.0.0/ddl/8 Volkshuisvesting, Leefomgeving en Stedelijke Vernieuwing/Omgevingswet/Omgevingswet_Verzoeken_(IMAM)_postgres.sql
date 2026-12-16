@@ -1,296 +1,296 @@
-CREATE TABLE UITVOERENDE_INSTANTIE (
-    UITVOERENDE_INSTANTIE_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200)
+CREATE TABLE locatie (
+    locatie_id INTEGER PRIMARY KEY,
+    hoogte INTEGER,
+    naam VARCHAR(200),
+    nen3610_id VARCHAR(80)
 );
 
-CREATE TABLE ZAAKTYPE (
-    ZAAKTYPE_ID INTEGER PRIMARY KEY,
-    ARCHIEFCODE VARCHAR(20),
-    DATUMBEGINGELDIGHEIDZAAKTYPE DATE,
-    DATUMEINDEGELDIGHEIDZAAKTYPE DATE,
-    DOORLOOPTIJDBEHANDELING TIMESTAMP,
-    INDICATIEPUBLICATIE VARCHAR(255),
-    PUBLICATIETEKST VARCHAR(255),
-    SERVICENORMBEHANDELING VARCHAR(255),
-    TREFWOORD VARCHAR(255),
-    VERTROUWELIJKAANDUIDING VARCHAR(20),
-    ZAAKCATEGORIE VARCHAR(255),
-    ZAAKTYPEOMSCHRIJVING VARCHAR(80),
-    ZAAKTYPEOMSCHRIJVINGGENERIEK VARCHAR(80)
+CREATE TABLE project (
+    project_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200),
+    omschrijving TEXT
 );
 
-CREATE TABLE RECHTSPERSOON (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESBUITENLAND VARCHAR(255),
-    ADRESCORRESPONDENTIE VARCHAR(100),
-    EMAILADRES VARCHAR(80),
-    FAXNUMMER VARCHAR(20),
-    IDENTIFICATIE VARCHAR(255),
-    KVKNUMMER VARCHAR(20),
-    NAAM VARCHAR(200),
-    RECHTSVORM VARCHAR(100),
-    REKENINGNUMMER VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20)
+CREATE TABLE rechtspersoon (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_buitenland VARCHAR(149),
+    adres_correspondentie VARCHAR(100),
+    emailadres VARCHAR(80),
+    faxnummer VARCHAR(20),
+    identificatie VARCHAR(17),
+    kvk_nummer VARCHAR(20),
+    naam VARCHAR(200),
+    rechtsvorm VARCHAR(100),
+    rekeningnummer VARCHAR(34),
+    telefoonnummer VARCHAR(20)
 );
 
-CREATE TABLE LOCATIE (
-    LOCATIE_ID INTEGER PRIMARY KEY,
-    HOOGTE INTEGER,
-    NAAM VARCHAR(200),
-    NEN3610ID VARCHAR(80)
+CREATE TABLE uitvoerende_instantie (
+    uitvoerende_instantie_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE DOCUMENT (
-    DOCUMENT_ID INTEGER PRIMARY KEY,
-    COCUMENTBESCHRIJVING VARCHAR(255),
-    DATUMCREATIEDOCUMENT DATE,
-    DATUMONTVANGSTDOCUMENT DATE,
-    DATUMVERZENDINGDOCUMENT DATE,
-    DOCUMENTAUTEUR VARCHAR(200),
-    DOCUMENTIDENTIFICATIE VARCHAR(255),
-    DOCUMENTTITEL VARCHAR(200),
-    VERTROUWELIJKAANDUIDING VARCHAR(20)
+CREATE TABLE vraag_classificatie_enum (
+    vraag_classificatie_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE VRAAG_CLASSIFICATIE_ENUM (
-    VRAAG_CLASSIFICATIE_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO VRAAG_CLASSIFICATIE_ENUM (VRAAG_CLASSIFICATIE_ENUM_ID, VALUE) VALUES
+INSERT INTO vraag_classificatie_enum (vraag_classificatie_enum_id, value) VALUES
     (1, 'AANVRAGER'),
     (2, 'ACTIVITEIT'),
     (3, 'GEVRAAGDE_BIJLAGE'),
     (4, 'PROJECT'),
     (5, 'VERZOEK');
 
-CREATE TABLE MEDEWERKER (
-    MEDEWERKER_ID INTEGER PRIMARY KEY,
-    ACHTERNAAM VARCHAR(200),
-    DATUMINDIENST DATE,
-    DATUMUITDIENST DATE,
-    EMAILADRES VARCHAR(255),
-    EXTERN BOOLEAN,
-    FUNCTIE VARCHAR(50),
-    GESLACHTSAANDUIDING VARCHAR(255),
-    IS_VERANTWOORDELIJKE_VOOR_ZAAKTYPE_ID INTEGER,
-    MEDEWERKERIDENTIFICATIE VARCHAR(255),
-    MEDEWERKERTOELICHTING VARCHAR(255),
-    ROEPNAAM VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20),
-    VOORLETTERS VARCHAR(20),
-    VOORVOEGSELACHTERNAAM VARCHAR(255),
-    WERKT_BIJ_UITVOERENDE_INSTANTIE_ID INTEGER
+CREATE TABLE projectlocatie (
+    projectlocatie_id INTEGER PRIMARY KEY,
+    adres INTEGER,
+    betreft_locatie_id INTEGER,
+    heeft_project_id INTEGER,
+    kadastraal_perceel VARCHAR(80),
+    kadastrale_gemeente VARCHAR(80),
+    kadastrale_sectie VARCHAR(80)
 );
 
-CREATE TABLE BEVOEGD_GEZAG (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY
+CREATE TABLE bevoegd_gezag (
+    rechtspersoon_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE PROJECTLOCATIE (
-    PROJECTLOCATIE_ID INTEGER PRIMARY KEY,
-    ADRES INTEGER,
-    BETREFT_LOCATIE_ID INTEGER,
-    KADASTRAALPERCEEL VARCHAR(80),
-    KADASTRALEGEMEENTE VARCHAR(80),
-    KADASTRALESECTIE VARCHAR(80)
+CREATE TABLE gemachtigde (
+    rechtspersoon_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE SPECIFICATIE (
-    SPECIFICATIE_ID INTEGER PRIMARY KEY,
-    ANTWOORD VARCHAR(200),
-    GROEPERING VARCHAR(200),
-    PUBLICEERBAAR BOOLEAN,
-    VRAAGCLASSIFICATIE_ENUM_ID INTEGER,
-    VRAAGID VARCHAR(80),
-    VRAAGREFERENTIE VARCHAR(200),
-    VRAAGTEKST TEXT
+CREATE TABLE medewerker (
+    medewerker_id INTEGER PRIMARY KEY,
+    achternaam VARCHAR(200),
+    datum_in_dienst DATE,
+    datum_uit_dienst DATE,
+    emailadres VARCHAR(254),
+    extern TEXT,
+    functie VARCHAR(50),
+    geslachtsaanduiding VARCHAR(1),
+    medewerker_identificatie VARCHAR(24),
+    medewerker_toelichting VARCHAR(1000),
+    roepnaam VARCHAR(30),
+    telefoonnummer VARCHAR(20),
+    voorletters VARCHAR(20),
+    voorvoegsel_achternaam VARCHAR(10),
+    werkt_bij_uitvoerende_instantie_id INTEGER
 );
 
-CREATE TABLE PROJECT (
-    PROJECT_ID INTEGER PRIMARY KEY,
-    HEEFT_PROJECTLOCATIE_ID INTEGER,
-    NAAM VARCHAR(200),
-    OMSCHRIJVING TEXT
+CREATE TABLE initiatiefnemer (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    is_gemachtigd_door_gemachtigde_id INTEGER
 );
 
-CREATE TABLE ZAAK (
-    ZAAK_ID INTEGER PRIMARY KEY,
-    ARCHIEFNOMINATIE VARCHAR(255),
-    BETREFT_PROJECT_ID INTEGER,
-    DATUMEINDE DATE,
-    DATUMEINDEGEPLAND DATE,
-    DATUMEINDEUITERLIJKEAFDOENING DATE,
-    DATUMLAATSTEBETALING DATE,
-    DATUMPUBLICATIE DATE,
-    DATUMREGISTRATIE DATE,
-    DATUMSTART DATE,
-    DATUMVERNIETIGINGDOSSIER DATE,
-    DUURVERLENGING VARCHAR(255),
-    HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID INTEGER,
-    INDICATIEBETALING VARCHAR(255),
-    INDICATIEDEELZAKEN BOOLEAN,
-    INDICATIEOPSCHORTING VARCHAR(255),
-    IS_DEELZAAK_VAN_ZAAK_ID INTEGER,
-    IS_VAN_ZAAKTYPE_ID INTEGER,
-    LEGES VARCHAR(100),
-    OMSCHRIJVING VARCHAR(80),
-    OMSCHRIJVINGRESULTAAT VARCHAR(80),
-    REDENOPSCHORTING VARCHAR(200),
-    REDENVERLENGING VARCHAR(200),
-    TOELICHTING VARCHAR(255),
-    TOELICHTINGRESULTAAT VARCHAR(255),
-    VERTROUWELIJKHEID VARCHAR(255),
-    ZAAKIDENTIFICATIE VARCHAR(255),
-    ZAAKNIVEAU VARCHAR(255)
+CREATE TABLE zaaktype (
+    zaaktype_id INTEGER PRIMARY KEY,
+    archiefcode VARCHAR(20),
+    datum_begin_geldigheid_zaaktype CHAR(8),
+    datum_einde_geldigheid_zaaktype CHAR(8),
+    doorlooptijd_behandeling INTEGER,
+    indicatie_publicatie VARCHAR(1),
+    is_verantwoordelijke_voor_medewerker_id INTEGER,
+    publicatietekst VARCHAR(1000),
+    servicenorm_behandeling INTEGER,
+    trefwoord VARCHAR(30),
+    vertrouwelijk_aanduiding VARCHAR(20),
+    zaakcategorie VARCHAR(40),
+    zaaktype_omschrijving VARCHAR(80),
+    zaaktype_omschrijving_generiek VARCHAR(80)
 );
 
-CREATE TABLE KP_ZK_MDWRKR (
-    KP_ZK_MDWRKR_ID INTEGER PRIMARY KEY,
-    ZAAK_ID INTEGER,
-    MEDEWERKER_ID INTEGER
+CREATE TABLE zaak (
+    zaak_id INTEGER PRIMARY KEY,
+    archiefnominatie VARCHAR(1),
+    betreft_project_id INTEGER,
+    datum_einde DATE,
+    datum_einde_gepland DATE,
+    datum_einde_uiterlijke_afdoening DATE,
+    datum_laatste_betaling DATE,
+    datum_publicatie DATE,
+    datum_registratie DATE,
+    datum_start DATE,
+    datum_vernietiging_dossier DATE,
+    duur_verlenging INTEGER,
+    heeft_betrekking_op_andere_zaak_id INTEGER,
+    indicatie_betaling VARCHAR(12),
+    indicatie_deelzaken BOOLEAN,
+    indicatie_opschorting VARCHAR(1),
+    is_deelzaak_van_zaak_id INTEGER,
+    is_van_zaaktype_id INTEGER,
+    leges VARCHAR(100),
+    omschrijving VARCHAR(80),
+    omschrijving_resultaat VARCHAR(80),
+    reden_opschorting VARCHAR(200),
+    reden_verlenging VARCHAR(200),
+    toelichting VARCHAR(1000),
+    toelichting_resultaat VARCHAR(1000),
+    vertrouwelijkheid VARCHAR(40),
+    zaakidentificatie VARCHAR(40),
+    zaakniveau INTEGER
 );
 
-CREATE TABLE VERZOEK (
-    VERZOEK_ID INTEGER PRIMARY KEY,
-    AKKOORDVERKLARING BOOLEAN,
-    AMBTSHALVE BOOLEAN,
-    BEHANDELAAR_UITVOERENDE_INSTANTIE_ID INTEGER,
-    BETREFT_EERDER_VERZOEK_VERZOEK_ID INTEGER,
-    BETREFT_PROJECT_ID INTEGER,
-    BEVAT_SPECIFICATIE_ID INTEGER,
-    DATUMINDIENING DATE,
-    DOEL VARCHAR(255),
-    HEEFT_BIJLAGEN_DOCUMENT_ID INTEGER,
-    LEIDT_TOT_ZAAK_ID INTEGER,
-    NAAM VARCHAR(200),
-    REFERENTIEAANVRAGER VARCHAR(200),
-    TOELICHTINGLATERAANTELEVERENINFORMATIE TEXT,
-    TOELICHTINGNIETAANTELEVERENINFORMATIE TEXT,
-    TOELICHTINGVERZOEK TEXT,
-    TYPE VARCHAR(255),
-    VERANTWOORDELIJKE_BEVOEGD_GEZAG_ID INTEGER,
-    VERZOEKNUMMER VARCHAR(80),
-    VOLGNUMMER VARCHAR(80)
+CREATE TABLE kp_zk_mdwrkr (
+    kp_zk_mdwrkr_id INTEGER PRIMARY KEY,
+    zaak_id INTEGER,
+    medewerker_id INTEGER
 );
 
-CREATE TABLE KP_ZK_DCMNT (
-    KP_ZK_DCMNT_ID INTEGER PRIMARY KEY,
-    ZAAK_ID INTEGER,
-    DOCUMENT_ID INTEGER
+CREATE TABLE verzoek (
+    verzoek_id INTEGER PRIMARY KEY,
+    akkoordverklaring BOOLEAN,
+    ambtshalve BOOLEAN,
+    behandelaar_uitvoerende_instantie_id INTEGER,
+    betreft_eerder_verzoek_verzoek_id INTEGER,
+    betreft_project_id INTEGER,
+    datum_indiening DATE,
+    dient_in_gemachtigde_id INTEGER,
+    doel VARCHAR(255),
+    heeft_als_verantwoordelijke_initiatiefnemer_id INTEGER,
+    leidt_tot_zaak_id INTEGER,
+    naam VARCHAR(200),
+    referentie_aanvrager VARCHAR(200),
+    toelichting_later_aan_te_leveren_informatie TEXT,
+    toelichting_niet_aan_te_leveren_informatie TEXT,
+    toelichting_verzoek TEXT,
+    type VARCHAR(255),
+    verantwoordelijke_bevoegd_gezag_id INTEGER,
+    verzoeknummer VARCHAR(80),
+    volgnummer VARCHAR(80)
 );
 
-CREATE TABLE INITIATIEFNEMER (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    HEEFT_ALS_VERANTWOORDELIJKE_VERZOEK_ID INTEGER
+CREATE TABLE document (
+    document_id INTEGER PRIMARY KEY,
+    datum_creatie_document DATE,
+    datum_ontvangstdocument DATE,
+    datum_verzending_document DATE,
+    document_auteur VARCHAR(200),
+    document_beschrijving VARCHAR(1000),
+    document_identificatie VARCHAR(40),
+    document_titel VARCHAR(200),
+    heeft_bijlagen_verzoek_id INTEGER,
+    vertrouwelijk_aanduiding VARCHAR(20)
 );
 
-CREATE TABLE KP_VRZK_PRJCTLCT (
-    KP_VRZK_PRJCTLCT_ID INTEGER PRIMARY KEY,
-    VERZOEK_ID INTEGER,
-    PROJECTLOCATIE_ID INTEGER
+CREATE TABLE kp_vrzk_lct (
+    kp_vrzk_lct_id INTEGER PRIMARY KEY,
+    verzoek_id INTEGER,
+    locatie_id INTEGER
 );
 
-CREATE TABLE KP_VRZK_LCT (
-    KP_VRZK_LCT_ID INTEGER PRIMARY KEY,
-    VERZOEK_ID INTEGER,
-    LOCATIE_ID INTEGER
+CREATE TABLE kp_vrzk_prjctlct (
+    kp_vrzk_prjctlct_id INTEGER PRIMARY KEY,
+    verzoek_id INTEGER,
+    projectlocatie_id INTEGER
 );
 
-CREATE TABLE GEMACHTIGDE (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    DIENT_IN__VERZOEK_ID INTEGER,
-    IS_GEMACHTIGD_DOOR_INITIATIEFNEMER_ID INTEGER
+CREATE TABLE specificatie (
+    specificatie_id INTEGER PRIMARY KEY,
+    antwoord VARCHAR(200),
+    bevat_verzoek_id INTEGER,
+    groepering VARCHAR(200),
+    publiceerbaar BOOLEAN,
+    vraagclassificatie_enum_id INTEGER,
+    vraag_id VARCHAR(80),
+    vraagreferentie VARCHAR(200),
+    vraagtekst TEXT
 );
 
-ALTER TABLE BEVOEGD_GEZAG ADD CONSTRAINT FK_BEVOEGD_GEZAG_GEN_RECHTSPERSOON FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- Generalization to RECHTSPERSOON
+CREATE TABLE kp_zk_dcmnt (
+    kp_zk_dcmnt_id INTEGER PRIMARY KEY,
+    zaak_id INTEGER,
+    document_id INTEGER
+);
 
-ALTER TABLE GEMACHTIGDE ADD CONSTRAINT FK_GEMACHTIGDE_GEN_RECHTSPERSOON FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- Generalization to RECHTSPERSOON
+ALTER TABLE bevoegd_gezag ADD CONSTRAINT fk_bevoegd_gezag_gen_rechtspersoon FOREIGN KEY (rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- Generalization to rechtspersoon
 
-ALTER TABLE INITIATIEFNEMER ADD CONSTRAINT FK_INITIATIEFNEMER_GEN_RECHTSPERSOON FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- Generalization to RECHTSPERSOON
+ALTER TABLE gemachtigde ADD CONSTRAINT fk_gemachtigde_gen_rechtspersoon FOREIGN KEY (rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- Generalization to rechtspersoon
 
-ALTER TABLE KP_VRZK_PRJCTLCT ADD CONSTRAINT FK_KP_VRZK_PRJCTLCT_1 FOREIGN KEY (VERZOEK_ID) REFERENCES VERZOEK (VERZOEK_ID);
--- VERZOEK (many-to-many junction, Connector_ID: 112)
+ALTER TABLE initiatiefnemer ADD CONSTRAINT fk_initiatiefnemer_gen_rechtspersoon FOREIGN KEY (rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- Generalization to rechtspersoon
 
-ALTER TABLE KP_VRZK_PRJCTLCT ADD CONSTRAINT FK_KP_VRZK_PRJCTLCT_2 FOREIGN KEY (PROJECTLOCATIE_ID) REFERENCES PROJECTLOCATIE (PROJECTLOCATIE_ID);
--- PROJECTLOCATIE (many-to-many junction, Connector_ID: 112)
+ALTER TABLE kp_vrzk_prjctlct ADD CONSTRAINT fk_kp_vrzk_prjctlct_1 FOREIGN KEY (verzoek_id) REFERENCES verzoek (verzoek_id);
+-- verzoek (many-to-many junction, Connector_ID: 10890)
 
-ALTER TABLE KP_VRZK_LCT ADD CONSTRAINT FK_KP_VRZK_LCT_1 FOREIGN KEY (VERZOEK_ID) REFERENCES VERZOEK (VERZOEK_ID);
--- VERZOEK (many-to-many junction, Connector_ID: 692)
+ALTER TABLE kp_vrzk_prjctlct ADD CONSTRAINT fk_kp_vrzk_prjctlct_2 FOREIGN KEY (projectlocatie_id) REFERENCES projectlocatie (projectlocatie_id);
+-- projectlocatie (many-to-many junction, Connector_ID: 10890)
 
-ALTER TABLE KP_VRZK_LCT ADD CONSTRAINT FK_KP_VRZK_LCT_2 FOREIGN KEY (LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- LOCATIE (many-to-many junction, Connector_ID: 692)
+ALTER TABLE kp_zk_mdwrkr ADD CONSTRAINT fk_kp_zk_mdwrkr_1 FOREIGN KEY (zaak_id) REFERENCES zaak (zaak_id);
+-- zaak (many-to-many junction, Connector_ID: 11046)
 
-ALTER TABLE KP_ZK_DCMNT ADD CONSTRAINT FK_KP_ZK_DCMNT_1 FOREIGN KEY (ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- ZAAK (many-to-many junction, Connector_ID: 2132)
+ALTER TABLE kp_zk_mdwrkr ADD CONSTRAINT fk_kp_zk_mdwrkr_2 FOREIGN KEY (medewerker_id) REFERENCES medewerker (medewerker_id);
+-- medewerker (many-to-many junction, Connector_ID: 11046)
 
-ALTER TABLE KP_ZK_DCMNT ADD CONSTRAINT FK_KP_ZK_DCMNT_2 FOREIGN KEY (DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- DOCUMENT (many-to-many junction, Connector_ID: 2132)
+ALTER TABLE kp_zk_dcmnt ADD CONSTRAINT fk_kp_zk_dcmnt_1 FOREIGN KEY (zaak_id) REFERENCES zaak (zaak_id);
+-- zaak (many-to-many junction, Connector_ID: 11058)
 
-ALTER TABLE KP_ZK_MDWRKR ADD CONSTRAINT FK_KP_ZK_MDWRKR_1 FOREIGN KEY (ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- ZAAK (many-to-many junction, Connector_ID: 2190)
+ALTER TABLE kp_zk_dcmnt ADD CONSTRAINT fk_kp_zk_dcmnt_2 FOREIGN KEY (document_id) REFERENCES document (document_id);
+-- document (many-to-many junction, Connector_ID: 11058)
 
-ALTER TABLE KP_ZK_MDWRKR ADD CONSTRAINT FK_KP_ZK_MDWRKR_2 FOREIGN KEY (MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- MEDEWERKER (many-to-many junction, Connector_ID: 2190)
+ALTER TABLE kp_vrzk_lct ADD CONSTRAINT fk_kp_vrzk_lct_1 FOREIGN KEY (verzoek_id) REFERENCES verzoek (verzoek_id);
+-- verzoek (many-to-many junction, Connector_ID: 11480)
 
-ALTER TABLE VERZOEK ADD CONSTRAINT FK_VERZOEK_HEEFT_BIJLAGEN FOREIGN KEY (HEEFT_BIJLAGEN_DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- HEEFT_BIJLAGEN (None to None, Connector_ID: 113)
+ALTER TABLE kp_vrzk_lct ADD CONSTRAINT fk_kp_vrzk_lct_2 FOREIGN KEY (locatie_id) REFERENCES locatie (locatie_id);
+-- locatie (many-to-many junction, Connector_ID: 11480)
 
-ALTER TABLE GEMACHTIGDE ADD CONSTRAINT FK_GEMACHTIGDE_IS_GEMACHTIGD_DOOR FOREIGN KEY (IS_GEMACHTIGD_DOOR_INITIATIEFNEMER_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- IS_GEMACHTIGD_DOOR (0..1 to 1..*, Connector_ID: 114)
+ALTER TABLE document ADD CONSTRAINT fk_document_heeft_bijlagen FOREIGN KEY (heeft_bijlagen_verzoek_id) REFERENCES verzoek (verzoek_id);
+-- heeft_bijlagen (0..1 to 0..*, Connector_ID: 10891)
 
-ALTER TABLE VERZOEK ADD CONSTRAINT FK_VERZOEK_BETREFT_EERDER_VERZOEK FOREIGN KEY (BETREFT_EERDER_VERZOEK_VERZOEK_ID) REFERENCES VERZOEK (VERZOEK_ID);
--- BETREFT_EERDER_VERZOEK (0..1 to 0..*, Connector_ID: 690)
+ALTER TABLE initiatiefnemer ADD CONSTRAINT fk_initiatiefnemer_is_gemachtigd_door FOREIGN KEY (is_gemachtigd_door_gemachtigde_id) REFERENCES gemachtigde (rechtspersoon_id);
+-- is_gemachtigd_door (0..1 to 1..*, Connector_ID: 10892)
 
-ALTER TABLE VERZOEK ADD CONSTRAINT FK_VERZOEK_LEIDT_TOT FOREIGN KEY (LEIDT_TOT_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- LEIDT_TOT (0..1 to 0..1, Connector_ID: 691)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_heeft_betrekking_op_andere FOREIGN KEY (heeft_betrekking_op_andere_zaak_id) REFERENCES zaak (zaak_id);
+-- heeft_betrekking_op_andere (1 to 0..*, Connector_ID: 11020)
 
-ALTER TABLE VERZOEK ADD CONSTRAINT FK_VERZOEK_BEHANDELAAR FOREIGN KEY (BEHANDELAAR_UITVOERENDE_INSTANTIE_ID) REFERENCES UITVOERENDE_INSTANTIE (UITVOERENDE_INSTANTIE_ID);
--- BEHANDELAAR (0..* to 0..1, Connector_ID: 695)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_is_van FOREIGN KEY (is_van_zaaktype_id) REFERENCES zaaktype (zaaktype_id);
+-- is_van (0..* to 1, Connector_ID: 11021)
 
-ALTER TABLE VERZOEK ADD CONSTRAINT FK_VERZOEK_BEVAT FOREIGN KEY (BEVAT_SPECIFICATIE_ID) REFERENCES SPECIFICATIE (SPECIFICATIE_ID);
--- BEVAT (1 to 0..*, Connector_ID: 696)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_is_deelzaak_van FOREIGN KEY (is_deelzaak_van_zaak_id) REFERENCES zaak (zaak_id);
+-- is_deelzaak_van (1 to 0..1, Connector_ID: 11022)
 
-ALTER TABLE PROJECTLOCATIE ADD CONSTRAINT FK_PROJECTLOCATIE_BETREFT FOREIGN KEY (BETREFT_LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- BETREFT (0..* to 0..1, Connector_ID: 697)
+ALTER TABLE zaaktype ADD CONSTRAINT fk_zaaktype_is_verantwoordelijke_voor FOREIGN KEY (is_verantwoordelijke_voor_medewerker_id) REFERENCES medewerker (medewerker_id);
+-- is_verantwoordelijke_voor (0..1 to 0..*, Connector_ID: 11048)
 
-ALTER TABLE VERZOEK ADD CONSTRAINT FK_VERZOEK_BETREFT FOREIGN KEY (BETREFT_PROJECT_ID) REFERENCES PROJECT (PROJECT_ID);
--- BETREFT (1..* to 1.., Connector_ID: 701)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_betreft_eerder_verzoek FOREIGN KEY (betreft_eerder_verzoek_verzoek_id) REFERENCES verzoek (verzoek_id);
+-- betreft_eerder_verzoek (0..1 to 0..*, Connector_ID: 11478)
 
-ALTER TABLE PROJECT ADD CONSTRAINT FK_PROJECT_HEEFT FOREIGN KEY (HEEFT_PROJECTLOCATIE_ID) REFERENCES PROJECTLOCATIE (PROJECTLOCATIE_ID);
--- HEEFT (1 to 0..*, Connector_ID: 704)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_leidt_tot FOREIGN KEY (leidt_tot_zaak_id) REFERENCES zaak (zaak_id);
+-- leidt_tot (0..1 to 0..1, Connector_ID: 11479)
 
-ALTER TABLE INITIATIEFNEMER ADD CONSTRAINT FK_INITIATIEFNEMER_HEEFT_ALS_VERANTWOORDELIJKE FOREIGN KEY (HEEFT_ALS_VERANTWOORDELIJKE_VERZOEK_ID) REFERENCES VERZOEK (VERZOEK_ID);
--- HEEFT_ALS_VERANTWOORDELIJKE (1 to 1..*, Connector_ID: 705)
+ALTER TABLE medewerker ADD CONSTRAINT fk_medewerker_werkt_bij FOREIGN KEY (werkt_bij_uitvoerende_instantie_id) REFERENCES uitvoerende_instantie (uitvoerende_instantie_id);
+-- werkt_bij (0..* to 1, Connector_ID: 11482)
 
-ALTER TABLE GEMACHTIGDE ADD CONSTRAINT FK_GEMACHTIGDE_DIENT_IN_ FOREIGN KEY (DIENT_IN__VERZOEK_ID) REFERENCES VERZOEK (VERZOEK_ID);
--- DIENT_IN_ (0..1 to 1..*, Connector_ID: 707)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_behandelaar FOREIGN KEY (behandelaar_uitvoerende_instantie_id) REFERENCES uitvoerende_instantie (uitvoerende_instantie_id);
+-- behandelaar (0..* to 0..1, Connector_ID: 11483)
 
-ALTER TABLE VERZOEK ADD CONSTRAINT FK_VERZOEK_VERANTWOORDELIJKE FOREIGN KEY (VERANTWOORDELIJKE_BEVOEGD_GEZAG_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- VERANTWOORDELIJKE (0..* to 1, Connector_ID: 709)
+ALTER TABLE specificatie ADD CONSTRAINT fk_specificatie_bevat FOREIGN KEY (bevat_verzoek_id) REFERENCES verzoek (verzoek_id);
+-- bevat (1 to 0..*, Connector_ID: 11484)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_BETREFT FOREIGN KEY (BETREFT_PROJECT_ID) REFERENCES PROJECT (PROJECT_ID);
--- BETREFT (0..* to 0..1, Connector_ID: 2106)
+ALTER TABLE projectlocatie ADD CONSTRAINT fk_projectlocatie_betreft FOREIGN KEY (betreft_locatie_id) REFERENCES locatie (locatie_id);
+-- betreft (0..* to 0..1, Connector_ID: 11485)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_HEEFT_BETREKKING_OP_ANDERE FOREIGN KEY (HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- HEEFT_BETREKKING_OP_ANDERE (1 to 0..*, Connector_ID: 2108)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_betreft FOREIGN KEY (betreft_project_id) REFERENCES project (project_id);
+-- betreft (1..* to 1.., Connector_ID: 11489)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_IS_VAN FOREIGN KEY (IS_VAN_ZAAKTYPE_ID) REFERENCES ZAAKTYPE (ZAAKTYPE_ID);
--- IS_VAN (0..* to 1, Connector_ID: 2119)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_betreft FOREIGN KEY (betreft_project_id) REFERENCES project (project_id);
+-- betreft (0..* to 0..1, Connector_ID: 11490)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_IS_DEELZAAK_VAN FOREIGN KEY (IS_DEELZAAK_VAN_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- IS_DEELZAAK_VAN (1 to 0..1, Connector_ID: 2121)
+ALTER TABLE projectlocatie ADD CONSTRAINT fk_projectlocatie_heeft FOREIGN KEY (heeft_project_id) REFERENCES project (project_id);
+-- heeft (1 to 0..*, Connector_ID: 11492)
 
-ALTER TABLE MEDEWERKER ADD CONSTRAINT FK_MEDEWERKER_IS_VERANTWOORDELIJKE_VOOR FOREIGN KEY (IS_VERANTWOORDELIJKE_VOOR_ZAAKTYPE_ID) REFERENCES ZAAKTYPE (ZAAKTYPE_ID);
--- IS_VERANTWOORDELIJKE_VOOR (0..1 to 0..*, Connector_ID: 2170)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_heeft_als_verantwoordelijke FOREIGN KEY (heeft_als_verantwoordelijke_initiatiefnemer_id) REFERENCES initiatiefnemer (rechtspersoon_id);
+-- heeft_als_verantwoordelijke (1 to 1..*, Connector_ID: 11493)
 
-ALTER TABLE MEDEWERKER ADD CONSTRAINT FK_MEDEWERKER_WERKT_BIJ FOREIGN KEY (WERKT_BIJ_UITVOERENDE_INSTANTIE_ID) REFERENCES UITVOERENDE_INSTANTIE (UITVOERENDE_INSTANTIE_ID);
--- WERKT_BIJ (0..* to 1, Connector_ID: 2172)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_dient_in FOREIGN KEY (dient_in_gemachtigde_id) REFERENCES gemachtigde (rechtspersoon_id);
+-- dient_in (0..1 to 1..*, Connector_ID: 11495)
 
-ALTER TABLE SPECIFICATIE ADD CONSTRAINT FK_SPECIFICATIE_VRAAGCLASSIFICATIE_ENUM_ID FOREIGN KEY (VRAAGCLASSIFICATIE_ENUM_ID) REFERENCES VRAAG_CLASSIFICATIE_ENUM (VRAAG_CLASSIFICATIE_ENUM_ID);
--- VRAAGCLASSIFICATIE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_verantwoordelijke FOREIGN KEY (verantwoordelijke_bevoegd_gezag_id) REFERENCES bevoegd_gezag (rechtspersoon_id);
+-- verantwoordelijke (0..* to 1, Connector_ID: 11497)
+
+ALTER TABLE specificatie ADD CONSTRAINT fk_specificatie_vraagclassificatie_enum_id FOREIGN KEY (vraagclassificatie_enum_id) REFERENCES vraag_classificatie_enum (vraag_classificatie_enum_id);
+-- vraagclassificatie_enum_id (1 to 1, Connector_ID: enum_ref)
 

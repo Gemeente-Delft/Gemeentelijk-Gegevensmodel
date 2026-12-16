@@ -1,386 +1,386 @@
-CREATE TABLE KOSTENCOMPONENT (
-    KOSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2)
+CREATE TABLE draagkrachtregime (
+    draagkrachtregime_id INTEGER PRIMARY KEY,
+    initiele_draagkracht DECIMAL(10,2),
+    naam TEXT,
+    peildatum DATE,
+    resterende_draagkracht DECIMAL(10,2)
 );
 
-CREATE TABLE DRAAGKRACHTREGIME (
-    DRAAGKRACHTREGIME_ID INTEGER PRIMARY KEY,
-    INITIELE_DRAAGKRACHT VARCHAR(255),
-    NAAM VARCHAR(255),
-    PEILDATUM DATE,
-    RESTERENDE_DRAAGKRACHT VARCHAR(255)
+CREATE TABLE inkomstencomponent (
+    inkomstencomponent_id INTEGER PRIMARY KEY,
+    bijgevoegd_bewijs BOOLEAN,
+    boekingsdatum DATE,
+    bruto_netto VARCHAR(255),
+    inkomsten DECIMAL(10,2),
+    inkomstencomponenttype VARCHAR(255),
+    link_naar_bewijs TEXT,
+    peilmoment DATE,
+    periode_einddatum DATE,
+    periode_startdatum DATE
 );
 
-CREATE TABLE VRIJLATING_INKOMSTEN (
-    VRIJLATING_INKOMSTEN_ID INTEGER PRIMARY KEY,
-    DOELGROEP VARCHAR(255),
-    MEDISCH BOOLEAN,
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE,
-    SOORT_VRIJLATING VARCHAR(255),
-    VRIJGELATEN_BEDRAG DECIMAL(10,2)
+CREATE TABLE kostencomponent (
+    kostencomponent_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2)
 );
 
-CREATE TABLE INKOMSTENCOMPONENT (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    BIJGEVOEGD_BEWIJS BOOLEAN,
-    BOEKINGSDATUM DATE,
-    BRUTO_NETTO VARCHAR(255),
-    INKOMSTEN VARCHAR(255),
-    INKOMSTENCOMPONENTTYPE VARCHAR(255),
-    LINK_NAAR_BEWIJS VARCHAR(255),
-    PEILMOMENT DATE,
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE
+CREATE TABLE onderhoudsplicht (
+    onderhoudsplicht_id INTEGER PRIMARY KEY,
+    bijdrage DECIMAL(10,2),
+    boekingsdatum DATE,
+    onderhoudsplichttype VARCHAR(255),
+    peilmoment DATE,
+    periode_einddatum DATE,
+    periode_startdatum DATE
 );
 
-CREATE TABLE ONDERHOUDSPLICHT (
-    ONDERHOUDSPLICHT_ID INTEGER PRIMARY KEY,
-    BIJDRAGE VARCHAR(255),
-    BOEKINGSDATUM DATE,
-    ONDERHOUDSPLICHTTYPE VARCHAR(255),
-    PEILMOMENT DATE,
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE
+CREATE TABLE vrijlating_inkomsten (
+    vrijlating_inkomsten_id INTEGER PRIMARY KEY,
+    doelgroep VARCHAR(255),
+    medisch BOOLEAN,
+    periode_einddatum DATE,
+    periode_startdatum DATE,
+    soort_vrijlating VARCHAR(255),
+    vrijgelaten_bedrag DECIMAL(10,2)
 );
 
-CREATE TABLE REISKOSTEN_NAAR_HET_WERK_ (
-    KOSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    SOORT VARCHAR(255)
+CREATE TABLE draagkracht (
+    draagkracht_id INTEGER PRIMARY KEY,
+    draagkracht_heeft_draagkrachtregime_draagkrachtregime_id INTEGER,
+    einddatum DATE,
+    startdatum DATE
 );
 
-CREATE TABLE EIGEN_BIJDRAGE (
-    KOSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    SOORT VARCHAR(255)
+CREATE TABLE alimentatie (
+    inkomstencomponent_id INTEGER PRIMARY KEY,
+    bedrag_aan_andere_rekeningen DECIMAL(10,2),
+    bedrag_in_convenant BOOLEAN,
+    bijdrage_ex_partner_andere_rekeningen BOOLEAN,
+    inkomstensoort_alimentatie VARCHAR(255),
+    juiste_bedrag_betaald_door_ex_partner BOOLEAN,
+    lbio_ingeschakeld BOOLEAN
 );
 
-CREATE TABLE TE_BETALEN_ALIMENTATIE (
-    KOSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    SOORT VARCHAR(255)
+CREATE TABLE ander_inkomen (
+    inkomstencomponent_id INTEGER PRIMARY KEY,
+    beschrijving_ander_inkomen TEXT,
+    categorie VARCHAR(255)
 );
 
-CREATE TABLE BESLAG_OP_INKOMEN (
-    KOSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    SOORT VARCHAR(255)
+CREATE TABLE dertiende_maand_eindejaarsuitkering (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE DRAAGKRACHT (
-    DRAAGKRACHT_ID INTEGER PRIMARY KEY,
-    DRAAGKRACHT_HEEFT_DRAAGKRACHTREGIME_DRAAGKRACHTREGIME_ID INTEGER,
-    EINDDATUM DATE,
-    STARTDATUM DATE
+CREATE TABLE eigen_bedrijf (
+    inkomstencomponent_id INTEGER PRIMARY KEY,
+    aantal_uren_per_week_besteed_aan_werk INTEGER,
+    ingeschreven_bij_kvk BOOLEAN,
+    recht_op_zelfstandigenaftrek BOOLEAN,
+    soort_bedrijf TEXT,
+    toestemming_gemeente_parttime_ondernemen BOOLEAN
 );
 
-CREATE TABLE INKOMSTENVERHOUDING (
-    INKOMSTENVERHOUDING_ID INTEGER PRIMARY KEY,
-    CATEGORIE_INKOMSTEN VARCHAR(255),
-    INKOMSTENVERHOUDING_BEVAT_PRIMAIR_INKOMSTENCOMPONENT_PRIMAIR_INKOMSTENCOMPONENT_ID INTEGER,
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE
+CREATE TABLE heffingskorting (
+    inkomstencomponent_id INTEGER PRIMARY KEY,
+    algemene_heffingskorting BOOLEAN,
+    inkomensafhankelijke_combinatiekorting BOOLEAN
 );
 
-CREATE TABLE EIGEN_BEDRIJF (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    AANTAL_UREN_PER_WEEK_BESTEED_AAN_WERK VARCHAR(255),
-    INGESCHREVEN_BIJ_KVK BOOLEAN,
-    RECHT_OP_ZELFSTANDIGENAFTREK BOOLEAN,
-    SOORT_BEDRIJF VARCHAR(255),
-    TOESTEMMING_GEMEENTE_PARTTIME_ONDERNEMEN BOOLEAN
+CREATE TABLE hobby (
+    inkomstencomponent_id INTEGER PRIMARY KEY,
+    aantal_uren_per_week_besteed_aan_hobby INTEGER,
+    beschrijving_hobby TEXT
 );
 
-CREATE TABLE MAALTIJDVERGOEDING (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE inkomstenverhouding (
+    inkomstenverhouding_id INTEGER PRIMARY KEY,
+    categorie_inkomsten VARCHAR(255),
+    inkmstnvrhdng_bevat_prmr_inkmstncmpnnt_primair_inkmstncmpnnt_id INTEGER,
+    periode_einddatum DATE,
+    periode_startdatum DATE
 );
 
-CREATE TABLE STUDIEFINANCIERING (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    DAADWERKELIJK_GENOTEN BOOLEAN,
-    INKOMSTENSOORT_STUDIEFINANCIERING VARCHAR(255)
+CREATE TABLE inkomstenvermindering (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE LOONBESLAG (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE loonbeslag (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE HOBBY (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    AANTAL_UREN_PER_WEEK_BESTEED_AAN_HOBBY VARCHAR(255),
-    BESCHRIJVING_HOBBY VARCHAR(255)
+CREATE TABLE maaltijdvergoeding (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE VERGOEDING_IN_NATURA (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE onkostenvergoeding (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE ANDER_INKOMEN (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    BESCHRIJVING_ANDER_INKOMEN VARCHAR(255),
-    CATEGORIE VARCHAR(255)
+CREATE TABLE primair_inkomstencomponent (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE VERLAGING_DOOR_MAATREGEL (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE reiskostenvergoeding (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE SECUNDAIR_INKOMSTENCOMPONENT (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE secundair_inkomstencomponent (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE ALIMENTATIE (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    BEDRAG_AAN_ANDERE_REKENINGEN DECIMAL(10,2),
-    BEDRAG_IN_CONVENANT DECIMAL(10,2),
-    BIJDRAGEEXPARTNERANDEREREKENINGEN BOOLEAN,
-    INKOMSTENSOORT_ALIMENTATIE VARCHAR(255),
-    JUISTE_BEDRAG_BETAALD_DOOR_EX_PARTNER DECIMAL(10,2),
-    LBIO_INGESCHAKELD BOOLEAN
+CREATE TABLE studiefinanciering (
+    inkomstencomponent_id INTEGER PRIMARY KEY,
+    daadwerkelijk_genoten BOOLEAN,
+    inkomstensoort_studiefinanciering VARCHAR(255)
 );
 
-CREATE TABLE HEFFINGSKORTING (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    ALGEMENE_HEFFINGSKORTING BOOLEAN,
-    INKOMENSAFHANKELIJKE_COMBINATIEKORTING BOOLEAN
+CREATE TABLE vakantiegeld (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE DERTIENDE_MAAND_EINDEJAARSUITKERING (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE vergoeding (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE VAKANTIEGELD (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE vergoeding_in_natura (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE ONKOSTENVERGOEDING (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE verlaging_door_boete (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE INKOMSTENVERMINDERING (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE verlaging_door_maatregel (
+    inkomstencomponent_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE PRIMAIR_INKOMSTENCOMPONENT (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE beslag_op_inkomen (
+    kostencomponent_id INTEGER PRIMARY KEY,
+    soort TEXT
 );
 
-CREATE TABLE VERGOEDING (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE eigen_bijdrage (
+    kostencomponent_id INTEGER PRIMARY KEY,
+    soort TEXT
 );
 
-CREATE TABLE VERLAGING_DOOR_BOETE (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE reiskosten_naar_het_werk (
+    kostencomponent_id INTEGER PRIMARY KEY,
+    soort TEXT
 );
 
-CREATE TABLE REISKOSTENVERGOEDING (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY
+CREATE TABLE te_betalen_alimentatie (
+    kostencomponent_id INTEGER PRIMARY KEY,
+    soort TEXT
 );
 
-CREATE TABLE ONDERHOUDSVERHOUDING (
-    ONDERHOUDSVERHOUDING_ID INTEGER PRIMARY KEY,
-    ONDERHOUDSVERHOUDINGTYPE VARCHAR(255),
-    ONDERHOUDSVERHOUDING_BEVAT_ONDERHOUDSPLICHT_ONDERHOUDSPLICHT_ID INTEGER,
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE
+CREATE TABLE onderhoudsverhouding (
+    onderhoudsverhouding_id INTEGER PRIMARY KEY,
+    onderhoudsverhoudingtype TEXT,
+    onderhoudsverhouding_bevat_onderhoudsplicht_onderhoudsplicht_id INTEGER,
+    periode_einddatum DATE,
+    periode_startdatum DATE
 );
 
-CREATE TABLE PENSIOEN (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    BESLAG_OP_PENSIOEN BOOLEAN,
-    INKOMSTENSOORT_PENSIOEN VARCHAR(255),
-    LOONHEFFINGSKORTING BOOLEAN,
-    PENSIOEN_HEEFT_LOONBESLAG_LOONBESLAG_ID INTEGER,
-    PENSIOEN_HEEFT_VAKANTIEGELD_VAKANTIEGELD_ID INTEGER,
-    PERIODICITEIT_UITBETALING_PENSIOEN VARCHAR(255),
-    UITBETALING_VAKANTIEGELD_PENSIOEN VARCHAR(255)
+CREATE TABLE betaald_werk (
+    inkomstencomponent_id INTEGER PRIMARY KEY,
+    arbeidscontract BOOLEAN,
+    begindatum_contract DATE,
+    btld_werk_hft_drtnd_mnd_endjrstkrng_drtnd_maand_endjrstkrng_id INTEGER,
+    betaald_werk_heeft_heffingskorting_heffingskorting_id INTEGER,
+    betaald_werk_heeft_loonbeslag_loonbeslag_id INTEGER,
+    betaald_werk_heeft_maaltijdvergoeding_maaltijdvergoeding_id INTEGER,
+    betaald_werk_heeft_onkostenvergoeding_onkostenvergoeding_id INTEGER,
+    betaald_werk_heeft_reiskostenvergoeding_reiskostenvergoeding_id INTEGER,
+    betaald_werk_heeft_vakantiegeld_vakantiegeld_id INTEGER,
+    einddatum_contract DATE,
+    inkomstensoort_betaald_werk VARCHAR(255),
+    inkomsten_uit_ikb_regeling BOOLEAN,
+    loondienst BOOLEAN,
+    loonheffingsnummer INTEGER,
+    periodiciteit_uitbetaling_loon VARCHAR(255),
+    soort_contract VARCHAR(255),
+    urenvermindering INTEGER
 );
 
-CREATE TABLE UITKERING (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    BESLAG_OP_UITKERING BOOLEAN,
-    INKOMSTENSOORT_UITKERING VARCHAR(255),
-    LOONHEFFINGSKORTING BOOLEAN,
-    PERIODICITEIT_UITBETALING_UITKERING VARCHAR(255),
-    TOESLAG_OP_UITKERING BOOLEAN,
-    UITKERING_HEEFT_LOONBESLAG_LOONBESLAG_ID INTEGER,
-    UITKERING_HEEFT_VAKANTIEGELD_VAKANTIEGELD_ID INTEGER,
-    UITKERING_HEEFT_VERLAGING_DOOR_BOETE_VERLAGING_DOOR_BOETE_ID INTEGER,
-    UITKERING_HEEFT_VERLAGING_DOOR_MAATREGEL_VERLAGING_DOOR_MAATREGEL_ID INTEGER,
-    UITKERING_VERLAAGD_DOOR_BOETE BOOLEAN,
-    UITKERING_VERLAAGD_DOOR_MAATREGEL BOOLEAN,
-    VAKANTIEGELD_JAARLIJKS_ONTVANGEN BOOLEAN
+CREATE TABLE pensioen (
+    inkomstencomponent_id INTEGER PRIMARY KEY,
+    beslag_op_pensioen BOOLEAN,
+    inkomstensoort_pensioen VARCHAR(255),
+    loonheffingskorting BOOLEAN,
+    pensioen_heeft_loonbeslag_loonbeslag_id INTEGER,
+    pensioen_heeft_vakantiegeld_vakantiegeld_id INTEGER,
+    periodiciteit_uitbetaling_pensioen VARCHAR(255),
+    uitbetaling_vakantiegeld_pensioen TEXT
 );
 
-CREATE TABLE BETAALD_WERK (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    ARBEIDSCONTRACT BOOLEAN,
-    BEGINDATUM_CONTRACT DATE,
-    BETAALD_WERK_HEEFT_DERTIENDE_MAAND_EINDEJAARSUITKERING_DERTIENDE_MAAND_EINDEJAARSUITKERING_ID INTEGER,
-    BETAALD_WERK_HEEFT_HEFFINGSKORTING_HEFFINGSKORTING_ID INTEGER,
-    BETAALD_WERK_HEEFT_LOONBESLAG_LOONBESLAG_ID INTEGER,
-    BETAALD_WERK_HEEFT_MAALTIJDVERGOEDING_MAALTIJDVERGOEDING_ID INTEGER,
-    BETAALD_WERK_HEEFT_ONKOSTENVERGOEDING_ONKOSTENVERGOEDING_ID INTEGER,
-    BETAALD_WERK_HEEFT_REISKOSTENVERGOEDING_REISKOSTENVERGOEDING_ID INTEGER,
-    BETAALD_WERK_HEEFT_VAKANTIEGELD_VAKANTIEGELD_ID INTEGER,
-    EINDDATUM_CONTRACT DATE,
-    INKOMSTENSOORT_BETAALD_WERK VARCHAR(255),
-    INKOMSTEN_UIT_IKB_REGELING BOOLEAN,
-    LOONDIENST BOOLEAN,
-    LOONHEFFINGSNUMMER VARCHAR(255),
-    PERIODICITEIT_UITBETALING_LOON VARCHAR(255),
-    SOORT_CONTRACT VARCHAR(255),
-    URENVERMINDERING VARCHAR(255)
+CREATE TABLE stage (
+    inkomstencomponent_id INTEGER PRIMARY KEY,
+    maaltijdvergoeding BOOLEAN,
+    onkostenvergoeding BOOLEAN,
+    periodiciteit_uitbetaling_loon VARCHAR(255),
+    reiskostenvergoeding BOOLEAN,
+    stage_heeft_maaltijdvergoeding_maaltijdvergoeding_id INTEGER,
+    stage_heeft_onkostenvergoeding_onkostenvergoeding_id INTEGER,
+    stage_heeft_reiskostenvergoeding_reiskostenvergoeding_id INTEGER,
+    stage_heeft_vergoeding_in_natura_vergoeding_in_natura_id INTEGER,
+    vergoeding_in_natura BOOLEAN
 );
 
-CREATE TABLE STAGE (
-    INKOMSTENCOMPONENT_ID INTEGER PRIMARY KEY,
-    MAALTIJDVERGOEDING TIMESTAMP,
-    ONKOSTENVERGOEDING DECIMAL(10,2),
-    PERIODICITEIT_UITBETALING_LOON VARCHAR(255),
-    REISKOSTENVERGOEDING DECIMAL(10,2),
-    STAGE_HEEFT_MAALTIJDVERGOEDING_MAALTIJDVERGOEDING_ID INTEGER,
-    STAGE_HEEFT_ONKOSTENVERGOEDING_ONKOSTENVERGOEDING_ID INTEGER,
-    STAGE_HEEFT_REISKOSTENVERGOEDING_REISKOSTENVERGOEDING_ID INTEGER,
-    STAGE_HEEFT_VERGOEDING_IN_NATURA_VERGOEDING_IN_NATURA_ID INTEGER,
-    VERGOEDING_IN_NATURA BOOLEAN
+CREATE TABLE uitkering (
+    inkomstencomponent_id INTEGER PRIMARY KEY,
+    beslag_op_uitkering BOOLEAN,
+    inkomstensoort_uitkering VARCHAR(255),
+    loonheffingskorting BOOLEAN,
+    periodiciteit_uitbetaling_uitkering VARCHAR(255),
+    toeslag_op_uitkering BOOLEAN,
+    uitkering_heeft_loonbeslag_loonbeslag_id INTEGER,
+    uitkering_heeft_vakantiegeld_vakantiegeld_id INTEGER,
+    uitkering_heeft_verlaging_door_boete_verlaging_door_boete_id INTEGER,
+    utkrng_heeft_vrlgng_door_maatregel_verlaging_door_maatregel_id INTEGER,
+    uitkering_verlaagd_door_boete BOOLEAN,
+    uitkering_verlaagd_door_maatregel BOOLEAN,
+    vakantiegeld_jaarlijks_ontvangen BOOLEAN
 );
 
-ALTER TABLE ALIMENTATIE ADD CONSTRAINT FK_ALIMENTATIE_GEN_PRIMAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES PRIMAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to PRIMAIR_INKOMSTENCOMPONENT
+ALTER TABLE alimentatie ADD CONSTRAINT fk_alimentatie_gen_primair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES primair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to primair_inkomstencomponent
 
-ALTER TABLE ANDER_INKOMEN ADD CONSTRAINT FK_ANDER_INKOMEN_GEN_PRIMAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES PRIMAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to PRIMAIR_INKOMSTENCOMPONENT
+ALTER TABLE ander_inkomen ADD CONSTRAINT fk_ander_inkomen_gen_primair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES primair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to primair_inkomstencomponent
 
-ALTER TABLE BESLAG_OP_INKOMEN ADD CONSTRAINT FK_BESLAG_OP_INKOMEN_GEN_KOSTENCOMPONENT FOREIGN KEY (KOSTENCOMPONENT_ID) REFERENCES KOSTENCOMPONENT (KOSTENCOMPONENT_ID);
--- Generalization to KOSTENCOMPONENT
+ALTER TABLE beslag_op_inkomen ADD CONSTRAINT fk_beslag_op_inkomen_gen_kostencomponent FOREIGN KEY (kostencomponent_id) REFERENCES kostencomponent (kostencomponent_id);
+-- Generalization to kostencomponent
 
-ALTER TABLE BETAALD_WERK ADD CONSTRAINT FK_BETAALD_WERK_GEN_PRIMAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES PRIMAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to PRIMAIR_INKOMSTENCOMPONENT
+ALTER TABLE betaald_werk ADD CONSTRAINT fk_betaald_werk_gen_primair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES primair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to primair_inkomstencomponent
 
-ALTER TABLE DERTIENDE_MAAND_EINDEJAARSUITKERING ADD CONSTRAINT FK_DERTIENDE_MAAND_EINDEJAARSUITKERING_GEN_SECUNDAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES SECUNDAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to SECUNDAIR_INKOMSTENCOMPONENT
+ALTER TABLE dertiende_maand_eindejaarsuitkering ADD CONSTRAINT fk_dertiende_maand_endjrstkrng_gen_secundair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES secundair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to secundair_inkomstencomponent
 
-ALTER TABLE EIGEN_BEDRIJF ADD CONSTRAINT FK_EIGEN_BEDRIJF_GEN_PRIMAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES PRIMAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to PRIMAIR_INKOMSTENCOMPONENT
+ALTER TABLE eigen_bedrijf ADD CONSTRAINT fk_eigen_bedrijf_gen_primair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES primair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to primair_inkomstencomponent
 
-ALTER TABLE EIGEN_BIJDRAGE ADD CONSTRAINT FK_EIGEN_BIJDRAGE_GEN_KOSTENCOMPONENT FOREIGN KEY (KOSTENCOMPONENT_ID) REFERENCES KOSTENCOMPONENT (KOSTENCOMPONENT_ID);
--- Generalization to KOSTENCOMPONENT
+ALTER TABLE eigen_bijdrage ADD CONSTRAINT fk_eigen_bijdrage_gen_kostencomponent FOREIGN KEY (kostencomponent_id) REFERENCES kostencomponent (kostencomponent_id);
+-- Generalization to kostencomponent
 
-ALTER TABLE HEFFINGSKORTING ADD CONSTRAINT FK_HEFFINGSKORTING_GEN_SECUNDAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES SECUNDAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to SECUNDAIR_INKOMSTENCOMPONENT
+ALTER TABLE heffingskorting ADD CONSTRAINT fk_heffingskorting_gen_secundair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES secundair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to secundair_inkomstencomponent
 
-ALTER TABLE HOBBY ADD CONSTRAINT FK_HOBBY_GEN_PRIMAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES PRIMAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to PRIMAIR_INKOMSTENCOMPONENT
+ALTER TABLE hobby ADD CONSTRAINT fk_hobby_gen_primair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES primair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to primair_inkomstencomponent
 
-ALTER TABLE INKOMSTENVERMINDERING ADD CONSTRAINT FK_INKOMSTENVERMINDERING_GEN_SECUNDAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES SECUNDAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to SECUNDAIR_INKOMSTENCOMPONENT
+ALTER TABLE inkomstenvermindering ADD CONSTRAINT fk_inkomstenvermindering_gen_secundair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES secundair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to secundair_inkomstencomponent
 
-ALTER TABLE LOONBESLAG ADD CONSTRAINT FK_LOONBESLAG_GEN_INKOMSTENVERMINDERING FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES INKOMSTENVERMINDERING (INKOMSTENCOMPONENT_ID);
--- Generalization to INKOMSTENVERMINDERING
+ALTER TABLE loonbeslag ADD CONSTRAINT fk_loonbeslag_gen_inkomstenvermindering FOREIGN KEY (inkomstencomponent_id) REFERENCES inkomstenvermindering (inkomstencomponent_id);
+-- Generalization to inkomstenvermindering
 
-ALTER TABLE MAALTIJDVERGOEDING ADD CONSTRAINT FK_MAALTIJDVERGOEDING_GEN_VERGOEDING FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES VERGOEDING (INKOMSTENCOMPONENT_ID);
--- Generalization to VERGOEDING
+ALTER TABLE maaltijdvergoeding ADD CONSTRAINT fk_maaltijdvergoeding_gen_vergoeding FOREIGN KEY (inkomstencomponent_id) REFERENCES vergoeding (inkomstencomponent_id);
+-- Generalization to vergoeding
 
-ALTER TABLE ONKOSTENVERGOEDING ADD CONSTRAINT FK_ONKOSTENVERGOEDING_GEN_VERGOEDING FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES VERGOEDING (INKOMSTENCOMPONENT_ID);
--- Generalization to VERGOEDING
+ALTER TABLE onkostenvergoeding ADD CONSTRAINT fk_onkostenvergoeding_gen_vergoeding FOREIGN KEY (inkomstencomponent_id) REFERENCES vergoeding (inkomstencomponent_id);
+-- Generalization to vergoeding
 
-ALTER TABLE PENSIOEN ADD CONSTRAINT FK_PENSIOEN_GEN_PRIMAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES PRIMAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to PRIMAIR_INKOMSTENCOMPONENT
+ALTER TABLE pensioen ADD CONSTRAINT fk_pensioen_gen_primair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES primair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to primair_inkomstencomponent
 
-ALTER TABLE PRIMAIR_INKOMSTENCOMPONENT ADD CONSTRAINT FK_PRIMAIR_INKOMSTENCOMPONENT_GEN_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to INKOMSTENCOMPONENT
+ALTER TABLE primair_inkomstencomponent ADD CONSTRAINT fk_primair_inkomstencomponent_gen_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES inkomstencomponent (inkomstencomponent_id);
+-- Generalization to inkomstencomponent
 
-ALTER TABLE REISKOSTEN_NAAR_HET_WERK_ ADD CONSTRAINT FK_REISKOSTEN_NAAR_HET_WERK__GEN_KOSTENCOMPONENT FOREIGN KEY (KOSTENCOMPONENT_ID) REFERENCES KOSTENCOMPONENT (KOSTENCOMPONENT_ID);
--- Generalization to KOSTENCOMPONENT
+ALTER TABLE reiskosten_naar_het_werk ADD CONSTRAINT fk_reiskosten_naar_het_werk_gen_kostencomponent FOREIGN KEY (kostencomponent_id) REFERENCES kostencomponent (kostencomponent_id);
+-- Generalization to kostencomponent
 
-ALTER TABLE REISKOSTENVERGOEDING ADD CONSTRAINT FK_REISKOSTENVERGOEDING_GEN_VERGOEDING FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES VERGOEDING (INKOMSTENCOMPONENT_ID);
--- Generalization to VERGOEDING
+ALTER TABLE reiskostenvergoeding ADD CONSTRAINT fk_reiskostenvergoeding_gen_vergoeding FOREIGN KEY (inkomstencomponent_id) REFERENCES vergoeding (inkomstencomponent_id);
+-- Generalization to vergoeding
 
-ALTER TABLE SECUNDAIR_INKOMSTENCOMPONENT ADD CONSTRAINT FK_SECUNDAIR_INKOMSTENCOMPONENT_GEN_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to INKOMSTENCOMPONENT
+ALTER TABLE secundair_inkomstencomponent ADD CONSTRAINT fk_secundair_inkomstencomponent_gen_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES inkomstencomponent (inkomstencomponent_id);
+-- Generalization to inkomstencomponent
 
-ALTER TABLE STAGE ADD CONSTRAINT FK_STAGE_GEN_PRIMAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES PRIMAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to PRIMAIR_INKOMSTENCOMPONENT
+ALTER TABLE stage ADD CONSTRAINT fk_stage_gen_primair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES primair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to primair_inkomstencomponent
 
-ALTER TABLE STUDIEFINANCIERING ADD CONSTRAINT FK_STUDIEFINANCIERING_GEN_PRIMAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES PRIMAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to PRIMAIR_INKOMSTENCOMPONENT
+ALTER TABLE studiefinanciering ADD CONSTRAINT fk_studiefinanciering_gen_primair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES primair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to primair_inkomstencomponent
 
-ALTER TABLE TE_BETALEN_ALIMENTATIE ADD CONSTRAINT FK_TE_BETALEN_ALIMENTATIE_GEN_KOSTENCOMPONENT FOREIGN KEY (KOSTENCOMPONENT_ID) REFERENCES KOSTENCOMPONENT (KOSTENCOMPONENT_ID);
--- Generalization to KOSTENCOMPONENT
+ALTER TABLE te_betalen_alimentatie ADD CONSTRAINT fk_te_betalen_alimentatie_gen_kostencomponent FOREIGN KEY (kostencomponent_id) REFERENCES kostencomponent (kostencomponent_id);
+-- Generalization to kostencomponent
 
-ALTER TABLE UITKERING ADD CONSTRAINT FK_UITKERING_GEN_PRIMAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES PRIMAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to PRIMAIR_INKOMSTENCOMPONENT
+ALTER TABLE uitkering ADD CONSTRAINT fk_uitkering_gen_primair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES primair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to primair_inkomstencomponent
 
-ALTER TABLE VAKANTIEGELD ADD CONSTRAINT FK_VAKANTIEGELD_GEN_SECUNDAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES SECUNDAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to SECUNDAIR_INKOMSTENCOMPONENT
+ALTER TABLE vakantiegeld ADD CONSTRAINT fk_vakantiegeld_gen_secundair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES secundair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to secundair_inkomstencomponent
 
-ALTER TABLE VERGOEDING ADD CONSTRAINT FK_VERGOEDING_GEN_SECUNDAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES SECUNDAIR_INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- Generalization to SECUNDAIR_INKOMSTENCOMPONENT
+ALTER TABLE vergoeding ADD CONSTRAINT fk_vergoeding_gen_secundair_inkomstencomponent FOREIGN KEY (inkomstencomponent_id) REFERENCES secundair_inkomstencomponent (inkomstencomponent_id);
+-- Generalization to secundair_inkomstencomponent
 
-ALTER TABLE VERGOEDING_IN_NATURA ADD CONSTRAINT FK_VERGOEDING_IN_NATURA_GEN_VERGOEDING FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES VERGOEDING (INKOMSTENCOMPONENT_ID);
--- Generalization to VERGOEDING
+ALTER TABLE vergoeding_in_natura ADD CONSTRAINT fk_vergoeding_in_natura_gen_vergoeding FOREIGN KEY (inkomstencomponent_id) REFERENCES vergoeding (inkomstencomponent_id);
+-- Generalization to vergoeding
 
-ALTER TABLE VERLAGING_DOOR_BOETE ADD CONSTRAINT FK_VERLAGING_DOOR_BOETE_GEN_INKOMSTENVERMINDERING FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES INKOMSTENVERMINDERING (INKOMSTENCOMPONENT_ID);
--- Generalization to INKOMSTENVERMINDERING
+ALTER TABLE verlaging_door_boete ADD CONSTRAINT fk_verlaging_door_boete_gen_inkomstenvermindering FOREIGN KEY (inkomstencomponent_id) REFERENCES inkomstenvermindering (inkomstencomponent_id);
+-- Generalization to inkomstenvermindering
 
-ALTER TABLE VERLAGING_DOOR_MAATREGEL ADD CONSTRAINT FK_VERLAGING_DOOR_MAATREGEL_GEN_INKOMSTENVERMINDERING FOREIGN KEY (INKOMSTENCOMPONENT_ID) REFERENCES INKOMSTENVERMINDERING (INKOMSTENCOMPONENT_ID);
--- Generalization to INKOMSTENVERMINDERING
+ALTER TABLE verlaging_door_maatregel ADD CONSTRAINT fk_verlaging_door_maatregel_gen_inkomstenvermindering FOREIGN KEY (inkomstencomponent_id) REFERENCES inkomstenvermindering (inkomstencomponent_id);
+-- Generalization to inkomstenvermindering
 
-ALTER TABLE UITKERING ADD CONSTRAINT FK_UITKERING_UITKERING_HEEFT_VERLAGING_DOOR_BOETE FOREIGN KEY (UITKERING_HEEFT_VERLAGING_DOOR_BOETE_VERLAGING_DOOR_BOETE_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- UITKERING_HEEFT_VERLAGING_DOOR_BOETE (0..* to 1..1, Connector_ID: 877)
+ALTER TABLE uitkering ADD CONSTRAINT fk_uitkering_uitkering_heeft_verlaging_door_boete FOREIGN KEY (uitkering_heeft_verlaging_door_boete_verlaging_door_boete_id) REFERENCES verlaging_door_boete (inkomstencomponent_id);
+-- uitkering_heeft_verlaging_door_boete (0..* to 1..1, Connector_ID: 11675)
 
-ALTER TABLE UITKERING ADD CONSTRAINT FK_UITKERING_UITKERING_HEEFT_VAKANTIEGELD FOREIGN KEY (UITKERING_HEEFT_VAKANTIEGELD_VAKANTIEGELD_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- UITKERING_HEEFT_VAKANTIEGELD (0..* to 1..1, Connector_ID: 878)
+ALTER TABLE uitkering ADD CONSTRAINT fk_uitkering_uitkering_heeft_vakantiegeld FOREIGN KEY (uitkering_heeft_vakantiegeld_vakantiegeld_id) REFERENCES vakantiegeld (inkomstencomponent_id);
+-- uitkering_heeft_vakantiegeld (0..* to 1..1, Connector_ID: 11676)
 
-ALTER TABLE UITKERING ADD CONSTRAINT FK_UITKERING_UITKERING_HEEFT_VERLAGING_DOOR_MAATREGEL FOREIGN KEY (UITKERING_HEEFT_VERLAGING_DOOR_MAATREGEL_VERLAGING_DOOR_MAATREGEL_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- UITKERING_HEEFT_VERLAGING_DOOR_MAATREGEL (0..* to 1..1, Connector_ID: 879)
+ALTER TABLE uitkering ADD CONSTRAINT fk_uitkering_uitkering_heeft_verlaging_door_maatregel FOREIGN KEY (utkrng_heeft_vrlgng_door_maatregel_verlaging_door_maatregel_id) REFERENCES verlaging_door_maatregel (inkomstencomponent_id);
+-- uitkering_heeft_verlaging_door_maatregel (0..* to 1..1, Connector_ID: 11677)
 
-ALTER TABLE STAGE ADD CONSTRAINT FK_STAGE_STAGE_HEEFT_VERGOEDING_IN_NATURA FOREIGN KEY (STAGE_HEEFT_VERGOEDING_IN_NATURA_VERGOEDING_IN_NATURA_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- STAGE_HEEFT_VERGOEDING_IN_NATURA (0..* to 1..1, Connector_ID: 883)
+ALTER TABLE stage ADD CONSTRAINT fk_stage_stage_heeft_vergoeding_in_natura FOREIGN KEY (stage_heeft_vergoeding_in_natura_vergoeding_in_natura_id) REFERENCES vergoeding_in_natura (inkomstencomponent_id);
+-- stage_heeft_vergoeding_in_natura (0..* to 1..1, Connector_ID: 11681)
 
-ALTER TABLE STAGE ADD CONSTRAINT FK_STAGE_STAGE_HEEFT_REISKOSTENVERGOEDING FOREIGN KEY (STAGE_HEEFT_REISKOSTENVERGOEDING_REISKOSTENVERGOEDING_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- STAGE_HEEFT_REISKOSTENVERGOEDING (0..* to 1..1, Connector_ID: 886)
+ALTER TABLE stage ADD CONSTRAINT fk_stage_stage_heeft_reiskostenvergoeding FOREIGN KEY (stage_heeft_reiskostenvergoeding_reiskostenvergoeding_id) REFERENCES reiskostenvergoeding (inkomstencomponent_id);
+-- stage_heeft_reiskostenvergoeding (0..* to 1..1, Connector_ID: 11684)
 
-ALTER TABLE PENSIOEN ADD CONSTRAINT FK_PENSIOEN_PENSIOEN_HEEFT_VAKANTIEGELD FOREIGN KEY (PENSIOEN_HEEFT_VAKANTIEGELD_VAKANTIEGELD_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- PENSIOEN_HEEFT_VAKANTIEGELD (0..* to 1..1, Connector_ID: 890)
+ALTER TABLE pensioen ADD CONSTRAINT fk_pensioen_pensioen_heeft_vakantiegeld FOREIGN KEY (pensioen_heeft_vakantiegeld_vakantiegeld_id) REFERENCES vakantiegeld (inkomstencomponent_id);
+-- pensioen_heeft_vakantiegeld (0..* to 1..1, Connector_ID: 11688)
 
-ALTER TABLE STAGE ADD CONSTRAINT FK_STAGE_STAGE_HEEFT_ONKOSTENVERGOEDING FOREIGN KEY (STAGE_HEEFT_ONKOSTENVERGOEDING_ONKOSTENVERGOEDING_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- STAGE_HEEFT_ONKOSTENVERGOEDING (0..* to 1..1, Connector_ID: 892)
+ALTER TABLE stage ADD CONSTRAINT fk_stage_stage_heeft_onkostenvergoeding FOREIGN KEY (stage_heeft_onkostenvergoeding_onkostenvergoeding_id) REFERENCES onkostenvergoeding (inkomstencomponent_id);
+-- stage_heeft_onkostenvergoeding (0..* to 1..1, Connector_ID: 11690)
 
-ALTER TABLE ONDERHOUDSVERHOUDING ADD CONSTRAINT FK_ONDERHOUDSVERHOUDING_ONDERHOUDSVERHOUDING_BEVAT_ONDERHOUDSPLICHT FOREIGN KEY (ONDERHOUDSVERHOUDING_BEVAT_ONDERHOUDSPLICHT_ONDERHOUDSPLICHT_ID) REFERENCES ONDERHOUDSPLICHT (ONDERHOUDSPLICHT_ID);
--- ONDERHOUDSVERHOUDING_BEVAT_ONDERHOUDSPLICHT (0..* to 1..1, Connector_ID: 894)
+ALTER TABLE onderhoudsverhouding ADD CONSTRAINT fk_ondrhdsvrhdng_onderhoudsverhouding_bevat_onderhoudsplicht FOREIGN KEY (onderhoudsverhouding_bevat_onderhoudsplicht_onderhoudsplicht_id) REFERENCES onderhoudsplicht (onderhoudsplicht_id);
+-- onderhoudsverhouding_bevat_onderhoudsplicht (0..* to 1..1, Connector_ID: 11692)
 
-ALTER TABLE STAGE ADD CONSTRAINT FK_STAGE_STAGE_HEEFT_MAALTIJDVERGOEDING FOREIGN KEY (STAGE_HEEFT_MAALTIJDVERGOEDING_MAALTIJDVERGOEDING_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- STAGE_HEEFT_MAALTIJDVERGOEDING (0..* to 1..1, Connector_ID: 895)
+ALTER TABLE stage ADD CONSTRAINT fk_stage_stage_heeft_maaltijdvergoeding FOREIGN KEY (stage_heeft_maaltijdvergoeding_maaltijdvergoeding_id) REFERENCES maaltijdvergoeding (inkomstencomponent_id);
+-- stage_heeft_maaltijdvergoeding (0..* to 1..1, Connector_ID: 11693)
 
-ALTER TABLE UITKERING ADD CONSTRAINT FK_UITKERING_UITKERING_HEEFT_LOONBESLAG FOREIGN KEY (UITKERING_HEEFT_LOONBESLAG_LOONBESLAG_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- UITKERING_HEEFT_LOONBESLAG (0..* to 1..1, Connector_ID: 897)
+ALTER TABLE uitkering ADD CONSTRAINT fk_uitkering_uitkering_heeft_loonbeslag FOREIGN KEY (uitkering_heeft_loonbeslag_loonbeslag_id) REFERENCES loonbeslag (inkomstencomponent_id);
+-- uitkering_heeft_loonbeslag (0..* to 1..1, Connector_ID: 11695)
 
-ALTER TABLE PENSIOEN ADD CONSTRAINT FK_PENSIOEN_PENSIOEN_HEEFT_LOONBESLAG FOREIGN KEY (PENSIOEN_HEEFT_LOONBESLAG_LOONBESLAG_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- PENSIOEN_HEEFT_LOONBESLAG (0..* to 1..1, Connector_ID: 898)
+ALTER TABLE pensioen ADD CONSTRAINT fk_pensioen_pensioen_heeft_loonbeslag FOREIGN KEY (pensioen_heeft_loonbeslag_loonbeslag_id) REFERENCES loonbeslag (inkomstencomponent_id);
+-- pensioen_heeft_loonbeslag (0..* to 1..1, Connector_ID: 11696)
 
-ALTER TABLE INKOMSTENVERHOUDING ADD CONSTRAINT FK_INKOMSTENVERHOUDING_INKOMSTENVERHOUDING_BEVAT_PRIMAIR_INKOMSTENCOMPONENT FOREIGN KEY (INKOMSTENVERHOUDING_BEVAT_PRIMAIR_INKOMSTENCOMPONENT_PRIMAIR_INKOMSTENCOMPONENT_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- INKOMSTENVERHOUDING_BEVAT_PRIMAIR_INKOMSTENCOMPONENT (1..* to 0..1, Connector_ID: 901)
+ALTER TABLE inkomstenverhouding ADD CONSTRAINT fk_inkmstnvrhdng_inkmstnvrhdng_bevat_primair_inkomstencomponent FOREIGN KEY (inkmstnvrhdng_bevat_prmr_inkmstncmpnnt_primair_inkmstncmpnnt_id) REFERENCES primair_inkomstencomponent (inkomstencomponent_id);
+-- inkomstenverhouding_bevat_primair_inkomstencomponent (1..* to 0..1, Connector_ID: 11699)
 
-ALTER TABLE DRAAGKRACHT ADD CONSTRAINT FK_DRAAGKRACHT_DRAAGKRACHT_HEEFT_DRAAGKRACHTREGIME FOREIGN KEY (DRAAGKRACHT_HEEFT_DRAAGKRACHTREGIME_DRAAGKRACHTREGIME_ID) REFERENCES DRAAGKRACHTREGIME (DRAAGKRACHTREGIME_ID);
--- DRAAGKRACHT_HEEFT_DRAAGKRACHTREGIME (1..* to 1..1, Connector_ID: 906)
+ALTER TABLE draagkracht ADD CONSTRAINT fk_draagkracht_draagkracht_heeft_draagkrachtregime FOREIGN KEY (draagkracht_heeft_draagkrachtregime_draagkrachtregime_id) REFERENCES draagkrachtregime (draagkrachtregime_id);
+-- draagkracht_heeft_draagkrachtregime (1..* to 1..1, Connector_ID: 11704)
 
-ALTER TABLE BETAALD_WERK ADD CONSTRAINT FK_BETAALD_WERK_BETAALD_WERK_HEEFT_MAALTIJDVERGOEDING FOREIGN KEY (BETAALD_WERK_HEEFT_MAALTIJDVERGOEDING_MAALTIJDVERGOEDING_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- BETAALD_WERK_HEEFT_MAALTIJDVERGOEDING (0..* to 1..1, Connector_ID: 908)
+ALTER TABLE betaald_werk ADD CONSTRAINT fk_betaald_werk_betaald_werk_heeft_maaltijdvergoeding FOREIGN KEY (betaald_werk_heeft_maaltijdvergoeding_maaltijdvergoeding_id) REFERENCES maaltijdvergoeding (inkomstencomponent_id);
+-- betaald_werk_heeft_maaltijdvergoeding (0..* to 1..1, Connector_ID: 11706)
 
-ALTER TABLE BETAALD_WERK ADD CONSTRAINT FK_BETAALD_WERK_BETAALD_WERK_HEEFT_DERTIENDE_MAAND_EINDEJAARSUITKERING FOREIGN KEY (BETAALD_WERK_HEEFT_DERTIENDE_MAAND_EINDEJAARSUITKERING_DERTIENDE_MAAND_EINDEJAARSUITKERING_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- BETAALD_WERK_HEEFT_DERTIENDE_MAAND_EINDEJAARSUITKERING (0..* to 1..1, Connector_ID: 909)
+ALTER TABLE betaald_werk ADD CONSTRAINT fk_betaald_werk_betaald_werk_heeft_dertiende_maand_endjrstkrng FOREIGN KEY (btld_werk_hft_drtnd_mnd_endjrstkrng_drtnd_maand_endjrstkrng_id) REFERENCES dertiende_maand_eindejaarsuitkering (inkomstencomponent_id);
+-- betaald_werk_heeft_dertiende_maand_eindejaarsuitkering (0..* to 1..1, Connector_ID: 11707)
 
-ALTER TABLE BETAALD_WERK ADD CONSTRAINT FK_BETAALD_WERK_BETAALD_WERK_HEEFT_REISKOSTENVERGOEDING FOREIGN KEY (BETAALD_WERK_HEEFT_REISKOSTENVERGOEDING_REISKOSTENVERGOEDING_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- BETAALD_WERK_HEEFT_REISKOSTENVERGOEDING (0..* to 1..1, Connector_ID: 910)
+ALTER TABLE betaald_werk ADD CONSTRAINT fk_betaald_werk_betaald_werk_heeft_reiskostenvergoeding FOREIGN KEY (betaald_werk_heeft_reiskostenvergoeding_reiskostenvergoeding_id) REFERENCES reiskostenvergoeding (inkomstencomponent_id);
+-- betaald_werk_heeft_reiskostenvergoeding (0..* to 1..1, Connector_ID: 11708)
 
-ALTER TABLE BETAALD_WERK ADD CONSTRAINT FK_BETAALD_WERK_BETAALD_WERK_HEEFT_ONKOSTENVERGOEDING FOREIGN KEY (BETAALD_WERK_HEEFT_ONKOSTENVERGOEDING_ONKOSTENVERGOEDING_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- BETAALD_WERK_HEEFT_ONKOSTENVERGOEDING (0..* to 1..1, Connector_ID: 911)
+ALTER TABLE betaald_werk ADD CONSTRAINT fk_betaald_werk_betaald_werk_heeft_onkostenvergoeding FOREIGN KEY (betaald_werk_heeft_onkostenvergoeding_onkostenvergoeding_id) REFERENCES onkostenvergoeding (inkomstencomponent_id);
+-- betaald_werk_heeft_onkostenvergoeding (0..* to 1..1, Connector_ID: 11709)
 
-ALTER TABLE BETAALD_WERK ADD CONSTRAINT FK_BETAALD_WERK_BETAALD_WERK_HEEFT_LOONBESLAG FOREIGN KEY (BETAALD_WERK_HEEFT_LOONBESLAG_LOONBESLAG_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- BETAALD_WERK_HEEFT_LOONBESLAG (0..* to 1..1, Connector_ID: 912)
+ALTER TABLE betaald_werk ADD CONSTRAINT fk_betaald_werk_betaald_werk_heeft_loonbeslag FOREIGN KEY (betaald_werk_heeft_loonbeslag_loonbeslag_id) REFERENCES loonbeslag (inkomstencomponent_id);
+-- betaald_werk_heeft_loonbeslag (0..* to 1..1, Connector_ID: 11710)
 
-ALTER TABLE BETAALD_WERK ADD CONSTRAINT FK_BETAALD_WERK_BETAALD_WERK_HEEFT_HEFFINGSKORTING FOREIGN KEY (BETAALD_WERK_HEEFT_HEFFINGSKORTING_HEFFINGSKORTING_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- BETAALD_WERK_HEEFT_HEFFINGSKORTING (0..* to 1..1, Connector_ID: 913)
+ALTER TABLE betaald_werk ADD CONSTRAINT fk_betaald_werk_betaald_werk_heeft_heffingskorting FOREIGN KEY (betaald_werk_heeft_heffingskorting_heffingskorting_id) REFERENCES heffingskorting (inkomstencomponent_id);
+-- betaald_werk_heeft_heffingskorting (0..* to 1..1, Connector_ID: 11711)
 
-ALTER TABLE BETAALD_WERK ADD CONSTRAINT FK_BETAALD_WERK_BETAALD_WERK_HEEFT_VAKANTIEGELD FOREIGN KEY (BETAALD_WERK_HEEFT_VAKANTIEGELD_VAKANTIEGELD_ID) REFERENCES INKOMSTENCOMPONENT (INKOMSTENCOMPONENT_ID);
--- BETAALD_WERK_HEEFT_VAKANTIEGELD (0..* to 1..1, Connector_ID: 914)
+ALTER TABLE betaald_werk ADD CONSTRAINT fk_betaald_werk_betaald_werk_heeft_vakantiegeld FOREIGN KEY (betaald_werk_heeft_vakantiegeld_vakantiegeld_id) REFERENCES vakantiegeld (inkomstencomponent_id);
+-- betaald_werk_heeft_vakantiegeld (0..* to 1..1, Connector_ID: 11712)
 

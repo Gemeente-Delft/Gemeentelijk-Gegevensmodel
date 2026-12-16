@@ -1,0 +1,283 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Meldingen Graafwerkzaamheden",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Meldingen Graafwerkzaamheden",
+  "$defs": {
+    "Grondbeheerder": {
+      "title": "Grondbeheerder",
+      "description": "Beheerder van grondgrondbeheer., oplossing voor duurzaam landbeheer en voedselproductie",
+      "type": "object",
+      "properties": {}
+    },
+    "MOORMelding": {
+      "title": "MOORMelding",
+      "description": "Meldingsproces rondom werkzaamheden aan kabels en leidingen.",
+      "type": "object",
+      "properties": {
+        "datumAanmelding": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "wegbeheerder": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "adresaanduiding": {
+          "type": "string"
+        },
+        "starttijd": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "eindtijd": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "datumGoedkeuring": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "publiceren": {
+          "type": "boolean"
+        },
+        "goedgekeurd": {
+          "type": "boolean"
+        },
+        "herstelwerkzaamhedenVereist": {
+          "type": "boolean"
+        },
+        "omschrijvingHerstelwerkzaamheden": {
+          "type": "string"
+        }
+      }
+    },
+    "Omgevingsvergunning": {
+      "title": "Omgevingsvergunning",
+      "description": "Vergunning als bedoeld in afdeling 5.1 van de Omgevingswet",
+      "type": "object",
+      "properties": {}
+    },
+    "Opbreking": {
+      "title": "Opbreking",
+      "description": "Vorm van wegwerkzaamheid",
+      "type": "object",
+      "properties": {}
+    },
+    "ProcesVerbaalMOORMelding": {
+      "title": "ProcesVerbaalMOORMelding",
+      "description": "Officieel op papier gesteld verslag met betrekking tot heen MOOR-melding",
+      "type": "object",
+      "properties": {
+        "datum": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "goedkeuring": {
+          "type": "boolean"
+        },
+        "opmerkingen": {
+          "type": "string"
+        }
+      }
+    },
+    "UitvoerderGraafwerkzaamheden": {
+      "title": "UitvoerderGraafwerkzaamheden",
+      "description": "Degene die op de bouwlocatie van een project de leiding heeft met betrekking tot de graafwerkzaamheden",
+      "type": "object",
+      "properties": {}
+    },
+    "Leverancier": {
+      "title": "Leverancier",
+      "description": "Een niet-natuurlijk persoon die een product of dienst levert aan de organisatie",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Document": {
+      "title": "Document",
+      "description": "Geheel van gegevens met een eigen identiteit ongeacht zijn vorm, met de bijbehorende metadata ontvangen of opgemaakt door een natuurlijke en/of rechtspersoon bij de uitvoering van taken, zijnde een ENKELVOUDIG DOCUMENT of een SAMENGESTELD DOCUMENT.",
+      "type": "object",
+      "properties": {
+        "documentIdentificatie": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">Een binnen een gegeven context ondubbelzinnige referentie naar het document.</font>\n<font color=\"#610e6a\">Bijvoorbeeld potsregistratienummer</font>"
+        },
+        "datumCreatieDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een datum of een gebeurtenis in de levenscyclus van het document.</font>"
+        },
+        "datumOntvangstdocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het DOCUMENT ontvangen is.</font>"
+        },
+        "documentTitel": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De naam waaronder het document formeel bekend is.</font>"
+        },
+        "documentBeschrijving": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een generieke beschrijving van de inhoud van het document.</font>"
+        },
+        "datumVerzendingDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het DOCUMENT verzonden is.</font>"
+        },
+        "vertrouwelijkAanduiding": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Aanduiding van de mate waarin het DOCUMENT voor de openbaarheid bestemd is.</font>"
+        },
+        "documentAuteur": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De persoon of organisatie die in de eerste plaats verantwoordelijk is voor het creëren van de inhoud van het document.</font>"
+        }
+      }
+    },
+    "Medewerker": {
+      "title": "Medewerker",
+      "description": "Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID.",
+      "type": "object",
+      "properties": {
+        "medewerkerIdentificatie": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "<font color=\"#610e6a\">Een korte unieke aanduiding van de medewerker.</font>"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De achternaam zoals de medewerker die in het dagelijkse verkeer gebruikt.</font>"
+        },
+        "datumUitDienst": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een aanduiding van de datum waarop de arbeidsplaatsvervulling eindigt.</font>"
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "<font color=\"#610e6a\">Elektronisch postadres waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "functie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De aanduiding van de taken, rechten en plichten die de medewerker heeft of heeft gehad binnen de zaakbehandelende organisatie.</font>"
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Een aanduiding die aangeeft of de persoon een man of een vrouw is, of dat het geslacht nog onbekend is.</font>"
+        },
+        "medewerkerToelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij en/of over de medewerker.</font>"
+        },
+        "roepnaam": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "<font color=\"#610e6a\">Naam waarmee de werknemer wordt aangesproken.</font>"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Telefoonnummer waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "voorletters": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">De verzameling letters die gevormd wordt door de eerste letter van alle in volgorde voorkomende voornamen.</font>"
+        },
+        "voorvoegselAchternaam": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "<font color=\"#610e6a\">Dat deel van de geslachtsnaam dat voorkomt in Tabel 36 (GBA), voorvoegseltabel, en door een spatie van de geslachtsnaam is</font>\n<font color=\"#610e6a\">gescheiden.</font>"
+        },
+        "extern": {
+          "type": "string",
+          "description": "Medewerker is een externe?"
+        },
+        "datumInDienst": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Rechtspersoon": {
+      "title": "Rechtspersoon",
+      "description": "Een NATUURLIJK PERSOON of een NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "adresBinnenland": {
+          "type": "string",
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is."
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 149,
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is in het buitenland."
+        },
+        "rekeningnummer": {
+          "type": "string",
+          "maxLength": 34,
+          "pattern": "^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$",
+          "description": "Het nummer van een Nederlandse bank/girorekening, zoals dat door een bankinstelling als identificator aan een overeenkomst tussen de bank en een of meer subjecten wordt toegekend, op basis waarvan het SUBJECT in de regel financieel communiceert."
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Elektronisch postadres waaronder het subject in de regel bereikbaar is."
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 17,
+          "description": "De unieke identificatie van het SUBJECT"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De benaming van het SUBJECT"
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Bron: Handelsregister"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Telefoonnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "adresCorrespondentie": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "postbus of antwoordnummer"
+        }
+      }
+    }
+  }
+}

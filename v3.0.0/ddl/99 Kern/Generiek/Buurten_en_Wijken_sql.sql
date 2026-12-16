@@ -1,90 +1,90 @@
-CREATE TABLE `GEMEENTE` (
-    `GEMEENTE_ID` INT PRIMARY KEY,
-    `BEGINGELDIGHEID` VARCHAR(255),
-    `DATUMEINDE` DATE,
-    `DATUMINGANG` DATE,
-    `EINDGELDIGHEID` DATE,
-    `GECONSTATEERD` BOOLEAN,
-    `GEMEENTECODE` VARCHAR(255),
-    `GEMEENTENAAM` VARCHAR(80),
-    `GEMEENTENAAM_NEN` VARCHAR(255),
-    `GEOMETRIE` GEOMETRY,
-    `IDENTIFICATIE` VARCHAR(255),
-    `VERSIE` INT
+CREATE TABLE `buurt` (
+    `buurt_id` INT PRIMARY KEY,
+    `begin_geldigheid` DATE,
+    `code` VARCHAR(2),
+    `datum_einde` DATE,
+    `datum_ingang` DATE,
+    `eind_geldigheid` DATE,
+    `geconstateerd` BOOLEAN,
+    `geometrie` GEOMETRY,
+    `identificatie` TEXT,
+    `ligt_in_wijk_id` INT,
+    `naam` VARCHAR(40),
+    `status` VARCHAR(255),
+    `versie` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_GMNT_IS_OVRGGN_IN` (
-    `KP_GMNT_IS_OVRGGN_IN_ID` INT PRIMARY KEY,
-    `IS_OVERGEGAAN_IN_1_ID` INT,
-    `IS_OVERGEGAAN_IN_2_ID` INT
+CREATE TABLE `gemeente` (
+    `gemeente_id` INT PRIMARY KEY,
+    `begin_geldigheid` DATE,
+    `datum_einde` DATE,
+    `datum_ingang` DATE,
+    `eind_geldigheid` DATE,
+    `geconstateerd` BOOLEAN,
+    `gemeentecode` VARCHAR(4),
+    `gemeentenaam` VARCHAR(80),
+    `gemeentenaam_nen` VARCHAR(24),
+    `geometrie` GEOMETRY,
+    `identificatie` TEXT,
+    `versie` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `WOONPLAATS` (
-    `WOONPLAATS_ID` INT PRIMARY KEY,
-    `BEGINGELDIGHEID` VARCHAR(255),
-    `DATUMEINDE` DATE,
-    `DATUMINGANG` DATE,
-    `DOCUMENTDATUM` DATE,
-    `DOCUMENTNUMMER` INT,
-    `EINDGELDIGHEID` DATE,
-    `EINDREGISTRATIE` DATE,
-    `GECONSTATEERD` BOOLEAN,
-    `GEOMETRIE` GEOMETRY,
-    `IDENTIFICATIE` VARCHAR(255),
-    `LIGT_IN_GEMEENTE_ID` INT,
-    `STATUS` VARCHAR(255),
-    `TIJDSTIPACTIEF` DATETIME,
-    `TIJDSTIPREGISTRATIE` DATETIME,
-    `VERSIE` INT,
-    `VOORKOMEN` DATE,
-    `WOONPLAATSNAAM` VARCHAR(80),
-    `WOONPLAATSNAAMNEN` VARCHAR(255)
+CREATE TABLE `kp_gmnt_is_ovrggn_in` (
+    `kp_gmnt_is_ovrggn_in_id` INT PRIMARY KEY,
+    `is_overgegaan_in_1_id` INT,
+    `is_overgegaan_in_2_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BUURT` (
-    `BUURT_ID` INT PRIMARY KEY,
-    `BEGINGELDIGHEID` VARCHAR(255),
-    `CODE` VARCHAR(255),
-    `DATUMEINDE` DATE,
-    `DATUMINGANG` DATE,
-    `EINDGELDIGHEID` DATE,
-    `GECONSTATEERD` BOOLEAN,
-    `GEOMETRIE` GEOMETRY,
-    `IDENTIFICATIE` VARCHAR(255),
-    `LIGT_IN_WIJK_ID` INT,
-    `NAAM` VARCHAR(255),
-    `STATUS` VARCHAR(255),
-    `VERSIE` INT
+CREATE TABLE `wijk` (
+    `wijk_id` INT PRIMARY KEY,
+    `begin_geldigheid` DATE,
+    `datum_einde` DATE,
+    `datum_ingang` DATE,
+    `eind_geldigheid` DATE,
+    `geconstateerd` BOOLEAN,
+    `geometrie` GEOMETRY,
+    `identificatie` TEXT,
+    `ligt_in_woonplaats_id` INT,
+    `status` VARCHAR(255),
+    `versie` INT,
+    `wijkcode` VARCHAR(2),
+    `wijknaam` VARCHAR(40)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `WIJK` (
-    `WIJK_ID` INT PRIMARY KEY,
-    `BEGINGELDIGHEID` VARCHAR(255),
-    `DATUMEINDE` DATE,
-    `DATUMINGANG` DATE,
-    `EINDGELDIGHEID` DATE,
-    `GECONSTATEERD` BOOLEAN,
-    `GEOMETRIE` GEOMETRY,
-    `IDENTIFICATIE` VARCHAR(255),
-    `LIGT_IN_WOONPLAATS_ID` INT,
-    `STATUS` VARCHAR(255),
-    `VERSIE` INT,
-    `WIJKCODE` VARCHAR(255),
-    `WIJKNAAM` VARCHAR(255)
+CREATE TABLE `woonplaats` (
+    `woonplaats_id` INT PRIMARY KEY,
+    `begin_geldigheid` DATE,
+    `datum_einde` DATE,
+    `datum_ingang` DATE,
+    `documentdatum` DATE,
+    `documentnummer` INT,
+    `eind_geldigheid` DATE,
+    `eind_registratie` DATETIME,
+    `geconstateerd` BOOLEAN,
+    `geometrie` GEOMETRY,
+    `identificatie` TEXT,
+    `ligt_in_gemeente_id` INT,
+    `status` VARCHAR(255),
+    `tijdstip_actief` DATETIME,
+    `tijdstip_registratie` DATETIME,
+    `versie` INT,
+    `voorkomen` DATE,
+    `woonplaatsnaam` VARCHAR(80),
+    `woonplaatsnaam_nen` VARCHAR(24)
 ) ENGINE=InnoDB;
 
-ALTER TABLE `KP_GMNT_IS_OVRGGN_IN` ADD CONSTRAINT FK_KP_GMNT_IS_OVRGGN_IN_1 FOREIGN KEY (`IS_OVERGEGAAN_IN_1_ID`) REFERENCES `GEMEENTE` (`GEMEENTE_ID`);
--- GEMEENTE (many-to-many junction, Connector_ID: 2233)
+ALTER TABLE `kp_gmnt_is_ovrggn_in` ADD CONSTRAINT fk_kp_gmnt_is_ovrggn_in_1 FOREIGN KEY (`is_overgegaan_in_1_id`) REFERENCES `gemeente` (`gemeente_id`);
+-- gemeente (many-to-many junction, Connector_ID: 11121)
 
-ALTER TABLE `KP_GMNT_IS_OVRGGN_IN` ADD CONSTRAINT FK_KP_GMNT_IS_OVRGGN_IN_2 FOREIGN KEY (`IS_OVERGEGAAN_IN_2_ID`) REFERENCES `GEMEENTE` (`GEMEENTE_ID`);
--- GEMEENTE (many-to-many junction, Connector_ID: 2233)
+ALTER TABLE `kp_gmnt_is_ovrggn_in` ADD CONSTRAINT fk_kp_gmnt_is_ovrggn_in_2 FOREIGN KEY (`is_overgegaan_in_2_id`) REFERENCES `gemeente` (`gemeente_id`);
+-- gemeente (many-to-many junction, Connector_ID: 11121)
 
-ALTER TABLE `WOONPLAATS` ADD CONSTRAINT FK_WOONPLAATS_LIGT_IN FOREIGN KEY (`LIGT_IN_GEMEENTE_ID`) REFERENCES `GEMEENTE` (`GEMEENTE_ID`);
--- LIGT_IN (1..* to 1.., Connector_ID: 2290)
+ALTER TABLE `wijk` ADD CONSTRAINT fk_wijk_ligt_in FOREIGN KEY (`ligt_in_woonplaats_id`) REFERENCES `woonplaats` (`woonplaats_id`);
+-- ligt_in (1..* to 1, Connector_ID: 11097)
 
-ALTER TABLE `WIJK` ADD CONSTRAINT FK_WIJK_LIGT_IN FOREIGN KEY (`LIGT_IN_WOONPLAATS_ID`) REFERENCES `WOONPLAATS` (`WOONPLAATS_ID`);
--- LIGT_IN (1..* to 1, Connector_ID: 2294)
+ALTER TABLE `woonplaats` ADD CONSTRAINT fk_woonplaats_ligt_in FOREIGN KEY (`ligt_in_gemeente_id`) REFERENCES `gemeente` (`gemeente_id`);
+-- ligt_in (1..* to 1.., Connector_ID: 11120)
 
-ALTER TABLE `BUURT` ADD CONSTRAINT FK_BUURT_LIGT_IN FOREIGN KEY (`LIGT_IN_WIJK_ID`) REFERENCES `WIJK` (`WIJK_ID`);
--- LIGT_IN (1..* to 1, Connector_ID: 2297)
+ALTER TABLE `buurt` ADD CONSTRAINT fk_buurt_ligt_in FOREIGN KEY (`ligt_in_wijk_id`) REFERENCES `wijk` (`wijk_id`);
+-- ligt_in (1..* to 1, Connector_ID: 11126)
 

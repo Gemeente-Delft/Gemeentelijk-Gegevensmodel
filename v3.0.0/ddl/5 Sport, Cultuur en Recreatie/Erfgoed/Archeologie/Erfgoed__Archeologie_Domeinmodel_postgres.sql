@@ -1,302 +1,302 @@
-CREATE TABLE ARTEFACTSOORT (
-    ARTEFACTSOORT_ID INTEGER PRIMARY KEY,
-    CODE VARCHAR(255),
-    NAAM VARCHAR(200),
-    OMSCHRIJVING TEXT
+CREATE TABLE artefactsoort (
+    artefactsoort_id INTEGER PRIMARY KEY,
+    code VARCHAR(8),
+    naam VARCHAR(200),
+    omschrijving TEXT
 );
 
-CREATE TABLE VONDST (
-    VONDST_ID INTEGER PRIMARY KEY,
-    BEVAT_ARTEFACT_ID INTEGER,
-    DATUM DATE,
-    KEY VARCHAR(255),
-    KEYVULLING VARCHAR(255),
-    OMSCHRIJVING TEXT,
-    OMSTANDIGHEDEN TEXT,
-    PROJECTCD VARCHAR(20),
-    PUTNUMMER VARCHAR(20),
-    SPOORNUMMER VARCHAR(20),
-    VLAKNUMMER VARCHAR(20),
-    VONDSTNUMMER VARCHAR(20),
-    VULLINGNUMMER VARCHAR(20),
-    XCOORDINAAT INTEGER,
-    YCOORDINAAT INTEGER
+CREATE TABLE document (
+    document_id INTEGER PRIMARY KEY,
+    datum_creatie_document DATE,
+    datum_ontvangstdocument DATE,
+    datum_verzending_document DATE,
+    document_auteur VARCHAR(200),
+    document_beschrijving VARCHAR(1000),
+    document_identificatie VARCHAR(40),
+    document_titel VARCHAR(200),
+    vertrouwelijk_aanduiding VARCHAR(20)
 );
 
-CREATE TABLE DOCUMENT (
-    DOCUMENT_ID INTEGER PRIMARY KEY,
-    COCUMENTBESCHRIJVING VARCHAR(255),
-    DATUMCREATIEDOCUMENT DATE,
-    DATUMONTVANGSTDOCUMENT DATE,
-    DATUMVERZENDINGDOCUMENT DATE,
-    DOCUMENTAUTEUR VARCHAR(200),
-    DOCUMENTIDENTIFICATIE VARCHAR(255),
-    DOCUMENTTITEL VARCHAR(200),
-    VERTROUWELIJKAANDUIDING VARCHAR(20)
+CREATE TABLE kaart (
+    kaart_id INTEGER PRIMARY KEY,
+    content BYTEA,
+    naam VARCHAR(200),
+    omschrijving TEXT
 );
 
-CREATE TABLE PUT (
-    PUT_ID INTEGER PRIMARY KEY,
-    HEEFT_VLAK_ID INTEGER,
-    KEY VARCHAR(255),
-    PROJECTCD VARCHAR(255),
-    PUTNUMMER VARCHAR(255)
+CREATE TABLE locatie (
+    locatie_id INTEGER PRIMARY KEY,
+    locatie_punt GEOMETRY
 );
 
-CREATE TABLE PROJECT (
-    PROJECT_ID INTEGER PRIMARY KEY,
-    COORDINATEN GEOMETRY,
-    DATUMEINDE DATE,
-    DATUMSTART DATE,
-    HEEFT_ARCHEOLOGIEBESLUIT_ID INTEGER,
-    HEEFT_BORING_ID INTEGER,
-    HEEFT_PUT_ID INTEGER,
-    JAARTOT VARCHAR(255),
-    JAARVAN VARCHAR(255),
-    LOCATIE VARCHAR(255),
-    NAAM VARCHAR(80),
-    NAAMCODE VARCHAR(255),
-    PROJECTCD VARCHAR(255),
-    TOPONIEM VARCHAR(80),
-    TREFWOORDEN VARCHAR(255),
-    VASTLEGGING_DOCUMENT_ID INTEGER
+CREATE TABLE stelling (
+    stelling_id INTEGER PRIMARY KEY,
+    inhoud TEXT,
+    stellingcode VARCHAR(2)
 );
 
-CREATE TABLE KP_PRJCT_LCT (
-    KP_PRJCT_LCT_ID INTEGER PRIMARY KEY,
-    PROJECT_ID INTEGER,
-    LOCATIE_ID INTEGER
+CREATE TABLE project (
+    project_id INTEGER PRIMARY KEY,
+    coordinaten GEOMETRY,
+    datum_einde DATE,
+    datum_start DATE,
+    jaar_tot INTEGER,
+    jaar_van INTEGER,
+    locatie GEOMETRY,
+    naam VARCHAR(80),
+    naamcode VARCHAR(40),
+    project_cd VARCHAR(40),
+    toponiem VARCHAR(80),
+    trefwoorden VARCHAR(250),
+    vastlegging_document_id INTEGER
 );
 
-CREATE TABLE KAART (
-    KAART_ID INTEGER PRIMARY KEY,
-    CONTENT VARCHAR(255),
-    NAAM VARCHAR(200),
-    OMSCHRIJVING TEXT
-);
-
-CREATE TABLE BORING (
-    BORING_ID INTEGER PRIMARY KEY
-);
-
-CREATE TABLE VINDPLAATS (
-    VINDPLAATS_ID INTEGER PRIMARY KEY,
-    AARD VARCHAR(20),
-    BEGINDATERING VARCHAR(255),
-    BESCHRIJVING TEXT,
-    BIBLIOGRAFIE VARCHAR(200),
-    DATERING VARCHAR(255),
-    DEPOT VARCHAR(255),
-    DOCUMENTATIE VARCHAR(200),
-    EINDDATERING DATE,
-    GEMEENTE VARCHAR(255),
-    HOORT_BIJ_PROJECT_ID INTEGER,
-    LOCATIE VARCHAR(255),
-    MOBILIA VARCHAR(255),
-    ONDERZOEK TEXT,
-    PROJECTCODE VARCHAR(20),
-    VINDPLAATSOMSCHRIJVING VARCHAR(255)
-);
-
-CREATE TABLE LOCATIE (
-    LOCATIE_ID INTEGER PRIMARY KEY,
-    LOCATIEPUNT VARCHAR(255)
-);
-
-CREATE TABLE ARCHEOLOGIEBESLUIT (
-    ARCHEOLOGIEBESLUIT_ID INTEGER PRIMARY KEY
-);
-
-CREATE TABLE VULLING (
-    VULLING_ID INTEGER PRIMARY KEY,
-    GRONDSOORT VARCHAR(80),
-    HEEFT_VONDST_ID INTEGER,
-    KEY VARCHAR(255),
-    KEYSPOOR VARCHAR(255),
-    KLEUR VARCHAR(80),
-    PROJECTCD VARCHAR(20),
-    PUTNUMMER VARCHAR(20),
-    SPOORNUMMER VARCHAR(20),
-    STRUCTUUR VARCHAR(80),
-    VLAKNUMMER VARCHAR(20),
-    VULLINGNUMMER VARCHAR(20)
-);
-
-CREATE TABLE VLAK (
-    VLAK_ID INTEGER PRIMARY KEY,
-    DIEPTETOT VARCHAR(255),
-    DIEPTEVAN VARCHAR(255),
-    HEEFT_SPOOR_ID INTEGER,
-    KEY VARCHAR(255),
-    KEYPUT VARCHAR(255),
-    PROJECTCD VARCHAR(20),
-    PUTNUMMER VARCHAR(20),
-    VLAKNUMMER VARCHAR(20)
-);
-
-CREATE TABLE MAGAZIJNPLAATSING (
-    MAGAZIJNPLAATSING_ID INTEGER PRIMARY KEY,
-    BESCHRIJVING TEXT,
-    DATUMGEPLAATST DATE,
-    HERKOMST VARCHAR(255),
-    HOORT_BIJ_PROJECT_ID INTEGER,
-    KEY VARCHAR(255),
-    KEYDOOS VARCHAR(255),
-    KEYMAGAZIJNLOCATIE VARCHAR(255),
-    PROJECTCD VARCHAR(255),
-    STAAT_OP_MAGAZIJNLOCATIE_ID INTEGER,
-    UITGELEEND BOOLEAN,
-    ZIT_IN_DOOS_ID INTEGER
-);
-
-CREATE TABLE ARTEFACT (
-    ARTEFACT_ID INTEGER PRIMARY KEY,
-    ARTEFECTNUMMER VARCHAR(20),
-    BESCHRIJVING TEXT,
-    CONSERVEREN BOOLEAN,
-    DATERING VARCHAR(255),
-    DATERINGCOMPLEX VARCHAR(20),
-    DETERMINATIENIVEAU VARCHAR(255),
-    DIANUMMER VARCHAR(200),
-    DOOSNUMMER VARCHAR(255),
-    EXPOSABEL BOOLEAN,
-    FOTONUMMER VARCHAR(200),
-    FUNCTIE VARCHAR(80),
-    HERKOMST VARCHAR(80),
-    IS_VAN_SOORT_ARTEFACTSOORT_ID INTEGER,
-    KEY VARCHAR(255),
-    KEYDOOS VARCHAR(255),
-    KEYMAGAZIJNPLAATSING VARCHAR(255),
-    KEYPUT VARCHAR(255),
-    KEYVONDST VARCHAR(255),
-    LITERATUUR VARCHAR(200),
-    MATEN VARCHAR(80),
-    NAAM VARCHAR(255),
-    OPMERKINGEN TEXT,
-    ORIGINE VARCHAR(80),
-    PROJECTCD VARCHAR(20),
-    PUTNUMMER VARCHAR(20),
-    RESTAURATIEWENSELIJK BOOLEAN,
-    TEKENINGNUMMER VARCHAR(200),
-    TYPE VARCHAR(80),
-    VINDBAAR_OP_MAGAZIJNPLAATSING_ID INTEGER,
-    VONDSTNUMMER VARCHAR(20),
-    ZIT_IN_DOOS_ID INTEGER
-);
-
-CREATE TABLE SPOOR (
-    SPOOR_ID INTEGER PRIMARY KEY,
-    AARD VARCHAR(80),
-    BESCHRIJVING TEXT,
-    DATERING VARCHAR(20),
-    DATUM DATE,
-    HEEFT_VULLING_ID INTEGER,
-    HOOGTEBOVEN VARCHAR(20),
-    HOOGTEONDER VARCHAR(20),
-    KEY VARCHAR(255),
-    KEYVLAK VARCHAR(255),
-    PROJECTCD VARCHAR(255),
-    PUTNUMMER VARCHAR(255),
-    SPOORNUMMER VARCHAR(255),
-    VLAKNUMMER VARCHAR(255),
-    VORM VARCHAR(20)
-);
-
-CREATE TABLE MAGAZIJNLOCATIE (
-    MAGAZIJNLOCATIE_ID INTEGER PRIMARY KEY,
+CREATE TABLE magazijnlocatie (
+    magazijnlocatie_id INTEGER PRIMARY KEY,
+    heeft_stelling_id INTEGER,
     KEY VARCHAR(20),
-    STELLING VARCHAR(255),
-    VAKNUMMER VARCHAR(255),
-    VOLGLETTER VARCHAR(255)
+    stelling VARCHAR(8),
+    vaknummer VARCHAR(8),
+    volgletter VARCHAR(8)
 );
 
-CREATE TABLE STELLING (
-    STELLING_ID INTEGER PRIMARY KEY,
-    HEEFT_MAGAZIJNLOCATIE_ID INTEGER,
-    INHOUD TEXT,
-    STELLINGCODE VARCHAR(255)
+CREATE TABLE archeologiebesluit (
+    archeologiebesluit_id INTEGER PRIMARY KEY,
+    heeft_project_id INTEGER
 );
 
-CREATE TABLE DOOS (
-    DOOS_ID INTEGER PRIMARY KEY,
-    DOOSNUMMER VARCHAR(255),
-    HERKOMST VARCHAR(200),
-    INHOUD TEXT,
-    KEY VARCHAR(255),
-    KEYMAGAZIJNLOCATIE VARCHAR(255),
-    PROJECTCD VARCHAR(255),
-    STAAT_OP_MAGAZIJNLOCATIE_ID INTEGER
+CREATE TABLE boring (
+    boring_id INTEGER PRIMARY KEY,
+    heeft_project_id INTEGER
 );
 
-CREATE TABLE KP_PUT_LCT (
-    KP_PUT_LCT_ID INTEGER PRIMARY KEY,
-    PUT_ID INTEGER,
-    LOCATIE_ID INTEGER
+CREATE TABLE kp_prjct_lct (
+    kp_prjct_lct_id INTEGER PRIMARY KEY,
+    project_id INTEGER,
+    locatie_id INTEGER
 );
 
-ALTER TABLE KP_PRJCT_LCT ADD CONSTRAINT FK_KP_PRJCT_LCT_1 FOREIGN KEY (PROJECT_ID) REFERENCES PROJECT (PROJECT_ID);
--- PROJECT (many-to-many junction, Connector_ID: 1195)
+CREATE TABLE put (
+    put_id INTEGER PRIMARY KEY,
+    heeft_project_id INTEGER,
+    KEY VARCHAR(40),
+    project_cd VARCHAR(40),
+    putnummer VARCHAR(40)
+);
 
-ALTER TABLE KP_PRJCT_LCT ADD CONSTRAINT FK_KP_PRJCT_LCT_2 FOREIGN KEY (LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- LOCATIE (many-to-many junction, Connector_ID: 1195)
+CREATE TABLE vindplaats (
+    vindplaats_id INTEGER PRIMARY KEY,
+    aard VARCHAR(20),
+    begindatering VARCHAR(40),
+    beschrijving TEXT,
+    bibliografie VARCHAR(200),
+    datering VARCHAR(40),
+    depot VARCHAR(40),
+    documentatie VARCHAR(200),
+    einddatering VARCHAR(40),
+    gemeente VARCHAR(40),
+    hoort_bij_project_id INTEGER,
+    locatie GEOMETRY,
+    mobilia VARCHAR(40),
+    onderzoek TEXT,
+    projectcode VARCHAR(20),
+    vindplaats_omschrijving VARCHAR(40)
+);
 
-ALTER TABLE KP_PUT_LCT ADD CONSTRAINT FK_KP_PUT_LCT_1 FOREIGN KEY (PUT_ID) REFERENCES PUT (PUT_ID);
--- PUT (many-to-many junction, Connector_ID: 1196)
+CREATE TABLE magazijnplaatsing (
+    magazijnplaatsing_id INTEGER PRIMARY KEY,
+    beschrijving TEXT,
+    datum_geplaatst DATE,
+    herkomst VARCHAR(250),
+    hoort_bij_project_id INTEGER,
+    KEY VARCHAR(40),
+    key_doos VARCHAR(40),
+    key_magazijnlocatie VARCHAR(40),
+    project_cd VARCHAR(40),
+    staat_op_magazijnlocatie_id INTEGER,
+    uitgeleend BOOLEAN
+);
 
-ALTER TABLE KP_PUT_LCT ADD CONSTRAINT FK_KP_PUT_LCT_2 FOREIGN KEY (LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- LOCATIE (many-to-many junction, Connector_ID: 1196)
+CREATE TABLE kp_put_lct (
+    kp_put_lct_id INTEGER PRIMARY KEY,
+    put_id INTEGER,
+    locatie_id INTEGER
+);
 
-ALTER TABLE PROJECT ADD CONSTRAINT FK_PROJECT_VASTLEGGING FOREIGN KEY (VASTLEGGING_DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- VASTLEGGING (None to None, Connector_ID: 117)
+CREATE TABLE vlak (
+    vlak_id INTEGER PRIMARY KEY,
+    diepte_tot INTEGER,
+    diepte_van INTEGER,
+    heeft_put_id INTEGER,
+    KEY VARCHAR(40),
+    key_put VARCHAR(40),
+    project_cd VARCHAR(20),
+    putnummer VARCHAR(20),
+    vlaknummer VARCHAR(20)
+);
 
-ALTER TABLE VULLING ADD CONSTRAINT FK_VULLING_HEEFT FOREIGN KEY (HEEFT_VONDST_ID) REFERENCES VONDST (VONDST_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1186)
+CREATE TABLE doos (
+    doos_id INTEGER PRIMARY KEY,
+    doosnummer VARCHAR(40),
+    herkomst VARCHAR(200),
+    inhoud TEXT,
+    KEY VARCHAR(40),
+    key_magazijnlocatie VARCHAR(40),
+    project_cd VARCHAR(40),
+    staat_op_magazijnlocatie_id INTEGER,
+    zit_in_magazijnplaatsing_id INTEGER
+);
 
-ALTER TABLE VLAK ADD CONSTRAINT FK_VLAK_HEEFT FOREIGN KEY (HEEFT_SPOOR_ID) REFERENCES SPOOR (SPOOR_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1187)
+CREATE TABLE spoor (
+    spoor_id INTEGER PRIMARY KEY,
+    aard VARCHAR(80),
+    beschrijving TEXT,
+    datering VARCHAR(20),
+    datum DATE,
+    heeft_vlak_id INTEGER,
+    hoogte_boven VARCHAR(20),
+    hoogte_onder VARCHAR(20),
+    KEY VARCHAR(40),
+    key_vlak VARCHAR(40),
+    project_cd VARCHAR(40),
+    putnummer VARCHAR(40),
+    spoornummer VARCHAR(40),
+    vlaknummer VARCHAR(40),
+    vorm VARCHAR(20)
+);
 
-ALTER TABLE SPOOR ADD CONSTRAINT FK_SPOOR_HEEFT FOREIGN KEY (HEEFT_VULLING_ID) REFERENCES VULLING (VULLING_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1188)
+CREATE TABLE vulling (
+    vulling_id INTEGER PRIMARY KEY,
+    grondsoort VARCHAR(80),
+    heeft_spoor_id INTEGER,
+    KEY VARCHAR(40),
+    key_spoor VARCHAR(40),
+    kleur VARCHAR(80),
+    project_cd VARCHAR(20),
+    putnummer VARCHAR(20),
+    spoornummer VARCHAR(20),
+    structuur VARCHAR(80),
+    vlaknummer VARCHAR(20),
+    vullingnummer VARCHAR(20)
+);
 
-ALTER TABLE PUT ADD CONSTRAINT FK_PUT_HEEFT FOREIGN KEY (HEEFT_VLAK_ID) REFERENCES VLAK (VLAK_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1189)
+CREATE TABLE vondst (
+    vondst_id INTEGER PRIMARY KEY,
+    datum DATE,
+    heeft_vulling_id INTEGER,
+    KEY VARCHAR(40),
+    key_vulling VARCHAR(40),
+    omschrijving TEXT,
+    omstandigheden TEXT,
+    project_cd VARCHAR(20),
+    putnummer VARCHAR(20),
+    spoornummer VARCHAR(20),
+    vlaknummer VARCHAR(20),
+    vondstnummer VARCHAR(20),
+    vullingnummer VARCHAR(20),
+    x_coordinaat INTEGER,
+    y_coordinaat INTEGER
+);
 
-ALTER TABLE VINDPLAATS ADD CONSTRAINT FK_VINDPLAATS_HOORT_BIJ FOREIGN KEY (HOORT_BIJ_PROJECT_ID) REFERENCES PROJECT (PROJECT_ID);
--- HOORT_BIJ (0..1 to 1, Connector_ID: 1190)
+CREATE TABLE artefact (
+    artefact_id INTEGER PRIMARY KEY,
+    artefectnummer VARCHAR(20),
+    beschrijving TEXT,
+    bevat_vondst_id INTEGER,
+    conserveren BOOLEAN,
+    datering VARCHAR(40),
+    datering_complex VARCHAR(20),
+    determinatieniveau VARCHAR(40),
+    dianummer VARCHAR(200),
+    doosnummer VARCHAR(40),
+    exposabel BOOLEAN,
+    fotonummer VARCHAR(200),
+    functie VARCHAR(80),
+    herkomst VARCHAR(80),
+    is_van_soort_artefactsoort_id INTEGER,
+    KEY VARCHAR(40),
+    key_doos VARCHAR(40),
+    key_magazijnplaatsing VARCHAR(40),
+    key_put VARCHAR(40),
+    key_vondst VARCHAR(40),
+    literatuur VARCHAR(200),
+    maten VARCHAR(80),
+    naam VARCHAR(40),
+    opmerkingen TEXT,
+    origine VARCHAR(80),
+    project_cd VARCHAR(20),
+    putnummer VARCHAR(20),
+    restauratie_wenselijk BOOLEAN,
+    tekeningnummer VARCHAR(200),
+    type VARCHAR(80),
+    vindbaar_op_magazijnplaatsing_id INTEGER,
+    vondstnummer VARCHAR(20),
+    zit_in_doos_id INTEGER
+);
 
-ALTER TABLE PROJECT ADD CONSTRAINT FK_PROJECT_HEEFT FOREIGN KEY (HEEFT_PUT_ID) REFERENCES PUT (PUT_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1191)
+ALTER TABLE kp_prjct_lct ADD CONSTRAINT fk_kp_prjct_lct_1 FOREIGN KEY (project_id) REFERENCES project (project_id);
+-- project (many-to-many junction, Connector_ID: 12127)
 
-ALTER TABLE MAGAZIJNPLAATSING ADD CONSTRAINT FK_MAGAZIJNPLAATSING_HOORT_BIJ FOREIGN KEY (HOORT_BIJ_PROJECT_ID) REFERENCES PROJECT (PROJECT_ID);
--- HOORT_BIJ (0..* to 0..1, Connector_ID: 1192)
+ALTER TABLE kp_prjct_lct ADD CONSTRAINT fk_kp_prjct_lct_2 FOREIGN KEY (locatie_id) REFERENCES locatie (locatie_id);
+-- locatie (many-to-many junction, Connector_ID: 12127)
 
-ALTER TABLE STELLING ADD CONSTRAINT FK_STELLING_HEEFT FOREIGN KEY (HEEFT_MAGAZIJNLOCATIE_ID) REFERENCES MAGAZIJNLOCATIE (MAGAZIJNLOCATIE_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1193)
+ALTER TABLE kp_put_lct ADD CONSTRAINT fk_kp_put_lct_1 FOREIGN KEY (put_id) REFERENCES put (put_id);
+-- put (many-to-many junction, Connector_ID: 12128)
 
-ALTER TABLE MAGAZIJNPLAATSING ADD CONSTRAINT FK_MAGAZIJNPLAATSING_STAAT_OP FOREIGN KEY (STAAT_OP_MAGAZIJNLOCATIE_ID) REFERENCES MAGAZIJNLOCATIE (MAGAZIJNLOCATIE_ID);
--- STAAT_OP (0..* to 0..1, Connector_ID: 1194)
+ALTER TABLE kp_put_lct ADD CONSTRAINT fk_kp_put_lct_2 FOREIGN KEY (locatie_id) REFERENCES locatie (locatie_id);
+-- locatie (many-to-many junction, Connector_ID: 12128)
 
-ALTER TABLE MAGAZIJNPLAATSING ADD CONSTRAINT FK_MAGAZIJNPLAATSING_ZIT_IN FOREIGN KEY (ZIT_IN_DOOS_ID) REFERENCES DOOS (DOOS_ID);
--- ZIT_IN (0..1 to 0..*, Connector_ID: 1197)
+ALTER TABLE project ADD CONSTRAINT fk_project_vastlegging FOREIGN KEY (vastlegging_document_id) REFERENCES document (document_id);
+-- vastlegging (None to None, Connector_ID: 10895)
 
-ALTER TABLE DOOS ADD CONSTRAINT FK_DOOS_STAAT_OP FOREIGN KEY (STAAT_OP_MAGAZIJNLOCATIE_ID) REFERENCES MAGAZIJNLOCATIE (MAGAZIJNLOCATIE_ID);
--- STAAT_OP (0..* to 1, Connector_ID: 1198)
+ALTER TABLE vondst ADD CONSTRAINT fk_vondst_heeft FOREIGN KEY (heeft_vulling_id) REFERENCES vulling (vulling_id);
+-- heeft (1 to 0..*, Connector_ID: 12118)
 
-ALTER TABLE PROJECT ADD CONSTRAINT FK_PROJECT_HEEFT_2 FOREIGN KEY (HEEFT_BORING_ID) REFERENCES BORING (BORING_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1199)
+ALTER TABLE spoor ADD CONSTRAINT fk_spoor_heeft FOREIGN KEY (heeft_vlak_id) REFERENCES vlak (vlak_id);
+-- heeft (1 to 0..*, Connector_ID: 12119)
 
-ALTER TABLE VONDST ADD CONSTRAINT FK_VONDST_BEVAT FOREIGN KEY (BEVAT_ARTEFACT_ID) REFERENCES ARTEFACT (ARTEFACT_ID);
--- BEVAT (0..1 to 0..*, Connector_ID: 1200)
+ALTER TABLE vulling ADD CONSTRAINT fk_vulling_heeft FOREIGN KEY (heeft_spoor_id) REFERENCES spoor (spoor_id);
+-- heeft (1 to 0..*, Connector_ID: 12120)
 
-ALTER TABLE ARTEFACT ADD CONSTRAINT FK_ARTEFACT_IS_VAN_SOORT FOREIGN KEY (IS_VAN_SOORT_ARTEFACTSOORT_ID) REFERENCES ARTEFACTSOORT (ARTEFACTSOORT_ID);
--- IS_VAN_SOORT (0..* to 1, Connector_ID: 1201)
+ALTER TABLE vlak ADD CONSTRAINT fk_vlak_heeft FOREIGN KEY (heeft_put_id) REFERENCES put (put_id);
+-- heeft (1 to 0..*, Connector_ID: 12121)
 
-ALTER TABLE ARTEFACT ADD CONSTRAINT FK_ARTEFACT_ZIT_IN FOREIGN KEY (ZIT_IN_DOOS_ID) REFERENCES DOOS (DOOS_ID);
--- ZIT_IN (0..* to 0..1, Connector_ID: 1202)
+ALTER TABLE vindplaats ADD CONSTRAINT fk_vindplaats_hoort_bij FOREIGN KEY (hoort_bij_project_id) REFERENCES project (project_id);
+-- hoort_bij (0..1 to 1, Connector_ID: 12122)
 
-ALTER TABLE ARTEFACT ADD CONSTRAINT FK_ARTEFACT_VINDBAAR_OP FOREIGN KEY (VINDBAAR_OP_MAGAZIJNPLAATSING_ID) REFERENCES MAGAZIJNPLAATSING (MAGAZIJNPLAATSING_ID);
--- VINDBAAR_OP (0..* to 0..1, Connector_ID: 1203)
+ALTER TABLE put ADD CONSTRAINT fk_put_heeft FOREIGN KEY (heeft_project_id) REFERENCES project (project_id);
+-- heeft (1 to 0..*, Connector_ID: 12123)
 
-ALTER TABLE PROJECT ADD CONSTRAINT FK_PROJECT_HEEFT_3 FOREIGN KEY (HEEFT_ARCHEOLOGIEBESLUIT_ID) REFERENCES ARCHEOLOGIEBESLUIT (ARCHEOLOGIEBESLUIT_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1204)
+ALTER TABLE magazijnplaatsing ADD CONSTRAINT fk_magazijnplaatsing_hoort_bij FOREIGN KEY (hoort_bij_project_id) REFERENCES project (project_id);
+-- hoort_bij (0..* to 0..1, Connector_ID: 12124)
+
+ALTER TABLE magazijnlocatie ADD CONSTRAINT fk_magazijnlocatie_heeft FOREIGN KEY (heeft_stelling_id) REFERENCES stelling (stelling_id);
+-- heeft (1 to 0..*, Connector_ID: 12125)
+
+ALTER TABLE magazijnplaatsing ADD CONSTRAINT fk_magazijnplaatsing_staat_op FOREIGN KEY (staat_op_magazijnlocatie_id) REFERENCES magazijnlocatie (magazijnlocatie_id);
+-- staat_op (0..* to 0..1, Connector_ID: 12126)
+
+ALTER TABLE doos ADD CONSTRAINT fk_doos_zit_in FOREIGN KEY (zit_in_magazijnplaatsing_id) REFERENCES magazijnplaatsing (magazijnplaatsing_id);
+-- zit_in (0..1 to 0..*, Connector_ID: 12129)
+
+ALTER TABLE doos ADD CONSTRAINT fk_doos_staat_op FOREIGN KEY (staat_op_magazijnlocatie_id) REFERENCES magazijnlocatie (magazijnlocatie_id);
+-- staat_op (0..* to 1, Connector_ID: 12130)
+
+ALTER TABLE boring ADD CONSTRAINT fk_boring_heeft FOREIGN KEY (heeft_project_id) REFERENCES project (project_id);
+-- heeft (1 to 0..*, Connector_ID: 12131)
+
+ALTER TABLE artefact ADD CONSTRAINT fk_artefact_bevat FOREIGN KEY (bevat_vondst_id) REFERENCES vondst (vondst_id);
+-- bevat (0..1 to 0..*, Connector_ID: 12132)
+
+ALTER TABLE artefact ADD CONSTRAINT fk_artefact_is_van_soort FOREIGN KEY (is_van_soort_artefactsoort_id) REFERENCES artefactsoort (artefactsoort_id);
+-- is_van_soort (0..* to 1, Connector_ID: 12133)
+
+ALTER TABLE artefact ADD CONSTRAINT fk_artefact_zit_in FOREIGN KEY (zit_in_doos_id) REFERENCES doos (doos_id);
+-- zit_in (0..* to 0..1, Connector_ID: 12134)
+
+ALTER TABLE artefact ADD CONSTRAINT fk_artefact_vindbaar_op FOREIGN KEY (vindbaar_op_magazijnplaatsing_id) REFERENCES magazijnplaatsing (magazijnplaatsing_id);
+-- vindbaar_op (0..* to 0..1, Connector_ID: 12135)
+
+ALTER TABLE archeologiebesluit ADD CONSTRAINT fk_archeologiebesluit_heeft FOREIGN KEY (heeft_project_id) REFERENCES project (project_id);
+-- heeft (1 to 0..*, Connector_ID: 12136)
 

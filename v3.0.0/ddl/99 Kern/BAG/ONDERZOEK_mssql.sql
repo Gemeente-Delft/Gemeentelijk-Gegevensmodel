@@ -1,211 +1,211 @@
-CREATE TABLE [WOONPLAATS] (
-    [WOONPLAATS_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDGELDIGHEID] DATE,
-    [EINDREGISTRATIE] DATE,
-    [GECONSTATEERD] BIT,
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [STATUS] VARCHAR(255),
-    [TIJDSTIPACTIEF] DATETIME2,
-    [TIJDSTIPREGISTRATIE] DATETIME2,
-    [VERSIE] INT,
-    [VOORKOMEN] DATE,
-    [WOONPLAATSNAAM] VARCHAR(80),
-    [WOONPLAATSNAAMNEN] VARCHAR(255)
+CREATE TABLE [ligplaats] (
+    [ligplaats_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [eind_geldigheid] DATE,
+    [geconstateerd] BIT,
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(MAX),
+    [status] NVARCHAR(255),
+    [versie] INT
 );
 
-CREATE TABLE [VERBLIJFSOBJECT] (
-    [VERBLIJFSOBJECT_ID] INT PRIMARY KEY,
-    [AANTALKAMERS] VARCHAR(255),
-    [BEGINGELDIGHEID] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDGELDIGHEID] DATE,
-    [GEBRUIKSDOEL] VARCHAR(255),
-    [GECONSTATEERD] BIT,
-    [GEOMETRIE] GEOMETRY,
-    [HOOGSTEBOUWLAAG] VARCHAR(255),
-    [IDENTIFICATIE] VARCHAR(255),
-    [LAAGSTEBOUWLAAG] VARCHAR(255),
-    [ONTSLUITINGVERDIEPING] VARCHAR(255),
-    [OPPERVLAKTE] INT,
-    [SOORTWOONOBJECT] VARCHAR(255),
-    [STATUS] VARCHAR(255),
-    [TOEGANGBOUWLAAG] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [pand] (
+    [pand_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [bruto_inhoud_pand] INT,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATETIME2,
+    [documentnummer] NVARCHAR(MAX),
+    [eind_geldigheid] DATE,
+    [geconstateerd] BIT,
+    [geometrie_bovenaanzicht] GEOMETRY,
+    [geometrie_maaiveld] GEOMETRY,
+    [geometrie_punt] GEOMETRY,
+    [hoogste_bouwlaag] INT,
+    [identificatie] NVARCHAR(MAX),
+    [laagste_bouwlaag] INT,
+    [oorspronkelijk_bouwjaar] INT,
+    [oppervlakte] INT,
+    [relatieve_hoogteligging] INT,
+    [status] NVARCHAR(255),
+    [status_voortgang_bouw] NVARCHAR(255),
+    [versie] INT
 );
 
-CREATE TABLE [STANDPLAATS] (
-    [STANDPLAATS_ID] INT PRIMARY KEY,
-    [DATUM_BEGIN_GELDIGHEID] DATE,
-    [DATUM_EINDE] DATE,
-    [DATUM_EINDE_GELDIGHEID] DATE,
-    [DATUM_INGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [GECONSTATEERD] BIT,
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [STATUS] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [standplaats] (
+    [standplaats_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [eind_geldigheid] DATE,
+    [geconstateerd] BIT,
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(MAX),
+    [status] NVARCHAR(255),
+    [versie] INT
 );
 
-CREATE TABLE [PAND] (
-    [PAND_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [BRUTOINHOUDPAND] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] VARCHAR(255),
-    [EINDGELDIGHEID] DATE,
-    [GECONSTATEERD] BIT,
-    [GEOMETRIEBOVENAANZICHT] GEOMETRY,
-    [GEOMETRIEMAAIVELD] GEOMETRY,
-    [GEOMETRIEPUNT] GEOMETRY,
-    [HOOGSTEBOUWLAAG] VARCHAR(255),
-    [IDENTIFICATIE] VARCHAR(255),
-    [LAAGSTEBOUWLAAG] VARCHAR(255),
-    [OORSPRONKELIJKBOUWJAAR] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255),
-    [RELATIEVEHOOGTELIGGING] VARCHAR(255),
-    [STATUS] VARCHAR(255),
-    [STATUSVOORTGANGBOUW] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [verblijfsobject] (
+    [verblijfsobject_id] INT PRIMARY KEY,
+    [aantal_kamers] INT,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [eind_geldigheid] DATE,
+    [gebruiksdoel] NVARCHAR(255),
+    [geconstateerd] BIT,
+    [geometrie] GEOMETRY,
+    [hoogste_bouwlaag] INT,
+    [identificatie] NVARCHAR(MAX),
+    [laagste_bouwlaag] INT,
+    [ontsluiting_verdieping] NVARCHAR(255),
+    [oppervlakte] INT,
+    [soort_woonobject] NVARCHAR(255),
+    [status] NVARCHAR(255),
+    [toegang_bouwlaag] INT,
+    [versie] INT
 );
 
-CREATE TABLE [LIGPLAATS] (
-    [LIGPLAATS_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDGELDIGHEID] DATE,
-    [GECONSTATEERD] BIT,
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [STATUS] VARCHAR(255),
-    [VERSIE] VARCHAR(255)
+CREATE TABLE [woonplaats] (
+    [woonplaats_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [eind_geldigheid] DATE,
+    [eind_registratie] DATETIME2,
+    [geconstateerd] BIT,
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(MAX),
+    [status] NVARCHAR(255),
+    [tijdstip_actief] DATETIME2,
+    [tijdstip_registratie] DATETIME2,
+    [versie] INT,
+    [voorkomen] DATE,
+    [woonplaatsnaam] NVARCHAR(80),
+    [woonplaatsnaam_nen] NVARCHAR(24)
 );
 
-CREATE TABLE [OPENBARERUIMTE] (
-    [OPENBARERUIMTE_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDGELDIGHEID] DATE,
-    [GECONSTATEERD] BIT,
-    [GEOMETRIE] GEOMETRY,
-    [HUISNUMMERRANGE_EVEN_EN_ONEVEN_NUMMERS] VARCHAR(255),
-    [HUISNUMMERRANGE_EVEN_NUMMERS] VARCHAR(255),
-    [HUISNUMMERRANGE_ONEVEN_NUMMERS] VARCHAR(255),
-    [IDENTIFICATIE] VARCHAR(255),
-    [LABELNAAM] VARCHAR(80),
-    [LIGT_IN_WOONPLAATS_ID] INT,
-    [NAAMOPENBARERUIMTE] VARCHAR(80),
-    [STATUS] VARCHAR(255),
-    [STRAATCODE] VARCHAR(80),
-    [STRAATNAAM] VARCHAR(255),
-    [TYPEOPENBARERUIMTE] VARCHAR(255),
-    [VERSIE] INT,
-    [WEGSEGMENT] VARCHAR(255)
+CREATE TABLE [kp_vrbljfsbjct_pnd] (
+    [kp_vrbljfsbjct_pnd_id] INT PRIMARY KEY,
+    [verblijfsobject_id] INT,
+    [pand_id] INT
 );
 
-CREATE TABLE [KP_VRBLJFSBJCT_PND] (
-    [KP_VRBLJFSBJCT_PND_ID] INT PRIMARY KEY,
-    [VERBLIJFSOBJECT_ID] INT,
-    [PAND_ID] INT
+CREATE TABLE [openbare_ruimte] (
+    [openbare_ruimte_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATETIME2,
+    [documentnummer] INT,
+    [eind_geldigheid] DATE,
+    [geconstateerd] BIT,
+    [geometrie] GEOMETRY,
+    [huisnummerrange_even_en_oneven_nummers] NVARCHAR(11),
+    [huisnummerrange_even_nummers] NVARCHAR(11),
+    [huisnummerrange_oneven_nummers] NVARCHAR(11),
+    [identificatie] NVARCHAR(MAX),
+    [label_naam] NVARCHAR(80),
+    [ligt_in_woonplaats_id] INT,
+    [naam_openbareruimte] NVARCHAR(80),
+    [status] NVARCHAR(255),
+    [straatcode] NVARCHAR(80),
+    [straatnaam] NVARCHAR(24),
+    [type_openbareruimte] NVARCHAR(255),
+    [versie] INT,
+    [wegsegment] GEOMETRY
 );
 
-CREATE TABLE [NUMMERAANDUIDING] (
-    [NUMMERAANDUIDING_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDEGELDIGHEID] DATE,
-    [GECONSTATEERD] BIT,
-    [GEOMETRIE] GEOMETRY,
-    [HUISLETTER] VARCHAR(255),
-    [HUISNUMMER] VARCHAR(255),
-    [HUISNUMMERTOEVOEGING] VARCHAR(255),
-    [IDENTIFICATIE] VARCHAR(255),
-    [LIGT_AAN_OPENBARERUIMTE_ID] INT,
-    [LIGT_IN_WOONPLAATS_ID] INT,
-    [POSTCODE] VARCHAR(255),
-    [STATUS] VARCHAR(255),
-    [TYPEADRESSEERBAAROBJECT] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [nummeraanduiding] (
+    [nummeraanduiding_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [einde_geldigheid] DATE,
+    [geconstateerd] BIT,
+    [geometrie] GEOMETRY,
+    [huisletter] NVARCHAR(1),
+    [huisnummer] INT,
+    [huisnummertoevoeging] NVARCHAR(4),
+    [identificatie] NVARCHAR(MAX),
+    [ligt_aan_openbare_ruimte_id] INT,
+    [ligt_in_woonplaats_id] INT,
+    [postcode] NVARCHAR(6),
+    [status] NVARCHAR(255),
+    [type_adresseerbaar_object] NVARCHAR(255),
+    [versie] INT
 );
 
-CREATE TABLE [ONDERZOEK] (
-    [ONDERZOEK_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMACTUEELTOT] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDGELDIGHEID] DATE,
-    [EINDREGISTRATIE] DATE,
-    [IDENTIFICATIE] VARCHAR(255),
-    [INONDERZOEK] BIT,
-    [KENMERK] VARCHAR(255),
-    [OBJECTIDENTIFICATIE] VARCHAR(255),
-    [OBJECTIDENTIFICATIE_LIGPLAATS_ID] INT,
-    [OBJECTIDENTIFICATIE_NUMMERAANDUIDING_ID] INT,
-    [OBJECTIDENTIFICATIE_OPENBARERUIMTE_ID] INT,
-    [OBJECTIDENTIFICATIE_PAND_ID] INT,
-    [OBJECTIDENTIFICATIE_STANDPLAATS_ID] INT,
-    [OBJECTIDENTIFICATIE_VERBLIJFSOBJECT_ID] INT,
-    [OBJECTIDENTIFICATIE_WOONPLAATS_ID] INT,
-    [OBJECTTYPE] VARCHAR(255),
-    [TIJDSTIPREGISTRATIE] DATETIME2,
-    [VOLGNUMMER] INT
+CREATE TABLE [onderzoek] (
+    [onderzoek_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATETIME2,
+    [datum_actueel_tot] DATETIME2,
+    [documentdatum] DATETIME2,
+    [documentnummer] INT,
+    [eind_geldigheid] DATETIME2,
+    [eind_registratie] DATETIME2,
+    [identificatie] NVARCHAR(MAX),
+    [in_onderzoek] BIT,
+    [kenmerk] NVARCHAR(MAX),
+    [object_identificatie] NVARCHAR(MAX),
+    [object_identificatie_ligplaats_id] INT,
+    [object_identificatie_nummeraanduiding_id] INT,
+    [object_identificatie_openbare_ruimte_id] INT,
+    [object_identificatie_pand_id] INT,
+    [object_identificatie_standplaats_id] INT,
+    [object_identificatie_verblijfsobject_id] INT,
+    [object_identificatie_woonplaats_id] INT,
+    [objecttype] NVARCHAR(MAX),
+    [tijdstip_registratie] DATETIME2,
+    [volgnummer] INT
 );
 
-ALTER TABLE [KP_VRBLJFSBJCT_PND] ADD CONSTRAINT FK_KP_VRBLJFSBJCT_PND_1 FOREIGN KEY ([VERBLIJFSOBJECT_ID]) REFERENCES [VERBLIJFSOBJECT] ([VERBLIJFSOBJECT_ID]);
--- VERBLIJFSOBJECT (many-to-many junction, Connector_ID: 2305)
+ALTER TABLE [kp_vrbljfsbjct_pnd] ADD CONSTRAINT fk_kp_vrbljfsbjct_pnd_1 FOREIGN KEY ([verblijfsobject_id]) REFERENCES [verblijfsobject] ([verblijfsobject_id]);
+-- verblijfsobject (many-to-many junction, Connector_ID: 11105)
 
-ALTER TABLE [KP_VRBLJFSBJCT_PND] ADD CONSTRAINT FK_KP_VRBLJFSBJCT_PND_2 FOREIGN KEY ([PAND_ID]) REFERENCES [PAND] ([PAND_ID]);
--- PAND (many-to-many junction, Connector_ID: 2305)
+ALTER TABLE [kp_vrbljfsbjct_pnd] ADD CONSTRAINT fk_kp_vrbljfsbjct_pnd_2 FOREIGN KEY ([pand_id]) REFERENCES [pand] ([pand_id]);
+-- pand (many-to-many junction, Connector_ID: 11105)
 
-ALTER TABLE [ONDERZOEK] ADD CONSTRAINT FK_ONDERZOEK_OBJECTIDENTIFICATIE FOREIGN KEY ([OBJECTIDENTIFICATIE_OPENBARERUIMTE_ID]) REFERENCES [OPENBARERUIMTE] ([OPENBARERUIMTE_ID]);
--- OBJECTIDENTIFICATIE (0..1 to 1, Connector_ID: 2256)
+ALTER TABLE [openbare_ruimte] ADD CONSTRAINT fk_openbare_ruimte_ligt_in FOREIGN KEY ([ligt_in_woonplaats_id]) REFERENCES [woonplaats] ([woonplaats_id]);
+-- ligt_in (1..* to 1, Connector_ID: 11111)
 
-ALTER TABLE [ONDERZOEK] ADD CONSTRAINT FK_ONDERZOEK_OBJECTIDENTIFICATIE_2 FOREIGN KEY ([OBJECTIDENTIFICATIE_LIGPLAATS_ID]) REFERENCES [LIGPLAATS] ([LIGPLAATS_ID]);
--- OBJECTIDENTIFICATIE (0..1 to 1, Connector_ID: 2257)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_ligt_in FOREIGN KEY ([ligt_in_woonplaats_id]) REFERENCES [woonplaats] ([woonplaats_id]);
+-- ligt_in (0..* to 0..1, Connector_ID: 11132)
 
-ALTER TABLE [ONDERZOEK] ADD CONSTRAINT FK_ONDERZOEK_OBJECTIDENTIFICATIE_3 FOREIGN KEY ([OBJECTIDENTIFICATIE_STANDPLAATS_ID]) REFERENCES [STANDPLAATS] ([STANDPLAATS_ID]);
--- OBJECTIDENTIFICATIE (0..1 to 1, Connector_ID: 2258)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_ligt_aan FOREIGN KEY ([ligt_aan_openbare_ruimte_id]) REFERENCES [openbare_ruimte] ([openbare_ruimte_id]);
+-- ligt_aan (0..* to 1, Connector_ID: 11135)
 
-ALTER TABLE [ONDERZOEK] ADD CONSTRAINT FK_ONDERZOEK_OBJECTIDENTIFICATIE_4 FOREIGN KEY ([OBJECTIDENTIFICATIE_VERBLIJFSOBJECT_ID]) REFERENCES [VERBLIJFSOBJECT] ([VERBLIJFSOBJECT_ID]);
--- OBJECTIDENTIFICATIE (0..1 to 1, Connector_ID: 2259)
+ALTER TABLE [onderzoek] ADD CONSTRAINT fk_onderzoek_object_identificatie FOREIGN KEY ([object_identificatie_woonplaats_id]) REFERENCES [woonplaats] ([woonplaats_id]);
+-- object_identificatie (0..1 to 1, Connector_ID: 11137)
 
-ALTER TABLE [ONDERZOEK] ADD CONSTRAINT FK_ONDERZOEK_OBJECTIDENTIFICATIE_5 FOREIGN KEY ([OBJECTIDENTIFICATIE_NUMMERAANDUIDING_ID]) REFERENCES [NUMMERAANDUIDING] ([NUMMERAANDUIDING_ID]);
--- OBJECTIDENTIFICATIE (0..1 to 1, Connector_ID: 2278)
+ALTER TABLE [onderzoek] ADD CONSTRAINT fk_onderzoek_object_identificatie_2 FOREIGN KEY ([object_identificatie_verblijfsobject_id]) REFERENCES [verblijfsobject] ([verblijfsobject_id]);
+-- object_identificatie (0..1 to 1, Connector_ID: 11138)
 
-ALTER TABLE [NUMMERAANDUIDING] ADD CONSTRAINT FK_NUMMERAANDUIDING_LIGT_AAN FOREIGN KEY ([LIGT_AAN_OPENBARERUIMTE_ID]) REFERENCES [OPENBARERUIMTE] ([OPENBARERUIMTE_ID]);
--- LIGT_AAN (0..* to 1, Connector_ID: 2281)
+ALTER TABLE [onderzoek] ADD CONSTRAINT fk_onderzoek_object_identificatie_3 FOREIGN KEY ([object_identificatie_openbare_ruimte_id]) REFERENCES [openbare_ruimte] ([openbare_ruimte_id]);
+-- object_identificatie (0..1 to 1, Connector_ID: 11139)
 
-ALTER TABLE [NUMMERAANDUIDING] ADD CONSTRAINT FK_NUMMERAANDUIDING_LIGT_IN FOREIGN KEY ([LIGT_IN_WOONPLAATS_ID]) REFERENCES [WOONPLAATS] ([WOONPLAATS_ID]);
--- LIGT_IN (0..* to 0..1, Connector_ID: 2283)
+ALTER TABLE [onderzoek] ADD CONSTRAINT fk_onderzoek_object_identificatie_4 FOREIGN KEY ([object_identificatie_ligplaats_id]) REFERENCES [ligplaats] ([ligplaats_id]);
+-- object_identificatie (0..1 to 1, Connector_ID: 11140)
 
-ALTER TABLE [ONDERZOEK] ADD CONSTRAINT FK_ONDERZOEK_OBJECTIDENTIFICATIE_6 FOREIGN KEY ([OBJECTIDENTIFICATIE_WOONPLAATS_ID]) REFERENCES [WOONPLAATS] ([WOONPLAATS_ID]);
--- OBJECTIDENTIFICATIE (0..1 to 1, Connector_ID: 2284)
+ALTER TABLE [onderzoek] ADD CONSTRAINT fk_onderzoek_object_identificatie_5 FOREIGN KEY ([object_identificatie_nummeraanduiding_id]) REFERENCES [nummeraanduiding] ([nummeraanduiding_id]);
+-- object_identificatie (0..1 to 1, Connector_ID: 11141)
 
-ALTER TABLE [OPENBARERUIMTE] ADD CONSTRAINT FK_OPENBARERUIMTE_LIGT_IN FOREIGN KEY ([LIGT_IN_WOONPLAATS_ID]) REFERENCES [WOONPLAATS] ([WOONPLAATS_ID]);
--- LIGT_IN (1..* to 1, Connector_ID: 2288)
+ALTER TABLE [onderzoek] ADD CONSTRAINT fk_onderzoek_object_identificatie_6 FOREIGN KEY ([object_identificatie_pand_id]) REFERENCES [pand] ([pand_id]);
+-- object_identificatie (0..1 to 1, Connector_ID: 11142)
 
-ALTER TABLE [ONDERZOEK] ADD CONSTRAINT FK_ONDERZOEK_OBJECTIDENTIFICATIE_7 FOREIGN KEY ([OBJECTIDENTIFICATIE_PAND_ID]) REFERENCES [PAND] ([PAND_ID]);
--- OBJECTIDENTIFICATIE (0..1 to 1, Connector_ID: 2304)
+ALTER TABLE [onderzoek] ADD CONSTRAINT fk_onderzoek_object_identificatie_7 FOREIGN KEY ([object_identificatie_standplaats_id]) REFERENCES [standplaats] ([standplaats_id]);
+-- object_identificatie (0..1 to 1, Connector_ID: 11143)
 

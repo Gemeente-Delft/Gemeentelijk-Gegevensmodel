@@ -1,614 +1,656 @@
-CREATE TABLE [BEHEEROBJECT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANGEMAAKTDOOR] VARCHAR(200),
-    [BEGINGARANTIEPERIODE] VARCHAR(255),
-    [BEHEERGEBIED] VARCHAR(255),
-    [BEHEEROBJECTBEHEERVAK] VARCHAR(255),
-    [BEHEEROBJECTGEBRUIKSFUNCTIE] VARCHAR(255),
-    [BEHEEROBJECTMEMO] VARCHAR(255),
-    [BESCHERMDEFLORAENFAUNA] BIT,
-    [BUURT] VARCHAR(80),
-    [CONVERSIEID] VARCHAR(50),
-    [DATUMMUTATIE] DATE,
-    [DATUMOPLEVERING] DATE,
-    [DATUMPUBLICATIELV] DATE,
-    [DATUMVERWIJDERING] DATE,
-    [EINDEGARANTIEPERIODE] DATE,
-    [GEBIEDSTYPE] VARCHAR(255),
-    [GEMEENTE] VARCHAR(80),
-    [GEOMETRIE] GEOMETRY,
-    [GEWIJZIGDDOOR] VARCHAR(200),
-    [GRONDSOORT] VARCHAR(255),
-    [GRONDSOORTPLUS] VARCHAR(255),
-    [IDENTIFICATIEIMBOR] VARCHAR(255),
-    [IDENTIFICATIEIMGEO] VARCHAR(255),
-    [JAARVANAANLEG] VARCHAR(255),
-    [OBJECTBEGINTIJD] DATETIME2,
-    [OBJECTEINDTIJD] DATETIME2,
-    [ONDERHOUDSPLICHTIGE] VARCHAR(255),
-    [OPENBARERUIMTE] VARCHAR(80),
-    [POSTCODE] VARCHAR(255),
-    [RELATIEVEHOOGTELIGGING] VARCHAR(255),
-    [STADSDEEL] VARCHAR(80),
-    [STATUS] VARCHAR(255),
-    [THEORETISCHEINDEJAAR] DATE,
-    [TIJDSTIPREGISTRATIE] DATETIME2,
-    [TYPEBEHEERDER] VARCHAR(255),
-    [TYPEBEHEERDERPLUS] VARCHAR(255),
-    [TYPEEIGENAAR] VARCHAR(255),
-    [TYPEEIGENAARPLUS] VARCHAR(255),
-    [TYPELIGGING] VARCHAR(255),
-    [WATERSCHAP] VARCHAR(80),
-    [WIJK] VARCHAR(80),
-    [WOONPLAATS] VARCHAR(80),
-    [ZETTINGSGEVOELIGHEID] VARCHAR(255),
-    [ZETTINGSGEVOELIGHEIDPLUS] VARCHAR(255)
+CREATE TABLE [beheerobject] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [aangemaakt_door] NVARCHAR(200),
+    [begin_garantieperiode] DATE,
+    [beheergebied] NVARCHAR(255),
+    [beheerobject_memo] NVARCHAR(MAX),
+    [beschermde_flora_en_fauna] BIT,
+    [buurt] NVARCHAR(80),
+    [datum_mutatie] DATE,
+    [datum_oplevering] DATE,
+    [datum_publicatie_lv] DATE,
+    [datum_verwijdering] DATE,
+    [einde_garantieperiode] DATE,
+    [gebiedstype] NVARCHAR(255),
+    [gemeente] NVARCHAR(80),
+    [gewijzigd_door] NVARCHAR(200),
+    [grondsoort] NVARCHAR(255),
+    [grondsoort_plus] NVARCHAR(255),
+    [object_begin_tijd] DATETIME2,
+    [object_eindtijd] DATETIME2,
+    [onderhoudsplichtige] NVARCHAR(255),
+    [openbare_ruimte] NVARCHAR(80),
+    [postcode] NVARCHAR(6),
+    [stadsdeel] NVARCHAR(80),
+    [theoretisch_eindejaar] INT,
+    [tijdstip_registratie] DATETIME2,
+    [type_beheerder] NVARCHAR(255),
+    [type_beheerder_plus] NVARCHAR(255),
+    [type_eigenaar] NVARCHAR(255),
+    [type_eigenaar_plus] NVARCHAR(255),
+    [type_ligging] NVARCHAR(255),
+    [waterschap] NVARCHAR(80),
+    [wijk] NVARCHAR(80),
+    [woonplaats] NVARCHAR(80),
+    [zettingsgevoeligheid] NVARCHAR(255),
+    [zettingsgevoeligheid_plus] NVARCHAR(255)
 );
 
-CREATE TABLE [VERLICHTINGSOBJECT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY
+CREATE TABLE [reëel_object] (
+    [reëel_object_id] INT PRIMARY KEY,
+    [beheerafspraak] NVARCHAR(255),
+    [naam] NVARCHAR(200),
+    [nummer] NVARCHAR(20)
 );
 
-CREATE TABLE [GROENOBJECT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANTALOBSTAKELS] VARCHAR(255),
-    [AANTALZIJDEN] VARCHAR(255),
-    [AFVOEREN] BIT,
-    [BEREIKBAARHEID] VARCHAR(255),
-    [BERGENDVERMOGEN] VARCHAR(255),
-    [BEWERKINGSPERCENTAGE] VARCHAR(255),
-    [BGTFYSIEKVOORKOMEN] VARCHAR(80),
-    [BOLLEN] BIT,
-    [BREEDTE] VARCHAR(255),
-    [BREEDTEKLASSEHAAG] VARCHAR(255),
-    [BVC] BIT,
-    [CULTUURHISTORISCHWAARDEVOL] VARCHAR(255),
-    [DRAAGKRACHTIG] BIT,
-    [ECOLOGISCHBEHEER] BIT,
-    [FYSIEKVOORKOMENIMGEO] VARCHAR(80),
-    [GEWENSTSLUITINGSPERCENTAGE] VARCHAR(255),
-    [GROENOBJECTBEREIKBAARHEIDPLUS] VARCHAR(255),
-    [GROENOBJECTCONSTRUCTIELAAG] VARCHAR(200),
-    [GROENOBJECTRAND] VARCHAR(255),
-    [GROENOBJECTSOORTNAAM] VARCHAR(255),
-    [HAAGVOETLENGTE] VARCHAR(255),
-    [HAAGVOETOPPERVLAKTE] VARCHAR(255),
-    [HERPLANTPLICHT] BIT,
-    [HOOGTE] VARCHAR(255),
-    [HOOGTEKLASSEHAAG] VARCHAR(255),
-    [KNIPFREQUENTIE] VARCHAR(255),
-    [KNIPOPPERVLAKTE] VARCHAR(255),
-    [KWALITEITSNIVEAUACTUEEL] VARCHAR(255),
-    [KWALITEITSNIVEAUGEWENST] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [MAAIFREQUENTIE] VARCHAR(255),
-    [MAXIMALEVALHOOGTE] VARCHAR(255),
-    [OBJECTNUMMER] VARCHAR(20),
-    [OBSTAKELS] BIT,
-    [OMTREK] VARCHAR(255),
-    [ONDERGROEI] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255),
-    [OPTALUD] BIT,
-    [TALUDSTEILTE] VARCHAR(255),
-    [TYPE] VARCHAR(255),
-    [TYPEBEWERKING] VARCHAR(255),
-    [TYPEOMGEVINGSRISICOKLASSE] VARCHAR(255),
-    [TYPEPLUS] VARCHAR(255),
-    [TYPEPLUS2] VARCHAR(100),
-    [VEILIGHEIDSKLASSEBOOM] VARCHAR(255)
+CREATE TABLE [bak] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [breedte] INT,
+    [gewicht_leeg] INT,
+    [gewicht_vol] INT,
+    [hoogte] INT,
+    [inhoud] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [kwaliteitsniveau_actueel] NVARCHAR(2),
+    [kwaliteitsniveau_gewenst] NVARCHAR(255),
+    [lengte] INT,
+    [materiaal] NVARCHAR(255),
+    [modelnaam] NVARCHAR(255),
+    [oppervlakte] INT,
+    [productiejaar] INT,
+    [serienummer] NVARCHAR(MAX),
+    [soort_bak] NVARCHAR(255),
+    [transponder] NVARCHAR(MAX),
+    [transponderlocatie] NVARCHAR(MAX),
+    [verplaatsbaar] BIT,
+    [vorm] NVARCHAR(255)
 );
 
-CREATE TABLE [BOUWWERK] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANLEGHOOGTE] VARCHAR(255),
-    [BOUWWERKMATERIAAL] VARCHAR(255),
-    [BREEDTE] VARCHAR(255),
-    [FABRIKANT] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255),
-    [TYPEFUNDERING] VARCHAR(255)
+CREATE TABLE [bord] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [afstand_tussen_drager_en_maaiveld] INT,
+    [bordopbouw] NVARCHAR(255),
+    [breedte] INT,
+    [diameter] INT,
+    [dikte] INT,
+    [hoogte] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [materiaal] NVARCHAR(255),
+    [oriëntatierichting] INT,
+    [productiejaar] INT,
+    [soort_bord] NVARCHAR(255),
+    [tijdelijk] BIT,
+    [type_bevestiging] NVARCHAR(255),
+    [type_uitvoering] NVARCHAR(255),
+    [vervangingsdatum] DATE,
+    [vorm] NVARCHAR(255)
 );
 
-CREATE TABLE [WEGINRICHTINGSOBJECT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANLEGHOOGTE] VARCHAR(255),
-    [BREEDTE] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [JAARCONSERVEREN] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [KWALITEITSNIVEAUACTUEEL] VARCHAR(255),
-    [KWALITEITSNIVEAUGEWENST] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [MATERIAAL] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255),
-    [WEGINRICHTINGSOBJECTWEGFUNCTIE] VARCHAR(255)
+CREATE TABLE [bouwwerk] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [bouwjaar] INT,
+    [bouwwerk_materiaal] NVARCHAR(255),
+    [breedte] INT,
+    [hoogte] INT,
+    [inhoud] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [lengte] INT,
+    [oppervlakte] INT,
+    [soort_bouwwerk] NVARCHAR(255),
+    [vorm] NVARCHAR(255),
+    [zettingsgevoeligheid] NVARCHAR(255)
 );
 
-CREATE TABLE [VEGETATIEOBJECT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AFVOEREN] BIT,
-    [BEREIKBAARHEID] VARCHAR(255),
-    [ECOLOGISCHBEHEER] BIT,
-    [KWALITEITSNIVEAUACTUEEL] VARCHAR(255),
-    [KWALITEITSNIVEAUGEWENST] VARCHAR(255),
-    [KWEKER] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [OBJECTNUMMER] VARCHAR(20),
-    [SOORTNAAM] VARCHAR(255),
-    [TYPESTANDPLAATS] VARCHAR(255),
-    [TYPESTANDPLAATSPLUS] VARCHAR(255),
-    [VEGETATIEOBJECTBEREIKBAARHEIDPLUS] VARCHAR(255)
+CREATE TABLE [constructie] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [aanleghoogte] INT,
+    [primaire_kleur] NVARCHAR(255),
+    [reëel_object_id] INT,
+    [type_conservering] NVARCHAR(255)
 );
 
-CREATE TABLE [GEO_OBJECT] (
-    [GEO_OBJECT_ID] INT PRIMARY KEY,
-    [DATUMBEGINGELDIGHEID] DATE,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [GEOMETRIESOORT] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [VERWIJST_NAAR_BEHEEROBJECT_ID] INT
+CREATE TABLE [functioneel_gebied] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [functioneel_gebied_code] NVARCHAR(20),
+    [functioneel_gebied_naam] NVARCHAR(80)
 );
 
-CREATE TABLE [VERHARDINGSOBJECT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANLEGHOOGTE] VARCHAR(255),
-    [AANOFVRIJLIGGEND] VARCHAR(255),
-    [AANTALDEKLAGEN] VARCHAR(255),
-    [AANTALONDERLAGEN] VARCHAR(255),
-    [AANTALTUSSENLAGEN] VARCHAR(255),
-    [AFMETING] VARCHAR(255),
-    [BELASTING] VARCHAR(255),
-    [BERGENDVERMOGEN] VARCHAR(255),
-    [BGTFYSIEKVOORKOMEN] VARCHAR(80),
-    [BREEDTE] VARCHAR(255),
-    [DIKTECONSTRUCTIE] VARCHAR(255),
-    [DRAAGKRACHTIG] BIT,
-    [FORMAAT] VARCHAR(255),
-    [FYSIEKVOORKOMENIMGEO] VARCHAR(80),
-    [GELUIDSREDUCEREND] BIT,
-    [JAARCONSERVEREN] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [JAARPRAKTISCHEINDE] DATE,
-    [KLEUR] VARCHAR(255),
-    [KWALITEITSNIVEAUACTUEEL] VARCHAR(255),
-    [KWALITEITSNIVEAUGEWENST] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LENGTEKUNSTGRAS] VARCHAR(255),
-    [LENGTEVOEGEN] VARCHAR(255),
-    [LEVENSDUUR] VARCHAR(255),
-    [MATERIAAL] VARCHAR(255),
-    [MAXIMALEVALHOOGTE] VARCHAR(255),
-    [OMTREK] VARCHAR(255),
-    [ONDERGRONDCODE] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255),
-    [OPTALUD] BIT,
-    [PLAATSORIENTATIE] VARCHAR(255),
-    [PRIJSAANSCHAF] DECIMAL(10,2),
-    [RIJSTROOK] VARCHAR(255),
-    [SOORTVOEG] VARCHAR(255),
-    [TOELICHTINGGEMENGDEBESTRATING] VARCHAR(255),
-    [TYPE] VARCHAR(255),
-    [TYPECONSTRUCTIE] VARCHAR(255),
-    [TYPEFUNDERING] VARCHAR(255),
-    [TYPEPLUS] VARCHAR(255),
-    [TYPEPLUS2] VARCHAR(100),
-    [TYPERIJSTROOK] VARCHAR(255),
-    [TYPEVOEG] VARCHAR(255),
-    [TYPEVOEGVULLING] VARCHAR(255),
-    [VEGEN] VARCHAR(255),
-    [VERHARDINGSOBJECTCONSTRUCTIELAAG] VARCHAR(200),
-    [VERHARDINGSOBJECTMODALITEIT] VARCHAR(255),
-    [VERHARDINGSOBJECTRAND] VARCHAR(255),
-    [VERHARDINGSOBJECTWEGFUNCTIE] VARCHAR(255),
-    [VERHOOGDELIGGING] BIT,
-    [VULMATERIAALKUNSTGRAS] VARCHAR(255),
-    [WATERDOORLATENDHEID] VARCHAR(255),
-    [WEGAS] VARCHAR(255),
-    [WEGCATEGORIEDV] VARCHAR(255),
-    [WEGCATEGORIEDVPLUS] VARCHAR(255),
-    [WEGNUMMER] VARCHAR(20),
-    [WEGTYPEBESTAAND] VARCHAR(255),
-    [WEGVAK] VARCHAR(255),
-    [WEGVAKNUMMER] VARCHAR(20)
+CREATE TABLE [geo_object] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [geometrie] GEOMETRY,
+    [identificatie_geovoorziening] NVARCHAR(36),
+    [locatieaanduiding] NVARCHAR(MAX),
+    [relatieve_hoogteligging] INT,
+    [status] NVARCHAR(255)
 );
 
-CREATE TABLE [WATEROBJECT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [BREEDTE] VARCHAR(255),
-    [FOLIE] BIT,
-    [HOOGTE] VARCHAR(255),
-    [INFILTRERENDOPPERVLAK] VARCHAR(255),
-    [INFILTRERENDVERMOGEN] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LOZINGSPUNT] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255),
-    [POROSITEIT] VARCHAR(255),
-    [STREEFDIEPTE] VARCHAR(255),
-    [TYPE] VARCHAR(255),
-    [TYPEPLUS] VARCHAR(255),
-    [TYPEPLUS2] VARCHAR(100),
-    [TYPEVAARWATER] VARCHAR(255),
-    [TYPEWATERPLANT] VARCHAR(255),
-    [UITSTROOMNIVEAU] VARCHAR(255),
-    [VAARWEGTRAJECT] VARCHAR(50),
-    [VORM] VARCHAR(255),
-    [WATERNAAM] VARCHAR(100),
-    [WATERPEIL] VARCHAR(255),
-    [WATERPEILWINTER] VARCHAR(255),
-    [WATERPEILZOMER] VARCHAR(255),
-    [WATERPLANTEN] BIT
+CREATE TABLE [groenobject] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [bereikbaarheid_gedetailleerd] NVARCHAR(255),
+    [bewerkingspercentage] INT,
+    [bollen] BIT,
+    [breedte] INT,
+    [bvc] BIT,
+    [controlefrequentie] NVARCHAR(255),
+    [ecologisch_beheer] BIT,
+    [groenstructuur] NVARCHAR(255),
+    [knipfrequentie] INT,
+    [kwaliteitsniveau_actueel] NVARCHAR(2),
+    [kwaliteitsniveau_gewenst] NVARCHAR(255),
+    [lengte] INT,
+    [maaifrequentie] INT,
+    [omtrek] INT,
+    [onderhoudsregime] NVARCHAR(255),
+    [oppervlakte] INT,
+    [op_talud] BIT,
+    [reëel_object_id] INT,
+    [soortnaam] NVARCHAR(255),
+    [soort_groenobject] NVARCHAR(255),
+    [type_plus2] NVARCHAR(100),
+    [type_beplanting] NVARCHAR(255),
+    [veiligheidsklasse_boom] NVARCHAR(255),
+    [werkelijke_oppervlakte] INT
 );
 
-CREATE TABLE [BAK] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [BREEDTE] VARCHAR(255),
-    [DIAMETER] VARCHAR(255),
-    [GEWICHTLEEG] VARCHAR(255),
-    [GEWICHTVOL] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [INHOUD] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [KWALITEITSNIVEAUACTUEEL] VARCHAR(255),
-    [KWALITEITSNIVEAUGEWENST] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [MATERIAAL] VARCHAR(255),
-    [VERPLAATSBAAR] BIT,
-    [VORM] VARCHAR(255)
+CREATE TABLE [im_geo_object] (
+    [im_geo_object_id] INT PRIMARY KEY,
+    [datum_begin_geldigheid] DATE,
+    [datum_einde_geldigheid] DATE,
+    [geometrie_soort] NVARCHAR(40),
+    [identificatie] NVARCHAR(255),
+    [verwijst_naar_beheerobject_id] INT
 );
 
-CREATE TABLE [TERREINDEEL] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [BREEDTE] VARCHAR(255),
-    [CULTUURHISTORISCHWAARDEVOL] VARCHAR(255),
-    [HERPLANTPLICHT] BIT,
-    [OPPERVLAKTE] VARCHAR(255),
-    [OPTALUD] BIT,
-    [PERCENTAGELOOFBOS] VARCHAR(255),
-    [TERREINDEELSOORTNAAM] DATE,
-    [TYPE] VARCHAR(255),
-    [TYPEBEWERKING] VARCHAR(255),
-    [TYPEPLUS] VARCHAR(255),
-    [TYPEPLUS2] VARCHAR(100)
+CREATE TABLE [installatie] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [breedte] INT,
+    [ean_code] NVARCHAR(MAX),
+    [hoogte] INT,
+    [inbelgegevens] NVARCHAR(MAX),
+    [is_verbonden_met_installatie_id] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [lengte] INT,
+    [modelnaam] NVARCHAR(255),
+    [productiejaar] INT,
+    [serienummer] NVARCHAR(50),
+    [soort_installatie] NVARCHAR(255),
+    [verplaatsbaar] BIT,
+    [voltage] INT
 );
 
-CREATE TABLE [TUNNELOBJECT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANLEGHOOGTE] VARCHAR(255),
-    [AANTALTUNNELBUIZEN] VARCHAR(255),
-    [BREEDTE] VARCHAR(255),
-    [DOORRIJBREEDTE] VARCHAR(255),
-    [DOORRIJHOOGTE] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [JAARCONSERVEREN] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [OBJECTNAAM] VARCHAR(255),
-    [OBJECTNUMMER] VARCHAR(20),
-    [OPPERVLAKTE] VARCHAR(255),
-    [TUNNELOBJECTMATERIAAL] VARCHAR(255)
+CREATE TABLE [kast] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [aantal_deuren] INT,
+    [aantal_sloten] INT,
+    [bag_code] NVARCHAR(36),
+    [boven_of_ondergronds] NVARCHAR(255),
+    [breedte] INT,
+    [deurindeling] NVARCHAR(MAX),
+    [ean_code] NVARCHAR(MAX),
+    [hoogte] INT,
+    [inbelgegevens] NVARCHAR(MAX),
+    [jaar_onderhoud_uitgevoerd] INT,
+    [kastinrichting] NVARCHAR(MAX),
+    [laptopaansluiting] BIT,
+    [lengte] INT,
+    [mag_beplakt_worden] BIT,
+    [meternummer] INT,
+    [modelnaam] NVARCHAR(255),
+    [oppervlaktebehandeling] NVARCHAR(255),
+    [positie_deur] NVARCHAR(MAX),
+    [productiejaar] INT,
+    [richtingen] NVARCHAR(255),
+    [serienummer] NVARCHAR(MAX),
+    [sleutelnummer] NVARCHAR(MAX),
+    [soort_kast] NVARCHAR(255),
+    [telecomadres] NVARCHAR(36),
+    [type_afwerking] NVARCHAR(255),
+    [type_slot] NVARCHAR(255),
+    [verfoppervlakte] INT
 );
 
-CREATE TABLE [KUNSTWERK] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANLEGHOOGTE] VARCHAR(255),
-    [ANTIGRAFFITIVOORZIENING] BIT,
-    [BEREIKBAARHEID] VARCHAR(255),
-    [BREEDTE] VARCHAR(255),
-    [CONSTRUCTIETYPE] VARCHAR(255),
-    [GEWICHT] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [INSTALLATEUR] VARCHAR(255),
-    [JAARCONSERVEREN] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [JAARRENOVATIE] VARCHAR(255),
-    [JAARVERVANGING] VARCHAR(255),
-    [KILOMETRERINGBEGIN] VARCHAR(255),
-    [KILOMETRERINGEINDE] DATE,
-    [KLEUR] VARCHAR(255),
-    [KUNSTWERKBEREIKBAARHEIDPLUS] VARCHAR(255),
-    [KUNSTWERKMATERIAAL] VARCHAR(255),
-    [KWALITEITSNIVEAUACTUEEL] VARCHAR(255),
-    [KWALITEITSNIVEAUGEWENST] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [LOOPRICHEL] BIT,
-    [MINIMUMCONDITIESCORE] VARCHAR(255),
-    [MONUMENT] BIT,
-    [MONUMENTNUMMER] VARCHAR(20),
-    [OBJECTNAAM] VARCHAR(255),
-    [OBJECTNUMMER] VARCHAR(20),
-    [ONDERHOUDSREGIME] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255),
-    [ORIENTATIE] VARCHAR(255),
-    [TECHNISCHELEVENSDUUR] VARCHAR(255),
-    [TYPEFUNDERING] VARCHAR(255),
-    [TYPEMONUMENT] VARCHAR(255),
-    [VERVANGINGSWAARDE] VARCHAR(255),
-    [WEGNUMMER] VARCHAR(20)
+CREATE TABLE [kunstwerk] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [anti_graffiti_voorziening] BIT,
+    [bereikbaarheid_gedetailleerd] NVARCHAR(255),
+    [bouwjaar] INT,
+    [breedte] INT,
+    [constructietype] NVARCHAR(255),
+    [dikte] INT,
+    [gewicht] INT,
+    [hoogte] INT,
+    [jaar_conserveren] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [jaar_vervanging] INT,
+    [kilometrering_einde] INT,
+    [kunstwerk_materiaal] NVARCHAR(255),
+    [kwaliteitsniveau_actueel] NVARCHAR(2),
+    [kwaliteitsniveau_gewenst] NVARCHAR(255),
+    [lengte] INT,
+    [minimum_conditiescore] INT,
+    [monument] BIT,
+    [monumentnummer] NVARCHAR(MAX),
+    [onderhoudsregime] NVARCHAR(255),
+    [oppervlakte] INT,
+    [oppervlaktebehandeling] NVARCHAR(255),
+    [oriëntatie] NVARCHAR(255),
+    [soort_kunstwerk] NVARCHAR(255),
+    [type_monument] NVARCHAR(255),
+    [vorm] NVARCHAR(255),
+    [zettingsgevoeligheid] NVARCHAR(255)
 );
 
-CREATE TABLE [WATERINRICHTINGSOBJECT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANLEGHOOGTE] VARCHAR(255),
-    [BREEDTE] VARCHAR(255),
-    [JAARCONSERVEREN] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [KWALITEITSNIVEAUACTUEEL] VARCHAR(255),
-    [KWALITEITSNIVEAUGEWENST] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [MATERIAAL] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255)
+CREATE TABLE [leiding] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [breedte] INT,
+    [diameter] INT,
+    [geo_nauwkeurigheid_xy] INT,
+    [hoogte] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [lengte] INT,
+    [materiaal] NVARCHAR(255),
+    [modelnaam] NVARCHAR(255),
+    [ontgravingsmethode] NVARCHAR(255),
+    [productiejaar] INT,
+    [thema_imkl] NVARCHAR(255)
 );
 
-CREATE TABLE [SCHEIDING] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANLEGHOOGTE] VARCHAR(255),
-    [BREEDTE] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [OBJECTNAAM] VARCHAR(255),
-    [OBJECTNUMMER] VARCHAR(20),
-    [OPPERVLAKTE] VARCHAR(255),
-    [SCHEIDINGMATERIAAL] VARCHAR(255),
-    [VERPLAATSBAAR] BIT
+CREATE TABLE [leidingelement] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [afwijkende_dieptelegging] INT,
+    [diepte] INT,
+    [geo_nauwkeurigheid_xy] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [leverancier] NVARCHAR(255),
+    [thema_imkl] NVARCHAR(255)
 );
 
-CREATE TABLE [BORD] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [BREEDTE] VARCHAR(255),
-    [DIAMETER] VARCHAR(255),
-    [DRAGER] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [MATERIAAL] VARCHAR(255),
-    [VORM] VARCHAR(255)
+CREATE TABLE [mast] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [anti_graffiti_voorziening] BIT,
+    [breedte] INT,
+    [hoogte] INT,
+    [indicatie_open] BIT,
+    [lengte] INT,
+    [maaiveldhoogte] INT,
+    [oppervlakte] INT,
+    [productiejaar] INT,
+    [soort_mast] NVARCHAR(255),
+    [verfoppervlakte] INT
 );
 
-CREATE TABLE [OVERBRUGGINGSOBJECT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANLEGHOOGTE] VARCHAR(255),
-    [ANTIGRAFFITIVOORZIENING] BIT,
-    [BEREIKBAARHEID] VARCHAR(255),
-    [BREEDTE] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [INSTALLATEUR] VARCHAR(255),
-    [JAARCONSERVEREN] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [JAARRENOVATIE] VARCHAR(255),
-    [JAARVERVANGING] VARCHAR(255),
-    [KLEUR] VARCHAR(255),
-    [KWALITEITSNIVEAUACTUEEL] VARCHAR(255),
-    [KWALITEITSNIVEAUGEWENST] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LOOPRICHEL] BIT,
-    [MINIMUMCONDITIESCORE] VARCHAR(255),
-    [ONDERHOUDSREGIME] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255),
-    [OVERBRUGGINGSOBJECTMATERIAAL] VARCHAR(255),
-    [OVERBRUGGINGSOBJECTMODALITEIT] VARCHAR(255),
-    [TECHNISCHELEVENSDUUR] VARCHAR(255),
-    [TYPEFUNDERING] VARCHAR(255),
-    [VERVANGINGSWAARDE] VARCHAR(255)
+CREATE TABLE [overbrugging] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [aantal_overspanningen] INT,
+    [draagvermogen] INT,
+    [maximaal_toelaatbaar_voertuiggewicht] INT,
+    [maximale_asbelasting] INT,
+    [maximale_overspanning] INT,
+    [modaliteit] NVARCHAR(255),
+    [overbruggingsobject_materiaal] NVARCHAR(255),
+    [referentie_zwaarste_voertuig] INT
 );
 
-CREATE TABLE [INSTALLATIE] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [BREEDTE] VARCHAR(255),
-    [EANCODE] VARCHAR(50),
-    [FABRIKANT] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [INBELGEGEVENS] VARCHAR(50),
-    [INSTALLATEUR] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [TYPECOMMUNICATIE] VARCHAR(255)
+CREATE TABLE [paal] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [botsklasse] NVARCHAR(255),
+    [botsvriendelijk] BIT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [kwaliteitsniveau_actueel] NVARCHAR(2),
+    [kwaliteitsniveau_gewenst] NVARCHAR(255),
+    [masttopdiameter] INT,
+    [materiaal] NVARCHAR(255),
+    [oppervlaktebehandeling] NVARCHAR(255),
+    [soort_paal] NVARCHAR(255),
+    [typenummer] NVARCHAR(MAX)
 );
 
-CREATE TABLE [LEIDING] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AFWIJKENDEDIEPTELEGGING] VARCHAR(255),
-    [BREEDTE] VARCHAR(255),
-    [DIAMETER] VARCHAR(255),
-    [DIEPTE] VARCHAR(255),
-    [EISVOORZORGSMAATREGEL] VARCHAR(200),
-    [GEONAUWKEURIGHEIDXY] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [MATERIAAL] VARCHAR(255),
-    [THEMAIMKL] VARCHAR(255),
-    [VERHOOGDRISICO] BIT
+CREATE TABLE [paalconstructie] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [barcode] NVARCHAR(MAX),
+    [breedte] INT,
+    [diameter] INT,
+    [hoogte] INT,
+    [lengte] INT,
+    [modelnaam] NVARCHAR(255),
+    [productiejaar] INT,
+    [verfoppervlakte] INT,
+    [verplaatsbaar] BIT,
+    [voetconstructie] NVARCHAR(255),
+    [vorm] NVARCHAR(255)
 );
 
-CREATE TABLE [KAST] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANTALDEUREN] VARCHAR(255),
-    [ADRESTELECOM] VARCHAR(255),
-    [BAGCODE] VARCHAR(255),
-    [BREEDTE] VARCHAR(255),
-    [EANCODE] VARCHAR(50),
-    [FABRIKANT] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [INBELGEGEVENS] VARCHAR(50),
-    [INSTALLATEUR] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [KLEUR] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [TYPECOMMUNICATIE] VARCHAR(255),
-    [TYPEFUNDERING] VARCHAR(255),
-    [TYPESLOT] VARCHAR(255),
-    [VERMOGEN] VARCHAR(255)
+CREATE TABLE [put] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [breedte] INT,
+    [diameter] INT,
+    [hoogte] INT,
+    [is_verbonden_met_put_id] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [lengte] INT,
+    [materiaal] NVARCHAR(255),
+    [modelnaam] NVARCHAR(255),
+    [oppervlakte] INT,
+    [productiejaar] INT,
+    [soort_put] NVARCHAR(255),
+    [verdekte_put] BIT,
+    [verdiepte_put] BIT,
+    [vorm] NVARCHAR(255),
+    [wanddikte] INT,
+    [zettingsgevoeligheid] NVARCHAR(255)
 );
 
-CREATE TABLE [MEUBILAIR] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AANLEGHOOGTE] VARCHAR(255),
-    [BOUWJAAR] VARCHAR(255),
-    [BREEDTE] VARCHAR(255),
-    [DATUMAANSCHAF] DATE,
-    [DIAMETER] VARCHAR(255),
-    [FABRIKANT] VARCHAR(255),
-    [GEWICHT] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [INSTALLATEUR] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [JAARPRAKTISCHEINDE] DATE,
-    [KLEUR] VARCHAR(255),
-    [KWALITEITSNIVEAUACTUEEL] VARCHAR(255),
-    [KWALITEITSNIVEAUGEWENST] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [MEUBILAIRMATERIAAL] VARCHAR(255),
-    [MODEL] VARCHAR(50),
-    [ONDERGROND] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255),
-    [PRIJSAANSCHAF] DECIMAL(10,2),
-    [SERIENUMMER] VARCHAR(50),
-    [TRANSPONDER] VARCHAR(50),
-    [TRANSPONDERLOCATIE] VARCHAR(50),
-    [TYPEFUNDERING] VARCHAR(255),
-    [TYPEPLAAT] BIT
+CREATE TABLE [scheiding] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [bouwjaar] INT,
+    [breedte] INT,
+    [hoogte] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [lengte] INT,
+    [oppervlakte] INT,
+    [productiejaar] INT,
+    [scheiding_materiaal] NVARCHAR(255),
+    [soort_scheiding] NVARCHAR(255),
+    [verfoppervlakte] INT
 );
 
-CREATE TABLE [PAAL] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [BREEDTE] VARCHAR(255),
-    [DIAMETER] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [KWALITEITSNIVEAUACTUEEL] VARCHAR(255),
-    [KWALITEITSNIVEAUGEWENST] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [MATERIAAL] VARCHAR(255),
-    [VORM] VARCHAR(255)
+CREATE TABLE [terreindeel] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [breedte] INT,
+    [cultuurhistorisch_waardevol] NVARCHAR(255),
+    [herplantplicht] BIT,
+    [oppervlakte] INT,
+    [optalud] BIT,
+    [percentage_loofbos] INT,
+    [terreindeel_soortnaam] NVARCHAR(255),
+    [type] NVARCHAR(255),
+    [type_bewerking] NVARCHAR(255),
+    [type_plus] NVARCHAR(255),
+    [type_plus2] NVARCHAR(100)
 );
 
-CREATE TABLE [LEIDINGELEMENT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [AFWIJKENDEDIEPTELEGGING] VARCHAR(255),
-    [DIEPTE] VARCHAR(255),
-    [GEONAUWKEURIGHEIDXY] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [THEMAIMKL] VARCHAR(255)
+CREATE TABLE [tunnelobject] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [aanleghoogte] INT,
+    [aantal_tunnelbuizen] INT,
+    [breedte] INT,
+    [doorrijbreedte] INT,
+    [doorrijhoogte] INT,
+    [hoogte] INT,
+    [jaar_conserveren] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [lengte] INT,
+    [leverancier] NVARCHAR(255),
+    [objectnaam] NVARCHAR(255),
+    [objectnummer] NVARCHAR(20),
+    [oppervlakte] INT,
+    [tunnelobject_materiaal] NVARCHAR(255)
 );
 
-CREATE TABLE [FUNCTIONEELGEBIED] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [FUNCTIONEELGEBIEDCODE] VARCHAR(20),
-    [FUNCTIONEELGEBIEDNAAM] VARCHAR(80),
-    [OMTREK] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255)
+CREATE TABLE [vegetatieobject] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [bereikbaarheid_gedetailleerd] NVARCHAR(255),
+    [kwaliteitsniveau_actueel] NVARCHAR(2),
+    [kwaliteitsniveau_gewenst] NVARCHAR(255),
+    [reëel_object_id] INT,
+    [soortnaam] NVARCHAR(255),
+    [soort_vegetatieobject] NVARCHAR(255),
+    [type_standplaats_plus] NVARCHAR(255)
 );
 
-CREATE TABLE [PUT] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY,
-    [BOVENGRONDSZICHTBAAR] BIT,
-    [BREEDTE] VARCHAR(255),
-    [DIAMETER] VARCHAR(255),
-    [HOOGTE] VARCHAR(255),
-    [JAARONDERHOUDUITGEVOERD] VARCHAR(255),
-    [LENGTE] VARCHAR(255),
-    [LEVERANCIER] VARCHAR(255),
-    [MAAIVELDHOOGTE] VARCHAR(255),
-    [MATERIAAL] VARCHAR(255),
-    [TOEGANKELIJK] BIT,
-    [TYPEAFDEKKING] VARCHAR(255),
-    [VORM] VARCHAR(255),
-    [WANDDIKTE] VARCHAR(255)
+CREATE TABLE [verhardingsobject] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [aanleghoogte] INT,
+    [aan_of_vrijliggend] NVARCHAR(255),
+    [aantal_deklagen] INT,
+    [aantal_onderlagen] INT,
+    [aantal_tussenlagen] INT,
+    [afmeting] NVARCHAR(255),
+    [belasting] NVARCHAR(255),
+    [bergend_vermogen] INT,
+    [bgt_fysiek_voorkomen] NVARCHAR(80),
+    [breedte] INT,
+    [dikte_constructie] INT,
+    [draagkrachtig] BIT,
+    [formaat] NVARCHAR(255),
+    [fysiek_voorkomen_im_geo] NVARCHAR(80),
+    [geluidsreducerend] BIT,
+    [jaar_conserveren] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [jaar_praktisch_einde] INT,
+    [kleur] NVARCHAR(255),
+    [kwaliteitsniveau_actueel] NVARCHAR(2),
+    [kwaliteitsniveau_gewenst] NVARCHAR(255),
+    [lengte] INT,
+    [lengte_kunstgras] NVARCHAR(255),
+    [lengte_voegen] INT,
+    [levensduur] INT,
+    [materiaal] NVARCHAR(255),
+    [maximale_valhoogte] INT,
+    [modaliteit] NVARCHAR(255),
+    [omtrek] INT,
+    [ondergrondcode] NVARCHAR(10),
+    [oppervlakte] INT,
+    [optalud] BIT,
+    [plaatsorientatie] NVARCHAR(255),
+    [prijs_aanschaf] DECIMAL(10,2),
+    [soort_voeg] NVARCHAR(255),
+    [toelichting_gemengde_bestrating] NVARCHAR(255),
+    [type] NVARCHAR(255),
+    [type_constructie] NVARCHAR(255),
+    [type_fundering] NVARCHAR(255),
+    [type_plus] NVARCHAR(255),
+    [type_plus2] NVARCHAR(100),
+    [type_rijstrook] NVARCHAR(40),
+    [type_voeg] NVARCHAR(255),
+    [type_voegvulling] NVARCHAR(255),
+    [vegen] NVARCHAR(255),
+    [verhardingsobject_constructielaag] NVARCHAR(200),
+    [verhardingsobject_rand] NVARCHAR(30),
+    [verhoogde_ligging] BIT,
+    [vulmateriaal_kunstgras] NVARCHAR(255),
+    [waterdoorlatendheid] NVARCHAR(255),
+    [wegcategorie_dv] NVARCHAR(255),
+    [wegcategorie_dv_plus] NVARCHAR(255),
+    [wegnummer] NVARCHAR(20),
+    [wegtype_bestaand] NVARCHAR(255),
+    [wegvaknummer] NVARCHAR(20)
 );
 
-CREATE TABLE [MAST] (
-    [BEHEEROBJECT_ID] INT PRIMARY KEY
+CREATE TABLE [verlichtingsobject] (
+    [beheerobject_id] INT PRIMARY KEY
 );
 
-ALTER TABLE [BAK] ADD CONSTRAINT FK_BAK_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+CREATE TABLE [waterinrichtingsobject] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [breedte] INT,
+    [hoogte] INT,
+    [jaar_conserveren] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [kwaliteitsniveau_actueel] NVARCHAR(2),
+    [kwaliteitsniveau_gewenst] NVARCHAR(255),
+    [lengte] INT,
+    [materiaal] NVARCHAR(255),
+    [modelnaam] NVARCHAR(255),
+    [oppervlakte] INT,
+    [productiejaar] INT,
+    [soort_waterinrichtingsobject] NVARCHAR(255)
+);
 
-ALTER TABLE [BORD] ADD CONSTRAINT FK_BORD_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+CREATE TABLE [waterobject] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [breedte] INT,
+    [folie] BIT,
+    [hoogte] INT,
+    [infiltrerend_oppervlak] INT,
+    [infiltrerend_vermogen] INT,
+    [lengte] INT,
+    [oppervlakte] INT,
+    [porositeit] INT,
+    [streefdiepte] INT,
+    [type] NVARCHAR(255),
+    [type_plus] NVARCHAR(255),
+    [type_plus2] NVARCHAR(100),
+    [type_vaarwater] NVARCHAR(255),
+    [type_waterplant] NVARCHAR(255),
+    [uitstroomniveau] INT,
+    [vaarwegtraject] NVARCHAR(50),
+    [vorm] NVARCHAR(255),
+    [waternaam] NVARCHAR(100),
+    [waterpeil] INT,
+    [waterpeil_winter] INT,
+    [waterpeil_zomer] INT,
+    [waterplanten] BIT
+);
 
-ALTER TABLE [BOUWWERK] ADD CONSTRAINT FK_BOUWWERK_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+CREATE TABLE [weginrichtingsobject] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [breedte] INT,
+    [hoogte] INT,
+    [jaar_conserveren] INT,
+    [jaar_onderhoud_uitgevoerd] INT,
+    [kwaliteitsniveau_actueel] NVARCHAR(2),
+    [kwaliteitsniveau_gewenst] NVARCHAR(255),
+    [lengte] INT,
+    [materiaal] NVARCHAR(255),
+    [modelnaam] NVARCHAR(255),
+    [oppervlakte] INT,
+    [productiejaar] INT,
+    [soort_weginrichtingsobject] NVARCHAR(255)
+);
 
-ALTER TABLE [FUNCTIONEELGEBIED] ADD CONSTRAINT FK_FUNCTIONEELGEBIED_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+CREATE TABLE [meubilair] (
+    [beheerobject_id] INT PRIMARY KEY,
+    [bouwjaar] INT,
+    [datum_aanschaf] DATE,
+    [diameter] INT,
+    [fabrikant] NVARCHAR(255),
+    [installateur] NVARCHAR(255),
+    [jaar_onderhoud_uitgevoerd] INT,
+    [jaar_praktisch_einde] INT,
+    [kleur] NVARCHAR(255),
+    [kwaliteitsniveau_actueel] NVARCHAR(2),
+    [kwaliteitsniveau_gewenst] NVARCHAR(255),
+    [leverancier] NVARCHAR(255),
+    [meubilair_materiaal] NVARCHAR(255),
+    [model] NVARCHAR(50),
+    [prijs_aanschaf] DECIMAL(10,2),
+    [staat_op_geo_object_id] INT,
+    [type_fundering] NVARCHAR(255),
+    [type_plaat] BIT
+);
 
-ALTER TABLE [GROENOBJECT] ADD CONSTRAINT FK_GROENOBJECT_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+CREATE TABLE [kp_plcnstrct_brd] (
+    [kp_plcnstrct_brd_id] INT PRIMARY KEY,
+    [paalconstructie_id] INT,
+    [bord_id] INT
+);
 
-ALTER TABLE [INSTALLATIE] ADD CONSTRAINT FK_INSTALLATIE_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [bak] ADD CONSTRAINT fk_bak_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
 
-ALTER TABLE [KAST] ADD CONSTRAINT FK_KAST_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [bord] ADD CONSTRAINT fk_bord_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
 
-ALTER TABLE [KUNSTWERK] ADD CONSTRAINT FK_KUNSTWERK_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [bouwwerk] ADD CONSTRAINT fk_bouwwerk_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
 
-ALTER TABLE [LEIDING] ADD CONSTRAINT FK_LEIDING_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [functioneel_gebied] ADD CONSTRAINT fk_functioneel_gebied_gen_geo_object FOREIGN KEY ([beheerobject_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- Generalization to geo_object
 
-ALTER TABLE [LEIDINGELEMENT] ADD CONSTRAINT FK_LEIDINGELEMENT_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [groenobject] ADD CONSTRAINT fk_groenobject_gen_geo_object FOREIGN KEY ([beheerobject_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- Generalization to geo_object
 
-ALTER TABLE [MAST] ADD CONSTRAINT FK_MAST_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [installatie] ADD CONSTRAINT fk_installatie_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
 
-ALTER TABLE [MEUBILAIR] ADD CONSTRAINT FK_MEUBILAIR_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [kast] ADD CONSTRAINT fk_kast_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
 
-ALTER TABLE [OVERBRUGGINGSOBJECT] ADD CONSTRAINT FK_OVERBRUGGINGSOBJECT_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [kunstwerk] ADD CONSTRAINT fk_kunstwerk_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
 
-ALTER TABLE [PAAL] ADD CONSTRAINT FK_PAAL_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [leiding] ADD CONSTRAINT fk_leiding_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
 
-ALTER TABLE [PUT] ADD CONSTRAINT FK_PUT_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [leidingelement] ADD CONSTRAINT fk_leidingelement_gen_geo_object FOREIGN KEY ([beheerobject_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- Generalization to geo_object
 
-ALTER TABLE [SCHEIDING] ADD CONSTRAINT FK_SCHEIDING_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [mast] ADD CONSTRAINT fk_mast_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
 
-ALTER TABLE [TERREINDEEL] ADD CONSTRAINT FK_TERREINDEEL_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [meubilair] ADD CONSTRAINT fk_meubilair_gen_geo_object FOREIGN KEY ([beheerobject_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- Generalization to geo_object
 
-ALTER TABLE [TUNNELOBJECT] ADD CONSTRAINT FK_TUNNELOBJECT_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [overbrugging] ADD CONSTRAINT fk_overbrugging_gen_kunstwerk FOREIGN KEY ([beheerobject_id]) REFERENCES [kunstwerk] ([beheerobject_id]);
+-- Generalization to kunstwerk
 
-ALTER TABLE [VEGETATIEOBJECT] ADD CONSTRAINT FK_VEGETATIEOBJECT_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [paal] ADD CONSTRAINT fk_paal_gen_paalconstructie FOREIGN KEY ([beheerobject_id]) REFERENCES [paalconstructie] ([beheerobject_id]);
+-- Generalization to paalconstructie
 
-ALTER TABLE [VERHARDINGSOBJECT] ADD CONSTRAINT FK_VERHARDINGSOBJECT_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [put] ADD CONSTRAINT fk_put_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
 
-ALTER TABLE [VERLICHTINGSOBJECT] ADD CONSTRAINT FK_VERLICHTINGSOBJECT_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [scheiding] ADD CONSTRAINT fk_scheiding_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
 
-ALTER TABLE [WATERINRICHTINGSOBJECT] ADD CONSTRAINT FK_WATERINRICHTINGSOBJECT_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [terreindeel] ADD CONSTRAINT fk_terreindeel_gen_geo_object FOREIGN KEY ([beheerobject_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- Generalization to geo_object
 
-ALTER TABLE [WATEROBJECT] ADD CONSTRAINT FK_WATEROBJECT_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [tunnelobject] ADD CONSTRAINT fk_tunnelobject_gen_geo_object FOREIGN KEY ([beheerobject_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- Generalization to geo_object
 
-ALTER TABLE [WEGINRICHTINGSOBJECT] ADD CONSTRAINT FK_WEGINRICHTINGSOBJECT_GEN_BEHEEROBJECT FOREIGN KEY ([BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- Generalization to BEHEEROBJECT
+ALTER TABLE [vegetatieobject] ADD CONSTRAINT fk_vegetatieobject_gen_geo_object FOREIGN KEY ([beheerobject_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- Generalization to geo_object
 
-ALTER TABLE [GEO_OBJECT] ADD CONSTRAINT FK_GEO_OBJECT_VERWIJST_NAAR FOREIGN KEY ([VERWIJST_NAAR_BEHEEROBJECT_ID]) REFERENCES [BEHEEROBJECT] ([BEHEEROBJECT_ID]);
--- VERWIJST_NAAR (1 to 0..1, Connector_ID: 805)
+ALTER TABLE [verhardingsobject] ADD CONSTRAINT fk_verhardingsobject_gen_geo_object FOREIGN KEY ([beheerobject_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- Generalization to geo_object
+
+ALTER TABLE [verlichtingsobject] ADD CONSTRAINT fk_verlichtingsobject_gen_geo_object FOREIGN KEY ([beheerobject_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- Generalization to geo_object
+
+ALTER TABLE [waterinrichtingsobject] ADD CONSTRAINT fk_waterinrichtingsobject_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
+
+ALTER TABLE [waterobject] ADD CONSTRAINT fk_waterobject_gen_geo_object FOREIGN KEY ([beheerobject_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- Generalization to geo_object
+
+ALTER TABLE [weginrichtingsobject] ADD CONSTRAINT fk_weginrichtingsobject_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
+
+ALTER TABLE [constructie] ADD CONSTRAINT fk_constructie_gen_geo_object FOREIGN KEY ([beheerobject_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- Generalization to geo_object
+
+ALTER TABLE [geo_object] ADD CONSTRAINT fk_geo_object_gen_beheerobject FOREIGN KEY ([beheerobject_id]) REFERENCES [beheerobject] ([beheerobject_id]);
+-- Generalization to beheerobject
+
+ALTER TABLE [paalconstructie] ADD CONSTRAINT fk_paalconstructie_gen_constructie FOREIGN KEY ([beheerobject_id]) REFERENCES [constructie] ([beheerobject_id]);
+-- Generalization to constructie
+
+ALTER TABLE [kp_plcnstrct_brd] ADD CONSTRAINT fk_kp_plcnstrct_brd_1 FOREIGN KEY ([paalconstructie_id]) REFERENCES [paalconstructie] ([beheerobject_id]);
+-- paalconstructie (many-to-many junction, Connector_ID: 13176)
+
+ALTER TABLE [kp_plcnstrct_brd] ADD CONSTRAINT fk_kp_plcnstrct_brd_2 FOREIGN KEY ([bord_id]) REFERENCES [bord] ([beheerobject_id]);
+-- bord (many-to-many junction, Connector_ID: 13176)
+
+ALTER TABLE [im_geo_object] ADD CONSTRAINT fk_im_geo_object_verwijst_naar FOREIGN KEY ([verwijst_naar_beheerobject_id]) REFERENCES [beheerobject] ([beheerobject_id]);
+-- verwijst_naar (1 to 0..1, Connector_ID: 11593)
+
+ALTER TABLE [constructie] ADD CONSTRAINT fk_constructie_reëel_object FOREIGN KEY ([reëel_object_id]) REFERENCES [reëel_object] ([reëel_object_id]);
+-- unnamed (None to None, Connector_ID: 12435)
+
+ALTER TABLE [groenobject] ADD CONSTRAINT fk_groenobject_reëel_object FOREIGN KEY ([reëel_object_id]) REFERENCES [reëel_object] ([reëel_object_id]);
+-- unnamed (None to None, Connector_ID: 12534)
+
+ALTER TABLE [vegetatieobject] ADD CONSTRAINT fk_vegetatieobject_reëel_object FOREIGN KEY ([reëel_object_id]) REFERENCES [reëel_object] ([reëel_object_id]);
+-- unnamed (None to None, Connector_ID: 12839)
+
+ALTER TABLE [installatie] ADD CONSTRAINT fk_installatie_is_verbonden_met FOREIGN KEY ([is_verbonden_met_installatie_id]) REFERENCES [installatie] ([beheerobject_id]);
+-- is_verbonden_met (0..* to 0..1, Connector_ID: 13104)
+
+ALTER TABLE [put] ADD CONSTRAINT fk_put_is_verbonden_met FOREIGN KEY ([is_verbonden_met_put_id]) REFERENCES [put] ([beheerobject_id]);
+-- is_verbonden_met (0..* to 0..1, Connector_ID: 13198)
+
+ALTER TABLE [meubilair] ADD CONSTRAINT fk_meubilair_staat_op FOREIGN KEY ([staat_op_geo_object_id]) REFERENCES [geo_object] ([beheerobject_id]);
+-- staat_op (0..* to 0..1, Connector_ID: 13375)
 

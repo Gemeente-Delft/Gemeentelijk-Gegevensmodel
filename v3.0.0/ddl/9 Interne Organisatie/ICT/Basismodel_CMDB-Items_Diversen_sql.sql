@@ -1,55 +1,55 @@
-CREATE TABLE `CMDB_ITEM_` (
-    `CMDB_ITEM__ID` INT PRIMARY KEY,
-    `BESCHRIJVING` TEXT,
-    `NAAM` VARCHAR(255)
+CREATE TABLE `cmdb_item` (
+    `cmdb_item_id` INT PRIMARY KEY,
+    `beschrijving` TEXT,
+    `naam` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `INVENTARIS` (
-    `CMDB_ITEM__ID` INT PRIMARY KEY
+CREATE TABLE `hardware` (
+    `cmdb_item_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `LICENTIE` (
-    `CMDB_ITEM__ID` INT PRIMARY KEY
+CREATE TABLE `inventaris` (
+    `cmdb_item_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VERVOERSMIDDEL` (
-    `CMDB_ITEM__ID` INT PRIMARY KEY
+CREATE TABLE `licentie` (
+    `cmdb_item_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `SOFTWARE` (
-    `CMDB_ITEM__ID` INT PRIMARY KEY
+CREATE TABLE `netwerkcomponent` (
+    `cmdb_item_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `HARDWARE` (
-    `CMDB_ITEM__ID` INT PRIMARY KEY
+CREATE TABLE `software` (
+    `cmdb_item_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `TOEGANGSMIDDEL` (
-    `CMDB_ITEM__ID` INT PRIMARY KEY
+CREATE TABLE `toegangsmiddel` (
+    `cmdb_item_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `NERTWERKCOMPONENT` (
-    `CMDB_ITEM__ID` INT PRIMARY KEY
+CREATE TABLE `vervoersmiddel` (
+    `cmdb_item_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-ALTER TABLE `HARDWARE` ADD CONSTRAINT FK_HARDWARE_GEN_CMDB_ITEM_ FOREIGN KEY (`CMDB_ITEM__ID`) REFERENCES `CMDB_ITEM_` (`CMDB_ITEM__ID`);
--- Generalization to CMDB_ITEM_
+ALTER TABLE `hardware` ADD CONSTRAINT fk_hardware_gen_cmdb_item FOREIGN KEY (`cmdb_item_id`) REFERENCES `cmdb_item` (`cmdb_item_id`);
+-- Generalization to cmdb_item
 
-ALTER TABLE `INVENTARIS` ADD CONSTRAINT FK_INVENTARIS_GEN_CMDB_ITEM_ FOREIGN KEY (`CMDB_ITEM__ID`) REFERENCES `CMDB_ITEM_` (`CMDB_ITEM__ID`);
--- Generalization to CMDB_ITEM_
+ALTER TABLE `inventaris` ADD CONSTRAINT fk_inventaris_gen_cmdb_item FOREIGN KEY (`cmdb_item_id`) REFERENCES `cmdb_item` (`cmdb_item_id`);
+-- Generalization to cmdb_item
 
-ALTER TABLE `LICENTIE` ADD CONSTRAINT FK_LICENTIE_GEN_CMDB_ITEM_ FOREIGN KEY (`CMDB_ITEM__ID`) REFERENCES `CMDB_ITEM_` (`CMDB_ITEM__ID`);
--- Generalization to CMDB_ITEM_
+ALTER TABLE `licentie` ADD CONSTRAINT fk_licentie_gen_cmdb_item FOREIGN KEY (`cmdb_item_id`) REFERENCES `cmdb_item` (`cmdb_item_id`);
+-- Generalization to cmdb_item
 
-ALTER TABLE `NERTWERKCOMPONENT` ADD CONSTRAINT FK_NERTWERKCOMPONENT_GEN_CMDB_ITEM_ FOREIGN KEY (`CMDB_ITEM__ID`) REFERENCES `CMDB_ITEM_` (`CMDB_ITEM__ID`);
--- Generalization to CMDB_ITEM_
+ALTER TABLE `netwerkcomponent` ADD CONSTRAINT fk_netwerkcomponent_gen_cmdb_item FOREIGN KEY (`cmdb_item_id`) REFERENCES `cmdb_item` (`cmdb_item_id`);
+-- Generalization to cmdb_item
 
-ALTER TABLE `SOFTWARE` ADD CONSTRAINT FK_SOFTWARE_GEN_CMDB_ITEM_ FOREIGN KEY (`CMDB_ITEM__ID`) REFERENCES `CMDB_ITEM_` (`CMDB_ITEM__ID`);
--- Generalization to CMDB_ITEM_
+ALTER TABLE `software` ADD CONSTRAINT fk_software_gen_cmdb_item FOREIGN KEY (`cmdb_item_id`) REFERENCES `cmdb_item` (`cmdb_item_id`);
+-- Generalization to cmdb_item
 
-ALTER TABLE `TOEGANGSMIDDEL` ADD CONSTRAINT FK_TOEGANGSMIDDEL_GEN_CMDB_ITEM_ FOREIGN KEY (`CMDB_ITEM__ID`) REFERENCES `CMDB_ITEM_` (`CMDB_ITEM__ID`);
--- Generalization to CMDB_ITEM_
+ALTER TABLE `toegangsmiddel` ADD CONSTRAINT fk_toegangsmiddel_gen_cmdb_item FOREIGN KEY (`cmdb_item_id`) REFERENCES `cmdb_item` (`cmdb_item_id`);
+-- Generalization to cmdb_item
 
-ALTER TABLE `VERVOERSMIDDEL` ADD CONSTRAINT FK_VERVOERSMIDDEL_GEN_CMDB_ITEM_ FOREIGN KEY (`CMDB_ITEM__ID`) REFERENCES `CMDB_ITEM_` (`CMDB_ITEM__ID`);
--- Generalization to CMDB_ITEM_
+ALTER TABLE `vervoersmiddel` ADD CONSTRAINT fk_vervoersmiddel_gen_cmdb_item FOREIGN KEY (`cmdb_item_id`) REFERENCES `cmdb_item` (`cmdb_item_id`);
+-- Generalization to cmdb_item
 

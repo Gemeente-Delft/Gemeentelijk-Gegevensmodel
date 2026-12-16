@@ -1,243 +1,243 @@
-CREATE TABLE [DIENSTEN_AANVRAAG] (
-    [DIENSTEN_AANVRAAG_ID] INT PRIMARY KEY
+CREATE TABLE [diensten_aanvraag] (
+    [diensten_aanvraag_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [REDEN_AFWIJKENDE_STARTDATUM] (
-    [REDEN_AFWIJKENDE_STARTDATUM_ID] INT PRIMARY KEY,
-    [REDENAFWIJKENDESTARTDATUMTYPE] DATE,
-    [REDEN_AFWIJKING_AANWEZIG] VARCHAR(255),
-    [REDEN_NIET_EERDER_AANVRAGEN] VARCHAR(255)
+CREATE TABLE [levenssituatie_levenssituatie] (
+    [levenssituatie_levenssituatie_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [REDEN_AANVRAAG] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [DIENSTTYPE] VARCHAR(255),
-    [GEWENSTE_INGANGSDATUM] DATE
+CREATE TABLE [reden_afwijkende_startdatum] (
+    [reden_afwijkende_startdatum_id] INT PRIMARY KEY,
+    [reden_afwijkende_startdatum_type] NVARCHAR(255),
+    [reden_afwijking_aanwezig] NVARCHAR(255),
+    [reden_niet_eerder_aanvragen] NVARCHAR(MAX)
 );
 
-CREATE TABLE [DIENSTEN_AANVRAAG_LEVENSONDERHOUD] (
-    [DIENSTEN_AANVRAAG_ID] INT PRIMARY KEY
+CREATE TABLE [diensten_aanvraag_levensonderhoud] (
+    [diensten_aanvraag_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [ANDERE_REDEN_AFWIJKENDE_STARTDATUM] (
-    [REDEN_AFWIJKENDE_STARTDATUM_ID] INT PRIMARY KEY,
-    [OMSCHRIJVINGBIJZONDEREREDEN] VARCHAR(255)
+CREATE TABLE [reden_aanvraag] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [diensttype] NVARCHAR(MAX),
+    [gewenste_ingangsdatum] DATE,
+    [is_reden_tot_levenssituatie_levenssituatie_id] INT
 );
 
-CREATE TABLE [WACHTEN_DIGID] (
-    [REDEN_AFWIJKENDE_STARTDATUM_ID] INT PRIMARY KEY,
-    [AANVRAAGDATUM_DIGID] DATE
+CREATE TABLE [andere_reden_afwijkende_startdatum] (
+    [reden_afwijkende_startdatum_id] INT PRIMARY KEY,
+    [omschrijving_bijzondere_reden] NVARCHAR(MAX)
 );
 
-CREATE TABLE [WACHTEN_BESLISSING_INSTANTIE] (
-    [REDEN_AFWIJKENDE_STARTDATUM_ID] INT PRIMARY KEY,
-    [ONTVANGSTDATUM_BESLISSING_INSTANTIE] DATE
+CREATE TABLE [opname_instelling] (
+    [reden_afwijkende_startdatum_id] INT PRIMARY KEY,
+    [einddatum_opname] DATE,
+    [startdatum_opname] DATE
 );
 
-CREATE TABLE [OPNAME_INSTELLING] (
-    [REDEN_AFWIJKENDE_STARTDATUM_ID] INT PRIMARY KEY,
-    [EINDDATUM_OPNAME] DATE,
-    [STARTDATUM_OPNAME] DATE
+CREATE TABLE [wachten_beslissing_instantie] (
+    [reden_afwijkende_startdatum_id] INT PRIMARY KEY,
+    [ontvangstdatum_beslissing_instantie] DATE
 );
 
-CREATE TABLE [GESTOPT_BETAALD_WERK] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [AFWIJSREDEN_WW_AANVRAAG] VARCHAR(255),
-    [BEDRIJFSADRES] VARCHAR(255),
-    [BEDRIJFSTELEFOONNUMMER] VARCHAR(255),
-    [CONTRACTPERIODE] VARCHAR(255),
-    [LAATSTE_SALARISDATUM] DATE,
-    [MINIMAAL_26_WEKEN_VAN_36_GEWERKT] VARCHAR(255),
-    [NAAM_BEDRIJF] VARCHAR(255),
-    [ONTSLAGBRIEF_ONTVANGEN] VARCHAR(255),
-    [ONTSLAGVERGOEDING_ONTVANGEN] VARCHAR(255),
-    [REDEN_EINDE_WERK] DATE,
-    [SPECIFICATIE_REDEN_EINDE_WERK] DATE,
-    [WETTELIJKE_STAPPEN_GEZET] VARCHAR(255),
-    [WW_UITKERING_AANGEVRAAGD] VARCHAR(255),
-    [ZIEKTEWET_UITKERING_AANGEVRAAGD] VARCHAR(255)
+CREATE TABLE [wachten_digi_d] (
+    [reden_afwijkende_startdatum_id] INT PRIMARY KEY,
+    [aanvraagdatum_digi_d] DATE
 );
 
-CREATE TABLE [GESTOPTE_UITKERING] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [EINDDATUM_UITKERING] DATE,
-    [EINDE_UITKERING_IN_BEZWAAR] DATE,
-    [GEDEELTELIJK_ARBEIDSONGESCHIKT_NA_50E] VARCHAR(255),
-    [INGANGSDATUM_WGA_BINNEN_PERIODE] DATE,
-    [IOAW_UITKERING_ONTVANGEN] VARCHAR(255),
-    [MINDERDAN35_AO] VARCHAR(255),
-    [REDEN_EINDE_UITKERING] DATE,
-    [SPECIFICATIE_ANDERE_UITKERING] DATE,
-    [SPECIFICATIE_REDEN_EINDE_UITKERING] DATE,
-    [STARTDATUM_WW_OF_WGA_UITKERING] DATE,
-    [UITKERING] VARCHAR(255),
-    [WERKLOOSPERIODE] VARCHAR(255)
+CREATE TABLE [ingang_bijstandsuitkering] (
+    [ingang_bijstandsuitkering_id] INT PRIMARY KEY,
+    [afwijkende_ingangsdatum] DATE,
+    [bevat_diensten_aanvraag_levensonderhoud_id] INT,
+    [bevat_reden_afwijkende_startdatum_id] INT,
+    [datum_melding_bij_gemeente] DATE,
+    [gewenste_startdatum_uitkering] DATE,
+    [na_melding_gemeente_digitaal_verwezen] NVARCHAR(255)
 );
 
-CREATE TABLE [GESTOPTE_DETENTIE] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [DUUR_DETENTIE] VARCHAR(255),
-    [EINDDATUM_DETENTIE] DATE,
-    [SOORT_UITKERING_VOOR_DETENTIE] VARCHAR(255),
-    [SPECIFICATIE_UITKERING_VOOR_DETENTIE] VARCHAR(255),
-    [UITKERING_VOOR_DETENTIE] VARCHAR(255)
+CREATE TABLE [andere_reden_verzoek] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [opgave_financiële_ondersteuning] NVARCHAR(MAX),
+    [specificatie_geldtekort] NVARCHAR(MAX)
 );
 
-CREATE TABLE [REDEN_AANVRAAG_LEVENSONDERHOUD] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [ONVOLDOENDE_INKOMEN] VARCHAR(255),
-    [REDEN] VARCHAR(255),
-    [VERBLIJFSTATUS] VARCHAR(255),
-    [WIJZIGING_GEZIN] VARCHAR(255),
-    [ZELFSTANDIGE] VARCHAR(255)
+CREATE TABLE [gestopte_bijstanduitkering] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [reden_einde_bijstandsuitkering] NVARCHAR(255),
+    [situatie_gewijzigd] NVARCHAR(255),
+    [specificatie_reden_einde_bijstand] NVARCHAR(MAX),
+    [specificatie_wijziging_situatie] NVARCHAR(MAX)
 );
 
-CREATE TABLE [GESTOPTE_BIJSTANDUITKERING] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [REDEN_EINDE_BIJSTANDSUITKERING] DATE,
-    [SITUATIE_GEWIJZIGD] VARCHAR(255),
-    [SPECIFICATIE_REDEN_EINDE_BIJSTAND] DATE,
-    [SPECIFICATIE_WIJZIGING_SITUATIE] VARCHAR(255)
+CREATE TABLE [gestopte_detentie] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [duur_detentie] NVARCHAR(MAX),
+    [einddatum_detentie] DATE,
+    [soort_uitkering_voor_detentie] NVARCHAR(MAX),
+    [specificatie_uitkering_voor_detentie] NVARCHAR(MAX),
+    [uitkering_voor_detentie] NVARCHAR(255)
 );
 
-CREATE TABLE [GESTOPTE_STUDIEFINANCIERING] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [EINDDATUM_STUDIEFINANCIERING] DATE,
-    [SPECIFICATIE_STUDIEFINANCIERING] DATE
+CREATE TABLE [gestopte_of_verlaagde_alimentatie] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [einddatum_alimentatie] DATE,
+    [lbio_ingeschakeld] NVARCHAR(255),
+    [nabestaandeuitkering_aangevraagd] NVARCHAR(255),
+    [opgave_financiële_ondersteuning] NVARCHAR(255),
+    [reden_einde_of_verlaagde_alimentatie] NVARCHAR(MAX)
 );
 
-CREATE TABLE [KP_DNSTN_ANVRG_RDN_ANVRG] (
-    [KP_DNSTN_ANVRG_RDN_ANVRG_ID] INT PRIMARY KEY,
-    [DIENSTEN_AANVRAAG_ID] INT,
-    [REDEN_AANVRAAG_ID] INT
+CREATE TABLE [gestopte_studiefinanciering] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [einddatum_studiefinanciering] DATE,
+    [specificatie_studiefinanciering] NVARCHAR(MAX)
 );
 
-CREATE TABLE [VERTREK_UIT_ASIELZOEKERSCENTRUM] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [BEDRAG_WEEKGELD_COA] DECIMAL(10,2),
-    [EINDDATUM_WEEKGELD_COA] DATE,
-    [INGANGSDATUM_HUURCONTRACT] DATE,
-    [WEEKGELD_COA] VARCHAR(255),
-    [WEEKGELD_COA_STOPT] VARCHAR(255)
+CREATE TABLE [gestopte_uitkering] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [einddatum_uitkering] DATE,
+    [einde_uitkering_in_bezwaar] NVARCHAR(255),
+    [gedeeltelijk_arbeidsongeschikt_na_50e] NVARCHAR(255),
+    [ingangsdatum_wga_binnen_periode] NVARCHAR(255),
+    [ioaw_uitkering_ontvangen] NVARCHAR(255),
+    [minder_dan35_ao] NVARCHAR(255),
+    [reden_einde_uitkering] NVARCHAR(255),
+    [specificatie_andere_uitkering] NVARCHAR(MAX),
+    [specificatie_reden_einde_uitkering] NVARCHAR(MAX),
+    [startdatum_ww_of_wga_uitkering] DATE,
+    [uitkering] NVARCHAR(255),
+    [werkloosperiode] NVARCHAR(255)
 );
 
-CREATE TABLE [LEVENSSITUATIE_LEVENSSITUATIE] (
-    [LEVENSSITUATIE_LEVENSSITUATIE_ID] INT PRIMARY KEY,
-    [IS_REDEN_TOT_REDEN_AANVRAAG_ID] INT
+CREATE TABLE [gestopt_betaald_werk] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [afwijsreden_ww_aanvraag] NVARCHAR(255),
+    [bedrijfsadres] NVARCHAR(MAX),
+    [bedrijfstelefoonnummer] NVARCHAR(10),
+    [contractperiode] NVARCHAR(255),
+    [laatste_salarisdatum] DATE,
+    [minimaal_26_weken_van_36_gewerkt] NVARCHAR(255),
+    [naam_bedrijf] NVARCHAR(MAX),
+    [ontslagbrief_ontvangen] NVARCHAR(255),
+    [ontslagvergoeding_ontvangen] NVARCHAR(255),
+    [reden_einde_werk] NVARCHAR(255),
+    [specificatie_reden_einde_werk] NVARCHAR(MAX),
+    [wettelijke_stappen_gezet] NVARCHAR(255),
+    [ww_uitkering_aangevraagd] NVARCHAR(255),
+    [ziektewet_uitkering_aangevraagd] NVARCHAR(255)
 );
 
-CREATE TABLE [ANDERE_REDEN_VERZOEK] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [OPGAVE_FINANCIËLE_ONDERSTEUNING] VARCHAR(255),
-    [SPECIFICATIE_GELDTEKORT] VARCHAR(255)
+CREATE TABLE [gestopt_of_verkocht_eigen_bedrijf] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [datum_gestopt_met_eigen_bedrijf] DATE,
+    [kvk_inschrijfnummer] NVARCHAR(8),
+    [reden_eigen_bedrijfs_gestopt] NVARCHAR(255),
+    [uitgeschreven_bij_kamer_van_koophandel] NVARCHAR(255),
+    [verkoopbedrag] DECIMAL(10,2)
 );
 
-CREATE TABLE [GESTOPT_OF_VERKOCHT_EIGEN_BEDRIJF] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [DATUM_GESTOPT_MET_EIGEN_BEDRIJF] DATE,
-    [KVK_INSCHRIJFNUMMER] DATE,
-    [REDEN_EIGEN_BEDRIJFS_GESTOPT] VARCHAR(255),
-    [UITGESCHREVEN_BIJ_KAMER_VAN_KOOPHANDEL] VARCHAR(255),
-    [VERKOOPBEDRAG] DECIMAL(10,2)
+CREATE TABLE [kp_dnstn_anvrg_rdn_anvrg] (
+    [kp_dnstn_anvrg_rdn_anvrg_id] INT PRIMARY KEY,
+    [diensten_aanvraag_id] INT,
+    [reden_aanvraag_id] INT
 );
 
-CREATE TABLE [OVERLEDEN_PARTNER] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [MEER_DAN_45_ARBEIDSONGESCHIKT] VARCHAR(255),
-    [NABESTAANDEUITKERING_AANGEVRAAGD] VARCHAR(255),
-    [REDEN_ANW_AFGEWEZEN] VARCHAR(255)
+CREATE TABLE [overleden_partner] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [meer_dan_45_arbeidsongeschikt] NVARCHAR(255),
+    [nabestaandeuitkering_aangevraagd] NVARCHAR(255),
+    [reden_anw_afgewezen] NVARCHAR(255)
 );
 
-CREATE TABLE [GESTOPTE_OF_VERLAAGDE_ALIMENTATIE] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [EINDDATUM_ALIMENTATIE] DATE,
-    [LBIO_INGESCHAKELD] VARCHAR(255),
-    [NABESTAANDEUITKERING_AANGEVRAAGD] VARCHAR(255),
-    [OPGAVE_FINANCIËLE_ONDERSTEUNING] DATE,
-    [REDEN_EINDE_OF_VERLAAGDE_ALIMENTATIE] DATE
+CREATE TABLE [reden_aanvraag_levensonderhoud] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [onvoldoende_inkomen] NVARCHAR(255),
+    [reden] NVARCHAR(255),
+    [verblijfstatus] NVARCHAR(255),
+    [wijziging_gezin] NVARCHAR(255),
+    [zelfstandige] NVARCHAR(255)
 );
 
-CREATE TABLE [VERBROKEN_RELATIE] (
-    [REDEN_AANVRAAG_ID] INT PRIMARY KEY,
-    [AFSPRAAK_ONDERHOUDSBIJDRAGE_GEMAAKT] VARCHAR(255),
-    [DATUM_RELATIE_VERBROKEN] DATE,
-    [GEREGISTREERDE_PARTNER] VARCHAR(255),
-    [OPGAVE_FINANCIËLE_ONDERSTEUNING] VARCHAR(255)
+CREATE TABLE [verbroken_relatie] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [afspraak_onderhoudsbijdrage_gemaakt] NVARCHAR(255),
+    [datum_relatie_verbroken] DATE,
+    [geregistreerde_partner] NVARCHAR(255),
+    [opgave_financiële_ondersteuning] NVARCHAR(255)
 );
 
-CREATE TABLE [INGANG_BIJSTANDSUITKERING] (
-    [INGANG_BIJSTANDSUITKERING_ID] INT PRIMARY KEY,
-    [AFWIJKENDE_INGANGSDATUM] DATE,
-    [BEVAT_DIENSTEN_AANVRAAG_LEVENSONDERHOUD_ID] INT,
-    [BEVAT_REDEN_AFWIJKENDE_STARTDATUM_ID] INT,
-    [DATUM_MELDING_BIJ_GEMEENTE] DATE,
-    [GEWENSTE_STARTDATUM_UITKERING] DATE,
-    [NA_MELDING_GEMEENTE_DIGITAAL_VERWEZEN] VARCHAR(255)
+CREATE TABLE [vertrek_uit_asielzoekerscentrum] (
+    [reden_aanvraag_id] INT PRIMARY KEY,
+    [bedrag_weekgeld_coa] DECIMAL(10,2),
+    [einddatum_weekgeld_coa] DATE,
+    [ingangsdatum_huurcontract] DATE,
+    [weekgeld_coa] NVARCHAR(255),
+    [weekgeld_coa_stopt] NVARCHAR(255)
 );
 
-ALTER TABLE [ANDERE_REDEN_AFWIJKENDE_STARTDATUM] ADD CONSTRAINT FK_ANDERE_REDEN_AFWIJKENDE_STARTDATUM_GEN_REDEN_AFWIJKENDE_STARTDATUM FOREIGN KEY ([REDEN_AFWIJKENDE_STARTDATUM_ID]) REFERENCES [REDEN_AFWIJKENDE_STARTDATUM] ([REDEN_AFWIJKENDE_STARTDATUM_ID]);
--- Generalization to REDEN_AFWIJKENDE_STARTDATUM
+ALTER TABLE [andere_reden_afwijkende_startdatum] ADD CONSTRAINT fk_andere_reden_afwijkende_startdatum_gen_reden_afwijkende_startdatum FOREIGN KEY ([reden_afwijkende_startdatum_id]) REFERENCES [reden_afwijkende_startdatum] ([reden_afwijkende_startdatum_id]);
+-- Generalization to reden_afwijkende_startdatum
 
-ALTER TABLE [ANDERE_REDEN_VERZOEK] ADD CONSTRAINT FK_ANDERE_REDEN_VERZOEK_GEN_REDEN_AANVRAAG_LEVENSONDERHOUD FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG_LEVENSONDERHOUD] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG_LEVENSONDERHOUD
+ALTER TABLE [andere_reden_verzoek] ADD CONSTRAINT fk_andere_reden_verzoek_gen_reden_aanvraag_levensonderhoud FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag_levensonderhoud] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag_levensonderhoud
 
-ALTER TABLE [DIENSTEN_AANVRAAG_LEVENSONDERHOUD] ADD CONSTRAINT FK_DIENSTEN_AANVRAAG_LEVENSONDERHOUD_GEN_DIENSTEN_AANVRAAG FOREIGN KEY ([DIENSTEN_AANVRAAG_ID]) REFERENCES [DIENSTEN_AANVRAAG] ([DIENSTEN_AANVRAAG_ID]);
--- Generalization to DIENSTEN_AANVRAAG
+ALTER TABLE [diensten_aanvraag_levensonderhoud] ADD CONSTRAINT fk_diensten_aanvraag_levensonderhoud_gen_diensten_aanvraag FOREIGN KEY ([diensten_aanvraag_id]) REFERENCES [diensten_aanvraag] ([diensten_aanvraag_id]);
+-- Generalization to diensten_aanvraag
 
-ALTER TABLE [GESTOPT_BETAALD_WERK] ADD CONSTRAINT FK_GESTOPT_BETAALD_WERK_GEN_REDEN_AANVRAAG_LEVENSONDERHOUD FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG_LEVENSONDERHOUD] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG_LEVENSONDERHOUD
+ALTER TABLE [gestopt_betaald_werk] ADD CONSTRAINT fk_gestopt_betaald_werk_gen_reden_aanvraag_levensonderhoud FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag_levensonderhoud] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag_levensonderhoud
 
-ALTER TABLE [GESTOPT_OF_VERKOCHT_EIGEN_BEDRIJF] ADD CONSTRAINT FK_GESTOPT_OF_VERKOCHT_EIGEN_BEDRIJF_GEN_REDEN_AANVRAAG_LEVENSONDERHOUD FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG_LEVENSONDERHOUD] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG_LEVENSONDERHOUD
+ALTER TABLE [gestopt_of_verkocht_eigen_bedrijf] ADD CONSTRAINT fk_gestopt_of_verkocht_eigen_bedrijf_gen_reden_aanvraag_levensonderhoud FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag_levensonderhoud] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag_levensonderhoud
 
-ALTER TABLE [GESTOPTE_BIJSTANDUITKERING] ADD CONSTRAINT FK_GESTOPTE_BIJSTANDUITKERING_GEN_REDEN_AANVRAAG_LEVENSONDERHOUD FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG_LEVENSONDERHOUD] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG_LEVENSONDERHOUD
+ALTER TABLE [gestopte_bijstanduitkering] ADD CONSTRAINT fk_gestopte_bijstanduitkering_gen_reden_aanvraag_levensonderhoud FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag_levensonderhoud] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag_levensonderhoud
 
-ALTER TABLE [GESTOPTE_DETENTIE] ADD CONSTRAINT FK_GESTOPTE_DETENTIE_GEN_REDEN_AANVRAAG_LEVENSONDERHOUD FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG_LEVENSONDERHOUD] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG_LEVENSONDERHOUD
+ALTER TABLE [gestopte_detentie] ADD CONSTRAINT fk_gestopte_detentie_gen_reden_aanvraag_levensonderhoud FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag_levensonderhoud] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag_levensonderhoud
 
-ALTER TABLE [GESTOPTE_OF_VERLAAGDE_ALIMENTATIE] ADD CONSTRAINT FK_GESTOPTE_OF_VERLAAGDE_ALIMENTATIE_GEN_REDEN_AANVRAAG_LEVENSONDERHOUD FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG_LEVENSONDERHOUD] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG_LEVENSONDERHOUD
+ALTER TABLE [gestopte_of_verlaagde_alimentatie] ADD CONSTRAINT fk_gestopte_of_verlaagde_alimentatie_gen_reden_aanvraag_levensonderhoud FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag_levensonderhoud] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag_levensonderhoud
 
-ALTER TABLE [GESTOPTE_STUDIEFINANCIERING] ADD CONSTRAINT FK_GESTOPTE_STUDIEFINANCIERING_GEN_REDEN_AANVRAAG_LEVENSONDERHOUD FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG_LEVENSONDERHOUD] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG_LEVENSONDERHOUD
+ALTER TABLE [gestopte_studiefinanciering] ADD CONSTRAINT fk_gestopte_studiefinanciering_gen_reden_aanvraag_levensonderhoud FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag_levensonderhoud] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag_levensonderhoud
 
-ALTER TABLE [GESTOPTE_UITKERING] ADD CONSTRAINT FK_GESTOPTE_UITKERING_GEN_REDEN_AANVRAAG_LEVENSONDERHOUD FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG_LEVENSONDERHOUD] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG_LEVENSONDERHOUD
+ALTER TABLE [gestopte_uitkering] ADD CONSTRAINT fk_gestopte_uitkering_gen_reden_aanvraag_levensonderhoud FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag_levensonderhoud] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag_levensonderhoud
 
-ALTER TABLE [OPNAME_INSTELLING] ADD CONSTRAINT FK_OPNAME_INSTELLING_GEN_REDEN_AFWIJKENDE_STARTDATUM FOREIGN KEY ([REDEN_AFWIJKENDE_STARTDATUM_ID]) REFERENCES [REDEN_AFWIJKENDE_STARTDATUM] ([REDEN_AFWIJKENDE_STARTDATUM_ID]);
--- Generalization to REDEN_AFWIJKENDE_STARTDATUM
+ALTER TABLE [opname_instelling] ADD CONSTRAINT fk_opname_instelling_gen_reden_afwijkende_startdatum FOREIGN KEY ([reden_afwijkende_startdatum_id]) REFERENCES [reden_afwijkende_startdatum] ([reden_afwijkende_startdatum_id]);
+-- Generalization to reden_afwijkende_startdatum
 
-ALTER TABLE [OVERLEDEN_PARTNER] ADD CONSTRAINT FK_OVERLEDEN_PARTNER_GEN_REDEN_AANVRAAG_LEVENSONDERHOUD FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG_LEVENSONDERHOUD] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG_LEVENSONDERHOUD
+ALTER TABLE [overleden_partner] ADD CONSTRAINT fk_overleden_partner_gen_reden_aanvraag_levensonderhoud FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag_levensonderhoud] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag_levensonderhoud
 
-ALTER TABLE [REDEN_AANVRAAG_LEVENSONDERHOUD] ADD CONSTRAINT FK_REDEN_AANVRAAG_LEVENSONDERHOUD_GEN_REDEN_AANVRAAG FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG
+ALTER TABLE [reden_aanvraag_levensonderhoud] ADD CONSTRAINT fk_reden_aanvraag_levensonderhoud_gen_reden_aanvraag FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag
 
-ALTER TABLE [VERBROKEN_RELATIE] ADD CONSTRAINT FK_VERBROKEN_RELATIE_GEN_REDEN_AANVRAAG_LEVENSONDERHOUD FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG_LEVENSONDERHOUD] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG_LEVENSONDERHOUD
+ALTER TABLE [verbroken_relatie] ADD CONSTRAINT fk_verbroken_relatie_gen_reden_aanvraag_levensonderhoud FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag_levensonderhoud] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag_levensonderhoud
 
-ALTER TABLE [VERTREK_UIT_ASIELZOEKERSCENTRUM] ADD CONSTRAINT FK_VERTREK_UIT_ASIELZOEKERSCENTRUM_GEN_REDEN_AANVRAAG_LEVENSONDERHOUD FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG_LEVENSONDERHOUD] ([REDEN_AANVRAAG_ID]);
--- Generalization to REDEN_AANVRAAG_LEVENSONDERHOUD
+ALTER TABLE [vertrek_uit_asielzoekerscentrum] ADD CONSTRAINT fk_vertrek_uit_asielzoekerscentrum_gen_reden_aanvraag_levensonderhoud FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag_levensonderhoud] ([reden_aanvraag_id]);
+-- Generalization to reden_aanvraag_levensonderhoud
 
-ALTER TABLE [WACHTEN_BESLISSING_INSTANTIE] ADD CONSTRAINT FK_WACHTEN_BESLISSING_INSTANTIE_GEN_REDEN_AFWIJKENDE_STARTDATUM FOREIGN KEY ([REDEN_AFWIJKENDE_STARTDATUM_ID]) REFERENCES [REDEN_AFWIJKENDE_STARTDATUM] ([REDEN_AFWIJKENDE_STARTDATUM_ID]);
--- Generalization to REDEN_AFWIJKENDE_STARTDATUM
+ALTER TABLE [wachten_beslissing_instantie] ADD CONSTRAINT fk_wachten_beslissing_instantie_gen_reden_afwijkende_startdatum FOREIGN KEY ([reden_afwijkende_startdatum_id]) REFERENCES [reden_afwijkende_startdatum] ([reden_afwijkende_startdatum_id]);
+-- Generalization to reden_afwijkende_startdatum
 
-ALTER TABLE [WACHTEN_DIGID] ADD CONSTRAINT FK_WACHTEN_DIGID_GEN_REDEN_AFWIJKENDE_STARTDATUM FOREIGN KEY ([REDEN_AFWIJKENDE_STARTDATUM_ID]) REFERENCES [REDEN_AFWIJKENDE_STARTDATUM] ([REDEN_AFWIJKENDE_STARTDATUM_ID]);
--- Generalization to REDEN_AFWIJKENDE_STARTDATUM
+ALTER TABLE [wachten_digi_d] ADD CONSTRAINT fk_wachten_digi_d_gen_reden_afwijkende_startdatum FOREIGN KEY ([reden_afwijkende_startdatum_id]) REFERENCES [reden_afwijkende_startdatum] ([reden_afwijkende_startdatum_id]);
+-- Generalization to reden_afwijkende_startdatum
 
-ALTER TABLE [KP_DNSTN_ANVRG_RDN_ANVRG] ADD CONSTRAINT FK_KP_DNSTN_ANVRG_RDN_ANVRG_1 FOREIGN KEY ([DIENSTEN_AANVRAAG_ID]) REFERENCES [DIENSTEN_AANVRAAG] ([DIENSTEN_AANVRAAG_ID]);
--- DIENSTEN_AANVRAAG (many-to-many junction, Connector_ID: 1692)
+ALTER TABLE [kp_dnstn_anvrg_rdn_anvrg] ADD CONSTRAINT fk_kp_dnstn_anvrg_rdn_anvrg_1 FOREIGN KEY ([diensten_aanvraag_id]) REFERENCES [diensten_aanvraag] ([diensten_aanvraag_id]);
+-- diensten_aanvraag (many-to-many junction, Connector_ID: 11865)
 
-ALTER TABLE [KP_DNSTN_ANVRG_RDN_ANVRG] ADD CONSTRAINT FK_KP_DNSTN_ANVRG_RDN_ANVRG_2 FOREIGN KEY ([REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG] ([REDEN_AANVRAAG_ID]);
--- REDEN_AANVRAAG (many-to-many junction, Connector_ID: 1692)
+ALTER TABLE [kp_dnstn_anvrg_rdn_anvrg] ADD CONSTRAINT fk_kp_dnstn_anvrg_rdn_anvrg_2 FOREIGN KEY ([reden_aanvraag_id]) REFERENCES [reden_aanvraag] ([reden_aanvraag_id]);
+-- reden_aanvraag (many-to-many junction, Connector_ID: 11865)
 
-ALTER TABLE [LEVENSSITUATIE_LEVENSSITUATIE] ADD CONSTRAINT FK_LEVENSSITUATIE_LEVENSSITUATIE_IS_REDEN_TOT FOREIGN KEY ([IS_REDEN_TOT_REDEN_AANVRAAG_ID]) REFERENCES [REDEN_AANVRAAG] ([REDEN_AANVRAAG_ID]);
--- IS_REDEN_TOT (0..1 to 0..*, Connector_ID: 1681)
+ALTER TABLE [reden_aanvraag] ADD CONSTRAINT fk_reden_aanvraag_is_reden_tot FOREIGN KEY ([is_reden_tot_levenssituatie_levenssituatie_id]) REFERENCES [levenssituatie_levenssituatie] ([levenssituatie_levenssituatie_id]);
+-- is_reden_tot (0..1 to 0..*, Connector_ID: 11854)
 
-ALTER TABLE [INGANG_BIJSTANDSUITKERING] ADD CONSTRAINT FK_INGANG_BIJSTANDSUITKERING_BEVAT FOREIGN KEY ([BEVAT_REDEN_AFWIJKENDE_STARTDATUM_ID]) REFERENCES [REDEN_AFWIJKENDE_STARTDATUM] ([REDEN_AFWIJKENDE_STARTDATUM_ID]);
--- BEVAT (0..1 to 0..1, Connector_ID: 1682)
+ALTER TABLE [ingang_bijstandsuitkering] ADD CONSTRAINT fk_ingang_bijstandsuitkering_bevat FOREIGN KEY ([bevat_reden_afwijkende_startdatum_id]) REFERENCES [reden_afwijkende_startdatum] ([reden_afwijkende_startdatum_id]);
+-- bevat (0..1 to 0..1, Connector_ID: 11855)
 
-ALTER TABLE [INGANG_BIJSTANDSUITKERING] ADD CONSTRAINT FK_INGANG_BIJSTANDSUITKERING_BEVAT_2 FOREIGN KEY ([BEVAT_DIENSTEN_AANVRAAG_LEVENSONDERHOUD_ID]) REFERENCES [DIENSTEN_AANVRAAG] ([DIENSTEN_AANVRAAG_ID]);
--- BEVAT (0..* to 1, Connector_ID: 1690)
+ALTER TABLE [ingang_bijstandsuitkering] ADD CONSTRAINT fk_ingang_bijstandsuitkering_bevat_2 FOREIGN KEY ([bevat_diensten_aanvraag_levensonderhoud_id]) REFERENCES [diensten_aanvraag_levensonderhoud] ([diensten_aanvraag_id]);
+-- bevat (0..* to 1, Connector_ID: 11863)
 

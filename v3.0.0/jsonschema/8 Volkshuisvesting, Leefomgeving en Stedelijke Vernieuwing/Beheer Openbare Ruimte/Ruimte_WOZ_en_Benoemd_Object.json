@@ -1,0 +1,314 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ruimte WOZ en Benoemd Object",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Ruimte WOZ en Benoemd Object",
+  "$defs": {
+    "KadastraleMutatie": {
+      "title": "KadastraleMutatie",
+      "description": "Wijziging in de kadatrale registratie",
+      "type": "object",
+      "properties": {}
+    },
+    "AdresseerbaarObject": {
+      "title": "AdresseerbaarObject",
+      "description": "Een adresseerbaar object is een object waaraan formeel adressen kunnen en moeten worden toegekend: een verblijfsobject, standplaats of ligplaats. Toelichting: Een object dat een adres heeft of krijgt. Adresseerbare objecten zijn: een verblijfsobject, een standplaats en een ligplaats.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "De unieke aanduiding van een AdresseerbaarObject."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "typeAdresseerbaarObject": {
+          "type": "string"
+        }
+      }
+    },
+    "Document": {
+      "title": "Document",
+      "description": "Geheel van gegevens met een eigen identiteit ongeacht zijn vorm, met de bijbehorende metadata ontvangen of opgemaakt door een natuurlijke en/of rechtspersoon bij de uitvoering van taken, zijnde een ENKELVOUDIG DOCUMENT of een SAMENGESTELD DOCUMENT.",
+      "type": "object",
+      "properties": {
+        "documentIdentificatie": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">Een binnen een gegeven context ondubbelzinnige referentie naar het document.</font>\n<font color=\"#610e6a\">Bijvoorbeeld potsregistratienummer</font>"
+        },
+        "datumCreatieDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een datum of een gebeurtenis in de levenscyclus van het document.</font>"
+        },
+        "datumOntvangstdocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het DOCUMENT ontvangen is.</font>"
+        },
+        "documentTitel": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De naam waaronder het document formeel bekend is.</font>"
+        },
+        "documentBeschrijving": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een generieke beschrijving van de inhoud van het document.</font>"
+        },
+        "datumVerzendingDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het DOCUMENT verzonden is.</font>"
+        },
+        "vertrouwelijkAanduiding": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Aanduiding van de mate waarin het DOCUMENT voor de openbaarheid bestemd is.</font>"
+        },
+        "documentAuteur": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De persoon of organisatie die in de eerste plaats verantwoordelijk is voor het creëren van de inhoud van het document.</font>"
+        }
+      }
+    },
+    "Appartementsrecht": {
+      "title": "Appartementsrecht",
+      "description": "Een KADASTRALE ONROERENDE ZAAK dat een aandeel is in de \ngoederen die in de splitsing zijn betrokken, dat de bevoegdheid omvat tot het uitsluitend gebruik van bepaalde gedeelten van het gebouw die blijkens hun inrichting bestemd zijn of worden om als afzonderlijk geheel te worden \ngebruikt (art. 5:106 lid 4 BW).",
+      "type": "object",
+      "properties": {}
+    },
+    "KadastraalPerceel": {
+      "title": "KadastraalPerceel",
+      "description": "Een KADASTRALE ONROERENDE ZAAK dat een kadastraal geïdentificeerd en met kadastrale grenzen begrensd deel van het Nederlands grondgebied betreft (art. 1 lid 1 Kadasterwet).",
+      "type": "object",
+      "properties": {
+        "begrenzingPerceel": {
+          "type": "string",
+          "description": "Het geheel van lijnketens waarmee de vlakomtrek van een perceel wordt gevormd."
+        },
+        "indicatieDeelperceel": {
+          "type": "boolean",
+          "description": "Geeft aan of het een deelperceel betreft."
+        },
+        "omschrijvingDeelperceel": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Het in een ter inschrijving aangeboden stuk beschreven tekst, dat een nadere omschrijving geeft van het gekochte deel van een perceel."
+        },
+        "groottePerceel": {
+          "type": "number",
+          "description": "Een door de Dienst op grond van de kadastrale grenzen van een perceel berekende indicatieve grootte van een perceel ten tijde van vorming van dat perceel."
+        },
+        "aanduidingSoortGrootte": {
+          "type": "string",
+          "description": "Een aanduiding die voorafgaand aan de meting middels een melding in de aktetekst wordt bepaald en aangeeft of er bij de afsplitsing van een deel van een perceel sprake zal zijn van een vastgestelde grootte, dan wel een indicatieve grootte."
+        },
+        "plaatscoordinatenPerceel": {
+          "type": "string",
+          "description": "De aanduiding van een kaartpunt voor de weergave van de identificatie van een perceel (centroïde)."
+        }
+      }
+    },
+    "KadastraleOnroerendeZaak": {
+      "title": "KadastraleOnroerendeZaak",
+      "description": "Een geregistreerd goed waarvoor bij overdracht of vestiging van rechten inschrijving in de openbare registers van het Kadaster is vereist zijnde een KADASTRAAL PERCEEL of een APPARTEMENTSRECHT.",
+      "type": "object",
+      "properties": {
+        "kadastraleGemeentecode": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "AKR code voor de kadastrale gemeente."
+        },
+        "landInrichtingRenteBedrag": {
+          "type": "number",
+          "description": "Het bedrag waarmee de Onroerende zaak is belast in het kader van de landinrichtingswet."
+        },
+        "landInrichtingRenteEindejaar": {
+          "type": "integer"
+        },
+        "perceelnummer": {
+          "type": "integer",
+          "description": "Het perceelnummer dat een geheel perceel of een complex uniek identificeert binnen de sectie."
+        },
+        "kadastraleGemeente": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "De   KADASTRALE   GEMEENTE   waarin   de   KADASTRALE\nONROERENDE ZAAK gelegen is."
+        },
+        "sectie": {
+          "type": "string",
+          "maxLength": 2,
+          "description": "De sectie die de sectie binnen de kadastrale gemeente uniek identificeert."
+        },
+        "appartementsrechtvolgnummer": {
+          "type": "integer",
+          "description": "Nummer dat het kadastraal object uniek identificeert als een appartementsrecht binnen het complex."
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gegevens van de kadastrale onroerende zaak voor het eerst geldig zijn geworden."
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gegevens van de kadastrale onroerende zaak voor het laatst geldig zijn geweest."
+        },
+        "oppervlakte": {
+          "type": "integer"
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 250
+        },
+        "locatieOmschrijving": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "koopsom": {
+          "type": "number"
+        },
+        "koopjaar": {
+          "type": "integer"
+        },
+        "cultuurcodeOnbebouwd": {
+          "type": "string"
+        },
+        "ligging": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "valutacode": {
+          "type": "string"
+        },
+        "begrenzing": {
+          "type": "string",
+          "description": "Geometrie (GM_Surface) als WKT of GeoJSON"
+        }
+      }
+    },
+    "KadastraleOnroerendeZaakAantekening": {
+      "title": "KadastraleOnroerendeZaakAantekening",
+      "description": "Aanduiding van het feit, genoemd in een Stuk, dat betrekking heeft op een onroerende zaak en dat gevolgen kan hebben voor de uitoefening van rechten op de onroerende zaak.",
+      "type": "object",
+      "properties": {
+        "kadasterIdentificatieAantekening": {
+          "type": "string",
+          "description": "Een door het Kadaster toegekend landelijk uniek nummer aan een aantekening."
+        },
+        "aardAantekeningKadastraalObject": {
+          "type": "string",
+          "description": "Aanduiding welk feit er bestaat, genoemd in een Stuk, dat betrekking heeft op een onroerende zaak en dat gevolgen kan hebben voor de uitoefening van rechten op de onroerende zaak."
+        },
+        "beschrijvingAantekeningKadastraalObject": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "Een tekstuele toelichting inzake de aantekening bij het kadastraal object."
+        },
+        "datumBeginAantekeningKadastraalObject": {
+          "type": "string",
+          "format": "date",
+          "description": "Deze begindatum geeft aan wanneer een bepaalde aantekening rechtsgeldig geworden is."
+        },
+        "datumEindeAantekeningKadastraalObject": {
+          "type": "string",
+          "format": "date",
+          "description": "Deze einddatum geeft aan wanneer een bepaalde aantekening niet langer meer rechtsgeldig is."
+        }
+      }
+    },
+    "Rechtspersoon": {
+      "title": "Rechtspersoon",
+      "description": "Een NATUURLIJK PERSOON of een NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "adresBinnenland": {
+          "type": "string",
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is."
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 149,
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is in het buitenland."
+        },
+        "rekeningnummer": {
+          "type": "string",
+          "maxLength": 34,
+          "pattern": "^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$",
+          "description": "Het nummer van een Nederlandse bank/girorekening, zoals dat door een bankinstelling als identificator aan een overeenkomst tussen de bank en een of meer subjecten wordt toegekend, op basis waarvan het SUBJECT in de regel financieel communiceert."
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Elektronisch postadres waaronder het subject in de regel bereikbaar is."
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 17,
+          "description": "De unieke identificatie van het SUBJECT"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De benaming van het SUBJECT"
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Bron: Handelsregister"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Telefoonnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "adresCorrespondentie": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "postbus of antwoordnummer"
+        }
+      }
+    },
+    "ZakelijkRecht": {
+      "title": "ZakelijkRecht",
+      "description": "Het eigendom van, of een beperkt recht van een natuurlijk of niet-natuurlijk persoon (PERSOON) op, een onroerende zaak (met uitzondering van hypotheken en beslagen).",
+      "type": "object",
+      "properties": {
+        "identificatieZakelijkRecht": {
+          "type": "string",
+          "description": "Een door het Kadaster toegekende landelijk uniek nummer aan een recht."
+        },
+        "aardZakelijkRecht": {
+          "type": "string",
+          "description": "Een aanduiding voor de aard van het recht."
+        },
+        "datumIngangRecht": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de notariële akte is ingeschreven of anderszins een brondocument waar het zakelijk recht op berust is ingeschreven."
+        },
+        "datumEindeRecht": {
+          "type": "string",
+          "format": "date",
+          "description": "De laatste dag waarop het recht volgens het brondocument, op grond waarvan het recht is opgevoerd, nog van toepassing zal zijn."
+        },
+        "toelichtingBewaarder": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "ToelichtingBewaarder is een toelichtende tekst die de bewaarder vermeld wil hebben bij de onroerende zaak."
+        }
+      }
+    }
+  }
+}

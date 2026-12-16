@@ -1,35 +1,37 @@
-CREATE TABLE [FUNCTIE] (
-    [FUNCTIE_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(50),
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [SCHAAL] VARCHAR(20),
-    [TAKEN] NVARCHAR(MAX)
+CREATE TABLE [functie] (
+    [functie_id] INT PRIMARY KEY,
+    [code] NVARCHAR(50),
+    [leidinggevend] BIT,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX),
+    [schaal] INT,
+    [taken] NVARCHAR(MAX),
+    [werkomgeving] NVARCHAR(255)
 );
 
-CREATE TABLE [OPDRACHTNEMER] (
-    [OPDRACHTNEMER_ID] INT PRIMARY KEY,
-    [CLUSTERCODE] VARCHAR(20),
-    [CLUSTERCODEOMSCHRIJVING] VARCHAR(80),
-    [NAAM] VARCHAR(80),
-    [NUMMER] VARCHAR(20),
-    [OMSCHRIJVING] VARCHAR(80),
-    [UITGEVOERD_DOOR_FUNCTIE_ID] INT
+CREATE TABLE [opdrachtgever] (
+    [opdrachtgever_id] INT PRIMARY KEY,
+    [clustercode] NVARCHAR(20),
+    [cluster_omschrijving] NVARCHAR(80),
+    [naam] NVARCHAR(80),
+    [nummer] NVARCHAR(20),
+    [omschrijving] NVARCHAR(MAX),
+    [uitgevoerd_door_functie_id] INT
 );
 
-CREATE TABLE [OPDRACHTGEVER] (
-    [OPDRACHTGEVER_ID] INT PRIMARY KEY,
-    [CLUSTERCODE] VARCHAR(20),
-    [CLUSTEROMSCHRIJVING] VARCHAR(80),
-    [NAAM] VARCHAR(80),
-    [NUMMER] VARCHAR(20),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [UITGEVOERD_DOOR_FUNCTIE_ID] INT
+CREATE TABLE [opdrachtnemer] (
+    [opdrachtnemer_id] INT PRIMARY KEY,
+    [clustercode] NVARCHAR(20),
+    [clustercode_omschrijving] NVARCHAR(80),
+    [naam] NVARCHAR(80),
+    [nummer] NVARCHAR(20),
+    [omschrijving] NVARCHAR(80),
+    [uitgevoerd_door_functie_id] INT
 );
 
-ALTER TABLE [OPDRACHTNEMER] ADD CONSTRAINT FK_OPDRACHTNEMER_UITGEVOERD_DOOR FOREIGN KEY ([UITGEVOERD_DOOR_FUNCTIE_ID]) REFERENCES [FUNCTIE] ([FUNCTIE_ID]);
--- UITGEVOERD_DOOR (0..* to 1, Connector_ID: 477)
+ALTER TABLE [opdrachtnemer] ADD CONSTRAINT fk_opdrachtnemer_uitgevoerd_door FOREIGN KEY ([uitgevoerd_door_functie_id]) REFERENCES [functie] ([functie_id]);
+-- uitgevoerd_door (0..* to 1, Connector_ID: 11265)
 
-ALTER TABLE [OPDRACHTGEVER] ADD CONSTRAINT FK_OPDRACHTGEVER_UITGEVOERD_DOOR FOREIGN KEY ([UITGEVOERD_DOOR_FUNCTIE_ID]) REFERENCES [FUNCTIE] ([FUNCTIE_ID]);
--- UITGEVOERD_DOOR (0..* to 1, Connector_ID: 479)
+ALTER TABLE [opdrachtgever] ADD CONSTRAINT fk_opdrachtgever_uitgevoerd_door FOREIGN KEY ([uitgevoerd_door_functie_id]) REFERENCES [functie] ([functie_id]);
+-- uitgevoerd_door (0..* to 1, Connector_ID: 11267)
 

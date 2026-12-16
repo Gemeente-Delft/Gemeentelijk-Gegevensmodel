@@ -1,229 +1,220 @@
-CREATE TABLE ACTIE (
-    MELDING_ID INTEGER PRIMARY KEY
+CREATE TABLE crow_kwaliteitsniveaus_enum (
+    crow_kwaliteitsniveaus_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE MELDINGONGEVAL (
-    MELDING_ID INTEGER PRIMARY KEY
-);
-
-CREATE TABLE KP_MLDNG_BHRBJCT (
-    KP_MLDNG_BHRBJCT_ID INTEGER PRIMARY KEY,
-    MELDING_ID INTEGER,
-    BEHEEROBJECT_ID INTEGER
-);
-
-CREATE TABLE LOGBOEK (
-    LOGBOEK_ID INTEGER PRIMARY KEY,
-    BEVAT_MELDING_ID INTEGER
-);
-
-CREATE TABLE SCHOUWRONDE (
-    SCHOUWRONDE_ID INTEGER PRIMARY KEY,
-    HEEFT_MELDING_ID INTEGER
-);
-
-CREATE TABLE MEDEWERKER (
-    MEDEWERKER_ID INTEGER PRIMARY KEY,
-    ACHTERNAAM VARCHAR(200),
-    DATUMINDIENST DATE,
-    DATUMUITDIENST DATE,
-    EMAILADRES VARCHAR(255),
-    EXTERN BOOLEAN,
-    FUNCTIE VARCHAR(50),
-    GELEVERD_VIA_LEVERANCIER_ID INTEGER,
-    GESLACHTSAANDUIDING VARCHAR(255),
-    MEDEWERKERIDENTIFICATIE VARCHAR(255),
-    MEDEWERKERTOELICHTING VARCHAR(255),
-    ROEPNAAM VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20),
-    VOERT_UIT_SCHOUWRONDE_ID INTEGER,
-    VOORLETTERS VARCHAR(20),
-    VOORVOEGSELACHTERNAAM VARCHAR(255)
-);
-
-CREATE TABLE STORING (
-    MELDING_ID INTEGER PRIMARY KEY
-);
-
-CREATE TABLE KWALITEITSCATALOGUS_OPENBARE_RUIMTE (
-    KWALITEITSCATALOGUS_OPENBARE_RUIMTE_ID INTEGER PRIMARY KEY
-);
-
-CREATE TABLE BEHEEROBJECT (
-    BEHEEROBJECT_ID INTEGER PRIMARY KEY,
-    AANGEMAAKTDOOR VARCHAR(200),
-    BEGINGARANTIEPERIODE VARCHAR(255),
-    BEHEERGEBIED VARCHAR(255),
-    BEHEEROBJECTBEHEERVAK VARCHAR(255),
-    BEHEEROBJECTGEBRUIKSFUNCTIE VARCHAR(255),
-    BEHEEROBJECTMEMO VARCHAR(255),
-    BESCHERMDEFLORAENFAUNA BOOLEAN,
-    BUURT VARCHAR(80),
-    CONVERSIEID VARCHAR(50),
-    DATUMMUTATIE DATE,
-    DATUMOPLEVERING DATE,
-    DATUMPUBLICATIELV DATE,
-    DATUMVERWIJDERING DATE,
-    EINDEGARANTIEPERIODE DATE,
-    GEBIEDSTYPE VARCHAR(255),
-    GEMEENTE VARCHAR(80),
-    GEOMETRIE GEOMETRY,
-    GEWIJZIGDDOOR VARCHAR(200),
-    GRONDSOORT VARCHAR(255),
-    GRONDSOORTPLUS VARCHAR(255),
-    HEEFT_LOGBOEK_ID INTEGER,
-    IDENTIFICATIEIMBOR VARCHAR(255),
-    IDENTIFICATIEIMGEO VARCHAR(255),
-    JAARVANAANLEG VARCHAR(255),
-    OBJECTBEGINTIJD TIMESTAMP,
-    OBJECTEINDTIJD TIMESTAMP,
-    ONDERHOUDSPLICHTIGE VARCHAR(255),
-    OPENBARERUIMTE VARCHAR(80),
-    POSTCODE VARCHAR(255),
-    RELATIEVEHOOGTELIGGING VARCHAR(255),
-    STADSDEEL VARCHAR(80),
-    STATUS VARCHAR(255),
-    THEORETISCHEINDEJAAR DATE,
-    TIJDSTIPREGISTRATIE TIMESTAMP,
-    TYPEBEHEERDER VARCHAR(255),
-    TYPEBEHEERDERPLUS VARCHAR(255),
-    TYPEEIGENAAR VARCHAR(255),
-    TYPEEIGENAARPLUS VARCHAR(255),
-    TYPELIGGING VARCHAR(255),
-    WATERSCHAP VARCHAR(80),
-    WIJK VARCHAR(80),
-    WOONPLAATS VARCHAR(80),
-    ZETTINGSGEVOELIGHEID VARCHAR(255),
-    ZETTINGSGEVOELIGHEIDPLUS VARCHAR(255)
-);
-
-CREATE TABLE NATUURLIJKPERSOON (
-    NATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    AANDUIDINGNAAMGEBRUIK VARCHAR(50),
-    AANHEFAANSCHRIJVING VARCHAR(50),
-    ACADEMISCHETITEL VARCHAR(80),
-    ACHTERNAAM VARCHAR(100),
-    ADELLIJKETITELOFPREDIKAAT VARCHAR(255),
-    ANUMMER VARCHAR(20),
-    BIJZONDERNEDERLANDERSCHAP VARCHAR(50),
-    BURGERSERVICENUMMER VARCHAR(255),
-    DATUMGEBOORTE DATE,
-    DATUMOVERLIJDEN DATE,
-    GEBOORTELAND VARCHAR(255),
-    GEBOORTEPLAATS VARCHAR(200),
-    GESLACHTSAANDUIDING VARCHAR(255),
-    GESLACHTSNAAM VARCHAR(200),
-    GESLACHTSNAAMAANSCHRIJVING VARCHAR(200),
-    HANDLICHTING VARCHAR(50),
-    INDICATIEAFSCHERMINGPERSOONSGEGEVENS BOOLEAN,
-    INDICATIEOVERLEDEN BOOLEAN,
-    LANDOVERLIJDEN VARCHAR(255),
-    NATIONALITEIT VARCHAR(100),
-    OVERLIJDENSPLAATS VARCHAR(200),
-    VOORLETTERSAANSCHRIJVING VARCHAR(20),
-    VOORNAMEN VARCHAR(200),
-    VOORNAMENAANSCHRIJVING VARCHAR(200),
-    VOORVOEGSELGESLACHTSNAAM VARCHAR(80)
-);
-
-CREATE TABLE CROW_KWALITEITSNIVEAUS_ENUM (
-    CROW_KWALITEITSNIVEAUS_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO CROW_KWALITEITSNIVEAUS_ENUM (CROW_KWALITEITSNIVEAUS_ENUM_ID, VALUE) VALUES
+INSERT INTO crow_kwaliteitsniveaus_enum (crow_kwaliteitsniveaus_enum_id, value) VALUES
     (1, 'NIVEAU_A'),
     (2, 'NIVEAU_A_'),
     (3, 'NIVEAU_B'),
     (4, 'NIVEAU_C'),
     (5, 'NIVEAU_D');
 
-CREATE TABLE CROW_MELDING (
-    MELDING_ID INTEGER PRIMARY KEY,
-    CONFORM_KWALITEITSCATALOGUS_OPENBARE_RUIMTE_ID INTEGER,
-    KWALITEITSNIVEAU_ENUM_ID INTEGER
+CREATE TABLE kwaliteitscatalogus_openbare_ruimte (
+    kwaliteitscatalogus_openbare_ruimte_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE INSPECTIE (
-    MELDING_ID INTEGER PRIMARY KEY
+CREATE TABLE leverancier (
+    leverancier_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200),
+    nummer VARCHAR(40)
 );
 
-CREATE TABLE LEVERANCIER (
-    LEVERANCIER_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200),
-    NUMMER VARCHAR(255)
+CREATE TABLE logboek (
+    logboek_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE MELDING (
-    MELDING_ID INTEGER PRIMARY KEY,
-    ADVIES TEXT,
-    CATEGORIE VARCHAR(80),
-    CONSTATERING TEXT,
-    DATUMADVIES DATE,
-    DATUMMELDING DATE,
-    DATUMUITVOERING DATE,
-    FOTO VARCHAR(255),
-    LOCATIE VARCHAR(255),
-    MELDER_MEDEWERKER_ID INTEGER,
-    MELDER_NATUURLIJKPERSOON_ID INTEGER,
-    OPMERKINGEN TEXT,
-    STATUS VARCHAR(255),
-    UITGEVOERD BOOLEAN,
-    UITVOERDER_LEVERANCIER_ID INTEGER,
-    UITVOERDER_MEDEWERKER_ID INTEGER
+CREATE TABLE natuurlijk_persoon (
+    natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    aanduiding_naamgebruik VARCHAR(50),
+    aanhef_aanschrijving VARCHAR(50),
+    academische_titel VARCHAR(80),
+    achternaam VARCHAR(100),
+    adellijke_titel_of_predikaat VARCHAR(255),
+    anummer VARCHAR(20),
+    bijzonder_nederlanderschap VARCHAR(50),
+    burgerservicenummer VARCHAR(9),
+    datum_geboorte CHAR(8),
+    datum_overlijden CHAR(8),
+    geboorteland VARCHAR(255),
+    geboorteplaats VARCHAR(200),
+    geslachtsaanduiding VARCHAR(1),
+    geslachtsnaam VARCHAR(200),
+    geslachtsnaam_aanschrijving VARCHAR(200),
+    handlichting VARCHAR(50),
+    indicatie_afscherming_persoonsgegevens BOOLEAN,
+    indicatie_overleden BOOLEAN,
+    land_overlijden VARCHAR(255),
+    nationaliteit VARCHAR(100),
+    overlijdensplaats VARCHAR(200),
+    voorletters_aanschrijving VARCHAR(20),
+    voornamen VARCHAR(200),
+    voornamen_aanschrijving VARCHAR(200),
+    voorvoegsel_geslachtsnaam VARCHAR(80)
 );
 
-ALTER TABLE ACTIE ADD CONSTRAINT FK_ACTIE_GEN_MELDING FOREIGN KEY (MELDING_ID) REFERENCES MELDING (MELDING_ID);
--- Generalization to MELDING
+CREATE TABLE medewerker (
+    medewerker_id INTEGER PRIMARY KEY,
+    achternaam VARCHAR(200),
+    datum_in_dienst DATE,
+    datum_uit_dienst DATE,
+    emailadres VARCHAR(254),
+    extern TEXT,
+    functie VARCHAR(50),
+    geleverd_via_leverancier_id INTEGER,
+    geslachtsaanduiding VARCHAR(1),
+    medewerker_identificatie VARCHAR(24),
+    medewerker_toelichting VARCHAR(1000),
+    roepnaam VARCHAR(30),
+    telefoonnummer VARCHAR(20),
+    voorletters VARCHAR(20),
+    voorvoegsel_achternaam VARCHAR(10)
+);
 
-ALTER TABLE CROW_MELDING ADD CONSTRAINT FK_CROW_MELDING_GEN_MELDING FOREIGN KEY (MELDING_ID) REFERENCES MELDING (MELDING_ID);
--- Generalization to MELDING
+CREATE TABLE beheerobject (
+    beheerobject_id INTEGER PRIMARY KEY,
+    aangemaakt_door VARCHAR(200),
+    begin_garantieperiode DATE,
+    beheergebied VARCHAR(255),
+    beheerobject_memo TEXT,
+    beschermde_flora_en_fauna BOOLEAN,
+    buurt VARCHAR(80),
+    datum_mutatie DATE,
+    datum_oplevering DATE,
+    datum_publicatie_lv DATE,
+    datum_verwijdering DATE,
+    einde_garantieperiode DATE,
+    gebiedstype VARCHAR(255),
+    gemeente VARCHAR(80),
+    gewijzigd_door VARCHAR(200),
+    grondsoort VARCHAR(255),
+    grondsoort_plus VARCHAR(255),
+    heeft_logboek_id INTEGER,
+    object_begin_tijd TIMESTAMP,
+    object_eindtijd TIMESTAMP,
+    onderhoudsplichtige VARCHAR(255),
+    openbare_ruimte VARCHAR(80),
+    postcode VARCHAR(6),
+    stadsdeel VARCHAR(80),
+    theoretisch_eindejaar INTEGER,
+    tijdstip_registratie TIMESTAMP,
+    type_beheerder VARCHAR(255),
+    type_beheerder_plus VARCHAR(255),
+    type_eigenaar VARCHAR(255),
+    type_eigenaar_plus VARCHAR(255),
+    type_ligging VARCHAR(255),
+    waterschap VARCHAR(80),
+    wijk VARCHAR(80),
+    woonplaats VARCHAR(80),
+    zettingsgevoeligheid VARCHAR(255),
+    zettingsgevoeligheid_plus VARCHAR(255)
+);
 
-ALTER TABLE INSPECTIE ADD CONSTRAINT FK_INSPECTIE_GEN_MELDING FOREIGN KEY (MELDING_ID) REFERENCES MELDING (MELDING_ID);
--- Generalization to MELDING
+CREATE TABLE schouwronde (
+    schouwronde_id INTEGER PRIMARY KEY,
+    voert_uit_medewerker_id INTEGER
+);
 
-ALTER TABLE MELDINGONGEVAL ADD CONSTRAINT FK_MELDINGONGEVAL_GEN_MELDING FOREIGN KEY (MELDING_ID) REFERENCES MELDING (MELDING_ID);
--- Generalization to MELDING
+CREATE TABLE melding (
+    melding_id INTEGER PRIMARY KEY,
+    advies TEXT,
+    bevat_logboek_id INTEGER,
+    categorie VARCHAR(80),
+    constatering TEXT,
+    datum_advies TIMESTAMP,
+    datum_melding TIMESTAMP,
+    datum_uitvoering TIMESTAMP,
+    foto BYTEA,
+    heeft_schouwronde_id INTEGER,
+    locatie GEOMETRY,
+    melder_medewerker_id INTEGER,
+    melder_natuurlijk_persoon_id INTEGER,
+    opmerkingen TEXT,
+    status VARCHAR(40),
+    uitgevoerd BOOLEAN,
+    uitvoerder_leverancier_id INTEGER,
+    uitvoerder_medewerker_id INTEGER
+);
 
-ALTER TABLE STORING ADD CONSTRAINT FK_STORING_GEN_MELDING FOREIGN KEY (MELDING_ID) REFERENCES MELDING (MELDING_ID);
--- Generalization to MELDING
+CREATE TABLE actie (
+    melding_id INTEGER PRIMARY KEY
+);
 
-ALTER TABLE KP_MLDNG_BHRBJCT ADD CONSTRAINT FK_KP_MLDNG_BHRBJCT_1 FOREIGN KEY (MELDING_ID) REFERENCES MELDING (MELDING_ID);
--- MELDING (many-to-many junction, Connector_ID: 806)
+CREATE TABLE crow_melding (
+    melding_id INTEGER PRIMARY KEY,
+    conform_kwaliteitscatalogus_openbare_ruimte_id INTEGER,
+    kwaliteitsniveau_enum_id INTEGER
+);
 
-ALTER TABLE KP_MLDNG_BHRBJCT ADD CONSTRAINT FK_KP_MLDNG_BHRBJCT_2 FOREIGN KEY (BEHEEROBJECT_ID) REFERENCES BEHEEROBJECT (BEHEEROBJECT_ID);
--- BEHEEROBJECT (many-to-many junction, Connector_ID: 806)
+CREATE TABLE inspectie (
+    melding_id INTEGER PRIMARY KEY
+);
 
-ALTER TABLE SCHOUWRONDE ADD CONSTRAINT FK_SCHOUWRONDE_HEEFT FOREIGN KEY (HEEFT_MELDING_ID) REFERENCES MELDING (MELDING_ID);
--- HEEFT (0..1 to 0..*, Connector_ID: 733)
+CREATE TABLE kp_mldng_bhrbjct (
+    kp_mldng_bhrbjct_id INTEGER PRIMARY KEY,
+    melding_id INTEGER,
+    beheerobject_id INTEGER
+);
 
-ALTER TABLE MELDING ADD CONSTRAINT FK_MELDING_UITVOERDER FOREIGN KEY (UITVOERDER_MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- UITVOERDER (0..* to 0..1, Connector_ID: 734)
+CREATE TABLE melding_ongeval (
+    melding_id INTEGER PRIMARY KEY
+);
 
-ALTER TABLE MELDING ADD CONSTRAINT FK_MELDING_UITVOERDER_2 FOREIGN KEY (UITVOERDER_LEVERANCIER_ID) REFERENCES LEVERANCIER (LEVERANCIER_ID);
--- UITVOERDER (0..* to 0..1, Connector_ID: 735)
+CREATE TABLE storing (
+    melding_id INTEGER PRIMARY KEY
+);
 
-ALTER TABLE MELDING ADD CONSTRAINT FK_MELDING_MELDER FOREIGN KEY (MELDER_NATUURLIJKPERSOON_ID) REFERENCES NATUURLIJKPERSOON (NATUURLIJKPERSOON_ID);
--- MELDER (0..* to 0..1, Connector_ID: 736)
+ALTER TABLE actie ADD CONSTRAINT fk_actie_gen_melding FOREIGN KEY (melding_id) REFERENCES melding (melding_id);
+-- Generalization to melding
 
-ALTER TABLE MELDING ADD CONSTRAINT FK_MELDING_MELDER_2 FOREIGN KEY (MELDER_MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- MELDER (0..* to 0..1, Connector_ID: 737)
+ALTER TABLE crow_melding ADD CONSTRAINT fk_crow_melding_gen_melding FOREIGN KEY (melding_id) REFERENCES melding (melding_id);
+-- Generalization to melding
 
-ALTER TABLE LOGBOEK ADD CONSTRAINT FK_LOGBOEK_BEVAT FOREIGN KEY (BEVAT_MELDING_ID) REFERENCES MELDING (MELDING_ID);
--- BEVAT (1 to 0..*, Connector_ID: 738)
+ALTER TABLE inspectie ADD CONSTRAINT fk_inspectie_gen_melding FOREIGN KEY (melding_id) REFERENCES melding (melding_id);
+-- Generalization to melding
 
-ALTER TABLE CROW_MELDING ADD CONSTRAINT FK_CROW_MELDING_CONFORM FOREIGN KEY (CONFORM_KWALITEITSCATALOGUS_OPENBARE_RUIMTE_ID) REFERENCES KWALITEITSCATALOGUS_OPENBARE_RUIMTE (KWALITEITSCATALOGUS_OPENBARE_RUIMTE_ID);
--- CONFORM (0..* to 1, Connector_ID: 744)
+ALTER TABLE melding_ongeval ADD CONSTRAINT fk_melding_ongeval_gen_melding FOREIGN KEY (melding_id) REFERENCES melding (melding_id);
+-- Generalization to melding
 
-ALTER TABLE BEHEEROBJECT ADD CONSTRAINT FK_BEHEEROBJECT_HEEFT FOREIGN KEY (HEEFT_LOGBOEK_ID) REFERENCES LOGBOEK (LOGBOEK_ID);
--- HEEFT (1 to 0..1, Connector_ID: 807)
+ALTER TABLE storing ADD CONSTRAINT fk_storing_gen_melding FOREIGN KEY (melding_id) REFERENCES melding (melding_id);
+-- Generalization to melding
 
-ALTER TABLE MEDEWERKER ADD CONSTRAINT FK_MEDEWERKER_VOERT_UIT FOREIGN KEY (VOERT_UIT_SCHOUWRONDE_ID) REFERENCES SCHOUWRONDE (SCHOUWRONDE_ID);
--- VOERT_UIT (1 to 0..*, Connector_ID: 2193)
+ALTER TABLE kp_mldng_bhrbjct ADD CONSTRAINT fk_kp_mldng_bhrbjct_1 FOREIGN KEY (melding_id) REFERENCES melding (melding_id);
+-- melding (many-to-many junction, Connector_ID: 11594)
 
-ALTER TABLE MEDEWERKER ADD CONSTRAINT FK_MEDEWERKER_GELEVERD_VIA FOREIGN KEY (GELEVERD_VIA_LEVERANCIER_ID) REFERENCES LEVERANCIER (LEVERANCIER_ID);
--- GELEVERD_VIA (0..* to 0..1, Connector_ID: 2194)
+ALTER TABLE kp_mldng_bhrbjct ADD CONSTRAINT fk_kp_mldng_bhrbjct_2 FOREIGN KEY (beheerobject_id) REFERENCES beheerobject (beheerobject_id);
+-- beheerobject (many-to-many junction, Connector_ID: 11594)
 
-ALTER TABLE CROW_MELDING ADD CONSTRAINT FK_CROW_MELDING_KWALITEITSNIVEAU_ENUM_ID FOREIGN KEY (KWALITEITSNIVEAU_ENUM_ID) REFERENCES CROW_KWALITEITSNIVEAUS_ENUM (CROW_KWALITEITSNIVEAUS_ENUM_ID);
--- KWALITEITSNIVEAU_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE medewerker ADD CONSTRAINT fk_medewerker_geleverd_via FOREIGN KEY (geleverd_via_leverancier_id) REFERENCES leverancier (leverancier_id);
+-- geleverd_via (0..* to 0..1, Connector_ID: 11176)
+
+ALTER TABLE schouwronde ADD CONSTRAINT fk_schouwronde_voert_uit FOREIGN KEY (voert_uit_medewerker_id) REFERENCES medewerker (medewerker_id);
+-- voert_uit (1 to 0..*, Connector_ID: 11511)
+
+ALTER TABLE melding ADD CONSTRAINT fk_melding_heeft FOREIGN KEY (heeft_schouwronde_id) REFERENCES schouwronde (schouwronde_id);
+-- heeft (0..1 to 0..*, Connector_ID: 11521)
+
+ALTER TABLE melding ADD CONSTRAINT fk_melding_uitvoerder FOREIGN KEY (uitvoerder_medewerker_id) REFERENCES medewerker (medewerker_id);
+-- uitvoerder (0..* to 0..1, Connector_ID: 11522)
+
+ALTER TABLE melding ADD CONSTRAINT fk_melding_uitvoerder_2 FOREIGN KEY (uitvoerder_leverancier_id) REFERENCES leverancier (leverancier_id);
+-- uitvoerder (0..* to 0..1, Connector_ID: 11523)
+
+ALTER TABLE melding ADD CONSTRAINT fk_melding_melder FOREIGN KEY (melder_natuurlijk_persoon_id) REFERENCES natuurlijk_persoon (natuurlijk_persoon_id);
+-- melder (0..* to 0..1, Connector_ID: 11524)
+
+ALTER TABLE melding ADD CONSTRAINT fk_melding_melder_2 FOREIGN KEY (melder_medewerker_id) REFERENCES medewerker (medewerker_id);
+-- melder (0..* to 0..1, Connector_ID: 11525)
+
+ALTER TABLE melding ADD CONSTRAINT fk_melding_bevat FOREIGN KEY (bevat_logboek_id) REFERENCES logboek (logboek_id);
+-- bevat (1 to 0..*, Connector_ID: 11526)
+
+ALTER TABLE crow_melding ADD CONSTRAINT fk_crow_melding_conform FOREIGN KEY (conform_kwaliteitscatalogus_openbare_ruimte_id) REFERENCES kwaliteitscatalogus_openbare_ruimte (kwaliteitscatalogus_openbare_ruimte_id);
+-- conform (0..* to 1, Connector_ID: 11532)
+
+ALTER TABLE beheerobject ADD CONSTRAINT fk_beheerobject_heeft FOREIGN KEY (heeft_logboek_id) REFERENCES logboek (logboek_id);
+-- heeft (1 to 0..1, Connector_ID: 11595)
+
+ALTER TABLE crow_melding ADD CONSTRAINT fk_crow_melding_kwaliteitsniveau_enum_id FOREIGN KEY (kwaliteitsniveau_enum_id) REFERENCES crow_kwaliteitsniveaus_enum (crow_kwaliteitsniveaus_enum_id);
+-- kwaliteitsniveau_enum_id (1 to 1, Connector_ID: enum_ref)
 

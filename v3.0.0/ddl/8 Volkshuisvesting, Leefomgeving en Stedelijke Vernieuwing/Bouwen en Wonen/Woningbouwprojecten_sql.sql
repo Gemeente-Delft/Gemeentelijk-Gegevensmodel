@@ -1,9 +1,9 @@
-CREATE TABLE `ENERGIELABEL_ENUM` (
-    `ENERGIELABEL_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `energielabel_enum` (
+    `energielabel_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-INSERT INTO `ENERGIELABEL_ENUM` (`ENERGIELABEL_ENUM_ID`, VALUE) VALUES
+INSERT INTO `energielabel_enum` (`energielabel_enum_id`, value) VALUES
     (1, 'A'),
     (2, 'B'),
     (3, 'C'),
@@ -11,12 +11,59 @@ INSERT INTO `ENERGIELABEL_ENUM` (`ENERGIELABEL_ENUM_ID`, VALUE) VALUES
     (5, 'E'),
     (6, 'F');
 
-CREATE TABLE `OPPERVLAKTE_WONING_ENUM` (
-    `OPPERVLAKTE_WONING_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `natuurlijk_persoon` (
+    `natuurlijk_persoon_id` INT PRIMARY KEY,
+    `aanduiding_naamgebruik` VARCHAR(50),
+    `aanhef_aanschrijving` VARCHAR(50),
+    `academische_titel` VARCHAR(80),
+    `achternaam` VARCHAR(100),
+    `adellijke_titel_of_predikaat` VARCHAR(255),
+    `anummer` VARCHAR(20),
+    `bijzonder_nederlanderschap` VARCHAR(50),
+    `burgerservicenummer` VARCHAR(9),
+    `datum_geboorte` CHAR(8),
+    `datum_overlijden` CHAR(8),
+    `geboorteland` VARCHAR(255),
+    `geboorteplaats` VARCHAR(200),
+    `geslachtsaanduiding` VARCHAR(1),
+    `geslachtsnaam` VARCHAR(200),
+    `geslachtsnaam_aanschrijving` VARCHAR(200),
+    `handlichting` VARCHAR(50),
+    `indicatie_afscherming_persoonsgegevens` BOOLEAN,
+    `indicatie_overleden` BOOLEAN,
+    `land_overlijden` VARCHAR(255),
+    `nationaliteit` VARCHAR(100),
+    `overlijdensplaats` VARCHAR(200),
+    `voorletters_aanschrijving` VARCHAR(20),
+    `voornamen` VARCHAR(200),
+    `voornamen_aanschrijving` VARCHAR(200),
+    `voorvoegsel_geslachtsnaam` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-INSERT INTO `OPPERVLAKTE_WONING_ENUM` (`OPPERVLAKTE_WONING_ENUM_ID`, VALUE) VALUES
+CREATE TABLE `niet_natuurlijk_persoon` (
+    `niet_natuurlijk_persoon_id` INT PRIMARY KEY,
+    `datum_aanvang` DATE,
+    `datum_einde` DATE,
+    `datum_uitschrijving` DATE,
+    `datum_voortzetting` DATE,
+    `faxnummer` VARCHAR(20),
+    `ingeschreven` BOOLEAN,
+    `in_oprichting` BOOLEAN,
+    `kvk_nummer` VARCHAR(8),
+    `nnpid` INT,
+    `rechtsvorm` VARCHAR(255),
+    `rsin_nummer` VARCHAR(8),
+    `statutaire_naam` VARCHAR(500),
+    `statutaire_zetel` VARCHAR(40),
+    `website_url` VARCHAR(200)
+) ENGINE=InnoDB;
+
+CREATE TABLE `oppervlakte_woning_enum` (
+    `oppervlakte_woning_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `oppervlakte_woning_enum` (`oppervlakte_woning_enum_id`, value) VALUES
     (1, '100_124_M2'),
     (2, '125_149_M2'),
     (3, '150_EN_GROTER'),
@@ -25,178 +72,131 @@ INSERT INTO `OPPERVLAKTE_WONING_ENUM` (`OPPERVLAKTE_WONING_ENUM_ID`, VALUE) VALU
     (6, '75_99_M2'),
     (7, 'KLEINER_DAN_15_M2');
 
-CREATE TABLE `NATUURLIJKPERSOON` (
-    `NATUURLIJKPERSOON_ID` INT PRIMARY KEY,
-    `AANDUIDINGNAAMGEBRUIK` VARCHAR(50),
-    `AANHEFAANSCHRIJVING` VARCHAR(50),
-    `ACADEMISCHETITEL` VARCHAR(80),
-    `ACHTERNAAM` VARCHAR(100),
-    `ADELLIJKETITELOFPREDIKAAT` VARCHAR(255),
-    `ANUMMER` VARCHAR(20),
-    `BIJZONDERNEDERLANDERSCHAP` VARCHAR(50),
-    `BURGERSERVICENUMMER` VARCHAR(255),
-    `DATUMGEBOORTE` DATE,
-    `DATUMOVERLIJDEN` DATE,
-    `GEBOORTELAND` VARCHAR(255),
-    `GEBOORTEPLAATS` VARCHAR(200),
-    `GESLACHTSAANDUIDING` VARCHAR(255),
-    `GESLACHTSNAAM` VARCHAR(200),
-    `GESLACHTSNAAMAANSCHRIJVING` VARCHAR(200),
-    `HANDLICHTING` VARCHAR(50),
-    `INDICATIEAFSCHERMINGPERSOONSGEGEVENS` BOOLEAN,
-    `INDICATIEOVERLEDEN` BOOLEAN,
-    `LANDOVERLIJDEN` VARCHAR(255),
-    `NATIONALITEIT` VARCHAR(100),
-    `OVERLIJDENSPLAATS` VARCHAR(200),
-    `VOORLETTERSAANSCHRIJVING` VARCHAR(20),
-    `VOORNAMEN` VARCHAR(200),
-    `VOORNAMENAANSCHRIJVING` VARCHAR(200),
-    `VOORVOEGSELGESLACHTSNAAM` VARCHAR(80)
+CREATE TABLE `programma` (
+    `programma_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `NIETNATUURLIJKPERSOON` (
-    `NIETNATUURLIJKPERSOON_ID` INT PRIMARY KEY,
-    `DATUMAANVANG` DATE,
-    `DATUMEINDE` DATE,
-    `DATUMUITSCHRIJVING` DATE,
-    `DATUMVOORTZETTING` DATE,
-    `FAXNUMMER` VARCHAR(20),
-    `INGESCHREVEN` BOOLEAN,
-    `INOPRICHTING` BOOLEAN,
-    `KVKNUMMER` VARCHAR(255),
-    `NNPID` VARCHAR(255),
-    `RECHTSVORM` VARCHAR(255),
-    `RSINNUMMER` VARCHAR(255),
-    `STATUTAIRENAAM` VARCHAR(255),
-    `STATUTAIREZETEL` VARCHAR(255),
-    `WEBSITEURL` VARCHAR(200)
+CREATE TABLE `projectleider` (
+    `natuurlijk_persoon_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `GEBOUW` (
-    `GEBOUW_ID` INT PRIMARY KEY,
-    `AANTAL` INT,
-    `AANTALADRESSEN` INT,
-    `AANTALKAMERS` INT,
-    `AARDGASLOOS` BOOLEAN,
-    `DUURZAAM` BOOLEAN,
-    `ENERGIELABEL_ENUM_ID` INT,
-    `NATUURINCLUSIEF` BOOLEAN,
-    `OPPERVLAKTE_ENUM_ID` INT,
-    `REGENWATER` BOOLEAN
+CREATE TABLE `kp_ntntrljkprsn_ntrljkprsn` (
+    `kp_ntntrljkprsn_ntrljkprsn_id` INT PRIMARY KEY,
+    `niet_natuurlijk_persoon_id` INT,
+    `natuurlijk_persoon_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `PROJECTONTWIKKELAAR` (
-    `NIETNATUURLIJKPERSOON_ID` INT PRIMARY KEY,
-    `ADRES` VARCHAR(200),
-    `NAAM` VARCHAR(80)
+CREATE TABLE `projectontwikkelaar` (
+    `niet_natuurlijk_persoon_id` INT PRIMARY KEY,
+    `adres` VARCHAR(200),
+    `naam` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_NTNTRLJKPRSN_NTRLJKPRSN` (
-    `KP_NTNTRLJKPRSN_NTRLJKPRSN_ID` INT PRIMARY KEY,
-    `NIETNATUURLIJKPERSOON_ID` INT,
-    `NATUURLIJKPERSOON_ID` INT
+CREATE TABLE `plan` (
+    `plan_id` INT PRIMARY KEY,
+    `70_procent_verkocht` BOOLEAN,
+    `aardgasloos` BOOLEAN,
+    `bestemming_goedgekeurd` BOOLEAN,
+    `binnen_programma_programma_id` INT,
+    `eerste_oplevering` DATE,
+    `eigendom_gemeente` BOOLEAN,
+    `gebiedstransformatie` BOOLEAN,
+    `intentie` BOOLEAN,
+    `is_projectleider_van_projectleider_id` INT,
+    `laatste_oplevering` DATE,
+    `naam` VARCHAR(80),
+    `nummer` VARCHAR(40),
+    `onherroepelijk` BOOLEAN,
+    `percelen` GEOMETRY,
+    `startbouw` DATE,
+    `start_verkoop` DATE
 ) ENGINE=InnoDB;
 
-CREATE TABLE `PLAN` (
-    `PLAN_ID` INT PRIMARY KEY,
-    `70PROCENTVERKOCHT` BOOLEAN,
-    `AARDGASLOOS` BOOLEAN,
-    `BESTAAT_UIT_GEBOUW_ID` INT,
-    `BESTEMMINGGOEDGEKEURD` BOOLEAN,
-    `EERSTEOPLEVERING` DATE,
-    `EIGENDOMGEMEENTE` BOOLEAN,
-    `GEBIEDSTRANSFORMATIE` BOOLEAN,
-    `INTENTIE` BOOLEAN,
-    `LAATSTEOPLEVERING` DATE,
-    `NAAM` VARCHAR(80),
-    `NUMMER` VARCHAR(255),
-    `ONHERROEPELIJK` BOOLEAN,
-    `PERCELEN` VARCHAR(255),
-    `STARTBOUW` DATE,
-    `STARTVERKOOP` DATE
+CREATE TABLE `gebouw` (
+    `gebouw_id` INT PRIMARY KEY,
+    `aantal` INT,
+    `aantal_adressen` INT,
+    `aantal_kamers` INT,
+    `aardgasloos` BOOLEAN,
+    `bestaat_uit_plan_id` INT,
+    `duurzaam` BOOLEAN,
+    `energielabel_enum_id` INT,
+    `natuurinclusief` BOOLEAN,
+    `oppervlakte_enum_id` INT,
+    `regenwater` BOOLEAN
 ) ENGINE=InnoDB;
 
-CREATE TABLE `STUDENTENWONINGEN` (
-    `GEBOUW_ID` INT PRIMARY KEY,
-    `HUURPRIJS` DECIMAL(10,2),
-    `ZELFSTANDIG` BOOLEAN
+CREATE TABLE `kp_prjctntwkklr_pln` (
+    `kp_prjctntwkklr_pln_id` INT PRIMARY KEY,
+    `projectontwikkelaar_id` INT,
+    `plan_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `HUURWONINGEN` (
-    `GEBOUW_ID` INT PRIMARY KEY,
-    `HUURPRIJS` DECIMAL(10,2)
+CREATE TABLE `omgevingsvergunning` (
+    `omgevingsvergunning_id` INT PRIMARY KEY,
+    `betrekking_op_plan_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KOOPWONINGEN` (
-    `GEBOUW_ID` INT PRIMARY KEY,
-    `KOOPPRIJS` DECIMAL(10,2)
+CREATE TABLE `huurwoningen` (
+    `gebouw_id` INT PRIMARY KEY,
+    `huurprijs` DECIMAL(10,2)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OMGEVINGSVERGUNNING` (
-    `OMGEVINGSVERGUNNING_ID` INT PRIMARY KEY,
-    `BETREKKING_OP_PLAN_ID` INT
+CREATE TABLE `koopwoningen` (
+    `gebouw_id` INT PRIMARY KEY,
+    `koopprijs` DECIMAL(10,2)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `PROGRAMMA` (
-    `PROGRAMMA_ID` INT PRIMARY KEY,
-    `BINNEN_PROGRAMMA_PLAN_ID` INT,
-    `NAAM` VARCHAR(80)
+CREATE TABLE `studentenwoningen` (
+    `gebouw_id` INT PRIMARY KEY,
+    `huurprijs` DECIMAL(10,2),
+    `zelfstandig` BOOLEAN
 ) ENGINE=InnoDB;
 
-CREATE TABLE `PROJECTLEIDER` (
-    `NATUURLIJKPERSOON_ID` INT PRIMARY KEY,
-    `IS_PROJECTLEIDER_VAN_PLAN_ID` INT,
-    `NAAM` VARCHAR(80)
-) ENGINE=InnoDB;
+ALTER TABLE `huurwoningen` ADD CONSTRAINT fk_huurwoningen_gen_gebouw FOREIGN KEY (`gebouw_id`) REFERENCES `gebouw` (`gebouw_id`);
+-- Generalization to gebouw
 
-CREATE TABLE `KP_PRJCTNTWKKLR_PLN` (
-    `KP_PRJCTNTWKKLR_PLN_ID` INT PRIMARY KEY,
-    `PROJECTONTWIKKELAAR_ID` INT,
-    `PLAN_ID` INT
-) ENGINE=InnoDB;
+ALTER TABLE `koopwoningen` ADD CONSTRAINT fk_koopwoningen_gen_gebouw FOREIGN KEY (`gebouw_id`) REFERENCES `gebouw` (`gebouw_id`);
+-- Generalization to gebouw
 
-ALTER TABLE `HUURWONINGEN` ADD CONSTRAINT FK_HUURWONINGEN_GEN_GEBOUW FOREIGN KEY (`GEBOUW_ID`) REFERENCES `GEBOUW` (`GEBOUW_ID`);
--- Generalization to GEBOUW
+ALTER TABLE `projectleider` ADD CONSTRAINT fk_projectleider_gen_natuurlijk_persoon FOREIGN KEY (`natuurlijk_persoon_id`) REFERENCES `natuurlijk_persoon` (`natuurlijk_persoon_id`);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE `KOOPWONINGEN` ADD CONSTRAINT FK_KOOPWONINGEN_GEN_GEBOUW FOREIGN KEY (`GEBOUW_ID`) REFERENCES `GEBOUW` (`GEBOUW_ID`);
--- Generalization to GEBOUW
+ALTER TABLE `projectontwikkelaar` ADD CONSTRAINT fk_projectontwikkelaar_gen_niet_natuurlijk_persoon FOREIGN KEY (`niet_natuurlijk_persoon_id`) REFERENCES `niet_natuurlijk_persoon` (`niet_natuurlijk_persoon_id`);
+-- Generalization to niet_natuurlijk_persoon
 
-ALTER TABLE `PROJECTLEIDER` ADD CONSTRAINT FK_PROJECTLEIDER_GEN_NATUURLIJKPERSOON FOREIGN KEY (`NATUURLIJKPERSOON_ID`) REFERENCES `NATUURLIJKPERSOON` (`NATUURLIJKPERSOON_ID`);
--- Generalization to NATUURLIJKPERSOON
+ALTER TABLE `studentenwoningen` ADD CONSTRAINT fk_studentenwoningen_gen_gebouw FOREIGN KEY (`gebouw_id`) REFERENCES `gebouw` (`gebouw_id`);
+-- Generalization to gebouw
 
-ALTER TABLE `PROJECTONTWIKKELAAR` ADD CONSTRAINT FK_PROJECTONTWIKKELAAR_GEN_NIETNATUURLIJKPERSOON FOREIGN KEY (`NIETNATUURLIJKPERSOON_ID`) REFERENCES `NIETNATUURLIJKPERSOON` (`NIETNATUURLIJKPERSOON_ID`);
--- Generalization to NIETNATUURLIJKPERSOON
+ALTER TABLE `kp_ntntrljkprsn_ntrljkprsn` ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_1 FOREIGN KEY (`niet_natuurlijk_persoon_id`) REFERENCES `niet_natuurlijk_persoon` (`niet_natuurlijk_persoon_id`);
+-- niet_natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE `STUDENTENWONINGEN` ADD CONSTRAINT FK_STUDENTENWONINGEN_GEN_GEBOUW FOREIGN KEY (`GEBOUW_ID`) REFERENCES `GEBOUW` (`GEBOUW_ID`);
--- Generalization to GEBOUW
+ALTER TABLE `kp_ntntrljkprsn_ntrljkprsn` ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_2 FOREIGN KEY (`natuurlijk_persoon_id`) REFERENCES `natuurlijk_persoon` (`natuurlijk_persoon_id`);
+-- natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE `KP_PRJCTNTWKKLR_PLN` ADD CONSTRAINT FK_KP_PRJCTNTWKKLR_PLN_1 FOREIGN KEY (`PROJECTONTWIKKELAAR_ID`) REFERENCES `PROJECTONTWIKKELAAR` (`NIETNATUURLIJKPERSOON_ID`);
--- PROJECTONTWIKKELAAR (many-to-many junction, Connector_ID: 716)
+ALTER TABLE `kp_prjctntwkklr_pln` ADD CONSTRAINT fk_kp_prjctntwkklr_pln_1 FOREIGN KEY (`projectontwikkelaar_id`) REFERENCES `projectontwikkelaar` (`niet_natuurlijk_persoon_id`);
+-- projectontwikkelaar (many-to-many junction, Connector_ID: 11504)
 
-ALTER TABLE `KP_PRJCTNTWKKLR_PLN` ADD CONSTRAINT FK_KP_PRJCTNTWKKLR_PLN_2 FOREIGN KEY (`PLAN_ID`) REFERENCES `PLAN` (`PLAN_ID`);
--- PLAN (many-to-many junction, Connector_ID: 716)
+ALTER TABLE `kp_prjctntwkklr_pln` ADD CONSTRAINT fk_kp_prjctntwkklr_pln_2 FOREIGN KEY (`plan_id`) REFERENCES `plan` (`plan_id`);
+-- plan (many-to-many junction, Connector_ID: 11504)
 
-ALTER TABLE `KP_NTNTRLJKPRSN_NTRLJKPRSN` ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_1 FOREIGN KEY (`NIETNATUURLIJKPERSOON_ID`) REFERENCES `NIETNATUURLIJKPERSOON` (`NIETNATUURLIJKPERSOON_ID`);
--- NIETNATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE `plan` ADD CONSTRAINT fk_plan_is_projectleider_van FOREIGN KEY (`is_projectleider_van_projectleider_id`) REFERENCES `projectleider` (`natuurlijk_persoon_id`);
+-- is_projectleider_van (0..1 to 0..*, Connector_ID: 11502)
 
-ALTER TABLE `KP_NTNTRLJKPRSN_NTRLJKPRSN` ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_2 FOREIGN KEY (`NATUURLIJKPERSOON_ID`) REFERENCES `NATUURLIJKPERSOON` (`NATUURLIJKPERSOON_ID`);
--- NATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE `plan` ADD CONSTRAINT fk_plan_binnen_programma FOREIGN KEY (`binnen_programma_programma_id`) REFERENCES `programma` (`programma_id`);
+-- binnen_programma (0..1 to 0..*, Connector_ID: 11503)
 
-ALTER TABLE `PROJECTLEIDER` ADD CONSTRAINT FK_PROJECTLEIDER_IS_PROJECTLEIDER_VAN FOREIGN KEY (`IS_PROJECTLEIDER_VAN_PLAN_ID`) REFERENCES `PLAN` (`PLAN_ID`);
--- IS_PROJECTLEIDER_VAN (0..1 to 0..*, Connector_ID: 714)
+ALTER TABLE `gebouw` ADD CONSTRAINT fk_gebouw_bestaat_uit FOREIGN KEY (`bestaat_uit_plan_id`) REFERENCES `plan` (`plan_id`);
+-- bestaat_uit (1 to 1..*, Connector_ID: 11507)
 
-ALTER TABLE `PROGRAMMA` ADD CONSTRAINT FK_PROGRAMMA_BINNEN_PROGRAMMA FOREIGN KEY (`BINNEN_PROGRAMMA_PLAN_ID`) REFERENCES `PLAN` (`PLAN_ID`);
--- BINNEN_PROGRAMMA (0..1 to 0..*, Connector_ID: 715)
+ALTER TABLE `omgevingsvergunning` ADD CONSTRAINT fk_omgevingsvergunning_betrekking_op FOREIGN KEY (`betrekking_op_plan_id`) REFERENCES `plan` (`plan_id`);
+-- betrekking_op (0..* to 0..1, Connector_ID: 11515)
 
-ALTER TABLE `PLAN` ADD CONSTRAINT FK_PLAN_BESTAAT_UIT FOREIGN KEY (`BESTAAT_UIT_GEBOUW_ID`) REFERENCES `GEBOUW` (`GEBOUW_ID`);
--- BESTAAT_UIT (1 to 1..*, Connector_ID: 719)
+ALTER TABLE `gebouw` ADD CONSTRAINT fk_gebouw_energielabel_enum_id FOREIGN KEY (`energielabel_enum_id`) REFERENCES `energielabel_enum` (`energielabel_enum_id`);
+-- energielabel_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE `OMGEVINGSVERGUNNING` ADD CONSTRAINT FK_OMGEVINGSVERGUNNING_BETREKKING_OP FOREIGN KEY (`BETREKKING_OP_PLAN_ID`) REFERENCES `PLAN` (`PLAN_ID`);
--- BETREKKING_OP (0..* to 0..1, Connector_ID: 727)
-
-ALTER TABLE `GEBOUW` ADD CONSTRAINT FK_GEBOUW_OPPERVLAKTE_ENUM_ID FOREIGN KEY (`OPPERVLAKTE_ENUM_ID`) REFERENCES `OPPERVLAKTE_WONING_ENUM` (`OPPERVLAKTE_WONING_ENUM_ID`);
--- OPPERVLAKTE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
-
-ALTER TABLE `GEBOUW` ADD CONSTRAINT FK_GEBOUW_ENERGIELABEL_ENUM_ID FOREIGN KEY (`ENERGIELABEL_ENUM_ID`) REFERENCES `ENERGIELABEL_ENUM` (`ENERGIELABEL_ENUM_ID`);
--- ENERGIELABEL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `gebouw` ADD CONSTRAINT fk_gebouw_oppervlakte_enum_id FOREIGN KEY (`oppervlakte_enum_id`) REFERENCES `oppervlakte_woning_enum` (`oppervlakte_woning_enum_id`);
+-- oppervlakte_enum_id (1 to 1, Connector_ID: enum_ref)
 

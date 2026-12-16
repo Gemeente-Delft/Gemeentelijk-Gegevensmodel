@@ -1,76 +1,76 @@
-CREATE TABLE [ONDERWERP] (
-    [ONDERWERP_ID] INT PRIMARY KEY
+CREATE TABLE [domein_taakveld] (
+    [domein_taakveld_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [PRIJZENBOEK] (
-    [PRIJZENBOEK_ID] INT PRIMARY KEY
+CREATE TABLE [prijzenboek] (
+    [prijzenboek_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [ZAAKTYPE] (
-    [ZAAKTYPE_ID] INT PRIMARY KEY,
-    [ARCHIEFCODE] VARCHAR(20),
-    [DATUMBEGINGELDIGHEIDZAAKTYPE] DATE,
-    [DATUMEINDEGELDIGHEIDZAAKTYPE] DATE,
-    [DOORLOOPTIJDBEHANDELING] DATETIME2,
-    [INDICATIEPUBLICATIE] VARCHAR(255),
-    [PUBLICATIETEKST] VARCHAR(255),
-    [SERVICENORMBEHANDELING] VARCHAR(255),
-    [TREFWOORD] VARCHAR(255),
-    [VERTROUWELIJKAANDUIDING] VARCHAR(20),
-    [ZAAKCATEGORIE] VARCHAR(255),
-    [ZAAKTYPEOMSCHRIJVING] VARCHAR(80),
-    [ZAAKTYPEOMSCHRIJVINGGENERIEK] VARCHAR(80)
+CREATE TABLE [onderwerp] (
+    [onderwerp_id] INT PRIMARY KEY,
+    [valt_binnen_domein_taakveld_id] INT
 );
 
-CREATE TABLE [PRODUCT] (
-    [PRODUCT_ID] INT PRIMARY KEY,
-    [BETREFT_ZAAKTYPE_ID] INT
+CREATE TABLE [product] (
+    [product_id] INT PRIMARY KEY,
+    [valt_binnen_domein_taakveld_id] INT
 );
 
-CREATE TABLE [DOMEIN_TAAKVELD] (
-    [DOMEIN_TAAKVELD_ID] INT PRIMARY KEY,
-    [VALT_BINNEN_ONDERWERP_ID] INT,
-    [VALT_BINNEN_PRODUCT_ID] INT
+CREATE TABLE [kp_prjznbk_prdct] (
+    [kp_prjznbk_prdct_id] INT PRIMARY KEY,
+    [prijzenboek_id] INT,
+    [product_id] INT
 );
 
-CREATE TABLE [KP_PRJZNBK_PRDCT] (
-    [KP_PRJZNBK_PRDCT_ID] INT PRIMARY KEY,
-    [PRIJZENBOEK_ID] INT,
-    [PRODUCT_ID] INT
+CREATE TABLE [zaaktype] (
+    [zaaktype_id] INT PRIMARY KEY,
+    [archiefcode] NVARCHAR(20),
+    [betreft_product_id] INT,
+    [datum_begin_geldigheid_zaaktype] CHAR(8),
+    [datum_einde_geldigheid_zaaktype] CHAR(8),
+    [doorlooptijd_behandeling] INT,
+    [indicatie_publicatie] NVARCHAR(1),
+    [publicatietekst] NVARCHAR(1000),
+    [servicenorm_behandeling] INT,
+    [trefwoord] NVARCHAR(30),
+    [vertrouwelijk_aanduiding] NVARCHAR(20),
+    [zaakcategorie] NVARCHAR(40),
+    [zaaktype_omschrijving] NVARCHAR(80),
+    [zaaktype_omschrijving_generiek] NVARCHAR(80)
 );
 
-CREATE TABLE [DIENST] (
-    [DIENST_ID] INT PRIMARY KEY,
-    [BETREFT_PRODUCT_ID] INT,
-    [HEEFT_ONDERWERP_ID] INT,
-    [START_ZAAKTYPE_ID] INT,
-    [VALT_BINNEN_DOMEIN_TAAKVELD_ID] INT
+CREATE TABLE [dienst] (
+    [dienst_id] INT PRIMARY KEY,
+    [betreft_product_id] INT,
+    [heeft_onderwerp_id] INT,
+    [start_zaaktype_id] INT,
+    [valt_binnen_domein_taakveld_id] INT
 );
 
-ALTER TABLE [KP_PRJZNBK_PRDCT] ADD CONSTRAINT FK_KP_PRJZNBK_PRDCT_1 FOREIGN KEY ([PRIJZENBOEK_ID]) REFERENCES [PRIJZENBOEK] ([PRIJZENBOEK_ID]);
--- PRIJZENBOEK (many-to-many junction, Connector_ID: 615)
+ALTER TABLE [kp_prjznbk_prdct] ADD CONSTRAINT fk_kp_prjznbk_prdct_1 FOREIGN KEY ([prijzenboek_id]) REFERENCES [prijzenboek] ([prijzenboek_id]);
+-- prijzenboek (many-to-many junction, Connector_ID: 11403)
 
-ALTER TABLE [KP_PRJZNBK_PRDCT] ADD CONSTRAINT FK_KP_PRJZNBK_PRDCT_2 FOREIGN KEY ([PRODUCT_ID]) REFERENCES [PRODUCT] ([PRODUCT_ID]);
--- PRODUCT (many-to-many junction, Connector_ID: 615)
+ALTER TABLE [kp_prjznbk_prdct] ADD CONSTRAINT fk_kp_prjznbk_prdct_2 FOREIGN KEY ([product_id]) REFERENCES [product] ([product_id]);
+-- product (many-to-many junction, Connector_ID: 11403)
 
-ALTER TABLE [PRODUCT] ADD CONSTRAINT FK_PRODUCT_BETREFT FOREIGN KEY ([BETREFT_ZAAKTYPE_ID]) REFERENCES [ZAAKTYPE] ([ZAAKTYPE_ID]);
--- BETREFT (0..1 to 0..*, Connector_ID: 614)
+ALTER TABLE [zaaktype] ADD CONSTRAINT fk_zaaktype_betreft FOREIGN KEY ([betreft_product_id]) REFERENCES [product] ([product_id]);
+-- betreft (0..1 to 0..*, Connector_ID: 11402)
 
-ALTER TABLE [DOMEIN_TAAKVELD] ADD CONSTRAINT FK_DOMEIN_TAAKVELD_VALT_BINNEN FOREIGN KEY ([VALT_BINNEN_PRODUCT_ID]) REFERENCES [PRODUCT] ([PRODUCT_ID]);
--- VALT_BINNEN (1 to 0..*, Connector_ID: 630)
+ALTER TABLE [product] ADD CONSTRAINT fk_product_valt_binnen FOREIGN KEY ([valt_binnen_domein_taakveld_id]) REFERENCES [domein_taakveld] ([domein_taakveld_id]);
+-- valt_binnen (1 to 0..*, Connector_ID: 11418)
 
-ALTER TABLE [DOMEIN_TAAKVELD] ADD CONSTRAINT FK_DOMEIN_TAAKVELD_VALT_BINNEN_2 FOREIGN KEY ([VALT_BINNEN_ONDERWERP_ID]) REFERENCES [ONDERWERP] ([ONDERWERP_ID]);
--- VALT_BINNEN (1 to 0..*, Connector_ID: 631)
+ALTER TABLE [onderwerp] ADD CONSTRAINT fk_onderwerp_valt_binnen FOREIGN KEY ([valt_binnen_domein_taakveld_id]) REFERENCES [domein_taakveld] ([domein_taakveld_id]);
+-- valt_binnen (1 to 0..*, Connector_ID: 11419)
 
-ALTER TABLE [DIENST] ADD CONSTRAINT FK_DIENST_BETREFT FOREIGN KEY ([BETREFT_PRODUCT_ID]) REFERENCES [PRODUCT] ([PRODUCT_ID]);
--- BETREFT (0..* to 0..1, Connector_ID: 632)
+ALTER TABLE [dienst] ADD CONSTRAINT fk_dienst_betreft FOREIGN KEY ([betreft_product_id]) REFERENCES [product] ([product_id]);
+-- betreft (0..* to 0..1, Connector_ID: 11420)
 
-ALTER TABLE [DIENST] ADD CONSTRAINT FK_DIENST_HEEFT FOREIGN KEY ([HEEFT_ONDERWERP_ID]) REFERENCES [ONDERWERP] ([ONDERWERP_ID]);
--- HEEFT (0..* to 1, Connector_ID: 633)
+ALTER TABLE [dienst] ADD CONSTRAINT fk_dienst_heeft FOREIGN KEY ([heeft_onderwerp_id]) REFERENCES [onderwerp] ([onderwerp_id]);
+-- heeft (0..* to 1, Connector_ID: 11421)
 
-ALTER TABLE [DIENST] ADD CONSTRAINT FK_DIENST_START FOREIGN KEY ([START_ZAAKTYPE_ID]) REFERENCES [ZAAKTYPE] ([ZAAKTYPE_ID]);
--- START (0..* to 0..1, Connector_ID: 634)
+ALTER TABLE [dienst] ADD CONSTRAINT fk_dienst_start FOREIGN KEY ([start_zaaktype_id]) REFERENCES [zaaktype] ([zaaktype_id]);
+-- start (0..* to 0..1, Connector_ID: 11422)
 
-ALTER TABLE [DIENST] ADD CONSTRAINT FK_DIENST_VALT_BINNEN FOREIGN KEY ([VALT_BINNEN_DOMEIN_TAAKVELD_ID]) REFERENCES [DOMEIN_TAAKVELD] ([DOMEIN_TAAKVELD_ID]);
--- VALT_BINNEN (0..* to 1, Connector_ID: 635)
+ALTER TABLE [dienst] ADD CONSTRAINT fk_dienst_valt_binnen FOREIGN KEY ([valt_binnen_domein_taakveld_id]) REFERENCES [domein_taakveld] ([domein_taakveld_id]);
+-- valt_binnen (0..* to 1, Connector_ID: 11423)
 

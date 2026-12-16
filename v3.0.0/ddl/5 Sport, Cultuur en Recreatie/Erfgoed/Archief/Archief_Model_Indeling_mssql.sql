@@ -1,136 +1,136 @@
-CREATE TABLE [PERIODE] (
-    [PERIODE_ID] INT PRIMARY KEY,
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [OMSCHRIJVING] VARCHAR(255)
+CREATE TABLE [archiefcategorie] (
+    [archiefcategorie_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [nummer] NVARCHAR(20),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [INDEX] (
-    [INDEX_ID] INT PRIMARY KEY,
-    [INDEXNAAM] VARCHAR(80),
-    [INDEXWAARDE] VARCHAR(80)
+CREATE TABLE [nadere_toegang] (
+    [nadere_toegang_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [RECHTHEBBENDE] (
-    [RECHTHEBBENDE_ID] INT PRIMARY KEY
+CREATE TABLE [ordeningsschema] (
+    [ordeningsschema_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [text] NVARCHAR(MAX)
 );
 
-CREATE TABLE [ORDENINGSSCHEMA] (
-    [ORDENINGSSCHEMA_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [TEXT] NVARCHAR(MAX)
+CREATE TABLE [periode] (
+    [periode_id] INT PRIMARY KEY,
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [omschrijving] NVARCHAR(255)
 );
 
-CREATE TABLE [ARCHIEFCATEGORIE] (
-    [ARCHIEFCATEGORIE_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [NUMMER] VARCHAR(20),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [rechthebbende] (
+    [rechthebbende_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [NADERE_TOEGANG] (
-    [NADERE_TOEGANG_ID] INT PRIMARY KEY,
-    [WORDT_BESCHREVEN_INDEX_ID] INT
+CREATE TABLE [index] (
+    [index_id] INT PRIMARY KEY,
+    [indexnaam] NVARCHAR(80),
+    [indexwaarde] NVARCHAR(80),
+    [wordt_beschreven_nadere_toegang_id] INT
 );
 
-CREATE TABLE [ARCHIEF] (
-    [ARCHIEF_ID] INT PRIMARY KEY,
-    [ARCHIEFNUMMER] VARCHAR(20),
-    [HEEFT_RECHTHEBBENDE_ID] INT,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [OPENBAARHEIDSBEPERKING] INT
+CREATE TABLE [archief] (
+    [archief_id] INT PRIMARY KEY,
+    [archiefnummer] NVARCHAR(20),
+    [heeft_rechthebbende_id] INT,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX),
+    [openbaarheidsbeperking] INT
 );
 
-CREATE TABLE [KP_ARCHF_ARCHFCTGR] (
-    [KP_ARCHF_ARCHFCTGR_ID] INT PRIMARY KEY,
-    [ARCHIEF_ID] INT,
-    [ARCHIEFCATEGORIE_ID] INT
+CREATE TABLE [indeling] (
+    [indeling_id] INT PRIMARY KEY,
+    [hoort_bij_archief_id] INT,
+    [indelingsoort] NVARCHAR(20),
+    [naam] NVARCHAR(80),
+    [nummer] NVARCHAR(20),
+    [omschrijving] NVARCHAR(MAX),
+    [valt_binnen_indeling_id] INT
 );
 
-CREATE TABLE [ARCHIEFSTUK] (
-    [ARCHIEFSTUK_ID] INT PRIMARY KEY,
-    [BESCHRIJVING] NVARCHAR(MAX),
-    [HEEFT_NADERE_TOEGANG_ID] INT,
-    [INVENTARISNUMMER] VARCHAR(20),
-    [IS_ONDERDEEL_VAN_ARCHIEF_ID] INT,
-    [OMVANG] VARCHAR(255),
-    [OPENBAARHEIDSBEPERKING] BIT,
-    [TREFWOORDEN] VARCHAR(200),
-    [UITERLIJKEVORM] VARCHAR(255)
+CREATE TABLE [kp_archf_archfctgr] (
+    [kp_archf_archfctgr_id] INT PRIMARY KEY,
+    [archief_id] INT,
+    [archiefcategorie_id] INT
 );
 
-CREATE TABLE [KP_ARCHF_PRD] (
-    [KP_ARCHF_PRD_ID] INT PRIMARY KEY,
-    [ARCHIEF_ID] INT,
-    [PERIODE_ID] INT
+CREATE TABLE [kp_archf_prd] (
+    [kp_archf_prd_id] INT PRIMARY KEY,
+    [archief_id] INT,
+    [periode_id] INT
 );
 
-CREATE TABLE [INDELING] (
-    [INDELING_ID] INT PRIMARY KEY,
-    [HOORT_BIJ_ARCHIEF_ID] INT,
-    [INDELINGSOORT] VARCHAR(20),
-    [NAAM] VARCHAR(80),
-    [NUMMER] VARCHAR(20),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [VALT_BINNEN_ARCHIEFSTUK_ID] INT,
-    [VALT_BINNEN_INDELING_ID] INT
+CREATE TABLE [archiefstuk] (
+    [archiefstuk_id] INT PRIMARY KEY,
+    [beschrijving] NVARCHAR(MAX),
+    [heeft_nadere_toegang_id] INT,
+    [inventarisnummer] NVARCHAR(20),
+    [is_onderdeel_van_archief_id] INT,
+    [omvang] NVARCHAR(40),
+    [openbaarheidsbeperking] BIT,
+    [trefwoorden] NVARCHAR(200),
+    [uiterlijke_vorm] NVARCHAR(40),
+    [valt_binnen_indeling_id] INT
 );
 
-CREATE TABLE [KP_ARCHFSTK_ORDNNGSSCHM] (
-    [KP_ARCHFSTK_ORDNNGSSCHM_ID] INT PRIMARY KEY,
-    [ARCHIEFSTUK_ID] INT,
-    [ORDENINGSSCHEMA_ID] INT
+CREATE TABLE [kp_archfstk_ordnngsschm] (
+    [kp_archfstk_ordnngsschm_id] INT PRIMARY KEY,
+    [archiefstuk_id] INT,
+    [ordeningsschema_id] INT
 );
 
-CREATE TABLE [KP_ARCHFSTK_PRD] (
-    [KP_ARCHFSTK_PRD_ID] INT PRIMARY KEY,
-    [ARCHIEFSTUK_ID] INT,
-    [PERIODE_ID] INT
+CREATE TABLE [kp_archfstk_prd] (
+    [kp_archfstk_prd_id] INT PRIMARY KEY,
+    [archiefstuk_id] INT,
+    [periode_id] INT
 );
 
-ALTER TABLE [KP_ARCHFSTK_PRD] ADD CONSTRAINT FK_KP_ARCHFSTK_PRD_1 FOREIGN KEY ([ARCHIEFSTUK_ID]) REFERENCES [ARCHIEFSTUK] ([ARCHIEFSTUK_ID]);
--- ARCHIEFSTUK (many-to-many junction, Connector_ID: 1171)
+ALTER TABLE [kp_archfstk_prd] ADD CONSTRAINT fk_kp_archfstk_prd_1 FOREIGN KEY ([archiefstuk_id]) REFERENCES [archiefstuk] ([archiefstuk_id]);
+-- archiefstuk (many-to-many junction, Connector_ID: 12103)
 
-ALTER TABLE [KP_ARCHFSTK_PRD] ADD CONSTRAINT FK_KP_ARCHFSTK_PRD_2 FOREIGN KEY ([PERIODE_ID]) REFERENCES [PERIODE] ([PERIODE_ID]);
--- PERIODE (many-to-many junction, Connector_ID: 1171)
+ALTER TABLE [kp_archfstk_prd] ADD CONSTRAINT fk_kp_archfstk_prd_2 FOREIGN KEY ([periode_id]) REFERENCES [periode] ([periode_id]);
+-- periode (many-to-many junction, Connector_ID: 12103)
 
-ALTER TABLE [KP_ARCHFSTK_ORDNNGSSCHM] ADD CONSTRAINT FK_KP_ARCHFSTK_ORDNNGSSCHM_1 FOREIGN KEY ([ARCHIEFSTUK_ID]) REFERENCES [ARCHIEFSTUK] ([ARCHIEFSTUK_ID]);
--- ARCHIEFSTUK (many-to-many junction, Connector_ID: 1173)
+ALTER TABLE [kp_archfstk_ordnngsschm] ADD CONSTRAINT fk_kp_archfstk_ordnngsschm_1 FOREIGN KEY ([archiefstuk_id]) REFERENCES [archiefstuk] ([archiefstuk_id]);
+-- archiefstuk (many-to-many junction, Connector_ID: 12105)
 
-ALTER TABLE [KP_ARCHFSTK_ORDNNGSSCHM] ADD CONSTRAINT FK_KP_ARCHFSTK_ORDNNGSSCHM_2 FOREIGN KEY ([ORDENINGSSCHEMA_ID]) REFERENCES [ORDENINGSSCHEMA] ([ORDENINGSSCHEMA_ID]);
--- ORDENINGSSCHEMA (many-to-many junction, Connector_ID: 1173)
+ALTER TABLE [kp_archfstk_ordnngsschm] ADD CONSTRAINT fk_kp_archfstk_ordnngsschm_2 FOREIGN KEY ([ordeningsschema_id]) REFERENCES [ordeningsschema] ([ordeningsschema_id]);
+-- ordeningsschema (many-to-many junction, Connector_ID: 12105)
 
-ALTER TABLE [KP_ARCHF_PRD] ADD CONSTRAINT FK_KP_ARCHF_PRD_1 FOREIGN KEY ([ARCHIEF_ID]) REFERENCES [ARCHIEF] ([ARCHIEF_ID]);
--- ARCHIEF (many-to-many junction, Connector_ID: 1181)
+ALTER TABLE [kp_archf_prd] ADD CONSTRAINT fk_kp_archf_prd_1 FOREIGN KEY ([archief_id]) REFERENCES [archief] ([archief_id]);
+-- archief (many-to-many junction, Connector_ID: 12113)
 
-ALTER TABLE [KP_ARCHF_PRD] ADD CONSTRAINT FK_KP_ARCHF_PRD_2 FOREIGN KEY ([PERIODE_ID]) REFERENCES [PERIODE] ([PERIODE_ID]);
--- PERIODE (many-to-many junction, Connector_ID: 1181)
+ALTER TABLE [kp_archf_prd] ADD CONSTRAINT fk_kp_archf_prd_2 FOREIGN KEY ([periode_id]) REFERENCES [periode] ([periode_id]);
+-- periode (many-to-many junction, Connector_ID: 12113)
 
-ALTER TABLE [KP_ARCHF_ARCHFCTGR] ADD CONSTRAINT FK_KP_ARCHF_ARCHFCTGR_1 FOREIGN KEY ([ARCHIEF_ID]) REFERENCES [ARCHIEF] ([ARCHIEF_ID]);
--- ARCHIEF (many-to-many junction, Connector_ID: 1183)
+ALTER TABLE [kp_archf_archfctgr] ADD CONSTRAINT fk_kp_archf_archfctgr_1 FOREIGN KEY ([archief_id]) REFERENCES [archief] ([archief_id]);
+-- archief (many-to-many junction, Connector_ID: 12115)
 
-ALTER TABLE [KP_ARCHF_ARCHFCTGR] ADD CONSTRAINT FK_KP_ARCHF_ARCHFCTGR_2 FOREIGN KEY ([ARCHIEFCATEGORIE_ID]) REFERENCES [ARCHIEFCATEGORIE] ([ARCHIEFCATEGORIE_ID]);
--- ARCHIEFCATEGORIE (many-to-many junction, Connector_ID: 1183)
+ALTER TABLE [kp_archf_archfctgr] ADD CONSTRAINT fk_kp_archf_archfctgr_2 FOREIGN KEY ([archiefcategorie_id]) REFERENCES [archiefcategorie] ([archiefcategorie_id]);
+-- archiefcategorie (many-to-many junction, Connector_ID: 12115)
 
-ALTER TABLE [NADERE_TOEGANG] ADD CONSTRAINT FK_NADERE_TOEGANG_WORDT_BESCHREVEN FOREIGN KEY ([WORDT_BESCHREVEN_INDEX_ID]) REFERENCES [INDEX] ([INDEX_ID]);
--- WORDT_BESCHREVEN (1 to 1..*, Connector_ID: 1164)
+ALTER TABLE [index] ADD CONSTRAINT fk_index_wordt_beschreven FOREIGN KEY ([wordt_beschreven_nadere_toegang_id]) REFERENCES [nadere_toegang] ([nadere_toegang_id]);
+-- wordt_beschreven (1 to 1..*, Connector_ID: 12096)
 
-ALTER TABLE [INDELING] ADD CONSTRAINT FK_INDELING_VALT_BINNEN FOREIGN KEY ([VALT_BINNEN_INDELING_ID]) REFERENCES [INDELING] ([INDELING_ID]);
--- VALT_BINNEN (1 to 0..*, Connector_ID: 1165)
+ALTER TABLE [indeling] ADD CONSTRAINT fk_indeling_valt_binnen FOREIGN KEY ([valt_binnen_indeling_id]) REFERENCES [indeling] ([indeling_id]);
+-- valt_binnen (1 to 0..*, Connector_ID: 12097)
 
-ALTER TABLE [INDELING] ADD CONSTRAINT FK_INDELING_VALT_BINNEN_2 FOREIGN KEY ([VALT_BINNEN_ARCHIEFSTUK_ID]) REFERENCES [ARCHIEFSTUK] ([ARCHIEFSTUK_ID]);
--- VALT_BINNEN (0..1 to 0..*, Connector_ID: 1170)
+ALTER TABLE [archiefstuk] ADD CONSTRAINT fk_archiefstuk_valt_binnen FOREIGN KEY ([valt_binnen_indeling_id]) REFERENCES [indeling] ([indeling_id]);
+-- valt_binnen (0..1 to 0..*, Connector_ID: 12102)
 
-ALTER TABLE [ARCHIEFSTUK] ADD CONSTRAINT FK_ARCHIEFSTUK_HEEFT FOREIGN KEY ([HEEFT_NADERE_TOEGANG_ID]) REFERENCES [NADERE_TOEGANG] ([NADERE_TOEGANG_ID]);
--- HEEFT (1 to 0..1, Connector_ID: 1172)
+ALTER TABLE [archiefstuk] ADD CONSTRAINT fk_archiefstuk_heeft FOREIGN KEY ([heeft_nadere_toegang_id]) REFERENCES [nadere_toegang] ([nadere_toegang_id]);
+-- heeft (1 to 0..1, Connector_ID: 12104)
 
-ALTER TABLE [INDELING] ADD CONSTRAINT FK_INDELING_HOORT_BIJ FOREIGN KEY ([HOORT_BIJ_ARCHIEF_ID]) REFERENCES [ARCHIEF] ([ARCHIEF_ID]);
--- HOORT_BIJ (0..* to 1, Connector_ID: 1179)
+ALTER TABLE [indeling] ADD CONSTRAINT fk_indeling_hoort_bij FOREIGN KEY ([hoort_bij_archief_id]) REFERENCES [archief] ([archief_id]);
+-- hoort_bij (0..* to 1, Connector_ID: 12111)
 
-ALTER TABLE [ARCHIEFSTUK] ADD CONSTRAINT FK_ARCHIEFSTUK_IS_ONDERDEEL_VAN FOREIGN KEY ([IS_ONDERDEEL_VAN_ARCHIEF_ID]) REFERENCES [ARCHIEF] ([ARCHIEF_ID]);
--- IS_ONDERDEEL_VAN (0..* to 1, Connector_ID: 1180)
+ALTER TABLE [archiefstuk] ADD CONSTRAINT fk_archiefstuk_is_onderdeel_van FOREIGN KEY ([is_onderdeel_van_archief_id]) REFERENCES [archief] ([archief_id]);
+-- is_onderdeel_van (0..* to 1, Connector_ID: 12112)
 
-ALTER TABLE [ARCHIEF] ADD CONSTRAINT FK_ARCHIEF_HEEFT FOREIGN KEY ([HEEFT_RECHTHEBBENDE_ID]) REFERENCES [RECHTHEBBENDE] ([RECHTHEBBENDE_ID]);
--- HEEFT (0..* to 0..1, Connector_ID: 1182)
+ALTER TABLE [archief] ADD CONSTRAINT fk_archief_heeft FOREIGN KEY ([heeft_rechthebbende_id]) REFERENCES [rechthebbende] ([rechthebbende_id]);
+-- heeft (0..* to 0..1, Connector_ID: 12114)
 

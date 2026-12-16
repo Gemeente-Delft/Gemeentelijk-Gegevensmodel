@@ -1,172 +1,177 @@
-CREATE TABLE `FUNCTIEHUIS` (
-    `FUNCTIEHUIS_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` TEXT
+CREATE TABLE `functiehuis` (
+    `functiehuis_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80),
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ORGANISATORISCHEEENHEID` (
-    `ORGANISATORISCHEEENHEID_ID` INT PRIMARY KEY,
-    `DATUMONTSTAAN` DATE,
-    `DATUMOPHEFFING` DATE,
-    `EMAILADRES` VARCHAR(255),
-    `FAXNUMMER` VARCHAR(20),
-    `FORMATIE` VARCHAR(255),
-    `IS_DEEL_VAN_ORGANISATORISCHEEENHEID_ID` INT,
-    `NAAM` VARCHAR(50),
-    `NAAMVERKORT` VARCHAR(255),
-    `OMSCHRIJVING` VARCHAR(80),
-    `ORGANISATIEIDENTIFICATIE` VARCHAR(255),
-    `TELEFOONNUMMER` VARCHAR(20),
-    `TOELICHTING` VARCHAR(255)
+CREATE TABLE `organisatorische_eenheid` (
+    `organisatorische_eenheid_id` INT PRIMARY KEY,
+    `datum_ontstaan` DATE,
+    `datum_opheffing` DATE,
+    `emailadres` VARCHAR(254),
+    `faxnummer` VARCHAR(20),
+    `formatie` VARCHAR(255),
+    `is_deel_van_organisatorische_eenheid_id` INT,
+    `naam` VARCHAR(50),
+    `naam_verkort` VARCHAR(25),
+    `omschrijving` VARCHAR(80),
+    `organisatie_identificatie` VARCHAR(24),
+    `telefoonnummer` VARCHAR(20),
+    `toelichting` VARCHAR(1000)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `NORMPROFIEL` (
-    `NORMPROFIEL_ID` INT PRIMARY KEY,
-    `CODE` VARCHAR(255),
-    `OMSCHRIJVING` VARCHAR(100),
-    `ONDERDEEL_VAN_FUNCTIEHUIS_ID` INT,
-    `SCHAAL` VARCHAR(255)
+CREATE TABLE `werknemer` (
+    `werknemer_id` INT PRIMARY KEY,
+    `geboortedatum` DATE,
+    `naam` VARCHAR(80),
+    `voornaam` VARCHAR(40),
+    `woonplaats` VARCHAR(50)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ORGANISATORISCHEEENHEIDHR` (
-    `ORGANISATORISCHEEENHEID_ID` INT PRIMARY KEY,
-    `NAAM` INT,
-    `TYPE` INT
+CREATE TABLE `norm_profiel` (
+    `norm_profiel_id` INT PRIMARY KEY,
+    `code` VARCHAR(10),
+    `omschrijving` VARCHAR(100),
+    `onderdeel_van_functiehuis_id` INT,
+    `schaal` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `FUNCTIE` (
-    `FUNCTIE_ID` INT PRIMARY KEY,
-    `CODE` VARCHAR(50),
-    `GEBASEERD_OP_NORMPROFIEL_ID` INT,
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` TEXT,
-    `SCHAAL` VARCHAR(20),
-    `TAKEN` TEXT
+CREATE TABLE `organisatorische_eenheid_hr` (
+    `organisatorische_eenheid_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80),
+    `type` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `FORMATIEPLAATS` (
-    `FORMATIEPLAATS_ID` INT PRIMARY KEY,
-    `ONDERDEEL_VAN_ORGANISATORISCHEEENHEIDHR_ID` INT,
-    `UREN_PER_WEEK` VARCHAR(100)
+CREATE TABLE `functie` (
+    `functie_id` INT PRIMARY KEY,
+    `code` VARCHAR(50),
+    `gebaseerd_op_norm_profiel_id` INT,
+    `leidinggevend` BOOLEAN,
+    `naam` VARCHAR(80),
+    `omschrijving` TEXT,
+    `schaal` INT,
+    `taken` TEXT,
+    `werkomgeving` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ROL` (
-    `ROL_ID` INT PRIMARY KEY,
-    `DATUMBEGIN` DATE,
-    `DATUMEINDE` DATE,
-    `HOORT_BIJ_ORGANISATORISCHEEENHEIDHR_ID` INT,
-    `OMSCHRIJVING` VARCHAR(50)
+CREATE TABLE `formatieplaats` (
+    `formatieplaats_id` INT PRIMARY KEY,
+    `datum_begin` DATE,
+    `datum_einde` DATE,
+    `onderdeel_van_organisatorische_eenheid_hr_id` INT,
+    `uren_per_week` DECIMAL(5,2)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `DIENSTVERBAND` (
-    `DIENSTVERBAND_ID` INT PRIMARY KEY,
-    `DATUMEINDE` DATE,
-    `DATUMSTART` DATE,
-    `DIENSTVERBAND_CONFORM_FUNCTIE_FUNCTIE_ID` INT,
-    `PERIODIEK` INT,
-    `SALARIS` VARCHAR(255),
-    `SCHAAL` INT,
-    `URENPERWEEK` INT
+CREATE TABLE `rol` (
+    `rol_id` INT PRIMARY KEY,
+    `datum_begin` DATE,
+    `datum_einde` DATE,
+    `hoort_bij_organisatorische_eenheid_hr_id` INT,
+    `omschrijving` VARCHAR(50),
+    `rolsoort` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_FRMTPLTS_FNCT` (
-    `KP_FRMTPLTS_FNCT_ID` INT PRIMARY KEY,
-    `FORMATIEPLAATS_ID` INT,
-    `FUNCTIE_ID` INT
+CREATE TABLE `aanstellingscontract` (
+    `aanstellingscontract_id` INT PRIMARY KEY,
+    `aanstellingssoort` VARCHAR(255),
+    `conform_functie_functie_id` INT,
+    `datum_einde` DATE,
+    `datum_start` DATE,
+    `heeft_aanstellingscontract_werknemer_id` INT,
+    `uren_per_week` DECIMAL(5,2)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_DNSTVRBND_ORGNSTRSCHNHDHR` (
-    `KP_DNSTVRBND_ORGNSTRSCHNHDHR_ID` INT PRIMARY KEY,
-    `DIENSTVERBAND_ID` INT,
-    `ORGANISATORISCHEEENHEIDHR_ID` INT
+CREATE TABLE `kp_frmtplts_fnct` (
+    `kp_frmtplts_fnct_id` INT PRIMARY KEY,
+    `formatieplaats_id` INT,
+    `functie_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `WERKNEMER` (
-    `WERKNEMER_ID` INT PRIMARY KEY,
-    `GEBOORTEDATUM` DATE,
-    `MEDEWERKER_HEEFT_DIENSTVERBAND_DIENSTVERBAND_ID` INT,
-    `NAAM` VARCHAR(80),
-    `VOORNAAM` VARCHAR(255),
-    `WOONPLAATS` VARCHAR(50)
+CREATE TABLE `kp_wrknmr_rol` (
+    `kp_wrknmr_rol_id` INT PRIMARY KEY,
+    `werknemer_id` INT,
+    `rol_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `INZET` (
-    `INZET_ID` INT PRIMARY KEY,
-    `AANTAL_VOLGENS_INZET_DIENSTVERBAND_ID` INT,
-    `DATUMBEGIN` DATE,
-    `DATUMEINDE` DATE,
-    `INZET_BIJ_ORGANISATORISCHEEENHEIDHR_ID` INT,
-    `INZET_VOOR_FUNCTIE_FUNCTIE_ID` INT,
-    `PERCENTAGE` VARCHAR(20),
-    `UREN` VARCHAR(20)
+CREATE TABLE `inzet` (
+    `inzet_id` INT PRIMARY KEY,
+    `bestemming` VARCHAR(255),
+    `datum_begin` DATE,
+    `datum_einde` DATE,
+    `heeft_inzet_aanstellingscontract_id` INT,
+    `inzet_bij_organisatorische_eenheid_hr_id` INT,
+    `inzet_voor_functie_functie_id` INT,
+    `percentage` DECIMAL(5,2),
+    `schaal` INT,
+    `uren` DECIMAL(5,2)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_FRMTPLTS_DNSTVRBND` (
-    `KP_FRMTPLTS_DNSTVRBND_ID` INT PRIMARY KEY,
-    `FORMATIEPLAATS_ID` INT,
-    `DIENSTVERBAND_ID` INT
+CREATE TABLE `kp_anstllngscntrct_orgnstrschnhdhr` (
+    `kp_anstllngscntrct_orgnstrschnhdhr_id` INT PRIMARY KEY,
+    `aanstellingscontract_id` INT,
+    `organisatorische_eenheid_hr_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_WRKNMR_ROL` (
-    `KP_WRKNMR_ROL_ID` INT PRIMARY KEY,
-    `WERKNEMER_ID` INT,
-    `ROL_ID` INT
+CREATE TABLE `kp_frmtplts_anstllngscntrct` (
+    `kp_frmtplts_anstllngscntrct_id` INT PRIMARY KEY,
+    `formatieplaats_id` INT,
+    `aanstellingscontract_id` INT
 ) ENGINE=InnoDB;
 
-ALTER TABLE `ORGANISATORISCHEEENHEIDHR` ADD CONSTRAINT FK_ORGANISATORISCHEEENHEIDHR_GEN_ORGANISATORISCHEEENHEID FOREIGN KEY (`ORGANISATORISCHEEENHEID_ID`) REFERENCES `ORGANISATORISCHEEENHEID` (`ORGANISATORISCHEEENHEID_ID`);
--- Generalization to ORGANISATORISCHEEENHEID
+ALTER TABLE `organisatorische_eenheid_hr` ADD CONSTRAINT fk_organisatorische_eenheid_hr_gen_organisatorische_eenheid FOREIGN KEY (`organisatorische_eenheid_id`) REFERENCES `organisatorische_eenheid` (`organisatorische_eenheid_id`);
+-- Generalization to organisatorische_eenheid
 
-ALTER TABLE `KP_WRKNMR_ROL` ADD CONSTRAINT FK_KP_WRKNMR_ROL_1 FOREIGN KEY (`WERKNEMER_ID`) REFERENCES `WERKNEMER` (`WERKNEMER_ID`);
--- WERKNEMER (many-to-many junction, Connector_ID: 443)
+ALTER TABLE `kp_wrknmr_rol` ADD CONSTRAINT fk_kp_wrknmr_rol_1 FOREIGN KEY (`werknemer_id`) REFERENCES `werknemer` (`werknemer_id`);
+-- werknemer (many-to-many junction, Connector_ID: 11231)
 
-ALTER TABLE `KP_WRKNMR_ROL` ADD CONSTRAINT FK_KP_WRKNMR_ROL_2 FOREIGN KEY (`ROL_ID`) REFERENCES `ROL` (`ROL_ID`);
--- ROL (many-to-many junction, Connector_ID: 443)
+ALTER TABLE `kp_wrknmr_rol` ADD CONSTRAINT fk_kp_wrknmr_rol_2 FOREIGN KEY (`rol_id`) REFERENCES `rol` (`rol_id`);
+-- rol (many-to-many junction, Connector_ID: 11231)
 
-ALTER TABLE `KP_FRMTPLTS_FNCT` ADD CONSTRAINT FK_KP_FRMTPLTS_FNCT_1 FOREIGN KEY (`FORMATIEPLAATS_ID`) REFERENCES `FORMATIEPLAATS` (`FORMATIEPLAATS_ID`);
--- FORMATIEPLAATS (many-to-many junction, Connector_ID: 462)
+ALTER TABLE `kp_frmtplts_fnct` ADD CONSTRAINT fk_kp_frmtplts_fnct_1 FOREIGN KEY (`formatieplaats_id`) REFERENCES `formatieplaats` (`formatieplaats_id`);
+-- formatieplaats (many-to-many junction, Connector_ID: 11250)
 
-ALTER TABLE `KP_FRMTPLTS_FNCT` ADD CONSTRAINT FK_KP_FRMTPLTS_FNCT_2 FOREIGN KEY (`FUNCTIE_ID`) REFERENCES `FUNCTIE` (`FUNCTIE_ID`);
--- FUNCTIE (many-to-many junction, Connector_ID: 462)
+ALTER TABLE `kp_frmtplts_fnct` ADD CONSTRAINT fk_kp_frmtplts_fnct_2 FOREIGN KEY (`functie_id`) REFERENCES `functie` (`functie_id`);
+-- functie (many-to-many junction, Connector_ID: 11250)
 
-ALTER TABLE `KP_FRMTPLTS_DNSTVRBND` ADD CONSTRAINT FK_KP_FRMTPLTS_DNSTVRBND_1 FOREIGN KEY (`FORMATIEPLAATS_ID`) REFERENCES `FORMATIEPLAATS` (`FORMATIEPLAATS_ID`);
--- FORMATIEPLAATS (many-to-many junction, Connector_ID: 466)
+ALTER TABLE `kp_frmtplts_anstllngscntrct` ADD CONSTRAINT fk_kp_frmtplts_anstllngscntrct_1 FOREIGN KEY (`formatieplaats_id`) REFERENCES `formatieplaats` (`formatieplaats_id`);
+-- formatieplaats (many-to-many junction, Connector_ID: 11254)
 
-ALTER TABLE `KP_FRMTPLTS_DNSTVRBND` ADD CONSTRAINT FK_KP_FRMTPLTS_DNSTVRBND_2 FOREIGN KEY (`DIENSTVERBAND_ID`) REFERENCES `DIENSTVERBAND` (`DIENSTVERBAND_ID`);
--- DIENSTVERBAND (many-to-many junction, Connector_ID: 466)
+ALTER TABLE `kp_frmtplts_anstllngscntrct` ADD CONSTRAINT fk_kp_frmtplts_anstllngscntrct_2 FOREIGN KEY (`aanstellingscontract_id`) REFERENCES `aanstellingscontract` (`aanstellingscontract_id`);
+-- aanstellingscontract (many-to-many junction, Connector_ID: 11254)
 
-ALTER TABLE `KP_DNSTVRBND_ORGNSTRSCHNHDHR` ADD CONSTRAINT FK_KP_DNSTVRBND_ORGNSTRSCHNHDHR_1 FOREIGN KEY (`DIENSTVERBAND_ID`) REFERENCES `DIENSTVERBAND` (`DIENSTVERBAND_ID`);
--- DIENSTVERBAND (many-to-many junction, Connector_ID: 472)
+ALTER TABLE `kp_anstllngscntrct_orgnstrschnhdhr` ADD CONSTRAINT fk_kp_anstllngscntrct_orgnstrschnhdhr_1 FOREIGN KEY (`aanstellingscontract_id`) REFERENCES `aanstellingscontract` (`aanstellingscontract_id`);
+-- aanstellingscontract (many-to-many junction, Connector_ID: 11260)
 
-ALTER TABLE `KP_DNSTVRBND_ORGNSTRSCHNHDHR` ADD CONSTRAINT FK_KP_DNSTVRBND_ORGNSTRSCHNHDHR_2 FOREIGN KEY (`ORGANISATORISCHEEENHEIDHR_ID`) REFERENCES `ORGANISATORISCHEEENHEIDHR` (`ORGANISATORISCHEEENHEID_ID`);
--- ORGANISATORISCHEEENHEIDHR (many-to-many junction, Connector_ID: 472)
+ALTER TABLE `kp_anstllngscntrct_orgnstrschnhdhr` ADD CONSTRAINT fk_kp_anstllngscntrct_orgnstrschnhdhr_2 FOREIGN KEY (`organisatorische_eenheid_hr_id`) REFERENCES `organisatorische_eenheid_hr` (`organisatorische_eenheid_id`);
+-- organisatorische_eenheid_hr (many-to-many junction, Connector_ID: 11260)
 
-ALTER TABLE `ROL` ADD CONSTRAINT FK_ROL_HOORT_BIJ FOREIGN KEY (`HOORT_BIJ_ORGANISATORISCHEEENHEIDHR_ID`) REFERENCES `ORGANISATORISCHEEENHEID` (`ORGANISATORISCHEEENHEID_ID`);
--- HOORT_BIJ (0..* to 0..1, Connector_ID: 447)
+ALTER TABLE `organisatorische_eenheid` ADD CONSTRAINT fk_organisatorische_eenheid_is_deel_van FOREIGN KEY (`is_deel_van_organisatorische_eenheid_id`) REFERENCES `organisatorische_eenheid` (`organisatorische_eenheid_id`);
+-- is_deel_van (1 to 0..1, Connector_ID: 11027)
 
-ALTER TABLE `INZET` ADD CONSTRAINT FK_INZET_INZET_BIJ FOREIGN KEY (`INZET_BIJ_ORGANISATORISCHEEENHEIDHR_ID`) REFERENCES `ORGANISATORISCHEEENHEID` (`ORGANISATORISCHEEENHEID_ID`);
--- INZET_BIJ (0..* to 1, Connector_ID: 452)
+ALTER TABLE `rol` ADD CONSTRAINT fk_rol_hoort_bij FOREIGN KEY (`hoort_bij_organisatorische_eenheid_hr_id`) REFERENCES `organisatorische_eenheid_hr` (`organisatorische_eenheid_id`);
+-- hoort_bij (0..* to 0..1, Connector_ID: 11235)
 
-ALTER TABLE `NORMPROFIEL` ADD CONSTRAINT FK_NORMPROFIEL_ONDERDEEL_VAN FOREIGN KEY (`ONDERDEEL_VAN_FUNCTIEHUIS_ID`) REFERENCES `FUNCTIEHUIS` (`FUNCTIEHUIS_ID`);
--- ONDERDEEL_VAN (1..* to 1, Connector_ID: 458)
+ALTER TABLE `inzet` ADD CONSTRAINT fk_inzet_inzet_bij FOREIGN KEY (`inzet_bij_organisatorische_eenheid_hr_id`) REFERENCES `organisatorische_eenheid_hr` (`organisatorische_eenheid_id`);
+-- inzet_bij (0..* to 1, Connector_ID: 11240)
 
-ALTER TABLE `INZET` ADD CONSTRAINT FK_INZET_INZET_VOOR_FUNCTIE FOREIGN KEY (`INZET_VOOR_FUNCTIE_FUNCTIE_ID`) REFERENCES `FUNCTIE` (`FUNCTIE_ID`);
--- INZET_VOOR_FUNCTIE (1 to 1, Connector_ID: 459)
+ALTER TABLE `norm_profiel` ADD CONSTRAINT fk_norm_profiel_onderdeel_van FOREIGN KEY (`onderdeel_van_functiehuis_id`) REFERENCES `functiehuis` (`functiehuis_id`);
+-- onderdeel_van (1..* to 1, Connector_ID: 11246)
 
-ALTER TABLE `FUNCTIE` ADD CONSTRAINT FK_FUNCTIE_GEBASEERD_OP FOREIGN KEY (`GEBASEERD_OP_NORMPROFIEL_ID`) REFERENCES `NORMPROFIEL` (`NORMPROFIEL_ID`);
--- GEBASEERD_OP (1 to 1, Connector_ID: 461)
+ALTER TABLE `inzet` ADD CONSTRAINT fk_inzet_inzet_voor_functie FOREIGN KEY (`inzet_voor_functie_functie_id`) REFERENCES `functie` (`functie_id`);
+-- inzet_voor_functie (0..* to 1, Connector_ID: 11247)
 
-ALTER TABLE `FORMATIEPLAATS` ADD CONSTRAINT FK_FORMATIEPLAATS_ONDERDEEL_VAN FOREIGN KEY (`ONDERDEEL_VAN_ORGANISATORISCHEEENHEIDHR_ID`) REFERENCES `ORGANISATORISCHEEENHEID` (`ORGANISATORISCHEEENHEID_ID`);
--- ONDERDEEL_VAN (1 to 0..1, Connector_ID: 463)
+ALTER TABLE `functie` ADD CONSTRAINT fk_functie_gebaseerd_op FOREIGN KEY (`gebaseerd_op_norm_profiel_id`) REFERENCES `norm_profiel` (`norm_profiel_id`);
+-- gebaseerd_op (0..* to 0..1, Connector_ID: 11249)
 
-ALTER TABLE `INZET` ADD CONSTRAINT FK_INZET_AANTAL_VOLGENS_INZET FOREIGN KEY (`AANTAL_VOLGENS_INZET_DIENSTVERBAND_ID`) REFERENCES `DIENSTVERBAND` (`DIENSTVERBAND_ID`);
--- AANTAL_VOLGENS_INZET (1 to 0..*, Connector_ID: 467)
+ALTER TABLE `formatieplaats` ADD CONSTRAINT fk_formatieplaats_onderdeel_van FOREIGN KEY (`onderdeel_van_organisatorische_eenheid_hr_id`) REFERENCES `organisatorische_eenheid_hr` (`organisatorische_eenheid_id`);
+-- onderdeel_van (0..* to 1, Connector_ID: 11251)
 
-ALTER TABLE `WERKNEMER` ADD CONSTRAINT FK_WERKNEMER_MEDEWERKER_HEEFT_DIENSTVERBAND FOREIGN KEY (`MEDEWERKER_HEEFT_DIENSTVERBAND_DIENSTVERBAND_ID`) REFERENCES `DIENSTVERBAND` (`DIENSTVERBAND_ID`);
--- MEDEWERKER_HEEFT_DIENSTVERBAND (1 to 1..*, Connector_ID: 468)
+ALTER TABLE `inzet` ADD CONSTRAINT fk_inzet_heeft_inzet FOREIGN KEY (`heeft_inzet_aanstellingscontract_id`) REFERENCES `aanstellingscontract` (`aanstellingscontract_id`);
+-- heeft_inzet (1 to 0..*, Connector_ID: 11255)
 
-ALTER TABLE `DIENSTVERBAND` ADD CONSTRAINT FK_DIENSTVERBAND_DIENSTVERBAND_CONFORM_FUNCTIE FOREIGN KEY (`DIENSTVERBAND_CONFORM_FUNCTIE_FUNCTIE_ID`) REFERENCES `FUNCTIE` (`FUNCTIE_ID`);
--- DIENSTVERBAND_CONFORM_FUNCTIE (0..* to 1, Connector_ID: 471)
+ALTER TABLE `aanstellingscontract` ADD CONSTRAINT fk_aanstellingscontract_heeft_aanstellingscontract FOREIGN KEY (`heeft_aanstellingscontract_werknemer_id`) REFERENCES `werknemer` (`werknemer_id`);
+-- heeft_aanstellingscontract (1 to 1..*, Connector_ID: 11256)
 
-ALTER TABLE `ORGANISATORISCHEEENHEID` ADD CONSTRAINT FK_ORGANISATORISCHEEENHEID_IS_DEEL_VAN FOREIGN KEY (`IS_DEEL_VAN_ORGANISATORISCHEEENHEID_ID`) REFERENCES `ORGANISATORISCHEEENHEID` (`ORGANISATORISCHEEENHEID_ID`);
--- IS_DEEL_VAN (1 to 0..1, Connector_ID: 2059)
+ALTER TABLE `aanstellingscontract` ADD CONSTRAINT fk_aanstellingscontract_conform_functie FOREIGN KEY (`conform_functie_functie_id`) REFERENCES `functie` (`functie_id`);
+-- conform_functie (0..* to 0..1, Connector_ID: 11259)
 

@@ -1,150 +1,151 @@
-CREATE TABLE REDEN_AANVRAAG (
-    REDEN_AANVRAAG_ID INTEGER PRIMARY KEY,
-    DIENSTTYPE VARCHAR(255),
-    GEWENSTE_INGANGSDATUM DATE
+CREATE TABLE client (
+    client_id INTEGER PRIMARY KEY,
+    code VARCHAR(80),
+    gezagsdrager_gekend BOOLEAN,
+    juridische_status VARCHAR(80),
+    wettelijke_vertegenwoordiging VARCHAR(80)
 );
 
-CREATE TABLE KOSTENPLAATS (
-    KOSTENPLAATS_ID INTEGER PRIMARY KEY,
-    BTWCODE VARCHAR(255),
-    BTWOMSCHRIJVING VARCHAR(80),
-    KOSTENPLAATSSOORTCODE DECIMAL(10,2),
-    KOSTENPLAATSSOORTOMSCHRIJVING DECIMAL(10,2),
-    KOSTENPLAATSTYPECODE DECIMAL(10,2),
-    KOSTENPLAATSTYPEOMSCHRIJVING DECIMAL(10,2),
-    NAAM VARCHAR(80),
-    OMSCHRIJVING VARCHAR(200)
+CREATE TABLE kostenplaats (
+    kostenplaats_id INTEGER PRIMARY KEY,
+    btw_code VARCHAR(40),
+    btw_omschrijving VARCHAR(80),
+    indicatie_hulpkostenplaats BOOLEAN,
+    kostenplaatssoort_code VARCHAR(20),
+    kostenplaatssoort_omschrijving VARCHAR(80),
+    kostenplaatstype_code VARCHAR(20),
+    kostenplaatstype_omschrijving VARCHAR(80),
+    naam VARCHAR(80),
+    omschrijving VARCHAR(200)
 );
 
-CREATE TABLE DIENST (
-    DIENST_ID INTEGER PRIMARY KEY,
-    AANTAL_KOSTENDELERS DECIMAL(10,2),
-    BEGINDATUM DATE,
-    EINDDATUM DATE,
-    PERIODICITEIT_STATUSFORMULIER VARCHAR(255),
-    STARTDATUM_STATUSFORMULIER DATE
+CREATE TABLE reden_aanvraag (
+    reden_aanvraag_id INTEGER PRIMARY KEY,
+    diensttype TEXT,
+    gewenste_ingangsdatum DATE
 );
 
-CREATE TABLE NORMAFWIJKING (
-    NORMAFWIJKING_ID INTEGER PRIMARY KEY,
-    DATUM_VASTSTELLING_NORMAFWIJKING DATE,
-    DATUM_VASTSTELLING_VERWIJTBAARHEID DATE,
-    IDENTIFICATIE DATE,
-    MOTIVATIE_VERWIJTBAARHEID DATE,
-    RECIDIVE VARCHAR(255),
-    TYPE_NORMAFWIJKING VARCHAR(255),
-    VERWIJTBAARHEID VARCHAR(255)
+CREATE TABLE aanvraag (
+    aanvraag_id INTEGER PRIMARY KEY,
+    aanvraagdatum DATE,
+    code_ontvangende_gemeente VARCHAR(4),
+    doet_aanvraag_client_id INTEGER
 );
 
-CREATE TABLE AANVRAAG (
-    AANVRAAG_ID INTEGER PRIMARY KEY,
-    AANVRAAGDATUM DATE,
-    CODE_ONTVANGENDE_GEMEENTE DATE
+CREATE TABLE debiteur (
+    debiteur_id INTEGER PRIMARY KEY,
+    eigen_kenmerk TEXT,
+    opvoerdatum DATE,
+    soort_debiteur VARCHAR(255),
+    verwijst_client_id INTEGER
 );
 
-CREATE TABLE LEVERINGSCOMPONENT (
-    LEVERINGSCOMPONENT_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    EINDDATUM DATE,
-    GEVALSRUBRIEK VARCHAR(255),
-    HEEFT_KOSTENPLAATS_ID INTEGER,
-    OMSCHRIJVING_AFWIJKING VARCHAR(255),
-    PERCENTAGE VARCHAR(255),
-    PERIODE_STARTDATUM DATE,
-    SOORT VARCHAR(255)
+CREATE TABLE normafwijking (
+    normafwijking_id INTEGER PRIMARY KEY,
+    datum_vaststelling_normafwijking DATE,
+    datum_vaststelling_verwijtbaarheid DATE,
+    identificatie TEXT,
+    motivatie_verwijtbaarheid TEXT,
+    recidive VARCHAR(255),
+    type_normafwijking VARCHAR(255),
+    veroorzaakt_client_id INTEGER,
+    verwijtbaarheid VARCHAR(255)
 );
 
-CREATE TABLE PROFIEL (
-    PROFIEL_ID INTEGER PRIMARY KEY,
-    BEVAT_REDEN_AANVRAAG_ID INTEGER,
-    DATUMAANVANGPROFIEL DATE,
-    DATUMEINDEPROFIEL DATE,
-    PROFIELTYPE VARCHAR(200)
+CREATE TABLE terugvorderingsverzoek (
+    terugvorderingsverzoek_id INTEGER PRIMARY KEY,
+    aanmaakdatum DATE,
+    behandelstatus_verzoek VARCHAR(255),
+    betreft_client_id INTEGER,
+    categorie VARCHAR(255),
+    fiscaal VARCHAR(255),
+    periode_einddatum DATE,
+    periode_startdatum DATE,
+    priotype TEXT,
+    regeling VARCHAR(255),
+    subcategorie VARCHAR(255)
 );
 
-CREATE TABLE LEVERINGSSPECIFICATIE (
-    LEVERINGSSPECIFICATIE_ID INTEGER PRIMARY KEY,
-    BESTAAT_UIT_LEVERINGSCOMPONENT_ID INTEGER,
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE,
-    PERIODICITEIT VARCHAR(255)
+CREATE TABLE leveringscomponent (
+    leveringscomponent_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    einddatum DATE,
+    gevalsrubriek VARCHAR(255),
+    heeft_kostenplaats_id INTEGER,
+    omschrijving_afwijking TEXT,
+    percentage DECIMAL(5,2),
+    periode_startdatum DATE,
+    soort TEXT
 );
 
-CREATE TABLE CLIENT (
-    CLIENT_ID INTEGER PRIMARY KEY,
-    CODE VARCHAR(80),
-    DOET_AANVRAAG_AANVRAAG_ID INTEGER,
-    GEZAGSDRAGERGEKEND BOOLEAN,
-    HEEFT_PROFIEL_ID INTEGER,
-    JURIDISCHESTATUS VARCHAR(80),
-    NEEMT_DIENST_AF_DIENST_ID INTEGER,
-    VEROORZAAKT_NORMAFWIJKING_ID INTEGER,
-    WETTELIJKEVERTEGENWOORDIGING VARCHAR(80)
+CREATE TABLE profiel (
+    profiel_id INTEGER PRIMARY KEY,
+    bevat_reden_aanvraag_id INTEGER,
+    datum_aanvang_profiel DATE,
+    datum_einde_profiel DATE,
+    heeft_client_id INTEGER,
+    profieltype VARCHAR(200)
 );
 
-CREATE TABLE LEVERINGSOPDRACHT (
-    LEVERINGSOPDRACHT_ID INTEGER PRIMARY KEY,
-    BESTAAT_UIT_LEVERINGSSPECIFICATIE_ID INTEGER,
-    IN_KADER_VAN_DIENST_ID INTEGER,
-    LEVERINGSKANAAL VARCHAR(200)
+CREATE TABLE leveringsspecificatie (
+    leveringsspecificatie_id INTEGER PRIMARY KEY,
+    bestaat_uit_leveringscomponent_id INTEGER,
+    periode_einddatum DATE,
+    periode_startdatum DATE,
+    periodiciteit VARCHAR(255)
 );
 
-CREATE TABLE DEBITEUR (
-    DEBITEUR_ID INTEGER PRIMARY KEY,
-    EIGEN_KENMERK VARCHAR(255),
-    OPVOERDATUM DATE,
-    SOORT_DEBITEUR VARCHAR(255),
-    VERWIJST_CLIENT_ID INTEGER
+CREATE TABLE leveringsopdracht (
+    leveringsopdracht_id INTEGER PRIMARY KEY,
+    bestaat_uit_leveringsspecificatie_id INTEGER,
+    leveringskanaal VARCHAR(200)
 );
 
-CREATE TABLE TERUGVORDERINGSVERZOEK (
-    TERUGVORDERINGSVERZOEK_ID INTEGER PRIMARY KEY,
-    AANMAAKDATUM DATE,
-    BEHANDELSTATUS_VERZOEK VARCHAR(255),
-    BETREFT_CLIENT_ID INTEGER,
-    CATEGORIE VARCHAR(255),
-    FISCAAL VARCHAR(255),
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE,
-    PRIOTYPE DATE,
-    REGELING VARCHAR(255),
-    SUBCATEGORIE VARCHAR(255),
-    TERUGVORDERINGSVERZOEK_BETREFT_DIENST_DIENST_ID INTEGER
+CREATE TABLE dienst (
+    dienst_id INTEGER PRIMARY KEY,
+    aantal_kostendelers INTEGER,
+    begindatum DATE,
+    einddatum DATE,
+    in_kader_van_leveringsopdracht_id INTEGER,
+    neemt_dienst_af_client_id INTEGER,
+    periodiciteit_statusformulier VARCHAR(255),
+    startdatum_statusformulier DATE,
+    terugvorderingsverzoek_betreft_dienst_terugvorderingsverzoek_id INTEGER
 );
 
-ALTER TABLE CLIENT ADD CONSTRAINT FK_CLIENT_HEEFT FOREIGN KEY (HEEFT_PROFIEL_ID) REFERENCES PROFIEL (PROFIEL_ID);
--- HEEFT (1 to 1..*, Connector_ID: 947)
+ALTER TABLE profiel ADD CONSTRAINT fk_profiel_heeft FOREIGN KEY (heeft_client_id) REFERENCES client (client_id);
+-- heeft (1 to 1..*, Connector_ID: 11739)
 
-ALTER TABLE TERUGVORDERINGSVERZOEK ADD CONSTRAINT FK_TERUGVORDERINGSVERZOEK_BETREFT FOREIGN KEY (BETREFT_CLIENT_ID) REFERENCES CLIENT (CLIENT_ID);
--- BETREFT (0..* to 1..2, Connector_ID: 1636)
+ALTER TABLE terugvorderingsverzoek ADD CONSTRAINT fk_terugvorderingsverzoek_betreft FOREIGN KEY (betreft_client_id) REFERENCES client (client_id);
+-- betreft (0..* to 1..2, Connector_ID: 11809)
 
-ALTER TABLE DEBITEUR ADD CONSTRAINT FK_DEBITEUR_VERWIJST FOREIGN KEY (VERWIJST_CLIENT_ID) REFERENCES CLIENT (CLIENT_ID);
--- VERWIJST (0..1 to 1, Connector_ID: 1655)
+ALTER TABLE debiteur ADD CONSTRAINT fk_debiteur_verwijst FOREIGN KEY (verwijst_client_id) REFERENCES client (client_id);
+-- verwijst (0..1 to 1, Connector_ID: 11828)
 
-ALTER TABLE PROFIEL ADD CONSTRAINT FK_PROFIEL_BEVAT FOREIGN KEY (BEVAT_REDEN_AANVRAAG_ID) REFERENCES REDEN_AANVRAAG (REDEN_AANVRAAG_ID);
--- BEVAT (1 to 0..1, Connector_ID: 1678)
+ALTER TABLE profiel ADD CONSTRAINT fk_profiel_bevat FOREIGN KEY (bevat_reden_aanvraag_id) REFERENCES reden_aanvraag (reden_aanvraag_id);
+-- bevat (1 to 0..1, Connector_ID: 11851)
 
-ALTER TABLE CLIENT ADD CONSTRAINT FK_CLIENT_VEROORZAAKT FOREIGN KEY (VEROORZAAKT_NORMAFWIJKING_ID) REFERENCES NORMAFWIJKING (NORMAFWIJKING_ID);
--- VEROORZAAKT (1 to 0..*, Connector_ID: 1695)
+ALTER TABLE normafwijking ADD CONSTRAINT fk_normafwijking_veroorzaakt FOREIGN KEY (veroorzaakt_client_id) REFERENCES client (client_id);
+-- veroorzaakt (1 to 0..*, Connector_ID: 11868)
 
-ALTER TABLE LEVERINGSOPDRACHT ADD CONSTRAINT FK_LEVERINGSOPDRACHT_BESTAAT_UIT FOREIGN KEY (BESTAAT_UIT_LEVERINGSSPECIFICATIE_ID) REFERENCES LEVERINGSSPECIFICATIE (LEVERINGSSPECIFICATIE_ID);
--- BESTAAT_UIT (1..* to 1..1, Connector_ID: 1722)
+ALTER TABLE leveringsopdracht ADD CONSTRAINT fk_leveringsopdracht_bestaat_uit FOREIGN KEY (bestaat_uit_leveringsspecificatie_id) REFERENCES leveringsspecificatie (leveringsspecificatie_id);
+-- bestaat_uit (1..* to 1..1, Connector_ID: 11895)
 
-ALTER TABLE LEVERINGSSPECIFICATIE ADD CONSTRAINT FK_LEVERINGSSPECIFICATIE_BESTAAT_UIT FOREIGN KEY (BESTAAT_UIT_LEVERINGSCOMPONENT_ID) REFERENCES LEVERINGSCOMPONENT (LEVERINGSCOMPONENT_ID);
--- BESTAAT_UIT (1..* to 1..1, Connector_ID: 1724)
+ALTER TABLE leveringsspecificatie ADD CONSTRAINT fk_leveringsspecificatie_bestaat_uit FOREIGN KEY (bestaat_uit_leveringscomponent_id) REFERENCES leveringscomponent (leveringscomponent_id);
+-- bestaat_uit (1..* to 1..1, Connector_ID: 11897)
 
-ALTER TABLE LEVERINGSCOMPONENT ADD CONSTRAINT FK_LEVERINGSCOMPONENT_HEEFT FOREIGN KEY (HEEFT_KOSTENPLAATS_ID) REFERENCES KOSTENPLAATS (KOSTENPLAATS_ID);
--- HEEFT (0..* to 0..1, Connector_ID: 1726)
+ALTER TABLE leveringscomponent ADD CONSTRAINT fk_leveringscomponent_heeft FOREIGN KEY (heeft_kostenplaats_id) REFERENCES kostenplaats (kostenplaats_id);
+-- heeft (0..* to 0..1, Connector_ID: 11899)
 
-ALTER TABLE CLIENT ADD CONSTRAINT FK_CLIENT_NEEMT_DIENST_AF FOREIGN KEY (NEEMT_DIENST_AF_DIENST_ID) REFERENCES DIENST (DIENST_ID);
--- NEEMT_DIENST_AF (1..2 to 0..*, Connector_ID: 1733)
+ALTER TABLE dienst ADD CONSTRAINT fk_dienst_neemt_dienst_af FOREIGN KEY (neemt_dienst_af_client_id) REFERENCES client (client_id);
+-- neemt_dienst_af (1..2 to 0..*, Connector_ID: 11906)
 
-ALTER TABLE LEVERINGSOPDRACHT ADD CONSTRAINT FK_LEVERINGSOPDRACHT_IN_KADER_VAN FOREIGN KEY (IN_KADER_VAN_DIENST_ID) REFERENCES DIENST (DIENST_ID);
--- IN_KADER_VAN (1..1 to 1..*, Connector_ID: 1735)
+ALTER TABLE dienst ADD CONSTRAINT fk_dienst_in_kader_van FOREIGN KEY (in_kader_van_leveringsopdracht_id) REFERENCES leveringsopdracht (leveringsopdracht_id);
+-- in_kader_van (1..1 to 1..*, Connector_ID: 11908)
 
-ALTER TABLE TERUGVORDERINGSVERZOEK ADD CONSTRAINT FK_TERUGVORDERINGSVERZOEK_TERUGVORDERINGSVERZOEK_BETREFT_DIENST FOREIGN KEY (TERUGVORDERINGSVERZOEK_BETREFT_DIENST_DIENST_ID) REFERENCES DIENST (DIENST_ID);
--- TERUGVORDERINGSVERZOEK_BETREFT_DIENST (1..1 to 0..*, Connector_ID: 1736)
+ALTER TABLE dienst ADD CONSTRAINT fk_dienst_terugvorderingsverzoek_betreft_dienst FOREIGN KEY (terugvorderingsverzoek_betreft_dienst_terugvorderingsverzoek_id) REFERENCES terugvorderingsverzoek (terugvorderingsverzoek_id);
+-- terugvorderingsverzoek_betreft_dienst (1..1 to 0..*, Connector_ID: 11909)
 
-ALTER TABLE CLIENT ADD CONSTRAINT FK_CLIENT_DOET_AANVRAAG FOREIGN KEY (DOET_AANVRAAG_AANVRAAG_ID) REFERENCES AANVRAAG (AANVRAAG_ID);
--- DOET_AANVRAAG (1 to 0..*, Connector_ID: 1745)
+ALTER TABLE aanvraag ADD CONSTRAINT fk_aanvraag_doet_aanvraag FOREIGN KEY (doet_aanvraag_client_id) REFERENCES client (client_id);
+-- doet_aanvraag (1 to 0..*, Connector_ID: 11918)
 

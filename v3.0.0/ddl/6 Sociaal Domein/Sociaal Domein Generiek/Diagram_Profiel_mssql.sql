@@ -1,70 +1,70 @@
-CREATE TABLE [VERMOGENSCOMPONENT] (
-    [VERMOGENSCOMPONENT_ID] INT PRIMARY KEY,
-    [CODE_SOORT_VERMOGENSCOMPONENT] VARCHAR(255),
-    [DATUM_VASTSTELLING_VERMOGENCOMPONENT] DATE,
-    [IDENTIFICATIE] VARCHAR(255),
-    [NOG_AAN_TE_SPREKEN_VERMOGEN] VARCHAR(255),
-    [VRIJ_TE_LATEN_VERMOGEN] VARCHAR(255)
+CREATE TABLE [client] (
+    [client_id] INT PRIMARY KEY,
+    [code] NVARCHAR(80),
+    [gezagsdrager_gekend] BIT,
+    [juridische_status] NVARCHAR(80),
+    [wettelijke_vertegenwoordiging] NVARCHAR(80)
 );
 
-CREATE TABLE [PRIMAIR_INKOMSTENCOMPONENT] (
-    [PRIMAIR_INKOMSTENCOMPONENT_ID] INT PRIMARY KEY
+CREATE TABLE [primair_inkomstencomponent] (
+    [primair_inkomstencomponent_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [BANKREKENING] (
-    [VERMOGENSCOMPONENT_ID] INT PRIMARY KEY,
-    [BANKREKENINGNUMMER] VARCHAR(255),
-    [BRONTYPE] VARCHAR(255),
-    [DATUM_AANVANG_BANKREKENING] DATE,
-    [DATUM_EINDE_BANKREKENING] DATE,
-    [IBAN] VARCHAR(255),
-    [REKENINGTYPE] VARCHAR(255),
-    [TENAAMSTELLING] VARCHAR(255),
-    [VOORKEUR_BANKREKENING] BIT
+CREATE TABLE [profiel] (
+    [profiel_id] INT PRIMARY KEY,
+    [datum_aanvang_profiel] DATE,
+    [datum_einde_profiel] DATE,
+    [heeft_client_id] INT,
+    [profieltype] NVARCHAR(200)
 );
 
-CREATE TABLE [INKOMSTENVERHOUDING] (
-    [INKOMSTENVERHOUDING_ID] INT PRIMARY KEY,
-    [CATEGORIE_INKOMSTEN] VARCHAR(255),
-    [INKOMSTENVERHOUDING_BEVAT_PRIMAIR_INKOMSTENCOMPONENT_PRIMAIR_INKOMSTENCOMPONENT_ID] INT,
-    [PERIODE_EINDDATUM] DATE,
-    [PERIODE_STARTDATUM] DATE
+CREATE TABLE [inkomstenverhouding] (
+    [inkomstenverhouding_id] INT PRIMARY KEY,
+    [bevat_profiel_id] INT,
+    [categorie_inkomsten] NVARCHAR(255),
+    [inkomstenverhouding_bevat_primair_inkomstencomponent_primair_inkomstencomponent_id] INT,
+    [periode_einddatum] DATE,
+    [periode_startdatum] DATE
 );
 
-CREATE TABLE [PROFIEL] (
-    [PROFIEL_ID] INT PRIMARY KEY,
-    [BEVAT_INKOMSTENVERHOUDING_ID] INT,
-    [BEVAT_VERMOGENSCOMPONENT_ID] INT,
-    [DATUMAANVANGPROFIEL] DATE,
-    [DATUMEINDEPROFIEL] DATE,
-    [PROFIELTYPE] VARCHAR(200)
+CREATE TABLE [vermogenscomponent] (
+    [vermogenscomponent_id] INT PRIMARY KEY,
+    [bevat_profiel_id] INT,
+    [code_soort_vermogenscomponent] NVARCHAR(255),
+    [datum_vaststelling_vermogencomponent] DATE,
+    [identificatie] INT,
+    [nog_aan_te_spreken_vermogen] DECIMAL(10,2),
+    [vrij_te_laten_vermogen] DECIMAL(10,2)
 );
 
-CREATE TABLE [CLIENT] (
-    [CLIENT_ID] INT PRIMARY KEY,
-    [BEZIT_BANKREKENING_ID] INT,
-    [CODE] VARCHAR(80),
-    [GEZAGSDRAGERGEKEND] BIT,
-    [HEEFT_PROFIEL_ID] INT,
-    [JURIDISCHESTATUS] VARCHAR(80),
-    [WETTELIJKEVERTEGENWOORDIGING] VARCHAR(80)
+CREATE TABLE [bankrekening] (
+    [vermogenscomponent_id] INT PRIMARY KEY,
+    [bankrekeningnummer] NVARCHAR(MAX),
+    [bezit_client_id] INT,
+    [brontype] NVARCHAR(255),
+    [datum_aanvang_bankrekening] DATE,
+    [datum_einde_bankrekening] DATE,
+    [iban] NVARCHAR(MAX),
+    [rekeningtype] NVARCHAR(255),
+    [tenaamstelling] NVARCHAR(MAX),
+    [voorkeur_bankrekening] BIT
 );
 
-ALTER TABLE [BANKREKENING] ADD CONSTRAINT FK_BANKREKENING_GEN_VERMOGENSCOMPONENT FOREIGN KEY ([VERMOGENSCOMPONENT_ID]) REFERENCES [VERMOGENSCOMPONENT] ([VERMOGENSCOMPONENT_ID]);
--- Generalization to VERMOGENSCOMPONENT
+ALTER TABLE [bankrekening] ADD CONSTRAINT fk_bankrekening_gen_vermogenscomponent FOREIGN KEY ([vermogenscomponent_id]) REFERENCES [vermogenscomponent] ([vermogenscomponent_id]);
+-- Generalization to vermogenscomponent
 
-ALTER TABLE [INKOMSTENVERHOUDING] ADD CONSTRAINT FK_INKOMSTENVERHOUDING_INKOMSTENVERHOUDING_BEVAT_PRIMAIR_INKOMSTENCOMPONENT FOREIGN KEY ([INKOMSTENVERHOUDING_BEVAT_PRIMAIR_INKOMSTENCOMPONENT_PRIMAIR_INKOMSTENCOMPONENT_ID]) REFERENCES [PRIMAIR_INKOMSTENCOMPONENT] ([PRIMAIR_INKOMSTENCOMPONENT_ID]);
--- INKOMSTENVERHOUDING_BEVAT_PRIMAIR_INKOMSTENCOMPONENT (1..* to 0..1, Connector_ID: 901)
+ALTER TABLE [inkomstenverhouding] ADD CONSTRAINT fk_inkomstenverhouding_inkomstenverhouding_bevat_primair_inkomstencomponent FOREIGN KEY ([inkomstenverhouding_bevat_primair_inkomstencomponent_primair_inkomstencomponent_id]) REFERENCES [primair_inkomstencomponent] ([primair_inkomstencomponent_id]);
+-- inkomstenverhouding_bevat_primair_inkomstencomponent (1..* to 0..1, Connector_ID: 11699)
 
-ALTER TABLE [PROFIEL] ADD CONSTRAINT FK_PROFIEL_BEVAT FOREIGN KEY ([BEVAT_VERMOGENSCOMPONENT_ID]) REFERENCES [VERMOGENSCOMPONENT] ([VERMOGENSCOMPONENT_ID]);
--- BEVAT (1..2 to 0..*, Connector_ID: 924)
+ALTER TABLE [vermogenscomponent] ADD CONSTRAINT fk_vermogenscomponent_bevat FOREIGN KEY ([bevat_profiel_id]) REFERENCES [profiel] ([profiel_id]);
+-- bevat (1..2 to 0..*, Connector_ID: 11722)
 
-ALTER TABLE [PROFIEL] ADD CONSTRAINT FK_PROFIEL_BEVAT_2 FOREIGN KEY ([BEVAT_INKOMSTENVERHOUDING_ID]) REFERENCES [INKOMSTENVERHOUDING] ([INKOMSTENVERHOUDING_ID]);
--- BEVAT (1 to 0..*, Connector_ID: 925)
+ALTER TABLE [inkomstenverhouding] ADD CONSTRAINT fk_inkomstenverhouding_bevat FOREIGN KEY ([bevat_profiel_id]) REFERENCES [profiel] ([profiel_id]);
+-- bevat (1 to 0..*, Connector_ID: 11723)
 
-ALTER TABLE [CLIENT] ADD CONSTRAINT FK_CLIENT_BEZIT FOREIGN KEY ([BEZIT_BANKREKENING_ID]) REFERENCES [VERMOGENSCOMPONENT] ([VERMOGENSCOMPONENT_ID]);
--- BEZIT (1..2 to 0..*, Connector_ID: 945)
+ALTER TABLE [bankrekening] ADD CONSTRAINT fk_bankrekening_bezit FOREIGN KEY ([bezit_client_id]) REFERENCES [client] ([client_id]);
+-- bezit (1..2 to 0..*, Connector_ID: 11738)
 
-ALTER TABLE [CLIENT] ADD CONSTRAINT FK_CLIENT_HEEFT FOREIGN KEY ([HEEFT_PROFIEL_ID]) REFERENCES [PROFIEL] ([PROFIEL_ID]);
--- HEEFT (1 to 1..*, Connector_ID: 947)
+ALTER TABLE [profiel] ADD CONSTRAINT fk_profiel_heeft FOREIGN KEY ([heeft_client_id]) REFERENCES [client] ([client_id]);
+-- heeft (1 to 1..*, Connector_ID: 11739)
 

@@ -1,0 +1,274 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Klantbeoordelingen",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Klantbeoordelingen",
+  "$defs": {
+    "Klantbeoordeling": {
+      "title": "Klantbeoordeling",
+      "description": "goed- of afkeurende uitspraak; = mening, opvatting",
+      "type": "object",
+      "properties": {
+        "ddBeoordeling": {
+          "type": "string",
+          "format": "date",
+          "description": "datum en tijdstip van de klantbeoordeling"
+        },
+        "beoordeling": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "cijfer voor de beoordeling (getal tussen 0 en 10)"
+        },
+        "contactOpnemen": {
+          "type": "boolean",
+          "description": "of de klant het al dan niet goed vind dat naar aanleiding van zijn/haar beoordeling contact wordt opgenomen"
+        },
+        "categorie": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "subCategorie": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "onderwerp": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "kanaal": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "waar de beoordeling is uitgevoerd, te weten op de website, naar aanleiding van een webformulier of na schriftelijke uitvraag vanuit onze organisatie"
+        }
+      }
+    },
+    "Klantbeoordelingreden": {
+      "title": "Klantbeoordelingreden",
+      "description": "Reden voor de beoordeling",
+      "type": "object",
+      "properties": {
+        "reden": {
+          "type": "string",
+          "maxLength": 100
+        }
+      }
+    },
+    "ProductOfDienst": {
+      "title": "ProductOfDienst",
+      "description": "Bron: QP_CALENDAR.CFM_SERVICES",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "afhandeltijd": {
+          "type": "integer",
+          "description": "Standaard afhandeltijd in minuten"
+        },
+        "ingebruik": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Betrokkene": {
+      "title": "Betrokkene",
+      "description": "Een SUBJECT, zijnde een NATUURLIJK PERSOON, NIET-NATUURLIJK PERSOON of VESTIGING, ORGANISATORISCHE EENHEID (binnen een vestiging van de zaak-behandelende niet-natuurlijk persoon), of MEDEWERKER (van die organisatorische eenheid) die een rol kan spelen bij een ZAAK.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De benaming van de BETROKKENE  indien dit een (NIET) NATUURLIJK PERSOON, VESTIGING of specialisatie daarvan is.</font>"
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De unieke identificatie van de BETROKKENE</font>"
+        },
+        "adresBinnenland": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De aanduiding van het adres van de BETROKKENE indien dit adres in Nederland gelegen is.</font>"
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De aanduiding van het adres waar specialisaties van de BETROKKENE  zijnde een (NIET) NATUURLIJK PERSOON of VESTIGING dan wel een specialisatie daarvan, verblijft dan wel bereikbaar is in het buitenland.</font>"
+        }
+      }
+    },
+    "OrganisatorischeEenheid": {
+      "title": "OrganisatorischeEenheid",
+      "description": "Het deel van een functioneel afgebakend onderdeel binnen de organisatie dat haar activiteiten uitvoert binnen een VESTIGING VAN ZAAKBEHANDELENDE ORGANISATIE en die verantwoordelijk is voor de behandeling van zaken.",
+      "type": "object",
+      "properties": {
+        "organisatieIdentificatie": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "<font color=\"#610e6a\">Een korte identificatie van de organisatorische eenheid.</font>"
+        },
+        "datumOntstaan": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de organisatorische eenheid is ontstaan.</font>"
+        },
+        "datumOpheffing": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de organisatorische eenheid is opgeheven.</font>"
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "<font color=\"#610e6a\">Elektronisch postadres waaronder de organisatorische eenheid in de regel bereikbaar is.</font>"
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Faxnummer waaronder de organisatorische eenheid in de regel bereikbaar is.</font>"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De feitelijke naam van de organisatorische eenheid.</font>"
+        },
+        "naamVerkort": {
+          "type": "string",
+          "maxLength": 25,
+          "description": "<font color=\"#610e6a\">Een verkorte naam voor de organisatorische eenheid.</font>"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een omschrijving van de organisatorische eenheid.</font>"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Telefoonnummer waaronder de organisatorische eenheid in de regel bereikbaar is.</font>"
+        },
+        "toelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij de organisatorische eenheid.</font>"
+        },
+        "formatie": {
+          "type": "string",
+          "maxLength": 255
+        }
+      }
+    },
+    "Zaak": {
+      "title": "Zaak",
+      "description": "Een samenhangende hoeveelheid werk met een welgedefinieerde aanleiding en een welgedefinieerd eindresultaat, waarvan kwaliteit en doorlooptijd bewaakt moeten worden.",
+      "type": "object",
+      "properties": {
+        "zaakidentificatie": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">Een identificatie van de zaak.</font>"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de uitvoering van de zaak afgerond is.</font>"
+        },
+        "datumEindeGepland": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop volgens de planning verwacht wordt dat de zaak afgerond wordt.</font>"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een korte omschrijving van de zaak.</font>"
+        },
+        "omschrijvingResultaat": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een korte omschrijving wat het resultaat van de zaak inhoudt.</font>"
+        },
+        "toelichtingResultaat": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een toelichting op wat het resultaat van de zaak inhoudt.</font>"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop met de uitvoering van de zaak is gestart.</font>"
+        },
+        "toelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een toelichting op de zaak.</font>"
+        },
+        "datumEindeUiterlijkeAfdoening": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De laatste datum waarop volgens wet- en regelgeving de zaak afgerond dient te zijn.</font>"
+        },
+        "zaakniveau": {
+          "type": "integer",
+          "description": "<font color=\"#610e6a\">Het niveau van een ZAAK in de hierarchie van hoofdzaak met deelzaken.</font>"
+        },
+        "indicatieDeelzaken": {
+          "type": "boolean",
+          "description": "<font color=\"#610e6a\">De aanduiding of een ZAAK behandeld wordt in deelzaken.</font>"
+        },
+        "datumRegistratie": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de zaakbehandelende organisatie de ZAAK heeft geregistreerd</font>"
+        },
+        "datumPublicatie": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Datum waarop (het starten van) de zaak gepubliceerd is of wordt.</font>"
+        },
+        "archiefnominatie": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Indicatie of het zaakdossier (de ZAAK met alle bijbehorende DOCUMENTen) gearchiveerd dient te worden</font>"
+        },
+        "datumVernietigingDossier": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het, al dan niet gearchiveerde, zaakdossier (de ZAAK met alle bijbehorende DOCUMENTen) vernietigd mag worden.</font>"
+        },
+        "indicatieBetaling": {
+          "type": "string",
+          "maxLength": 12,
+          "description": "<font color=\"#610e6a\">Indicatie of de, met behandeling van de zaak gemoeide, kosten betaald zijn door de desbetreffende betrokkene.</font>"
+        },
+        "datumLaatsteBetaling": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de meest recente betaling is verwerkt van kosten die gemoeid zijn met behandeling van de zaak.</font>"
+        },
+        "indicatieOpschorting": {
+          "type": "string",
+          "maxLength": 1
+        },
+        "duurVerlenging": {
+          "type": "integer"
+        },
+        "redenOpschorting": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "redenVerlenging": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "vertrouwelijkheid": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "leges": {
+          "type": "string",
+          "maxLength": 100
+        }
+      }
+    }
+  }
+}

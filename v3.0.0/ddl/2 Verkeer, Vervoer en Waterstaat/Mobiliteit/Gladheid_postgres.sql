@@ -1,31 +1,31 @@
-CREATE TABLE STROOIDAG (
-    STROOIDAG_ID INTEGER PRIMARY KEY,
-    DATUM DATE,
-    MAXIMUMTEMPERATUUR VARCHAR(255),
-    MINIMUMTEMPERATUUR VARCHAR(255),
-    TIJDMAXIMUMTEMPERATUUR TIMESTAMP,
-    TIJDMINIMUMTEMPERATUUR TIMESTAMP
+CREATE TABLE strooidag (
+    strooidag_id INTEGER PRIMARY KEY,
+    datum DATE,
+    maximumtemperatuur DECIMAL(18,6),
+    minimumtemperatuur DECIMAL(18,6),
+    tijd_maximumtemperatuur TIME,
+    tijd_minimumtemperatuur TIME
 );
 
-CREATE TABLE STROOIROUTE (
-    STROOIROUTE_ID INTEGER PRIMARY KEY,
-    ROUTE VARCHAR(255)
+CREATE TABLE strooiroute (
+    strooiroute_id INTEGER PRIMARY KEY,
+    route GEOMETRY
 );
 
-CREATE TABLE STROOIROUTEUITVOERING (
-    STROOIROUTEUITVOERING_ID INTEGER PRIMARY KEY,
-    GEPLANDEINDE DATE,
-    GEPLANDSTART DATE,
-    ROUTE VARCHAR(255),
-    UITVOERING_OP_STROOIDAG_ID INTEGER,
-    VOLGENS_STROOIROUTE_ID INTEGER,
-    WERKELIJKEINDE DATE,
-    WERKELIJKESTART DATE
+CREATE TABLE strooiroute_uitvoering (
+    strooiroute_uitvoering_id INTEGER PRIMARY KEY,
+    gepland_einde TIMESTAMP,
+    gepland_start TIMESTAMP,
+    route GEOMETRY,
+    uitvoering_op_strooidag_id INTEGER,
+    volgens_strooiroute_id INTEGER,
+    werkelijk_einde TIMESTAMP,
+    werkelijke_start TIMESTAMP
 );
 
-ALTER TABLE STROOIROUTEUITVOERING ADD CONSTRAINT FK_STROOIROUTEUITVOERING_VOLGENS FOREIGN KEY (VOLGENS_STROOIROUTE_ID) REFERENCES STROOIROUTE (STROOIROUTE_ID);
--- VOLGENS (0..* to 1, Connector_ID: 1264)
+ALTER TABLE strooiroute_uitvoering ADD CONSTRAINT fk_strooiroute_uitvoering_volgens FOREIGN KEY (volgens_strooiroute_id) REFERENCES strooiroute (strooiroute_id);
+-- volgens (0..* to 1, Connector_ID: 12218)
 
-ALTER TABLE STROOIROUTEUITVOERING ADD CONSTRAINT FK_STROOIROUTEUITVOERING_UITVOERING_OP FOREIGN KEY (UITVOERING_OP_STROOIDAG_ID) REFERENCES STROOIDAG (STROOIDAG_ID);
--- UITVOERING_OP (0..* to 0..1, Connector_ID: 1265)
+ALTER TABLE strooiroute_uitvoering ADD CONSTRAINT fk_strooiroute_uitvoering_uitvoering_op FOREIGN KEY (uitvoering_op_strooidag_id) REFERENCES strooidag (strooidag_id);
+-- uitvoering_op (0..* to 0..1, Connector_ID: 12219)
 

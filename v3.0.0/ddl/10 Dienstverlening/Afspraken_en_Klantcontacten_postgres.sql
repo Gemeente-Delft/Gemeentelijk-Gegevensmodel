@@ -1,201 +1,202 @@
-CREATE TABLE PRODUCTOFDIENST (
-    PRODUCTOFDIENST_ID INTEGER PRIMARY KEY,
-    AFHANDELTIJD TIMESTAMP,
-    INGEBRUIK BOOLEAN,
-    NAAM VARCHAR(80)
+CREATE TABLE afspraakstatus (
+    afspraakstatus_id INTEGER PRIMARY KEY,
+    status VARCHAR(40)
 );
 
-CREATE TABLE TELEFOONSTATUS (
-    TELEFOONSTATUS_ID INTEGER PRIMARY KEY,
-    CONTACTCONNECTIONSTATE VARCHAR(20),
-    STATUS VARCHAR(20)
+CREATE TABLE medewerker (
+    medewerker_id INTEGER PRIMARY KEY,
+    achternaam VARCHAR(200),
+    datum_in_dienst DATE,
+    datum_uit_dienst DATE,
+    emailadres VARCHAR(254),
+    extern TEXT,
+    functie VARCHAR(50),
+    geslachtsaanduiding VARCHAR(1),
+    medewerker_identificatie VARCHAR(24),
+    medewerker_toelichting VARCHAR(1000),
+    roepnaam VARCHAR(30),
+    telefoonnummer VARCHAR(20),
+    voorletters VARCHAR(20),
+    voorvoegsel_achternaam VARCHAR(10)
 );
 
-CREATE TABLE ZAAK (
-    ZAAK_ID INTEGER PRIMARY KEY,
-    ARCHIEFNOMINATIE VARCHAR(255),
-    DATUMEINDE DATE,
-    DATUMEINDEGEPLAND DATE,
-    DATUMEINDEUITERLIJKEAFDOENING DATE,
-    DATUMLAATSTEBETALING DATE,
-    DATUMPUBLICATIE DATE,
-    DATUMREGISTRATIE DATE,
-    DATUMSTART DATE,
-    DATUMVERNIETIGINGDOSSIER DATE,
-    DUURVERLENGING VARCHAR(255),
-    HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID INTEGER,
-    INDICATIEBETALING VARCHAR(255),
-    INDICATIEDEELZAKEN BOOLEAN,
-    INDICATIEOPSCHORTING VARCHAR(255),
-    IS_DEELZAAK_VAN_ZAAK_ID INTEGER,
-    LEGES VARCHAR(100),
-    OMSCHRIJVING VARCHAR(80),
-    OMSCHRIJVINGRESULTAAT VARCHAR(80),
-    REDENOPSCHORTING VARCHAR(200),
-    REDENVERLENGING VARCHAR(200),
-    TOELICHTING VARCHAR(255),
-    TOELICHTINGRESULTAAT VARCHAR(255),
-    VERTROUWELIJKHEID VARCHAR(255),
-    ZAAKIDENTIFICATIE VARCHAR(255),
-    ZAAKNIVEAU VARCHAR(255)
+CREATE TABLE product_of_dienst (
+    product_of_dienst_id INTEGER PRIMARY KEY,
+    afhandeltijd INTEGER,
+    ingebruik BOOLEAN,
+    naam VARCHAR(80)
 );
 
-CREATE TABLE VESTIGINGVANZAAKBEHANDELENDEORGANISATIE (
-    VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID INTEGER PRIMARY KEY
+CREATE TABLE telefoononderwerp (
+    telefoononderwerp_id INTEGER PRIMARY KEY,
+    onderwerp VARCHAR(40)
 );
 
-CREATE TABLE AFSPRAAKSTATUS (
-    AFSPRAAKSTATUS_ID INTEGER PRIMARY KEY,
-    STATUS VARCHAR(255)
+CREATE TABLE telefoonstatus (
+    telefoonstatus_id INTEGER PRIMARY KEY,
+    contact_connection_state VARCHAR(20),
+    status VARCHAR(20)
 );
 
-CREATE TABLE MEDEWERKER (
-    MEDEWERKER_ID INTEGER PRIMARY KEY,
-    ACHTERNAAM VARCHAR(200),
-    DATUMINDIENST DATE,
-    DATUMUITDIENST DATE,
-    EMAILADRES VARCHAR(255),
-    EXTERN BOOLEAN,
-    FUNCTIE VARCHAR(50),
-    GESLACHTSAANDUIDING VARCHAR(255),
-    MEDEWERKERIDENTIFICATIE VARCHAR(255),
-    MEDEWERKERTOELICHTING VARCHAR(255),
-    ROEPNAAM VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20),
-    VOORLETTERS VARCHAR(20),
-    VOORVOEGSELACHTERNAAM VARCHAR(255)
+CREATE TABLE vestiging_van_zaakbehandelende_organisatie (
+    vestiging_van_zaakbehandelende_organisatie_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE KLANTCONTACT (
-    KLANTCONTACT_ID INTEGER PRIMARY KEY,
-    EINDTIJD TIMESTAMP,
-    HEEFT_BETREKKING_OP_ZAAK_ID INTEGER,
-    IS_GEVOERD_DOOR_MEDEWERKER_ID INTEGER,
-    KANAAL VARCHAR(20),
-    LOCATIE_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID INTEGER,
-    NOTITIE TEXT,
-    STARTTIJD TIMESTAMP,
-    TIJDSDUUR TIMESTAMP,
-    TOELICHTING TEXT,
-    WACHTTIJDTOTAAL TIMESTAMP
+CREATE TABLE zaak (
+    zaak_id INTEGER PRIMARY KEY,
+    archiefnominatie VARCHAR(1),
+    datum_einde DATE,
+    datum_einde_gepland DATE,
+    datum_einde_uiterlijke_afdoening DATE,
+    datum_laatste_betaling DATE,
+    datum_publicatie DATE,
+    datum_registratie DATE,
+    datum_start DATE,
+    datum_vernietiging_dossier DATE,
+    duur_verlenging INTEGER,
+    heeft_betrekking_op_andere_zaak_id INTEGER,
+    indicatie_betaling VARCHAR(12),
+    indicatie_deelzaken BOOLEAN,
+    indicatie_opschorting VARCHAR(1),
+    is_deelzaak_van_zaak_id INTEGER,
+    leges VARCHAR(100),
+    omschrijving VARCHAR(80),
+    omschrijving_resultaat VARCHAR(80),
+    reden_opschorting VARCHAR(200),
+    reden_verlenging VARCHAR(200),
+    toelichting VARCHAR(1000),
+    toelichting_resultaat VARCHAR(1000),
+    vertrouwelijkheid VARCHAR(40),
+    zaakidentificatie VARCHAR(40),
+    zaakniveau INTEGER
 );
 
-CREATE TABLE KP_ZK_MDWRKR (
-    KP_ZK_MDWRKR_ID INTEGER PRIMARY KEY,
-    ZAAK_ID INTEGER,
-    MEDEWERKER_ID INTEGER
+CREATE TABLE telefoontje (
+    telefoontje_id INTEGER PRIMARY KEY,
+    afhandeltijd_na_gesprek INTEGER,
+    delta_isdn_connectie INTEGER,
+    eindtijd TIMESTAMP,
+    heeft_telefoononderwerp_id INTEGER,
+    heeft_telefoonstatus_id INTEGER,
+    starttijd TIMESTAMP,
+    totale_on_hold_tijd INTEGER,
+    totale_spreektijd INTEGER,
+    totale_tijdsduur INTEGER,
+    totale_wachttijd INTEGER,
+    track_id VARCHAR(20)
 );
 
-CREATE TABLE KP_KLNTCNTCT_PRDCTFDNST (
-    KP_KLNTCNTCT_PRDCTFDNST_ID INTEGER PRIMARY KEY,
-    KLANTCONTACT_ID INTEGER,
-    PRODUCTOFDIENST_ID INTEGER
+CREATE TABLE kp_zk_mdwrkr (
+    kp_zk_mdwrkr_id INTEGER PRIMARY KEY,
+    zaak_id INTEGER,
+    medewerker_id INTEGER
 );
 
-CREATE TABLE TELEFOONTJE (
-    TELEFOONTJE_ID INTEGER PRIMARY KEY,
-    AFHANDELTIJDNAGESPREK TIMESTAMP,
-    DELTAISDNCONNECTIE INTEGER,
-    EINDTIJD TIMESTAMP,
-    HEEFT_TELEFOONSTATUS_ID INTEGER,
-    MONDT_UIT_IN_KLANTCONTACT_ID INTEGER,
-    STARTTIJD TIMESTAMP,
-    TOTALEONHOLDTIJD TIMESTAMP,
-    TOTALESPREEKTIJD TIMESTAMP,
-    TOTALETIJDSDUUR TIMESTAMP,
-    TOTALEWACHTTIJD TIMESTAMP,
-    TRACKID VARCHAR(20)
+CREATE TABLE klantcontact (
+    klantcontact_id INTEGER PRIMARY KEY,
+    eindtijd TIMESTAMP,
+    heeft_betrekking_op_zaak_id INTEGER,
+    heeft_telefoononderwerp_id INTEGER,
+    is_gevoerd_door_medewerker_id INTEGER,
+    kanaal VARCHAR(20),
+    locatie_vestiging_van_zaakbehandelende_organisatie_id INTEGER,
+    mondt_uit_in_telefoontje_id INTEGER,
+    notitie TEXT,
+    soort VARCHAR(255),
+    starttijd TIMESTAMP,
+    tijdsduur INTEGER,
+    toelichting TEXT,
+    wachttijd_totaal INTEGER
 );
 
-CREATE TABLE BALIEAFSPRAAK (
-    BALIEAFSPRAAK_ID INTEGER PRIMARY KEY,
-    EINDTIJDGEPLAND TIMESTAMP,
-    HEEFT_AFSPRAAKSTATUS_ID INTEGER,
-    HEEFT_BETREKKING_OP_ZAAK_ID INTEGER,
-    LOCATIE_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID INTEGER,
-    MET_MEDEWERKER_ID INTEGER,
-    MONDT_UIT_IN_KLANTCONTACT_ID INTEGER,
-    NOTITIE TEXT,
-    STARTTIJDGEPLAND TIMESTAMP,
-    TIJDAANGEMAAKT TIMESTAMP,
-    TIJDSDUURGEPLAND TIMESTAMP,
-    TOELICHTING TEXT,
-    WACHTTIJDNASTARTAFSPRAAK TIMESTAMP,
-    WACHTTIJDTOTAAL TIMESTAMP,
-    WACHTTIJDVOORSTARTAFSPRAAK TIMESTAMP,
-    WERKELIJKETIJDSDUUR TIMESTAMP
+CREATE TABLE balieafspraak (
+    balieafspraak_id INTEGER PRIMARY KEY,
+    eindtijd_gepland TIMESTAMP,
+    heeft_afspraakstatus_id INTEGER,
+    heeft_betrekking_op_zaak_id INTEGER,
+    locatie_vestiging_van_zaakbehandelende_organisatie_id INTEGER,
+    met_medewerker_id INTEGER,
+    mondt_uit_in_klantcontact_id INTEGER,
+    notitie TEXT,
+    starttijd_gepland TIMESTAMP,
+    tijd_aangemaakt TIMESTAMP,
+    tijdsduur_gepland INTEGER,
+    toelichting TEXT,
+    wachttijd_na_start_afspraak INTEGER,
+    wachttijd_totaal INTEGER,
+    wachttijd_voor_start_afspraak INTEGER,
+    werkelijke_tijdsduur INTEGER
 );
 
-CREATE TABLE TELEFOONONDERWERP (
-    TELEFOONONDERWERP_ID INTEGER PRIMARY KEY,
-    HEEFT_KLANTCONTACT_ID INTEGER,
-    HEEFT_TELEFOONTJE_ID INTEGER,
-    ONDERWERP VARCHAR(255)
+CREATE TABLE kp_klntcntct_prdctfdnst (
+    kp_klntcntct_prdctfdnst_id INTEGER PRIMARY KEY,
+    klantcontact_id INTEGER,
+    product_of_dienst_id INTEGER
 );
 
-CREATE TABLE KP_BLFSPRK_PRDCTFDNST (
-    KP_BLFSPRK_PRDCTFDNST_ID INTEGER PRIMARY KEY,
-    BALIEAFSPRAAK_ID INTEGER,
-    PRODUCTOFDIENST_ID INTEGER
+CREATE TABLE kp_blfsprk_prdctfdnst (
+    kp_blfsprk_prdctfdnst_id INTEGER PRIMARY KEY,
+    balieafspraak_id INTEGER,
+    product_of_dienst_id INTEGER
 );
 
-ALTER TABLE KP_BLFSPRK_PRDCTFDNST ADD CONSTRAINT FK_KP_BLFSPRK_PRDCTFDNST_1 FOREIGN KEY (BALIEAFSPRAAK_ID) REFERENCES BALIEAFSPRAAK (BALIEAFSPRAAK_ID);
--- BALIEAFSPRAAK (many-to-many junction, Connector_ID: 371)
+ALTER TABLE kp_zk_mdwrkr ADD CONSTRAINT fk_kp_zk_mdwrkr_1 FOREIGN KEY (zaak_id) REFERENCES zaak (zaak_id);
+-- zaak (many-to-many junction, Connector_ID: 11046)
 
-ALTER TABLE KP_BLFSPRK_PRDCTFDNST ADD CONSTRAINT FK_KP_BLFSPRK_PRDCTFDNST_2 FOREIGN KEY (PRODUCTOFDIENST_ID) REFERENCES PRODUCTOFDIENST (PRODUCTOFDIENST_ID);
--- PRODUCTOFDIENST (many-to-many junction, Connector_ID: 371)
+ALTER TABLE kp_zk_mdwrkr ADD CONSTRAINT fk_kp_zk_mdwrkr_2 FOREIGN KEY (medewerker_id) REFERENCES medewerker (medewerker_id);
+-- medewerker (many-to-many junction, Connector_ID: 11046)
 
-ALTER TABLE KP_KLNTCNTCT_PRDCTFDNST ADD CONSTRAINT FK_KP_KLNTCNTCT_PRDCTFDNST_1 FOREIGN KEY (KLANTCONTACT_ID) REFERENCES KLANTCONTACT (KLANTCONTACT_ID);
--- KLANTCONTACT (many-to-many junction, Connector_ID: 2055)
+ALTER TABLE kp_klntcntct_prdctfdnst ADD CONSTRAINT fk_kp_klntcntct_prdctfdnst_1 FOREIGN KEY (klantcontact_id) REFERENCES klantcontact (klantcontact_id);
+-- klantcontact (many-to-many junction, Connector_ID: 11148)
 
-ALTER TABLE KP_KLNTCNTCT_PRDCTFDNST ADD CONSTRAINT FK_KP_KLNTCNTCT_PRDCTFDNST_2 FOREIGN KEY (PRODUCTOFDIENST_ID) REFERENCES PRODUCTOFDIENST (PRODUCTOFDIENST_ID);
--- PRODUCTOFDIENST (many-to-many junction, Connector_ID: 2055)
+ALTER TABLE kp_klntcntct_prdctfdnst ADD CONSTRAINT fk_kp_klntcntct_prdctfdnst_2 FOREIGN KEY (product_of_dienst_id) REFERENCES product_of_dienst (product_of_dienst_id);
+-- product_of_dienst (many-to-many junction, Connector_ID: 11148)
 
-ALTER TABLE KP_ZK_MDWRKR ADD CONSTRAINT FK_KP_ZK_MDWRKR_1 FOREIGN KEY (ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- ZAAK (many-to-many junction, Connector_ID: 2190)
+ALTER TABLE kp_blfsprk_prdctfdnst ADD CONSTRAINT fk_kp_blfsprk_prdctfdnst_1 FOREIGN KEY (balieafspraak_id) REFERENCES balieafspraak (balieafspraak_id);
+-- balieafspraak (many-to-many junction, Connector_ID: 11159)
 
-ALTER TABLE KP_ZK_MDWRKR ADD CONSTRAINT FK_KP_ZK_MDWRKR_2 FOREIGN KEY (MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- MEDEWERKER (many-to-many junction, Connector_ID: 2190)
+ALTER TABLE kp_blfsprk_prdctfdnst ADD CONSTRAINT fk_kp_blfsprk_prdctfdnst_2 FOREIGN KEY (product_of_dienst_id) REFERENCES product_of_dienst (product_of_dienst_id);
+-- product_of_dienst (many-to-many junction, Connector_ID: 11159)
 
-ALTER TABLE TELEFOONTJE ADD CONSTRAINT FK_TELEFOONTJE_MONDT_UIT_IN FOREIGN KEY (MONDT_UIT_IN_KLANTCONTACT_ID) REFERENCES KLANTCONTACT (KLANTCONTACT_ID);
--- MONDT_UIT_IN (0..1 to 0..*, Connector_ID: 356)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_heeft_betrekking_op_andere FOREIGN KEY (heeft_betrekking_op_andere_zaak_id) REFERENCES zaak (zaak_id);
+-- heeft_betrekking_op_andere (1 to 0..*, Connector_ID: 11020)
 
-ALTER TABLE TELEFOONTJE ADD CONSTRAINT FK_TELEFOONTJE_HEEFT FOREIGN KEY (HEEFT_TELEFOONSTATUS_ID) REFERENCES TELEFOONSTATUS (TELEFOONSTATUS_ID);
--- HEEFT (0..* to 1, Connector_ID: 357)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_is_deelzaak_van FOREIGN KEY (is_deelzaak_van_zaak_id) REFERENCES zaak (zaak_id);
+-- is_deelzaak_van (1 to 0..1, Connector_ID: 11022)
 
-ALTER TABLE TELEFOONONDERWERP ADD CONSTRAINT FK_TELEFOONONDERWERP_HEEFT FOREIGN KEY (HEEFT_TELEFOONTJE_ID) REFERENCES TELEFOONTJE (TELEFOONTJE_ID);
--- HEEFT (0..1 to 0..*, Connector_ID: 358)
+ALTER TABLE klantcontact ADD CONSTRAINT fk_klantcontact_locatie FOREIGN KEY (locatie_vestiging_van_zaakbehandelende_organisatie_id) REFERENCES vestiging_van_zaakbehandelende_organisatie (vestiging_van_zaakbehandelende_organisatie_id);
+-- locatie (0..* to 0..1, Connector_ID: 11051)
 
-ALTER TABLE TELEFOONONDERWERP ADD CONSTRAINT FK_TELEFOONONDERWERP_HEEFT_2 FOREIGN KEY (HEEFT_KLANTCONTACT_ID) REFERENCES KLANTCONTACT (KLANTCONTACT_ID);
--- HEEFT (0..1 to 0..*, Connector_ID: 359)
+ALTER TABLE klantcontact ADD CONSTRAINT fk_klantcontact_is_gevoerd_door FOREIGN KEY (is_gevoerd_door_medewerker_id) REFERENCES medewerker (medewerker_id);
+-- is_gevoerd_door (0..* to 0..1, Connector_ID: 11052)
 
-ALTER TABLE BALIEAFSPRAAK ADD CONSTRAINT FK_BALIEAFSPRAAK_LOCATIE FOREIGN KEY (LOCATIE_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID) REFERENCES VESTIGINGVANZAAKBEHANDELENDEORGANISATIE (VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID);
--- LOCATIE (0..* to 0..1, Connector_ID: 370)
+ALTER TABLE klantcontact ADD CONSTRAINT fk_klantcontact_heeft_betrekking_op FOREIGN KEY (heeft_betrekking_op_zaak_id) REFERENCES zaak (zaak_id);
+-- heeft_betrekking_op (0..* to 0..1, Connector_ID: 11054)
 
-ALTER TABLE BALIEAFSPRAAK ADD CONSTRAINT FK_BALIEAFSPRAAK_HEEFT_BETREKKING_OP FOREIGN KEY (HEEFT_BETREKKING_OP_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- HEEFT_BETREKKING_OP (0..* to 0..1, Connector_ID: 372)
+ALTER TABLE klantcontact ADD CONSTRAINT fk_klantcontact_mondt_uit_in FOREIGN KEY (mondt_uit_in_telefoontje_id) REFERENCES telefoontje (telefoontje_id);
+-- mondt_uit_in (0..1 to 0..*, Connector_ID: 11144)
 
-ALTER TABLE BALIEAFSPRAAK ADD CONSTRAINT FK_BALIEAFSPRAAK_MET FOREIGN KEY (MET_MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- MET (0..* to 0..1, Connector_ID: 373)
+ALTER TABLE telefoontje ADD CONSTRAINT fk_telefoontje_heeft FOREIGN KEY (heeft_telefoonstatus_id) REFERENCES telefoonstatus (telefoonstatus_id);
+-- heeft (0..* to 1, Connector_ID: 11145)
 
-ALTER TABLE BALIEAFSPRAAK ADD CONSTRAINT FK_BALIEAFSPRAAK_MONDT_UIT_IN FOREIGN KEY (MONDT_UIT_IN_KLANTCONTACT_ID) REFERENCES KLANTCONTACT (KLANTCONTACT_ID);
--- MONDT_UIT_IN (0..1 to 0..1, Connector_ID: 374)
+ALTER TABLE telefoontje ADD CONSTRAINT fk_telefoontje_heeft_2 FOREIGN KEY (heeft_telefoononderwerp_id) REFERENCES telefoononderwerp (telefoononderwerp_id);
+-- heeft (0..1 to 0..*, Connector_ID: 11146)
 
-ALTER TABLE BALIEAFSPRAAK ADD CONSTRAINT FK_BALIEAFSPRAAK_HEEFT FOREIGN KEY (HEEFT_AFSPRAAKSTATUS_ID) REFERENCES AFSPRAAKSTATUS (AFSPRAAKSTATUS_ID);
--- HEEFT (0..* to 1, Connector_ID: 375)
+ALTER TABLE klantcontact ADD CONSTRAINT fk_klantcontact_heeft FOREIGN KEY (heeft_telefoononderwerp_id) REFERENCES telefoononderwerp (telefoononderwerp_id);
+-- heeft (0..1 to 0..*, Connector_ID: 11147)
 
-ALTER TABLE KLANTCONTACT ADD CONSTRAINT FK_KLANTCONTACT_LOCATIE FOREIGN KEY (LOCATIE_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID) REFERENCES VESTIGINGVANZAAKBEHANDELENDEORGANISATIE (VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID);
--- LOCATIE (0..* to 0..1, Connector_ID: 2052)
+ALTER TABLE balieafspraak ADD CONSTRAINT fk_balieafspraak_locatie FOREIGN KEY (locatie_vestiging_van_zaakbehandelende_organisatie_id) REFERENCES vestiging_van_zaakbehandelende_organisatie (vestiging_van_zaakbehandelende_organisatie_id);
+-- locatie (0..* to 0..1, Connector_ID: 11158)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_HEEFT_BETREKKING_OP_ANDERE FOREIGN KEY (HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- HEEFT_BETREKKING_OP_ANDERE (1 to 0..*, Connector_ID: 2108)
+ALTER TABLE balieafspraak ADD CONSTRAINT fk_balieafspraak_heeft_betrekking_op FOREIGN KEY (heeft_betrekking_op_zaak_id) REFERENCES zaak (zaak_id);
+-- heeft_betrekking_op (0..* to 0..1, Connector_ID: 11160)
 
-ALTER TABLE KLANTCONTACT ADD CONSTRAINT FK_KLANTCONTACT_HEEFT_BETREKKING_OP FOREIGN KEY (HEEFT_BETREKKING_OP_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- HEEFT_BETREKKING_OP (0..* to 0..1, Connector_ID: 2115)
+ALTER TABLE balieafspraak ADD CONSTRAINT fk_balieafspraak_met FOREIGN KEY (met_medewerker_id) REFERENCES medewerker (medewerker_id);
+-- met (0..* to 0..1, Connector_ID: 11161)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_IS_DEELZAAK_VAN FOREIGN KEY (IS_DEELZAAK_VAN_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- IS_DEELZAAK_VAN (1 to 0..1, Connector_ID: 2121)
+ALTER TABLE balieafspraak ADD CONSTRAINT fk_balieafspraak_mondt_uit_in FOREIGN KEY (mondt_uit_in_klantcontact_id) REFERENCES klantcontact (klantcontact_id);
+-- mondt_uit_in (0..1 to 0..1, Connector_ID: 11162)
 
-ALTER TABLE KLANTCONTACT ADD CONSTRAINT FK_KLANTCONTACT_IS_GEVOERD_DOOR FOREIGN KEY (IS_GEVOERD_DOOR_MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- IS_GEVOERD_DOOR (0..* to 0..1, Connector_ID: 2186)
+ALTER TABLE balieafspraak ADD CONSTRAINT fk_balieafspraak_heeft FOREIGN KEY (heeft_afspraakstatus_id) REFERENCES afspraakstatus (afspraakstatus_id);
+-- heeft (0..* to 1, Connector_ID: 11163)
 

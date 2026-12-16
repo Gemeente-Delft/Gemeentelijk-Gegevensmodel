@@ -1,73 +1,146 @@
-CREATE TABLE BEPERKINGSGEBIED (
-    GEBIEDSAANWIJZING_ID INTEGER PRIMARY KEY,
-    GROEP VARCHAR(200),
-    NAAM VARCHAR(200)
+CREATE TABLE activiteit (
+    activiteit_id INTEGER PRIMARY KEY,
+    bovenliggende_activiteit_activiteit_id INTEGER,
+    gerelateerde_activiteit_activiteit_id INTEGER,
+    groep VARCHAR(200),
+    naam VARCHAR(200),
+    nen3610_id VARCHAR(80)
 );
 
-CREATE TABLE FUNCTIE (
-    GEBIEDSAANWIJZING_ID INTEGER PRIMARY KEY,
-    GROEP VARCHAR(200),
-    NAAM VARCHAR(200)
+CREATE TABLE beperkingsgebied (
+    gebiedsaanwijzing_id INTEGER PRIMARY KEY,
+    groep VARCHAR(200),
+    naam VARCHAR(200)
 );
 
-CREATE TABLE KP_JRDSCH_RGL_LCT (
-    KP_JRDSCH_RGL_LCT_ID INTEGER PRIMARY KEY,
-    JURIDISCHE_REGEL_ID INTEGER,
-    LOCATIE_ID INTEGER
+CREATE TABLE doel_verzoek_enum (
+    doel_verzoek_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE VERZOEK (
-    VERZOEK_ID INTEGER PRIMARY KEY,
-    AKKOORDVERKLARING BOOLEAN,
-    AMBTSHALVE BOOLEAN,
-    BEHANDELAAR_UITVOERENDE_INSTANTIE_ID INTEGER,
-    BETREFT_EERDER_VERZOEK_VERZOEK_ID INTEGER,
-    DATUMINDIENING DATE,
-    DOEL_ENUM_ID INTEGER,
-    NAAM VARCHAR(200),
-    REFERENTIEAANVRAGER VARCHAR(200),
-    TOELICHTINGLATERAANTELEVERENINFORMATIE TEXT,
-    TOELICHTINGNIETAANTELEVERENINFORMATIE TEXT,
-    TOELICHTINGVERZOEK TEXT,
-    TYPE_ENUM_ID INTEGER,
-    VERZOEKNUMMER VARCHAR(80),
-    VOLGNUMMER VARCHAR(80)
+INSERT INTO doel_verzoek_enum (doel_verzoek_enum_id, value) VALUES
+    (1, 'AANVULLEN'),
+    (2, 'INITIEREN'),
+    (3, 'INTREKKEN'),
+    (4, 'VOOROVERLEG');
+
+CREATE TABLE functie (
+    gebiedsaanwijzing_id INTEGER PRIMARY KEY,
+    groep VARCHAR(200),
+    naam VARCHAR(200)
 );
 
-CREATE TABLE KP_TPSBR_RGL_LCT (
-    KP_TPSBR_RGL_LCT_ID INTEGER PRIMARY KEY,
-    TOEPASBARE_REGEL_ID INTEGER,
-    LOCATIE_ID INTEGER
+CREATE TABLE gebiedsaanwijzing (
+    gebiedsaanwijzing_id INTEGER PRIMARY KEY,
+    groep VARCHAR(200),
+    naam VARCHAR(200),
+    nen3610_id VARCHAR(80)
 );
 
-CREATE TABLE KP_VRZK_LCT (
-    KP_VRZK_LCT_ID INTEGER PRIMARY KEY,
-    VERZOEK_ID INTEGER,
-    LOCATIE_ID INTEGER
+CREATE TABLE initiatiefnemer (
+    initiatiefnemer_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE INITIATIEFNEMER (
-    INITIATIEFNEMER_ID INTEGER PRIMARY KEY,
-    HEEFT_ALS_VERANTWOORDELIJKE_VERZOEK_ID INTEGER
+CREATE TABLE juridische_regel (
+    juridische_regel_id INTEGER PRIMARY KEY,
+    datum_bekend DATE,
+    datum_einde_geldigheid DATE,
+    datum_in_werking DATE,
+    datum_start DATE,
+    is_opgenomen_in_regeltekst_id INTEGER,
+    omschrijving TEXT,
+    regeltekst VARCHAR(200),
+    thema VARCHAR(200)
 );
 
-CREATE TABLE UITVOERENDE_INSTANTIE (
-    UITVOERENDE_INSTANTIE_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200)
+CREATE TABLE kp_actvtt_lct (
+    kp_actvtt_lct_id INTEGER PRIMARY KEY,
+    activiteit_id INTEGER,
+    locatie_id INTEGER
 );
 
-CREATE TABLE KP_VRZK_ACTVTT (
-    KP_VRZK_ACTVTT_ID INTEGER PRIMARY KEY,
-    VERZOEK_ID INTEGER,
-    ACTIVITEIT_ID INTEGER
+CREATE TABLE kp_gbdsnwjzng_lct (
+    kp_gbdsnwjzng_lct_id INTEGER PRIMARY KEY,
+    gebiedsaanwijzing_id INTEGER,
+    locatie_id INTEGER
 );
 
-CREATE TABLE TYPE_VERZOEK_ENUM (
-    TYPE_VERZOEK_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE kp_jrdsch_rgl_actvtt (
+    kp_jrdsch_rgl_actvtt_id INTEGER PRIMARY KEY,
+    juridische_regel_id INTEGER,
+    activiteit_id INTEGER
 );
 
-INSERT INTO TYPE_VERZOEK_ENUM (TYPE_VERZOEK_ENUM_ID, VALUE) VALUES
+CREATE TABLE kp_jrdsch_rgl_lct (
+    kp_jrdsch_rgl_lct_id INTEGER PRIMARY KEY,
+    juridische_regel_id INTEGER,
+    locatie_id INTEGER
+);
+
+CREATE TABLE kp_rgltkst_lct (
+    kp_rgltkst_lct_id INTEGER PRIMARY KEY,
+    regeltekst_id INTEGER,
+    locatie_id INTEGER
+);
+
+CREATE TABLE kp_tpsbr_rgl_jrdsch_rgl (
+    kp_tpsbr_rgl_jrdsch_rgl_id INTEGER PRIMARY KEY,
+    toepasbare_regel_id INTEGER,
+    juridische_regel_id INTEGER
+);
+
+CREATE TABLE kp_tpsbr_rgl_lct (
+    kp_tpsbr_rgl_lct_id INTEGER PRIMARY KEY,
+    toepasbare_regel_id INTEGER,
+    locatie_id INTEGER
+);
+
+CREATE TABLE kp_vrzk_actvtt (
+    kp_vrzk_actvtt_id INTEGER PRIMARY KEY,
+    verzoek_id INTEGER,
+    activiteit_id INTEGER
+);
+
+CREATE TABLE kp_vrzk_lct (
+    kp_vrzk_lct_id INTEGER PRIMARY KEY,
+    verzoek_id INTEGER,
+    locatie_id INTEGER
+);
+
+CREATE TABLE locatie (
+    locatie_id INTEGER PRIMARY KEY,
+    hoogte INTEGER,
+    naam VARCHAR(200),
+    nen3610_id VARCHAR(80)
+);
+
+CREATE TABLE regeltekst (
+    regeltekst_id INTEGER PRIMARY KEY,
+    identificatie VARCHAR(200),
+    is_gerelateerd_regeltekst_id INTEGER,
+    omschrijving TEXT,
+    tekst TEXT,
+    werkingsgebied_regeltekst_id INTEGER
+);
+
+CREATE TABLE toepasbare_regel (
+    toepasbare_regel_id INTEGER PRIMARY KEY,
+    betreft_activiteit_id INTEGER,
+    datum_begin_geldigheid DATE,
+    datum_einde_geldigheid DATE,
+    domein VARCHAR(2048),
+    naam VARCHAR(200),
+    omschrijving TEXT,
+    soort_aansluitpunt VARCHAR(200),
+    toestemming VARCHAR(200)
+);
+
+CREATE TABLE type_verzoek_enum (
+    type_verzoek_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
+);
+
+INSERT INTO type_verzoek_enum (type_verzoek_enum_id, value) VALUES
     (1, 'AANVRAAG_MAATWERKVOORSCHRIFT'),
     (2, 'AANVRAAG_TOESTEMMING_GELIJKWAARDIGE_MAATREGEL'),
     (3, 'AANVRAAG_VERGUNNING'),
@@ -76,193 +149,120 @@ INSERT INTO TYPE_VERZOEK_ENUM (TYPE_VERZOEK_ENUM_ID, VALUE) VALUES
     (6, 'MELDING'),
     (7, 'MELDING_GELIJKWAARDIGE_MAATREGEL');
 
-CREATE TABLE TOEPASBARE_REGEL (
-    TOEPASBARE_REGEL_ID INTEGER PRIMARY KEY,
-    BETREFT_ACTIVITEIT_ID INTEGER,
-    DATUMBEGINGELDIGHEID DATE,
-    DATUMEINDEGELDIGHEID DATE,
-    DOMEIN VARCHAR(255),
-    NAAM VARCHAR(200),
-    OMSCHRIJVING TEXT,
-    SOORTAANSLUITPUNT VARCHAR(200),
-    TOESTEMMING VARCHAR(200)
+CREATE TABLE uitvoerende_instantie (
+    uitvoerende_instantie_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE GEBIEDSAANWIJZING (
-    GEBIEDSAANWIJZING_ID INTEGER PRIMARY KEY,
-    GROEP VARCHAR(200),
-    NAAM VARCHAR(200),
-    NEN3610ID VARCHAR(80)
+CREATE TABLE verzoek (
+    verzoek_id INTEGER PRIMARY KEY,
+    akkoordverklaring BOOLEAN,
+    ambtshalve BOOLEAN,
+    behandelaar_uitvoerende_instantie_id INTEGER,
+    betreft_eerder_verzoek_verzoek_id INTEGER,
+    datum_indiening DATE,
+    doel_enum_id INTEGER,
+    heeft_als_verantwoordelijke_initiatiefnemer_id INTEGER,
+    naam VARCHAR(200),
+    referentie_aanvrager VARCHAR(200),
+    toelichting_later_aan_te_leveren_informatie TEXT,
+    toelichting_niet_aan_te_leveren_informatie TEXT,
+    toelichting_verzoek TEXT,
+    type_enum_id INTEGER,
+    verzoeknummer VARCHAR(80),
+    volgnummer VARCHAR(80)
 );
 
-CREATE TABLE LOCATIE (
-    LOCATIE_ID INTEGER PRIMARY KEY,
-    HOOGTE INTEGER,
-    NAAM VARCHAR(200),
-    NEN3610ID VARCHAR(80)
-);
+ALTER TABLE beperkingsgebied ADD CONSTRAINT fk_beperkingsgebied_gen_gebiedsaanwijzing FOREIGN KEY (gebiedsaanwijzing_id) REFERENCES gebiedsaanwijzing (gebiedsaanwijzing_id);
+-- Generalization to gebiedsaanwijzing
 
-CREATE TABLE KP_TPSBR_RGL_JRDSCH_RGL (
-    KP_TPSBR_RGL_JRDSCH_RGL_ID INTEGER PRIMARY KEY,
-    TOEPASBARE_REGEL_ID INTEGER,
-    JURIDISCHE_REGEL_ID INTEGER
-);
+ALTER TABLE functie ADD CONSTRAINT fk_functie_gen_gebiedsaanwijzing FOREIGN KEY (gebiedsaanwijzing_id) REFERENCES gebiedsaanwijzing (gebiedsaanwijzing_id);
+-- Generalization to gebiedsaanwijzing
 
-CREATE TABLE KP_ACTVTT_LCT (
-    KP_ACTVTT_LCT_ID INTEGER PRIMARY KEY,
-    ACTIVITEIT_ID INTEGER,
-    LOCATIE_ID INTEGER
-);
+ALTER TABLE kp_tpsbr_rgl_lct ADD CONSTRAINT fk_kp_tpsbr_rgl_lct_1 FOREIGN KEY (toepasbare_regel_id) REFERENCES toepasbare_regel (toepasbare_regel_id);
+-- toepasbare_regel (many-to-many junction, Connector_ID: 11441)
 
-CREATE TABLE KP_JRDSCH_RGL_ACTVTT (
-    KP_JRDSCH_RGL_ACTVTT_ID INTEGER PRIMARY KEY,
-    JURIDISCHE_REGEL_ID INTEGER,
-    ACTIVITEIT_ID INTEGER
-);
+ALTER TABLE kp_tpsbr_rgl_lct ADD CONSTRAINT fk_kp_tpsbr_rgl_lct_2 FOREIGN KEY (locatie_id) REFERENCES locatie (locatie_id);
+-- locatie (many-to-many junction, Connector_ID: 11441)
 
-CREATE TABLE DOEL_VERZOEK_ENUM (
-    DOEL_VERZOEK_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
+ALTER TABLE kp_tpsbr_rgl_jrdsch_rgl ADD CONSTRAINT fk_kp_tpsbr_rgl_jrdsch_rgl_1 FOREIGN KEY (toepasbare_regel_id) REFERENCES toepasbare_regel (toepasbare_regel_id);
+-- toepasbare_regel (many-to-many junction, Connector_ID: 11455)
 
-INSERT INTO DOEL_VERZOEK_ENUM (DOEL_VERZOEK_ENUM_ID, VALUE) VALUES
-    (1, 'AANVULLEN'),
-    (2, 'INITIEREN'),
-    (3, 'INTREKKEN'),
-    (4, 'VOOROVERLEG');
+ALTER TABLE kp_tpsbr_rgl_jrdsch_rgl ADD CONSTRAINT fk_kp_tpsbr_rgl_jrdsch_rgl_2 FOREIGN KEY (juridische_regel_id) REFERENCES juridische_regel (juridische_regel_id);
+-- juridische_regel (many-to-many junction, Connector_ID: 11455)
 
-CREATE TABLE JURIDISCHE_REGEL (
-    JURIDISCHE_REGEL_ID INTEGER PRIMARY KEY,
-    DATUMBEKEND DATE,
-    DATUMEINDEGELDIGHEID DATE,
-    DATUMINWERKING DATE,
-    DATUMSTART DATE,
-    IS_OPGENOMEN_IN_REGELTEKST_ID INTEGER,
-    OMSCHRIJVING TEXT,
-    REGELTEKST VARCHAR(200),
-    THEMA VARCHAR(200)
-);
+ALTER TABLE kp_jrdsch_rgl_lct ADD CONSTRAINT fk_kp_jrdsch_rgl_lct_1 FOREIGN KEY (juridische_regel_id) REFERENCES juridische_regel (juridische_regel_id);
+-- juridische_regel (many-to-many junction, Connector_ID: 11456)
 
-CREATE TABLE REGELTEKST (
-    REGELTEKST_ID INTEGER PRIMARY KEY,
-    IDENTIFICATIE VARCHAR(200),
-    IS_GERELATEERD_REGELTEKST_ID INTEGER,
-    OMSCHRIJVING TEXT,
-    TEKST TEXT,
-    WERKINGSGEBIED_REGELTEKST_ID INTEGER
-);
+ALTER TABLE kp_jrdsch_rgl_lct ADD CONSTRAINT fk_kp_jrdsch_rgl_lct_2 FOREIGN KEY (locatie_id) REFERENCES locatie (locatie_id);
+-- locatie (many-to-many junction, Connector_ID: 11456)
 
-CREATE TABLE KP_RGLTKST_LCT (
-    KP_RGLTKST_LCT_ID INTEGER PRIMARY KEY,
-    REGELTEKST_ID INTEGER,
-    LOCATIE_ID INTEGER
-);
+ALTER TABLE kp_gbdsnwjzng_lct ADD CONSTRAINT fk_kp_gbdsnwjzng_lct_1 FOREIGN KEY (gebiedsaanwijzing_id) REFERENCES gebiedsaanwijzing (gebiedsaanwijzing_id);
+-- gebiedsaanwijzing (many-to-many junction, Connector_ID: 11462)
 
-CREATE TABLE ACTIVITEIT (
-    ACTIVITEIT_ID INTEGER PRIMARY KEY,
-    BOVENLIGGENDE_ACTIVITEIT_ACTIVITEIT_ID INTEGER,
-    GERELATEERDE_ACTIVITEIT_ACTIVITEIT_ID INTEGER,
-    GROEP VARCHAR(200),
-    NAAM VARCHAR(200),
-    NEN3610ID VARCHAR(80)
-);
+ALTER TABLE kp_gbdsnwjzng_lct ADD CONSTRAINT fk_kp_gbdsnwjzng_lct_2 FOREIGN KEY (locatie_id) REFERENCES locatie (locatie_id);
+-- locatie (many-to-many junction, Connector_ID: 11462)
 
-CREATE TABLE KP_GBDSNWJZNG_LCT (
-    KP_GBDSNWJZNG_LCT_ID INTEGER PRIMARY KEY,
-    GEBIEDSAANWIJZING_ID INTEGER,
-    LOCATIE_ID INTEGER
-);
+ALTER TABLE kp_jrdsch_rgl_actvtt ADD CONSTRAINT fk_kp_jrdsch_rgl_actvtt_1 FOREIGN KEY (juridische_regel_id) REFERENCES juridische_regel (juridische_regel_id);
+-- juridische_regel (many-to-many junction, Connector_ID: 11465)
 
-ALTER TABLE BEPERKINGSGEBIED ADD CONSTRAINT FK_BEPERKINGSGEBIED_GEN_GEBIEDSAANWIJZING FOREIGN KEY (GEBIEDSAANWIJZING_ID) REFERENCES GEBIEDSAANWIJZING (GEBIEDSAANWIJZING_ID);
--- Generalization to GEBIEDSAANWIJZING
+ALTER TABLE kp_jrdsch_rgl_actvtt ADD CONSTRAINT fk_kp_jrdsch_rgl_actvtt_2 FOREIGN KEY (activiteit_id) REFERENCES activiteit (activiteit_id);
+-- activiteit (many-to-many junction, Connector_ID: 11465)
 
-ALTER TABLE FUNCTIE ADD CONSTRAINT FK_FUNCTIE_GEN_GEBIEDSAANWIJZING FOREIGN KEY (GEBIEDSAANWIJZING_ID) REFERENCES GEBIEDSAANWIJZING (GEBIEDSAANWIJZING_ID);
--- Generalization to GEBIEDSAANWIJZING
+ALTER TABLE kp_actvtt_lct ADD CONSTRAINT fk_kp_actvtt_lct_1 FOREIGN KEY (activiteit_id) REFERENCES activiteit (activiteit_id);
+-- activiteit (many-to-many junction, Connector_ID: 11468)
 
-ALTER TABLE KP_TPSBR_RGL_LCT ADD CONSTRAINT FK_KP_TPSBR_RGL_LCT_1 FOREIGN KEY (TOEPASBARE_REGEL_ID) REFERENCES TOEPASBARE_REGEL (TOEPASBARE_REGEL_ID);
--- TOEPASBARE_REGEL (many-to-many junction, Connector_ID: 653)
+ALTER TABLE kp_actvtt_lct ADD CONSTRAINT fk_kp_actvtt_lct_2 FOREIGN KEY (locatie_id) REFERENCES locatie (locatie_id);
+-- locatie (many-to-many junction, Connector_ID: 11468)
 
-ALTER TABLE KP_TPSBR_RGL_LCT ADD CONSTRAINT FK_KP_TPSBR_RGL_LCT_2 FOREIGN KEY (LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- LOCATIE (many-to-many junction, Connector_ID: 653)
+ALTER TABLE kp_rgltkst_lct ADD CONSTRAINT fk_kp_rgltkst_lct_1 FOREIGN KEY (regeltekst_id) REFERENCES regeltekst (regeltekst_id);
+-- regeltekst (many-to-many junction, Connector_ID: 11472)
 
-ALTER TABLE KP_TPSBR_RGL_JRDSCH_RGL ADD CONSTRAINT FK_KP_TPSBR_RGL_JRDSCH_RGL_1 FOREIGN KEY (TOEPASBARE_REGEL_ID) REFERENCES TOEPASBARE_REGEL (TOEPASBARE_REGEL_ID);
--- TOEPASBARE_REGEL (many-to-many junction, Connector_ID: 667)
+ALTER TABLE kp_rgltkst_lct ADD CONSTRAINT fk_kp_rgltkst_lct_2 FOREIGN KEY (locatie_id) REFERENCES locatie (locatie_id);
+-- locatie (many-to-many junction, Connector_ID: 11472)
 
-ALTER TABLE KP_TPSBR_RGL_JRDSCH_RGL ADD CONSTRAINT FK_KP_TPSBR_RGL_JRDSCH_RGL_2 FOREIGN KEY (JURIDISCHE_REGEL_ID) REFERENCES JURIDISCHE_REGEL (JURIDISCHE_REGEL_ID);
--- JURIDISCHE_REGEL (many-to-many junction, Connector_ID: 667)
+ALTER TABLE kp_vrzk_lct ADD CONSTRAINT fk_kp_vrzk_lct_1 FOREIGN KEY (verzoek_id) REFERENCES verzoek (verzoek_id);
+-- verzoek (many-to-many junction, Connector_ID: 11480)
 
-ALTER TABLE KP_JRDSCH_RGL_LCT ADD CONSTRAINT FK_KP_JRDSCH_RGL_LCT_1 FOREIGN KEY (JURIDISCHE_REGEL_ID) REFERENCES JURIDISCHE_REGEL (JURIDISCHE_REGEL_ID);
--- JURIDISCHE_REGEL (many-to-many junction, Connector_ID: 668)
+ALTER TABLE kp_vrzk_lct ADD CONSTRAINT fk_kp_vrzk_lct_2 FOREIGN KEY (locatie_id) REFERENCES locatie (locatie_id);
+-- locatie (many-to-many junction, Connector_ID: 11480)
 
-ALTER TABLE KP_JRDSCH_RGL_LCT ADD CONSTRAINT FK_KP_JRDSCH_RGL_LCT_2 FOREIGN KEY (LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- LOCATIE (many-to-many junction, Connector_ID: 668)
+ALTER TABLE kp_vrzk_actvtt ADD CONSTRAINT fk_kp_vrzk_actvtt_1 FOREIGN KEY (verzoek_id) REFERENCES verzoek (verzoek_id);
+-- verzoek (many-to-many junction, Connector_ID: 11481)
 
-ALTER TABLE KP_GBDSNWJZNG_LCT ADD CONSTRAINT FK_KP_GBDSNWJZNG_LCT_1 FOREIGN KEY (GEBIEDSAANWIJZING_ID) REFERENCES GEBIEDSAANWIJZING (GEBIEDSAANWIJZING_ID);
--- GEBIEDSAANWIJZING (many-to-many junction, Connector_ID: 674)
+ALTER TABLE kp_vrzk_actvtt ADD CONSTRAINT fk_kp_vrzk_actvtt_2 FOREIGN KEY (activiteit_id) REFERENCES activiteit (activiteit_id);
+-- activiteit (many-to-many junction, Connector_ID: 11481)
 
-ALTER TABLE KP_GBDSNWJZNG_LCT ADD CONSTRAINT FK_KP_GBDSNWJZNG_LCT_2 FOREIGN KEY (LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- LOCATIE (many-to-many junction, Connector_ID: 674)
+ALTER TABLE toepasbare_regel ADD CONSTRAINT fk_toepasbare_regel_betreft FOREIGN KEY (betreft_activiteit_id) REFERENCES activiteit (activiteit_id);
+-- betreft (0..* to 1, Connector_ID: 11467)
 
-ALTER TABLE KP_JRDSCH_RGL_ACTVTT ADD CONSTRAINT FK_KP_JRDSCH_RGL_ACTVTT_1 FOREIGN KEY (JURIDISCHE_REGEL_ID) REFERENCES JURIDISCHE_REGEL (JURIDISCHE_REGEL_ID);
--- JURIDISCHE_REGEL (many-to-many junction, Connector_ID: 677)
+ALTER TABLE activiteit ADD CONSTRAINT fk_activiteit_bovenliggende_activiteit FOREIGN KEY (bovenliggende_activiteit_activiteit_id) REFERENCES activiteit (activiteit_id);
+-- bovenliggende_activiteit (1 to 0..1, Connector_ID: 11469)
 
-ALTER TABLE KP_JRDSCH_RGL_ACTVTT ADD CONSTRAINT FK_KP_JRDSCH_RGL_ACTVTT_2 FOREIGN KEY (ACTIVITEIT_ID) REFERENCES ACTIVITEIT (ACTIVITEIT_ID);
--- ACTIVITEIT (many-to-many junction, Connector_ID: 677)
+ALTER TABLE activiteit ADD CONSTRAINT fk_activiteit_gerelateerde_activiteit FOREIGN KEY (gerelateerde_activiteit_activiteit_id) REFERENCES activiteit (activiteit_id);
+-- gerelateerde_activiteit (1 to 0..1, Connector_ID: 11470)
 
-ALTER TABLE KP_ACTVTT_LCT ADD CONSTRAINT FK_KP_ACTVTT_LCT_1 FOREIGN KEY (ACTIVITEIT_ID) REFERENCES ACTIVITEIT (ACTIVITEIT_ID);
--- ACTIVITEIT (many-to-many junction, Connector_ID: 680)
+ALTER TABLE juridische_regel ADD CONSTRAINT fk_juridische_regel_is_opgenomen_in FOREIGN KEY (is_opgenomen_in_regeltekst_id) REFERENCES regeltekst (regeltekst_id);
+-- is_opgenomen_in (1..* to 1, Connector_ID: 11471)
 
-ALTER TABLE KP_ACTVTT_LCT ADD CONSTRAINT FK_KP_ACTVTT_LCT_2 FOREIGN KEY (LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- LOCATIE (many-to-many junction, Connector_ID: 680)
+ALTER TABLE regeltekst ADD CONSTRAINT fk_regeltekst_is_gerelateerd FOREIGN KEY (is_gerelateerd_regeltekst_id) REFERENCES regeltekst (regeltekst_id);
+-- is_gerelateerd (0..1 to 0..*, Connector_ID: 11473)
 
-ALTER TABLE KP_RGLTKST_LCT ADD CONSTRAINT FK_KP_RGLTKST_LCT_1 FOREIGN KEY (REGELTEKST_ID) REFERENCES REGELTEKST (REGELTEKST_ID);
--- REGELTEKST (many-to-many junction, Connector_ID: 684)
+ALTER TABLE regeltekst ADD CONSTRAINT fk_regeltekst_werkingsgebied FOREIGN KEY (werkingsgebied_regeltekst_id) REFERENCES regeltekst (regeltekst_id);
+-- werkingsgebied (0..1 to 0..*, Connector_ID: 11475)
 
-ALTER TABLE KP_RGLTKST_LCT ADD CONSTRAINT FK_KP_RGLTKST_LCT_2 FOREIGN KEY (LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- LOCATIE (many-to-many junction, Connector_ID: 684)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_betreft_eerder_verzoek FOREIGN KEY (betreft_eerder_verzoek_verzoek_id) REFERENCES verzoek (verzoek_id);
+-- betreft_eerder_verzoek (0..1 to 0..*, Connector_ID: 11478)
 
-ALTER TABLE KP_VRZK_LCT ADD CONSTRAINT FK_KP_VRZK_LCT_1 FOREIGN KEY (VERZOEK_ID) REFERENCES VERZOEK (VERZOEK_ID);
--- VERZOEK (many-to-many junction, Connector_ID: 692)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_behandelaar FOREIGN KEY (behandelaar_uitvoerende_instantie_id) REFERENCES uitvoerende_instantie (uitvoerende_instantie_id);
+-- behandelaar (0..* to 0..1, Connector_ID: 11483)
 
-ALTER TABLE KP_VRZK_LCT ADD CONSTRAINT FK_KP_VRZK_LCT_2 FOREIGN KEY (LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- LOCATIE (many-to-many junction, Connector_ID: 692)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_heeft_als_verantwoordelijke FOREIGN KEY (heeft_als_verantwoordelijke_initiatiefnemer_id) REFERENCES initiatiefnemer (initiatiefnemer_id);
+-- heeft_als_verantwoordelijke (1 to 1..*, Connector_ID: 11493)
 
-ALTER TABLE KP_VRZK_ACTVTT ADD CONSTRAINT FK_KP_VRZK_ACTVTT_1 FOREIGN KEY (VERZOEK_ID) REFERENCES VERZOEK (VERZOEK_ID);
--- VERZOEK (many-to-many junction, Connector_ID: 693)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_doel_enum_id FOREIGN KEY (doel_enum_id) REFERENCES doel_verzoek_enum (doel_verzoek_enum_id);
+-- doel_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE KP_VRZK_ACTVTT ADD CONSTRAINT FK_KP_VRZK_ACTVTT_2 FOREIGN KEY (ACTIVITEIT_ID) REFERENCES ACTIVITEIT (ACTIVITEIT_ID);
--- ACTIVITEIT (many-to-many junction, Connector_ID: 693)
-
-ALTER TABLE TOEPASBARE_REGEL ADD CONSTRAINT FK_TOEPASBARE_REGEL_BETREFT FOREIGN KEY (BETREFT_ACTIVITEIT_ID) REFERENCES ACTIVITEIT (ACTIVITEIT_ID);
--- BETREFT (0..* to 1, Connector_ID: 679)
-
-ALTER TABLE ACTIVITEIT ADD CONSTRAINT FK_ACTIVITEIT_BOVENLIGGENDE_ACTIVITEIT FOREIGN KEY (BOVENLIGGENDE_ACTIVITEIT_ACTIVITEIT_ID) REFERENCES ACTIVITEIT (ACTIVITEIT_ID);
--- BOVENLIGGENDE_ACTIVITEIT (1 to 0..1, Connector_ID: 681)
-
-ALTER TABLE ACTIVITEIT ADD CONSTRAINT FK_ACTIVITEIT_GERELATEERDE_ACTIVITEIT FOREIGN KEY (GERELATEERDE_ACTIVITEIT_ACTIVITEIT_ID) REFERENCES ACTIVITEIT (ACTIVITEIT_ID);
--- GERELATEERDE_ACTIVITEIT (1 to 0..1, Connector_ID: 682)
-
-ALTER TABLE JURIDISCHE_REGEL ADD CONSTRAINT FK_JURIDISCHE_REGEL_IS_OPGENOMEN_IN FOREIGN KEY (IS_OPGENOMEN_IN_REGELTEKST_ID) REFERENCES REGELTEKST (REGELTEKST_ID);
--- IS_OPGENOMEN_IN (1..* to 1, Connector_ID: 683)
-
-ALTER TABLE REGELTEKST ADD CONSTRAINT FK_REGELTEKST_IS_GERELATEERD FOREIGN KEY (IS_GERELATEERD_REGELTEKST_ID) REFERENCES REGELTEKST (REGELTEKST_ID);
--- IS_GERELATEERD (0..1 to 0..*, Connector_ID: 685)
-
-ALTER TABLE REGELTEKST ADD CONSTRAINT FK_REGELTEKST_WERKINGSGEBIED FOREIGN KEY (WERKINGSGEBIED_REGELTEKST_ID) REFERENCES REGELTEKST (REGELTEKST_ID);
--- WERKINGSGEBIED (0..1 to 0..*, Connector_ID: 687)
-
-ALTER TABLE VERZOEK ADD CONSTRAINT FK_VERZOEK_BETREFT_EERDER_VERZOEK FOREIGN KEY (BETREFT_EERDER_VERZOEK_VERZOEK_ID) REFERENCES VERZOEK (VERZOEK_ID);
--- BETREFT_EERDER_VERZOEK (0..1 to 0..*, Connector_ID: 690)
-
-ALTER TABLE VERZOEK ADD CONSTRAINT FK_VERZOEK_BEHANDELAAR FOREIGN KEY (BEHANDELAAR_UITVOERENDE_INSTANTIE_ID) REFERENCES UITVOERENDE_INSTANTIE (UITVOERENDE_INSTANTIE_ID);
--- BEHANDELAAR (0..* to 0..1, Connector_ID: 695)
-
-ALTER TABLE INITIATIEFNEMER ADD CONSTRAINT FK_INITIATIEFNEMER_HEEFT_ALS_VERANTWOORDELIJKE FOREIGN KEY (HEEFT_ALS_VERANTWOORDELIJKE_VERZOEK_ID) REFERENCES VERZOEK (VERZOEK_ID);
--- HEEFT_ALS_VERANTWOORDELIJKE (1 to 1..*, Connector_ID: 705)
-
-ALTER TABLE VERZOEK ADD CONSTRAINT FK_VERZOEK_DOEL_ENUM_ID FOREIGN KEY (DOEL_ENUM_ID) REFERENCES DOEL_VERZOEK_ENUM (DOEL_VERZOEK_ENUM_ID);
--- DOEL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
-
-ALTER TABLE VERZOEK ADD CONSTRAINT FK_VERZOEK_TYPE_ENUM_ID FOREIGN KEY (TYPE_ENUM_ID) REFERENCES DOEL_VERZOEK_ENUM (DOEL_VERZOEK_ENUM_ID);
--- TYPE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE verzoek ADD CONSTRAINT fk_verzoek_type_enum_id FOREIGN KEY (type_enum_id) REFERENCES doel_verzoek_enum (doel_verzoek_enum_id);
+-- type_enum_id (1 to 1, Connector_ID: enum_ref)
 

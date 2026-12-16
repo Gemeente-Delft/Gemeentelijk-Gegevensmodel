@@ -1,61 +1,61 @@
-CREATE TABLE TAAKVELD (
-    TAAKVELD_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(255)
+CREATE TABLE categorie (
+    categorie_id INTEGER PRIMARY KEY,
+    naam VARCHAR(250)
 );
 
-CREATE TABLE DOSSIER (
-    DOSSIER_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(255)
+CREATE TABLE dossier (
+    dossier_id INTEGER PRIMARY KEY,
+    naam VARCHAR(250)
 );
 
-CREATE TABLE PROGRAMMA (
-    PROGRAMMA_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(255)
+CREATE TABLE programma (
+    programma_id INTEGER PRIMARY KEY,
+    naam VARCHAR(250)
 );
 
-CREATE TABLE RAADSSTUK (
-    RAADSSTUK_ID INTEGER PRIMARY KEY,
-    BESLOTEN BOOLEAN,
-    DATUMEXPIRATIE DATE,
-    DATUMPUBLICATIE DATE,
-    DATUMREGISTRATIE DATE,
-    HEEFT_TAAKVELD_ID INTEGER,
-    TYPERAADSSTUK VARCHAR(80)
+CREATE TABLE taakveld (
+    taakveld_id INTEGER PRIMARY KEY,
+    naam VARCHAR(250)
 );
 
-CREATE TABLE KP_DSSR_RDSSTK (
-    KP_DSSR_RDSSTK_ID INTEGER PRIMARY KEY,
-    DOSSIER_ID INTEGER,
-    RAADSSTUK_ID INTEGER
+CREATE TABLE raadsstuk (
+    raadsstuk_id INTEGER PRIMARY KEY,
+    besloten BOOLEAN,
+    datum_expiratie TIMESTAMP,
+    datum_publicatie TIMESTAMP,
+    datum_registratie TIMESTAMP,
+    heeft_categorie_id INTEGER,
+    heeft_taakveld_id INTEGER,
+    type_raadsstuk VARCHAR(80)
 );
 
-CREATE TABLE KP_RDSSTK_PRGRMM (
-    KP_RDSSTK_PRGRMM_ID INTEGER PRIMARY KEY,
-    RAADSSTUK_ID INTEGER,
-    PROGRAMMA_ID INTEGER
+CREATE TABLE kp_dssr_rdsstk (
+    kp_dssr_rdsstk_id INTEGER PRIMARY KEY,
+    dossier_id INTEGER,
+    raadsstuk_id INTEGER
 );
 
-CREATE TABLE CATEGORIE (
-    CATEGORIE_ID INTEGER PRIMARY KEY,
-    HEEFT_RAADSSTUK_ID INTEGER,
-    NAAM VARCHAR(255)
+CREATE TABLE kp_rdsstk_prgrmm (
+    kp_rdsstk_prgrmm_id INTEGER PRIMARY KEY,
+    raadsstuk_id INTEGER,
+    programma_id INTEGER
 );
 
-ALTER TABLE KP_RDSSTK_PRGRMM ADD CONSTRAINT FK_KP_RDSSTK_PRGRMM_1 FOREIGN KEY (RAADSSTUK_ID) REFERENCES RAADSSTUK (RAADSSTUK_ID);
--- RAADSSTUK (many-to-many junction, Connector_ID: 1341)
+ALTER TABLE kp_rdsstk_prgrmm ADD CONSTRAINT fk_kp_rdsstk_prgrmm_1 FOREIGN KEY (raadsstuk_id) REFERENCES raadsstuk (raadsstuk_id);
+-- raadsstuk (many-to-many junction, Connector_ID: 12275)
 
-ALTER TABLE KP_RDSSTK_PRGRMM ADD CONSTRAINT FK_KP_RDSSTK_PRGRMM_2 FOREIGN KEY (PROGRAMMA_ID) REFERENCES PROGRAMMA (PROGRAMMA_ID);
--- PROGRAMMA (many-to-many junction, Connector_ID: 1341)
+ALTER TABLE kp_rdsstk_prgrmm ADD CONSTRAINT fk_kp_rdsstk_prgrmm_2 FOREIGN KEY (programma_id) REFERENCES programma (programma_id);
+-- programma (many-to-many junction, Connector_ID: 12275)
 
-ALTER TABLE KP_DSSR_RDSSTK ADD CONSTRAINT FK_KP_DSSR_RDSSTK_1 FOREIGN KEY (DOSSIER_ID) REFERENCES DOSSIER (DOSSIER_ID);
--- DOSSIER (many-to-many junction, Connector_ID: 1345)
+ALTER TABLE kp_dssr_rdsstk ADD CONSTRAINT fk_kp_dssr_rdsstk_1 FOREIGN KEY (dossier_id) REFERENCES dossier (dossier_id);
+-- dossier (many-to-many junction, Connector_ID: 12279)
 
-ALTER TABLE KP_DSSR_RDSSTK ADD CONSTRAINT FK_KP_DSSR_RDSSTK_2 FOREIGN KEY (RAADSSTUK_ID) REFERENCES RAADSSTUK (RAADSSTUK_ID);
--- RAADSSTUK (many-to-many junction, Connector_ID: 1345)
+ALTER TABLE kp_dssr_rdsstk ADD CONSTRAINT fk_kp_dssr_rdsstk_2 FOREIGN KEY (raadsstuk_id) REFERENCES raadsstuk (raadsstuk_id);
+-- raadsstuk (many-to-many junction, Connector_ID: 12279)
 
-ALTER TABLE RAADSSTUK ADD CONSTRAINT FK_RAADSSTUK_HEEFT FOREIGN KEY (HEEFT_TAAKVELD_ID) REFERENCES TAAKVELD (TAAKVELD_ID);
--- HEEFT (0..* to 0..1, Connector_ID: 1335)
+ALTER TABLE raadsstuk ADD CONSTRAINT fk_raadsstuk_heeft FOREIGN KEY (heeft_taakveld_id) REFERENCES taakveld (taakveld_id);
+-- heeft (0..* to 0..1, Connector_ID: 12269)
 
-ALTER TABLE CATEGORIE ADD CONSTRAINT FK_CATEGORIE_HEEFT FOREIGN KEY (HEEFT_RAADSSTUK_ID) REFERENCES RAADSSTUK (RAADSSTUK_ID);
--- HEEFT (0..1 to 0..*, Connector_ID: 1348)
+ALTER TABLE raadsstuk ADD CONSTRAINT fk_raadsstuk_heeft_2 FOREIGN KEY (heeft_categorie_id) REFERENCES categorie (categorie_id);
+-- heeft (0..1 to 0..*, Connector_ID: 12282)
 

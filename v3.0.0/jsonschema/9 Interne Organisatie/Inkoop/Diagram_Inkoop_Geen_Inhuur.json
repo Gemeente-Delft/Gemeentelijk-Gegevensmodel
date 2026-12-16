@@ -1,0 +1,817 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Diagram Inkoop Geen Inhuur",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Diagram Inkoop Geen Inhuur",
+  "$defs": {
+    "Inkooporder": {
+      "title": "Inkooporder",
+      "description": "Een opdracht (gezien vanuit de klant) voor één of meer leveringen door de leverancier aan die klant van een bepaalde hoeveelheid gespecificeerde goederen en/of diensten onder overeengekomen leveringsvoorwaarden en prijzen.",
+      "type": "object",
+      "properties": {
+        "ordernummer": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 140
+        },
+        "totaalNettoBedrag": {
+          "type": "number"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "betreft": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "saldo": {
+          "type": "number"
+        },
+        "wijzeVanAanbesteden": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "betalingMeerdereJaren": {
+          "type": "boolean"
+        },
+        "datumIngediend": {
+          "type": "string",
+          "format": "date"
+        },
+        "artikelcode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "goederencode": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Kostenplaats": {
+      "title": "Kostenplaats",
+      "description": "Rekening waaraan boekingen in een financiële administratie samen worden toegeschreven.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "kostenplaatssoortCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kostenplaatssoortOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "kostenplaatstypeCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kostenplaatstypeOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "BTWCode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "BTWOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "indicatieHulpkostenplaats": {
+          "type": "boolean",
+          "description": "Indicatie of de kostenplaats een hulpkostenplaats is waarvan de kosten via een verdeelregel over andere kostenplaatsen worden verdeeld."
+        }
+      }
+    },
+    "Aanbesteding": {
+      "title": "Aanbesteding",
+      "description": "Kan een (enkel of meervoudige) onderhandse aanbesteding, of een nationale of Europese aanbesteding",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "tendernedKenmerk": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "volgendeSluiting": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "digitaal": {
+          "type": "boolean"
+        },
+        "referentienummer": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumPublicatie": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "scoreMaximaal": {
+          "type": "integer"
+        },
+        "procedure": {
+          "type": "string",
+          "enum": [
+            "Enkelvoudig onderhands",
+            "Europese aanbesteding",
+            "Meervoudig onderhands",
+            "Nationale aanbesteding"
+          ],
+          "description": "Enumeratie: Aanbestedingsoort"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "Diensten - regulier",
+            "Diensten - sociale of specifieke diensten",
+            "Leveringen",
+            "Werken"
+          ],
+          "description": "Enumeratie: Opdrachtcategorie"
+        }
+      }
+    },
+    "Aankondiging": {
+      "title": "Aankondiging",
+      "description": "Aankondiging van een Nationale of Europese aanbesteding",
+      "type": "object",
+      "properties": {
+        "datum": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "beschrijving": {
+          "type": "string"
+        },
+        "categorie": {
+          "type": "string",
+          "enum": [
+            "Diensten - regulier",
+            "Diensten - sociale of specifieke diensten",
+            "Leveringen",
+            "Werken"
+          ],
+          "description": "Enumeratie: Opdrachtcategorie"
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "Enkelvoudig onderhands",
+            "Europese aanbesteding",
+            "Meervoudig onderhands",
+            "Nationale aanbesteding"
+          ],
+          "description": "Enumeratie: Aanbestedingsoort"
+        }
+      }
+    },
+    "Contract": {
+      "title": "Contract",
+      "description": "Bindende overeenkomst",
+      "type": "object",
+      "properties": {
+        "contractRevisie": {
+          "type": "integer"
+        },
+        "internContractID": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "internContractRevisie": {
+          "type": "integer"
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "groep": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "type": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "categorie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "classificatie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "voorwaarde": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "beschrijving": {
+          "type": "string"
+        },
+        "zoekwoorden": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "autorisatiegroep": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "opmerkingen": {
+          "type": "string"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumCreatie": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "CPVCode": {
+      "title": "CPVCode",
+      "description": "De Common Procurement Vocabulary (CPV-codes) is een gemeenschappelijke woordenlijst van de EU, alle mogelijke soorten overheidsopdrachten voor diensten, leveringen en werken hebben een eigen code gekregen. Aanbestedende diensten moeten bij Europese aanbestedingen dit classificatiesysteem toepassen.",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 300
+        }
+      }
+    },
+    "Gunning": {
+      "title": "Gunning",
+      "description": "Gunning van een (enkel of meervoudige) onderhandse aanbesteding, of een nationale of Europese aanbesteding \nOf voor levering personeel",
+      "type": "object",
+      "properties": {
+        "datumGunning": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "bericht": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "datumVoorlopigeGunning": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "gegundePrijs": {
+          "type": "number"
+        },
+        "datumPublicatie": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "Inkooppakket": {
+      "title": "Inkooppakket",
+      "description": "Standaard indeling om de werken, diensten en leveringen die de aanbestedende dienst helpt bij het structureren van haar uitgaven. Samenhangende leveringen, diensten en producten zijn hierin gegroepeerd.",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "type": {
+          "type": "string",
+          "enum": [
+            "Diensten - regulier",
+            "Diensten - sociale of specifieke diensten",
+            "Leveringen",
+            "Werken"
+          ],
+          "description": "Enumeratie: Opdrachtcategorie"
+        }
+      }
+    },
+    "Inschrijving": {
+      "title": "Inschrijving",
+      "description": "Inschrijving op een nationale of Europese aanbesteding",
+      "type": "object",
+      "properties": {
+        "datum": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "prijs": {
+          "type": "number"
+        },
+        "score": {
+          "type": "integer"
+        }
+      }
+    },
+    "Kwalificatie": {
+      "title": "Kwalificatie",
+      "description": "Kwalifificatie voor een nationale of europese aanbesteding",
+      "type": "object",
+      "properties": {
+        "startGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "eindeGeldigheid": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Leverancier": {
+      "title": "Leverancier",
+      "description": "Een niet-natuurlijk persoon die een product of dienst levert aan de organisatie",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "nummer": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Offerte": {
+      "title": "Offerte",
+      "description": "Aanbod, aanbieding of voorstel van goederen of diensten waarin opgave is gedaan van de prijs.",
+      "type": "object",
+      "properties": {
+        "prijs": {
+          "type": "number"
+        },
+        "datumOfferte": {
+          "type": "string",
+          "format": "date"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "Offerteaanvraag": {
+      "title": "Offerteaanvraag",
+      "description": "Aanbesteding bij inschrijving",
+      "type": "object",
+      "properties": {
+        "datumAanvraag": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumSluiting": {
+          "type": "string",
+          "format": "date"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string"
+        }
+      }
+    },
+    "SelectietabelAanbesteding": {
+      "title": "SelectietabelAanbesteding",
+      "description": "Gebaseerd op het procedureoverzicht inkoop. Hierin kan de tabel met drempelbedragen en bijbehorende procedures worden opgeslagen",
+      "type": "object",
+      "properties": {
+        "drempelbedragVanaf": {
+          "type": "number"
+        },
+        "drempelbedragTot": {
+          "type": "number"
+        },
+        "openbaar": {
+          "type": "boolean"
+        },
+        "aanbestedingsoort": {
+          "type": "string",
+          "enum": [
+            "Enkelvoudig onderhands",
+            "Europese aanbesteding",
+            "Meervoudig onderhands",
+            "Nationale aanbesteding"
+          ],
+          "description": "Enumeratie: Aanbestedingsoort"
+        },
+        "opdrachtcategorie": {
+          "type": "string",
+          "enum": [
+            "Diensten - regulier",
+            "Diensten - sociale of specifieke diensten",
+            "Leveringen",
+            "Werken"
+          ],
+          "description": "Enumeratie: Opdrachtcategorie"
+        }
+      }
+    },
+    "StartformulierAanbesteden": {
+      "title": "StartformulierAanbesteden",
+      "description": "Formulier voor het starten van een aanbeseding",
+      "type": "object",
+      "properties": {
+        "omschrijving": {
+          "type": "string"
+        },
+        "indicatorOverkoepelendProject": {
+          "type": "boolean"
+        },
+        "indicatieEenmaligeLos": {
+          "type": "boolean"
+        },
+        "indicatieMeerjarigRepeterend": {
+          "type": "boolean"
+        },
+        "indicatieMeerjarigeRaamovereenkomst": {
+          "type": "boolean"
+        },
+        "toelichtingEenmaligOfRepeterend": {
+          "type": "string"
+        },
+        "indicatieAanvullendeOpdrachtLeverancier": {
+          "type": "boolean"
+        },
+        "toelichtingAanvullendeOpdracht": {
+          "type": "string",
+          "description": "Zijn er mogelijk nog aanvullende of gerelateerde opdrachten, die je ook wilt verstrekken aan de beoogde opdrachtnemer?"
+        },
+        "beoogdeLooptijd": {
+          "type": "integer",
+          "description": "Beoogde looptijd in jaren"
+        },
+        "beoogdeTotaleOpdrachtwaarde": {
+          "type": "number"
+        },
+        "indicatieBeoogdeAanbestedingOnderhands": {
+          "type": "boolean",
+          "description": "Welke aanbestedingsprocedure ben je voornemens te volgen? \n<ol>\n <li>1-op-1 (enkelvoudig onderhands) of 3 tot 5 offertes (meervoudig onderhands)</li>\n <li>Nationale of Europese aanbesteding </li>\n</ol>"
+        },
+        "indicatieBeoogdeProcKomtOvereen": {
+          "type": "boolean",
+          "description": "Komt - op basis van de hierboven genoemde totale opdrachtwaarde - de beoogde aanbestedings-procedure overeen met de voorgeschreven procedure uit het Procedure-overzicht en/of het 'groene' gedeelte in de kleurentabel uit de gids proportionaliteit?"
+        },
+        "opdrachtcategorie": {
+          "type": "string",
+          "enum": [
+            "Diensten - regulier",
+            "Diensten - sociale of specifieke diensten",
+            "Leveringen",
+            "Werken"
+          ],
+          "description": "Enumeratie: Opdrachtcategorie"
+        },
+        "opdrachtsoort": {
+          "type": "string",
+          "enum": [
+            "Inhuur extern personeel",
+            "Opdracht voor levering, diensten of werken",
+            "Subsidies"
+          ],
+          "description": "Enumeratie: Opdrachtsoort"
+        }
+      }
+    },
+    "Document": {
+      "title": "Document",
+      "description": "Geheel van gegevens met een eigen identiteit ongeacht zijn vorm, met de bijbehorende metadata ontvangen of opgemaakt door een natuurlijke en/of rechtspersoon bij de uitvoering van taken, zijnde een ENKELVOUDIG DOCUMENT of een SAMENGESTELD DOCUMENT.",
+      "type": "object",
+      "properties": {
+        "documentIdentificatie": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">Een binnen een gegeven context ondubbelzinnige referentie naar het document.</font>\n<font color=\"#610e6a\">Bijvoorbeeld potsregistratienummer</font>"
+        },
+        "datumCreatieDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een datum of een gebeurtenis in de levenscyclus van het document.</font>"
+        },
+        "datumOntvangstdocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het DOCUMENT ontvangen is.</font>"
+        },
+        "documentTitel": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De naam waaronder het document formeel bekend is.</font>"
+        },
+        "documentBeschrijving": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een generieke beschrijving van de inhoud van het document.</font>"
+        },
+        "datumVerzendingDocument": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het DOCUMENT verzonden is.</font>"
+        },
+        "vertrouwelijkAanduiding": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Aanduiding van de mate waarin het DOCUMENT voor de openbaarheid bestemd is.</font>"
+        },
+        "documentAuteur": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De persoon of organisatie die in de eerste plaats verantwoordelijk is voor het creëren van de inhoud van het document.</font>"
+        }
+      }
+    },
+    "Medewerker": {
+      "title": "Medewerker",
+      "description": "Een medewerker van de organisatie die zaken behandelt uit hoofde van zijn of haar functie binnen een ORGANISATORISCHE EENHEID.",
+      "type": "object",
+      "properties": {
+        "medewerkerIdentificatie": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "<font color=\"#610e6a\">Een korte unieke aanduiding van de medewerker.</font>"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De achternaam zoals de medewerker die in het dagelijkse verkeer gebruikt.</font>"
+        },
+        "datumUitDienst": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Een aanduiding van de datum waarop de arbeidsplaatsvervulling eindigt.</font>"
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "<font color=\"#610e6a\">Elektronisch postadres waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "functie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De aanduiding van de taken, rechten en plichten die de medewerker heeft of heeft gehad binnen de zaakbehandelende organisatie.</font>"
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Een aanduiding die aangeeft of de persoon een man of een vrouw is, of dat het geslacht nog onbekend is.</font>"
+        },
+        "medewerkerToelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij en/of over de medewerker.</font>"
+        },
+        "roepnaam": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "<font color=\"#610e6a\">Naam waarmee de werknemer wordt aangesproken.</font>"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Telefoonnummer waaronder de medewerker in de regel bereikbaar is.</font>"
+        },
+        "voorletters": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">De verzameling letters die gevormd wordt door de eerste letter van alle in volgorde voorkomende voornamen.</font>"
+        },
+        "voorvoegselAchternaam": {
+          "type": "string",
+          "maxLength": 10,
+          "description": "<font color=\"#610e6a\">Dat deel van de geslachtsnaam dat voorkomt in Tabel 36 (GBA), voorvoegseltabel, en door een spatie van de geslachtsnaam is</font>\n<font color=\"#610e6a\">gescheiden.</font>"
+        },
+        "extern": {
+          "type": "string",
+          "description": "Medewerker is een externe?"
+        },
+        "datumInDienst": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "OrganisatorischeEenheid": {
+      "title": "OrganisatorischeEenheid",
+      "description": "Het deel van een functioneel afgebakend onderdeel binnen de organisatie dat haar activiteiten uitvoert binnen een VESTIGING VAN ZAAKBEHANDELENDE ORGANISATIE en die verantwoordelijk is voor de behandeling van zaken.",
+      "type": "object",
+      "properties": {
+        "organisatieIdentificatie": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "<font color=\"#610e6a\">Een korte identificatie van de organisatorische eenheid.</font>"
+        },
+        "datumOntstaan": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de organisatorische eenheid is ontstaan.</font>"
+        },
+        "datumOpheffing": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de organisatorische eenheid is opgeheven.</font>"
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 254,
+          "description": "<font color=\"#610e6a\">Elektronisch postadres waaronder de organisatorische eenheid in de regel bereikbaar is.</font>"
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Faxnummer waaronder de organisatorische eenheid in de regel bereikbaar is.</font>"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De feitelijke naam van de organisatorische eenheid.</font>"
+        },
+        "naamVerkort": {
+          "type": "string",
+          "maxLength": 25,
+          "description": "<font color=\"#610e6a\">Een verkorte naam voor de organisatorische eenheid.</font>"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een omschrijving van de organisatorische eenheid.</font>"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "<font color=\"#610e6a\">Telefoonnummer waaronder de organisatorische eenheid in de regel bereikbaar is.</font>"
+        },
+        "toelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Toelichting bij de organisatorische eenheid.</font>"
+        },
+        "formatie": {
+          "type": "string",
+          "maxLength": 255
+        }
+      }
+    },
+    "Zaak": {
+      "title": "Zaak",
+      "description": "Een samenhangende hoeveelheid werk met een welgedefinieerde aanleiding en een welgedefinieerd eindresultaat, waarvan kwaliteit en doorlooptijd bewaakt moeten worden.",
+      "type": "object",
+      "properties": {
+        "zaakidentificatie": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "<font color=\"#610e6a\">Een identificatie van de zaak.</font>"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de uitvoering van de zaak afgerond is.</font>"
+        },
+        "datumEindeGepland": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop volgens de planning verwacht wordt dat de zaak afgerond wordt.</font>"
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een korte omschrijving van de zaak.</font>"
+        },
+        "omschrijvingResultaat": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "<font color=\"#610e6a\">Een korte omschrijving wat het resultaat van de zaak inhoudt.</font>"
+        },
+        "toelichtingResultaat": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een toelichting op wat het resultaat van de zaak inhoudt.</font>"
+        },
+        "datumStart": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop met de uitvoering van de zaak is gestart.</font>"
+        },
+        "toelichting": {
+          "type": "string",
+          "maxLength": 1000,
+          "description": "<font color=\"#610e6a\">Een toelichting op de zaak.</font>"
+        },
+        "datumEindeUiterlijkeAfdoening": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De laatste datum waarop volgens wet- en regelgeving de zaak afgerond dient te zijn.</font>"
+        },
+        "zaakniveau": {
+          "type": "integer",
+          "description": "<font color=\"#610e6a\">Het niveau van een ZAAK in de hierarchie van hoofdzaak met deelzaken.</font>"
+        },
+        "indicatieDeelzaken": {
+          "type": "boolean",
+          "description": "<font color=\"#610e6a\">De aanduiding of een ZAAK behandeld wordt in deelzaken.</font>"
+        },
+        "datumRegistratie": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de zaakbehandelende organisatie de ZAAK heeft geregistreerd</font>"
+        },
+        "datumPublicatie": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">Datum waarop (het starten van) de zaak gepubliceerd is of wordt.</font>"
+        },
+        "archiefnominatie": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "<font color=\"#610e6a\">Indicatie of het zaakdossier (de ZAAK met alle bijbehorende DOCUMENTen) gearchiveerd dient te worden</font>"
+        },
+        "datumVernietigingDossier": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop het, al dan niet gearchiveerde, zaakdossier (de ZAAK met alle bijbehorende DOCUMENTen) vernietigd mag worden.</font>"
+        },
+        "indicatieBetaling": {
+          "type": "string",
+          "maxLength": 12,
+          "description": "<font color=\"#610e6a\">Indicatie of de, met behandeling van de zaak gemoeide, kosten betaald zijn door de desbetreffende betrokkene.</font>"
+        },
+        "datumLaatsteBetaling": {
+          "type": "string",
+          "format": "date",
+          "description": "<font color=\"#610e6a\">De datum waarop de meest recente betaling is verwerkt van kosten die gemoeid zijn met behandeling van de zaak.</font>"
+        },
+        "indicatieOpschorting": {
+          "type": "string",
+          "maxLength": 1
+        },
+        "duurVerlenging": {
+          "type": "integer"
+        },
+        "redenOpschorting": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "redenVerlenging": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "vertrouwelijkheid": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "leges": {
+          "type": "string",
+          "maxLength": 100
+        }
+      }
+    }
+  }
+}

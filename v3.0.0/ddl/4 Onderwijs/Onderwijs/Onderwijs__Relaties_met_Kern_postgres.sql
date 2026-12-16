@@ -1,101 +1,101 @@
-CREATE TABLE MEDEWERKER (
-    MEDEWERKER_ID INTEGER PRIMARY KEY,
-    ACHTERNAAM VARCHAR(200),
-    DATUMINDIENST DATE,
-    DATUMUITDIENST DATE,
-    EMAILADRES VARCHAR(255),
-    EXTERN BOOLEAN,
-    FUNCTIE VARCHAR(50),
-    GESLACHTSAANDUIDING VARCHAR(255),
-    MEDEWERKERIDENTIFICATIE VARCHAR(255),
-    MEDEWERKERTOELICHTING VARCHAR(255),
-    ROEPNAAM VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20),
-    VOORLETTERS VARCHAR(20),
-    VOORVOEGSELACHTERNAAM VARCHAR(255)
+CREATE TABLE ingeschreven_persoon (
+    ingeschreven_persoon_id INTEGER PRIMARY KEY,
+    adres_herkomst VARCHAR(1),
+    anummer VARCHAR(20),
+    beschrijving_locatie VARCHAR(200),
+    buitenlands_reisdocument VARCHAR(80),
+    burgerlijke_staat INTEGER,
+    datum_begin_geldigheid_verblijfplaats DATE,
+    datum_einde_geldigheid_verblijfsplaats DATE,
+    datum_inschrijving_gemeente DATE,
+    datum_opschorting_bijhouding DATE,
+    datum_vertrek_uit_nederland CHAR(8),
+    datum_vestiging_nederland CHAR(8),
+    gemeente_van_inschrijving VARCHAR(80),
+    gezinsrelatie VARCHAR(255),
+    indicatie_geheim BOOLEAN,
+    ingezetene BOOLEAN,
+    land_waarnaar_vertrokken VARCHAR(255),
+    land_waarvandaan_ingeschreven VARCHAR(255),
+    ouder1 VARCHAR(40),
+    ouder2 VARCHAR(40),
+    ouder_1_ingeschreven_persoon_id INTEGER,
+    ouder_2_ingeschreven_persoon_id INTEGER,
+    partner_id VARCHAR(40),
+    reden_einde_bewoning VARCHAR(200),
+    reden_opschorting_bijhouding VARCHAR(200),
+    signalering_reisdocument BOOLEAN,
+    verblijfstitel VARCHAR(255)
 );
 
-CREATE TABLE NIETNATUURLIJKPERSOON (
-    NIETNATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    DATUMAANVANG DATE,
-    DATUMEINDE DATE,
-    DATUMUITSCHRIJVING DATE,
-    DATUMVOORTZETTING DATE,
-    FAXNUMMER VARCHAR(20),
-    INGESCHREVEN BOOLEAN,
-    INOPRICHTING BOOLEAN,
-    KVKNUMMER VARCHAR(255),
-    NNPID VARCHAR(255),
-    RECHTSVORM VARCHAR(255),
-    RSINNUMMER VARCHAR(255),
-    STATUTAIRENAAM VARCHAR(255),
-    STATUTAIREZETEL VARCHAR(255),
-    WEBSITEURL VARCHAR(200)
+CREATE TABLE medewerker (
+    medewerker_id INTEGER PRIMARY KEY,
+    achternaam VARCHAR(200),
+    datum_in_dienst DATE,
+    datum_uit_dienst DATE,
+    emailadres VARCHAR(254),
+    extern TEXT,
+    functie VARCHAR(50),
+    geslachtsaanduiding VARCHAR(1),
+    medewerker_identificatie VARCHAR(24),
+    medewerker_toelichting VARCHAR(1000),
+    roepnaam VARCHAR(30),
+    telefoonnummer VARCHAR(20),
+    voorletters VARCHAR(20),
+    voorvoegsel_achternaam VARCHAR(10)
 );
 
-CREATE TABLE INGESCHREVENPERSOON (
-    INGESCHREVENPERSOON_ID INTEGER PRIMARY KEY,
-    ADRESHERKOMST VARCHAR(255),
-    ANUMMER VARCHAR(20),
-    BESCHRIJVINGLOCATIE VARCHAR(200),
-    BUITENLANDSREISDOCUMENT VARCHAR(80),
-    BURGERLIJKESTAAT VARCHAR(255),
-    DATUMBEGINGELDIGHEIDVERBLIJFPLAATS DATE,
-    DATUMEINDEGELDIGHEIDVERBLIJFSPLAATS DATE,
-    DATUMINSCHRIJVINGGEMEENTE DATE,
-    DATUMOPSCHORTINGBIJHOUDING DATE,
-    DATUMVERTREKUITNEDERLAND DATE,
-    DATUMVESTIGINGNEDERLAND DATE,
-    GEMEENTEVANINSCHRIJVING VARCHAR(80),
-    GEZINSRELATIE VARCHAR(255),
-    INDICATIEGEHEIM BOOLEAN,
-    INGEZETENE BOOLEAN,
-    LANDWAARNAARVERTROKKEN VARCHAR(255),
-    LANDWAARVANDAANINGESCHREVEN VARCHAR(255),
-    OUDER1 VARCHAR(255),
-    OUDER2 VARCHAR(255),
-    OUDER_1_INGESCHREVENPERSOON_ID INTEGER,
-    OUDER_2_INGESCHREVENPERSOON_ID INTEGER,
-    PARTNERID VARCHAR(255),
-    REDENEINDEBEWONING DATE,
-    REDENOPSCHORTINGBIJHOUDING VARCHAR(200),
-    SIGNALERINGREISDOCUMENT BOOLEAN,
-    VERBLIJFSTITEL VARCHAR(255)
+CREATE TABLE niet_natuurlijk_persoon (
+    niet_natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    datum_aanvang DATE,
+    datum_einde DATE,
+    datum_uitschrijving DATE,
+    datum_voortzetting DATE,
+    faxnummer VARCHAR(20),
+    ingeschreven BOOLEAN,
+    in_oprichting BOOLEAN,
+    kvk_nummer VARCHAR(8),
+    nnpid INTEGER,
+    rechtsvorm VARCHAR(255),
+    rsin_nummer VARCHAR(8),
+    statutaire_naam VARCHAR(500),
+    statutaire_zetel VARCHAR(40),
+    website_url VARCHAR(200)
 );
 
-CREATE TABLE LEERPLICHTAMBTENAAR (
-    MEDEWERKER_ID INTEGER PRIMARY KEY
+CREATE TABLE leerling (
+    ingeschreven_persoon_id INTEGER PRIMARY KEY,
+    kwetsbare_jongere BOOLEAN
 );
 
-CREATE TABLE SCHOOL (
-    NIETNATUURLIJKPERSOON_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200)
+CREATE TABLE ouder_of_verzorger (
+    ingeschreven_persoon_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE OUDER_OF_VERZORGER (
-    INGESCHREVENPERSOON_ID INTEGER PRIMARY KEY
+CREATE TABLE leerplichtambtenaar (
+    medewerker_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE LEERLING (
-    INGESCHREVENPERSOON_ID INTEGER PRIMARY KEY,
-    KWETSBAREJONGERE BOOLEAN
+CREATE TABLE school (
+    niet_natuurlijk_persoon_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200)
 );
 
-ALTER TABLE LEERPLICHTAMBTENAAR ADD CONSTRAINT FK_LEERPLICHTAMBTENAAR_GEN_MEDEWERKER FOREIGN KEY (MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- Generalization to MEDEWERKER
+ALTER TABLE leerplichtambtenaar ADD CONSTRAINT fk_leerplichtambtenaar_gen_medewerker FOREIGN KEY (medewerker_id) REFERENCES medewerker (medewerker_id);
+-- Generalization to medewerker
 
-ALTER TABLE LEERLING ADD CONSTRAINT FK_LEERLING_GEN_INGESCHREVENPERSOON FOREIGN KEY (INGESCHREVENPERSOON_ID) REFERENCES INGESCHREVENPERSOON (INGESCHREVENPERSOON_ID);
--- Generalization to INGESCHREVENPERSOON
+ALTER TABLE leerling ADD CONSTRAINT fk_leerling_gen_ingeschreven_persoon FOREIGN KEY (ingeschreven_persoon_id) REFERENCES ingeschreven_persoon (ingeschreven_persoon_id);
+-- Generalization to ingeschreven_persoon
 
-ALTER TABLE OUDER_OF_VERZORGER ADD CONSTRAINT FK_OUDER_OF_VERZORGER_GEN_INGESCHREVENPERSOON FOREIGN KEY (INGESCHREVENPERSOON_ID) REFERENCES INGESCHREVENPERSOON (INGESCHREVENPERSOON_ID);
--- Generalization to INGESCHREVENPERSOON
+ALTER TABLE ouder_of_verzorger ADD CONSTRAINT fk_ouder_of_verzorger_gen_ingeschreven_persoon FOREIGN KEY (ingeschreven_persoon_id) REFERENCES ingeschreven_persoon (ingeschreven_persoon_id);
+-- Generalization to ingeschreven_persoon
 
-ALTER TABLE SCHOOL ADD CONSTRAINT FK_SCHOOL_GEN_NIETNATUURLIJKPERSOON FOREIGN KEY (NIETNATUURLIJKPERSOON_ID) REFERENCES NIETNATUURLIJKPERSOON (NIETNATUURLIJKPERSOON_ID);
--- Generalization to NIETNATUURLIJKPERSOON
+ALTER TABLE school ADD CONSTRAINT fk_school_gen_niet_natuurlijk_persoon FOREIGN KEY (niet_natuurlijk_persoon_id) REFERENCES niet_natuurlijk_persoon (niet_natuurlijk_persoon_id);
+-- Generalization to niet_natuurlijk_persoon
 
-ALTER TABLE INGESCHREVENPERSOON ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_1 FOREIGN KEY (OUDER_1_INGESCHREVENPERSOON_ID) REFERENCES INGESCHREVENPERSOON (INGESCHREVENPERSOON_ID);
--- OUDER_1 (1 to 1, Connector_ID: 1871)
+ALTER TABLE ingeschreven_persoon ADD CONSTRAINT fk_ingeschreven_persoon_ouder_1 FOREIGN KEY (ouder_1_ingeschreven_persoon_id) REFERENCES ingeschreven_persoon (ingeschreven_persoon_id);
+-- ouder_1 (1 to 1, Connector_ID: 10948)
 
-ALTER TABLE INGESCHREVENPERSOON ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_2 FOREIGN KEY (OUDER_2_INGESCHREVENPERSOON_ID) REFERENCES INGESCHREVENPERSOON (INGESCHREVENPERSOON_ID);
--- OUDER_2 (1 to 1, Connector_ID: 1873)
+ALTER TABLE ingeschreven_persoon ADD CONSTRAINT fk_ingeschreven_persoon_ouder_2 FOREIGN KEY (ouder_2_ingeschreven_persoon_id) REFERENCES ingeschreven_persoon (ingeschreven_persoon_id);
+-- ouder_2 (1 to 1, Connector_ID: 10949)
 

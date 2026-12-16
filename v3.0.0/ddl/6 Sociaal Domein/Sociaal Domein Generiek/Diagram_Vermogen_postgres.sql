@@ -1,68 +1,68 @@
-CREATE TABLE WAARDEPEILING (
-    WAARDEPEILING_ID INTEGER PRIMARY KEY,
-    BIJGEVOEGD_BEWIJS BOOLEAN,
-    BRONTYPE VARCHAR(255),
-    DATUM_AANSPRAAK_VERMOGENSCOMPONENT DATE,
-    LINK_NAAR_BEWIJS VARCHAR(255),
-    PEILMOMENT DATE,
-    WAARDESOORT_VERMOGENSCOMPONENT VARCHAR(255),
-    WAARDE_VERMOGENSCOMPONENT VARCHAR(255)
+CREATE TABLE waardepeiling (
+    waardepeiling_id INTEGER PRIMARY KEY,
+    bijgevoegd_bewijs BOOLEAN,
+    brontype VARCHAR(255),
+    datum_aanspraak_vermogenscomponent DATE,
+    link_naar_bewijs TEXT,
+    peilmoment DATE,
+    waarde_soort_vermogenscomponent VARCHAR(255),
+    waarde_vermogenscomponent DECIMAL(10,2)
 );
 
-CREATE TABLE VERMOGENSCOMPONENT (
-    VERMOGENSCOMPONENT_ID INTEGER PRIMARY KEY,
-    CODE_SOORT_VERMOGENSCOMPONENT VARCHAR(255),
-    DATUM_VASTSTELLING_VERMOGENCOMPONENT DATE,
-    IDENTIFICATIE VARCHAR(255),
-    NOG_AAN_TE_SPREKEN_VERMOGEN VARCHAR(255),
-    VERMOGENSCOMPONENT_IS_GEWAARDEERD_MET_WAARDEPEILING_WAARDEPEILING_ID INTEGER,
-    VRIJ_TE_LATEN_VERMOGEN VARCHAR(255)
+CREATE TABLE vermogenscomponent (
+    vermogenscomponent_id INTEGER PRIMARY KEY,
+    code_soort_vermogenscomponent VARCHAR(255),
+    datum_vaststelling_vermogencomponent DATE,
+    identificatie INTEGER,
+    nog_aan_te_spreken_vermogen DECIMAL(10,2),
+    vrmgnscmpnnt_is_gewaardeerd_met_waardepeiling_waardepeiling_id INTEGER,
+    vrij_te_laten_vermogen DECIMAL(10,2)
 );
 
-CREATE TABLE BANKREKENING (
-    VERMOGENSCOMPONENT_ID INTEGER PRIMARY KEY,
-    BANKREKENINGNUMMER VARCHAR(255),
-    BRONTYPE VARCHAR(255),
-    DATUM_AANVANG_BANKREKENING DATE,
-    DATUM_EINDE_BANKREKENING DATE,
-    IBAN VARCHAR(255),
-    REKENINGTYPE VARCHAR(255),
-    TENAAMSTELLING VARCHAR(255),
-    VOORKEUR_BANKREKENING BOOLEAN
+CREATE TABLE bankrekening (
+    vermogenscomponent_id INTEGER PRIMARY KEY,
+    bankrekeningnummer TEXT,
+    brontype VARCHAR(255),
+    datum_aanvang_bankrekening DATE,
+    datum_einde_bankrekening DATE,
+    iban TEXT,
+    rekeningtype VARCHAR(255),
+    tenaamstelling TEXT,
+    voorkeur_bankrekening BOOLEAN
 );
 
-CREATE TABLE ONROEREND_GOED (
-    VERMOGENSCOMPONENT_ID INTEGER PRIMARY KEY,
-    OVERWAARDE VARCHAR(255)
+CREATE TABLE hypotheek (
+    vermogenscomponent_id INTEGER PRIMARY KEY,
+    overwaarde DECIMAL(10,2)
 );
 
-CREATE TABLE MOTORVOERTUIG (
-    VERMOGENSCOMPONENT_ID INTEGER PRIMARY KEY,
-    KENTEKEN VARCHAR(255),
-    SOORT_MOTORVOERTUIG VARCHAR(255)
+CREATE TABLE motorvoertuig (
+    vermogenscomponent_id INTEGER PRIMARY KEY,
+    kenteken TEXT,
+    soort_motorvoertuig VARCHAR(255)
 );
 
-CREATE TABLE HYPOTHEEK (
-    VERMOGENSCOMPONENT_ID INTEGER PRIMARY KEY,
-    HYPOTHEEK_RUST_OP_ONROEREND_GOED_ONROEREND_GOED_ID INTEGER,
-    OVERWAARDE VARCHAR(255)
+CREATE TABLE onroerend_goed (
+    vermogenscomponent_id INTEGER PRIMARY KEY,
+    hypotheek_rust_op_onroerend_goed_hypotheek_id INTEGER,
+    overwaarde DECIMAL(10,2)
 );
 
-ALTER TABLE BANKREKENING ADD CONSTRAINT FK_BANKREKENING_GEN_VERMOGENSCOMPONENT FOREIGN KEY (VERMOGENSCOMPONENT_ID) REFERENCES VERMOGENSCOMPONENT (VERMOGENSCOMPONENT_ID);
--- Generalization to VERMOGENSCOMPONENT
+ALTER TABLE bankrekening ADD CONSTRAINT fk_bankrekening_gen_vermogenscomponent FOREIGN KEY (vermogenscomponent_id) REFERENCES vermogenscomponent (vermogenscomponent_id);
+-- Generalization to vermogenscomponent
 
-ALTER TABLE HYPOTHEEK ADD CONSTRAINT FK_HYPOTHEEK_GEN_VERMOGENSCOMPONENT FOREIGN KEY (VERMOGENSCOMPONENT_ID) REFERENCES VERMOGENSCOMPONENT (VERMOGENSCOMPONENT_ID);
--- Generalization to VERMOGENSCOMPONENT
+ALTER TABLE hypotheek ADD CONSTRAINT fk_hypotheek_gen_vermogenscomponent FOREIGN KEY (vermogenscomponent_id) REFERENCES vermogenscomponent (vermogenscomponent_id);
+-- Generalization to vermogenscomponent
 
-ALTER TABLE MOTORVOERTUIG ADD CONSTRAINT FK_MOTORVOERTUIG_GEN_VERMOGENSCOMPONENT FOREIGN KEY (VERMOGENSCOMPONENT_ID) REFERENCES VERMOGENSCOMPONENT (VERMOGENSCOMPONENT_ID);
--- Generalization to VERMOGENSCOMPONENT
+ALTER TABLE motorvoertuig ADD CONSTRAINT fk_motorvoertuig_gen_vermogenscomponent FOREIGN KEY (vermogenscomponent_id) REFERENCES vermogenscomponent (vermogenscomponent_id);
+-- Generalization to vermogenscomponent
 
-ALTER TABLE ONROEREND_GOED ADD CONSTRAINT FK_ONROEREND_GOED_GEN_VERMOGENSCOMPONENT FOREIGN KEY (VERMOGENSCOMPONENT_ID) REFERENCES VERMOGENSCOMPONENT (VERMOGENSCOMPONENT_ID);
--- Generalization to VERMOGENSCOMPONENT
+ALTER TABLE onroerend_goed ADD CONSTRAINT fk_onroerend_goed_gen_vermogenscomponent FOREIGN KEY (vermogenscomponent_id) REFERENCES vermogenscomponent (vermogenscomponent_id);
+-- Generalization to vermogenscomponent
 
-ALTER TABLE VERMOGENSCOMPONENT ADD CONSTRAINT FK_VERMOGENSCOMPONENT_VERMOGENSCOMPONENT_IS_GEWAARDEERD_MET_WAARDEPEILING FOREIGN KEY (VERMOGENSCOMPONENT_IS_GEWAARDEERD_MET_WAARDEPEILING_WAARDEPEILING_ID) REFERENCES WAARDEPEILING (WAARDEPEILING_ID);
--- VERMOGENSCOMPONENT_IS_GEWAARDEERD_MET_WAARDEPEILING (0..* to 1..1, Connector_ID: 866)
+ALTER TABLE vermogenscomponent ADD CONSTRAINT fk_vrmgnscmpnnt_vrmgnscmpnnt_is_gewaardeerd_met_waardepeiling FOREIGN KEY (vrmgnscmpnnt_is_gewaardeerd_met_waardepeiling_waardepeiling_id) REFERENCES waardepeiling (waardepeiling_id);
+-- vermogenscomponent_is_gewaardeerd_met_waardepeiling (0..* to 1..1, Connector_ID: 11664)
 
-ALTER TABLE HYPOTHEEK ADD CONSTRAINT FK_HYPOTHEEK_HYPOTHEEK_RUST_OP_ONROEREND_GOED FOREIGN KEY (HYPOTHEEK_RUST_OP_ONROEREND_GOED_ONROEREND_GOED_ID) REFERENCES VERMOGENSCOMPONENT (VERMOGENSCOMPONENT_ID);
--- HYPOTHEEK_RUST_OP_ONROEREND_GOED (1..1 to 0..*, Connector_ID: 869)
+ALTER TABLE onroerend_goed ADD CONSTRAINT fk_onroerend_goed_hypotheek_rust_op_onroerend_goed FOREIGN KEY (hypotheek_rust_op_onroerend_goed_hypotheek_id) REFERENCES hypotheek (vermogenscomponent_id);
+-- hypotheek_rust_op_onroerend_goed (1..1 to 0..*, Connector_ID: 11667)
 

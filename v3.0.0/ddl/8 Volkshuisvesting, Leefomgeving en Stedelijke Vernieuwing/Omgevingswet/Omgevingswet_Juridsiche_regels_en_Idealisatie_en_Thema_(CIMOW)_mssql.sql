@@ -1,94 +1,94 @@
-CREATE TABLE [REGELTEKST] (
-    [REGELTEKST_ID] INT PRIMARY KEY,
-    [IDENTIFICATIE] VARCHAR(200),
-    [IS_GERELATEERD_REGELTEKST_ID] INT,
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [TEKST] NVARCHAR(MAX),
-    [WERKINGSGEBIED_REGELTEKST_ID] INT
+CREATE TABLE [idealisatie] (
+    [idealisatie_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(200),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [THEMA] (
-    [THEMA_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(200),
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [SUBTHEMA_THEMA_ID] INT
+CREATE TABLE [regeltekst] (
+    [regeltekst_id] INT PRIMARY KEY,
+    [identificatie] NVARCHAR(200),
+    [is_gerelateerd_regeltekst_id] INT,
+    [omschrijving] NVARCHAR(MAX),
+    [tekst] NVARCHAR(MAX),
+    [werkingsgebied_regeltekst_id] INT
 );
 
-CREATE TABLE [IDEALISATIE] (
-    [IDEALISATIE_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(200),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [thema] (
+    [thema_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(200),
+    [omschrijving] NVARCHAR(MAX),
+    [subthema_thema_id] INT
 );
 
-CREATE TABLE [JURIDISCHE_REGEL] (
-    [JURIDISCHE_REGEL_ID] INT PRIMARY KEY,
-    [DATUMBEKEND] DATE,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [DATUMINWERKING] DATE,
-    [DATUMSTART] DATE,
-    [IS_OPGENOMEN_IN_REGELTEKST_ID] INT,
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [REGELTEKST] VARCHAR(200),
-    [THEMA] VARCHAR(200)
+CREATE TABLE [juridische_regel] (
+    [juridische_regel_id] INT PRIMARY KEY,
+    [datum_bekend] DATE,
+    [datum_einde_geldigheid] DATE,
+    [datum_in_werking] DATE,
+    [datum_start] DATE,
+    [is_opgenomen_in_regeltekst_id] INT,
+    [omschrijving] NVARCHAR(MAX),
+    [regeltekst] NVARCHAR(200),
+    [thema] NVARCHAR(200)
 );
 
-CREATE TABLE [KP_RGLTKST_THM] (
-    [KP_RGLTKST_THM_ID] INT PRIMARY KEY,
-    [REGELTEKST_ID] INT,
-    [THEMA_ID] INT
+CREATE TABLE [kp_rgltkst_idlst] (
+    [kp_rgltkst_idlst_id] INT PRIMARY KEY,
+    [regeltekst_id] INT,
+    [idealisatie_id] INT
 );
 
-CREATE TABLE [KP_RGLTKST_IDLST] (
-    [KP_RGLTKST_IDLST_ID] INT PRIMARY KEY,
-    [REGELTEKST_ID] INT,
-    [IDEALISATIE_ID] INT
+CREATE TABLE [kp_rgltkst_thm] (
+    [kp_rgltkst_thm_id] INT PRIMARY KEY,
+    [regeltekst_id] INT,
+    [thema_id] INT
 );
 
-CREATE TABLE [KP_JRDSCH_RGL_THM] (
-    [KP_JRDSCH_RGL_THM_ID] INT PRIMARY KEY,
-    [JURIDISCHE_REGEL_ID] INT,
-    [THEMA_ID] INT
+CREATE TABLE [kp_jrdsch_rgl_idlst] (
+    [kp_jrdsch_rgl_idlst_id] INT PRIMARY KEY,
+    [juridische_regel_id] INT,
+    [idealisatie_id] INT
 );
 
-CREATE TABLE [KP_JRDSCH_RGL_IDLST] (
-    [KP_JRDSCH_RGL_IDLST_ID] INT PRIMARY KEY,
-    [JURIDISCHE_REGEL_ID] INT,
-    [IDEALISATIE_ID] INT
+CREATE TABLE [kp_jrdsch_rgl_thm] (
+    [kp_jrdsch_rgl_thm_id] INT PRIMARY KEY,
+    [juridische_regel_id] INT,
+    [thema_id] INT
 );
 
-ALTER TABLE [KP_JRDSCH_RGL_THM] ADD CONSTRAINT FK_KP_JRDSCH_RGL_THM_1 FOREIGN KEY ([JURIDISCHE_REGEL_ID]) REFERENCES [JURIDISCHE_REGEL] ([JURIDISCHE_REGEL_ID]);
--- JURIDISCHE_REGEL (many-to-many junction, Connector_ID: 669)
+ALTER TABLE [kp_jrdsch_rgl_thm] ADD CONSTRAINT fk_kp_jrdsch_rgl_thm_1 FOREIGN KEY ([juridische_regel_id]) REFERENCES [juridische_regel] ([juridische_regel_id]);
+-- juridische_regel (many-to-many junction, Connector_ID: 11457)
 
-ALTER TABLE [KP_JRDSCH_RGL_THM] ADD CONSTRAINT FK_KP_JRDSCH_RGL_THM_2 FOREIGN KEY ([THEMA_ID]) REFERENCES [THEMA] ([THEMA_ID]);
--- THEMA (many-to-many junction, Connector_ID: 669)
+ALTER TABLE [kp_jrdsch_rgl_thm] ADD CONSTRAINT fk_kp_jrdsch_rgl_thm_2 FOREIGN KEY ([thema_id]) REFERENCES [thema] ([thema_id]);
+-- thema (many-to-many junction, Connector_ID: 11457)
 
-ALTER TABLE [KP_JRDSCH_RGL_IDLST] ADD CONSTRAINT FK_KP_JRDSCH_RGL_IDLST_1 FOREIGN KEY ([JURIDISCHE_REGEL_ID]) REFERENCES [JURIDISCHE_REGEL] ([JURIDISCHE_REGEL_ID]);
--- JURIDISCHE_REGEL (many-to-many junction, Connector_ID: 671)
+ALTER TABLE [kp_jrdsch_rgl_idlst] ADD CONSTRAINT fk_kp_jrdsch_rgl_idlst_1 FOREIGN KEY ([juridische_regel_id]) REFERENCES [juridische_regel] ([juridische_regel_id]);
+-- juridische_regel (many-to-many junction, Connector_ID: 11459)
 
-ALTER TABLE [KP_JRDSCH_RGL_IDLST] ADD CONSTRAINT FK_KP_JRDSCH_RGL_IDLST_2 FOREIGN KEY ([IDEALISATIE_ID]) REFERENCES [IDEALISATIE] ([IDEALISATIE_ID]);
--- IDEALISATIE (many-to-many junction, Connector_ID: 671)
+ALTER TABLE [kp_jrdsch_rgl_idlst] ADD CONSTRAINT fk_kp_jrdsch_rgl_idlst_2 FOREIGN KEY ([idealisatie_id]) REFERENCES [idealisatie] ([idealisatie_id]);
+-- idealisatie (many-to-many junction, Connector_ID: 11459)
 
-ALTER TABLE [KP_RGLTKST_IDLST] ADD CONSTRAINT FK_KP_RGLTKST_IDLST_1 FOREIGN KEY ([REGELTEKST_ID]) REFERENCES [REGELTEKST] ([REGELTEKST_ID]);
--- REGELTEKST (many-to-many junction, Connector_ID: 686)
+ALTER TABLE [kp_rgltkst_idlst] ADD CONSTRAINT fk_kp_rgltkst_idlst_1 FOREIGN KEY ([regeltekst_id]) REFERENCES [regeltekst] ([regeltekst_id]);
+-- regeltekst (many-to-many junction, Connector_ID: 11474)
 
-ALTER TABLE [KP_RGLTKST_IDLST] ADD CONSTRAINT FK_KP_RGLTKST_IDLST_2 FOREIGN KEY ([IDEALISATIE_ID]) REFERENCES [IDEALISATIE] ([IDEALISATIE_ID]);
--- IDEALISATIE (many-to-many junction, Connector_ID: 686)
+ALTER TABLE [kp_rgltkst_idlst] ADD CONSTRAINT fk_kp_rgltkst_idlst_2 FOREIGN KEY ([idealisatie_id]) REFERENCES [idealisatie] ([idealisatie_id]);
+-- idealisatie (many-to-many junction, Connector_ID: 11474)
 
-ALTER TABLE [KP_RGLTKST_THM] ADD CONSTRAINT FK_KP_RGLTKST_THM_1 FOREIGN KEY ([REGELTEKST_ID]) REFERENCES [REGELTEKST] ([REGELTEKST_ID]);
--- REGELTEKST (many-to-many junction, Connector_ID: 688)
+ALTER TABLE [kp_rgltkst_thm] ADD CONSTRAINT fk_kp_rgltkst_thm_1 FOREIGN KEY ([regeltekst_id]) REFERENCES [regeltekst] ([regeltekst_id]);
+-- regeltekst (many-to-many junction, Connector_ID: 11476)
 
-ALTER TABLE [KP_RGLTKST_THM] ADD CONSTRAINT FK_KP_RGLTKST_THM_2 FOREIGN KEY ([THEMA_ID]) REFERENCES [THEMA] ([THEMA_ID]);
--- THEMA (many-to-many junction, Connector_ID: 688)
+ALTER TABLE [kp_rgltkst_thm] ADD CONSTRAINT fk_kp_rgltkst_thm_2 FOREIGN KEY ([thema_id]) REFERENCES [thema] ([thema_id]);
+-- thema (many-to-many junction, Connector_ID: 11476)
 
-ALTER TABLE [THEMA] ADD CONSTRAINT FK_THEMA_SUBTHEMA FOREIGN KEY ([SUBTHEMA_THEMA_ID]) REFERENCES [THEMA] ([THEMA_ID]);
--- SUBTHEMA (0..1 to 0..*, Connector_ID: 657)
+ALTER TABLE [thema] ADD CONSTRAINT fk_thema_subthema FOREIGN KEY ([subthema_thema_id]) REFERENCES [thema] ([thema_id]);
+-- subthema (0..1 to 0..*, Connector_ID: 11445)
 
-ALTER TABLE [JURIDISCHE_REGEL] ADD CONSTRAINT FK_JURIDISCHE_REGEL_IS_OPGENOMEN_IN FOREIGN KEY ([IS_OPGENOMEN_IN_REGELTEKST_ID]) REFERENCES [REGELTEKST] ([REGELTEKST_ID]);
--- IS_OPGENOMEN_IN (1..* to 1, Connector_ID: 683)
+ALTER TABLE [juridische_regel] ADD CONSTRAINT fk_juridische_regel_is_opgenomen_in FOREIGN KEY ([is_opgenomen_in_regeltekst_id]) REFERENCES [regeltekst] ([regeltekst_id]);
+-- is_opgenomen_in (1..* to 1, Connector_ID: 11471)
 
-ALTER TABLE [REGELTEKST] ADD CONSTRAINT FK_REGELTEKST_IS_GERELATEERD FOREIGN KEY ([IS_GERELATEERD_REGELTEKST_ID]) REFERENCES [REGELTEKST] ([REGELTEKST_ID]);
--- IS_GERELATEERD (0..1 to 0..*, Connector_ID: 685)
+ALTER TABLE [regeltekst] ADD CONSTRAINT fk_regeltekst_is_gerelateerd FOREIGN KEY ([is_gerelateerd_regeltekst_id]) REFERENCES [regeltekst] ([regeltekst_id]);
+-- is_gerelateerd (0..1 to 0..*, Connector_ID: 11473)
 
-ALTER TABLE [REGELTEKST] ADD CONSTRAINT FK_REGELTEKST_WERKINGSGEBIED FOREIGN KEY ([WERKINGSGEBIED_REGELTEKST_ID]) REFERENCES [REGELTEKST] ([REGELTEKST_ID]);
--- WERKINGSGEBIED (0..1 to 0..*, Connector_ID: 687)
+ALTER TABLE [regeltekst] ADD CONSTRAINT fk_regeltekst_werkingsgebied FOREIGN KEY ([werkingsgebied_regeltekst_id]) REFERENCES [regeltekst] ([regeltekst_id]);
+-- werkingsgebied (0..1 to 0..*, Connector_ID: 11475)
 

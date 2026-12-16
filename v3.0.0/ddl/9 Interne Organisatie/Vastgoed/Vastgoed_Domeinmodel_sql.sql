@@ -1,231 +1,23 @@
-CREATE TABLE `INKOOPORDER` (
-    `INKOOPORDER_ID` INT PRIMARY KEY,
-    `ARTIKELCODE` VARCHAR(80),
-    `BETALINGMEERDEREJAREN` BOOLEAN,
-    `BETREFT` VARCHAR(255),
-    `DATUMEINDE` DATE,
-    `DATUMINGEDIEND` DATE,
-    `DATUMSTART` DATE,
-    `GERELATEERD_INKOOPORDER_ID` INT,
-    `GOEDERENCODE` VARCHAR(80),
-    `HOORT_BIJ_WERKBON_ID` INT,
-    `OMSCHRIJVING` VARCHAR(255),
-    `OORSPRONKELIJK_INKOOPORDER_ID` INT,
-    `ORDERNUMMER` VARCHAR(255),
-    `SALDO` VARCHAR(255),
-    `TOTAALNETTOBEDRAG` DECIMAL(10,2),
-    `WIJZEVANAANBESTEDEN` VARCHAR(255)
+CREATE TABLE `bouwdeel` (
+    `bouwdeel_id` INT PRIMARY KEY,
+    `bestaat_uit_vastgoedobject_id` INT,
+    `code` VARCHAR(40),
+    `omschrijving` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BOUWDEEL` (
-    `BOUWDEEL_ID` INT PRIMARY KEY,
-    `BESTAAT_UIT_BOUWDEELELEMENT_ID` INT,
-    `CODE` VARCHAR(255),
-    `OMSCHRIJVING` VARCHAR(80)
+CREATE TABLE `bouwdeelelement` (
+    `bouwdeelelement_id` INT PRIMARY KEY,
+    `bestaat_uit_bouwdeel_id` INT,
+    `code` VARCHAR(40),
+    `omschrijving` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ZAKELIJKRECHT_2335` (
-    `ZAKELIJKRECHT_2335_ID` INT PRIMARY KEY,
-    `AARDZAKELIJKRECHT` VARCHAR(255),
-    `DATUMEINDERECHT` DATE,
-    `DATUMINGANGRECHT` DATE,
-    `IDENTIFICATIEZAKELIJKRECHT` VARCHAR(255),
-    `IS_BELAST_MET_ZAKELIJKRECHT_2335_ID` INT,
-    `TOELICHTINGBEWAARDER` VARCHAR(100)
+CREATE TABLE `energielabel_gebouwen_enum` (
+    `energielabel_gebouwen_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BOUWDEELELEMENT` (
-    `BOUWDEELELEMENT_ID` INT PRIMARY KEY,
-    `CODE` VARCHAR(255),
-    `OMSCHRIJVING` VARCHAR(80)
-) ENGINE=InnoDB;
-
-CREATE TABLE `KOSTENPLAATS` (
-    `KOSTENPLAATS_ID` INT PRIMARY KEY,
-    `BTWCODE` VARCHAR(255),
-    `BTWOMSCHRIJVING` VARCHAR(80),
-    `HEEFT_VASTGOEDOBJECT_ID` INT,
-    `KOSTENPLAATSSOORTCODE` DECIMAL(10,2),
-    `KOSTENPLAATSSOORTOMSCHRIJVING` DECIMAL(10,2),
-    `KOSTENPLAATSTYPECODE` DECIMAL(10,2),
-    `KOSTENPLAATSTYPEOMSCHRIJVING` DECIMAL(10,2),
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` VARCHAR(200)
-) ENGINE=InnoDB;
-
-CREATE TABLE `HOOFDREKENING` (
-    `HOOFDREKENING_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(80),
-    `NUMMER` VARCHAR(255),
-    `OMSCHRIJVING` VARCHAR(200),
-    `PIAHOOFCATEGORIEOMSCHRIJVING` VARCHAR(80),
-    `PIAHOOFDCATEGORIECODE` VARCHAR(20),
-    `SUBCODE` VARCHAR(20),
-    `SUBCODEOMSCHRIJVING` VARCHAR(80),
-    `VALT_BINNEN_HOOFDREKENING_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `ZAKELIJKRECHT_917_ENUM` (
-    `ZAKELIJKRECHT_917_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `ZAKELIJKRECHT_917_ENUM` (`ZAKELIJKRECHT_917_ENUM_ID`, VALUE) VALUES
-    (1, 'EIGENDOM'),
-    (2, 'HUUR'),
-    (3, 'LEEG'),
-    (4, 'ONBEKEND'),
-    (5, 'PACHT'),
-    (6, 'RECHT_VAN_OPSTAL');
-
-CREATE TABLE `VASTGOEDOBJECT` (
-    `VASTGOEDOBJECT_ID` INT PRIMARY KEY,
-    `AANTALETAGES` INT,
-    `AANTALPARKEERPLAATSEN` INT,
-    `AANTALRIOLERINGEN` INT,
-    `ADRESAANDUIDING` VARCHAR(255),
-    `AFGEKOCHTEERFPACHT` BOOLEAN,
-    `AFGESPROKENCONDITIESCORE_ENUM_ID` INT,
-    `AFKOOPWAARDE` VARCHAR(255),
-    `ASBESTRAPPORTAGEAANWEZIG` BOOLEAN,
-    `BEDRAGAANKOOP` DECIMAL(10,2),
-    `BESTAAT_UIT_BOUWDEEL_ID` INT,
-    `BESTEMMINGSPLAN` VARCHAR(200),
-    `BETREFT_INSPECTIE_ID` INT,
-    `BOEKWAARDE` VARCHAR(255),
-    `BOUWJAAR` INT,
-    `BOUWWERK` VARCHAR(80),
-    `BOVENLIGGENDNIVEAU` VARCHAR(80),
-    `BOVENLIGGENDNIVEAUCODE` VARCHAR(20),
-    `BRUTOVLOEROPPERVLAKTE` INT,
-    `CO2UITSTOOT` INT,
-    `CONDITIESCORE_ENUM_ID` INT,
-    `DATUMAFSTOTEN` DATE,
-    `DATUMBEREKENINGOPPERVLAK` DATE,
-    `DATUMEIGENDOM` DATE,
-    `DATUMVERKOOP` DATE,
-    `DEELPORTEFEUILLE` VARCHAR(80),
-    `ENERGIEKOSTEN` DECIMAL(10,2),
-    `ENERGIELABEL_ENUM_ID` INT,
-    `ENERGIEVERBRUIK` INT,
-    `FISCALEWAARDE` VARCHAR(255),
-    `FOTO` VARCHAR(255),
-    `GEARCHIVEERD` BOOLEAN,
-    `HEEFT_VERHUURBAAR_EENHEID_ID` INT,
-    `HERBOUWWAARDE` VARCHAR(255),
-    `HOOFDSTUK` VARCHAR(80),
-    `IDENTIFICATIE` VARCHAR(80),
-    `JAARLAATSTERENOVATIE` VARCHAR(255),
-    `KOSTENPLAATS` DECIMAL(10,2),
-    `LOCATIE` VARCHAR(255),
-    `MARKTWAARDE` VARCHAR(255),
-    `MONUMENT` VARCHAR(255),
-    `NAAM` VARCHAR(80),
-    `OBJECTSTATUS` VARCHAR(255),
-    `OBJECTSTATUSCODE` VARCHAR(255),
-    `OBJECTTYPE` VARCHAR(80),
-    `OBJECTTYPECODE` VARCHAR(255),
-    `OMSCHRIJVING` VARCHAR(80),
-    `ONDERHOUDSCATEGORIE` VARCHAR(80),
-    `OPPERVLAKTEKANTOOR` INT,
-    `PORTEFEUILLE` VARCHAR(80),
-    `PORTEFEUILLECODE` VARCHAR(255),
-    `PROVINCIE` VARCHAR(255),
-    `TOELICHTING` TEXT,
-    `VERHUURBAARVLOEROPPERVLAK` INT,
-    `VERKOOPBAARHEID` VARCHAR(80),
-    `VERKOOPBEDRAG` DECIMAL(10,2),
-    `VERZEKERDEWAARDE` VARCHAR(255),
-    `WAARDEGROND` VARCHAR(255),
-    `WAARDEOPSTAL` VARCHAR(255),
-    `WIJK` VARCHAR(255),
-    `WOZWAARDE` VARCHAR(255)
-) ENGINE=InnoDB;
-
-CREATE TABLE `KP_INKPRDR_HFDRKNNG` (
-    `KP_INKPRDR_HFDRKNNG_ID` INT PRIMARY KEY,
-    `INKOOPORDER_ID` INT,
-    `HOOFDREKENING_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `MJOP_ITEM` (
-    `MJOP_ITEM_ID` INT PRIMARY KEY,
-    `BETREFT_BOUWDEELELEMENT_ID` INT,
-    `BETREFT_BOUWDEEL_ID` INT,
-    `BETREFT_VASTGOEDOBJECT_ID` INT,
-    `CODE` VARCHAR(255),
-    `DATUMEINDE` DATE,
-    `DATUMOPZEGGINGAANBIEDER` DATE,
-    `DATUMOPZEGGINGONTVANGER` DATE,
-    `DATUMSTART` DATE,
-    `KOSTEN` DECIMAL(10,2),
-    `OMSCHRIJVING` VARCHAR(80),
-    `OPZEGTERMIJNAANBIEDER` INT,
-    `OPZEGTERMIJNONTVANGER` INT,
-    `OP_BASIS_VAN_PRIJZENBOEKITEM_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `INSPECTIE` (
-    `INSPECTIE_ID` INT PRIMARY KEY,
-    `BEVINDINGEN` TEXT,
-    `DATUM` DATE,
-    `LEIDT_TOT_MJOP_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `KP_VSTGDBJCT_ZKLJK_RCHT` (
-    `KP_VSTGDBJCT_ZKLJK_RCHT_ID` INT PRIMARY KEY,
-    `VASTGOEDOBJECT_ID` INT,
-    `ZAKELIJK_RECHT_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `PRIJZENBOEKITEM` (
-    `PRIJZENBOEKITEM_ID` INT PRIMARY KEY,
-    `DATUMEINDEGELDIGHEID` DATE,
-    `DATUMSTART` DATE,
-    `PRIJS` DECIMAL(10,2),
-    `VERRICHTING` VARCHAR(80)
-) ENGINE=InnoDB;
-
-CREATE TABLE `KP_WRKBN_BWDL` (
-    `KP_WRKBN_BWDL_ID` INT PRIMARY KEY,
-    `WERKBON_ID` INT,
-    `BOUWDEEL_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `VASTGOED_CONTRACT` (
-    `VASTGOED_CONTRACT_ID` INT PRIMARY KEY,
-    `BESCHRIJVING` VARCHAR(200),
-    `DATUMEINDE` DATE,
-    `DATUMSTART` DATE,
-    `HEEFT_RECHTSPERSOON_ID` INT,
-    `IDENTIFICATIE` VARCHAR(80),
-    `MAANDBEDRAG` DECIMAL(10,2),
-    `OPZEGTERMIJN` VARCHAR(80),
-    `STATUS` VARCHAR(80),
-    `TYPE` VARCHAR(80)
-) ENGINE=InnoDB;
-
-CREATE TABLE `MJOP` (
-    `MJOP_ID` INT PRIMARY KEY,
-    `BESTAAT_UIT_MJOP_ITEM_ID` INT,
-    `BETREFT_VASTGOEDOBJECT_ID` INT,
-    `DATUM` DATE,
-    `GEREALISEERD_DOOR_WERKBON_ID` INT,
-    `OMSCHRIJVING` TEXT
-) ENGINE=InnoDB;
-
-CREATE TABLE `KP_WRKBN_BWDLLMNT` (
-    `KP_WRKBN_BWDLLMNT_ID` INT PRIMARY KEY,
-    `WERKBON_ID` INT,
-    `BOUWDEELELEMENT_ID` INT
-) ENGINE=InnoDB;
-
-CREATE TABLE `ENERGIELABEL_GEBOUWEN_ENUM` (
-    `ENERGIELABEL_GEBOUWEN_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `ENERGIELABEL_GEBOUWEN_ENUM` (`ENERGIELABEL_GEBOUWEN_ENUM_ID`, VALUE) VALUES
+INSERT INTO `energielabel_gebouwen_enum` (`energielabel_gebouwen_enum_id`, value) VALUES
     (1, 'A'),
     (2, 'A_'),
     (3, 'A_'),
@@ -238,59 +30,124 @@ INSERT INTO `ENERGIELABEL_GEBOUWEN_ENUM` (`ENERGIELABEL_GEBOUWEN_ENUM_ID`, VALUE
     (10, 'LEEG'),
     (11, 'ONBEKEND');
 
-CREATE TABLE `ZAKELIJK_RECHT` (
-    `ZAKELIJKRECHT_2335_ID` INT PRIMARY KEY,
-    `DATUMEINDE` DATE,
-    `DATUMSTART` DATE,
-    `HEEFT_KOSTENPLAATS_ID` INT,
-    `KOSTEN` DECIMAL(10,2),
-    `SOORT_ENUM_ID` INT
+CREATE TABLE `hoofdrekening` (
+    `hoofdrekening_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80),
+    `nummer` VARCHAR(8),
+    `omschrijving` VARCHAR(200),
+    `pia_hoofcategorie_omschrijving` VARCHAR(80),
+    `pia_hoofdcategorie_code` VARCHAR(20),
+    `subcode` VARCHAR(20),
+    `subcode_omschrijving` VARCHAR(80),
+    `valt_binnen_hoofdrekening_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `WERKBON` (
-    `WERKBON_ID` INT PRIMARY KEY,
-    `BETREFT_VASTGOEDOBJECT_ID` INT
+CREATE TABLE `inkooporder` (
+    `inkooporder_id` INT PRIMARY KEY,
+    `artikelcode` VARCHAR(80),
+    `betaling_meerdere_jaren` BOOLEAN,
+    `betreft` VARCHAR(40),
+    `datum_einde` DATE,
+    `datum_ingediend` DATE,
+    `datum_start` DATE,
+    `gerelateerd_inkooporder_id` INT,
+    `goederencode` VARCHAR(80),
+    `omschrijving` VARCHAR(140),
+    `oorspronkelijk_inkooporder_id` INT,
+    `ordernummer` VARCHAR(8),
+    `saldo` DECIMAL(10,2),
+    `totaal_netto_bedrag` DECIMAL(10,2),
+    `wijze_van_aanbesteden` VARCHAR(40)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `RECHTSPERSOON` (
-    `RECHTSPERSOON_ID` INT PRIMARY KEY,
-    `ADRESBINNENLAND` VARCHAR(255),
-    `ADRESBUITENLAND` VARCHAR(255),
-    `ADRESCORRESPONDENTIE` VARCHAR(100),
-    `EMAILADRES` VARCHAR(80),
-    `FAXNUMMER` VARCHAR(20),
-    `IDENTIFICATIE` VARCHAR(255),
-    `KVKNUMMER` VARCHAR(20),
-    `NAAM` VARCHAR(200),
-    `RECHTSVORM` VARCHAR(100),
-    `REKENINGNUMMER` VARCHAR(255),
-    `TELEFOONNUMMER` VARCHAR(20)
+CREATE TABLE `inspectie` (
+    `inspectie_id` INT PRIMARY KEY,
+    `betreft_vastgoedobject_id` INT,
+    `bevindingen` TEXT,
+    `datum` DATE,
+    `leidt_tot_mjop_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VERHUURBAAR_EENHEID` (
-    `VERHUURBAAR_EENHEID_ID` INT PRIMARY KEY,
-    `ADRES` VARCHAR(255),
-    `AFMETING` INT,
-    `BEZETTING` INT,
-    `DATUMEINDE` DATE,
-    `DATUMSTART` DATE,
-    `DATUMWERKELIJKBEGIN` DATE,
-    `DATUMWERKELIJKEINDE` DATE,
-    `HUURPRIJS` DECIMAL(10,2),
-    `IDENTIFICATIE` VARCHAR(80),
-    `NAAM` VARCHAR(80),
-    `NETTOOMTREK` INT,
-    `NETTOOPPERVLAK` INT,
-    `OPMERKINGEN` TEXT,
-    `TYPE` VARCHAR(80)
+CREATE TABLE `kostenplaats` (
+    `kostenplaats_id` INT PRIMARY KEY,
+    `btw_code` VARCHAR(40),
+    `btw_omschrijving` VARCHAR(80),
+    `indicatie_hulpkostenplaats` BOOLEAN,
+    `kostenplaatssoort_code` VARCHAR(20),
+    `kostenplaatssoort_omschrijving` VARCHAR(80),
+    `kostenplaatstype_code` VARCHAR(20),
+    `kostenplaatstype_omschrijving` VARCHAR(80),
+    `naam` VARCHAR(80),
+    `omschrijving` VARCHAR(200)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `NEN2767_CONDITIESCORE_ENUM` (
-    `NEN2767_CONDITIESCORE_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE `kp_hfdrknng_kstnplts` (
+    `kp_hfdrknng_kstnplts_id` INT PRIMARY KEY,
+    `hoofdrekening_id` INT,
+    `kostenplaats_id` INT
 ) ENGINE=InnoDB;
 
-INSERT INTO `NEN2767_CONDITIESCORE_ENUM` (`NEN2767_CONDITIESCORE_ENUM_ID`, VALUE) VALUES
+CREATE TABLE `kp_inkprdr_hfdrknng` (
+    `kp_inkprdr_hfdrknng_id` INT PRIMARY KEY,
+    `inkooporder_id` INT,
+    `hoofdrekening_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `kp_kstnplts_inkprdr` (
+    `kp_kstnplts_inkprdr_id` INT PRIMARY KEY,
+    `kostenplaats_id` INT,
+    `inkooporder_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `kp_vstgdbjct_zkljk_rcht` (
+    `kp_vstgdbjct_zkljk_rcht_id` INT PRIMARY KEY,
+    `vastgoedobject_id` INT,
+    `zakelijk_recht_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `kp_wrkbn_bwdl` (
+    `kp_wrkbn_bwdl_id` INT PRIMARY KEY,
+    `werkbon_id` INT,
+    `bouwdeel_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `kp_wrkbn_bwdllmnt` (
+    `kp_wrkbn_bwdllmnt_id` INT PRIMARY KEY,
+    `werkbon_id` INT,
+    `bouwdeelelement_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `mjop` (
+    `mjop_id` INT PRIMARY KEY,
+    `betreft_vastgoedobject_id` INT,
+    `datum` DATE,
+    `omschrijving` TEXT
+) ENGINE=InnoDB;
+
+CREATE TABLE `mjop_item` (
+    `mjop_item_id` INT PRIMARY KEY,
+    `bestaat_uit_mjop_id` INT,
+    `betreft_bouwdeelelement_id` INT,
+    `betreft_bouwdeel_id` INT,
+    `betreft_vastgoedobject_id` INT,
+    `code` VARCHAR(40),
+    `datum_einde` DATE,
+    `datum_opzegging_aanbieder` DATE,
+    `datum_opzegging_ontvanger` DATE,
+    `datum_start` DATE,
+    `kosten` DECIMAL(10,2),
+    `omschrijving` VARCHAR(80),
+    `opzegtermijn_aanbieder` INT,
+    `opzegtermijn_ontvanger` INT,
+    `op_basis_van_prijzenboekitem_id` INT
+) ENGINE=InnoDB;
+
+CREATE TABLE `nen2767_conditiescore_enum` (
+    `nen2767_conditiescore_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
+
+INSERT INTO `nen2767_conditiescore_enum` (`nen2767_conditiescore_enum_id`, value) VALUES
     (1, '1'),
     (2, '2'),
     (3, '3'),
@@ -300,129 +157,273 @@ INSERT INTO `NEN2767_CONDITIESCORE_ENUM` (`NEN2767_CONDITIESCORE_ENUM_ID`, VALUE
     (7, 'LEEG'),
     (8, 'ONBEKEND');
 
-CREATE TABLE `KP_HFDRKNNG_KSTNPLTS` (
-    `KP_HFDRKNNG_KSTNPLTS_ID` INT PRIMARY KEY,
-    `HOOFDREKENING_ID` INT,
-    `KOSTENPLAATS_ID` INT
+CREATE TABLE `prijzenboekitem` (
+    `prijzenboekitem_id` INT PRIMARY KEY,
+    `datum_einde_geldigheid` DATE,
+    `datum_start` DATE,
+    `prijs` DECIMAL(10,2),
+    `verrichting` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_KSTNPLTS_INKPRDR` (
-    `KP_KSTNPLTS_INKPRDR_ID` INT PRIMARY KEY,
-    `KOSTENPLAATS_ID` INT,
-    `INKOOPORDER_ID` INT
+CREATE TABLE `rechtspersoon` (
+    `rechtspersoon_id` INT PRIMARY KEY,
+    `adres_binnenland` VARCHAR(255),
+    `adres_buitenland` VARCHAR(149),
+    `adres_correspondentie` VARCHAR(100),
+    `emailadres` VARCHAR(80),
+    `faxnummer` VARCHAR(20),
+    `identificatie` VARCHAR(17),
+    `kvk_nummer` VARCHAR(20),
+    `naam` VARCHAR(200),
+    `rechtsvorm` VARCHAR(100),
+    `rekeningnummer` VARCHAR(34),
+    `telefoonnummer` VARCHAR(20)
 ) ENGINE=InnoDB;
 
-ALTER TABLE `ZAKELIJK_RECHT` ADD CONSTRAINT FK_ZAKELIJK_RECHT_GEN_ZAKELIJKRECHT_2335 FOREIGN KEY (`ZAKELIJKRECHT_2335_ID`) REFERENCES `ZAKELIJKRECHT_2335` (`ZAKELIJKRECHT_2335_ID`);
--- Generalization to ZAKELIJKRECHT_2335
+CREATE TABLE `vastgoedobject` (
+    `vastgoedobject_id` INT PRIMARY KEY,
+    `aantal_etages` INT,
+    `aantal_parkeerplaatsen` INT,
+    `aantal_rioleringen` INT,
+    `adresaanduiding` VARCHAR(255),
+    `afgekochte_erfpacht` BOOLEAN,
+    `afgesproken_conditiescore_enum_id` INT,
+    `afkoopwaarde` DECIMAL(10,2),
+    `asbestrapportage_aanwezig` BOOLEAN,
+    `bedrag_aankoop` DECIMAL(10,2),
+    `bestemmingsplan` VARCHAR(200),
+    `boekwaarde` DECIMAL(10,2),
+    `bouwjaar` INT,
+    `bouwwerk` VARCHAR(80),
+    `bovenliggend_niveau` VARCHAR(80),
+    `bovenliggend_niveaucode` VARCHAR(20),
+    `bruto_vloeroppervlakte` INT,
+    `co2_uitstoot` INT,
+    `conditiescore_enum_id` INT,
+    `datum_afstoten` DATE,
+    `datum_berekening_oppervlak` DATE,
+    `datum_eigendom` DATE,
+    `datum_verkoop` DATE,
+    `deelportefeuille` VARCHAR(80),
+    `energiekosten` DECIMAL(10,2),
+    `energielabel_enum_id` INT,
+    `energieverbruik` INT,
+    `fiscale_waarde` DECIMAL(10,2),
+    `foto` LONGBLOB,
+    `gearchiveerd` BOOLEAN,
+    `heeft_kostenplaats_id` INT,
+    `herbouwwaarde` DECIMAL(10,2),
+    `hoofdstuk` VARCHAR(80),
+    `identificatie` VARCHAR(80),
+    `jaar_laatste_renovatie` INT,
+    `kostenplaats` VARCHAR(80),
+    `locatie` GEOMETRY,
+    `marktwaarde` DECIMAL(10,2),
+    `monument` VARCHAR(255),
+    `naam` VARCHAR(80),
+    `objectstatus` VARCHAR(40),
+    `objectstatuscode` VARCHAR(40),
+    `objecttype` VARCHAR(80),
+    `objecttypecode` VARCHAR(40),
+    `omschrijving` VARCHAR(80),
+    `onderhoudscategorie` VARCHAR(80),
+    `oppervlakte_kantoor` INT,
+    `portefeuille` VARCHAR(80),
+    `portefeuillecode` VARCHAR(40),
+    `provincie` VARCHAR(255),
+    `toelichting` TEXT,
+    `verhuurbaar_vloeroppervlak` INT,
+    `verkoopbaarheid` VARCHAR(80),
+    `verkoopbedrag` DECIMAL(10,2),
+    `verzekerde_waarde` DECIMAL(10,2),
+    `waarde_grond` DECIMAL(10,2),
+    `waarde_opstal` DECIMAL(10,2),
+    `wijk` VARCHAR(255),
+    `woz_waarde` DECIMAL(10,2)
+) ENGINE=InnoDB;
 
-ALTER TABLE `KP_KSTNPLTS_INKPRDR` ADD CONSTRAINT FK_KP_KSTNPLTS_INKPRDR_1 FOREIGN KEY (`KOSTENPLAATS_ID`) REFERENCES `KOSTENPLAATS` (`KOSTENPLAATS_ID`);
--- KOSTENPLAATS (many-to-many junction, Connector_ID: 492)
+CREATE TABLE `vastgoed_contract` (
+    `vastgoed_contract_id` INT PRIMARY KEY,
+    `beschrijving` VARCHAR(200),
+    `datum_einde` DATE,
+    `datum_start` DATE,
+    `heeft_rechtspersoon_id` INT,
+    `identificatie` VARCHAR(80),
+    `maandbedrag` DECIMAL(10,2),
+    `opzegtermijn` VARCHAR(80),
+    `status` VARCHAR(80),
+    `type` VARCHAR(80)
+) ENGINE=InnoDB;
 
-ALTER TABLE `KP_KSTNPLTS_INKPRDR` ADD CONSTRAINT FK_KP_KSTNPLTS_INKPRDR_2 FOREIGN KEY (`INKOOPORDER_ID`) REFERENCES `INKOOPORDER` (`INKOOPORDER_ID`);
--- INKOOPORDER (many-to-many junction, Connector_ID: 492)
+CREATE TABLE `verhuurbaar_eenheid` (
+    `verhuurbaar_eenheid_id` INT PRIMARY KEY,
+    `adres` VARCHAR(350),
+    `afmeting` INT,
+    `bezetting` INT,
+    `datum_einde` DATE,
+    `datum_start` DATE,
+    `datum_werkelijk_begin` DATE,
+    `datum_werkelijk_einde` DATE,
+    `heeft_vastgoedobject_id` INT,
+    `huurprijs` DECIMAL(10,2),
+    `identificatie` VARCHAR(80),
+    `naam` VARCHAR(80),
+    `netto_omtrek` INT,
+    `netto_oppervlak` INT,
+    `opmerkingen` TEXT,
+    `type` VARCHAR(80)
+) ENGINE=InnoDB;
 
-ALTER TABLE `KP_INKPRDR_HFDRKNNG` ADD CONSTRAINT FK_KP_INKPRDR_HFDRKNNG_1 FOREIGN KEY (`INKOOPORDER_ID`) REFERENCES `INKOOPORDER` (`INKOOPORDER_ID`);
--- INKOOPORDER (many-to-many junction, Connector_ID: 499)
+CREATE TABLE `werkbon` (
+    `werkbon_id` INT PRIMARY KEY,
+    `betreft_vastgoedobject_id` INT,
+    `gerealiseerd_door_mjop_id` INT,
+    `hoort_bij_inkooporder_id` INT
+) ENGINE=InnoDB;
 
-ALTER TABLE `KP_INKPRDR_HFDRKNNG` ADD CONSTRAINT FK_KP_INKPRDR_HFDRKNNG_2 FOREIGN KEY (`HOOFDREKENING_ID`) REFERENCES `HOOFDREKENING` (`HOOFDREKENING_ID`);
--- HOOFDREKENING (many-to-many junction, Connector_ID: 499)
+CREATE TABLE `zakelijk_recht_14195_enum` (
+    `zakelijk_recht_14195_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
+) ENGINE=InnoDB;
 
-ALTER TABLE `KP_HFDRKNNG_KSTNPLTS` ADD CONSTRAINT FK_KP_HFDRKNNG_KSTNPLTS_1 FOREIGN KEY (`HOOFDREKENING_ID`) REFERENCES `HOOFDREKENING` (`HOOFDREKENING_ID`);
--- HOOFDREKENING (many-to-many junction, Connector_ID: 505)
+INSERT INTO `zakelijk_recht_14195_enum` (`zakelijk_recht_14195_enum_id`, value) VALUES
+    (1, 'EIGENDOM'),
+    (2, 'HUUR'),
+    (3, 'LEEG'),
+    (4, 'ONBEKEND'),
+    (5, 'PACHT'),
+    (6, 'RECHT_VAN_OPSTAL');
 
-ALTER TABLE `KP_HFDRKNNG_KSTNPLTS` ADD CONSTRAINT FK_KP_HFDRKNNG_KSTNPLTS_2 FOREIGN KEY (`KOSTENPLAATS_ID`) REFERENCES `KOSTENPLAATS` (`KOSTENPLAATS_ID`);
--- KOSTENPLAATS (many-to-many junction, Connector_ID: 505)
+CREATE TABLE `zakelijk_recht_14551` (
+    `zakelijk_recht_14551_id` INT PRIMARY KEY,
+    `aard_zakelijk_recht` VARCHAR(255),
+    `datum_einde_recht` DATE,
+    `datum_ingang_recht` DATE,
+    `identificatie_zakelijk_recht` VARCHAR(255),
+    `is_belast_met_zakelijk_recht_14551_id` INT,
+    `toelichting_bewaarder` VARCHAR(100)
+) ENGINE=InnoDB;
 
-ALTER TABLE `KP_VSTGDBJCT_ZKLJK_RCHT` ADD CONSTRAINT FK_KP_VSTGDBJCT_ZKLJK_RCHT_1 FOREIGN KEY (`VASTGOEDOBJECT_ID`) REFERENCES `VASTGOEDOBJECT` (`VASTGOEDOBJECT_ID`);
--- VASTGOEDOBJECT (many-to-many junction, Connector_ID: 544)
+CREATE TABLE `zakelijk_recht` (
+    `zakelijk_recht_14551_id` INT PRIMARY KEY,
+    `datum_einde` DATE,
+    `datum_start` DATE,
+    `heeft_kostenplaats_id` INT,
+    `kosten` DECIMAL(10,2),
+    `soort_enum_id` INT
+) ENGINE=InnoDB;
 
-ALTER TABLE `KP_VSTGDBJCT_ZKLJK_RCHT` ADD CONSTRAINT FK_KP_VSTGDBJCT_ZKLJK_RCHT_2 FOREIGN KEY (`ZAKELIJK_RECHT_ID`) REFERENCES `ZAKELIJK_RECHT` (`ZAKELIJKRECHT_2335_ID`);
--- ZAKELIJK_RECHT (many-to-many junction, Connector_ID: 544)
+ALTER TABLE `zakelijk_recht` ADD CONSTRAINT fk_zakelijk_recht_gen_zakelijk_recht_14551 FOREIGN KEY (`zakelijk_recht_14551_id`) REFERENCES `zakelijk_recht_14551` (`zakelijk_recht_14551_id`);
+-- Generalization to zakelijk_recht_14551
 
-ALTER TABLE `KP_WRKBN_BWDLLMNT` ADD CONSTRAINT FK_KP_WRKBN_BWDLLMNT_1 FOREIGN KEY (`WERKBON_ID`) REFERENCES `WERKBON` (`WERKBON_ID`);
--- WERKBON (many-to-many junction, Connector_ID: 580)
+ALTER TABLE `kp_kstnplts_inkprdr` ADD CONSTRAINT fk_kp_kstnplts_inkprdr_1 FOREIGN KEY (`kostenplaats_id`) REFERENCES `kostenplaats` (`kostenplaats_id`);
+-- kostenplaats (many-to-many junction, Connector_ID: 11280)
 
-ALTER TABLE `KP_WRKBN_BWDLLMNT` ADD CONSTRAINT FK_KP_WRKBN_BWDLLMNT_2 FOREIGN KEY (`BOUWDEELELEMENT_ID`) REFERENCES `BOUWDEELELEMENT` (`BOUWDEELELEMENT_ID`);
--- BOUWDEELELEMENT (many-to-many junction, Connector_ID: 580)
+ALTER TABLE `kp_kstnplts_inkprdr` ADD CONSTRAINT fk_kp_kstnplts_inkprdr_2 FOREIGN KEY (`inkooporder_id`) REFERENCES `inkooporder` (`inkooporder_id`);
+-- inkooporder (many-to-many junction, Connector_ID: 11280)
 
-ALTER TABLE `KP_WRKBN_BWDL` ADD CONSTRAINT FK_KP_WRKBN_BWDL_1 FOREIGN KEY (`WERKBON_ID`) REFERENCES `WERKBON` (`WERKBON_ID`);
--- WERKBON (many-to-many junction, Connector_ID: 582)
+ALTER TABLE `kp_inkprdr_hfdrknng` ADD CONSTRAINT fk_kp_inkprdr_hfdrknng_1 FOREIGN KEY (`inkooporder_id`) REFERENCES `inkooporder` (`inkooporder_id`);
+-- inkooporder (many-to-many junction, Connector_ID: 11287)
 
-ALTER TABLE `KP_WRKBN_BWDL` ADD CONSTRAINT FK_KP_WRKBN_BWDL_2 FOREIGN KEY (`BOUWDEEL_ID`) REFERENCES `BOUWDEEL` (`BOUWDEEL_ID`);
--- BOUWDEEL (many-to-many junction, Connector_ID: 582)
+ALTER TABLE `kp_inkprdr_hfdrknng` ADD CONSTRAINT fk_kp_inkprdr_hfdrknng_2 FOREIGN KEY (`hoofdrekening_id`) REFERENCES `hoofdrekening` (`hoofdrekening_id`);
+-- hoofdrekening (many-to-many junction, Connector_ID: 11287)
 
-ALTER TABLE `INKOOPORDER` ADD CONSTRAINT FK_INKOOPORDER_OORSPRONKELIJK FOREIGN KEY (`OORSPRONKELIJK_INKOOPORDER_ID`) REFERENCES `INKOOPORDER` (`INKOOPORDER_ID`);
--- OORSPRONKELIJK (0..1 to 0..1, Connector_ID: 493)
+ALTER TABLE `kp_hfdrknng_kstnplts` ADD CONSTRAINT fk_kp_hfdrknng_kstnplts_1 FOREIGN KEY (`hoofdrekening_id`) REFERENCES `hoofdrekening` (`hoofdrekening_id`);
+-- hoofdrekening (many-to-many junction, Connector_ID: 11293)
 
-ALTER TABLE `INKOOPORDER` ADD CONSTRAINT FK_INKOOPORDER_GERELATEERD FOREIGN KEY (`GERELATEERD_INKOOPORDER_ID`) REFERENCES `INKOOPORDER` (`INKOOPORDER_ID`);
--- GERELATEERD (0..1 to 0..*, Connector_ID: 494)
+ALTER TABLE `kp_hfdrknng_kstnplts` ADD CONSTRAINT fk_kp_hfdrknng_kstnplts_2 FOREIGN KEY (`kostenplaats_id`) REFERENCES `kostenplaats` (`kostenplaats_id`);
+-- kostenplaats (many-to-many junction, Connector_ID: 11293)
 
-ALTER TABLE `HOOFDREKENING` ADD CONSTRAINT FK_HOOFDREKENING_VALT_BINNEN FOREIGN KEY (`VALT_BINNEN_HOOFDREKENING_ID`) REFERENCES `HOOFDREKENING` (`HOOFDREKENING_ID`);
--- VALT_BINNEN (1 to 0..*, Connector_ID: 504)
+ALTER TABLE `kp_vstgdbjct_zkljk_rcht` ADD CONSTRAINT fk_kp_vstgdbjct_zkljk_rcht_1 FOREIGN KEY (`vastgoedobject_id`) REFERENCES `vastgoedobject` (`vastgoedobject_id`);
+-- vastgoedobject (many-to-many junction, Connector_ID: 11332)
 
-ALTER TABLE `ZAKELIJK_RECHT` ADD CONSTRAINT FK_ZAKELIJK_RECHT_HEEFT FOREIGN KEY (`HEEFT_KOSTENPLAATS_ID`) REFERENCES `KOSTENPLAATS` (`KOSTENPLAATS_ID`);
--- HEEFT (0..* to 1, Connector_ID: 534)
+ALTER TABLE `kp_vstgdbjct_zkljk_rcht` ADD CONSTRAINT fk_kp_vstgdbjct_zkljk_rcht_2 FOREIGN KEY (`zakelijk_recht_id`) REFERENCES `zakelijk_recht` (`zakelijk_recht_14551_id`);
+-- zakelijk_recht (many-to-many junction, Connector_ID: 11332)
 
-ALTER TABLE `INKOOPORDER` ADD CONSTRAINT FK_INKOOPORDER_HOORT_BIJ FOREIGN KEY (`HOORT_BIJ_WERKBON_ID`) REFERENCES `WERKBON` (`WERKBON_ID`);
--- HOORT_BIJ (1 to 0..*, Connector_ID: 539)
+ALTER TABLE `kp_wrkbn_bwdllmnt` ADD CONSTRAINT fk_kp_wrkbn_bwdllmnt_1 FOREIGN KEY (`werkbon_id`) REFERENCES `werkbon` (`werkbon_id`);
+-- werkbon (many-to-many junction, Connector_ID: 11368)
 
-ALTER TABLE `KOSTENPLAATS` ADD CONSTRAINT FK_KOSTENPLAATS_HEEFT FOREIGN KEY (`HEEFT_VASTGOEDOBJECT_ID`) REFERENCES `VASTGOEDOBJECT` (`VASTGOEDOBJECT_ID`);
--- HEEFT (1 to 0..*, Connector_ID: 540)
+ALTER TABLE `kp_wrkbn_bwdllmnt` ADD CONSTRAINT fk_kp_wrkbn_bwdllmnt_2 FOREIGN KEY (`bouwdeelelement_id`) REFERENCES `bouwdeelelement` (`bouwdeelelement_id`);
+-- bouwdeelelement (many-to-many junction, Connector_ID: 11368)
 
-ALTER TABLE `WERKBON` ADD CONSTRAINT FK_WERKBON_BETREFT FOREIGN KEY (`BETREFT_VASTGOEDOBJECT_ID`) REFERENCES `VASTGOEDOBJECT` (`VASTGOEDOBJECT_ID`);
--- BETREFT (0..* to 1, Connector_ID: 542)
+ALTER TABLE `kp_wrkbn_bwdl` ADD CONSTRAINT fk_kp_wrkbn_bwdl_1 FOREIGN KEY (`werkbon_id`) REFERENCES `werkbon` (`werkbon_id`);
+-- werkbon (many-to-many junction, Connector_ID: 11370)
 
-ALTER TABLE `VASTGOEDOBJECT` ADD CONSTRAINT FK_VASTGOEDOBJECT_HEEFT FOREIGN KEY (`HEEFT_VERHUURBAAR_EENHEID_ID`) REFERENCES `VERHUURBAAR_EENHEID` (`VERHUURBAAR_EENHEID_ID`);
--- HEEFT (1 to 0..*, Connector_ID: 547)
+ALTER TABLE `kp_wrkbn_bwdl` ADD CONSTRAINT fk_kp_wrkbn_bwdl_2 FOREIGN KEY (`bouwdeel_id`) REFERENCES `bouwdeel` (`bouwdeel_id`);
+-- bouwdeel (many-to-many junction, Connector_ID: 11370)
 
-ALTER TABLE `VASTGOED_CONTRACT` ADD CONSTRAINT FK_VASTGOED_CONTRACT_HEEFT FOREIGN KEY (`HEEFT_RECHTSPERSOON_ID`) REFERENCES `RECHTSPERSOON` (`RECHTSPERSOON_ID`);
--- HEEFT (0..* to 1, Connector_ID: 552)
+ALTER TABLE `zakelijk_recht_14551` ADD CONSTRAINT fk_zakelijk_recht_14551_is_belast_met FOREIGN KEY (`is_belast_met_zakelijk_recht_14551_id`) REFERENCES `zakelijk_recht_14551` (`zakelijk_recht_14551_id`);
+-- is_belast_met (0..1 to 0..*, Connector_ID: 10901)
 
-ALTER TABLE `MJOP_ITEM` ADD CONSTRAINT FK_MJOP_ITEM_BETREFT FOREIGN KEY (`BETREFT_VASTGOEDOBJECT_ID`) REFERENCES `VASTGOEDOBJECT` (`VASTGOEDOBJECT_ID`);
--- BETREFT (0..* to 1, Connector_ID: 558)
+ALTER TABLE `inkooporder` ADD CONSTRAINT fk_inkooporder_oorspronkelijk FOREIGN KEY (`oorspronkelijk_inkooporder_id`) REFERENCES `inkooporder` (`inkooporder_id`);
+-- oorspronkelijk (0..1 to 0..1, Connector_ID: 11281)
 
-ALTER TABLE `MJOP_ITEM` ADD CONSTRAINT FK_MJOP_ITEM_OP_BASIS_VAN FOREIGN KEY (`OP_BASIS_VAN_PRIJZENBOEKITEM_ID`) REFERENCES `PRIJZENBOEKITEM` (`PRIJZENBOEKITEM_ID`);
--- OP_BASIS_VAN (0..* to 1, Connector_ID: 559)
+ALTER TABLE `inkooporder` ADD CONSTRAINT fk_inkooporder_gerelateerd FOREIGN KEY (`gerelateerd_inkooporder_id`) REFERENCES `inkooporder` (`inkooporder_id`);
+-- gerelateerd (0..1 to 0..*, Connector_ID: 11282)
 
-ALTER TABLE `MJOP` ADD CONSTRAINT FK_MJOP_GEREALISEERD_DOOR FOREIGN KEY (`GEREALISEERD_DOOR_WERKBON_ID`) REFERENCES `WERKBON` (`WERKBON_ID`);
--- GEREALISEERD_DOOR (1 to 0..*, Connector_ID: 560)
+ALTER TABLE `hoofdrekening` ADD CONSTRAINT fk_hoofdrekening_valt_binnen FOREIGN KEY (`valt_binnen_hoofdrekening_id`) REFERENCES `hoofdrekening` (`hoofdrekening_id`);
+-- valt_binnen (1 to 0..*, Connector_ID: 11292)
 
-ALTER TABLE `MJOP` ADD CONSTRAINT FK_MJOP_BETREFT FOREIGN KEY (`BETREFT_VASTGOEDOBJECT_ID`) REFERENCES `VASTGOEDOBJECT` (`VASTGOEDOBJECT_ID`);
--- BETREFT (0..* to 1, Connector_ID: 561)
+ALTER TABLE `zakelijk_recht` ADD CONSTRAINT fk_zakelijk_recht_heeft FOREIGN KEY (`heeft_kostenplaats_id`) REFERENCES `kostenplaats` (`kostenplaats_id`);
+-- heeft (0..* to 1, Connector_ID: 11322)
 
-ALTER TABLE `MJOP` ADD CONSTRAINT FK_MJOP_BESTAAT_UIT FOREIGN KEY (`BESTAAT_UIT_MJOP_ITEM_ID`) REFERENCES `MJOP_ITEM` (`MJOP_ITEM_ID`);
--- BESTAAT_UIT (1 to 0..*, Connector_ID: 562)
+ALTER TABLE `werkbon` ADD CONSTRAINT fk_werkbon_hoort_bij FOREIGN KEY (`hoort_bij_inkooporder_id`) REFERENCES `inkooporder` (`inkooporder_id`);
+-- hoort_bij (1 to 0..*, Connector_ID: 11327)
 
-ALTER TABLE `VASTGOEDOBJECT` ADD CONSTRAINT FK_VASTGOEDOBJECT_BETREFT FOREIGN KEY (`BETREFT_INSPECTIE_ID`) REFERENCES `INSPECTIE` (`INSPECTIE_ID`);
--- BETREFT (1 to 0..*, Connector_ID: 571)
+ALTER TABLE `vastgoedobject` ADD CONSTRAINT fk_vastgoedobject_heeft FOREIGN KEY (`heeft_kostenplaats_id`) REFERENCES `kostenplaats` (`kostenplaats_id`);
+-- heeft (1 to 0..*, Connector_ID: 11328)
 
-ALTER TABLE `INSPECTIE` ADD CONSTRAINT FK_INSPECTIE_LEIDT_TOT FOREIGN KEY (`LEIDT_TOT_MJOP_ID`) REFERENCES `MJOP` (`MJOP_ID`);
--- LEIDT_TOT (0..1 to 0..1, Connector_ID: 572)
+ALTER TABLE `werkbon` ADD CONSTRAINT fk_werkbon_betreft FOREIGN KEY (`betreft_vastgoedobject_id`) REFERENCES `vastgoedobject` (`vastgoedobject_id`);
+-- betreft (0..* to 1, Connector_ID: 11330)
 
-ALTER TABLE `MJOP_ITEM` ADD CONSTRAINT FK_MJOP_ITEM_BETREFT_2 FOREIGN KEY (`BETREFT_BOUWDEELELEMENT_ID`) REFERENCES `BOUWDEELELEMENT` (`BOUWDEELELEMENT_ID`);
--- BETREFT (0..* to 0..1, Connector_ID: 579)
+ALTER TABLE `verhuurbaar_eenheid` ADD CONSTRAINT fk_verhuurbaar_eenheid_heeft FOREIGN KEY (`heeft_vastgoedobject_id`) REFERENCES `vastgoedobject` (`vastgoedobject_id`);
+-- heeft (1 to 0..*, Connector_ID: 11335)
 
-ALTER TABLE `MJOP_ITEM` ADD CONSTRAINT FK_MJOP_ITEM_BETREFT_3 FOREIGN KEY (`BETREFT_BOUWDEEL_ID`) REFERENCES `BOUWDEEL` (`BOUWDEEL_ID`);
--- BETREFT (0..* to 0..1, Connector_ID: 581)
+ALTER TABLE `vastgoed_contract` ADD CONSTRAINT fk_vastgoed_contract_heeft FOREIGN KEY (`heeft_rechtspersoon_id`) REFERENCES `rechtspersoon` (`rechtspersoon_id`);
+-- heeft (0..* to 1, Connector_ID: 11340)
 
-ALTER TABLE `VASTGOEDOBJECT` ADD CONSTRAINT FK_VASTGOEDOBJECT_BESTAAT_UIT FOREIGN KEY (`BESTAAT_UIT_BOUWDEEL_ID`) REFERENCES `BOUWDEEL` (`BOUWDEEL_ID`);
--- BESTAAT_UIT (1 to 0..*, Connector_ID: 583)
+ALTER TABLE `mjop_item` ADD CONSTRAINT fk_mjop_item_betreft FOREIGN KEY (`betreft_vastgoedobject_id`) REFERENCES `vastgoedobject` (`vastgoedobject_id`);
+-- betreft (0..* to 1, Connector_ID: 11346)
 
-ALTER TABLE `BOUWDEEL` ADD CONSTRAINT FK_BOUWDEEL_BESTAAT_UIT FOREIGN KEY (`BESTAAT_UIT_BOUWDEELELEMENT_ID`) REFERENCES `BOUWDEELELEMENT` (`BOUWDEELELEMENT_ID`);
--- BESTAAT_UIT (1 to 0..*, Connector_ID: 584)
+ALTER TABLE `mjop_item` ADD CONSTRAINT fk_mjop_item_op_basis_van FOREIGN KEY (`op_basis_van_prijzenboekitem_id`) REFERENCES `prijzenboekitem` (`prijzenboekitem_id`);
+-- op_basis_van (0..* to 1, Connector_ID: 11347)
 
-ALTER TABLE `ZAKELIJKRECHT_2335` ADD CONSTRAINT FK_ZAKELIJKRECHT_2335_IS_BELAST_MET FOREIGN KEY (`IS_BELAST_MET_ZAKELIJKRECHT_2335_ID`) REFERENCES `ZAKELIJKRECHT_2335` (`ZAKELIJKRECHT_2335_ID`);
--- IS_BELAST_MET (0..1 to 0..*, Connector_ID: 1944)
+ALTER TABLE `werkbon` ADD CONSTRAINT fk_werkbon_gerealiseerd_door FOREIGN KEY (`gerealiseerd_door_mjop_id`) REFERENCES `mjop` (`mjop_id`);
+-- gerealiseerd_door (1 to 0..*, Connector_ID: 11348)
 
-ALTER TABLE `VASTGOEDOBJECT` ADD CONSTRAINT FK_VASTGOEDOBJECT_ENERGIELABEL_ENUM_ID FOREIGN KEY (`ENERGIELABEL_ENUM_ID`) REFERENCES `ENERGIELABEL_GEBOUWEN_ENUM` (`ENERGIELABEL_GEBOUWEN_ENUM_ID`);
--- ENERGIELABEL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `mjop` ADD CONSTRAINT fk_mjop_betreft FOREIGN KEY (`betreft_vastgoedobject_id`) REFERENCES `vastgoedobject` (`vastgoedobject_id`);
+-- betreft (0..* to 1, Connector_ID: 11349)
 
-ALTER TABLE `VASTGOEDOBJECT` ADD CONSTRAINT FK_VASTGOEDOBJECT_AFGESPROKENCONDITIESCORE_ENUM_ID FOREIGN KEY (`AFGESPROKENCONDITIESCORE_ENUM_ID`) REFERENCES `NEN2767_CONDITIESCORE_ENUM` (`NEN2767_CONDITIESCORE_ENUM_ID`);
--- AFGESPROKENCONDITIESCORE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `mjop_item` ADD CONSTRAINT fk_mjop_item_bestaat_uit FOREIGN KEY (`bestaat_uit_mjop_id`) REFERENCES `mjop` (`mjop_id`);
+-- bestaat_uit (1 to 0..*, Connector_ID: 11350)
 
-ALTER TABLE `VASTGOEDOBJECT` ADD CONSTRAINT FK_VASTGOEDOBJECT_CONDITIESCORE_ENUM_ID FOREIGN KEY (`CONDITIESCORE_ENUM_ID`) REFERENCES `NEN2767_CONDITIESCORE_ENUM` (`NEN2767_CONDITIESCORE_ENUM_ID`);
--- CONDITIESCORE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `inspectie` ADD CONSTRAINT fk_inspectie_betreft FOREIGN KEY (`betreft_vastgoedobject_id`) REFERENCES `vastgoedobject` (`vastgoedobject_id`);
+-- betreft (1 to 0..*, Connector_ID: 11359)
 
-ALTER TABLE `ZAKELIJK_RECHT` ADD CONSTRAINT FK_ZAKELIJK_RECHT_SOORT_ENUM_ID FOREIGN KEY (`SOORT_ENUM_ID`) REFERENCES `ZAKELIJKRECHT_917_ENUM` (`ZAKELIJKRECHT_917_ENUM_ID`);
--- SOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `inspectie` ADD CONSTRAINT fk_inspectie_leidt_tot FOREIGN KEY (`leidt_tot_mjop_id`) REFERENCES `mjop` (`mjop_id`);
+-- leidt_tot (0..1 to 0..1, Connector_ID: 11360)
+
+ALTER TABLE `mjop_item` ADD CONSTRAINT fk_mjop_item_betreft_2 FOREIGN KEY (`betreft_bouwdeelelement_id`) REFERENCES `bouwdeelelement` (`bouwdeelelement_id`);
+-- betreft (0..* to 0..1, Connector_ID: 11367)
+
+ALTER TABLE `mjop_item` ADD CONSTRAINT fk_mjop_item_betreft_3 FOREIGN KEY (`betreft_bouwdeel_id`) REFERENCES `bouwdeel` (`bouwdeel_id`);
+-- betreft (0..* to 0..1, Connector_ID: 11369)
+
+ALTER TABLE `bouwdeel` ADD CONSTRAINT fk_bouwdeel_bestaat_uit FOREIGN KEY (`bestaat_uit_vastgoedobject_id`) REFERENCES `vastgoedobject` (`vastgoedobject_id`);
+-- bestaat_uit (1 to 0..*, Connector_ID: 11371)
+
+ALTER TABLE `bouwdeelelement` ADD CONSTRAINT fk_bouwdeelelement_bestaat_uit FOREIGN KEY (`bestaat_uit_bouwdeel_id`) REFERENCES `bouwdeel` (`bouwdeel_id`);
+-- bestaat_uit (1 to 0..*, Connector_ID: 11372)
+
+ALTER TABLE `vastgoedobject` ADD CONSTRAINT fk_vastgoedobject_afgesproken_conditiescore_enum_id FOREIGN KEY (`afgesproken_conditiescore_enum_id`) REFERENCES `nen2767_conditiescore_enum` (`nen2767_conditiescore_enum_id`);
+-- afgesproken_conditiescore_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `vastgoedobject` ADD CONSTRAINT fk_vastgoedobject_conditiescore_enum_id FOREIGN KEY (`conditiescore_enum_id`) REFERENCES `nen2767_conditiescore_enum` (`nen2767_conditiescore_enum_id`);
+-- conditiescore_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `vastgoedobject` ADD CONSTRAINT fk_vastgoedobject_energielabel_enum_id FOREIGN KEY (`energielabel_enum_id`) REFERENCES `energielabel_gebouwen_enum` (`energielabel_gebouwen_enum_id`);
+-- energielabel_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE `zakelijk_recht` ADD CONSTRAINT fk_zakelijk_recht_soort_enum_id FOREIGN KEY (`soort_enum_id`) REFERENCES `zakelijk_recht_14195_enum` (`zakelijk_recht_14195_enum_id`);
+-- soort_enum_id (1 to 1, Connector_ID: enum_ref)
 

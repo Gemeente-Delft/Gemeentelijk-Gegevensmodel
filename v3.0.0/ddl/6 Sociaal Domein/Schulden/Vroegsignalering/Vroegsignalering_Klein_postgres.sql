@@ -1,53 +1,41 @@
-CREATE TABLE CONTACTPOGING (
-    CONTACTPOGING_ID INTEGER PRIMARY KEY,
-    BEREIKT BOOLEAN,
-    DAGDEEL_ENUM_ID INTEGER,
-    DATUM DATE,
-    SOORT_ENUM_ID INTEGER
+CREATE TABLE aanleverende_organisatie (
+    aanleverende_organisatie_id INTEGER PRIMARY KEY,
+    kvk_nummer VARCHAR(80),
+    naam VARCHAR(200)
 );
 
-CREATE TABLE ZAAK (
-    ZAAK_ID INTEGER PRIMARY KEY,
-    ARCHIEFNOMINATIE VARCHAR(255),
-    DATUMEINDE DATE,
-    DATUMEINDEGEPLAND DATE,
-    DATUMEINDEUITERLIJKEAFDOENING DATE,
-    DATUMLAATSTEBETALING DATE,
-    DATUMPUBLICATIE DATE,
-    DATUMREGISTRATIE DATE,
-    DATUMSTART DATE,
-    DATUMVERNIETIGINGDOSSIER DATE,
-    DUURVERLENGING VARCHAR(255),
-    HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID INTEGER,
-    INDICATIEBETALING VARCHAR(255),
-    INDICATIEDEELZAKEN BOOLEAN,
-    INDICATIEOPSCHORTING VARCHAR(255),
-    IS_DEELZAAK_VAN_ZAAK_ID INTEGER,
-    LEGES VARCHAR(100),
-    OMSCHRIJVING VARCHAR(80),
-    OMSCHRIJVINGRESULTAAT VARCHAR(80),
-    REDENOPSCHORTING VARCHAR(200),
-    REDENVERLENGING VARCHAR(200),
-    TOELICHTING VARCHAR(255),
-    TOELICHTINGRESULTAAT VARCHAR(255),
-    VERTROUWELIJKHEID VARCHAR(255),
-    ZAAKIDENTIFICATIE VARCHAR(255),
-    ZAAKNIVEAU VARCHAR(255)
+CREATE TABLE client (
+    client_id INTEGER PRIMARY KEY,
+    code VARCHAR(80),
+    gezagsdrager_gekend BOOLEAN,
+    juridische_status VARCHAR(80),
+    wettelijke_vertegenwoordiging VARCHAR(80)
 );
 
-CREATE TABLE AANLEVERENDEORGANISATIE (
-    AANLEVERENDEORGANISATIE_ID INTEGER PRIMARY KEY,
-    CONTACTPERSONEN_CONTACTPERSOON_ID INTEGER,
-    KVK_NUMMER VARCHAR(80),
-    NAAM VARCHAR(200)
+CREATE TABLE contactpersoon (
+    contactpersoon_id INTEGER PRIMARY KEY,
+    contactpersonen_aanleverende_organisatie_id INTEGER,
+    email TEXT,
+    functietitel VARCHAR(200),
+    naam VARCHAR(200),
+    telefoonnummer VARCHAR(200)
 );
 
-CREATE TABLE ENUMCONTACTSOORT_ENUM (
-    ENUMCONTACTSOORT_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE contactpoging (
+    contactpoging_id INTEGER PRIMARY KEY,
+    bereikt BOOLEAN,
+    dagdeel_enum_id INTEGER,
+    datum DATE,
+    heeft_vroegsignaalzaak_id INTEGER,
+    soort_enum_id INTEGER
 );
 
-INSERT INTO ENUMCONTACTSOORT_ENUM (ENUMCONTACTSOORT_ENUM_ID, VALUE) VALUES
+CREATE TABLE enum_contactsoort_enum (
+    enum_contactsoort_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
+);
+
+INSERT INTO enum_contactsoort_enum (enum_contactsoort_enum_id, value) VALUES
     (1, 'ADMINISTRATIEF'),
     (2, 'AFSPRAAK_OP_LOCATIE'),
     (3, 'BRIEF'),
@@ -57,140 +45,22 @@ INSERT INTO ENUMCONTACTSOORT_ENUM (ENUMCONTACTSOORT_ENUM_ID, VALUE) VALUES
     (7, 'SMS_WHATSAPP'),
     (8, 'TELEFOON');
 
-CREATE TABLE GEMEENTE (
-    GEMEENTE_ID INTEGER PRIMARY KEY,
-    BEGINGELDIGHEID VARCHAR(255),
-    DATUMEINDE DATE,
-    DATUMINGANG DATE,
-    EINDGELDIGHEID DATE,
-    GECONSTATEERD BOOLEAN,
-    GEMEENTECODE VARCHAR(255),
-    GEMEENTENAAM VARCHAR(80),
-    GEMEENTENAAM_NEN VARCHAR(255),
-    GEOMETRIE GEOMETRY,
-    IDENTIFICATIE VARCHAR(255),
-    VERSIE INTEGER
+CREATE TABLE enum_dagdeel_enum (
+    enum_dagdeel_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE CLIENT (
-    CLIENT_ID INTEGER PRIMARY KEY,
-    CODE VARCHAR(80),
-    GEZAGSDRAGERGEKEND BOOLEAN,
-    JURIDISCHESTATUS VARCHAR(80),
-    WETTELIJKEVERTEGENWOORDIGING VARCHAR(80)
-);
-
-CREATE TABLE VROEGSIGNAAL (
-    VROEGSIGNAAL_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    BETREFT_CLIENT_ID INTEGER,
-    CRISISSIGNAAL BOOLEAN,
-    ONTSTAANSDATUM DATE,
-    OPGEPAKTIN_VROEGSIGNAALZAAK_ID INTEGER,
-    SIGNAALDATUM DATE,
-    STATUS VARCHAR(255),
-    VERZONDENDOOR_SIGNAALPARTNER_ID INTEGER,
-    WARMEOVERDRACHT BOOLEAN
-);
-
-CREATE TABLE SIGNAALPARTNER (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    TYPE_ENUM_ID INTEGER
-);
-
-CREATE TABLE ENUMSIGNAALPARTNER_ENUM (
-    ENUMSIGNAALPARTNER_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO ENUMSIGNAALPARTNER_ENUM (ENUMSIGNAALPARTNER_ENUM_ID, VALUE) VALUES
-    (1, 'BELASTINGDIENST'),
-    (2, 'CAK_EIGEN_BIJDRAGE'),
-    (3, 'CAK_ZORGVERZEKERINGEN'),
-    (4, 'DIENST_TOESLAGEN'),
-    (5, 'DUO'),
-    (6, 'ENERGIE'),
-    (7, 'HUUR'),
-    (8, 'HYPOTHEEK'),
-    (9, 'OVERIGE'),
-    (10, 'WATER'),
-    (11, 'ZORG');
-
-CREATE TABLE ENUMDAGDEEL_ENUM (
-    ENUMDAGDEEL_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO ENUMDAGDEEL_ENUM (ENUMDAGDEEL_ENUM_ID, VALUE) VALUES
+INSERT INTO enum_dagdeel_enum (enum_dagdeel_enum_id, value) VALUES
     (1, 'AVOND'),
     (2, 'MIDDAG'),
     (3, 'OCHTEND');
 
-CREATE TABLE CONTACTPERSOON (
-    CONTACTPERSOON_ID INTEGER PRIMARY KEY,
-    EMAIL VARCHAR(255),
-    FUNCTIETITEL VARCHAR(200),
-    NAAM VARCHAR(200),
-    TELEFOONNUMMER VARCHAR(200)
+CREATE TABLE enum_eindresultaat_enum (
+    enum_eindresultaat_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE RECHTSPERSOON (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESBUITENLAND VARCHAR(255),
-    ADRESCORRESPONDENTIE VARCHAR(100),
-    EMAILADRES VARCHAR(80),
-    FAXNUMMER VARCHAR(20),
-    IDENTIFICATIE VARCHAR(255),
-    KVKNUMMER VARCHAR(20),
-    NAAM VARCHAR(200),
-    RECHTSVORM VARCHAR(100),
-    REKENINGNUMMER VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20)
-);
-
-CREATE TABLE VROEGSIGNAALZAAK (
-    ZAAK_ID INTEGER PRIMARY KEY,
-    DATUM_OPGEPAKT DATE,
-    EINDDATUM_MATCHINGPERIODE DATE,
-    HEEFT_CONTACTPOGING_ID INTEGER,
-    MATCHINGSDATUM DATE,
-    OPGEPAKTDOOR_NIETNATUURLIJKPERSOON_ID INTEGER,
-    OPGEPAKTNAMENS_GEMEENTE_ID INTEGER,
-    RESULTAAT_ENUM_ID INTEGER,
-    STARTDATUM_MATCHTINGPERIODE DATE
-);
-
-CREATE TABLE KP_GMNT_IS_OVRGGN_IN (
-    KP_GMNT_IS_OVRGGN_IN_ID INTEGER PRIMARY KEY,
-    IS_OVERGEGAAN_IN_1_ID INTEGER,
-    IS_OVERGEGAAN_IN_2_ID INTEGER
-);
-
-CREATE TABLE NIETNATUURLIJKPERSOON (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    DATUMAANVANG DATE,
-    DATUMEINDE DATE,
-    DATUMUITSCHRIJVING DATE,
-    DATUMVOORTZETTING DATE,
-    FAXNUMMER VARCHAR(20),
-    INGESCHREVEN BOOLEAN,
-    INOPRICHTING BOOLEAN,
-    KVKNUMMER VARCHAR(255),
-    NNPID VARCHAR(255),
-    RECHTSVORM VARCHAR(255),
-    RSINNUMMER VARCHAR(255),
-    STATUTAIRENAAM VARCHAR(255),
-    STATUTAIREZETEL VARCHAR(255),
-    WEBSITEURL VARCHAR(200)
-);
-
-CREATE TABLE ENUMEINDRESULTAAT_ENUM (
-    ENUMEINDRESULTAAT_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO ENUMEINDRESULTAAT_ENUM (ENUMEINDRESULTAAT_ENUM_ID, VALUE) VALUES
+INSERT INTO enum_eindresultaat_enum (enum_eindresultaat_enum_id, value) VALUES
     (1, 'DEFINITIEF_GEEN_CONTACT_KUNNEN_KRIJGEN'),
     (2, 'GEEN_REACTIE_NA_EERDER_CONTACT'),
     (3, 'INWONER_AL_BEKEND_BIJ_SCHULDHULPVERLENING'),
@@ -207,57 +77,187 @@ INSERT INTO ENUMEINDRESULTAAT_ENUM (ENUMEINDRESULTAAT_ENUM_ID, VALUE) VALUES
     (14, 'VERWIJZING_ZONDER_CONTACT'),
     (15, '_BUDGET_ADVIES_EN_OF_QUICK_FIX');
 
-ALTER TABLE VROEGSIGNAALZAAK ADD CONSTRAINT FK_VROEGSIGNAALZAAK_GEN_ZAAK FOREIGN KEY (ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- Generalization to ZAAK
+CREATE TABLE enum_signaalpartner_enum (
+    enum_signaalpartner_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
+);
 
-ALTER TABLE SIGNAALPARTNER ADD CONSTRAINT FK_SIGNAALPARTNER_GEN_RECHTSPERSOON FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- Generalization to RECHTSPERSOON
+INSERT INTO enum_signaalpartner_enum (enum_signaalpartner_enum_id, value) VALUES
+    (1, 'BELASTINGDIENST'),
+    (2, 'CAK_EIGEN_BIJDRAGE'),
+    (3, 'CAK_ZORGVERZEKERINGEN'),
+    (4, 'DIENST_TOESLAGEN'),
+    (5, 'DUO'),
+    (6, 'ENERGIE'),
+    (7, 'HUUR'),
+    (8, 'HYPOTHEEK'),
+    (9, 'OVERIGE'),
+    (10, 'WATER'),
+    (11, 'ZORG');
 
-ALTER TABLE NIETNATUURLIJKPERSOON ADD CONSTRAINT FK_NIETNATUURLIJKPERSOON_GEN_RECHTSPERSOON FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- Generalization to RECHTSPERSOON
+CREATE TABLE gemeente (
+    gemeente_id INTEGER PRIMARY KEY,
+    begin_geldigheid DATE,
+    datum_einde DATE,
+    datum_ingang DATE,
+    eind_geldigheid DATE,
+    geconstateerd BOOLEAN,
+    gemeentecode VARCHAR(4),
+    gemeentenaam VARCHAR(80),
+    gemeentenaam_nen VARCHAR(24),
+    geometrie GEOMETRY,
+    identificatie TEXT,
+    versie INTEGER
+);
 
-ALTER TABLE KP_GMNT_IS_OVRGGN_IN ADD CONSTRAINT FK_KP_GMNT_IS_OVRGGN_IN_1 FOREIGN KEY (IS_OVERGEGAAN_IN_1_ID) REFERENCES GEMEENTE (GEMEENTE_ID);
--- GEMEENTE (many-to-many junction, Connector_ID: 2233)
+CREATE TABLE kp_gmnt_is_ovrggn_in (
+    kp_gmnt_is_ovrggn_in_id INTEGER PRIMARY KEY,
+    is_overgegaan_in_1_id INTEGER,
+    is_overgegaan_in_2_id INTEGER
+);
 
-ALTER TABLE KP_GMNT_IS_OVRGGN_IN ADD CONSTRAINT FK_KP_GMNT_IS_OVRGGN_IN_2 FOREIGN KEY (IS_OVERGEGAAN_IN_2_ID) REFERENCES GEMEENTE (GEMEENTE_ID);
--- GEMEENTE (many-to-many junction, Connector_ID: 2233)
+CREATE TABLE niet_natuurlijk_persoon (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    datum_aanvang DATE,
+    datum_einde DATE,
+    datum_uitschrijving DATE,
+    datum_voortzetting DATE,
+    faxnummer VARCHAR(20),
+    ingeschreven BOOLEAN,
+    in_oprichting BOOLEAN,
+    kvknummer VARCHAR(8),
+    nnpid INTEGER,
+    rechtsvorm VARCHAR(255),
+    rsin_nummer VARCHAR(8),
+    statutaire_naam VARCHAR(500),
+    statutaire_zetel VARCHAR(40),
+    website_url VARCHAR(200)
+);
 
-ALTER TABLE VROEGSIGNAAL ADD CONSTRAINT FK_VROEGSIGNAAL_BETREFT FOREIGN KEY (BETREFT_CLIENT_ID) REFERENCES CLIENT (CLIENT_ID);
--- BETREFT (0..* to 1, Connector_ID: 1504)
+CREATE TABLE rechtspersoon (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_buitenland VARCHAR(149),
+    adres_correspondentie VARCHAR(100),
+    emailadres VARCHAR(80),
+    faxnummer VARCHAR(20),
+    identificatie VARCHAR(17),
+    kvknummer VARCHAR(20),
+    naam VARCHAR(200),
+    rechtsvorm VARCHAR(100),
+    rekeningnummer VARCHAR(34),
+    telefoonnummer VARCHAR(20)
+);
 
-ALTER TABLE VROEGSIGNAAL ADD CONSTRAINT FK_VROEGSIGNAAL_OPGEPAKTIN FOREIGN KEY (OPGEPAKTIN_VROEGSIGNAALZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- OPGEPAKTIN (1..* to 0..1, Connector_ID: 1505)
+CREATE TABLE signaalpartner (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    type_enum_id INTEGER
+);
 
-ALTER TABLE VROEGSIGNAALZAAK ADD CONSTRAINT FK_VROEGSIGNAALZAAK_HEEFT FOREIGN KEY (HEEFT_CONTACTPOGING_ID) REFERENCES CONTACTPOGING (CONTACTPOGING_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1506)
+CREATE TABLE vroegsignaal (
+    vroegsignaal_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    betreft_client_id INTEGER,
+    crisissignaal BOOLEAN,
+    ontstaansdatum DATE,
+    opgepakt_in_vroegsignaalzaak_id INTEGER,
+    signaaldatum DATE,
+    status VARCHAR(255),
+    verzonden_door_signaalpartner_id INTEGER,
+    warme_overdracht BOOLEAN
+);
 
-ALTER TABLE VROEGSIGNAAL ADD CONSTRAINT FK_VROEGSIGNAAL_VERZONDENDOOR FOREIGN KEY (VERZONDENDOOR_SIGNAALPARTNER_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- VERZONDENDOOR (0..* to 1, Connector_ID: 1507)
+CREATE TABLE vroegsignaalzaak (
+    zaak_id INTEGER PRIMARY KEY,
+    datum_opgepakt DATE,
+    einddatum_matchingperiode DATE,
+    matchingsdatum DATE,
+    opgepakt_door_niet_natuurlijk_persoon_id INTEGER,
+    opgepakt_namens_gemeente_id INTEGER,
+    resultaat_enum_id INTEGER,
+    startdatum_matchtingperiode DATE
+);
 
-ALTER TABLE VROEGSIGNAALZAAK ADD CONSTRAINT FK_VROEGSIGNAALZAAK_OPGEPAKTNAMENS FOREIGN KEY (OPGEPAKTNAMENS_GEMEENTE_ID) REFERENCES GEMEENTE (GEMEENTE_ID);
--- OPGEPAKTNAMENS (0..* to 1, Connector_ID: 1509)
+CREATE TABLE zaak (
+    zaak_id INTEGER PRIMARY KEY,
+    archiefnominatie VARCHAR(1),
+    datum_einde DATE,
+    datum_einde_gepland DATE,
+    datum_einde_uiterlijke_afdoening DATE,
+    datum_laatste_betaling DATE,
+    datum_publicatie DATE,
+    datum_registratie DATE,
+    datum_start DATE,
+    datum_vernietiging_dossier DATE,
+    duur_verlenging INTEGER,
+    heeft_betrekking_op_andere_zaak_id INTEGER,
+    indicatie_betaling VARCHAR(12),
+    indicatie_deelzaken BOOLEAN,
+    indicatie_opschorting VARCHAR(1),
+    is_deelzaak_van_zaak_id INTEGER,
+    leges VARCHAR(100),
+    omschrijving VARCHAR(80),
+    omschrijving_resultaat VARCHAR(80),
+    reden_opschorting VARCHAR(200),
+    reden_verlenging VARCHAR(200),
+    toelichting VARCHAR(1000),
+    toelichting_resultaat VARCHAR(1000),
+    vertrouwelijkheid VARCHAR(40),
+    zaakidentificatie VARCHAR(40),
+    zaakniveau INTEGER
+);
 
-ALTER TABLE VROEGSIGNAALZAAK ADD CONSTRAINT FK_VROEGSIGNAALZAAK_OPGEPAKTDOOR FOREIGN KEY (OPGEPAKTDOOR_NIETNATUURLIJKPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- OPGEPAKTDOOR (0..* to 1, Connector_ID: 1532)
+ALTER TABLE signaalpartner ADD CONSTRAINT fk_signaalpartner_gen_rechtspersoon FOREIGN KEY (rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- Generalization to rechtspersoon
 
-ALTER TABLE AANLEVERENDEORGANISATIE ADD CONSTRAINT FK_AANLEVERENDEORGANISATIE_CONTACTPERSONEN FOREIGN KEY (CONTACTPERSONEN_CONTACTPERSOON_ID) REFERENCES CONTACTPERSOON (CONTACTPERSOON_ID);
--- CONTACTPERSONEN (1 to 1..*, Connector_ID: 1534)
+ALTER TABLE vroegsignaalzaak ADD CONSTRAINT fk_vroegsignaalzaak_gen_zaak FOREIGN KEY (zaak_id) REFERENCES zaak (zaak_id);
+-- Generalization to zaak
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_HEEFT_BETREKKING_OP_ANDERE FOREIGN KEY (HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- HEEFT_BETREKKING_OP_ANDERE (1 to 0..*, Connector_ID: 2108)
+ALTER TABLE niet_natuurlijk_persoon ADD CONSTRAINT fk_niet_natuurlijk_persoon_gen_rechtspersoon FOREIGN KEY (rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- Generalization to rechtspersoon
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_IS_DEELZAAK_VAN FOREIGN KEY (IS_DEELZAAK_VAN_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- IS_DEELZAAK_VAN (1 to 0..1, Connector_ID: 2121)
+ALTER TABLE kp_gmnt_is_ovrggn_in ADD CONSTRAINT fk_kp_gmnt_is_ovrggn_in_1 FOREIGN KEY (is_overgegaan_in_1_id) REFERENCES gemeente (gemeente_id);
+-- gemeente (many-to-many junction, Connector_ID: 11121)
 
-ALTER TABLE VROEGSIGNAALZAAK ADD CONSTRAINT FK_VROEGSIGNAALZAAK_RESULTAAT_ENUM_ID FOREIGN KEY (RESULTAAT_ENUM_ID) REFERENCES ENUMEINDRESULTAAT_ENUM (ENUMEINDRESULTAAT_ENUM_ID);
--- RESULTAAT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE kp_gmnt_is_ovrggn_in ADD CONSTRAINT fk_kp_gmnt_is_ovrggn_in_2 FOREIGN KEY (is_overgegaan_in_2_id) REFERENCES gemeente (gemeente_id);
+-- gemeente (many-to-many junction, Connector_ID: 11121)
 
-ALTER TABLE CONTACTPOGING ADD CONSTRAINT FK_CONTACTPOGING_DAGDEEL_ENUM_ID FOREIGN KEY (DAGDEEL_ENUM_ID) REFERENCES ENUMDAGDEEL_ENUM (ENUMDAGDEEL_ENUM_ID);
--- DAGDEEL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_heeft_betrekking_op_andere FOREIGN KEY (heeft_betrekking_op_andere_zaak_id) REFERENCES zaak (zaak_id);
+-- heeft_betrekking_op_andere (1 to 0..*, Connector_ID: 11020)
 
-ALTER TABLE CONTACTPOGING ADD CONSTRAINT FK_CONTACTPOGING_SOORT_ENUM_ID FOREIGN KEY (SOORT_ENUM_ID) REFERENCES ENUMCONTACTSOORT_ENUM (ENUMCONTACTSOORT_ENUM_ID);
--- SOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_is_deelzaak_van FOREIGN KEY (is_deelzaak_van_zaak_id) REFERENCES zaak (zaak_id);
+-- is_deelzaak_van (1 to 0..1, Connector_ID: 11022)
 
-ALTER TABLE SIGNAALPARTNER ADD CONSTRAINT FK_SIGNAALPARTNER_TYPE_ENUM_ID FOREIGN KEY (TYPE_ENUM_ID) REFERENCES ENUMSIGNAALPARTNER_ENUM (ENUMSIGNAALPARTNER_ENUM_ID);
--- TYPE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE vroegsignaalzaak ADD CONSTRAINT fk_vroegsignaalzaak_opgepakt_door FOREIGN KEY (opgepakt_door_niet_natuurlijk_persoon_id) REFERENCES niet_natuurlijk_persoon (rechtspersoon_id);
+-- opgepakt_door (0..* to 1, Connector_ID: 11744)
+
+ALTER TABLE vroegsignaalzaak ADD CONSTRAINT fk_vroegsignaalzaak_opgepakt_namens FOREIGN KEY (opgepakt_namens_gemeente_id) REFERENCES gemeente (gemeente_id);
+-- opgepakt_namens (0..* to 1, Connector_ID: 11745)
+
+ALTER TABLE vroegsignaal ADD CONSTRAINT fk_vroegsignaal_betreft FOREIGN KEY (betreft_client_id) REFERENCES client (client_id);
+-- betreft (0..* to 1, Connector_ID: 11747)
+
+ALTER TABLE vroegsignaal ADD CONSTRAINT fk_vroegsignaal_opgepakt_in FOREIGN KEY (opgepakt_in_vroegsignaalzaak_id) REFERENCES vroegsignaalzaak (zaak_id);
+-- opgepakt_in (1..* to 0..1, Connector_ID: 11748)
+
+ALTER TABLE vroegsignaal ADD CONSTRAINT fk_vroegsignaal_verzonden_door FOREIGN KEY (verzonden_door_signaalpartner_id) REFERENCES signaalpartner (rechtspersoon_id);
+-- verzonden_door (0..* to 1, Connector_ID: 11749)
+
+ALTER TABLE contactpoging ADD CONSTRAINT fk_contactpoging_heeft FOREIGN KEY (heeft_vroegsignaalzaak_id) REFERENCES vroegsignaalzaak (zaak_id);
+-- heeft (1 to 0..*, Connector_ID: 11751)
+
+ALTER TABLE contactpersoon ADD CONSTRAINT fk_contactpersoon_contactpersonen FOREIGN KEY (contactpersonen_aanleverende_organisatie_id) REFERENCES aanleverende_organisatie (aanleverende_organisatie_id);
+-- contactpersonen (1 to 1..*, Connector_ID: 11752)
+
+ALTER TABLE contactpoging ADD CONSTRAINT fk_contactpoging_dagdeel_enum_id FOREIGN KEY (dagdeel_enum_id) REFERENCES enum_dagdeel_enum (enum_dagdeel_enum_id);
+-- dagdeel_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE contactpoging ADD CONSTRAINT fk_contactpoging_soort_enum_id FOREIGN KEY (soort_enum_id) REFERENCES enum_contactsoort_enum (enum_contactsoort_enum_id);
+-- soort_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE signaalpartner ADD CONSTRAINT fk_signaalpartner_type_enum_id FOREIGN KEY (type_enum_id) REFERENCES enum_signaalpartner_enum (enum_signaalpartner_enum_id);
+-- type_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE vroegsignaalzaak ADD CONSTRAINT fk_vroegsignaalzaak_resultaat_enum_id FOREIGN KEY (resultaat_enum_id) REFERENCES enum_eindresultaat_enum (enum_eindresultaat_enum_id);
+-- resultaat_enum_id (1 to 1, Connector_ID: enum_ref)
 

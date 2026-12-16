@@ -1,0 +1,402 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Schuldhulp Client",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Schuldhulp Client",
+  "$defs": {
+    "Inkomen": {
+      "title": "Inkomen",
+      "description": "Inkomen dat door een persoon wordt verworven uit verschillende mogelijke inkomstenbronnen: inkomen uit arbeid, inkomen uit eigen onderneming, uitkering inkomensverzekeringen en uitkering sociale voorzieningen (m.u.v. kinderbijslag en kindgebonden budget). Premies inkomensverzekeringen (m.u.v. premies voor volksverzekeringen) zijn hierop in mindering gebracht.",
+      "type": "object",
+      "properties": {
+        "startdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "inkomstenbron": {
+          "type": "integer"
+        },
+        "inkomenscategorie": {
+          "type": "integer"
+        },
+        "brutoBedrag": {
+          "type": "number"
+        },
+        "einddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "nettoBedrag": {
+          "type": "number"
+        }
+      }
+    },
+    "Leefsituatie": {
+      "title": "Leefsituatie",
+      "description": "Leefsituatie is de combinatie van factoren zoals schulden, ondernemerschap, aanwezigheid van een partner, en inkomen, die samen de sociale en economische omstandigheden van een individu bepalen. Deze wordt in het kader van schuldhulpverlening gebruikt om alle relevante zaken van clienten aan te koppelen.",
+      "type": "object",
+      "properties": {
+        "datumGeldigVanaf": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumGeldigTot": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Ondernemer": {
+      "title": "Ondernemer",
+      "description": "Een ondernemer is een individu die die goederen of diensten levert aan anderen om winst te maken.",
+      "type": "object",
+      "properties": {
+        "startdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "einddatum": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "Partner": {
+      "title": "Partner",
+      "description": "Een partner is een persoon met wie iemand een romantische en vaak langdurige relatie heeft, gebaseerd op wederzijdse liefde, steun en commitment.",
+      "type": "object",
+      "properties": {
+        "samenwonend": {
+          "type": "boolean"
+        },
+        "datumVanaf": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumTot": {
+          "type": "string",
+          "format": "date"
+        },
+        "getrouwdOfGeregistreerdPartner": {
+          "type": "boolean"
+        }
+      }
+    },
+    "Schuld": {
+      "title": "Schuld",
+      "description": "Een schuld is een financi&#235;le verplichting waarbij een persoon nu of in de toekomst een bedrag moet betalen aan een derde. In het kader van schuldhulpverlening wordt over een schuld gesproken als de persoon niet aan deze verplichting kan voldoen. .",
+      "type": "object",
+      "properties": {
+        "bedrag": {
+          "type": "number",
+          "description": "Bedrag in hele euro's nauwkeurig"
+        },
+        "peildatum": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum dat de schuld is vastgesteld. Het betreft hier het moment dat de vaststelling door de schuldhulpverlener in het kader van het schuldhulptraject is gedaan."
+        },
+        "zakelijkeSchuld": {
+          "type": "boolean",
+          "description": "Betreft het een zakelijke schuld"
+        },
+        "schuldsoort": {
+          "type": "string",
+          "enum": [
+            "Nuts",
+            "Overig",
+            "Publiek",
+            "Zorg"
+          ],
+          "description": "Enumeratie: EnumSchuldensoort"
+        }
+      }
+    },
+    "Schuldeiser": {
+      "title": "Schuldeiser",
+      "description": "Een schuldeiser is bedrijf of persoon die recht heeft op een prestatie van een ander, de schuldenaar. In de meeste gevallen is de prestatie het betalen van geld. Dit geldbedrag is dan de schuld die de schuldenaar aan de schuldeiser moet betalen. De schuld is meestal het gevolg van het niet nakomen van een verplichting uit een overeenkomst tussen de partijen. De schuldeiser kan de schuldenaar dwingen om de schuld te voldoen.",
+      "type": "object",
+      "properties": {
+        "peildatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "Schuldhulptraject": {
+      "title": "Schuldhulptraject",
+      "description": "Samenstel van achtereenvolgens uit te voeren en onderling samenhangende deelhandelingen of van opeenvolgende stadia in een proces, voorgesteld als een route die via opeenvolgende bestemmingen naar de eindbestemming voert.",
+      "type": "object",
+      "properties": {
+        "omschrijving": {
+          "type": "string"
+        },
+        "startdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "einddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "toekenningsdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "totaalSchuldbedragBijAanvangSchuld": {
+          "type": "number",
+          "description": "Bedrag in hele euro's nauwkeurig voor elke schuld die meegaat in de schuldregeling. Per schuldeiser kunnen er meerdere openstaande schulden zijn. Deze afzonderlijk meenemen."
+        }
+      }
+    },
+    "Woningbezit": {
+      "title": "Woningbezit",
+      "description": "Een koopwoning is een woning die eigendom is van een individu of een entiteit, die het heeft gekocht en waarvoor meestal een hypotheek is afgesloten.",
+      "type": "object",
+      "properties": {
+        "startdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "einddatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "soort": {
+          "type": "string",
+          "enum": [
+            "Eigen Woning",
+            "Huurwoning",
+            "Huurwoning geen huurtoeslag",
+            "Huurwoning wel huurtoeslag"
+          ],
+          "description": "Enumeratie: EnumWoningbezit"
+        }
+      }
+    },
+    "Client": {
+      "title": "Client",
+      "description": "Een ingeschreven persoon die gebruik maakt van producten en diensten van de gemeente.",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "gezagsdragerGekend": {
+          "type": "boolean"
+        },
+        "juridischeStatus": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "wettelijkeVertegenwoordiging": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Huishouden": {
+      "title": "Huishouden",
+      "description": "Persoon of groep personen die een huishouden voert waarbij sprake is van een onderlinge verbondenheid en continu&#239;teit in de samenstelling ervan, die binnen een woning duurzaam gebruik maakt van dezelfde voorzieningen.",
+      "type": "object",
+      "properties": {
+        "soort": {
+          "type": "string",
+          "enum": [
+            "Institutioneel Huishouden",
+            "Particulier Huishouden"
+          ],
+          "description": "Enumeratie: EnumHuishoudenssoort"
+        }
+      }
+    },
+    "NatuurlijkPersoon": {
+      "title": "NatuurlijkPersoon",
+      "description": "Een INGESCHREVEN PERSOON of ANDER NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "aanduidingNaamgebruik": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Een aanduiding voor de wijze van aanschrijving van de ingeschrevene."
+        },
+        "geslachtsnaamAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De geslachtsnaam waarmee de persoon aangeschreven wil worden."
+        },
+        "voornamen": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De verzameling namen die, gescheiden door spaties, aan de\ngeslachtsnaam voorafgaat.."
+        },
+        "academischeTitel": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De ACADEMISCHE TITELs van een NATUURLIJK PERSOON."
+        },
+        "datumGeboorte": {
+          "type": "string",
+          "description": "De datum waarop de ander natuurljjk persoon is geboren.",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de ingeschreven persoon is geboren."
+        },
+        "geslachtsnaam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De (geslachts)naam waarvan de eventueel aanwezige voorvoegsels en adellijke titel/predikaat zijn afgesplitst."
+        },
+        "overlijdensplaats": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De naam van de Nederlandse gemeente of een buitenlandse plaats of een plaatsbepaling, die aangeeft waar de persoon is overleden"
+        },
+        "voorlettersAanschrijving": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "De voorletters waarmee een persoon aangeschreven wil worden."
+        },
+        "datumOverlijden": {
+          "type": "string",
+          "description": "De datum van overlijden van een ANDER NATUURLIJK PERSOON",
+          "pattern": "^[0-9]{4}([0-9]{2}|00)([0-9]{2}|00)$"
+        },
+        "geboorteland": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is geboren."
+        },
+        "geslachtsaanduiding": {
+          "type": "string",
+          "maxLength": 1,
+          "description": "Een aanduiding die aangeeft dat de ingeschrevene een man of een vrouw is, of dat het geslacht (nog) onbekend is."
+        },
+        "landOverlijden": {
+          "type": "string",
+          "description": "Het LAND waar de INGESCHREVEN PERSOON is overleden."
+        },
+        "voornamenAanschrijving": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De voornamen waarmee een persoon aangeschreven wil worden."
+        },
+        "voorvoegselGeslachtsnaam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Dat deel van de geslachtsnaam dat voorkomt in GBA Tabel 36, Voorvoegseltabel en, gescheiden door een spatie, vooraf gaat aan de rest van de geslachtsnaam."
+        },
+        "aanhefAanschrijving": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "De aanhef waarmee de persoon aangeschreven wil worden."
+        },
+        "adellijkeTitelOfPredikaat": {
+          "type": "string",
+          "description": "Een omschrijving die aangeeft welke titel of welk predikaat behoort tot de naam (bij adellijke titel geslachtsnaam, bij predikaat voornaam)."
+        },
+        "burgerservicenummer": {
+          "type": "string",
+          "maxLength": 9
+        },
+        "handlichting": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "Geeft aan of de rechter handlichting heeft verleend aan: - De Natuurlijk Persoon als eigenaar van een MaatschappelijkeActiviteit - De Natuurlijk Persoon als aansprakelijke"
+        },
+        "achternaam": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "nationaliteit": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "bijzonderNederlanderschap": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "anummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Het administratienummer van het kind, bedoeld in de Wet BRP."
+        },
+        "indicatieOverleden": {
+          "type": "boolean",
+          "description": "Indicatie Overleden is een indicatie of de persoon al dan niet overleden is.\n\nDeze indicatie is enkel van belang als de gegevens uit de BRP niet beschikbaar zijn De datum van overlijden is soms niet bekend, maar wel dat iemand overleden is."
+        },
+        "indicatieAfschermingPersoonsgegevens": {
+          "type": "boolean",
+          "description": "Indicatie Afscherming Persoonsgegevens is een indicatie om aan te geven dat de gegevens van een persoon zijn afgeschermd."
+        }
+      }
+    },
+    "Rechtspersoon": {
+      "title": "Rechtspersoon",
+      "description": "Een NATUURLIJK PERSOON of een NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "adresBinnenland": {
+          "type": "string",
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is."
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 149,
+          "description": "De aanduiding van het adres waar het SUBJECT verblijft dan wel bereikbaar is in het buitenland."
+        },
+        "rekeningnummer": {
+          "type": "string",
+          "maxLength": 34,
+          "pattern": "^[A-Z]{2}[0-9]{2}[A-Z0-9]{1,30}$",
+          "description": "Het nummer van een Nederlandse bank/girorekening, zoals dat door een bankinstelling als identificator aan een overeenkomst tussen de bank en een of meer subjecten wordt toegekend, op basis waarvan het SUBJECT in de regel financieel communiceert."
+        },
+        "emailadres": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Elektronisch postadres waaronder het subject in de regel bereikbaar is."
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 17,
+          "description": "De unieke identificatie van het SUBJECT"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "De benaming van het SUBJECT"
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "Bron: Handelsregister"
+        },
+        "telefoonnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Telefoonnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "adresCorrespondentie": {
+          "type": "string",
+          "maxLength": 100,
+          "description": "postbus of antwoordnummer"
+        }
+      }
+    }
+  }
+}

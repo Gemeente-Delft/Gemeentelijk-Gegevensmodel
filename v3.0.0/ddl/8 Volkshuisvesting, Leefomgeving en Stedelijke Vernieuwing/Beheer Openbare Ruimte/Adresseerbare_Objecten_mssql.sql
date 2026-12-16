@@ -1,43 +1,43 @@
-CREATE TABLE [OVERIGEADRESSEERBAAROBJECTAANDUIDING] (
-    [NUMMERAANDUIDING_ID] INT PRIMARY KEY,
-    [IDENTIFICATIECODE] VARCHAR(255)
+CREATE TABLE [adresseerbaar_object] (
+    [adresseerbaar_object_id] INT PRIMARY KEY,
+    [heeft_als_hoofdadres_nummeraanduiding_id] INT,
+    [identificatie] NVARCHAR(MAX),
+    [type_adresseerbaar_object] NVARCHAR(255),
+    [versie] INT
 );
 
-CREATE TABLE [NUMMERAANDUIDING] (
-    [NUMMERAANDUIDING_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDEGELDIGHEID] DATE,
-    [GECONSTATEERD] BIT,
-    [GEOMETRIE] GEOMETRY,
-    [HUISLETTER] VARCHAR(255),
-    [HUISNUMMER] VARCHAR(255),
-    [HUISNUMMERTOEVOEGING] VARCHAR(255),
-    [IDENTIFICATIE] VARCHAR(255),
-    [POSTCODE] VARCHAR(255),
-    [STATUS] VARCHAR(255),
-    [TYPEADRESSEERBAAROBJECT] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [nummeraanduiding] (
+    [nummeraanduiding_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [einde_geldigheid] DATE,
+    [geconstateerd] BIT,
+    [geometrie] GEOMETRY,
+    [heeft_als_nevenadres_adresseerbaar_object_id] INT,
+    [huisletter] NVARCHAR(1),
+    [huisnummer] INT,
+    [huisnummertoevoeging] NVARCHAR(4),
+    [identificatie] NVARCHAR(MAX),
+    [postcode] NVARCHAR(6),
+    [status] NVARCHAR(255),
+    [type_adresseerbaar_object] NVARCHAR(255),
+    [versie] INT
 );
 
-CREATE TABLE [ADRESSEERBAAROBJECT] (
-    [ADRESSEERBAAROBJECT_ID] INT PRIMARY KEY,
-    [HEEFT_ALS_HOOFDADRES_NUMMERAANDUIDING_ID] INT,
-    [HEEFT_ALS_NEVENADRES_NUMMERAANDUIDING_ID] INT,
-    [IDENTIFICATIE] VARCHAR(255),
-    [TYPEADRESSEERBAAROBJECT] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [overige_adresseerbaar_object_aanduiding] (
+    [nummeraanduiding_id] INT PRIMARY KEY,
+    [identificatiecode] NVARCHAR(255)
 );
 
-ALTER TABLE [OVERIGEADRESSEERBAAROBJECTAANDUIDING] ADD CONSTRAINT FK_OVERIGEADRESSEERBAAROBJECTAANDUIDING_GEN_NUMMERAANDUIDING FOREIGN KEY ([NUMMERAANDUIDING_ID]) REFERENCES [NUMMERAANDUIDING] ([NUMMERAANDUIDING_ID]);
--- Generalization to NUMMERAANDUIDING
+ALTER TABLE [overige_adresseerbaar_object_aanduiding] ADD CONSTRAINT fk_overige_adresseerbaar_object_aanduiding_gen_nummeraanduiding FOREIGN KEY ([nummeraanduiding_id]) REFERENCES [nummeraanduiding] ([nummeraanduiding_id]);
+-- Generalization to nummeraanduiding
 
-ALTER TABLE [ADRESSEERBAAROBJECT] ADD CONSTRAINT FK_ADRESSEERBAAROBJECT_HEEFT_ALS_NEVENADRES FOREIGN KEY ([HEEFT_ALS_NEVENADRES_NUMMERAANDUIDING_ID]) REFERENCES [NUMMERAANDUIDING] ([NUMMERAANDUIDING_ID]);
--- HEEFT_ALS_NEVENADRES (1 to 0..*, Connector_ID: 2268)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_heeft_als_nevenadres FOREIGN KEY ([heeft_als_nevenadres_adresseerbaar_object_id]) REFERENCES [adresseerbaar_object] ([adresseerbaar_object_id]);
+-- heeft_als_nevenadres (1 to 0..*, Connector_ID: 11127)
 
-ALTER TABLE [ADRESSEERBAAROBJECT] ADD CONSTRAINT FK_ADRESSEERBAAROBJECT_HEEFT_ALS_HOOFDADRES FOREIGN KEY ([HEEFT_ALS_HOOFDADRES_NUMMERAANDUIDING_ID]) REFERENCES [NUMMERAANDUIDING] ([NUMMERAANDUIDING_ID]);
--- HEEFT_ALS_HOOFDADRES (1 to 1, Connector_ID: 2274)
+ALTER TABLE [adresseerbaar_object] ADD CONSTRAINT fk_adresseerbaar_object_heeft_als_hoofdadres FOREIGN KEY ([heeft_als_hoofdadres_nummeraanduiding_id]) REFERENCES [nummeraanduiding] ([nummeraanduiding_id]);
+-- heeft_als_hoofdadres (1 to 1, Connector_ID: 11130)
 

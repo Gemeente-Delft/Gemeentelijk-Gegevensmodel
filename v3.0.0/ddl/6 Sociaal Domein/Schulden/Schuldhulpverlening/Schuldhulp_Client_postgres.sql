@@ -1,214 +1,214 @@
-CREATE TABLE ENUMSCHULDENSOORT_ENUM (
-    ENUMSCHULDENSOORT_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE enum_huishoudenssoort_enum (
+    enum_huishoudenssoort_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-INSERT INTO ENUMSCHULDENSOORT_ENUM (ENUMSCHULDENSOORT_ENUM_ID, VALUE) VALUES
+INSERT INTO enum_huishoudenssoort_enum (enum_huishoudenssoort_enum_id, value) VALUES
+    (1, 'INSTITUTIONEEL_HUISHOUDEN'),
+    (2, 'PARTICULIER_HUISHOUDEN');
+
+CREATE TABLE enum_schuldensoort_enum (
+    enum_schuldensoort_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
+);
+
+INSERT INTO enum_schuldensoort_enum (enum_schuldensoort_enum_id, value) VALUES
     (1, 'NUTS'),
     (2, 'OVERIG'),
     (3, 'PUBLIEK'),
     (4, 'ZORG');
 
-CREATE TABLE RECHTSPERSOON (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESBUITENLAND VARCHAR(255),
-    ADRESCORRESPONDENTIE VARCHAR(100),
-    EMAILADRES VARCHAR(80),
-    FAXNUMMER VARCHAR(20),
-    IDENTIFICATIE VARCHAR(255),
-    KVKNUMMER VARCHAR(20),
-    NAAM VARCHAR(200),
-    RECHTSVORM VARCHAR(100),
-    REKENINGNUMMER VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20)
+CREATE TABLE enum_woningbezit_enum (
+    enum_woningbezit_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE ENUMHUISHOUDENSSOORT_ENUM (
-    ENUMHUISHOUDENSSOORT_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO ENUMHUISHOUDENSSOORT_ENUM (ENUMHUISHOUDENSSOORT_ENUM_ID, VALUE) VALUES
-    (1, 'INSTITUUTTIONEEL_HUISHOUDEN'),
-    (2, 'PARTICULIER_HUISHOUDEN');
-
-CREATE TABLE INKOMEN (
-    INKOMEN_ID INTEGER PRIMARY KEY,
-    BRUTOBEDRAG DECIMAL(10,2),
-    EINDDATUM DATE,
-    INKOMENSCATEGORIE INTEGER,
-    INKOMSTENBRON INTEGER,
-    NETTOBEDRAG DECIMAL(10,2),
-    STARTDATUM DATE
-);
-
-CREATE TABLE ENUMWONINGBEZIT_ENUM (
-    ENUMWONINGBEZIT_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO ENUMWONINGBEZIT_ENUM (ENUMWONINGBEZIT_ENUM_ID, VALUE) VALUES
+INSERT INTO enum_woningbezit_enum (enum_woningbezit_enum_id, value) VALUES
     (1, 'EIGEN_WONING'),
     (2, 'HUURWONING'),
     (3, 'HUURWONING_GEEN_HUURTOESLAG'),
     (4, 'HUURWONING_WEL_HUURTOESLAG');
 
-CREATE TABLE ONDERNEMER (
-    ONDERNEMER_ID INTEGER PRIMARY KEY,
-    EINDDATUM DATE,
-    STARTDATUM DATE
+CREATE TABLE ondernemer (
+    ondernemer_id INTEGER PRIMARY KEY,
+    einddatum DATE,
+    startdatum DATE
 );
 
-CREATE TABLE PARTNER (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    DATUMTOT DATE,
-    DATUMVANAF DATE,
-    GETROUWDOFGEREGISTREERDPARTNER BOOLEAN,
-    SAMENWONEND BOOLEAN
+CREATE TABLE rechtspersoon (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_buitenland VARCHAR(149),
+    adres_correspondentie VARCHAR(100),
+    emailadres VARCHAR(80),
+    faxnummer VARCHAR(20),
+    identificatie VARCHAR(17),
+    kvk_nummer VARCHAR(20),
+    naam VARCHAR(200),
+    rechtsvorm VARCHAR(100),
+    rekeningnummer VARCHAR(34),
+    telefoonnummer VARCHAR(20)
 );
 
-CREATE TABLE SCHULDEISER (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200),
-    PEILDATUM DATE
+CREATE TABLE huishouden (
+    huishouden_id INTEGER PRIMARY KEY,
+    soort_enum_id INTEGER
 );
 
-CREATE TABLE HUISHOUDEN (
-    HUISHOUDEN_ID INTEGER PRIMARY KEY,
-    SOORT_ENUM_ID INTEGER
+CREATE TABLE woningbezit (
+    woningbezit_id INTEGER PRIMARY KEY,
+    einddatum DATE,
+    soort_enum_id INTEGER,
+    startdatum DATE
 );
 
-CREATE TABLE WONINGBEZIT (
-    WONINGBEZIT_ID INTEGER PRIMARY KEY,
-    EINDDATUM DATE,
-    SOORT_ENUM_ID INTEGER,
-    STARTDATUM DATE
+CREATE TABLE schuldeiser (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200),
+    peildatum DATE
 );
 
-CREATE TABLE LEEFSITUATIE (
-    LEEFSITUATIE_ID INTEGER PRIMARY KEY,
-    DATUMGELDIGTOT DATE,
-    DATUMGELDIGVANAF DATE,
-    HEEFT_INKOMEN_ID INTEGER,
-    HEEFT_PARTNER_ID INTEGER,
-    IS_ONDERNEMER_ID INTEGER
+CREATE TABLE client (
+    client_id INTEGER PRIMARY KEY,
+    code VARCHAR(80),
+    gezagsdrager_gekend BOOLEAN,
+    juridische_status VARCHAR(80),
+    maakt_onderdeel_uit_van_huishouden_id INTEGER,
+    wettelijke_vertegenwoordiging VARCHAR(80)
 );
 
-CREATE TABLE SCHULD (
-    SCHULD_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    PEILDATUM DATE,
-    SCHULDSOORT_ENUM_ID INTEGER,
-    SCHULD_BIJ_SCHULDEISER_ID INTEGER,
-    ZAKELIJKESCHULD BOOLEAN
+CREATE TABLE natuurlijk_persoon (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    aanduiding_naamgebruik VARCHAR(50),
+    aanhef_aanschrijving VARCHAR(50),
+    academische_titel VARCHAR(80),
+    achternaam VARCHAR(100),
+    adellijke_titel_of_predikaat VARCHAR(255),
+    anummer VARCHAR(20),
+    bijzonder_nederlanderschap VARCHAR(50),
+    burgerservicenummer VARCHAR(9),
+    datum_geboorte CHAR(8),
+    datum_overlijden CHAR(8),
+    geboorteland VARCHAR(255),
+    geboorteplaats VARCHAR(200),
+    geslachtsaanduiding VARCHAR(1),
+    geslachtsnaam VARCHAR(200),
+    geslachtsnaam_aanschrijving VARCHAR(200),
+    handlichting VARCHAR(50),
+    indicatie_afscherming_persoonsgegevens BOOLEAN,
+    indicatie_overleden BOOLEAN,
+    land_overlijden VARCHAR(255),
+    maakt_onderdeel_uit_van_huishouden_id INTEGER,
+    nationaliteit VARCHAR(100),
+    overlijdensplaats VARCHAR(200),
+    voorletters_aanschrijving VARCHAR(20),
+    voornamen VARCHAR(200),
+    voornamen_aanschrijving VARCHAR(200),
+    voorvoegsel_geslachtsnaam VARCHAR(80)
 );
 
-CREATE TABLE NATUURLIJKPERSOON (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    AANDUIDINGNAAMGEBRUIK VARCHAR(50),
-    AANHEFAANSCHRIJVING VARCHAR(50),
-    ACADEMISCHETITEL VARCHAR(80),
-    ACHTERNAAM VARCHAR(100),
-    ADELLIJKETITELOFPREDIKAAT VARCHAR(255),
-    ANUMMER VARCHAR(20),
-    BIJZONDERNEDERLANDERSCHAP VARCHAR(50),
-    BURGERSERVICENUMMER VARCHAR(255),
-    DATUMGEBOORTE DATE,
-    DATUMOVERLIJDEN DATE,
-    GEBOORTELAND VARCHAR(255),
-    GEBOORTEPLAATS VARCHAR(200),
-    GESLACHTSAANDUIDING VARCHAR(255),
-    GESLACHTSNAAM VARCHAR(200),
-    GESLACHTSNAAMAANSCHRIJVING VARCHAR(200),
-    HANDLICHTING VARCHAR(50),
-    INDICATIEAFSCHERMINGPERSOONSGEGEVENS BOOLEAN,
-    INDICATIEOVERLEDEN BOOLEAN,
-    LANDOVERLIJDEN VARCHAR(255),
-    MAAKT_ONDERDEEL_UIT_VAN_HUISHOUDEN_ID INTEGER,
-    NATIONALITEIT VARCHAR(100),
-    OVERLIJDENSPLAATS VARCHAR(200),
-    VOORLETTERSAANSCHRIJVING VARCHAR(20),
-    VOORNAMEN VARCHAR(200),
-    VOORNAMENAANSCHRIJVING VARCHAR(200),
-    VOORVOEGSELGESLACHTSNAAM VARCHAR(80)
+CREATE TABLE leefsituatie (
+    leefsituatie_id INTEGER PRIMARY KEY,
+    datum_geldig_tot DATE,
+    datum_geldig_vanaf DATE,
+    heeft_financiele_situatie_client_id INTEGER,
+    is_ondernemer_id INTEGER
 );
 
-CREATE TABLE KP_LFSTT_WNNGBZT (
-    KP_LFSTT_WNNGBZT_ID INTEGER PRIMARY KEY,
-    LEEFSITUATIE_ID INTEGER,
-    WONINGBEZIT_ID INTEGER
+CREATE TABLE schuldhulptraject (
+    schuldhulptraject_id INTEGER PRIMARY KEY,
+    einddatum DATE,
+    heeft_traject_client_id INTEGER,
+    omschrijving TEXT,
+    startdatum DATE,
+    toekenningsdatum DATE,
+    totaal_schuldbedrag_bij_aanvang_schuld DECIMAL(10,2)
 );
 
-CREATE TABLE CLIENT (
-    CLIENT_ID INTEGER PRIMARY KEY,
-    CODE VARCHAR(80),
-    GEZAGSDRAGERGEKEND BOOLEAN,
-    HEEFT_FINANCIELE_SITUATIE_LEEFSITUATIE_ID INTEGER,
-    JURIDISCHESTATUS VARCHAR(80),
-    MAAKT_ONDERDEEL_UIT_VAN_HUISHOUDEN_ID INTEGER,
-    WETTELIJKEVERTEGENWOORDIGING VARCHAR(80)
+CREATE TABLE inkomen (
+    inkomen_id INTEGER PRIMARY KEY,
+    bruto_bedrag DECIMAL(10,2),
+    einddatum DATE,
+    heeft_leefsituatie_id INTEGER,
+    inkomenscategorie INTEGER,
+    inkomstenbron INTEGER,
+    netto_bedrag DECIMAL(10,2),
+    startdatum DATE
 );
 
-CREATE TABLE SCHULDHULPTRAJECT (
-    SCHULDHULPTRAJECT_ID INTEGER PRIMARY KEY,
-    EINDDATUM DATE,
-    HEEFT_SCHULD_ID INTEGER,
-    HEEFT_TRAJECT_CLIENT_ID INTEGER,
-    OMSCHRIJVING TEXT,
-    STARTDATUM DATE,
-    TOEKENNINGSDATUM DATE,
-    TOTAALSCHULDBEDRAGBIJAANVANGSCHULD DECIMAL(10,2)
+CREATE TABLE kp_lfstt_wnngbzt (
+    kp_lfstt_wnngbzt_id INTEGER PRIMARY KEY,
+    leefsituatie_id INTEGER,
+    woningbezit_id INTEGER
 );
 
-ALTER TABLE PARTNER ADD CONSTRAINT FK_PARTNER_GEN_NATUURLIJKPERSOON FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES NATUURLIJKPERSOON (RECHTSPERSOON_ID);
--- Generalization to NATUURLIJKPERSOON
+CREATE TABLE partner (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    datum_tot DATE,
+    datum_vanaf DATE,
+    getrouwd_of_geregistreerd_partner BOOLEAN,
+    heeft_leefsituatie_id INTEGER,
+    samenwonend BOOLEAN
+);
 
-ALTER TABLE SCHULDEISER ADD CONSTRAINT FK_SCHULDEISER_GEN_RECHTSPERSOON FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- Generalization to RECHTSPERSOON
+CREATE TABLE schuld (
+    schuld_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    heeft_schuldhulptraject_id INTEGER,
+    peildatum DATE,
+    schuldsoort_enum_id INTEGER,
+    schuld_bij_schuldeiser_id INTEGER,
+    zakelijke_schuld BOOLEAN
+);
 
-ALTER TABLE NATUURLIJKPERSOON ADD CONSTRAINT FK_NATUURLIJKPERSOON_GEN_RECHTSPERSOON FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- Generalization to RECHTSPERSOON
+ALTER TABLE partner ADD CONSTRAINT fk_partner_gen_natuurlijk_persoon FOREIGN KEY (rechtspersoon_id) REFERENCES natuurlijk_persoon (rechtspersoon_id);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE KP_LFSTT_WNNGBZT ADD CONSTRAINT FK_KP_LFSTT_WNNGBZT_1 FOREIGN KEY (LEEFSITUATIE_ID) REFERENCES LEEFSITUATIE (LEEFSITUATIE_ID);
--- LEEFSITUATIE (many-to-many junction, Connector_ID: 984)
+ALTER TABLE schuldeiser ADD CONSTRAINT fk_schuldeiser_gen_rechtspersoon FOREIGN KEY (rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- Generalization to rechtspersoon
 
-ALTER TABLE KP_LFSTT_WNNGBZT ADD CONSTRAINT FK_KP_LFSTT_WNNGBZT_2 FOREIGN KEY (WONINGBEZIT_ID) REFERENCES WONINGBEZIT (WONINGBEZIT_ID);
--- WONINGBEZIT (many-to-many junction, Connector_ID: 984)
+ALTER TABLE natuurlijk_persoon ADD CONSTRAINT fk_natuurlijk_persoon_gen_rechtspersoon FOREIGN KEY (rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- Generalization to rechtspersoon
 
-ALTER TABLE CLIENT ADD CONSTRAINT FK_CLIENT_MAAKT_ONDERDEEL_UIT_VAN FOREIGN KEY (MAAKT_ONDERDEEL_UIT_VAN_HUISHOUDEN_ID) REFERENCES HUISHOUDEN (HUISHOUDEN_ID);
--- MAAKT_ONDERDEEL_UIT_VAN (0..* to 1, Connector_ID: 949)
+ALTER TABLE kp_lfstt_wnngbzt ADD CONSTRAINT fk_kp_lfstt_wnngbzt_1 FOREIGN KEY (leefsituatie_id) REFERENCES leefsituatie (leefsituatie_id);
+-- leefsituatie (many-to-many junction, Connector_ID: 11778)
 
-ALTER TABLE SCHULDHULPTRAJECT ADD CONSTRAINT FK_SCHULDHULPTRAJECT_HEEFT_TRAJECT FOREIGN KEY (HEEFT_TRAJECT_CLIENT_ID) REFERENCES CLIENT (CLIENT_ID);
--- HEEFT_TRAJECT (0..* to 1..2, Connector_ID: 965)
+ALTER TABLE kp_lfstt_wnngbzt ADD CONSTRAINT fk_kp_lfstt_wnngbzt_2 FOREIGN KEY (woningbezit_id) REFERENCES woningbezit (woningbezit_id);
+-- woningbezit (many-to-many junction, Connector_ID: 11778)
 
-ALTER TABLE SCHULDHULPTRAJECT ADD CONSTRAINT FK_SCHULDHULPTRAJECT_HEEFT FOREIGN KEY (HEEFT_SCHULD_ID) REFERENCES SCHULD (SCHULD_ID);
--- HEEFT (1 to 0..*, Connector_ID: 970)
+ALTER TABLE natuurlijk_persoon ADD CONSTRAINT fk_natuurlijk_persoon_maakt_onderdeel_uit_van FOREIGN KEY (maakt_onderdeel_uit_van_huishouden_id) REFERENCES huishouden (huishouden_id);
+-- maakt_onderdeel_uit_van (1..* to 0..1, Connector_ID: 11726)
 
-ALTER TABLE SCHULD ADD CONSTRAINT FK_SCHULD_SCHULD_BIJ FOREIGN KEY (SCHULD_BIJ_SCHULDEISER_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- SCHULD_BIJ (0..* to 1, Connector_ID: 971)
+ALTER TABLE client ADD CONSTRAINT fk_client_maakt_onderdeel_uit_van FOREIGN KEY (maakt_onderdeel_uit_van_huishouden_id) REFERENCES huishouden (huishouden_id);
+-- maakt_onderdeel_uit_van (0..* to 1, Connector_ID: 11740)
 
-ALTER TABLE CLIENT ADD CONSTRAINT FK_CLIENT_HEEFT_FINANCIELE_SITUATIE FOREIGN KEY (HEEFT_FINANCIELE_SITUATIE_LEEFSITUATIE_ID) REFERENCES LEEFSITUATIE (LEEFSITUATIE_ID);
--- HEEFT_FINANCIELE_SITUATIE (1 to 0..*, Connector_ID: 981)
+ALTER TABLE schuldhulptraject ADD CONSTRAINT fk_schuldhulptraject_heeft_traject FOREIGN KEY (heeft_traject_client_id) REFERENCES client (client_id);
+-- heeft_traject (0..* to 1..2, Connector_ID: 11759)
 
-ALTER TABLE LEEFSITUATIE ADD CONSTRAINT FK_LEEFSITUATIE_IS FOREIGN KEY (IS_ONDERNEMER_ID) REFERENCES ONDERNEMER (ONDERNEMER_ID);
--- IS (1 to 0..1, Connector_ID: 983)
+ALTER TABLE schuld ADD CONSTRAINT fk_schuld_heeft FOREIGN KEY (heeft_schuldhulptraject_id) REFERENCES schuldhulptraject (schuldhulptraject_id);
+-- heeft (1 to 0..*, Connector_ID: 11764)
 
-ALTER TABLE LEEFSITUATIE ADD CONSTRAINT FK_LEEFSITUATIE_HEEFT FOREIGN KEY (HEEFT_PARTNER_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- HEEFT (0..1 to 0..*, Connector_ID: 985)
+ALTER TABLE schuld ADD CONSTRAINT fk_schuld_schuld_bij FOREIGN KEY (schuld_bij_schuldeiser_id) REFERENCES schuldeiser (rechtspersoon_id);
+-- schuld_bij (0..* to 1, Connector_ID: 11765)
 
-ALTER TABLE LEEFSITUATIE ADD CONSTRAINT FK_LEEFSITUATIE_HEEFT_2 FOREIGN KEY (HEEFT_INKOMEN_ID) REFERENCES INKOMEN (INKOMEN_ID);
--- HEEFT (1 to 0..*, Connector_ID: 988)
+ALTER TABLE leefsituatie ADD CONSTRAINT fk_leefsituatie_heeft_financiele_situatie FOREIGN KEY (heeft_financiele_situatie_client_id) REFERENCES client (client_id);
+-- heeft_financiele_situatie (1 to 0..*, Connector_ID: 11775)
 
-ALTER TABLE NATUURLIJKPERSOON ADD CONSTRAINT FK_NATUURLIJKPERSOON_MAAKT_ONDERDEEL_UIT_VAN FOREIGN KEY (MAAKT_ONDERDEEL_UIT_VAN_HUISHOUDEN_ID) REFERENCES HUISHOUDEN (HUISHOUDEN_ID);
--- MAAKT_ONDERDEEL_UIT_VAN (1..* to 0..1, Connector_ID: 1889)
+ALTER TABLE leefsituatie ADD CONSTRAINT fk_leefsituatie_is FOREIGN KEY (is_ondernemer_id) REFERENCES ondernemer (ondernemer_id);
+-- IS (1 to 0..1, Connector_ID: 11777)
 
-ALTER TABLE SCHULD ADD CONSTRAINT FK_SCHULD_SCHULDSOORT_ENUM_ID FOREIGN KEY (SCHULDSOORT_ENUM_ID) REFERENCES ENUMSCHULDENSOORT_ENUM (ENUMSCHULDENSOORT_ENUM_ID);
--- SCHULDSOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE partner ADD CONSTRAINT fk_partner_heeft FOREIGN KEY (heeft_leefsituatie_id) REFERENCES leefsituatie (leefsituatie_id);
+-- heeft (0..1 to 0..*, Connector_ID: 11779)
 
-ALTER TABLE WONINGBEZIT ADD CONSTRAINT FK_WONINGBEZIT_SOORT_ENUM_ID FOREIGN KEY (SOORT_ENUM_ID) REFERENCES ENUMWONINGBEZIT_ENUM (ENUMWONINGBEZIT_ENUM_ID);
--- SOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE inkomen ADD CONSTRAINT fk_inkomen_heeft FOREIGN KEY (heeft_leefsituatie_id) REFERENCES leefsituatie (leefsituatie_id);
+-- heeft (1 to 0..*, Connector_ID: 11782)
 
-ALTER TABLE HUISHOUDEN ADD CONSTRAINT FK_HUISHOUDEN_SOORT_ENUM_ID FOREIGN KEY (SOORT_ENUM_ID) REFERENCES ENUMHUISHOUDENSSOORT_ENUM (ENUMHUISHOUDENSSOORT_ENUM_ID);
--- SOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE schuld ADD CONSTRAINT fk_schuld_schuldsoort_enum_id FOREIGN KEY (schuldsoort_enum_id) REFERENCES enum_schuldensoort_enum (enum_schuldensoort_enum_id);
+-- schuldsoort_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE woningbezit ADD CONSTRAINT fk_woningbezit_soort_enum_id FOREIGN KEY (soort_enum_id) REFERENCES enum_woningbezit_enum (enum_woningbezit_enum_id);
+-- soort_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE huishouden ADD CONSTRAINT fk_huishouden_soort_enum_id FOREIGN KEY (soort_enum_id) REFERENCES enum_huishoudenssoort_enum (enum_huishoudenssoort_enum_id);
+-- soort_enum_id (1 to 1, Connector_ID: enum_ref)
 

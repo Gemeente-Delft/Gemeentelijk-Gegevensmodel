@@ -1,160 +1,160 @@
-CREATE TABLE `ADRESSEERBAAROBJECT` (
-    `ADRESSEERBAAROBJECT_ID` INT PRIMARY KEY,
-    `HEEFT_ALS_HOOFDADRES_NUMMERAANDUIDING_ID` INT,
-    `HEEFT_ALS_NEVENADRES_NUMMERAANDUIDING_ID` INT,
-    `IDENTIFICATIE` VARCHAR(255),
-    `TYPEADRESSEERBAAROBJECT` VARCHAR(255),
-    `VERSIE` INT
+CREATE TABLE `adresseerbaar_object` (
+    `adresseerbaar_object_id` INT PRIMARY KEY,
+    `heeft_als_hoofdadres_nummeraanduiding_id` INT,
+    `identificatie` TEXT,
+    `type_adresseerbaar_object` VARCHAR(255),
+    `versie` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `LIGPLAATS` (
-    `ADRESSEERBAAROBJECT_ID` INT PRIMARY KEY,
-    `BEGINGELDIGHEID` DATE,
-    `DATUMEINDE` DATE,
-    `DATUMINGANG` DATE,
-    `DOCUMENTDATUM` DATE,
-    `DOCUMENTNUMMER` INT,
-    `EINDGELDIGHEID` DATE,
-    `GECONSTATEERD` BOOLEAN,
-    `GEOMETRIE` GEOMETRY,
-    `IDENTIFICATIE` VARCHAR(255),
-    `STATUS` VARCHAR(255),
-    `VERSIE` VARCHAR(255)
+CREATE TABLE `ligplaats` (
+    `adresseerbaar_object_id` INT PRIMARY KEY,
+    `begin_geldigheid` DATE,
+    `datum_einde` DATE,
+    `datum_ingang` DATE,
+    `documentdatum` DATE,
+    `documentnummer` INT,
+    `eind_geldigheid` DATE,
+    `geconstateerd` BOOLEAN,
+    `geometrie` GEOMETRY,
+    `identificatie` TEXT,
+    `status` VARCHAR(255),
+    `versie` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OPENBARERUIMTE` (
-    `OPENBARERUIMTE_ID` INT PRIMARY KEY,
-    `BEGINGELDIGHEID` VARCHAR(255),
-    `DATUMEINDE` DATE,
-    `DATUMINGANG` DATE,
-    `DOCUMENTDATUM` DATE,
-    `DOCUMENTNUMMER` INT,
-    `EINDGELDIGHEID` DATE,
-    `GECONSTATEERD` BOOLEAN,
-    `GEOMETRIE` GEOMETRY,
-    `HUISNUMMERRANGE_EVEN_EN_ONEVEN_NUMMERS` VARCHAR(255),
-    `HUISNUMMERRANGE_EVEN_NUMMERS` VARCHAR(255),
-    `HUISNUMMERRANGE_ONEVEN_NUMMERS` VARCHAR(255),
-    `IDENTIFICATIE` VARCHAR(255),
-    `LABELNAAM` VARCHAR(80),
-    `NAAMOPENBARERUIMTE` VARCHAR(80),
-    `STATUS` VARCHAR(255),
-    `STRAATCODE` VARCHAR(80),
-    `STRAATNAAM` VARCHAR(255),
-    `TYPEOPENBARERUIMTE` VARCHAR(255),
-    `VERSIE` INT,
-    `WEGSEGMENT` VARCHAR(255)
+CREATE TABLE `nummeraanduiding` (
+    `nummeraanduiding_id` INT PRIMARY KEY,
+    `begin_geldigheid` DATE,
+    `datum_einde` DATE,
+    `datum_ingang` DATE,
+    `documentdatum` DATE,
+    `documentnummer` INT,
+    `einde_geldigheid` DATE,
+    `geconstateerd` BOOLEAN,
+    `geometrie` GEOMETRY,
+    `heeft_als_nevenadres_adresseerbaar_object_id` INT,
+    `huisletter` VARCHAR(1),
+    `huisnummer` INT,
+    `huisnummertoevoeging` VARCHAR(4),
+    `identificatie` TEXT,
+    `ligt_aan_openbare_ruimte_id` INT,
+    `postcode` VARCHAR(6),
+    `status` VARCHAR(255),
+    `type_adresseerbaar_object` VARCHAR(255),
+    `versie` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OVERIGEADRESSEERBAAROBJECTAANDUIDING` (
-    `NUMMERAANDUIDING_ID` INT PRIMARY KEY,
-    `IDENTIFICATIECODE` VARCHAR(255)
+CREATE TABLE `openbare_ruimte` (
+    `openbare_ruimte_id` INT PRIMARY KEY,
+    `begin_geldigheid` DATE,
+    `datum_einde` DATE,
+    `datum_ingang` DATE,
+    `documentdatum` DATETIME,
+    `documentnummer` INT,
+    `eind_geldigheid` DATE,
+    `geconstateerd` BOOLEAN,
+    `geometrie` GEOMETRY,
+    `huisnummerrange_even_en_oneven_nummers` VARCHAR(11),
+    `huisnummerrange_even_nummers` VARCHAR(11),
+    `huisnummerrange_oneven_nummers` VARCHAR(11),
+    `identificatie` TEXT,
+    `label_naam` VARCHAR(80),
+    `naam_openbareruimte` VARCHAR(80),
+    `status` VARCHAR(255),
+    `straatcode` VARCHAR(80),
+    `straatnaam` VARCHAR(24),
+    `type_openbareruimte` VARCHAR(255),
+    `versie` INT,
+    `wegsegment` GEOMETRY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OVERIGBENOEMDTERREIN` (
-    `ADRESSEERBAAROBJECT_ID` INT PRIMARY KEY,
-    `GEBRUIKSDOELOVERIGBENOEMDTERREIN` VARCHAR(255),
-    `HEEFT_ALS_OFFICIEEL_ADRES_OVERIGEADRESSEERBAAROBJECTAANDUIDING_ID` INT,
-    `OVERIGBENOEMDTERREINIDENTIFICATIE` VARCHAR(255)
+CREATE TABLE `overig_benoemd_terrein` (
+    `adresseerbaar_object_id` INT PRIMARY KEY,
+    `gebruiksdoel_overig_benoemd_terrein` VARCHAR(255),
+    `heeft_als_officieel_adres_overige_adrssrbr_object_aanduiding_id` INT,
+    `overig_benoemd_terrein_identificatie` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VERBLIJFSOBJECT` (
-    `ADRESSEERBAAROBJECT_ID` INT PRIMARY KEY,
-    `AANTALKAMERS` VARCHAR(255),
-    `BEGINGELDIGHEID` DATE,
-    `DATUMEINDE` DATE,
-    `DATUMINGANG` DATE,
-    `DOCUMENTDATUM` DATE,
-    `DOCUMENTNUMMER` INT,
-    `EINDGELDIGHEID` DATE,
-    `GEBRUIKSDOEL` VARCHAR(255),
-    `GECONSTATEERD` BOOLEAN,
-    `GEOMETRIE` GEOMETRY,
-    `HOOGSTEBOUWLAAG` VARCHAR(255),
-    `IDENTIFICATIE` VARCHAR(255),
-    `LAAGSTEBOUWLAAG` VARCHAR(255),
-    `ONTSLUITINGVERDIEPING` VARCHAR(255),
-    `OPPERVLAKTE` INT,
-    `SOORTWOONOBJECT` VARCHAR(255),
-    `STATUS` VARCHAR(255),
-    `TOEGANGBOUWLAAG` VARCHAR(255),
-    `VERSIE` INT
+CREATE TABLE `overige_adresseerbaar_object_aanduiding` (
+    `nummeraanduiding_id` INT PRIMARY KEY,
+    `identificatiecode` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `NUMMERAANDUIDING` (
-    `NUMMERAANDUIDING_ID` INT PRIMARY KEY,
-    `BEGINGELDIGHEID` VARCHAR(255),
-    `DATUMEINDE` DATE,
-    `DATUMINGANG` DATE,
-    `DOCUMENTDATUM` DATE,
-    `DOCUMENTNUMMER` INT,
-    `EINDEGELDIGHEID` DATE,
-    `GECONSTATEERD` BOOLEAN,
-    `GEOMETRIE` GEOMETRY,
-    `HUISLETTER` VARCHAR(255),
-    `HUISNUMMER` VARCHAR(255),
-    `HUISNUMMERTOEVOEGING` VARCHAR(255),
-    `IDENTIFICATIE` VARCHAR(255),
-    `LIGT_AAN_OPENBARERUIMTE_ID` INT,
-    `POSTCODE` VARCHAR(255),
-    `STATUS` VARCHAR(255),
-    `TYPEADRESSEERBAAROBJECT` VARCHAR(255),
-    `VERSIE` INT
+CREATE TABLE `overig_gebouwd_object` (
+    `adresseerbaar_object_id` INT PRIMARY KEY,
+    `bouwjaar` INT,
+    `heeft_als_officieel_adres_overige_adrssrbr_object_aanduiding_id` INT,
+    `indicatie_planobject` BOOLEAN,
+    `overig_gebouwd_object_identificatie` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OVERIGGEBOUWDOBJECT` (
-    `ADRESSEERBAAROBJECT_ID` INT PRIMARY KEY,
-    `BOUWJAAR` VARCHAR(255),
-    `HEEFT_ALS_OFFICIEEL_ADRES_OVERIGEADRESSEERBAAROBJECTAANDUIDING_ID` INT,
-    `INDICATIEPLANOBJECT` BOOLEAN,
-    `OVERIGGEBOUWDOBJECTIDENTIFICATIE` VARCHAR(255)
+CREATE TABLE `standplaats` (
+    `adresseerbaar_object_id` INT PRIMARY KEY,
+    `begin_geldigheid` DATE,
+    `datum_einde` DATE,
+    `datum_ingang` DATE,
+    `documentdatum` DATE,
+    `documentnummer` INT,
+    `eind_geldigheid` DATE,
+    `geconstateerd` BOOLEAN,
+    `geometrie` GEOMETRY,
+    `identificatie` TEXT,
+    `status` VARCHAR(255),
+    `versie` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `STANDPLAATS` (
-    `ADRESSEERBAAROBJECT_ID` INT PRIMARY KEY,
-    `DATUM_BEGIN_GELDIGHEID` DATE,
-    `DATUM_EINDE` DATE,
-    `DATUM_EINDE_GELDIGHEID` DATE,
-    `DATUM_INGANG` DATE,
-    `DOCUMENTDATUM` DATE,
-    `DOCUMENTNUMMER` INT,
-    `GECONSTATEERD` BOOLEAN,
-    `GEOMETRIE` GEOMETRY,
-    `IDENTIFICATIE` VARCHAR(255),
-    `STATUS` VARCHAR(255),
-    `VERSIE` INT
+CREATE TABLE `verblijfsobject` (
+    `adresseerbaar_object_id` INT PRIMARY KEY,
+    `aantal_kamers` INT,
+    `begin_geldigheid` DATE,
+    `datum_einde` DATE,
+    `datum_ingang` DATE,
+    `documentdatum` DATE,
+    `documentnummer` INT,
+    `eind_geldigheid` DATE,
+    `gebruiksdoel` VARCHAR(255),
+    `geconstateerd` BOOLEAN,
+    `geometrie` GEOMETRY,
+    `hoogste_bouwlaag` INT,
+    `identificatie` TEXT,
+    `laagste_bouwlaag` INT,
+    `ontsluiting_verdieping` VARCHAR(255),
+    `oppervlakte` INT,
+    `soort_woonobject` VARCHAR(255),
+    `status` VARCHAR(255),
+    `toegang_bouwlaag` INT,
+    `versie` INT
 ) ENGINE=InnoDB;
 
-ALTER TABLE `VERBLIJFSOBJECT` ADD CONSTRAINT FK_VERBLIJFSOBJECT_GEN_ADRESSEERBAAROBJECT FOREIGN KEY (`ADRESSEERBAAROBJECT_ID`) REFERENCES `ADRESSEERBAAROBJECT` (`ADRESSEERBAAROBJECT_ID`);
--- Generalization to ADRESSEERBAAROBJECT
+ALTER TABLE `ligplaats` ADD CONSTRAINT fk_ligplaats_gen_adresseerbaar_object FOREIGN KEY (`adresseerbaar_object_id`) REFERENCES `adresseerbaar_object` (`adresseerbaar_object_id`);
+-- Generalization to adresseerbaar_object
 
-ALTER TABLE `LIGPLAATS` ADD CONSTRAINT FK_LIGPLAATS_GEN_ADRESSEERBAAROBJECT FOREIGN KEY (`ADRESSEERBAAROBJECT_ID`) REFERENCES `ADRESSEERBAAROBJECT` (`ADRESSEERBAAROBJECT_ID`);
--- Generalization to ADRESSEERBAAROBJECT
+ALTER TABLE `standplaats` ADD CONSTRAINT fk_standplaats_gen_adresseerbaar_object FOREIGN KEY (`adresseerbaar_object_id`) REFERENCES `adresseerbaar_object` (`adresseerbaar_object_id`);
+-- Generalization to adresseerbaar_object
 
-ALTER TABLE `STANDPLAATS` ADD CONSTRAINT FK_STANDPLAATS_GEN_ADRESSEERBAAROBJECT FOREIGN KEY (`ADRESSEERBAAROBJECT_ID`) REFERENCES `ADRESSEERBAAROBJECT` (`ADRESSEERBAAROBJECT_ID`);
--- Generalization to ADRESSEERBAAROBJECT
+ALTER TABLE `verblijfsobject` ADD CONSTRAINT fk_verblijfsobject_gen_adresseerbaar_object FOREIGN KEY (`adresseerbaar_object_id`) REFERENCES `adresseerbaar_object` (`adresseerbaar_object_id`);
+-- Generalization to adresseerbaar_object
 
-ALTER TABLE `OVERIGEADRESSEERBAAROBJECTAANDUIDING` ADD CONSTRAINT FK_OVERIGEADRESSEERBAAROBJECTAANDUIDING_GEN_NUMMERAANDUIDING FOREIGN KEY (`NUMMERAANDUIDING_ID`) REFERENCES `NUMMERAANDUIDING` (`NUMMERAANDUIDING_ID`);
--- Generalization to NUMMERAANDUIDING
+ALTER TABLE `overig_benoemd_terrein` ADD CONSTRAINT fk_overig_benoemd_terrein_gen_adresseerbaar_object FOREIGN KEY (`adresseerbaar_object_id`) REFERENCES `adresseerbaar_object` (`adresseerbaar_object_id`);
+-- Generalization to adresseerbaar_object
 
-ALTER TABLE `OVERIGGEBOUWDOBJECT` ADD CONSTRAINT FK_OVERIGGEBOUWDOBJECT_GEN_ADRESSEERBAAROBJECT FOREIGN KEY (`ADRESSEERBAAROBJECT_ID`) REFERENCES `ADRESSEERBAAROBJECT` (`ADRESSEERBAAROBJECT_ID`);
--- Generalization to ADRESSEERBAAROBJECT
+ALTER TABLE `overig_gebouwd_object` ADD CONSTRAINT fk_overig_gebouwd_object_gen_adresseerbaar_object FOREIGN KEY (`adresseerbaar_object_id`) REFERENCES `adresseerbaar_object` (`adresseerbaar_object_id`);
+-- Generalization to adresseerbaar_object
 
-ALTER TABLE `OVERIGBENOEMDTERREIN` ADD CONSTRAINT FK_OVERIGBENOEMDTERREIN_GEN_ADRESSEERBAAROBJECT FOREIGN KEY (`ADRESSEERBAAROBJECT_ID`) REFERENCES `ADRESSEERBAAROBJECT` (`ADRESSEERBAAROBJECT_ID`);
--- Generalization to ADRESSEERBAAROBJECT
+ALTER TABLE `overige_adresseerbaar_object_aanduiding` ADD CONSTRAINT fk_overige_adresseerbaar_object_aanduiding_gen_nummeraanduiding FOREIGN KEY (`nummeraanduiding_id`) REFERENCES `nummeraanduiding` (`nummeraanduiding_id`);
+-- Generalization to nummeraanduiding
 
-ALTER TABLE `OVERIGBENOEMDTERREIN` ADD CONSTRAINT FK_OVERIGBENOEMDTERREIN_HEEFT_ALS_OFFICIEEL_ADRES FOREIGN KEY (`HEEFT_ALS_OFFICIEEL_ADRES_OVERIGEADRESSEERBAAROBJECTAANDUIDING_ID`) REFERENCES `NUMMERAANDUIDING` (`NUMMERAANDUIDING_ID`);
--- HEEFT_ALS_OFFICIEEL_ADRES (0..1 to 1, Connector_ID: 1952)
+ALTER TABLE `overig_gebouwd_object` ADD CONSTRAINT fk_overig_gebouwd_object_heeft_als_officieel_adres FOREIGN KEY (`heeft_als_officieel_adres_overige_adrssrbr_object_aanduiding_id`) REFERENCES `overige_adresseerbaar_object_aanduiding` (`nummeraanduiding_id`);
+-- heeft_als_officieel_adres (0..1 to 0..1, Connector_ID: 10923)
 
-ALTER TABLE `OVERIGGEBOUWDOBJECT` ADD CONSTRAINT FK_OVERIGGEBOUWDOBJECT_HEEFT_ALS_OFFICIEEL_ADRES FOREIGN KEY (`HEEFT_ALS_OFFICIEEL_ADRES_OVERIGEADRESSEERBAAROBJECTAANDUIDING_ID`) REFERENCES `NUMMERAANDUIDING` (`NUMMERAANDUIDING_ID`);
--- HEEFT_ALS_OFFICIEEL_ADRES (0..1 to 0..1, Connector_ID: 1953)
+ALTER TABLE `overig_benoemd_terrein` ADD CONSTRAINT fk_overig_benoemd_terrein_heeft_als_officieel_adres FOREIGN KEY (`heeft_als_officieel_adres_overige_adrssrbr_object_aanduiding_id`) REFERENCES `overige_adresseerbaar_object_aanduiding` (`nummeraanduiding_id`);
+-- heeft_als_officieel_adres (0..1 to 1, Connector_ID: 10932)
 
-ALTER TABLE `ADRESSEERBAAROBJECT` ADD CONSTRAINT FK_ADRESSEERBAAROBJECT_HEEFT_ALS_NEVENADRES FOREIGN KEY (`HEEFT_ALS_NEVENADRES_NUMMERAANDUIDING_ID`) REFERENCES `NUMMERAANDUIDING` (`NUMMERAANDUIDING_ID`);
--- HEEFT_ALS_NEVENADRES (1 to 0..*, Connector_ID: 2268)
+ALTER TABLE `nummeraanduiding` ADD CONSTRAINT fk_nummeraanduiding_heeft_als_nevenadres FOREIGN KEY (`heeft_als_nevenadres_adresseerbaar_object_id`) REFERENCES `adresseerbaar_object` (`adresseerbaar_object_id`);
+-- heeft_als_nevenadres (1 to 0..*, Connector_ID: 11127)
 
-ALTER TABLE `ADRESSEERBAAROBJECT` ADD CONSTRAINT FK_ADRESSEERBAAROBJECT_HEEFT_ALS_HOOFDADRES FOREIGN KEY (`HEEFT_ALS_HOOFDADRES_NUMMERAANDUIDING_ID`) REFERENCES `NUMMERAANDUIDING` (`NUMMERAANDUIDING_ID`);
--- HEEFT_ALS_HOOFDADRES (1 to 1, Connector_ID: 2274)
+ALTER TABLE `adresseerbaar_object` ADD CONSTRAINT fk_adresseerbaar_object_heeft_als_hoofdadres FOREIGN KEY (`heeft_als_hoofdadres_nummeraanduiding_id`) REFERENCES `nummeraanduiding` (`nummeraanduiding_id`);
+-- heeft_als_hoofdadres (1 to 1, Connector_ID: 11130)
 
-ALTER TABLE `NUMMERAANDUIDING` ADD CONSTRAINT FK_NUMMERAANDUIDING_LIGT_AAN FOREIGN KEY (`LIGT_AAN_OPENBARERUIMTE_ID`) REFERENCES `OPENBARERUIMTE` (`OPENBARERUIMTE_ID`);
--- LIGT_AAN (0..* to 1, Connector_ID: 2281)
+ALTER TABLE `nummeraanduiding` ADD CONSTRAINT fk_nummeraanduiding_ligt_aan FOREIGN KEY (`ligt_aan_openbare_ruimte_id`) REFERENCES `openbare_ruimte` (`openbare_ruimte_id`);
+-- ligt_aan (0..* to 1, Connector_ID: 11135)
 

@@ -1,28 +1,28 @@
-CREATE TABLE [DOCUMENT] (
-    [DOCUMENT_ID] INT PRIMARY KEY,
-    [COCUMENTBESCHRIJVING] VARCHAR(255),
-    [DATUMCREATIEDOCUMENT] DATE,
-    [DATUMONTVANGSTDOCUMENT] DATE,
-    [DATUMVERZENDINGDOCUMENT] DATE,
-    [DOCUMENTAUTEUR] VARCHAR(200),
-    [DOCUMENTIDENTIFICATIE] VARCHAR(255),
-    [DOCUMENTTITEL] VARCHAR(200),
-    [VERTROUWELIJKAANDUIDING] VARCHAR(20)
+CREATE TABLE [document] (
+    [document_id] INT PRIMARY KEY,
+    [datum_creatie_document] DATE,
+    [datum_ontvangstdocument] DATE,
+    [datum_verzending_document] DATE,
+    [document_auteur] NVARCHAR(200),
+    [document_beschrijving] NVARCHAR(1000),
+    [document_identificatie] NVARCHAR(40),
+    [document_titel] NVARCHAR(200),
+    [vertrouwelijk_aanduiding] NVARCHAR(20)
 );
 
-CREATE TABLE [VERKEERSBESLUIT] (
-    [VERKEERSBESLUIT_ID] INT PRIMARY KEY,
-    [DATUMBESLUIT] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [HUISNUMMER] VARCHAR(255),
-    [IS_VASTGELEGD_IN_DOCUMENT_ID] INT,
-    [POSTCODE] VARCHAR(255),
-    [REFERENTIENUMMER] VARCHAR(80),
-    [STRAAT] VARCHAR(200),
-    [TITEL] VARCHAR(255)
+CREATE TABLE [verkeersbesluit] (
+    [verkeersbesluit_id] INT PRIMARY KEY,
+    [datum_besluit] DATE,
+    [datum_einde] DATETIME2,
+    [datum_start] DATETIME2,
+    [huisnummer] NVARCHAR(40),
+    [is_vastgelegd_in_document_id] INT,
+    [postcode] NVARCHAR(6),
+    [referentienummer] NVARCHAR(80),
+    [straat] NVARCHAR(200),
+    [titel] NVARCHAR(250)
 );
 
-ALTER TABLE [VERKEERSBESLUIT] ADD CONSTRAINT FK_VERKEERSBESLUIT_IS_VASTGELEGD_IN FOREIGN KEY ([IS_VASTGELEGD_IN_DOCUMENT_ID]) REFERENCES [DOCUMENT] ([DOCUMENT_ID]);
--- IS_VASTGELEGD_IN (1 to 1, Connector_ID: 1263)
+ALTER TABLE [verkeersbesluit] ADD CONSTRAINT fk_verkeersbesluit_is_vastgelegd_in FOREIGN KEY ([is_vastgelegd_in_document_id]) REFERENCES [document] ([document_id]);
+-- is_vastgelegd_in (1 to 1, Connector_ID: 12217)
 

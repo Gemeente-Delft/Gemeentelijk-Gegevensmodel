@@ -1,79 +1,79 @@
-CREATE TABLE `MILIEUSTRAAT` (
-    `MILIEUSTRAAT_ID` INT PRIMARY KEY,
-    `ADRESAANDUIDING` VARCHAR(255),
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` TEXT
+CREATE TABLE `fractie` (
+    `fractie_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80),
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `FRACTIE` (
-    `FRACTIE_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` TEXT
+CREATE TABLE `milieustraat` (
+    `milieustraat_id` INT PRIMARY KEY,
+    `adresaanduiding` VARCHAR(255),
+    `naam` VARCHAR(80),
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `STORTING` (
-    `STORTING_ID` INT PRIMARY KEY,
-    `BIJ_MILIEUSTRAAT_ID` INT,
-    `DATUMTIJD` DATETIME,
-    `GEWICHT` INT
+CREATE TABLE `pas` (
+    `pas_id` INT PRIMARY KEY,
+    `adresaanduiding` VARCHAR(255),
+    `pasnummer` VARCHAR(40)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_MLSTRT_FRCT` (
-    `KP_MLSTRT_FRCT_ID` INT PRIMARY KEY,
-    `MILIEUSTRAAT_ID` INT,
-    `FRACTIE_ID` INT
+CREATE TABLE `prijsregel` (
+    `prijsregel_id` INT PRIMARY KEY,
+    `bedrag` DECIMAL(10,2),
+    `betreft_fractie_id` INT,
+    `credit` BOOLEAN
 ) ENGINE=InnoDB;
 
-CREATE TABLE `PRIJSREGEL` (
-    `PRIJSREGEL_ID` INT PRIMARY KEY,
-    `BEDRAG` DECIMAL(10,2),
-    `BETREFT_FRACTIE_ID` INT,
-    `CREDIT` BOOLEAN
+CREATE TABLE `kp_mlstrt_frct` (
+    `kp_mlstrt_frct_id` INT PRIMARY KEY,
+    `milieustraat_id` INT,
+    `fractie_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `PAS` (
-    `PAS_ID` INT PRIMARY KEY,
-    `ADRESAANDUIDING` VARCHAR(255),
-    `PASNUMMER` VARCHAR(255),
-    `UITGEVOERDE_STORTING_STORTING_ID` INT
+CREATE TABLE `kp_pas_mlstrt` (
+    `kp_pas_mlstrt_id` INT PRIMARY KEY,
+    `pas_id` INT,
+    `milieustraat_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_STRTNG_FRCT` (
-    `KP_STRTNG_FRCT_ID` INT PRIMARY KEY,
-    `STORTING_ID` INT,
-    `FRACTIE_ID` INT
+CREATE TABLE `storting` (
+    `storting_id` INT PRIMARY KEY,
+    `bij_milieustraat_id` INT,
+    `datumtijd` DATETIME,
+    `gewicht` INT,
+    `uitgevoerde_storting_pas_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_PAS_MLSTRT` (
-    `KP_PAS_MLSTRT_ID` INT PRIMARY KEY,
-    `PAS_ID` INT,
-    `MILIEUSTRAAT_ID` INT
+CREATE TABLE `kp_strtng_frct` (
+    `kp_strtng_frct_id` INT PRIMARY KEY,
+    `storting_id` INT,
+    `fractie_id` INT
 ) ENGINE=InnoDB;
 
-ALTER TABLE `KP_PAS_MLSTRT` ADD CONSTRAINT FK_KP_PAS_MLSTRT_1 FOREIGN KEY (`PAS_ID`) REFERENCES `PAS` (`PAS_ID`);
--- PAS (many-to-many junction, Connector_ID: 817)
+ALTER TABLE `kp_pas_mlstrt` ADD CONSTRAINT fk_kp_pas_mlstrt_1 FOREIGN KEY (`pas_id`) REFERENCES `pas` (`pas_id`);
+-- pas (many-to-many junction, Connector_ID: 11605)
 
-ALTER TABLE `KP_PAS_MLSTRT` ADD CONSTRAINT FK_KP_PAS_MLSTRT_2 FOREIGN KEY (`MILIEUSTRAAT_ID`) REFERENCES `MILIEUSTRAAT` (`MILIEUSTRAAT_ID`);
--- MILIEUSTRAAT (many-to-many junction, Connector_ID: 817)
+ALTER TABLE `kp_pas_mlstrt` ADD CONSTRAINT fk_kp_pas_mlstrt_2 FOREIGN KEY (`milieustraat_id`) REFERENCES `milieustraat` (`milieustraat_id`);
+-- milieustraat (many-to-many junction, Connector_ID: 11605)
 
-ALTER TABLE `KP_STRTNG_FRCT` ADD CONSTRAINT FK_KP_STRTNG_FRCT_1 FOREIGN KEY (`STORTING_ID`) REFERENCES `STORTING` (`STORTING_ID`);
--- STORTING (many-to-many junction, Connector_ID: 824)
+ALTER TABLE `kp_strtng_frct` ADD CONSTRAINT fk_kp_strtng_frct_1 FOREIGN KEY (`storting_id`) REFERENCES `storting` (`storting_id`);
+-- storting (many-to-many junction, Connector_ID: 11612)
 
-ALTER TABLE `KP_STRTNG_FRCT` ADD CONSTRAINT FK_KP_STRTNG_FRCT_2 FOREIGN KEY (`FRACTIE_ID`) REFERENCES `FRACTIE` (`FRACTIE_ID`);
--- FRACTIE (many-to-many junction, Connector_ID: 824)
+ALTER TABLE `kp_strtng_frct` ADD CONSTRAINT fk_kp_strtng_frct_2 FOREIGN KEY (`fractie_id`) REFERENCES `fractie` (`fractie_id`);
+-- fractie (many-to-many junction, Connector_ID: 11612)
 
-ALTER TABLE `KP_MLSTRT_FRCT` ADD CONSTRAINT FK_KP_MLSTRT_FRCT_1 FOREIGN KEY (`MILIEUSTRAAT_ID`) REFERENCES `MILIEUSTRAAT` (`MILIEUSTRAAT_ID`);
--- MILIEUSTRAAT (many-to-many junction, Connector_ID: 825)
+ALTER TABLE `kp_mlstrt_frct` ADD CONSTRAINT fk_kp_mlstrt_frct_1 FOREIGN KEY (`milieustraat_id`) REFERENCES `milieustraat` (`milieustraat_id`);
+-- milieustraat (many-to-many junction, Connector_ID: 11613)
 
-ALTER TABLE `KP_MLSTRT_FRCT` ADD CONSTRAINT FK_KP_MLSTRT_FRCT_2 FOREIGN KEY (`FRACTIE_ID`) REFERENCES `FRACTIE` (`FRACTIE_ID`);
--- FRACTIE (many-to-many junction, Connector_ID: 825)
+ALTER TABLE `kp_mlstrt_frct` ADD CONSTRAINT fk_kp_mlstrt_frct_2 FOREIGN KEY (`fractie_id`) REFERENCES `fractie` (`fractie_id`);
+-- fractie (many-to-many junction, Connector_ID: 11613)
 
-ALTER TABLE `PAS` ADD CONSTRAINT FK_PAS_UITGEVOERDE_STORTING FOREIGN KEY (`UITGEVOERDE_STORTING_STORTING_ID`) REFERENCES `STORTING` (`STORTING_ID`);
--- UITGEVOERDE_STORTING (1 to 0..*, Connector_ID: 815)
+ALTER TABLE `storting` ADD CONSTRAINT fk_storting_uitgevoerde_storting FOREIGN KEY (`uitgevoerde_storting_pas_id`) REFERENCES `pas` (`pas_id`);
+-- uitgevoerde_storting (1 to 0..*, Connector_ID: 11603)
 
-ALTER TABLE `STORTING` ADD CONSTRAINT FK_STORTING_BIJ FOREIGN KEY (`BIJ_MILIEUSTRAAT_ID`) REFERENCES `MILIEUSTRAAT` (`MILIEUSTRAAT_ID`);
--- BIJ (0..* to 1, Connector_ID: 818)
+ALTER TABLE `storting` ADD CONSTRAINT fk_storting_bij FOREIGN KEY (`bij_milieustraat_id`) REFERENCES `milieustraat` (`milieustraat_id`);
+-- bij (0..* to 1, Connector_ID: 11606)
 
-ALTER TABLE `PRIJSREGEL` ADD CONSTRAINT FK_PRIJSREGEL_BETREFT FOREIGN KEY (`BETREFT_FRACTIE_ID`) REFERENCES `FRACTIE` (`FRACTIE_ID`);
--- BETREFT (1..* to 1, Connector_ID: 826)
+ALTER TABLE `prijsregel` ADD CONSTRAINT fk_prijsregel_betreft FOREIGN KEY (`betreft_fractie_id`) REFERENCES `fractie` (`fractie_id`);
+-- betreft (1..* to 1, Connector_ID: 11614)
 

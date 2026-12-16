@@ -1,52 +1,52 @@
-CREATE TABLE `BEPERKINGSCATEGORIE` (
-    `BEPERKINGSCATEGORIE_ID` INT PRIMARY KEY,
-    `CODE` VARCHAR(255),
-    `WET` VARCHAR(255)
+CREATE TABLE `beperkingscategorie` (
+    `beperkingscategorie_id` INT PRIMARY KEY,
+    `code` VARCHAR(8),
+    `wet` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BEPERKINGSCORESOORT` (
-    `BEPERKINGSCORESOORT_ID` INT PRIMARY KEY,
-    `VRAAG` VARCHAR(200),
-    `WET` VARCHAR(255)
+CREATE TABLE `beperkingscoresoort` (
+    `beperkingscoresoort_id` INT PRIMARY KEY,
+    `vraag` VARCHAR(200),
+    `wet` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BESCHIKKING` (
-    `BESCHIKKING_ID` INT PRIMARY KEY,
-    `CODE` VARCHAR(20),
-    `COMMENTAAR` VARCHAR(200),
-    `DATUMAFGIFTE` DATE,
-    `GRONDSLAGEN` INT,
-    `WET` VARCHAR(255)
+CREATE TABLE `beschikking` (
+    `beschikking_id` INT PRIMARY KEY,
+    `code` VARCHAR(20),
+    `commentaar` VARCHAR(200),
+    `datum_afgifte` DATE,
+    `grondslagen` INT,
+    `wet` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BEPERKINGSCORE` (
-    `BEPERKINGSCORE_ID` INT PRIMARY KEY,
-    `COMMENTAAR` VARCHAR(200),
-    `IS_EEN_BEPERKINGSCORESOORT_ID` INT,
-    `SCORE` INT,
-    `WET` VARCHAR(255)
+CREATE TABLE `beperkingscore` (
+    `beperkingscore_id` INT PRIMARY KEY,
+    `beperking_id` INT,
+    `commentaar` VARCHAR(200),
+    `is_een_beperkingscoresoort_id` INT,
+    `score` INT,
+    `wet` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BEPERKING` (
-    `BEPERKING_ID` INT PRIMARY KEY,
-    `BEPERKINGSCORE_ID` INT,
-    `CATEGORIE` INT,
-    `COMMENTAAR` INT,
-    `DUUR` INT,
-    `IS_EEN_BEPERKINGSCATEGORIE_ID` INT,
-    `IS_GEBASEERD_OP_BESCHIKKING_ID` INT,
-    `WET` VARCHAR(255)
+CREATE TABLE `beperking` (
+    `beperking_id` INT PRIMARY KEY,
+    `categorie` INT,
+    `commentaar` INT,
+    `duur` INT,
+    `is_een_beperkingscategorie_id` INT,
+    `is_gebaseerd_op_beschikking_id` INT,
+    `wet` VARCHAR(255)
 ) ENGINE=InnoDB;
 
-ALTER TABLE `BEPERKINGSCORE` ADD CONSTRAINT FK_BEPERKINGSCORE_IS_EEN FOREIGN KEY (`IS_EEN_BEPERKINGSCORESOORT_ID`) REFERENCES `BEPERKINGSCORESOORT` (`BEPERKINGSCORESOORT_ID`);
--- IS_EEN (0..* to 0..1, Connector_ID: 1070)
+ALTER TABLE `beperkingscore` ADD CONSTRAINT fk_beperkingscore_is_een FOREIGN KEY (`is_een_beperkingscoresoort_id`) REFERENCES `beperkingscoresoort` (`beperkingscoresoort_id`);
+-- is_een (0..* to 0..1, Connector_ID: 12001)
 
-ALTER TABLE `BEPERKING` ADD CONSTRAINT FK_BEPERKING_BEPERKINGSCORE FOREIGN KEY (`BEPERKINGSCORE_ID`) REFERENCES `BEPERKINGSCORE` (`BEPERKINGSCORE_ID`);
--- unnamed (0..1 to 0..*, Connector_ID: 1071)
+ALTER TABLE `beperkingscore` ADD CONSTRAINT fk_beperkingscore_beperking FOREIGN KEY (`beperking_id`) REFERENCES `beperking` (`beperking_id`);
+-- unnamed (0..1 to 0..*, Connector_ID: 12002)
 
-ALTER TABLE `BEPERKING` ADD CONSTRAINT FK_BEPERKING_IS_GEBASEERD_OP FOREIGN KEY (`IS_GEBASEERD_OP_BESCHIKKING_ID`) REFERENCES `BESCHIKKING` (`BESCHIKKING_ID`);
--- IS_GEBASEERD_OP (0..* to 0..1, Connector_ID: 1072)
+ALTER TABLE `beperking` ADD CONSTRAINT fk_beperking_is_gebaseerd_op FOREIGN KEY (`is_gebaseerd_op_beschikking_id`) REFERENCES `beschikking` (`beschikking_id`);
+-- is_gebaseerd_op (0..* to 0..1, Connector_ID: 12003)
 
-ALTER TABLE `BEPERKING` ADD CONSTRAINT FK_BEPERKING_IS_EEN FOREIGN KEY (`IS_EEN_BEPERKINGSCATEGORIE_ID`) REFERENCES `BEPERKINGSCATEGORIE` (`BEPERKINGSCATEGORIE_ID`);
--- IS_EEN (0..* to 0..1, Connector_ID: 1073)
+ALTER TABLE `beperking` ADD CONSTRAINT fk_beperking_is_een FOREIGN KEY (`is_een_beperkingscategorie_id`) REFERENCES `beperkingscategorie` (`beperkingscategorie_id`);
+-- is_een (0..* to 0..1, Connector_ID: 12004)
 

@@ -1,0 +1,1087 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Hoofdobjecten IMGeo en Beheerobjecten",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Hoofdobjecten IMGeo en Beheerobjecten",
+  "$defs": {
+    "Beheerobject": {
+      "title": "Beheerobject",
+      "description": "Verzamelobject - niveau 1",
+      "type": "object",
+      "properties": {
+        "aangemaaktDoor": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Medewerker (ID) welke het beheerobject in het beheersysteem aangemaakt heeft."
+        },
+        "beginGarantieperiode": {
+          "type": "string",
+          "format": "date",
+          "description": "Jaar waarin de garantieperiode van het opgeleverde beheerobject begint.\nEenheid: mmddyyyy"
+        },
+        "beheergebied": {
+          "type": "string",
+          "description": "Aanduiding van het beheergebied waarbinnen het beheerobject ligt. Indeling in beheergebieden is organisatiespecifiek."
+        },
+        "beheerobjectMemo": {
+          "type": "string",
+          "description": "Mogelijkheid om 1 of meerdere memovelden te registreren bij een beheerobject."
+        },
+        "beschermdeFloraEnFauna": {
+          "type": "boolean",
+          "description": "Aanduiding voor aanwezigheid  beschermde plantensoort en beschermde diersoort."
+        },
+        "buurt": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de buurt waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met buurtgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "datumMutatie": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop de digitale gegevens van het beheerobject voor het laatst gewijzigd zijn.\nEenheid: mmddyyyy"
+        },
+        "datumOplevering": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het beheerobject daadwerkelijk opgeleverd is. Begin van de garantieperiode.\nEenheid: mmddyyyy"
+        },
+        "datumPublicatieLV": {
+          "type": "string",
+          "format": "date",
+          "description": "Tijdstip waarop deze instantie van het beheerobject is opgenomen in de landelijke voorziening.\nEenheid: mmddyyyy"
+        },
+        "datumVerwijdering": {
+          "type": "string",
+          "format": "date",
+          "description": "Materiële levensduur, EindeGeldigheid\nEenheid: mmddyyyy"
+        },
+        "eindeGarantieperiode": {
+          "type": "string",
+          "format": "date",
+          "description": "Jaar waarin de garantieperiode van het opgeleverde beheerobject eindigt.\nEenheid: mmddyyyy"
+        },
+        "gebiedstype": {
+          "type": "string",
+          "description": "Aanduiding van het gebiedstype waarbinnen het beheerobject ligt. Conform de indeling zoals toegepast bij de CROW Benchmark Beheerprestaties."
+        },
+        "gemeente": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Naam van de gemeente waarbinnen het beheerobject ligt."
+        },
+        "gewijzigdDoor": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Medewerker (ID) welke het beheerobject in het beheersysteem gewijzigd heeft."
+        },
+        "grondsoort": {
+          "type": "string",
+          "description": "Aanduiding van de grondsoort op de plaats van het beheerobject. Voor de CROW Systematiek Wegbeheer kunnen uitsluitend de volgende vier grondsoorten worden gebruikt: zand, klei, klei/veen, veen. Overname uit een bodemkaart met grondsoorten of uit een referentielijst."
+        },
+        "grondsoortPlus": {
+          "type": "string",
+          "description": "Verdere bijzondering van de grondsoort op de plaats van het beheerobject."
+        },
+        "objectBeginTijd": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Creatiedatum van het digitale beheerobject binnen het beheersysteem of in de bovenliggende georegistratie\nEenheid: mmddyyyy"
+        },
+        "objectEindtijd": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Vervaldatum van het digitale beheerobject binnen het beheersysteem of in de bovenliggende georegistratie\nEenheid: mmddyyyy"
+        },
+        "onderhoudsplichtige": {
+          "type": "string",
+          "description": "Organisatie welke verantwoordelijk is voor het onderhoud van het beheerobject."
+        },
+        "openbareRuimte": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de openbare ruimte, zoals gedefinieerd in IMGeo of in de BAG, waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met grenzen openbare ruimtes of uit de Basisregistratie Adressen en Gebouwen (zonder begrenzing)\nToelichting: Link naar: www.definities.geostandaarden.nl        Definitie IMGeo: een openbare ruime is een door het bevoegde gemeentelijke orgaan als zodanig aangewezen en van een naam voorziene buitenruimte die binnen één woonplaats is gelegen."
+        },
+        "postcode": {
+          "type": "string",
+          "maxLength": 6,
+          "description": "Aanduiding van het postcodegebied waarbinnen het beheerobject ligt. Overname uit 6 positie postcodekaart"
+        },
+        "stadsdeel": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van het stadsdeel waarbinnen het beheerobject ligt.  Overname uit IMGeo-bestand met woonplaats- of stadsdeelgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "theoretischEindejaar": {
+          "type": "integer",
+          "description": "Jaar dat het beheerobject aan het theoretische einde van haar levensduur is.\nEenheid: Jaartal"
+        },
+        "tijdstipRegistratie": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Formele historie, tijdstip registratie beheerobject.\nEenheid: mmddyyyy"
+        },
+        "typeBeheerder": {
+          "type": "string",
+          "description": "Een publiekrechtelijke instantie of (rechts)persoon die toeziet op de instandhouding van o.a. een object, kunstwerk of waterstaatswerk. De typen beheerder zijn conform de indeling in bronhouders (BGT).\nToelichting: De waarde wordt gebruikt voor de duiding van het fysieke beheer. De beheerder is de organisatie die verantwoordelijk voor het beheer van het terrein. Dit hoeft niet dezelfde organisatie te zijn die de (juridisch) eigenaar is van het terrein. Beheerder en Bronhouder hebben daarmee geen overlap."
+        },
+        "typeBeheerderPlus": {
+          "type": "string",
+          "description": "Nadere aanduiding van de beheerder van het beheerobject."
+        },
+        "typeEigenaar": {
+          "type": "string",
+          "description": "(rechts)persoon die het meest  omvattend recht op een zaak heeft . De typen eigenaren zijn conform de indeling in bronhouders (BGT)."
+        },
+        "typeEigenaarPlus": {
+          "type": "string",
+          "description": "Nadere aanduiding van de eigenaar van het beheerobject."
+        },
+        "typeLigging": {
+          "type": "string",
+          "description": "Aanduiding van de ligging van het beheerobject binnen of buiten de bebouwde kom.\nToelichting: Voor de bebouwde komgrens zijn verschillende definities, vanuit verschillende wetten. Suggestie: bebouwde komgrens aanhouden zoals vastgesteld door de gemeente die de eigenaar is van het beheerobject. Zie ook: Wegenverkeerswet, Wegenwet, Omgevingswet"
+        },
+        "waterschap": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van het waterschap, waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met waterschapsgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "wijk": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de wijk waarbinnen het beheerobject ligt. Overname uit IMGeo-bestand met wijkgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "woonplaats": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Aanduiding van de woonplaats waarbinnen het beheerobject ligt.  Overname uit IMGeo-bestand met woonplaats- of stadsdeelgrenzen\nToelichting: Link naar: www.definities.geostandaarden.nl"
+        },
+        "zettingsgevoeligheid": {
+          "type": "string",
+          "description": "‘Zettingsgevoelig’ is de indicatie van de zettingsgevoeligheid van de ondergrond of bodem. Zetting is het proces waar grond onder invloed van een belasting wordt samengedrukt; ook wel het geleidelijk en min of meer gelijkmatig"
+        },
+        "zettingsgevoeligheidPlus": {
+          "type": "string",
+          "description": "Aanduiding voor de mate van zettingsgevoeligheid."
+        }
+      }
+    },
+    "IMGeoObject": {
+      "title": "IMGeoObject",
+      "description": "Abstractie van een fenomeen in de werkelijkheid, dat direct of indirect is geassocieerd met een locatie relatief ten opzichte van de aarde. [NEN 3610:2011]",
+      "type": "object",
+      "properties": {
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date"
+        },
+        "identificatie": {
+          "type": "string"
+        },
+        "geometrieSoort": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "Pand": {
+      "title": "Pand",
+      "description": "Een pand is een kleinste bij de totstandkoming functioneel en bouwkundig-constructief zelfstandige eenheid die direct en duurzaam met de aarde is verbonden en betreedbaar en afsluitbaar is. Beschrijving: Een zelfstandig bouwwerk, zowel zelfstandig in de manier hoe het is gebouwd als waarvoor het is bedoeld om te gebruiken. Een pand voldoet ook aan de volgende eisen: een pand is direct en voor lange tijd met de aarde verbonden (een pand is niet makkelijk te verplaatsen) en een pand kun je binnengaan en afsluiten. Een eenheid kan alleen een pand zijn als het voldoet aan alle eisen uit de Catalogus BAG 2018.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "De unieke aanduiding van een PAND"
+        },
+        "status": {
+          "type": "string",
+          "description": "De fase van de levenscyclus van een PAND, waarin het betreffende PAND zich bevindt.\n<ul>\n\t<li>Bouwvergunning verleend</li>\n\t<li>Niet gerealiseerd pand</li>\n\t<li>Bouw gestart</li>\n\t<li>Pand in gebruik (niet ingemeten)</li>\n\t<li>Pand in gebruik</li>\n\t<li>Sloopvergunning verleend</li>\n\t<li>Pand gesloopt</li>\n\t<li>Pand buiten gebruik</li>\n\t<li>Verbouwing pand</li>\n\t<li>Pand ten onrechte opgevoerd</li>\n</ul>"
+        },
+        "statusVoortgangBouw": {
+          "type": "string",
+          "description": "De fase van de bouw, verbouw of sloop waarin het betreffende PAND zich bevindt"
+        },
+        "oorspronkelijkBouwjaar": {
+          "type": "integer",
+          "description": "<font color=\"#0f0f0f\">De aanduiding van het jaar waarin een PAND oorspronkelijk als bouwkundig gereed is of wordt opgeleverd.</font>"
+        },
+        "oppervlakte": {
+          "type": "integer",
+          "description": "De gebruiksoppervlakte van een PAND in gehele vierkante meters."
+        },
+        "brutoInhoudPand": {
+          "type": "integer",
+          "description": "Aanduiding in kubieke meters van de bruto inhoud van het PAND."
+        },
+        "geconstateerd": {
+          "type": "boolean",
+          "description": "Een aanduiding waarmee kan worden aangegeven dat een object in de registratie is opgenomen als gevolg van een feitelijke constatering, zonder dat er op het moment van opname sprake is van een formele grondslag voor deze opname.\n\nDit geeft aan dat een PAND in de registratie is opgenomen als gevolg van een feitelijke constatering en niet op basis van een regulier brondocument"
+        },
+        "hoogsteBouwlaag": {
+          "type": "integer",
+          "description": "De ligging van de hoogste bouwlaag van het pand gerekend ten opzichte van het straatpeil."
+        },
+        "laagsteBouwlaag": {
+          "type": "integer",
+          "description": "De ligging van de laagste bouwlaag van het pand gerekend ten opzichte van het straatpeil."
+        },
+        "geometrieBovenaanzicht": {
+          "type": "string",
+          "description": "<font color=\"#0f0f0f\">De minimaal tweedimensionale geometrische representatie van het bovenaanzicht van de omtrekken van een PAND</font>"
+        },
+        "geometrieMaaiveld": {
+          "type": "string",
+          "description": "De tweedimensionale geometrische representatie van de omtrekken van een PAND op maaiveldniveau"
+        },
+        "relatieveHoogteligging": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het pand"
+        },
+        "documentnummer": {
+          "type": "string",
+          "description": "Het unieke nummer van het brondocument"
+        },
+        "documentdatum": {
+          "type": "string",
+          "format": "date-time",
+          "description": "De datum waarop het brondocument is vastgesteld"
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie BeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen. Beschrijving Vanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nEindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.\nBeschrijving\nTot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "geometriePunt": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop het object is ontstaan"
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        }
+      }
+    },
+    "BegroeidTerreindeel": {
+      "title": "BegroeidTerreindeel",
+      "description": "Kleinste functioneel onafhankelijk stukje van een terrein dat er binnen het objecttype Terrein van NEN 3610 wordt onderscheiden, met aaneengesloten homogene vegetatie.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een begroeid terreindeel"
+        },
+        "status": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het begroeid terreindeel."
+        },
+        "relatieveHoogteligging": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het begroeid terreindeel"
+        },
+        "fysiekVoorkomen": {
+          "type": "string",
+          "description": "Classificatie van het vegetatiedek, ingedeeld naar soort vegetatie."
+        },
+        "plusFysiekVoorkomen": {
+          "type": "string",
+          "description": "Nadere classificatie van het vegetatiedek, ingedeeld naar soort vegetatie."
+        },
+        "kruinlijngeometrie": {
+          "type": "string",
+          "description": "Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling."
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een begroeid terreindeel."
+        },
+        "LOD0Geometrie": {
+          "type": "string",
+          "description": "De geometrische representatie van een begroeid terreindeel als multivlak in 2.5D op level of detail 0."
+        },
+        "opTalud": {
+          "type": "boolean",
+          "description": "Indicatie of het object wel of niet op een hellend vlak ligt."
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het begroeid terreindeel is ontstaan."
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het begroeid terreindeel ongeldig is geworden."
+        }
+      }
+    },
+    "FunctioneelGebied": {
+      "title": "FunctioneelGebied",
+      "description": "Begrensd en benoemd gebied dat door een functionele eenheid beschreven wordt.",
+      "type": "object",
+      "properties": {
+        "identificatieFunctioneelGebied": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een functioneel gebied."
+        },
+        "statusFunctioneelGebied": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het functioneel gebied."
+        },
+        "naamFunctioneelGebied": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "De benaming van het functioneel gebied."
+        },
+        "geometrieFunctioneelGebied": {
+          "type": "string",
+          "description": "De tweedimensionale geometrische representatie van de omtrekken van het functioneel gebied."
+        },
+        "datumBeginGeldigheidFunctioneelGebied": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het functioneel gebied is ontstaan."
+        },
+        "datumEindeGeldigheidFunctioneelGebied": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het functioneel gebied ongeldig is geworden."
+        }
+      }
+    },
+    "Gebouwinstallatie": {
+      "title": "Gebouwinstallatie",
+      "description": "Een component aan de buitenzijde van een gebouw, die het aanzicht van het gebouw mede bepaalt.",
+      "type": "object",
+      "properties": {
+        "identificatieGebouwinstallatie": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een gebouwinstallatie."
+        },
+        "statusGebouwinstallatie": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van de gebouwinstallatie."
+        },
+        "geometrieGebouwinstallatie": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een gebouwinstallatie."
+        },
+        "typeGebouwinstallatie": {
+          "type": "string",
+          "description": "Specificatie van het soort gebouwinstallatie."
+        },
+        "LOD0GeometrieGebouwinstallatie": {
+          "type": "string",
+          "description": "De geometrische representatie van een gebouwinstallatie als vlak in 2.5D op level of detail 0."
+        },
+        "relatieveHoogteliggingGebouwinstallatie": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van de gebouwinstallatie."
+        },
+        "datumBeginGeldigheidGebouwinstallatie": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gebouwinstallatie is ontstaan."
+        },
+        "datumEindeGeldigheidGebouwinstallatie": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gebouwinstallatie ongeldig is geworden."
+        }
+      }
+    },
+    "Inrichtingselement": {
+      "title": "Inrichtingselement",
+      "description": "Ruimtelijk object al dan niet ter detaillering dan wel ter inrichting van de\noverige benoemde ruimtelijke objecten of een ander inrichtingselement.",
+      "type": "object",
+      "properties": {
+        "identificatieInrichtingselement": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een inrichtingselement."
+        },
+        "statusInrichtingselement": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van een inrichtingselement."
+        },
+        "geometrieInrichtingselement": {
+          "type": "string",
+          "description": "De geometrische representatie van een inrichtingselement."
+        },
+        "typeInrichtingselement": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">Specificatie van de aard van het inrichtingselement.</font>"
+        },
+        "plusTypeInrichtingselement": {
+          "type": "string",
+          "description": "Specificatie van het soort inrichtingselement."
+        },
+        "relatieveHoogteliggingInrichtingselement": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het inrichtingselement."
+        },
+        "LOD0GeometrieInrichtingselement": {
+          "type": "string",
+          "description": "De geometrische representatie van een inrichtingselement als punt, lijn of vlak in 2.5D op level of detail 0."
+        },
+        "datumBeginGeldigheidInrichtingselement": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het inrichtingselement is ontstaan."
+        },
+        "datumEindeGeldigheidInrichtingselement": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het inrichtingselement ongeldig is geworden."
+        }
+      }
+    },
+    "Kunstwerkdeel": {
+      "title": "Kunstwerkdeel",
+      "description": "Onderdeel van een civiel-technisch werk voor de infrastructuur van wegen, water, spoorbanen, waterkeringen en/of leidingen.",
+      "type": "object",
+      "properties": {
+        "identificatieKunstwerkdeel": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een kunstwerkdeel"
+        },
+        "statusKunstwerkdeel": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het kunstwerkdeel."
+        },
+        "relatieveHoogteliggingKunstwerkdeel": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het kunstwerkdeel"
+        },
+        "geometrieKunstwerkdeel": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een kunstwerkdeel"
+        },
+        "LOD0GeometrieKunstwerkdeel": {
+          "type": "string",
+          "description": "De geometrische representatie van een kunstwerkdeel als punt, lijn of vlak in 2.5D op level of detail 0."
+        },
+        "LOD1GeometrieKunstwerkdeel": {
+          "type": "string",
+          "description": "De geometrische representatie van een kunstwerkdeel in 3D op level of detail 1."
+        },
+        "LOD2GeometrieKunstwerkdeel": {
+          "type": "string",
+          "description": "De geometrische representatie van een kunstwerkdeel in 3D op level of detail 2."
+        },
+        "lod3GeometrieKunstwerkdeel": {
+          "type": "string",
+          "description": "De geometrische representatie van een kunstwerkdeel in 3D op level of detail 3."
+        },
+        "datumBeginGeldigheidKunstwerkdeel": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het kunstwerkdeel is ontstaan."
+        },
+        "datumEindeGeldigheidKunstwerkdeel": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het kunstwerkdeel ongeldig is geworden."
+        }
+      }
+    },
+    "OnbegroeidTerreindeel": {
+      "title": "OnbegroeidTerreindeel",
+      "description": "Kleinste functioneel onafhankelijk stukje van een terrein, dat er binnen het objecttype Terrein van NEN 3610 wordt onderscheiden, zonder aaneengesloten vegetatie.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een onbegroeid terreindeel"
+        },
+        "status": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het onbegroeid terreindeel."
+        },
+        "relatieveHoogteligging": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het onbegroeid terreindeel"
+        },
+        "fysiekVoorkomen": {
+          "type": "string",
+          "description": "Classificatie van het soort terrein, ingedeeld naar de uiterlijke\nverschijningsvorm."
+        },
+        "plusFysiekVoorkomen": {
+          "type": "string",
+          "description": "Nadere classificatie van het soort terrein, ingedeeld naar de uiterlijke\nverschijningsvorm."
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een onbegroeid terreindeel."
+        },
+        "kruinlijngeometrie": {
+          "type": "string",
+          "description": "Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling."
+        },
+        "onbegroeidTerreindeelOpTalud": {
+          "type": "boolean",
+          "description": "Indicatie of het object wel of niet op een hellend vlak ligt."
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het onbegroeid terreindeel is ontstaan."
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het onbegroeid terreindeel ongeldig is geworden."
+        }
+      }
+    },
+    "OndersteunendWaterdeel": {
+      "title": "OndersteunendWaterdeel",
+      "description": "Object dat in het kader van de waterhuishouding periodiek gedeeltelijk of geheel met water is bedekt.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een ondersteunend waterdeel"
+        },
+        "status": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het ondersteunend waterdeel."
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een ondersteunend waterdeel."
+        },
+        "relatieveHoogteligging": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het ondersteunend waterdeel"
+        },
+        "type": {
+          "type": "string",
+          "description": "Specificatie van het soort water."
+        },
+        "plusType": {
+          "type": "string",
+          "description": "Specificatie van het soort water, nadere classificatie."
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het ondersteunend waterdeel is ontstaan."
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het ondersteunend waterdeel ongeldig is geworden."
+        }
+      }
+    },
+    "OndersteunendWegdeel": {
+      "title": "OndersteunendWegdeel",
+      "description": "Een deel van de weg dat niet primair bedoeld is voor gebruik door het verkeer.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een ondersteunend wegdeel"
+        },
+        "status": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het ondersteunend wegdeel."
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een ondersteunend wegdeel"
+        },
+        "relatieveHoogteligging": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het ondersteunend wegdeel"
+        },
+        "kruinlijngeometrie": {
+          "type": "string",
+          "description": "Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling."
+        },
+        "LOD0Geometrie": {
+          "type": "string",
+          "description": "De geometrische representatie van een ondersteunend wegdeel als vlak in 2.5D op level of detail 0."
+        },
+        "functie": {
+          "type": "string",
+          "description": "Specificatie van het soort ondersteunend wegdeel."
+        },
+        "plusFunctie": {
+          "type": "string",
+          "description": "Specificatie van het soort ondersteunend wegdeel, nadere classificatie."
+        },
+        "fysiekVoorkomen": {
+          "type": "string",
+          "description": "Mate waarin het ondersteunend wegdeel al of niet verhard is."
+        },
+        "plusFysiekVoorkomen": {
+          "type": "string",
+          "description": ", nadere classificatie."
+        },
+        "opTalud": {
+          "type": "boolean",
+          "description": "Indicatie of het object wel of niet op een hellend vlak ligt."
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het ondersteunend wegdeel is ontstaan."
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het ondersteunend wegdeel ongeldig is geworden."
+        }
+      }
+    },
+    "Overbruggingsdeel": {
+      "title": "Overbruggingsdeel",
+      "description": "Onderdeel van een beweegbare of vaste verbinding tussen twee punten, die door water, een weg of anderszins gescheiden zijn, dat essentieel is voor de constructie.",
+      "type": "object",
+      "properties": {
+        "identificatieOverbruggingsdeel": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een overbruggingsdeel."
+        },
+        "statusOverbruggingsdeel": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het overbruggingsdeel."
+        },
+        "relatieveHoogteliggingOverbruggingsdeel": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van de overbruggingsdeel."
+        },
+        "typeOverbruggingsdeel": {
+          "type": "string",
+          "description": "Het soort onderdeel van de brugconstructie."
+        },
+        "hoortBijTypeOverbrugging": {
+          "type": "string",
+          "description": "Nadere classificatie van de overbrugging waar het overbruggingsdeel een onderdeel van is."
+        },
+        "overbruggingIsBeweegbaar": {
+          "type": "string",
+          "description": "Aanduiding of de brug waar het overbruggingsdeel bij hoort al dan niet beweegbaar is."
+        },
+        "geometrieOverbruggingsdeel": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een overbruggingsdeel."
+        },
+        "LOD0GeometrieOverbruggingsdeel": {
+          "type": "string",
+          "description": "De geometrische representatie van een overbruggingsdeel als vlak in  2.5D op level of detail 0."
+        },
+        "datumBeginGeldigheidOverbruggingsdeel": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de overbruggingsdeel is ontstaan."
+        },
+        "datumEindeGeldigheidOverbruggingsdeel": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het overbruggingsdeel ongeldig is geworden."
+        }
+      }
+    },
+    "OverigBenoemdTerrein": {
+      "title": "OverigBenoemdTerrein",
+      "description": "Een door het bevoegde gemeentelijke orgaan als zodanig aangewezen onbebouwd terrein of een gedeelte daarvan, geen standplaats of gedeelte van een ligplaats zijnde, dat bestemd is voor het gedurende langere tijd verrichten van een maatschappelijke activiteit.",
+      "type": "object",
+      "properties": {
+        "overigBenoemdTerreinIdentificatie": {
+          "type": "string",
+          "description": "De unieke aanduiding van een OVERIG BENOEMD TERREIN."
+        },
+        "gebruiksdoelOverigBenoemdTerrein": {
+          "type": "string",
+          "description": "Een categorisering van de gebruiksdoelen van het betreffende OVERIG BENOEMD TERREIN, zoals dit formeel door de overheid als zodanig is toegestaan."
+        }
+      }
+    },
+    "OverigBouwwerk": {
+      "title": "OverigBouwwerk",
+      "description": "Met de aarde verbonden duurzaam bouwwerk, dat niet valt onder de definities van een pand of kunstwerk.",
+      "type": "object",
+      "properties": {
+        "identificatieOverigBouwwerk": {
+          "type": "string",
+          "description": "De unieke identificatie van het overig bouwwerk zoals is toegekend in de IMGeo administratie."
+        },
+        "statusOverigBouwwerk": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het overig bouwwerk object"
+        },
+        "relatieveHoogteliggingOverigBouwwerk": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het overig bouwwerk."
+        },
+        "geometrieOverigBouwwerk": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een overig bouwwerk."
+        },
+        "LOD0GeometrieOverigBouwwerk": {
+          "type": "string",
+          "description": "De geometrische representatie van een overig bouwwerk als punt, lijn of vlak 2.5D op level of detail 0."
+        },
+        "LOD1GeometrieOverigBouwwerk": {
+          "type": "string",
+          "description": "De geometrische representatie van een overig bouwwerk in 3D op level of detail 1."
+        },
+        "LOD2GeometrieOverigBouwwerk": {
+          "type": "string",
+          "description": "De geometrische representatie van een overig bouwwerk in 3D op level of detail 2."
+        },
+        "lod3GeometrieOverigBouwwerk": {
+          "type": "string",
+          "description": "De geometrische representatie van een overig bouwwerk in 3D op level of detail 3."
+        },
+        "datumBeginGeldigheidOverigBouwwerk": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het overig bouwwerk  is ontstaan."
+        },
+        "datumEindeGeldigheidOverigBouwwerk": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het overig bouwwerk ongeldig is geworden."
+        }
+      }
+    },
+    "OverigeScheiding": {
+      "title": "OverigeScheiding",
+      "description": "Kunstmatig, meestal lineair obstakel met een werende functie, met kleinere afmetingen dan toegestaan voor opname in de BGT.",
+      "type": "object",
+      "properties": {
+        "identificatieOverigeScheiding": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een overige scheiding."
+        },
+        "statusOverigeScheiding": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van de overige scheiding."
+        },
+        "relatieveHoogteliggingOverigeScheiding": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van de overige scheiding."
+        },
+        "geometrieOverigeScheiding": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een overige scheiding"
+        },
+        "typeOverigeScheiding": {
+          "type": "string",
+          "description": "Specificatie van het soort overige scheiding."
+        },
+        "LOD0GeometrieOverigeScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een overige scheiding als punt, lijn of vlak in 2.5D op level of detail 0."
+        },
+        "LOD1GeometrieOverigeScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een overige scheiding in 3D op level of detail 1."
+        },
+        "LOD2GeometrieOverigeScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een overige scheiding in 3D op level of detail 2."
+        },
+        "lod3GeometrieOverigeScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een overige scheiding in 3D op level of detail 3."
+        },
+        "datumBeginGeldigheidOverigeScheiding": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de overige scheiding is ontstaan."
+        },
+        "datumEindeGeldigheidOverigeScheiding": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de overige scheiding ongeldig is geworden."
+        }
+      }
+    },
+    "Scheiding": {
+      "title": "Scheiding",
+      "description": "Kunstmatig, meestal lineair obstakel met een werende functie.",
+      "type": "object",
+      "properties": {
+        "identificatieScheiding": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een scheiding."
+        },
+        "statusScheiding": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van de scheiding."
+        },
+        "relatieveHoogteliggingScheiding": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van de scheiding."
+        },
+        "geometrieScheiding": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een scheiding"
+        },
+        "LOD0GeometrieScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een scheiding als punt, lijn of vlak in 2.5D op level of detail 0."
+        },
+        "LOD1GeometrieScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een scheiding in 3D op level of detail 1."
+        },
+        "LOD2GeometrieScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een scheiding in 3D op level of detail 2."
+        },
+        "lod3GeometrieScheiding": {
+          "type": "string",
+          "description": "De geometrische representatie van een scheiding in 3D op level of detail 3."
+        },
+        "datumBeginGeldigheidScheiding": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de scheiding is ontstaan."
+        },
+        "datumEindeGeldigheidScheiding": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het scheiding ongeldig is geworden."
+        }
+      }
+    },
+    "Spoor": {
+      "title": "Spoor",
+      "description": "De as van het spoor, dat wil zeggen het midden van twee stalen staven op een onderling vaste afstand, waarover trein, tram, of sneltram rijdt.",
+      "type": "object",
+      "properties": {
+        "identificatieSpoor": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een spoor"
+        },
+        "statusSpoor": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het spoor."
+        },
+        "relatieveHoogteliggingSpoor": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het spoor"
+        },
+        "geometrieSpoor": {
+          "type": "string",
+          "description": "De geometrische representatie van een spoor als lijn."
+        },
+        "LOD0GeometrieSpoor": {
+          "type": "string",
+          "description": "De geometrische representatie van een spoor als lijn in 2.5D op level of detail 0."
+        },
+        "datumBeginGeldigheidSpoor": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het spoor is ontstaan."
+        },
+        "datumEindeGeldigheidSpoor": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het spoor ongeldig is geworden."
+        }
+      }
+    },
+    "Tunneldeel": {
+      "title": "Tunneldeel",
+      "description": "Onderdeel van een kunstmatig aangelegde, kokervormige onderdoorgang, dat essentieel is voor de constructie.",
+      "type": "object",
+      "properties": {
+        "identificatieTunneldeel": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een tunneldeel"
+        },
+        "statusTunneldeel": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het tunneldeel"
+        },
+        "relatieveHoogteliggingTunneldeel": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het tunneldeel"
+        },
+        "geometrieTunneldeel": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een tunneldeel."
+        },
+        "LOD0GeometrieTunneldeel": {
+          "type": "string",
+          "description": "De geometrische representatie van een tunneldeel als vlak in 2.5D op level of detail 0."
+        },
+        "datumBeginGeldigheidTunneldeel": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het tunneldeel is ontstaan."
+        },
+        "datumEindeGeldigheidTunneldeel": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het tunneldeel ongeldig is geworden."
+        }
+      }
+    },
+    "Vegetatieobject": {
+      "title": "Vegetatieobject",
+      "description": "Solitair vegetatieobject of lijn- of vlakvormige groep gelijksoortige vegetatieobjecten met een beperkte omvang.",
+      "type": "object",
+      "properties": {
+        "identificatieVegetatieobject": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een vegetatieobject."
+        },
+        "statusVegetatieobject": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van he vegetatieobject."
+        },
+        "typeVegetatieobject": {
+          "type": "string",
+          "description": "De specificatie van het soort vrijstaand vegetatieobject."
+        },
+        "relatieveHoogteliggingVegetatieobject": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het vegetatieobject"
+        },
+        "geometrieVegetatieobject": {
+          "type": "string",
+          "description": "De geometrische representatie van een vegetatieobject als punt, lijn of vlak."
+        },
+        "LOD0GeometrieVegetatieobject": {
+          "type": "string",
+          "description": "De geometrische representatie van een vegetatieobject als punt, lijn of vlak in 2.5D op level of detail 0."
+        },
+        "datumBeginGeldigheidVegetatieobject": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het vegetatieobject is ontstaan."
+        },
+        "datumEindeGeldigheidVegetatieobject": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het vegetatieobject ongeldig is geworden."
+        }
+      }
+    },
+    "Waterdeel": {
+      "title": "Waterdeel",
+      "description": "Kleinste functioneel onafhankelijk stukje water met gelijkblijvende, homogene eigenschappen en relaties dat er binnen het objecttype Water van NEN 3610 wordt onderscheiden.",
+      "type": "object",
+      "properties": {
+        "identificatieWaterdeel": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een waterdeel"
+        },
+        "statusWaterdeel": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het waterdeel."
+        },
+        "relatieveHoogteliggingWaterdeel": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het waterdeel"
+        },
+        "geometrieWaterdeel": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een waterdeel."
+        },
+        "typeWaterdeel": {
+          "type": "string",
+          "description": "Specificatie van het soort water"
+        },
+        "plusTypeWaterdeel": {
+          "type": "string",
+          "description": "Specificatie van het soort water, nadere classificatie."
+        },
+        "datumBeginGeldigheidWaterdeel": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het waterdeel is ontstaan."
+        },
+        "datumEindeGeldigheidWaterdeel": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het waterdeel ongeldig is geworden."
+        }
+      }
+    },
+    "Wegdeel": {
+      "title": "Wegdeel",
+      "description": "Kleinste functioneel onafhankelijk stukje van een NEN 3610 Weg,  met gelijkblijvende homogene eigenschappen en relaties en primair bedoeld voor gebruik door weg-, spoor- en vliegverkeer te land",
+      "type": "object",
+      "properties": {
+        "identificatieWegdeel": {
+          "type": "string",
+          "description": "Een unieke identificatie voor een wegdeel"
+        },
+        "statusWegdeel": {
+          "type": "string",
+          "description": "De status gekoppeld aan de levenscyclus van het wegdeel."
+        },
+        "relatieveHoogteliggingWegdeel": {
+          "type": "integer",
+          "description": "Aanduiding voor de relatieve hoogte van het wegdeel"
+        },
+        "geometrieWegdeel": {
+          "type": "string",
+          "description": "De minimaal tweedimensionale geometrische representatie van de omtrekken van een wegdeel."
+        },
+        "kruinlijngeometrieWegdeel": {
+          "type": "string",
+          "description": "Lijngeometrie van de hoogstgelegen begrenzing van een kunstmatig aangelegd en onderhouden helling."
+        },
+        "LOD0GeometrieWegdeel": {
+          "type": "string",
+          "description": "De geometrische representatie van een wegdeel als vlak in 2.5D op level of detail 0."
+        },
+        "functieWegdeel": {
+          "type": "string",
+          "description": "Specificatie van het hoofdgebruiksdoel van het wegdeel."
+        },
+        "plusFunctieWegdeel": {
+          "type": "string",
+          "description": "Specificatie van het hoofdgebruiksdoel van het wegdeel, nadere classificatie."
+        },
+        "fysiekVoorkomenWegdeel": {
+          "type": "string",
+          "description": "Mate waarin het wegdeel al of niet verhard is."
+        },
+        "plusFysiekVoorkomenWegdeel": {
+          "type": "string",
+          "description": "Mate waarin het wegdeel al of niet verhard is, nadere classificatie."
+        },
+        "wegdeelOpTalud": {
+          "type": "boolean",
+          "description": "Indicatie of het object wel of niet op een hellend vlak ligt."
+        },
+        "datumBeginGeldigheidWegdeel": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het wegdeel is ontstaan."
+        },
+        "datumEindeGeldigheidWegdeel": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop het wegdeel ongeldig is geworden."
+        }
+      }
+    }
+  }
+}

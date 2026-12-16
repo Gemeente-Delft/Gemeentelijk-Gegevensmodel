@@ -1,31 +1,31 @@
-CREATE TABLE `STROOIDAG` (
-    `STROOIDAG_ID` INT PRIMARY KEY,
-    `DATUM` DATE,
-    `MAXIMUMTEMPERATUUR` VARCHAR(255),
-    `MINIMUMTEMPERATUUR` VARCHAR(255),
-    `TIJDMAXIMUMTEMPERATUUR` DATETIME,
-    `TIJDMINIMUMTEMPERATUUR` DATETIME
+CREATE TABLE `strooidag` (
+    `strooidag_id` INT PRIMARY KEY,
+    `datum` DATE,
+    `maximumtemperatuur` DECIMAL(18,6),
+    `minimumtemperatuur` DECIMAL(18,6),
+    `tijd_maximumtemperatuur` TIME,
+    `tijd_minimumtemperatuur` TIME
 ) ENGINE=InnoDB;
 
-CREATE TABLE `STROOIROUTE` (
-    `STROOIROUTE_ID` INT PRIMARY KEY,
-    `ROUTE` VARCHAR(255)
+CREATE TABLE `strooiroute` (
+    `strooiroute_id` INT PRIMARY KEY,
+    `route` GEOMETRY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `STROOIROUTEUITVOERING` (
-    `STROOIROUTEUITVOERING_ID` INT PRIMARY KEY,
-    `GEPLANDEINDE` DATE,
-    `GEPLANDSTART` DATE,
-    `ROUTE` VARCHAR(255),
-    `UITVOERING_OP_STROOIDAG_ID` INT,
-    `VOLGENS_STROOIROUTE_ID` INT,
-    `WERKELIJKEINDE` DATE,
-    `WERKELIJKESTART` DATE
+CREATE TABLE `strooiroute_uitvoering` (
+    `strooiroute_uitvoering_id` INT PRIMARY KEY,
+    `gepland_einde` DATETIME,
+    `gepland_start` DATETIME,
+    `route` GEOMETRY,
+    `uitvoering_op_strooidag_id` INT,
+    `volgens_strooiroute_id` INT,
+    `werkelijk_einde` DATETIME,
+    `werkelijke_start` DATETIME
 ) ENGINE=InnoDB;
 
-ALTER TABLE `STROOIROUTEUITVOERING` ADD CONSTRAINT FK_STROOIROUTEUITVOERING_VOLGENS FOREIGN KEY (`VOLGENS_STROOIROUTE_ID`) REFERENCES `STROOIROUTE` (`STROOIROUTE_ID`);
--- VOLGENS (0..* to 1, Connector_ID: 1264)
+ALTER TABLE `strooiroute_uitvoering` ADD CONSTRAINT fk_strooiroute_uitvoering_volgens FOREIGN KEY (`volgens_strooiroute_id`) REFERENCES `strooiroute` (`strooiroute_id`);
+-- volgens (0..* to 1, Connector_ID: 12218)
 
-ALTER TABLE `STROOIROUTEUITVOERING` ADD CONSTRAINT FK_STROOIROUTEUITVOERING_UITVOERING_OP FOREIGN KEY (`UITVOERING_OP_STROOIDAG_ID`) REFERENCES `STROOIDAG` (`STROOIDAG_ID`);
--- UITVOERING_OP (0..* to 0..1, Connector_ID: 1265)
+ALTER TABLE `strooiroute_uitvoering` ADD CONSTRAINT fk_strooiroute_uitvoering_uitvoering_op FOREIGN KEY (`uitvoering_op_strooidag_id`) REFERENCES `strooidag` (`strooidag_id`);
+-- uitvoering_op (0..* to 0..1, Connector_ID: 12219)
 

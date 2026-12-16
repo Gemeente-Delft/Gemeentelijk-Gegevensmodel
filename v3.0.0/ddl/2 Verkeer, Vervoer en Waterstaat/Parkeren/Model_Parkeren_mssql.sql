@@ -1,176 +1,25 @@
-CREATE TABLE [VOERTUIG] (
-    [VOERTUIG_ID] INT PRIMARY KEY,
-    [KENTEKEN] VARCHAR(255),
-    [KLEUR] VARCHAR(200),
-    [LAND] VARCHAR(200),
-    [MERK] VARCHAR(200),
-    [TYPE] VARCHAR(200)
+CREATE TABLE [belprovider] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [code] NVARCHAR(40)
 );
 
-CREATE TABLE [RECHTSPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [ADRESBINNENLAND] VARCHAR(255),
-    [ADRESBUITENLAND] VARCHAR(255),
-    [ADRESCORRESPONDENTIE] VARCHAR(100),
-    [EMAILADRES] VARCHAR(80),
-    [FAXNUMMER] VARCHAR(20),
-    [IDENTIFICATIE] VARCHAR(255),
-    [KVKNUMMER] VARCHAR(20),
-    [NAAM] VARCHAR(200),
-    [RECHTSVORM] VARCHAR(100),
-    [REKENINGNUMMER] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20)
+CREATE TABLE [boolean_enum] (
+    [boolean_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [KP_PRKRVRGNNNG_PRKRZN] (
-    [KP_PRKRVRGNNNG_PRKRZN_ID] INT PRIMARY KEY,
-    [PARKEERVERGUNNING_ID] INT,
-    [PARKEERZONE_ID] INT
-);
-
-CREATE TABLE [BOOLEAN_ENUM] (
-    [BOOLEAN_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID], VALUE) VALUES
+INSERT INTO [boolean_enum] ([boolean_enum_id], value) VALUES
     (1, 'JA'),
     (2, 'LEEG'),
     (3, 'NEE'),
     (4, 'ONBEKEND');
 
-CREATE TABLE [MEDEWERKER] (
-    [MEDEWERKER_ID] INT PRIMARY KEY,
-    [ACHTERNAAM] VARCHAR(200),
-    [DATUMINDIENST] DATE,
-    [DATUMUITDIENST] DATE,
-    [EMAILADRES] VARCHAR(255),
-    [EXTERN_ENUM_ID] INT,
-    [FUNCTIE] VARCHAR(50),
-    [GELEVERD_VIA_LEVERANCIER_ID] INT,
-    [GESLACHTSAANDUIDING] VARCHAR(255),
-    [MEDEWERKERIDENTIFICATIE] VARCHAR(255),
-    [MEDEWERKERTOELICHTING] VARCHAR(255),
-    [ROEPNAAM] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20),
-    [VOORLETTERS] VARCHAR(20),
-    [VOORVOEGSELACHTERNAAM] VARCHAR(255)
+CREATE TABLE [doelgroepenplaatsen_enum] (
+    [doelgroepenplaatsen_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [PARKEERGARAGE] (
-    [PARKEERZONE_ID] INT PRIMARY KEY
-);
-
-CREATE TABLE [PARKEERRECHT] (
-    [PARKEERRECHT_ID] INT PRIMARY KEY,
-    [AANMAAKTIJD] DATETIME2,
-    [BEDRAGAANKOOP] DECIMAL(10,2),
-    [BEDRAGBTW] DECIMAL(10,2),
-    [BETREFT_VOERTUIG_ID] INT,
-    [DATUMTIJDEINDE] DATETIME2,
-    [DATUMTIJDSTART] DATETIME2,
-    [LEVERANCIER_BELPROVIDER_ID] INT,
-    [PRODUCTNAAM] VARCHAR(80),
-    [PRODUCTOMSCHRIJVING] NVARCHAR(MAX)
-);
-
-CREATE TABLE [ZONESOORT_ENUM] (
-    [ZONESOORT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [ZONESOORT_ENUM] ([ZONESOORT_ENUM_ID], VALUE) VALUES
-    (1, 'GSM_ZONE'),
-    (2, 'VERGUNNINGHOUDERZONE');
-
-CREATE TABLE [MULDERFEIT] (
-    [MULDERFEIT_ID] INT PRIMARY KEY,
-    [BEDRAG] DECIMAL(10,2),
-    [BETREFT_VOERTUIG_VOERTUIG_ID] INT,
-    [BEZWAARAFGEHANDELD] DATE,
-    [BEZWAARINGETROKKEN] DATE,
-    [BEZWAARTOEGEWEZEN] DATE,
-    [BONNUMMER] INT,
-    [DATUMBETALING] DATE,
-    [DATUMBEZWAAR] DATE,
-    [DATUMGESEPONEERD] DATE,
-    [DATUMINDIENING] DATE,
-    [DIENSTCD] VARCHAR(255),
-    [ORGANISATIE] VARCHAR(200),
-    [OVERTREDING] VARCHAR(80),
-    [PARKEERTARIEF] DECIMAL(10,2),
-    [REDENSEPONEREN] VARCHAR(255),
-    [VORDERINGNUMMER] INT
-);
-
-CREATE TABLE [STRAATSECTIE] (
-    [STRAATSECTIE_ID] INT PRIMARY KEY,
-    [BEVAT_PARKEERVLAK_ID] INT,
-    [CODE] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(255),
-    [ZONECODE_ENUM_ID] INT
-);
-
-CREATE TABLE [PRODUCTSOORT] (
-    [PRODUCTSOORT_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(255),
-    [SOORT_PARKEERVERGUNNING_ID] INT,
-    [TARIEF] DECIMAL(10,2),
-    [TARIEFPERIODE] VARCHAR(255),
-    [VALT_BINNEN_PRODUCTGROEP_ID] INT
-);
-
-CREATE TABLE [LEVERANCIER] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(200),
-    [NUMMER] VARCHAR(255)
-);
-
-CREATE TABLE [PRODUCTGROEP] (
-    [PRODUCTGROEP_ID] INT PRIMARY KEY,
-    [BESLISBOOM] VARCHAR(255),
-    [CODE] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(255),
-    [SOORT_PARKEERVERGUNNING_ID] INT
-);
-
-CREATE TABLE [PARKEERVLAK] (
-    [PARKEERVLAK_ID] INT PRIMARY KEY,
-    [AANTAL] INT,
-    [COORDINATEN] GEOMETRY,
-    [DOELGROEP_ENUM_ID] INT,
-    [FISCAAL_ENUM_ID] INT,
-    [PLAATS] VARCHAR(200),
-    [VLAKID] VARCHAR(255)
-);
-
-CREATE TABLE [NAHEFFING] (
-    [NAHEFFING_ID] INT PRIMARY KEY,
-    [BEDRAG] DECIMAL(10,2),
-    [BEZWAARAFGEHANDELD] DATE,
-    [BEZWAARINGETROKKEN] DATE,
-    [BEZWAARTOEGEWEZEN] DATE,
-    [BONNUMMER] INT,
-    [DATUMBETALING] DATE,
-    [DATUMBEZWAAR] DATE,
-    [DATUMGESEPONEERD] DATE,
-    [DATUMINDIENING] DATE,
-    [DIENSTCD] VARCHAR(255),
-    [FISCAAL_ENUM_ID] INT,
-    [ORGANISATIE] VARCHAR(200),
-    [OVERTREDING] VARCHAR(80),
-    [PARKEERTARIEF] DECIMAL(10,2),
-    [REDENSEPONEREN] VARCHAR(255),
-    [VORDERINGNUMMER] INT
-);
-
-CREATE TABLE [DOELGROEPENPLAATSEN_ENUM] (
-    [DOELGROEPENPLAATSEN_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [DOELGROEPENPLAATSEN_ENUM] ([DOELGROEPENPLAATSEN_ENUM_ID], VALUE) VALUES
+INSERT INTO [doelgroepenplaatsen_enum] ([doelgroepenplaatsen_enum_id], value) VALUES
     (1, 'DP01'),
     (2, 'DP02'),
     (3, 'DP03'),
@@ -178,167 +27,315 @@ INSERT INTO [DOELGROEPENPLAATSEN_ENUM] ([DOELGROEPENPLAATSEN_ENUM_ID], VALUE) VA
     (5, 'DP05'),
     (6, 'LEEG');
 
-CREATE TABLE [KP_PRKRRCHT_PRKRZN] (
-    [KP_PRKRRCHT_PRKRZN_ID] INT PRIMARY KEY,
-    [PARKEERRECHT_ID] INT,
-    [PARKEERZONE_ID] INT
+CREATE TABLE [kp_prkrrcht_prkrzn] (
+    [kp_prkrrcht_prkrzn_id] INT PRIMARY KEY,
+    [parkeerrecht_id] INT,
+    [parkeerzone_id] INT
 );
 
-CREATE TABLE [BELPROVIDER] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(255)
+CREATE TABLE [kp_prkrvrgnnng_prkrzn] (
+    [kp_prkrvrgnnng_prkrzn_id] INT PRIMARY KEY,
+    [parkeervergunning_id] INT,
+    [parkeerzone_id] INT
 );
 
-CREATE TABLE [PARKEERVERGUNNING] (
-    [PARKEERVERGUNNING_ID] INT PRIMARY KEY,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [DATUMRESERVERING] DATE,
-    [DATUMSTART] DATE,
-    [HOUDER_RECHTSPERSOON_ID] INT,
-    [KENTEKEN] VARCHAR(255),
-    [MINUTENAFGESCHREVEN] INT,
-    [MINUTENGELDIG] INT,
-    [MINUTENRESTEREND] INT,
-    [NUMMER] INT,
-    [RESULTEERT_PARKEERRECHT_ID] INT,
-    [TYPE] VARCHAR(255)
+CREATE TABLE [leverancier] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(200),
+    [nummer] NVARCHAR(40)
 );
 
-CREATE TABLE [PARKEERZONE] (
-    [PARKEERZONE_ID] INT PRIMARY KEY,
-    [AANTALPARKEERVLAKKEN] INT,
-    [ALLEENDAGTARIEF_ENUM_ID] INT,
-    [BEVAT_PARKEERVLAK_ID] INT,
-    [BEVAT_STRAATSECTIE_ID] INT,
-    [DAGTARIEF] DECIMAL(10,2),
-    [EINDEDAG] DATE,
-    [EINDTIJD] DATETIME2,
-    [GEBRUIK] VARCHAR(255),
-    [GEOMETRIE] GEOMETRY,
-    [IPMCODE] VARCHAR(255),
-    [IPMNAAM] VARCHAR(255),
-    [ISPARKEERGARAGE_ENUM_ID] INT,
-    [NAAM] VARCHAR(255),
-    [SECTORCODE] VARCHAR(255),
-    [SOORTCODE] VARCHAR(255),
-    [STARTDAG] DATE,
-    [STARTTARIEF] DECIMAL(10,2),
-    [STARTTIJD] DATETIME2,
-    [TYPECODE] VARCHAR(255),
-    [TYPENAAM] VARCHAR(255),
-    [UURTARIEF] DECIMAL(10,2)
+CREATE TABLE [medewerker] (
+    [medewerker_id] INT PRIMARY KEY,
+    [achternaam] NVARCHAR(200),
+    [datum_in_dienst] DATE,
+    [datum_uit_dienst] DATE,
+    [emailadres] NVARCHAR(254),
+    [extern] NVARCHAR(MAX),
+    [functie] NVARCHAR(50),
+    [geleverd_via_leverancier_id] INT,
+    [geslachtsaanduiding] NVARCHAR(1),
+    [medewerker_identificatie] NVARCHAR(24),
+    [medewerker_toelichting] NVARCHAR(1000),
+    [roepnaam] NVARCHAR(30),
+    [telefoonnummer] NVARCHAR(20),
+    [voorletters] NVARCHAR(20),
+    [voorvoegsel_achternaam] NVARCHAR(10)
 );
 
-CREATE TABLE [PARKEERSCAN] (
-    [PARKEERSCAN_ID] INT PRIMARY KEY,
-    [BETREFT_PARKEERVLAK_ID] INT,
-    [BETREFT_VOERTUIG_ID] INT,
-    [CODEGEBRUIKER] VARCHAR(255),
-    [CODESCANVOERTUIG] VARCHAR(255),
-    [COORDINATEN] GEOMETRY,
-    [FOTO] VARCHAR(255),
-    [KENTEKEN] VARCHAR(255),
-    [KOMT_VOORT_UIT_NAHEFFING_ID] INT,
-    [PARKEERRECHT_ENUM_ID] INT,
-    [TIJDSTIP] DATETIME2,
-    [TRANSACTIEID] VARCHAR(255),
-    [UITGEVOERD_DOOR_MEDEWERKER_ID] INT,
-    [VERIFICATIE_PARKEERRECHT_ID] INT
+CREATE TABLE [mulder_feit] (
+    [mulder_feit_id] INT PRIMARY KEY,
+    [bedrag] DECIMAL(10,2),
+    [betreft_voertuig_voertuig_id] INT,
+    [bezwaar_afgehandeld] DATE,
+    [bezwaar_ingetrokken] DATE,
+    [bezwaar_toegewezen] DATE,
+    [bonnummer] INT,
+    [datum_betaling] DATE,
+    [datum_bezwaar] DATE,
+    [datum_geseponeerd] DATE,
+    [datum_indiening] DATE,
+    [dienst_cd] NVARCHAR(40),
+    [organisatie] NVARCHAR(200),
+    [overtreding] NVARCHAR(80),
+    [parkeertarief] DECIMAL(10,2),
+    [reden_seponeren] NVARCHAR(300),
+    [vorderingnummer] INT
 );
 
-ALTER TABLE [BELPROVIDER] ADD CONSTRAINT FK_BELPROVIDER_GEN_LEVERANCIER FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [LEVERANCIER] ([RECHTSPERSOON_ID]);
--- Generalization to LEVERANCIER
+CREATE TABLE [naheffing] (
+    [naheffing_id] INT PRIMARY KEY,
+    [bedrag] DECIMAL(10,2),
+    [bezwaar_afgehandeld] DATE,
+    [bezwaar_ingetrokken] DATE,
+    [bezwaar_toegewezen] DATE,
+    [bonnummer] INT,
+    [datum_betaling] DATE,
+    [datum_bezwaar] DATE,
+    [datum_geseponeerd] DATE,
+    [datum_indiening] DATE,
+    [dienst_cd] NVARCHAR(40),
+    [fiscaal_enum_id] INT,
+    [organisatie] NVARCHAR(200),
+    [overtreding] NVARCHAR(80),
+    [parkeertarief] DECIMAL(10,2),
+    [reden_seponeren] NVARCHAR(300),
+    [vorderingnummer] INT
+);
 
-ALTER TABLE [PARKEERGARAGE] ADD CONSTRAINT FK_PARKEERGARAGE_GEN_PARKEERZONE FOREIGN KEY ([PARKEERZONE_ID]) REFERENCES [PARKEERZONE] ([PARKEERZONE_ID]);
--- Generalization to PARKEERZONE
+CREATE TABLE [parkeergarage] (
+    [parkeerzone_id] INT PRIMARY KEY
+);
 
-ALTER TABLE [LEVERANCIER] ADD CONSTRAINT FK_LEVERANCIER_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+CREATE TABLE [parkeerrecht] (
+    [parkeerrecht_id] INT PRIMARY KEY,
+    [aanmaaktijd] DATETIME2,
+    [bedrag_aankoop] DECIMAL(10,2),
+    [bedrag_btw] DECIMAL(10,2),
+    [betreft_voertuig_id] INT,
+    [datumtijd_einde] DATETIME2,
+    [datumtijd_start] DATETIME2,
+    [leverancier_belprovider_id] INT,
+    [productnaam] NVARCHAR(80),
+    [productomschrijving] NVARCHAR(MAX)
+);
 
-ALTER TABLE [KP_PRKRVRGNNNG_PRKRZN] ADD CONSTRAINT FK_KP_PRKRVRGNNNG_PRKRZN_1 FOREIGN KEY ([PARKEERVERGUNNING_ID]) REFERENCES [PARKEERVERGUNNING] ([PARKEERVERGUNNING_ID]);
--- PARKEERVERGUNNING (many-to-many junction, Connector_ID: 1277)
+CREATE TABLE [parkeerscan] (
+    [parkeerscan_id] INT PRIMARY KEY,
+    [betreft_parkeervlak_id] INT,
+    [betreft_voertuig_id] INT,
+    [code_gebruiker] NVARCHAR(40),
+    [code_scanvoertuig] NVARCHAR(40),
+    [coordinaten] GEOMETRY,
+    [foto] VARBINARY(MAX),
+    [kenteken] NVARCHAR(12),
+    [komt_voort_uit_naheffing_id] INT,
+    [parkeerrecht_enum_id] INT,
+    [tijdstip] DATETIME2,
+    [transactie_id] NVARCHAR(40),
+    [uitgevoerd_door_medewerker_id] INT,
+    [verificatie_parkeerrecht_id] INT
+);
 
-ALTER TABLE [KP_PRKRVRGNNNG_PRKRZN] ADD CONSTRAINT FK_KP_PRKRVRGNNNG_PRKRZN_2 FOREIGN KEY ([PARKEERZONE_ID]) REFERENCES [PARKEERZONE] ([PARKEERZONE_ID]);
--- PARKEERZONE (many-to-many junction, Connector_ID: 1277)
+CREATE TABLE [parkeervergunning] (
+    [parkeervergunning_id] INT PRIMARY KEY,
+    [datum_einde_geldigheid] DATETIME2,
+    [datum_reservering] DATE,
+    [datum_start] DATETIME2,
+    [houder_rechtspersoon_id] INT,
+    [kenteken] NVARCHAR(12),
+    [minuten_afgeschreven] INT,
+    [minuten_geldig] INT,
+    [minuten_resterend] INT,
+    [nummer] INT,
+    [resulteert_parkeerrecht_id] INT,
+    [soort_productgroep_id] INT,
+    [soort_productsoort_id] INT,
+    [type] NVARCHAR(40)
+);
 
-ALTER TABLE [KP_PRKRRCHT_PRKRZN] ADD CONSTRAINT FK_KP_PRKRRCHT_PRKRZN_1 FOREIGN KEY ([PARKEERRECHT_ID]) REFERENCES [PARKEERRECHT] ([PARKEERRECHT_ID]);
--- PARKEERRECHT (many-to-many junction, Connector_ID: 1284)
+CREATE TABLE [parkeervlak] (
+    [parkeervlak_id] INT PRIMARY KEY,
+    [aantal] INT,
+    [bevat_parkeerzone_id] INT,
+    [bevat_straatsectie_id] INT,
+    [coordinaten] GEOMETRY,
+    [doelgroep_enum_id] INT,
+    [fiscaal_enum_id] INT,
+    [plaats] NVARCHAR(200),
+    [vlak_id] NVARCHAR(40)
+);
 
-ALTER TABLE [KP_PRKRRCHT_PRKRZN] ADD CONSTRAINT FK_KP_PRKRRCHT_PRKRZN_2 FOREIGN KEY ([PARKEERZONE_ID]) REFERENCES [PARKEERZONE] ([PARKEERZONE_ID]);
--- PARKEERZONE (many-to-many junction, Connector_ID: 1284)
+CREATE TABLE [parkeerzone] (
+    [parkeerzone_id] INT PRIMARY KEY,
+    [aantal_parkeervlakken] INT,
+    [alleen_dagtarief_enum_id] INT,
+    [dagtarief] DECIMAL(10,2),
+    [eindedag] NVARCHAR(20),
+    [eindtijd] INT,
+    [gebruik] NVARCHAR(250),
+    [geometrie] GEOMETRY,
+    [ipm_code] NVARCHAR(40),
+    [ipm_naam] NVARCHAR(250),
+    [is_parkeergarage_enum_id] INT,
+    [naam] NVARCHAR(250),
+    [sectorcode] NVARCHAR(40),
+    [soort_code] NVARCHAR(40),
+    [startdag] NVARCHAR(20),
+    [starttarief] DECIMAL(10,2),
+    [starttijd] INT,
+    [type_code] NVARCHAR(40),
+    [type_naam] NVARCHAR(250),
+    [uurtarief] DECIMAL(10,2)
+);
 
-ALTER TABLE [PRODUCTSOORT] ADD CONSTRAINT FK_PRODUCTSOORT_VALT_BINNEN FOREIGN KEY ([VALT_BINNEN_PRODUCTGROEP_ID]) REFERENCES [PRODUCTGROEP] ([PRODUCTGROEP_ID]);
--- VALT_BINNEN (0..* to 1, Connector_ID: 1270)
+CREATE TABLE [productgroep] (
+    [productgroep_id] INT PRIMARY KEY,
+    [beslisboom] NVARCHAR(250),
+    [code] NVARCHAR(40),
+    [omschrijving] NVARCHAR(250)
+);
 
-ALTER TABLE [PARKEERZONE] ADD CONSTRAINT FK_PARKEERZONE_BEVAT FOREIGN KEY ([BEVAT_STRAATSECTIE_ID]) REFERENCES [STRAATSECTIE] ([STRAATSECTIE_ID]);
--- BEVAT (1 to 0..*, Connector_ID: 1271)
+CREATE TABLE [productsoort] (
+    [productsoort_id] INT PRIMARY KEY,
+    [code] NVARCHAR(40),
+    [omschrijving] NVARCHAR(250),
+    [tarief] DECIMAL(10,2),
+    [tariefperiode] NVARCHAR(20),
+    [valt_binnen_productgroep_id] INT
+);
 
-ALTER TABLE [STRAATSECTIE] ADD CONSTRAINT FK_STRAATSECTIE_BEVAT FOREIGN KEY ([BEVAT_PARKEERVLAK_ID]) REFERENCES [PARKEERVLAK] ([PARKEERVLAK_ID]);
--- BEVAT (1 to 0..*, Connector_ID: 1272)
+CREATE TABLE [rechtspersoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [adres_binnenland] NVARCHAR(255),
+    [adres_buitenland] NVARCHAR(149),
+    [adres_correspondentie] NVARCHAR(100),
+    [emailadres] NVARCHAR(80),
+    [faxnummer] NVARCHAR(20),
+    [identificatie] NVARCHAR(17),
+    [kvk_nummer] NVARCHAR(20),
+    [naam] NVARCHAR(200),
+    [rechtsvorm] NVARCHAR(100),
+    [rekeningnummer] NVARCHAR(34),
+    [telefoonnummer] NVARCHAR(20)
+);
 
-ALTER TABLE [PARKEERZONE] ADD CONSTRAINT FK_PARKEERZONE_BEVAT_2 FOREIGN KEY ([BEVAT_PARKEERVLAK_ID]) REFERENCES [PARKEERVLAK] ([PARKEERVLAK_ID]);
--- BEVAT (1 to 0..*, Connector_ID: 1273)
+CREATE TABLE [straatsectie] (
+    [straatsectie_id] INT PRIMARY KEY,
+    [bevat_parkeerzone_id] INT,
+    [code] NVARCHAR(40),
+    [omschrijving] NVARCHAR(500),
+    [zone_code_enum_id] INT
+);
 
-ALTER TABLE [PRODUCTSOORT] ADD CONSTRAINT FK_PRODUCTSOORT_SOORT FOREIGN KEY ([SOORT_PARKEERVERGUNNING_ID]) REFERENCES [PARKEERVERGUNNING] ([PARKEERVERGUNNING_ID]);
--- SOORT (1 to 0..*, Connector_ID: 1274)
+CREATE TABLE [voertuig] (
+    [voertuig_id] INT PRIMARY KEY,
+    [kenteken] NVARCHAR(12),
+    [kleur] NVARCHAR(200),
+    [land] NVARCHAR(200),
+    [merk] NVARCHAR(200),
+    [type] NVARCHAR(200)
+);
 
-ALTER TABLE [PRODUCTGROEP] ADD CONSTRAINT FK_PRODUCTGROEP_SOORT FOREIGN KEY ([SOORT_PARKEERVERGUNNING_ID]) REFERENCES [PARKEERVERGUNNING] ([PARKEERVERGUNNING_ID]);
--- SOORT (1 to 0..*, Connector_ID: 1275)
+CREATE TABLE [zonesoort_enum] (
+    [zonesoort_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
 
-ALTER TABLE [PARKEERVERGUNNING] ADD CONSTRAINT FK_PARKEERVERGUNNING_HOUDER FOREIGN KEY ([HOUDER_RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- HOUDER (0..* to 1, Connector_ID: 1276)
+INSERT INTO [zonesoort_enum] ([zonesoort_enum_id], value) VALUES
+    (1, 'GSM_ZONE'),
+    (2, 'VERGUNNINGHOUDERZONE');
 
-ALTER TABLE [PARKEERSCAN] ADD CONSTRAINT FK_PARKEERSCAN_BETREFT FOREIGN KEY ([BETREFT_PARKEERVLAK_ID]) REFERENCES [PARKEERVLAK] ([PARKEERVLAK_ID]);
--- BETREFT (0..* to 1, Connector_ID: 1279)
+ALTER TABLE [belprovider] ADD CONSTRAINT fk_belprovider_gen_leverancier FOREIGN KEY ([rechtspersoon_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- Generalization to leverancier
 
-ALTER TABLE [PARKEERSCAN] ADD CONSTRAINT FK_PARKEERSCAN_BETREFT_2 FOREIGN KEY ([BETREFT_VOERTUIG_ID]) REFERENCES [VOERTUIG] ([VOERTUIG_ID]);
--- BETREFT (0..* to 1, Connector_ID: 1280)
+ALTER TABLE [parkeergarage] ADD CONSTRAINT fk_parkeergarage_gen_parkeerzone FOREIGN KEY ([parkeerzone_id]) REFERENCES [parkeerzone] ([parkeerzone_id]);
+-- Generalization to parkeerzone
 
-ALTER TABLE [PARKEERSCAN] ADD CONSTRAINT FK_PARKEERSCAN_UITGEVOERD_DOOR FOREIGN KEY ([UITGEVOERD_DOOR_MEDEWERKER_ID]) REFERENCES [MEDEWERKER] ([MEDEWERKER_ID]);
--- UITGEVOERD_DOOR (0..* to 1, Connector_ID: 1281)
+ALTER TABLE [leverancier] ADD CONSTRAINT fk_leverancier_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [PARKEERSCAN] ADD CONSTRAINT FK_PARKEERSCAN_VERIFICATIE FOREIGN KEY ([VERIFICATIE_PARKEERRECHT_ID]) REFERENCES [PARKEERRECHT] ([PARKEERRECHT_ID]);
--- VERIFICATIE (0..1 to 0..1, Connector_ID: 1282)
+ALTER TABLE [kp_prkrvrgnnng_prkrzn] ADD CONSTRAINT fk_kp_prkrvrgnnng_prkrzn_1 FOREIGN KEY ([parkeervergunning_id]) REFERENCES [parkeervergunning] ([parkeervergunning_id]);
+-- parkeervergunning (many-to-many junction, Connector_ID: 12199)
 
-ALTER TABLE [PARKEERVERGUNNING] ADD CONSTRAINT FK_PARKEERVERGUNNING_RESULTEERT FOREIGN KEY ([RESULTEERT_PARKEERRECHT_ID]) REFERENCES [PARKEERRECHT] ([PARKEERRECHT_ID]);
--- RESULTEERT (0..1 to 0..1, Connector_ID: 1283)
+ALTER TABLE [kp_prkrvrgnnng_prkrzn] ADD CONSTRAINT fk_kp_prkrvrgnnng_prkrzn_2 FOREIGN KEY ([parkeerzone_id]) REFERENCES [parkeerzone] ([parkeerzone_id]);
+-- parkeerzone (many-to-many junction, Connector_ID: 12199)
 
-ALTER TABLE [PARKEERRECHT] ADD CONSTRAINT FK_PARKEERRECHT_BETREFT FOREIGN KEY ([BETREFT_VOERTUIG_ID]) REFERENCES [VOERTUIG] ([VOERTUIG_ID]);
--- BETREFT (0..* to 1, Connector_ID: 1285)
+ALTER TABLE [kp_prkrrcht_prkrzn] ADD CONSTRAINT fk_kp_prkrrcht_prkrzn_1 FOREIGN KEY ([parkeerrecht_id]) REFERENCES [parkeerrecht] ([parkeerrecht_id]);
+-- parkeerrecht (many-to-many junction, Connector_ID: 12206)
 
-ALTER TABLE [PARKEERSCAN] ADD CONSTRAINT FK_PARKEERSCAN_KOMT_VOORT_UIT FOREIGN KEY ([KOMT_VOORT_UIT_NAHEFFING_ID]) REFERENCES [NAHEFFING] ([NAHEFFING_ID]);
--- KOMT_VOORT_UIT (0..1 to 0..1, Connector_ID: 1287)
+ALTER TABLE [kp_prkrrcht_prkrzn] ADD CONSTRAINT fk_kp_prkrrcht_prkrzn_2 FOREIGN KEY ([parkeerzone_id]) REFERENCES [parkeerzone] ([parkeerzone_id]);
+-- parkeerzone (many-to-many junction, Connector_ID: 12206)
 
-ALTER TABLE [MULDERFEIT] ADD CONSTRAINT FK_MULDERFEIT_BETREFT_VOERTUIG FOREIGN KEY ([BETREFT_VOERTUIG_VOERTUIG_ID]) REFERENCES [VOERTUIG] ([VOERTUIG_ID]);
--- BETREFT_VOERTUIG (0..* to 0..1, Connector_ID: 1288)
+ALTER TABLE [medewerker] ADD CONSTRAINT fk_medewerker_geleverd_via FOREIGN KEY ([geleverd_via_leverancier_id]) REFERENCES [leverancier] ([rechtspersoon_id]);
+-- geleverd_via (0..* to 0..1, Connector_ID: 11176)
 
-ALTER TABLE [PARKEERRECHT] ADD CONSTRAINT FK_PARKEERRECHT_LEVERANCIER FOREIGN KEY ([LEVERANCIER_BELPROVIDER_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- LEVERANCIER (0..* to 0..1, Connector_ID: 1289)
+ALTER TABLE [productsoort] ADD CONSTRAINT fk_productsoort_valt_binnen FOREIGN KEY ([valt_binnen_productgroep_id]) REFERENCES [productgroep] ([productgroep_id]);
+-- valt_binnen (0..* to 1, Connector_ID: 12192)
 
-ALTER TABLE [MEDEWERKER] ADD CONSTRAINT FK_MEDEWERKER_GELEVERD_VIA FOREIGN KEY ([GELEVERD_VIA_LEVERANCIER_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- GELEVERD_VIA (0..* to 0..1, Connector_ID: 2194)
+ALTER TABLE [straatsectie] ADD CONSTRAINT fk_straatsectie_bevat FOREIGN KEY ([bevat_parkeerzone_id]) REFERENCES [parkeerzone] ([parkeerzone_id]);
+-- bevat (1 to 0..*, Connector_ID: 12193)
 
-ALTER TABLE [NAHEFFING] ADD CONSTRAINT FK_NAHEFFING_FISCAAL_ENUM_ID FOREIGN KEY ([FISCAAL_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- FISCAAL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [parkeervlak] ADD CONSTRAINT fk_parkeervlak_bevat FOREIGN KEY ([bevat_straatsectie_id]) REFERENCES [straatsectie] ([straatsectie_id]);
+-- bevat (1 to 0..*, Connector_ID: 12194)
 
-ALTER TABLE [PARKEERSCAN] ADD CONSTRAINT FK_PARKEERSCAN_PARKEERRECHT_ENUM_ID FOREIGN KEY ([PARKEERRECHT_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- PARKEERRECHT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [parkeervlak] ADD CONSTRAINT fk_parkeervlak_bevat_2 FOREIGN KEY ([bevat_parkeerzone_id]) REFERENCES [parkeerzone] ([parkeerzone_id]);
+-- bevat (1 to 0..*, Connector_ID: 12195)
 
-ALTER TABLE [PARKEERVLAK] ADD CONSTRAINT FK_PARKEERVLAK_DOELGROEP_ENUM_ID FOREIGN KEY ([DOELGROEP_ENUM_ID]) REFERENCES [DOELGROEPENPLAATSEN_ENUM] ([DOELGROEPENPLAATSEN_ENUM_ID]);
--- DOELGROEP_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [parkeervergunning] ADD CONSTRAINT fk_parkeervergunning_soort FOREIGN KEY ([soort_productsoort_id]) REFERENCES [productsoort] ([productsoort_id]);
+-- soort (1 to 0..*, Connector_ID: 12196)
 
-ALTER TABLE [PARKEERVLAK] ADD CONSTRAINT FK_PARKEERVLAK_FISCAAL_ENUM_ID FOREIGN KEY ([FISCAAL_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- FISCAAL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [parkeervergunning] ADD CONSTRAINT fk_parkeervergunning_soort_2 FOREIGN KEY ([soort_productgroep_id]) REFERENCES [productgroep] ([productgroep_id]);
+-- soort (1 to 0..*, Connector_ID: 12197)
 
-ALTER TABLE [PARKEERZONE] ADD CONSTRAINT FK_PARKEERZONE_ALLEENDAGTARIEF_ENUM_ID FOREIGN KEY ([ALLEENDAGTARIEF_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- ALLEENDAGTARIEF_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [parkeervergunning] ADD CONSTRAINT fk_parkeervergunning_houder FOREIGN KEY ([houder_rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- houder (0..* to 1, Connector_ID: 12198)
 
-ALTER TABLE [PARKEERZONE] ADD CONSTRAINT FK_PARKEERZONE_ISPARKEERGARAGE_ENUM_ID FOREIGN KEY ([ISPARKEERGARAGE_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- ISPARKEERGARAGE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [parkeerscan] ADD CONSTRAINT fk_parkeerscan_betreft FOREIGN KEY ([betreft_parkeervlak_id]) REFERENCES [parkeervlak] ([parkeervlak_id]);
+-- betreft (0..* to 1, Connector_ID: 12201)
 
-ALTER TABLE [STRAATSECTIE] ADD CONSTRAINT FK_STRAATSECTIE_ZONECODE_ENUM_ID FOREIGN KEY ([ZONECODE_ENUM_ID]) REFERENCES [ZONESOORT_ENUM] ([ZONESOORT_ENUM_ID]);
--- ZONECODE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [parkeerscan] ADD CONSTRAINT fk_parkeerscan_betreft_2 FOREIGN KEY ([betreft_voertuig_id]) REFERENCES [voertuig] ([voertuig_id]);
+-- betreft (0..* to 1, Connector_ID: 12202)
 
-ALTER TABLE [MEDEWERKER] ADD CONSTRAINT FK_MEDEWERKER_EXTERN_ENUM_ID FOREIGN KEY ([EXTERN_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- EXTERN_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [parkeerscan] ADD CONSTRAINT fk_parkeerscan_uitgevoerd_door FOREIGN KEY ([uitgevoerd_door_medewerker_id]) REFERENCES [medewerker] ([medewerker_id]);
+-- uitgevoerd_door (0..* to 1, Connector_ID: 12203)
+
+ALTER TABLE [parkeerscan] ADD CONSTRAINT fk_parkeerscan_verificatie FOREIGN KEY ([verificatie_parkeerrecht_id]) REFERENCES [parkeerrecht] ([parkeerrecht_id]);
+-- verificatie (0..1 to 0..1, Connector_ID: 12204)
+
+ALTER TABLE [parkeervergunning] ADD CONSTRAINT fk_parkeervergunning_resulteert FOREIGN KEY ([resulteert_parkeerrecht_id]) REFERENCES [parkeerrecht] ([parkeerrecht_id]);
+-- resulteert (0..1 to 0..1, Connector_ID: 12205)
+
+ALTER TABLE [parkeerrecht] ADD CONSTRAINT fk_parkeerrecht_betreft FOREIGN KEY ([betreft_voertuig_id]) REFERENCES [voertuig] ([voertuig_id]);
+-- betreft (0..* to 1, Connector_ID: 12207)
+
+ALTER TABLE [parkeerscan] ADD CONSTRAINT fk_parkeerscan_komt_voort_uit FOREIGN KEY ([komt_voort_uit_naheffing_id]) REFERENCES [naheffing] ([naheffing_id]);
+-- komt_voort_uit (0..1 to 0..1, Connector_ID: 12209)
+
+ALTER TABLE [mulder_feit] ADD CONSTRAINT fk_mulder_feit_betreft_voertuig FOREIGN KEY ([betreft_voertuig_voertuig_id]) REFERENCES [voertuig] ([voertuig_id]);
+-- betreft_voertuig (0..* to 0..1, Connector_ID: 12210)
+
+ALTER TABLE [parkeerrecht] ADD CONSTRAINT fk_parkeerrecht_leverancier FOREIGN KEY ([leverancier_belprovider_id]) REFERENCES [belprovider] ([rechtspersoon_id]);
+-- leverancier (0..* to 0..1, Connector_ID: 12211)
+
+ALTER TABLE [naheffing] ADD CONSTRAINT fk_naheffing_fiscaal_enum_id FOREIGN KEY ([fiscaal_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- fiscaal_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [parkeerscan] ADD CONSTRAINT fk_parkeerscan_parkeerrecht_enum_id FOREIGN KEY ([parkeerrecht_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- parkeerrecht_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [parkeervlak] ADD CONSTRAINT fk_parkeervlak_doelgroep_enum_id FOREIGN KEY ([doelgroep_enum_id]) REFERENCES [doelgroepenplaatsen_enum] ([doelgroepenplaatsen_enum_id]);
+-- doelgroep_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [parkeervlak] ADD CONSTRAINT fk_parkeervlak_fiscaal_enum_id FOREIGN KEY ([fiscaal_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- fiscaal_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [parkeerzone] ADD CONSTRAINT fk_parkeerzone_alleen_dagtarief_enum_id FOREIGN KEY ([alleen_dagtarief_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- alleen_dagtarief_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [parkeerzone] ADD CONSTRAINT fk_parkeerzone_is_parkeergarage_enum_id FOREIGN KEY ([is_parkeergarage_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- is_parkeergarage_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [straatsectie] ADD CONSTRAINT fk_straatsectie_zone_code_enum_id FOREIGN KEY ([zone_code_enum_id]) REFERENCES [zonesoort_enum] ([zonesoort_enum_id]);
+-- zone_code_enum_id (1 to 1, Connector_ID: enum_ref)
 

@@ -1,35 +1,35 @@
-CREATE TABLE ARCHIEFSTUK (
-    ARCHIEFSTUK_ID INTEGER PRIMARY KEY,
-    BESCHRIJVING TEXT,
-    INVENTARISNUMMER VARCHAR(20),
-    OMVANG VARCHAR(255),
-    OPENBAARHEIDSBEPERKING BOOLEAN,
-    TREFWOORDEN VARCHAR(200),
-    UITERLIJKEVORM VARCHAR(255)
+CREATE TABLE archiefstuk (
+    archiefstuk_id INTEGER PRIMARY KEY,
+    beschrijving TEXT,
+    inventarisnummer VARCHAR(20),
+    omvang VARCHAR(40),
+    openbaarheidsbeperking BOOLEAN,
+    trefwoorden VARCHAR(200),
+    uiterlijke_vorm VARCHAR(40)
 );
 
-CREATE TABLE AANVRAAG (
-    AANVRAAG_ID INTEGER PRIMARY KEY,
-    DATUMTIJD TIMESTAMP
+CREATE TABLE bezoeker (
+    bezoeker_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE BEZOEKER (
-    BEZOEKER_ID INTEGER PRIMARY KEY,
-    DOET_AANVRAAG_ID INTEGER
+CREATE TABLE aanvraag (
+    aanvraag_id INTEGER PRIMARY KEY,
+    datumtijd TIMESTAMP,
+    doet_bezoeker_id INTEGER
 );
 
-CREATE TABLE KP_ANVRG_ARCHFSTK (
-    KP_ANVRG_ARCHFSTK_ID INTEGER PRIMARY KEY,
-    AANVRAAG_ID INTEGER,
-    ARCHIEFSTUK_ID INTEGER
+CREATE TABLE kp_anvrg_archfstk (
+    kp_anvrg_archfstk_id INTEGER PRIMARY KEY,
+    aanvraag_id INTEGER,
+    archiefstuk_id INTEGER
 );
 
-ALTER TABLE KP_ANVRG_ARCHFSTK ADD CONSTRAINT FK_KP_ANVRG_ARCHFSTK_1 FOREIGN KEY (AANVRAAG_ID) REFERENCES AANVRAAG (AANVRAAG_ID);
--- AANVRAAG (many-to-many junction, Connector_ID: 1185)
+ALTER TABLE kp_anvrg_archfstk ADD CONSTRAINT fk_kp_anvrg_archfstk_1 FOREIGN KEY (aanvraag_id) REFERENCES aanvraag (aanvraag_id);
+-- aanvraag (many-to-many junction, Connector_ID: 12117)
 
-ALTER TABLE KP_ANVRG_ARCHFSTK ADD CONSTRAINT FK_KP_ANVRG_ARCHFSTK_2 FOREIGN KEY (ARCHIEFSTUK_ID) REFERENCES ARCHIEFSTUK (ARCHIEFSTUK_ID);
--- ARCHIEFSTUK (many-to-many junction, Connector_ID: 1185)
+ALTER TABLE kp_anvrg_archfstk ADD CONSTRAINT fk_kp_anvrg_archfstk_2 FOREIGN KEY (archiefstuk_id) REFERENCES archiefstuk (archiefstuk_id);
+-- archiefstuk (many-to-many junction, Connector_ID: 12117)
 
-ALTER TABLE BEZOEKER ADD CONSTRAINT FK_BEZOEKER_DOET FOREIGN KEY (DOET_AANVRAAG_ID) REFERENCES AANVRAAG (AANVRAAG_ID);
--- DOET (1 to 0..*, Connector_ID: 1184)
+ALTER TABLE aanvraag ADD CONSTRAINT fk_aanvraag_doet FOREIGN KEY (doet_bezoeker_id) REFERENCES bezoeker (bezoeker_id);
+-- doet (1 to 0..*, Connector_ID: 12116)
 

@@ -1,107 +1,107 @@
-CREATE TABLE [SOORTEN_KLANTCONTACT_ENUM] (
-    [SOORTEN_KLANTCONTACT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [medewerker] (
+    [medewerker_id] INT PRIMARY KEY,
+    [achternaam] NVARCHAR(200),
+    [datum_in_dienst] DATE,
+    [datum_uit_dienst] DATE,
+    [emailadres] NVARCHAR(254),
+    [extern] NVARCHAR(MAX),
+    [functie] NVARCHAR(50),
+    [geslachtsaanduiding] NVARCHAR(1),
+    [medewerker_identificatie] NVARCHAR(24),
+    [medewerker_toelichting] NVARCHAR(1000),
+    [roepnaam] NVARCHAR(30),
+    [telefoonnummer] NVARCHAR(20),
+    [voorletters] NVARCHAR(20),
+    [voorvoegsel_achternaam] NVARCHAR(10)
 );
 
-INSERT INTO [SOORTEN_KLANTCONTACT_ENUM] ([SOORTEN_KLANTCONTACT_ENUM_ID], VALUE) VALUES
+CREATE TABLE [soorten_klantcontact_enum] (
+    [soorten_klantcontact_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [soorten_klantcontact_enum] ([soorten_klantcontact_enum_id], value) VALUES
     (1, 'BALIE'),
     (2, 'BRIEF'),
     (3, 'INTERNET'),
     (4, 'SELFSERVICELOKET'),
     (5, 'TELEFONISCH');
 
-CREATE TABLE [ZAAK] (
-    [ZAAK_ID] INT PRIMARY KEY,
-    [ARCHIEFNOMINATIE] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMEINDEGEPLAND] DATE,
-    [DATUMEINDEUITERLIJKEAFDOENING] DATE,
-    [DATUMLAATSTEBETALING] DATE,
-    [DATUMPUBLICATIE] DATE,
-    [DATUMREGISTRATIE] DATE,
-    [DATUMSTART] DATE,
-    [DATUMVERNIETIGINGDOSSIER] DATE,
-    [DUURVERLENGING] VARCHAR(255),
-    [HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID] INT,
-    [INDICATIEBETALING] VARCHAR(255),
-    [INDICATIEDEELZAKEN] BIT,
-    [INDICATIEOPSCHORTING] VARCHAR(255),
-    [IS_DEELZAAK_VAN_ZAAK_ID] INT,
-    [LEGES] VARCHAR(100),
-    [OMSCHRIJVING] VARCHAR(80),
-    [OMSCHRIJVINGRESULTAAT] VARCHAR(80),
-    [REDENOPSCHORTING] VARCHAR(200),
-    [REDENVERLENGING] VARCHAR(200),
-    [TOELICHTING] VARCHAR(255),
-    [TOELICHTINGRESULTAAT] VARCHAR(255),
-    [VERTROUWELIJKHEID] VARCHAR(255),
-    [ZAAKIDENTIFICATIE] VARCHAR(255),
-    [ZAAKNIVEAU] VARCHAR(255)
+CREATE TABLE [vestiging_van_zaakbehandelende_organisatie] (
+    [vestiging_van_zaakbehandelende_organisatie_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [VESTIGINGVANZAAKBEHANDELENDEORGANISATIE] (
-    [VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID] INT PRIMARY KEY
+CREATE TABLE [zaak] (
+    [zaak_id] INT PRIMARY KEY,
+    [archiefnominatie] NVARCHAR(1),
+    [datum_einde] DATE,
+    [datum_einde_gepland] DATE,
+    [datum_einde_uiterlijke_afdoening] DATE,
+    [datum_laatste_betaling] DATE,
+    [datum_publicatie] DATE,
+    [datum_registratie] DATE,
+    [datum_start] DATE,
+    [datum_vernietiging_dossier] DATE,
+    [duur_verlenging] INT,
+    [heeft_betrekking_op_andere_zaak_id] INT,
+    [indicatie_betaling] NVARCHAR(12),
+    [indicatie_deelzaken] BIT,
+    [indicatie_opschorting] NVARCHAR(1),
+    [is_deelzaak_van_zaak_id] INT,
+    [leges] NVARCHAR(100),
+    [omschrijving] NVARCHAR(80),
+    [omschrijving_resultaat] NVARCHAR(80),
+    [reden_opschorting] NVARCHAR(200),
+    [reden_verlenging] NVARCHAR(200),
+    [toelichting] NVARCHAR(1000),
+    [toelichting_resultaat] NVARCHAR(1000),
+    [vertrouwelijkheid] NVARCHAR(40),
+    [zaakidentificatie] NVARCHAR(40),
+    [zaakniveau] INT
 );
 
-CREATE TABLE [MEDEWERKER] (
-    [MEDEWERKER_ID] INT PRIMARY KEY,
-    [ACHTERNAAM] VARCHAR(200),
-    [DATUMINDIENST] DATE,
-    [DATUMUITDIENST] DATE,
-    [EMAILADRES] VARCHAR(255),
-    [EXTERN] BIT,
-    [FUNCTIE] VARCHAR(50),
-    [GESLACHTSAANDUIDING] VARCHAR(255),
-    [MEDEWERKERIDENTIFICATIE] VARCHAR(255),
-    [MEDEWERKERTOELICHTING] VARCHAR(255),
-    [ROEPNAAM] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20),
-    [VOORLETTERS] VARCHAR(20),
-    [VOORVOEGSELACHTERNAAM] VARCHAR(255)
+CREATE TABLE [klantcontact] (
+    [klantcontact_id] INT PRIMARY KEY,
+    [eindtijd] DATETIME2,
+    [heeft_betrekking_op_zaak_id] INT,
+    [is_gevoerd_door_medewerker_id] INT,
+    [kanaal] NVARCHAR(20),
+    [locatie_vestiging_van_zaakbehandelende_organisatie_id] INT,
+    [notitie] NVARCHAR(MAX),
+    [soort_enum_id] INT,
+    [starttijd] DATETIME2,
+    [tijdsduur] INT,
+    [toelichting] NVARCHAR(MAX),
+    [wachttijd_totaal] INT
 );
 
-CREATE TABLE [KLANTCONTACT] (
-    [KLANTCONTACT_ID] INT PRIMARY KEY,
-    [EINDTIJD] DATETIME2,
-    [HEEFT_BETREKKING_OP_ZAAK_ID] INT,
-    [IS_GEVOERD_DOOR_MEDEWERKER_ID] INT,
-    [IS_VAN_SOORT_SOORTEN_KLANTCONTACT_ENUM_ID] INT,
-    [KANAAL] VARCHAR(20),
-    [LOCATIE_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID] INT,
-    [NOTITIE] NVARCHAR(MAX),
-    [STARTTIJD] DATETIME2,
-    [TIJDSDUUR] DATETIME2,
-    [TOELICHTING] NVARCHAR(MAX),
-    [WACHTTIJDTOTAAL] DATETIME2
+CREATE TABLE [kp_zk_mdwrkr] (
+    [kp_zk_mdwrkr_id] INT PRIMARY KEY,
+    [zaak_id] INT,
+    [medewerker_id] INT
 );
 
-CREATE TABLE [KP_ZK_MDWRKR] (
-    [KP_ZK_MDWRKR_ID] INT PRIMARY KEY,
-    [ZAAK_ID] INT,
-    [MEDEWERKER_ID] INT
-);
+ALTER TABLE [kp_zk_mdwrkr] ADD CONSTRAINT fk_kp_zk_mdwrkr_1 FOREIGN KEY ([zaak_id]) REFERENCES [zaak] ([zaak_id]);
+-- zaak (many-to-many junction, Connector_ID: 11046)
 
-ALTER TABLE [KP_ZK_MDWRKR] ADD CONSTRAINT FK_KP_ZK_MDWRKR_1 FOREIGN KEY ([ZAAK_ID]) REFERENCES [ZAAK] ([ZAAK_ID]);
--- ZAAK (many-to-many junction, Connector_ID: 2190)
+ALTER TABLE [kp_zk_mdwrkr] ADD CONSTRAINT fk_kp_zk_mdwrkr_2 FOREIGN KEY ([medewerker_id]) REFERENCES [medewerker] ([medewerker_id]);
+-- medewerker (many-to-many junction, Connector_ID: 11046)
 
-ALTER TABLE [KP_ZK_MDWRKR] ADD CONSTRAINT FK_KP_ZK_MDWRKR_2 FOREIGN KEY ([MEDEWERKER_ID]) REFERENCES [MEDEWERKER] ([MEDEWERKER_ID]);
--- MEDEWERKER (many-to-many junction, Connector_ID: 2190)
+ALTER TABLE [zaak] ADD CONSTRAINT fk_zaak_heeft_betrekking_op_andere FOREIGN KEY ([heeft_betrekking_op_andere_zaak_id]) REFERENCES [zaak] ([zaak_id]);
+-- heeft_betrekking_op_andere (1 to 0..*, Connector_ID: 11020)
 
-ALTER TABLE [KLANTCONTACT] ADD CONSTRAINT FK_KLANTCONTACT_LOCATIE FOREIGN KEY ([LOCATIE_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID]) REFERENCES [VESTIGINGVANZAAKBEHANDELENDEORGANISATIE] ([VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID]);
--- LOCATIE (0..* to 0..1, Connector_ID: 2052)
+ALTER TABLE [zaak] ADD CONSTRAINT fk_zaak_is_deelzaak_van FOREIGN KEY ([is_deelzaak_van_zaak_id]) REFERENCES [zaak] ([zaak_id]);
+-- is_deelzaak_van (1 to 0..1, Connector_ID: 11022)
 
-ALTER TABLE [KLANTCONTACT] ADD CONSTRAINT FK_KLANTCONTACT_IS_VAN_SOORT FOREIGN KEY ([IS_VAN_SOORT_ENUM_ID]) REFERENCES [SOORTEN_KLANTCONTACT_ENUM] ([SOORTEN_KLANTCONTACT_ENUM_ID]);
--- IS_VAN_SOORT (1 to 0..*, Connector_ID: 2056)
+ALTER TABLE [klantcontact] ADD CONSTRAINT fk_klantcontact_locatie FOREIGN KEY ([locatie_vestiging_van_zaakbehandelende_organisatie_id]) REFERENCES [vestiging_van_zaakbehandelende_organisatie] ([vestiging_van_zaakbehandelende_organisatie_id]);
+-- locatie (0..* to 0..1, Connector_ID: 11051)
 
-ALTER TABLE [ZAAK] ADD CONSTRAINT FK_ZAAK_HEEFT_BETREKKING_OP_ANDERE FOREIGN KEY ([HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID]) REFERENCES [ZAAK] ([ZAAK_ID]);
--- HEEFT_BETREKKING_OP_ANDERE (1 to 0..*, Connector_ID: 2108)
+ALTER TABLE [klantcontact] ADD CONSTRAINT fk_klantcontact_is_gevoerd_door FOREIGN KEY ([is_gevoerd_door_medewerker_id]) REFERENCES [medewerker] ([medewerker_id]);
+-- is_gevoerd_door (0..* to 0..1, Connector_ID: 11052)
 
-ALTER TABLE [KLANTCONTACT] ADD CONSTRAINT FK_KLANTCONTACT_HEEFT_BETREKKING_OP FOREIGN KEY ([HEEFT_BETREKKING_OP_ZAAK_ID]) REFERENCES [ZAAK] ([ZAAK_ID]);
--- HEEFT_BETREKKING_OP (0..* to 0..1, Connector_ID: 2115)
+ALTER TABLE [klantcontact] ADD CONSTRAINT fk_klantcontact_heeft_betrekking_op FOREIGN KEY ([heeft_betrekking_op_zaak_id]) REFERENCES [zaak] ([zaak_id]);
+-- heeft_betrekking_op (0..* to 0..1, Connector_ID: 11054)
 
-ALTER TABLE [ZAAK] ADD CONSTRAINT FK_ZAAK_IS_DEELZAAK_VAN FOREIGN KEY ([IS_DEELZAAK_VAN_ZAAK_ID]) REFERENCES [ZAAK] ([ZAAK_ID]);
--- IS_DEELZAAK_VAN (1 to 0..1, Connector_ID: 2121)
-
-ALTER TABLE [KLANTCONTACT] ADD CONSTRAINT FK_KLANTCONTACT_IS_GEVOERD_DOOR FOREIGN KEY ([IS_GEVOERD_DOOR_MEDEWERKER_ID]) REFERENCES [MEDEWERKER] ([MEDEWERKER_ID]);
--- IS_GEVOERD_DOOR (0..* to 0..1, Connector_ID: 2186)
+ALTER TABLE [klantcontact] ADD CONSTRAINT fk_klantcontact_soort_enum_id FOREIGN KEY ([soort_enum_id]) REFERENCES [soorten_klantcontact_enum] ([soorten_klantcontact_enum_id]);
+-- soort_enum_id (1 to 1, Connector_ID: enum_ref)
 

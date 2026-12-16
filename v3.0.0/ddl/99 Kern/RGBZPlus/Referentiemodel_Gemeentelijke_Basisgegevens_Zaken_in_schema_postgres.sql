@@ -1,332 +1,332 @@
-CREATE TABLE STATUSTYPE (
-    STATUSTYPE_ID INTEGER PRIMARY KEY,
-    DATUMBEGINGELDIGHEIDSTATUSTYPE DATE,
-    DATUMEINDEGELDIGHEIDSTATUSTYPE DATE,
-    DOORLOOPTIJDSTATUS TIMESTAMP,
-    STATUSTYPEOMSCHRIJVING VARCHAR(80),
-    STATUSTYPEOMSCHRIJVINGGENERIEK VARCHAR(80),
-    STATUSTYPEVOLGNUMMER VARCHAR(255)
+CREATE TABLE besluittype (
+    besluittype_id INTEGER PRIMARY KEY,
+    besluitcategorie VARCHAR(40),
+    besluittype_omschrijving VARCHAR(80),
+    besluittype_omschrijving_generiek VARCHAR(80),
+    datum_begin_geldigheid_besluittype CHAR(8),
+    datum_einde_geldigheid_besluittype CHAR(8),
+    indicatie_publicatie VARCHAR(1),
+    publicatietekst VARCHAR(1000),
+    publicatietermijn INTEGER,
+    reactietermijn INTEGER
 );
 
-CREATE TABLE MEDEWERKER (
-    MEDEWERKER_ID INTEGER PRIMARY KEY,
-    ACHTERNAAM VARCHAR(200),
-    DATUMINDIENST DATE,
-    DATUMUITDIENST DATE,
-    EMAILADRES VARCHAR(255),
-    EXTERN BOOLEAN,
-    FUNCTIE VARCHAR(50),
-    GESLACHTSAANDUIDING VARCHAR(255),
-    IS_CONTACTPERSOON_VOOR_ORGANISATORISCHEEENHEID_ID INTEGER,
-    IS_VERANTWOORDELIJKE_VOOR_ZAAKTYPE_ID INTEGER,
-    IS_VERANTWOORDELIJK_VOOR_ORGANISATORISCHEEENHEID_ID INTEGER,
-    MEDEWERKERIDENTIFICATIE VARCHAR(255),
-    MEDEWERKERTOELICHTING VARCHAR(255),
-    ROEPNAAM VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20),
-    VOORLETTERS VARCHAR(20),
-    VOORVOEGSELACHTERNAAM VARCHAR(255)
+CREATE TABLE documenttype (
+    documenttype_id INTEGER PRIMARY KEY,
+    datum_begin_geldigheid_documenttype CHAR(8),
+    datum_einde_geldigheid_documenttype CHAR(8),
+    document_categorie VARCHAR(80),
+    documenttype_omschrijving VARCHAR(80),
+    documenttype_omschrijving_generiek VARCHAR(80),
+    documenttype_trefwoord VARCHAR(30)
 );
 
-CREATE TABLE KP_BTRKKN_ZK (
-    KP_BTRKKN_ZK_ID INTEGER PRIMARY KEY,
-    BETROKKENE_ID INTEGER,
-    ZAAK_ID INTEGER
+CREATE TABLE vestiging_van_zaakbehandelende_organisatie (
+    vestiging_van_zaakbehandelende_organisatie_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE ZAAK (
-    ZAAK_ID INTEGER PRIMARY KEY,
-    ARCHIEFNOMINATIE VARCHAR(255),
-    DATUMEINDE DATE,
-    DATUMEINDEGEPLAND DATE,
-    DATUMEINDEUITERLIJKEAFDOENING DATE,
-    DATUMLAATSTEBETALING DATE,
-    DATUMPUBLICATIE DATE,
-    DATUMREGISTRATIE DATE,
-    DATUMSTART DATE,
-    DATUMVERNIETIGINGDOSSIER DATE,
-    DUURVERLENGING VARCHAR(255),
-    HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID INTEGER,
-    HEEFT_STATUS_ID INTEGER,
-    INDICATIEBETALING VARCHAR(255),
-    INDICATIEDEELZAKEN BOOLEAN,
-    INDICATIEOPSCHORTING VARCHAR(255),
-    IS_DEELZAAK_VAN_ZAAK_ID INTEGER,
-    IS_VAN_ZAAKTYPE_ID INTEGER,
-    LEGES VARCHAR(100),
-    OMSCHRIJVING VARCHAR(80),
-    OMSCHRIJVINGRESULTAAT VARCHAR(80),
-    REDENOPSCHORTING VARCHAR(200),
-    REDENVERLENGING VARCHAR(200),
-    TOELICHTING VARCHAR(255),
-    TOELICHTINGRESULTAAT VARCHAR(255),
-    VERTROUWELIJKHEID VARCHAR(255),
-    ZAAKIDENTIFICATIE VARCHAR(255),
-    ZAAKNIVEAU VARCHAR(255)
+CREATE TABLE document (
+    document_id INTEGER PRIMARY KEY,
+    datum_creatie_document DATE,
+    datum_ontvangstdocument DATE,
+    datum_verzending_document DATE,
+    document_auteur VARCHAR(200),
+    document_beschrijving VARCHAR(1000),
+    document_identificatie VARCHAR(40),
+    document_titel VARCHAR(200),
+    is_van_documenttype_id INTEGER,
+    vertrouwelijk_aanduiding VARCHAR(20)
 );
 
-CREATE TABLE BESLUITTYPE (
-    BESLUITTYPE_ID INTEGER PRIMARY KEY,
-    BESLUITCATEGORIE VARCHAR(255),
-    BESLUITTYPEOMSCHRIJVING VARCHAR(80),
-    BESLUITTYPEOMSCHRIJVINGGENERIEK VARCHAR(80),
-    DATUMBEGINGELDIGHEIDBESLUITTYPE DATE,
-    DATUMEINDEGELDIGHEIDBESLUITTYPE DATE,
-    INDICATIEPUBLICATIE VARCHAR(255),
-    PUBLICATIETEKST VARCHAR(255),
-    PUBLICATIETERMIJN VARCHAR(255),
-    REACTIETERMIJN VARCHAR(255)
+CREATE TABLE organisatorische_eenheid (
+    organisatorische_eenheid_id INTEGER PRIMARY KEY,
+    datum_ontstaan DATE,
+    datum_opheffing DATE,
+    emailadres VARCHAR(254),
+    faxnummer VARCHAR(20),
+    formatie VARCHAR(255),
+    is_deel_van_organisatorische_eenheid_id INTEGER,
+    is_gehuisvest_in_vestiging_van_zaakbehandelende_organisatie_id INTEGER,
+    naam VARCHAR(50),
+    naam_verkort VARCHAR(25),
+    omschrijving VARCHAR(80),
+    organisatie_identificatie VARCHAR(24),
+    telefoonnummer VARCHAR(20),
+    toelichting VARCHAR(1000)
 );
 
-CREATE TABLE DOCUMENTTYPE (
-    DOCUMENTTYPE_ID INTEGER PRIMARY KEY,
-    DATUMBEGINGELDIGHEIDDOCUMENTTYPE DATE,
-    DATUMEINDEGELDIGHEIDDOCUMENTTYPE DATE,
-    DOCUMENTCATEGORIE VARCHAR(80),
-    DOCUMENTTYPEOMSCHRIJVING VARCHAR(80),
-    DOCUMENTTYPEOMSCHRIJVINGGENERIEK VARCHAR(80),
-    DOCUMENTTYPETREFWOORD VARCHAR(255)
+CREATE TABLE samengesteld_document (
+    document_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE KP_MDWRKR_ORGNSTRSCHNHD (
-    KP_MDWRKR_ORGNSTRSCHNHD_ID INTEGER PRIMARY KEY,
-    MEDEWERKER_ID INTEGER,
-    ORGANISATORISCHEEENHEID_ID INTEGER
+CREATE TABLE medewerker (
+    medewerker_id INTEGER PRIMARY KEY,
+    achternaam VARCHAR(200),
+    datum_in_dienst DATE,
+    datum_uit_dienst DATE,
+    emailadres VARCHAR(254),
+    extern TEXT,
+    functie VARCHAR(50),
+    geslachtsaanduiding VARCHAR(1),
+    is_contactpersoon_voor_organisatorische_eenheid_id INTEGER,
+    is_verantwoordelijk_voor_organisatorische_eenheid_id INTEGER,
+    medewerker_identificatie VARCHAR(24),
+    medewerker_toelichting VARCHAR(1000),
+    roepnaam VARCHAR(30),
+    telefoonnummer VARCHAR(20),
+    voorletters VARCHAR(20),
+    voorvoegsel_achternaam VARCHAR(10)
 );
 
-CREATE TABLE DOCUMENT (
-    DOCUMENT_ID INTEGER PRIMARY KEY,
-    COCUMENTBESCHRIJVING VARCHAR(255),
-    DATUMCREATIEDOCUMENT DATE,
-    DATUMONTVANGSTDOCUMENT DATE,
-    DATUMVERZENDINGDOCUMENT DATE,
-    DOCUMENTAUTEUR VARCHAR(200),
-    DOCUMENTIDENTIFICATIE VARCHAR(255),
-    DOCUMENTTITEL VARCHAR(200),
-    IS_VAN_DOCUMENTTYPE_ID INTEGER,
-    VERTROUWELIJKAANDUIDING VARCHAR(20)
+CREATE TABLE enkelvoudig_document (
+    document_id INTEGER PRIMARY KEY,
+    bestandsnaam VARCHAR(255),
+    document_formaat VARCHAR(10),
+    document_inhoud VARCHAR(255),
+    document_link VARCHAR(200),
+    document_status VARCHAR(20),
+    document_taal VARCHAR(20),
+    document_versie VARCHAR(5),
+    omvat_samengesteld_document_id INTEGER
 );
 
-CREATE TABLE BETROKKENE (
-    BETROKKENE_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESBUITENLAND VARCHAR(200),
-    IDENTIFICATIE VARCHAR(50),
-    IS_MEDEWERKER_ID INTEGER,
-    IS_ORGANISATORISCHEEENHEID_ID INTEGER,
-    NAAM VARCHAR(200)
+CREATE TABLE betrokkene (
+    betrokkene_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_buitenland VARCHAR(200),
+    identificatie VARCHAR(50),
+    is_medewerker_id INTEGER,
+    is_organisatorische_eenheid_id INTEGER,
+    naam VARCHAR(200)
 );
 
-CREATE TABLE KP_ZK_DCMNT (
-    KP_ZK_DCMNT_ID INTEGER PRIMARY KEY,
-    ZAAK_ID INTEGER,
-    DOCUMENT_ID INTEGER
+CREATE TABLE kp_mdwrkr_orgnstrschnhd (
+    kp_mdwrkr_orgnstrschnhd_id INTEGER PRIMARY KEY,
+    medewerker_id INTEGER,
+    organisatorische_eenheid_id INTEGER
 );
 
-CREATE TABLE ENKELVOUDIGDOCUMENT (
-    DOCUMENT_ID INTEGER PRIMARY KEY,
-    BESTANDSNAAM VARCHAR(255),
-    DOCUMENTFORMAAT VARCHAR(255),
-    DOCUMENTINHOUD VARCHAR(255),
-    DOCUMENTLINK VARCHAR(200),
-    DOCUMENTSTATUS VARCHAR(20),
-    DOCUMENTTAAL VARCHAR(20),
-    DOCUMENTVERSIE VARCHAR(255)
+CREATE TABLE zaaktype (
+    zaaktype_id INTEGER PRIMARY KEY,
+    archiefcode VARCHAR(20),
+    datum_begin_geldigheid_zaaktype CHAR(8),
+    datum_einde_geldigheid_zaaktype CHAR(8),
+    doorlooptijd_behandeling INTEGER,
+    indicatie_publicatie VARCHAR(1),
+    is_verantwoordelijke_voor_medewerker_id INTEGER,
+    is_verantwoordelijke_voor_organisatorische_eenheid_id INTEGER,
+    publicatietekst VARCHAR(1000),
+    servicenorm_behandeling INTEGER,
+    trefwoord VARCHAR(30),
+    vertrouwelijk_aanduiding VARCHAR(20),
+    zaakcategorie VARCHAR(40),
+    zaaktype_omschrijving VARCHAR(80),
+    zaaktype_omschrijving_generiek VARCHAR(80)
 );
 
-CREATE TABLE OBJECT (
-    OBJECT_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESBUITENLAND VARCHAR(200),
-    BETREFT_ZAAK_ID INTEGER,
-    DOMEIN VARCHAR(200),
-    GEOMETRIE GEOMETRY,
-    IDENTIFICATIE VARCHAR(50),
-    INDICATIERISICO BOOLEAN,
-    IS_BESLUIT_ID INTEGER,
-    KADASTRALEAANDUIDING VARCHAR(255),
-    NAAM VARCHAR(200),
-    OBJECTTYPE VARCHAR(255),
-    TOELICHTING VARCHAR(255)
+CREATE TABLE statustype (
+    statustype_id INTEGER PRIMARY KEY,
+    datum_begin_geldigheid_statustype CHAR(8),
+    datum_einde_geldigheid_statustype CHAR(8),
+    doorlooptijd_status INTEGER,
+    heeft_zaaktype_id INTEGER,
+    statustype_omschrijving VARCHAR(80),
+    statustype_omschrijving_generiek VARCHAR(80),
+    statustype_volgnummer INTEGER
 );
 
-CREATE TABLE SAMENGESTELDDOCUMENT (
-    DOCUMENT_ID INTEGER PRIMARY KEY,
-    OMVAT_ENKELVOUDIGDOCUMENT_ID INTEGER
+CREATE TABLE zaak (
+    zaak_id INTEGER PRIMARY KEY,
+    archiefnominatie VARCHAR(1),
+    datum_einde DATE,
+    datum_einde_gepland DATE,
+    datum_einde_uiterlijke_afdoening DATE,
+    datum_laatste_betaling DATE,
+    datum_publicatie DATE,
+    datum_registratie DATE,
+    datum_start DATE,
+    datum_vernietiging_dossier DATE,
+    duur_verlenging INTEGER,
+    heeft_betrekking_op_andere_zaak_id INTEGER,
+    indicatie_betaling VARCHAR(12),
+    indicatie_deelzaken BOOLEAN,
+    indicatie_opschorting VARCHAR(1),
+    is_deelzaak_van_zaak_id INTEGER,
+    is_van_zaaktype_id INTEGER,
+    leges VARCHAR(100),
+    omschrijving VARCHAR(80),
+    omschrijving_resultaat VARCHAR(80),
+    reden_opschorting VARCHAR(200),
+    reden_verlenging VARCHAR(200),
+    toelichting VARCHAR(1000),
+    toelichting_resultaat VARCHAR(1000),
+    vertrouwelijkheid VARCHAR(40),
+    zaakidentificatie VARCHAR(40),
+    zaakniveau INTEGER
 );
 
-CREATE TABLE ZAAKTYPE (
-    ZAAKTYPE_ID INTEGER PRIMARY KEY,
-    ARCHIEFCODE VARCHAR(20),
-    DATUMBEGINGELDIGHEIDZAAKTYPE DATE,
-    DATUMEINDEGELDIGHEIDZAAKTYPE DATE,
-    DOORLOOPTIJDBEHANDELING TIMESTAMP,
-    HEEFT_STATUSTYPE_ID INTEGER,
-    INDICATIEPUBLICATIE VARCHAR(255),
-    PUBLICATIETEKST VARCHAR(255),
-    SERVICENORMBEHANDELING VARCHAR(255),
-    TREFWOORD VARCHAR(255),
-    VERTROUWELIJKAANDUIDING VARCHAR(20),
-    ZAAKCATEGORIE VARCHAR(255),
-    ZAAKTYPEOMSCHRIJVING VARCHAR(80),
-    ZAAKTYPEOMSCHRIJVINGGENERIEK VARCHAR(80)
+CREATE TABLE besluit (
+    besluit_id INTEGER PRIMARY KEY,
+    besluitidentificatie VARCHAR(50),
+    besluittoelichting VARCHAR(1000),
+    datum_besluit DATE,
+    datum_publicatie DATE,
+    datum_start DATE,
+    datum_uiterlijke_reactie DATE,
+    datum_verval DATE,
+    datum_verzending DATE,
+    is_uitkomst_van_zaak_id INTEGER,
+    is_van_besluittype_id INTEGER,
+    is_vastgelegd_in_document_id INTEGER,
+    omschrijving VARCHAR(200),
+    reden_verval VARCHAR(40)
 );
 
-CREATE TABLE KP_BSLT_DCMNT (
-    KP_BSLT_DCMNT_ID INTEGER PRIMARY KEY,
-    BESLUIT_ID INTEGER,
-    DOCUMENT_ID INTEGER
+CREATE TABLE kp_btrkkn_zk (
+    kp_btrkkn_zk_id INTEGER PRIMARY KEY,
+    betrokkene_id INTEGER,
+    zaak_id INTEGER
 );
 
-CREATE TABLE ORGANISATORISCHEEENHEID (
-    ORGANISATORISCHEEENHEID_ID INTEGER PRIMARY KEY,
-    DATUMONTSTAAN DATE,
-    DATUMOPHEFFING DATE,
-    EMAILADRES VARCHAR(255),
-    FAXNUMMER VARCHAR(20),
-    FORMATIE VARCHAR(255),
-    IS_DEEL_VAN_ORGANISATORISCHEEENHEID_ID INTEGER,
-    IS_GEHUISVEST_IN_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID INTEGER,
-    IS_VERANTWOORDELIJKE_VOOR_ZAAKTYPE_ID INTEGER,
-    NAAM VARCHAR(50),
-    NAAMVERKORT VARCHAR(255),
-    OMSCHRIJVING VARCHAR(80),
-    ORGANISATIEIDENTIFICATIE VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20),
-    TOELICHTING VARCHAR(255)
+CREATE TABLE kp_zk_dcmnt (
+    kp_zk_dcmnt_id INTEGER PRIMARY KEY,
+    zaak_id INTEGER,
+    document_id INTEGER
 );
 
-CREATE TABLE BESLUIT (
-    BESLUIT_ID INTEGER PRIMARY KEY,
-    BESLUITIDENTIFICATIE VARCHAR(50),
-    BESLUITTOELICHTING VARCHAR(255),
-    DATUMBESLUIT DATE,
-    DATUMPUBLICATIE DATE,
-    DATUMSTART DATE,
-    DATUMUITERLIJKEREACTIE DATE,
-    DATUMVERVAL DATE,
-    DATUMVERZENDING DATE,
-    IS_UITKOMST_VAN_ZAAK_ID INTEGER,
-    IS_VAN_BESLUITTYPE_ID INTEGER,
-    IS_VASTGELEGD_IN_DOCUMENT_ID INTEGER,
-    OMSCHRIJVING VARCHAR(200),
-    REDENVERVAL VARCHAR(255)
+CREATE TABLE kp_zk_mdwrkr (
+    kp_zk_mdwrkr_id INTEGER PRIMARY KEY,
+    zaak_id INTEGER,
+    medewerker_id INTEGER
 );
 
-CREATE TABLE KP_ZK_MDWRKR (
-    KP_ZK_MDWRKR_ID INTEGER PRIMARY KEY,
-    ZAAK_ID INTEGER,
-    MEDEWERKER_ID INTEGER
+CREATE TABLE status (
+    status_id INTEGER PRIMARY KEY,
+    datum_status_gezet DATE,
+    heeft_zaak_id INTEGER,
+    indicatie_iaatst_gezette_status VARCHAR(1),
+    is_van_statustype_id INTEGER,
+    statustoelichting VARCHAR(1000)
 );
 
-CREATE TABLE STATUS (
-    STATUS_ID INTEGER PRIMARY KEY,
-    DATUMSTATUSGEZET DATE,
-    INDICATIEIAATSTGEZETTESTATUS VARCHAR(255),
-    IS_VAN_STATUSTYPE_ID INTEGER,
-    STATUSTOELICHTING VARCHAR(255)
+CREATE TABLE kp_bslt_dcmnt (
+    kp_bslt_dcmnt_id INTEGER PRIMARY KEY,
+    besluit_id INTEGER,
+    document_id INTEGER
 );
 
-CREATE TABLE VESTIGINGVANZAAKBEHANDELENDEORGANISATIE (
-    VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID INTEGER PRIMARY KEY
+CREATE TABLE object (
+    object_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_buitenland VARCHAR(200),
+    betreft_zaak_id INTEGER,
+    domein VARCHAR(200),
+    geometrie GEOMETRY,
+    identificatie VARCHAR(50),
+    indicatie_risico BOOLEAN,
+    is_besluit_id INTEGER,
+    kadastrale_aanduiding VARCHAR(30),
+    naam VARCHAR(200),
+    objecttype VARCHAR(3),
+    toelichting TEXT
 );
 
-ALTER TABLE SAMENGESTELDDOCUMENT ADD CONSTRAINT FK_SAMENGESTELDDOCUMENT_GEN_DOCUMENT FOREIGN KEY (DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- Generalization to DOCUMENT
+ALTER TABLE enkelvoudig_document ADD CONSTRAINT fk_enkelvoudig_document_gen_document FOREIGN KEY (document_id) REFERENCES document (document_id);
+-- Generalization to document
 
-ALTER TABLE ENKELVOUDIGDOCUMENT ADD CONSTRAINT FK_ENKELVOUDIGDOCUMENT_GEN_DOCUMENT FOREIGN KEY (DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- Generalization to DOCUMENT
+ALTER TABLE samengesteld_document ADD CONSTRAINT fk_samengesteld_document_gen_document FOREIGN KEY (document_id) REFERENCES document (document_id);
+-- Generalization to document
 
-ALTER TABLE KP_ZK_DCMNT ADD CONSTRAINT FK_KP_ZK_DCMNT_1 FOREIGN KEY (ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- ZAAK (many-to-many junction, Connector_ID: 2132)
+ALTER TABLE kp_zk_mdwrkr ADD CONSTRAINT fk_kp_zk_mdwrkr_1 FOREIGN KEY (zaak_id) REFERENCES zaak (zaak_id);
+-- zaak (many-to-many junction, Connector_ID: 11046)
 
-ALTER TABLE KP_ZK_DCMNT ADD CONSTRAINT FK_KP_ZK_DCMNT_2 FOREIGN KEY (DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- DOCUMENT (many-to-many junction, Connector_ID: 2132)
+ALTER TABLE kp_zk_mdwrkr ADD CONSTRAINT fk_kp_zk_mdwrkr_2 FOREIGN KEY (medewerker_id) REFERENCES medewerker (medewerker_id);
+-- medewerker (many-to-many junction, Connector_ID: 11046)
 
-ALTER TABLE KP_BSLT_DCMNT ADD CONSTRAINT FK_KP_BSLT_DCMNT_1 FOREIGN KEY (BESLUIT_ID) REFERENCES BESLUIT (BESLUIT_ID);
--- BESLUIT (many-to-many junction, Connector_ID: 2150)
+ALTER TABLE kp_mdwrkr_orgnstrschnhd ADD CONSTRAINT fk_kp_mdwrkr_orgnstrschnhd_1 FOREIGN KEY (medewerker_id) REFERENCES medewerker (medewerker_id);
+-- medewerker (many-to-many junction, Connector_ID: 11049)
 
-ALTER TABLE KP_BSLT_DCMNT ADD CONSTRAINT FK_KP_BSLT_DCMNT_2 FOREIGN KEY (DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- DOCUMENT (many-to-many junction, Connector_ID: 2150)
+ALTER TABLE kp_mdwrkr_orgnstrschnhd ADD CONSTRAINT fk_kp_mdwrkr_orgnstrschnhd_2 FOREIGN KEY (organisatorische_eenheid_id) REFERENCES organisatorische_eenheid (organisatorische_eenheid_id);
+-- organisatorische_eenheid (many-to-many junction, Connector_ID: 11049)
 
-ALTER TABLE KP_BTRKKN_ZK ADD CONSTRAINT FK_KP_BTRKKN_ZK_1 FOREIGN KEY (BETROKKENE_ID) REFERENCES BETROKKENE (BETROKKENE_ID);
--- BETROKKENE (many-to-many junction, Connector_ID: 2164)
+ALTER TABLE kp_zk_dcmnt ADD CONSTRAINT fk_kp_zk_dcmnt_1 FOREIGN KEY (zaak_id) REFERENCES zaak (zaak_id);
+-- zaak (many-to-many junction, Connector_ID: 11058)
 
-ALTER TABLE KP_BTRKKN_ZK ADD CONSTRAINT FK_KP_BTRKKN_ZK_2 FOREIGN KEY (ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- ZAAK (many-to-many junction, Connector_ID: 2164)
+ALTER TABLE kp_zk_dcmnt ADD CONSTRAINT fk_kp_zk_dcmnt_2 FOREIGN KEY (document_id) REFERENCES document (document_id);
+-- document (many-to-many junction, Connector_ID: 11058)
 
-ALTER TABLE KP_MDWRKR_ORGNSTRSCHNHD ADD CONSTRAINT FK_KP_MDWRKR_ORGNSTRSCHNHD_1 FOREIGN KEY (MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- MEDEWERKER (many-to-many junction, Connector_ID: 2175)
+ALTER TABLE kp_btrkkn_zk ADD CONSTRAINT fk_kp_btrkkn_zk_1 FOREIGN KEY (betrokkene_id) REFERENCES betrokkene (betrokkene_id);
+-- betrokkene (many-to-many junction, Connector_ID: 11067)
 
-ALTER TABLE KP_MDWRKR_ORGNSTRSCHNHD ADD CONSTRAINT FK_KP_MDWRKR_ORGNSTRSCHNHD_2 FOREIGN KEY (ORGANISATORISCHEEENHEID_ID) REFERENCES ORGANISATORISCHEEENHEID (ORGANISATORISCHEEENHEID_ID);
--- ORGANISATORISCHEEENHEID (many-to-many junction, Connector_ID: 2175)
+ALTER TABLE kp_btrkkn_zk ADD CONSTRAINT fk_kp_btrkkn_zk_2 FOREIGN KEY (zaak_id) REFERENCES zaak (zaak_id);
+-- zaak (many-to-many junction, Connector_ID: 11067)
 
-ALTER TABLE KP_ZK_MDWRKR ADD CONSTRAINT FK_KP_ZK_MDWRKR_1 FOREIGN KEY (ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- ZAAK (many-to-many junction, Connector_ID: 2190)
+ALTER TABLE kp_bslt_dcmnt ADD CONSTRAINT fk_kp_bslt_dcmnt_1 FOREIGN KEY (besluit_id) REFERENCES besluit (besluit_id);
+-- besluit (many-to-many junction, Connector_ID: 11074)
 
-ALTER TABLE KP_ZK_MDWRKR ADD CONSTRAINT FK_KP_ZK_MDWRKR_2 FOREIGN KEY (MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- MEDEWERKER (many-to-many junction, Connector_ID: 2190)
+ALTER TABLE kp_bslt_dcmnt ADD CONSTRAINT fk_kp_bslt_dcmnt_2 FOREIGN KEY (document_id) REFERENCES document (document_id);
+-- document (many-to-many junction, Connector_ID: 11074)
 
-ALTER TABLE ORGANISATORISCHEEENHEID ADD CONSTRAINT FK_ORGANISATORISCHEEENHEID_IS_DEEL_VAN FOREIGN KEY (IS_DEEL_VAN_ORGANISATORISCHEEENHEID_ID) REFERENCES ORGANISATORISCHEEENHEID (ORGANISATORISCHEEENHEID_ID);
--- IS_DEEL_VAN (1 to 0..1, Connector_ID: 2059)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_heeft_betrekking_op_andere FOREIGN KEY (heeft_betrekking_op_andere_zaak_id) REFERENCES zaak (zaak_id);
+-- heeft_betrekking_op_andere (1 to 0..*, Connector_ID: 11020)
 
-ALTER TABLE ORGANISATORISCHEEENHEID ADD CONSTRAINT FK_ORGANISATORISCHEEENHEID_IS_GEHUISVEST_IN FOREIGN KEY (IS_GEHUISVEST_IN_VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID) REFERENCES VESTIGINGVANZAAKBEHANDELENDEORGANISATIE (VESTIGINGVANZAAKBEHANDELENDEORGANISATIE_ID);
--- IS_GEHUISVEST_IN (1..* to 1, Connector_ID: 2062)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_is_van FOREIGN KEY (is_van_zaaktype_id) REFERENCES zaaktype (zaaktype_id);
+-- is_van (0..* to 1, Connector_ID: 11021)
 
-ALTER TABLE BESLUIT ADD CONSTRAINT FK_BESLUIT_IS_VAN FOREIGN KEY (IS_VAN_BESLUITTYPE_ID) REFERENCES BESLUITTYPE (BESLUITTYPE_ID);
--- IS_VAN (0..* to 1, Connector_ID: 2066)
+ALTER TABLE zaak ADD CONSTRAINT fk_zaak_is_deelzaak_van FOREIGN KEY (is_deelzaak_van_zaak_id) REFERENCES zaak (zaak_id);
+-- is_deelzaak_van (1 to 0..1, Connector_ID: 11022)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_IS FOREIGN KEY (IS_BESLUIT_ID) REFERENCES BESLUIT (BESLUIT_ID);
--- IS (0..1 to 1.., Connector_ID: 2071)
+ALTER TABLE statustype ADD CONSTRAINT fk_statustype_heeft FOREIGN KEY (heeft_zaaktype_id) REFERENCES zaaktype (zaaktype_id);
+-- heeft (1 to 1..*, Connector_ID: 11023)
 
-ALTER TABLE STATUS ADD CONSTRAINT FK_STATUS_IS_VAN FOREIGN KEY (IS_VAN_STATUSTYPE_ID) REFERENCES STATUSTYPE (STATUSTYPE_ID);
--- IS_VAN (0..* to 1, Connector_ID: 2090)
+ALTER TABLE status ADD CONSTRAINT fk_status_heeft FOREIGN KEY (heeft_zaak_id) REFERENCES zaak (zaak_id);
+-- heeft (1 to 0..*, Connector_ID: 11024)
 
-ALTER TABLE ZAAKTYPE ADD CONSTRAINT FK_ZAAKTYPE_HEEFT FOREIGN KEY (HEEFT_STATUSTYPE_ID) REFERENCES STATUSTYPE (STATUSTYPE_ID);
--- HEEFT (1 to 1..*, Connector_ID: 2093)
+ALTER TABLE status ADD CONSTRAINT fk_status_is_van FOREIGN KEY (is_van_statustype_id) REFERENCES statustype (statustype_id);
+-- is_van (0..* to 1, Connector_ID: 11025)
 
-ALTER TABLE ORGANISATORISCHEEENHEID ADD CONSTRAINT FK_ORGANISATORISCHEEENHEID_IS_VERANTWOORDELIJKE_VOOR FOREIGN KEY (IS_VERANTWOORDELIJKE_VOOR_ZAAKTYPE_ID) REFERENCES ZAAKTYPE (ZAAKTYPE_ID);
--- IS_VERANTWOORDELIJKE_VOOR (0..1 to 0..*, Connector_ID: 2095)
+ALTER TABLE organisatorische_eenheid ADD CONSTRAINT fk_organisatorische_eenheid_is_deel_van FOREIGN KEY (is_deel_van_organisatorische_eenheid_id) REFERENCES organisatorische_eenheid (organisatorische_eenheid_id);
+-- is_deel_van (1 to 0..1, Connector_ID: 11027)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_HEEFT FOREIGN KEY (HEEFT_STATUS_ID) REFERENCES STATUS (STATUS_ID);
--- HEEFT (1 to 0..*, Connector_ID: 2101)
+ALTER TABLE zaaktype ADD CONSTRAINT fk_zaaktype_is_verantwoordelijke_voor FOREIGN KEY (is_verantwoordelijke_voor_organisatorische_eenheid_id) REFERENCES organisatorische_eenheid (organisatorische_eenheid_id);
+-- is_verantwoordelijke_voor (0..1 to 0..*, Connector_ID: 11028)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_HEEFT_BETREKKING_OP_ANDERE FOREIGN KEY (HEEFT_BETREKKING_OP_ANDERE_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- HEEFT_BETREKKING_OP_ANDERE (1 to 0..*, Connector_ID: 2108)
+ALTER TABLE organisatorische_eenheid ADD CONSTRAINT fk_organisatorische_eenheid_is_gehuisvest_in FOREIGN KEY (is_gehuisvest_in_vestiging_van_zaakbehandelende_organisatie_id) REFERENCES vestiging_van_zaakbehandelende_organisatie (vestiging_van_zaakbehandelende_organisatie_id);
+-- is_gehuisvest_in (1..* to 1, Connector_ID: 11029)
 
-ALTER TABLE BESLUIT ADD CONSTRAINT FK_BESLUIT_IS_UITKOMST_VAN FOREIGN KEY (IS_UITKOMST_VAN_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- IS_UITKOMST_VAN (0..* to 1, Connector_ID: 2112)
+ALTER TABLE object ADD CONSTRAINT fk_object_betreft FOREIGN KEY (betreft_zaak_id) REFERENCES zaak (zaak_id);
+-- betreft (0..1 to 1, Connector_ID: 11041)
 
-ALTER TABLE OBJECT ADD CONSTRAINT FK_OBJECT_BETREFT FOREIGN KEY (BETREFT_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- BETREFT (0..1 to 1, Connector_ID: 2117)
+ALTER TABLE medewerker ADD CONSTRAINT fk_medewerker_is_verantwoordelijk_voor FOREIGN KEY (is_verantwoordelijk_voor_organisatorische_eenheid_id) REFERENCES organisatorische_eenheid (organisatorische_eenheid_id);
+-- is_verantwoordelijk_voor (0..1 to 0..1, Connector_ID: 11047)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_IS_VAN FOREIGN KEY (IS_VAN_ZAAKTYPE_ID) REFERENCES ZAAKTYPE (ZAAKTYPE_ID);
--- IS_VAN (0..* to 1, Connector_ID: 2119)
+ALTER TABLE zaaktype ADD CONSTRAINT fk_zaaktype_is_verantwoordelijke_voor_2 FOREIGN KEY (is_verantwoordelijke_voor_medewerker_id) REFERENCES medewerker (medewerker_id);
+-- is_verantwoordelijke_voor (0..1 to 0..*, Connector_ID: 11048)
 
-ALTER TABLE ZAAK ADD CONSTRAINT FK_ZAAK_IS_DEELZAAK_VAN FOREIGN KEY (IS_DEELZAAK_VAN_ZAAK_ID) REFERENCES ZAAK (ZAAK_ID);
--- IS_DEELZAAK_VAN (1 to 0..1, Connector_ID: 2121)
+ALTER TABLE medewerker ADD CONSTRAINT fk_medewerker_is_contactpersoon_voor FOREIGN KEY (is_contactpersoon_voor_organisatorische_eenheid_id) REFERENCES organisatorische_eenheid (organisatorische_eenheid_id);
+-- is_contactpersoon_voor (0..1 to 0..1, Connector_ID: 11050)
 
-ALTER TABLE DOCUMENT ADD CONSTRAINT FK_DOCUMENT_IS_VAN FOREIGN KEY (IS_VAN_DOCUMENTTYPE_ID) REFERENCES DOCUMENTTYPE (DOCUMENTTYPE_ID);
--- IS_VAN (0..* to 1, Connector_ID: 2127)
+ALTER TABLE enkelvoudig_document ADD CONSTRAINT fk_enkelvoudig_document_omvat FOREIGN KEY (omvat_samengesteld_document_id) REFERENCES samengesteld_document (document_id);
+-- omvat (0..1 to 2..*, Connector_ID: 11056)
 
-ALTER TABLE BESLUIT ADD CONSTRAINT FK_BESLUIT_IS_VASTGELEGD_IN FOREIGN KEY (IS_VASTGELEGD_IN_DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- IS_VASTGELEGD_IN (0..1 to 0..1, Connector_ID: 2149)
+ALTER TABLE document ADD CONSTRAINT fk_document_is_van FOREIGN KEY (is_van_documenttype_id) REFERENCES documenttype (documenttype_id);
+-- is_van (0..* to 1, Connector_ID: 11059)
 
-ALTER TABLE SAMENGESTELDDOCUMENT ADD CONSTRAINT FK_SAMENGESTELDDOCUMENT_OMVAT FOREIGN KEY (OMVAT_ENKELVOUDIGDOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- OMVAT (0..1 to 2..*, Connector_ID: 2155)
+ALTER TABLE betrokkene ADD CONSTRAINT fk_betrokkene_is FOREIGN KEY (is_medewerker_id) REFERENCES medewerker (medewerker_id);
+-- IS (0..1 to 1, Connector_ID: 11063)
 
-ALTER TABLE BETROKKENE ADD CONSTRAINT FK_BETROKKENE_IS FOREIGN KEY (IS_ORGANISATORISCHEEENHEID_ID) REFERENCES ORGANISATORISCHEEENHEID (ORGANISATORISCHEEENHEID_ID);
--- IS (0..1 to 1, Connector_ID: 2161)
+ALTER TABLE betrokkene ADD CONSTRAINT fk_betrokkene_is_2 FOREIGN KEY (is_organisatorische_eenheid_id) REFERENCES organisatorische_eenheid (organisatorische_eenheid_id);
+-- IS (0..1 to 1, Connector_ID: 11065)
 
-ALTER TABLE MEDEWERKER ADD CONSTRAINT FK_MEDEWERKER_IS_VERANTWOORDELIJK_VOOR FOREIGN KEY (IS_VERANTWOORDELIJK_VOOR_ORGANISATORISCHEEENHEID_ID) REFERENCES ORGANISATORISCHEEENHEID (ORGANISATORISCHEEENHEID_ID);
--- IS_VERANTWOORDELIJK_VOOR (0..1 to 0..1, Connector_ID: 2166)
+ALTER TABLE object ADD CONSTRAINT fk_object_is FOREIGN KEY (is_besluit_id) REFERENCES besluit (besluit_id);
+-- IS (0..1 to 1.., Connector_ID: 11070)
 
-ALTER TABLE BETROKKENE ADD CONSTRAINT FK_BETROKKENE_IS_2 FOREIGN KEY (IS_MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- IS (0..1 to 1, Connector_ID: 2167)
+ALTER TABLE besluit ADD CONSTRAINT fk_besluit_is_van FOREIGN KEY (is_van_besluittype_id) REFERENCES besluittype (besluittype_id);
+-- is_van (0..* to 1, Connector_ID: 11071)
 
-ALTER TABLE MEDEWERKER ADD CONSTRAINT FK_MEDEWERKER_IS_VERANTWOORDELIJKE_VOOR FOREIGN KEY (IS_VERANTWOORDELIJKE_VOOR_ZAAKTYPE_ID) REFERENCES ZAAKTYPE (ZAAKTYPE_ID);
--- IS_VERANTWOORDELIJKE_VOOR (0..1 to 0..*, Connector_ID: 2170)
+ALTER TABLE besluit ADD CONSTRAINT fk_besluit_is_uitkomst_van FOREIGN KEY (is_uitkomst_van_zaak_id) REFERENCES zaak (zaak_id);
+-- is_uitkomst_van (0..* to 1, Connector_ID: 11072)
 
-ALTER TABLE MEDEWERKER ADD CONSTRAINT FK_MEDEWERKER_IS_CONTACTPERSOON_VOOR FOREIGN KEY (IS_CONTACTPERSOON_VOOR_ORGANISATORISCHEEENHEID_ID) REFERENCES ORGANISATORISCHEEENHEID (ORGANISATORISCHEEENHEID_ID);
--- IS_CONTACTPERSOON_VOOR (0..1 to 0..1, Connector_ID: 2185)
+ALTER TABLE besluit ADD CONSTRAINT fk_besluit_is_vastgelegd_in FOREIGN KEY (is_vastgelegd_in_document_id) REFERENCES document (document_id);
+-- is_vastgelegd_in (0..1 to 0..1, Connector_ID: 11073)
 

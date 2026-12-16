@@ -1,132 +1,136 @@
-CREATE TABLE `FOTO` (
-    `FOTO_ID` INT PRIMARY KEY,
-    `BESTANDSGROOTTE` INT,
-    `BESTANDSNAAM` VARCHAR(200),
-    `BESTANDSTYPE` VARCHAR(80),
-    `DATUMTIJD` DATETIME,
-    `LOCATIE` VARCHAR(255),
-    `PIXELSX` INT,
-    `PIXELSY` INT
+CREATE TABLE `aanvraag_of_melding` (
+    `aanvraag_of_melding_id` INT PRIMARY KEY,
+    `afgehandeld` BOOLEAN,
+    `categorie` VARCHAR(200),
+    `categoriecode` VARCHAR(80),
+    `datum_aanmaak` DATE,
+    `datum_afhandeling` DATE,
+    `datum_begin_status` DATE,
+    `datum_eerste_reactie` DATETIME,
+    `datum_einde_status` DATE,
+    `datum_norm_afhandeling` DATETIME,
+    `hoofdcategorie` VARCHAR(80),
+    `hoofdcategoriecode` VARCHAR(80),
+    `identificatie` VARCHAR(40),
+    `indicatie_hoge_prioriteit` BOOLEAN,
+    `kanaal` VARCHAR(80),
+    `onderwerp` VARCHAR(200),
+    `onderwerpcode` VARCHAR(80),
+    `resultaat` VARCHAR(80),
+    `soort` VARCHAR(80),
+    `status` VARCHAR(80),
+    `statuscode` VARCHAR(80),
+    `status_volgorde` VARCHAR(80),
+    `subcategorie` VARCHAR(200),
+    `subcategoriecode` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OBJECT` (
-    `OBJECT_ID` INT PRIMARY KEY,
-    `ADRESBINNENLAND` VARCHAR(255),
-    `ADRESBUITENLAND` VARCHAR(200),
-    `DOMEIN` VARCHAR(200),
-    `GEOMETRIE` GEOMETRY,
-    `IDENTIFICATIE` VARCHAR(50),
-    `INDICATIERISICO` BOOLEAN,
-    `KADASTRALEAANDUIDING` VARCHAR(255),
-    `NAAM` VARCHAR(200),
-    `OBJECTTYPE` VARCHAR(255),
-    `TOELICHTING` VARCHAR(255)
+CREATE TABLE `beoordelingsoort_enum` (
+    `beoordelingsoort_enum_id` INT PRIMARY KEY,
+    value VARCHAR(255)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BEOORDELINGSOORT_ENUM` (
-    `BEOORDELINGSOORT_ENUM_ID` INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-) ENGINE=InnoDB;
-
-INSERT INTO `BEOORDELINGSOORT_ENUM` (`BEOORDELINGSOORT_ENUM_ID`, VALUE) VALUES
+INSERT INTO `beoordelingsoort_enum` (`beoordelingsoort_enum_id`, value) VALUES
     (1, 'NIET_OKE'),
     (2, 'NIET_RELEVANT'),
     (3, 'OKE');
 
-CREATE TABLE `AANVRAAGOFMELDING` (
-    `AANVRAAGOFMELDING_ID` INT PRIMARY KEY,
-    `AFGEHANDELD` BOOLEAN,
-    `CATEGORIE` VARCHAR(200),
-    `CATEGORIECODE` VARCHAR(80),
-    `DATUMAANMAAK` DATE,
-    `DATUMAFHANDELING` DATE,
-    `DATUMBEGINSTATUS` DATE,
-    `DATUMEINDESTATUS` DATE,
-    `HOOFDCATEGORIE` VARCHAR(80),
-    `HOOFDCATEGORIECODE` VARCHAR(80),
-    `IDENTIFICATIE` VARCHAR(255),
-    `KANAAL` VARCHAR(80),
-    `ONDERWERP` VARCHAR(200),
-    `ONDERWERPCODE` VARCHAR(80),
-    `SOORT` VARCHAR(80),
-    `STATUS` VARCHAR(80),
-    `STATUSCODE` VARCHAR(80),
-    `STATUSVOLGORDE` VARCHAR(80),
-    `SUBCATEGORIE` VARCHAR(200),
-    `SUBCATEGORIECODE` VARCHAR(80)
+CREATE TABLE `boa` (
+    `boa_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `VTH_MELDING` (
-    `AANVRAAGOFMELDING_ID` INT PRIMARY KEY,
-    `ACTIVITEIT` VARCHAR(80),
-    `BEOORDELING_ENUM_ID` INT,
-    `DATUMSEPONERING` DATE,
-    `DATUMTIJDTOT` DATETIME,
-    `GESEPONEERD` BOOLEAN,
-    `HEEFT_FOTO_ID` INT,
-    `LOCATIE` VARCHAR(255),
-    `ORGANISATIEONDERDEEL` VARCHAR(80),
-    `OVERTREDINGSCODE` VARCHAR(20),
-    `OVERTREDINGSGROEP` VARCHAR(200),
-    `REFERENTIENUMMER` VARCHAR(80),
-    `RESULTAAT` VARCHAR(80),
-    `SOORTVTHMELDING` VARCHAR(80),
-    `STATUS` VARCHAR(255),
-    `STRAATNAAM` VARCHAR(255),
-    `TAAKTYPE` VARCHAR(80),
-    `ZAAKNUMMER` VARCHAR(20)
+CREATE TABLE `object` (
+    `object_id` INT PRIMARY KEY,
+    `adres_binnenland` VARCHAR(255),
+    `adres_buitenland` VARCHAR(200),
+    `domein` VARCHAR(200),
+    `geometrie` GEOMETRY,
+    `identificatie` VARCHAR(50),
+    `indicatie_risico` BOOLEAN,
+    `kadastrale_aanduiding` VARCHAR(30),
+    `naam` VARCHAR(200),
+    `objecttype` VARCHAR(3),
+    `toelichting` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `FIETSREGISTRATIE` (
-    `AANVRAAGOFMELDING_ID` INT PRIMARY KEY,
-    `GELABELD` BOOLEAN,
-    `VERWIJDERD` BOOLEAN
+CREATE TABLE `combibon` (
+    `aanvraag_of_melding_id` INT PRIMARY KEY,
+    `sanctie` VARCHAR(250)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `COMBIBON` (
-    `AANVRAAGOFMELDING_ID` INT PRIMARY KEY,
-    `SANCTIE` VARCHAR(255)
+CREATE TABLE `fietsregistratie` (
+    `aanvraag_of_melding_id` INT PRIMARY KEY,
+    `gelabeld` BOOLEAN,
+    `verwijderd` BOOLEAN
 ) ENGINE=InnoDB;
 
-CREATE TABLE `WAARNEMING` (
-    `AANVRAAGOFMELDING_ID` INT PRIMARY KEY
+CREATE TABLE `waarneming` (
+    `aanvraag_of_melding_id` INT PRIMARY KEY
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_VTH_MLDNG_OBJCT` (
-    `KP_VTH_MLDNG_OBJCT_ID` INT PRIMARY KEY,
-    `VTH_MELDING_ID` INT,
-    `OBJECT_ID` INT
+CREATE TABLE `vth_melding` (
+    `aanvraag_of_melding_id` INT PRIMARY KEY,
+    `activiteit` VARCHAR(80),
+    `beoordeling_enum_id` INT,
+    `datum_seponering` DATE,
+    `datumtijd_tot` DATETIME,
+    `geseponeerd` BOOLEAN,
+    `locatie` GEOMETRY,
+    `organisatieonderdeel` VARCHAR(80),
+    `overtredingscode` VARCHAR(20),
+    `overtredingsgroep` VARCHAR(200),
+    `referentienummer` VARCHAR(80),
+    `resultaat` VARCHAR(80),
+    `soort_vth_melding` VARCHAR(80),
+    `status` VARCHAR(40),
+    `straatnaam` VARCHAR(250),
+    `taaktype` VARCHAR(80),
+    `verbalisant_boa_id` INT,
+    `zaaknummer` VARCHAR(20)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BOA` (
-    `BOA_ID` INT PRIMARY KEY,
-    `VERBALISANT_VTH_MELDING_ID` INT
+CREATE TABLE `foto` (
+    `foto_id` INT PRIMARY KEY,
+    `bestandsgrootte` INT,
+    `bestandsnaam` VARCHAR(200),
+    `bestandstype` VARCHAR(80),
+    `datumtijd` DATETIME,
+    `heeft_vth_melding_id` INT,
+    `locatie` GEOMETRY,
+    `pixels_x` INT,
+    `pixels_y` INT
 ) ENGINE=InnoDB;
 
-ALTER TABLE `COMBIBON` ADD CONSTRAINT FK_COMBIBON_GEN_VTH_MELDING FOREIGN KEY (`AANVRAAGOFMELDING_ID`) REFERENCES `VTH_MELDING` (`AANVRAAGOFMELDING_ID`);
--- Generalization to VTH_MELDING
+CREATE TABLE `kp_vth_mldng_objct` (
+    `kp_vth_mldng_objct_id` INT PRIMARY KEY,
+    `vth_melding_id` INT,
+    `object_id` INT
+) ENGINE=InnoDB;
 
-ALTER TABLE `FIETSREGISTRATIE` ADD CONSTRAINT FK_FIETSREGISTRATIE_GEN_VTH_MELDING FOREIGN KEY (`AANVRAAGOFMELDING_ID`) REFERENCES `VTH_MELDING` (`AANVRAAGOFMELDING_ID`);
--- Generalization to VTH_MELDING
+ALTER TABLE `combibon` ADD CONSTRAINT fk_combibon_gen_vth_melding FOREIGN KEY (`aanvraag_of_melding_id`) REFERENCES `vth_melding` (`aanvraag_of_melding_id`);
+-- Generalization to vth_melding
 
-ALTER TABLE `VTH_MELDING` ADD CONSTRAINT FK_VTH_MELDING_GEN_AANVRAAGOFMELDING FOREIGN KEY (`AANVRAAGOFMELDING_ID`) REFERENCES `AANVRAAGOFMELDING` (`AANVRAAGOFMELDING_ID`);
--- Generalization to AANVRAAGOFMELDING
+ALTER TABLE `fietsregistratie` ADD CONSTRAINT fk_fietsregistratie_gen_vth_melding FOREIGN KEY (`aanvraag_of_melding_id`) REFERENCES `vth_melding` (`aanvraag_of_melding_id`);
+-- Generalization to vth_melding
 
-ALTER TABLE `WAARNEMING` ADD CONSTRAINT FK_WAARNEMING_GEN_VTH_MELDING FOREIGN KEY (`AANVRAAGOFMELDING_ID`) REFERENCES `VTH_MELDING` (`AANVRAAGOFMELDING_ID`);
--- Generalization to VTH_MELDING
+ALTER TABLE `vth_melding` ADD CONSTRAINT fk_vth_melding_gen_aanvraag_of_melding FOREIGN KEY (`aanvraag_of_melding_id`) REFERENCES `aanvraag_of_melding` (`aanvraag_of_melding_id`);
+-- Generalization to aanvraag_of_melding
 
-ALTER TABLE `KP_VTH_MLDNG_OBJCT` ADD CONSTRAINT FK_KP_VTH_MLDNG_OBJCT_1 FOREIGN KEY (`VTH_MELDING_ID`) REFERENCES `VTH_MELDING` (`AANVRAAGOFMELDING_ID`);
--- VTH_MELDING (many-to-many junction, Connector_ID: 1297)
+ALTER TABLE `waarneming` ADD CONSTRAINT fk_waarneming_gen_vth_melding FOREIGN KEY (`aanvraag_of_melding_id`) REFERENCES `vth_melding` (`aanvraag_of_melding_id`);
+-- Generalization to vth_melding
 
-ALTER TABLE `KP_VTH_MLDNG_OBJCT` ADD CONSTRAINT FK_KP_VTH_MLDNG_OBJCT_2 FOREIGN KEY (`OBJECT_ID`) REFERENCES `OBJECT` (`OBJECT_ID`);
--- OBJECT (many-to-many junction, Connector_ID: 1297)
+ALTER TABLE `kp_vth_mldng_objct` ADD CONSTRAINT fk_kp_vth_mldng_objct_1 FOREIGN KEY (`vth_melding_id`) REFERENCES `vth_melding` (`aanvraag_of_melding_id`);
+-- vth_melding (many-to-many junction, Connector_ID: 12230)
 
-ALTER TABLE `VTH_MELDING` ADD CONSTRAINT FK_VTH_MELDING_HEEFT FOREIGN KEY (`HEEFT_FOTO_ID`) REFERENCES `FOTO` (`FOTO_ID`);
--- HEEFT (0..1 to 0..*, Connector_ID: 1298)
+ALTER TABLE `kp_vth_mldng_objct` ADD CONSTRAINT fk_kp_vth_mldng_objct_2 FOREIGN KEY (`object_id`) REFERENCES `object` (`object_id`);
+-- object (many-to-many junction, Connector_ID: 12230)
 
-ALTER TABLE `BOA` ADD CONSTRAINT FK_BOA_VERBALISANT FOREIGN KEY (`VERBALISANT_VTH_MELDING_ID`) REFERENCES `AANVRAAGOFMELDING` (`AANVRAAGOFMELDING_ID`);
--- VERBALISANT (1 to 0..*, Connector_ID: 1326)
+ALTER TABLE `foto` ADD CONSTRAINT fk_foto_heeft FOREIGN KEY (`heeft_vth_melding_id`) REFERENCES `vth_melding` (`aanvraag_of_melding_id`);
+-- heeft (0..1 to 0..*, Connector_ID: 12231)
 
-ALTER TABLE `VTH_MELDING` ADD CONSTRAINT FK_VTH_MELDING_BEOORDELING_ENUM_ID FOREIGN KEY (`BEOORDELING_ENUM_ID`) REFERENCES `BEOORDELINGSOORT_ENUM` (`BEOORDELINGSOORT_ENUM_ID`);
--- BEOORDELING_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE `vth_melding` ADD CONSTRAINT fk_vth_melding_verbalisant FOREIGN KEY (`verbalisant_boa_id`) REFERENCES `boa` (`boa_id`);
+-- verbalisant (1 to 0..*, Connector_ID: 12259)
+
+ALTER TABLE `vth_melding` ADD CONSTRAINT fk_vth_melding_beoordeling_enum_id FOREIGN KEY (`beoordeling_enum_id`) REFERENCES `beoordelingsoort_enum` (`beoordelingsoort_enum_id`);
+-- beoordeling_enum_id (1 to 1, Connector_ID: enum_ref)
 

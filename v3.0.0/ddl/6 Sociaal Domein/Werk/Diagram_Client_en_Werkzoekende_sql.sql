@@ -1,52 +1,52 @@
-CREATE TABLE `CLIENT` (
-    `CLIENT_ID` INT PRIMARY KEY,
-    `CODE` VARCHAR(80),
-    `GEZAGSDRAGERGEKEND` BOOLEAN,
-    `JURIDISCHESTATUS` VARCHAR(80),
-    `WETTELIJKEVERTEGENWOORDIGING` VARCHAR(80)
+CREATE TABLE `client` (
+    `client_id` INT PRIMARY KEY,
+    `code` VARCHAR(80),
+    `gezagsdrager_gekend` BOOLEAN,
+    `juridische_status` VARCHAR(80),
+    `wettelijke_vertegenwoordiging` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `DOELGROEP` (
-    `DOELGROEP_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(255),
-    `OMSCHRIJVING` TEXT
+CREATE TABLE `clientbegeleider` (
+    `clientbegeleider_id` INT PRIMARY KEY,
+    `begeleiderscode` VARCHAR(20)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `CLIENTBEGELEIDER` (
-    `CLIENTBEGELEIDER_ID` INT PRIMARY KEY,
-    `BEGELEIDERSCODE` VARCHAR(20)
+CREATE TABLE `doelgroep` (
+    `doelgroep_id` INT PRIMARY KEY,
+    `naam` TEXT,
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `WERKZOEKENDE` (
-    `CLIENT_ID` INT PRIMARY KEY,
-    `DATUMAANVANGWERKZOEKENDE` DATE,
-    `DATUMEINDEWERKZOEKENDE` DATE
+CREATE TABLE `werkzoekende` (
+    `client_id` INT PRIMARY KEY,
+    `datum_aanvang_werkzoekende` DATE,
+    `datum_einde_werkzoekende` DATE
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_CLNT_DLGRP` (
-    `KP_CLNT_DLGRP_ID` INT PRIMARY KEY,
-    `CLIENT_ID` INT,
-    `DOELGROEP_ID` INT
+CREATE TABLE `kp_clntbgldr_clnt` (
+    `kp_clntbgldr_clnt_id` INT PRIMARY KEY,
+    `clientbegeleider_id` INT,
+    `client_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_CLNTBGLDR_CLNT` (
-    `KP_CLNTBGLDR_CLNT_ID` INT PRIMARY KEY,
-    `CLIENTBEGELEIDER_ID` INT,
-    `CLIENT_ID` INT
+CREATE TABLE `kp_clnt_dlgrp` (
+    `kp_clnt_dlgrp_id` INT PRIMARY KEY,
+    `client_id` INT,
+    `doelgroep_id` INT
 ) ENGINE=InnoDB;
 
-ALTER TABLE `WERKZOEKENDE` ADD CONSTRAINT FK_WERKZOEKENDE_GEN_CLIENT FOREIGN KEY (`CLIENT_ID`) REFERENCES `CLIENT` (`CLIENT_ID`);
--- Generalization to CLIENT
+ALTER TABLE `werkzoekende` ADD CONSTRAINT fk_werkzoekende_gen_client FOREIGN KEY (`client_id`) REFERENCES `client` (`client_id`);
+-- Generalization to client
 
-ALTER TABLE `KP_CLNTBGLDR_CLNT` ADD CONSTRAINT FK_KP_CLNTBGLDR_CLNT_1 FOREIGN KEY (`CLIENTBEGELEIDER_ID`) REFERENCES `CLIENTBEGELEIDER` (`CLIENTBEGELEIDER_ID`);
--- CLIENTBEGELEIDER (many-to-many junction, Connector_ID: 941)
+ALTER TABLE `kp_clntbgldr_clnt` ADD CONSTRAINT fk_kp_clntbgldr_clnt_1 FOREIGN KEY (`clientbegeleider_id`) REFERENCES `clientbegeleider` (`clientbegeleider_id`);
+-- clientbegeleider (many-to-many junction, Connector_ID: 11736)
 
-ALTER TABLE `KP_CLNTBGLDR_CLNT` ADD CONSTRAINT FK_KP_CLNTBGLDR_CLNT_2 FOREIGN KEY (`CLIENT_ID`) REFERENCES `CLIENT` (`CLIENT_ID`);
--- CLIENT (many-to-many junction, Connector_ID: 941)
+ALTER TABLE `kp_clntbgldr_clnt` ADD CONSTRAINT fk_kp_clntbgldr_clnt_2 FOREIGN KEY (`client_id`) REFERENCES `client` (`client_id`);
+-- client (many-to-many junction, Connector_ID: 11736)
 
-ALTER TABLE `KP_CLNT_DLGRP` ADD CONSTRAINT FK_KP_CLNT_DLGRP_1 FOREIGN KEY (`CLIENT_ID`) REFERENCES `CLIENT` (`CLIENT_ID`);
--- CLIENT (many-to-many junction, Connector_ID: 1586)
+ALTER TABLE `kp_clnt_dlgrp` ADD CONSTRAINT fk_kp_clnt_dlgrp_1 FOREIGN KEY (`client_id`) REFERENCES `client` (`client_id`);
+-- client (many-to-many junction, Connector_ID: 11742)
 
-ALTER TABLE `KP_CLNT_DLGRP` ADD CONSTRAINT FK_KP_CLNT_DLGRP_2 FOREIGN KEY (`DOELGROEP_ID`) REFERENCES `DOELGROEP` (`DOELGROEP_ID`);
--- DOELGROEP (many-to-many junction, Connector_ID: 1586)
+ALTER TABLE `kp_clnt_dlgrp` ADD CONSTRAINT fk_kp_clnt_dlgrp_2 FOREIGN KEY (`doelgroep_id`) REFERENCES `doelgroep` (`doelgroep_id`);
+-- doelgroep (many-to-many junction, Connector_ID: 11742)
 

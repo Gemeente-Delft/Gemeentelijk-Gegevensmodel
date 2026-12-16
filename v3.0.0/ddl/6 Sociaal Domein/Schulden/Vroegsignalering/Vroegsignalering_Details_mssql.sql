@@ -1,40 +1,26 @@
-CREATE TABLE [SIGNAALPARTNER] (
-    [SIGNAALPARTNER_ID] INT PRIMARY KEY,
-    [TYPE_ENUM_ID] INT
+CREATE TABLE [client] (
+    [client_id] INT PRIMARY KEY,
+    [code] NVARCHAR(80),
+    [gezagsdrager_gekend] BIT,
+    [juridische_status] NVARCHAR(80),
+    [wettelijke_vertegenwoordiging] NVARCHAR(80)
 );
 
-CREATE TABLE [ENUMSIGNAALPARTNER_ENUM] (
-    [ENUMSIGNAALPARTNER_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [contactpoging] (
+    [contactpoging_id] INT PRIMARY KEY,
+    [bereikt] BIT,
+    [dagdeel_enum_id] INT,
+    [datum] DATE,
+    [heeft_vroegsignaalzaak_id] INT,
+    [soort_enum_id] INT
 );
 
-INSERT INTO [ENUMSIGNAALPARTNER_ENUM] ([ENUMSIGNAALPARTNER_ENUM_ID], VALUE) VALUES
-    (1, 'BELASTINGDIENST'),
-    (2, 'CAK_EIGEN_BIJDRAGE'),
-    (3, 'CAK_ZORGVERZEKERINGEN'),
-    (4, 'DIENST_TOESLAGEN'),
-    (5, 'DUO'),
-    (6, 'ENERGIE'),
-    (7, 'HUUR'),
-    (8, 'HYPOTHEEK'),
-    (9, 'OVERIGE'),
-    (10, 'WATER'),
-    (11, 'ZORG');
-
-CREATE TABLE [CONTACTPOGING] (
-    [CONTACTPOGING_ID] INT PRIMARY KEY,
-    [BEREIKT] BIT,
-    [DAGDEEL_ENUM_ID] INT,
-    [DATUM] DATE,
-    [SOORT_ENUM_ID] INT
+CREATE TABLE [enum_contactsoort_enum] (
+    [enum_contactsoort_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [ENUMCONTACTSOORT_ENUM] (
-    [ENUMCONTACTSOORT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [ENUMCONTACTSOORT_ENUM] ([ENUMCONTACTSOORT_ENUM_ID], VALUE) VALUES
+INSERT INTO [enum_contactsoort_enum] ([enum_contactsoort_enum_id], value) VALUES
     (1, 'ADMINISTRATIEF'),
     (2, 'AFSPRAAK_OP_LOCATIE'),
     (3, 'BRIEF'),
@@ -44,24 +30,22 @@ INSERT INTO [ENUMCONTACTSOORT_ENUM] ([ENUMCONTACTSOORT_ENUM_ID], VALUE) VALUES
     (7, 'SMS_WHATSAPP'),
     (8, 'TELEFOON');
 
-CREATE TABLE [VROEGSIGNAALZAAK] (
-    [VROEGSIGNAALZAAK_ID] INT PRIMARY KEY,
-    [DATUM_OPGEPAKT] DATE,
-    [EINDDATUM_MATCHINGPERIODE] DATE,
-    [HEEFT_CONTACTPOGING_ID] INT,
-    [MATCHINGSDATUM] DATE,
-    [OPGEPAKTDOOR_NIETNATUURLIJKPERSOON_ID] INT,
-    [OPGEPAKTNAMENS_GEMEENTE_ID] INT,
-    [RESULTAAT_ENUM_ID] INT,
-    [STARTDATUM_MATCHTINGPERIODE] DATE
+CREATE TABLE [enum_dagdeel_enum] (
+    [enum_dagdeel_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [ENUMEINDRESULTAAT_ENUM] (
-    [ENUMEINDRESULTAAT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+INSERT INTO [enum_dagdeel_enum] ([enum_dagdeel_enum_id], value) VALUES
+    (1, 'AVOND'),
+    (2, 'MIDDAG'),
+    (3, 'OCHTEND');
+
+CREATE TABLE [enum_eindresultaat_enum] (
+    [enum_eindresultaat_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-INSERT INTO [ENUMEINDRESULTAAT_ENUM] ([ENUMEINDRESULTAAT_ENUM_ID], VALUE) VALUES
+INSERT INTO [enum_eindresultaat_enum] ([enum_eindresultaat_enum_id], value) VALUES
     (1, 'DEFINITIEF_GEEN_CONTACT_KUNNEN_KRIJGEN'),
     (2, 'GEEN_REACTIE_NA_EERDER_CONTACT'),
     (3, 'INWONER_AL_BEKEND_BIJ_SCHULDHULPVERLENING'),
@@ -78,36 +62,30 @@ INSERT INTO [ENUMEINDRESULTAAT_ENUM] ([ENUMEINDRESULTAAT_ENUM_ID], VALUE) VALUES
     (14, 'VERWIJZING_ZONDER_CONTACT'),
     (15, '_BUDGET_ADVIES_EN_OF_QUICK_FIX');
 
-CREATE TABLE [ENUMDAGDEEL_ENUM] (
-    [ENUMDAGDEEL_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [enum_signaalpartner_enum] (
+    [enum_signaalpartner_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-INSERT INTO [ENUMDAGDEEL_ENUM] ([ENUMDAGDEEL_ENUM_ID], VALUE) VALUES
-    (1, 'AVOND'),
-    (2, 'MIDDAG'),
-    (3, 'OCHTEND');
+INSERT INTO [enum_signaalpartner_enum] ([enum_signaalpartner_enum_id], value) VALUES
+    (1, 'BELASTINGDIENST'),
+    (2, 'CAK_EIGEN_BIJDRAGE'),
+    (3, 'CAK_ZORGVERZEKERINGEN'),
+    (4, 'DIENST_TOESLAGEN'),
+    (5, 'DUO'),
+    (6, 'ENERGIE'),
+    (7, 'HUUR'),
+    (8, 'HYPOTHEEK'),
+    (9, 'OVERIGE'),
+    (10, 'WATER'),
+    (11, 'ZORG');
 
-CREATE TABLE [KP_GMNT_IS_OVRGGN_IN] (
-    [KP_GMNT_IS_OVRGGN_IN_ID] INT PRIMARY KEY,
-    [IS_OVERGEGAAN_IN_1_ID] INT,
-    [IS_OVERGEGAAN_IN_2_ID] INT
+CREATE TABLE [enum_signaalstatus_enum] (
+    [enum_signaalstatus_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [CLIENT] (
-    [CLIENT_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(80),
-    [GEZAGSDRAGERGEKEND] BIT,
-    [JURIDISCHESTATUS] VARCHAR(80),
-    [WETTELIJKEVERTEGENWOORDIGING] VARCHAR(80)
-);
-
-CREATE TABLE [ENUMSIGNAALSTATUS_ENUM] (
-    [ENUMSIGNAALSTATUS_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [ENUMSIGNAALSTATUS_ENUM] ([ENUMSIGNAALSTATUS_ENUM_ID], VALUE) VALUES
+INSERT INTO [enum_signaalstatus_enum] ([enum_signaalstatus_enum_id], value) VALUES
     (1, 'INWONER_IS_OVERLEDEN'),
     (2, 'NIET_OPGEPAKT_ANDERE_REDEN'),
     (3, 'NIET_OPGEPAKT_HERHAALDE_MELDING'),
@@ -115,88 +93,110 @@ INSERT INTO [ENUMSIGNAALSTATUS_ENUM] ([ENUMSIGNAALSTATUS_ENUM_ID], VALUE) VALUES
     (5, 'NOG_NIET_OPGEPAKT'),
     (6, 'PERSOON_IS_GEEN_INWONER_MEER_IN_DE_GEMEENTE');
 
-CREATE TABLE [VROEGSIGNAAL] (
-    [VROEGSIGNAAL_ID] INT PRIMARY KEY,
-    [BEDRAG] DECIMAL(10,2),
-    [BETREFT_CLIENT_ID] INT,
-    [CRISISSIGNAAL] BIT,
-    [ONTSTAANSDATUM] DATE,
-    [OPGEPAKTIN_VROEGSIGNAALZAAK_ID] INT,
-    [SIGNAALDATUM] DATE,
-    [STATUS_ENUM_ID] INT,
-    [VERZONDENDOOR_SIGNAALPARTNER_ID] INT,
-    [WARMEOVERDRACHT] BIT
+CREATE TABLE [gemeente] (
+    [gemeente_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [eind_geldigheid] DATE,
+    [geconstateerd] BIT,
+    [gemeentecode] NVARCHAR(4),
+    [gemeentenaam] NVARCHAR(80),
+    [gemeentenaam_nen] NVARCHAR(24),
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(MAX),
+    [versie] INT
 );
 
-CREATE TABLE [GEMEENTE] (
-    [GEMEENTE_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [EINDGELDIGHEID] DATE,
-    [GECONSTATEERD] BIT,
-    [GEMEENTECODE] VARCHAR(255),
-    [GEMEENTENAAM] VARCHAR(80),
-    [GEMEENTENAAM_NEN] VARCHAR(255),
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [kp_gmnt_is_ovrggn_in] (
+    [kp_gmnt_is_ovrggn_in_id] INT PRIMARY KEY,
+    [is_overgegaan_in_1_id] INT,
+    [is_overgegaan_in_2_id] INT
 );
 
-CREATE TABLE [NIETNATUURLIJKPERSOON] (
-    [NIETNATUURLIJKPERSOON_ID] INT PRIMARY KEY,
-    [DATUMAANVANG] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMUITSCHRIJVING] DATE,
-    [DATUMVOORTZETTING] DATE,
-    [FAXNUMMER] VARCHAR(20),
-    [INGESCHREVEN] BIT,
-    [INOPRICHTING] BIT,
-    [KVKNUMMER] VARCHAR(255),
-    [NNPID] VARCHAR(255),
-    [RECHTSVORM] VARCHAR(255),
-    [RSINNUMMER] VARCHAR(255),
-    [STATUTAIRENAAM] VARCHAR(255),
-    [STATUTAIREZETEL] VARCHAR(255),
-    [WEBSITEURL] VARCHAR(200)
+CREATE TABLE [niet_natuurlijk_persoon] (
+    [niet_natuurlijk_persoon_id] INT PRIMARY KEY,
+    [datum_aanvang] DATE,
+    [datum_einde] DATE,
+    [datum_uitschrijving] DATE,
+    [datum_voortzetting] DATE,
+    [faxnummer] NVARCHAR(20),
+    [ingeschreven] BIT,
+    [in_oprichting] BIT,
+    [kvk_nummer] NVARCHAR(8),
+    [nnpid] INT,
+    [rechtsvorm] NVARCHAR(255),
+    [rsin_nummer] NVARCHAR(8),
+    [statutaire_naam] NVARCHAR(500),
+    [statutaire_zetel] NVARCHAR(40),
+    [website_url] NVARCHAR(200)
 );
 
-ALTER TABLE [KP_GMNT_IS_OVRGGN_IN] ADD CONSTRAINT FK_KP_GMNT_IS_OVRGGN_IN_1 FOREIGN KEY ([IS_OVERGEGAAN_IN_1_ID]) REFERENCES [GEMEENTE] ([GEMEENTE_ID]);
--- GEMEENTE (many-to-many junction, Connector_ID: 2233)
+CREATE TABLE [signaalpartner] (
+    [signaalpartner_id] INT PRIMARY KEY,
+    [type_enum_id] INT
+);
 
-ALTER TABLE [KP_GMNT_IS_OVRGGN_IN] ADD CONSTRAINT FK_KP_GMNT_IS_OVRGGN_IN_2 FOREIGN KEY ([IS_OVERGEGAAN_IN_2_ID]) REFERENCES [GEMEENTE] ([GEMEENTE_ID]);
--- GEMEENTE (many-to-many junction, Connector_ID: 2233)
+CREATE TABLE [vroegsignaal] (
+    [vroegsignaal_id] INT PRIMARY KEY,
+    [bedrag] DECIMAL(10,2),
+    [betreft_client_id] INT,
+    [crisissignaal] BIT,
+    [ontstaansdatum] DATE,
+    [opgepakt_in_vroegsignaalzaak_id] INT,
+    [signaaldatum] DATE,
+    [status_enum_id] INT,
+    [verzonden_door_signaalpartner_id] INT,
+    [warme_overdracht] BIT
+);
 
-ALTER TABLE [VROEGSIGNAAL] ADD CONSTRAINT FK_VROEGSIGNAAL_BETREFT FOREIGN KEY ([BETREFT_CLIENT_ID]) REFERENCES [CLIENT] ([CLIENT_ID]);
--- BETREFT (0..* to 1, Connector_ID: 1504)
+CREATE TABLE [vroegsignaalzaak] (
+    [vroegsignaalzaak_id] INT PRIMARY KEY,
+    [datum_opgepakt] DATE,
+    [einddatum_matchingperiode] DATE,
+    [matchingsdatum] DATE,
+    [opgepakt_door_niet_natuurlijk_persoon_id] INT,
+    [opgepakt_namens_gemeente_id] INT,
+    [resultaat_enum_id] INT,
+    [startdatum_matchtingperiode] DATE
+);
 
-ALTER TABLE [VROEGSIGNAAL] ADD CONSTRAINT FK_VROEGSIGNAAL_OPGEPAKTIN FOREIGN KEY ([OPGEPAKTIN_VROEGSIGNAALZAAK_ID]) REFERENCES [VROEGSIGNAALZAAK] ([VROEGSIGNAALZAAK_ID]);
--- OPGEPAKTIN (1..* to 0..1, Connector_ID: 1505)
+ALTER TABLE [kp_gmnt_is_ovrggn_in] ADD CONSTRAINT fk_kp_gmnt_is_ovrggn_in_1 FOREIGN KEY ([is_overgegaan_in_1_id]) REFERENCES [gemeente] ([gemeente_id]);
+-- gemeente (many-to-many junction, Connector_ID: 11121)
 
-ALTER TABLE [VROEGSIGNAALZAAK] ADD CONSTRAINT FK_VROEGSIGNAALZAAK_HEEFT FOREIGN KEY ([HEEFT_CONTACTPOGING_ID]) REFERENCES [CONTACTPOGING] ([CONTACTPOGING_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 1506)
+ALTER TABLE [kp_gmnt_is_ovrggn_in] ADD CONSTRAINT fk_kp_gmnt_is_ovrggn_in_2 FOREIGN KEY ([is_overgegaan_in_2_id]) REFERENCES [gemeente] ([gemeente_id]);
+-- gemeente (many-to-many junction, Connector_ID: 11121)
 
-ALTER TABLE [VROEGSIGNAAL] ADD CONSTRAINT FK_VROEGSIGNAAL_VERZONDENDOOR FOREIGN KEY ([VERZONDENDOOR_SIGNAALPARTNER_ID]) REFERENCES [SIGNAALPARTNER] ([SIGNAALPARTNER_ID]);
--- VERZONDENDOOR (0..* to 1, Connector_ID: 1507)
+ALTER TABLE [vroegsignaalzaak] ADD CONSTRAINT fk_vroegsignaalzaak_opgepakt_door FOREIGN KEY ([opgepakt_door_niet_natuurlijk_persoon_id]) REFERENCES [niet_natuurlijk_persoon] ([niet_natuurlijk_persoon_id]);
+-- opgepakt_door (0..* to 1, Connector_ID: 11744)
 
-ALTER TABLE [VROEGSIGNAALZAAK] ADD CONSTRAINT FK_VROEGSIGNAALZAAK_OPGEPAKTNAMENS FOREIGN KEY ([OPGEPAKTNAMENS_GEMEENTE_ID]) REFERENCES [GEMEENTE] ([GEMEENTE_ID]);
--- OPGEPAKTNAMENS (0..* to 1, Connector_ID: 1509)
+ALTER TABLE [vroegsignaalzaak] ADD CONSTRAINT fk_vroegsignaalzaak_opgepakt_namens FOREIGN KEY ([opgepakt_namens_gemeente_id]) REFERENCES [gemeente] ([gemeente_id]);
+-- opgepakt_namens (0..* to 1, Connector_ID: 11745)
 
-ALTER TABLE [VROEGSIGNAALZAAK] ADD CONSTRAINT FK_VROEGSIGNAALZAAK_OPGEPAKTDOOR FOREIGN KEY ([OPGEPAKTDOOR_NIETNATUURLIJKPERSOON_ID]) REFERENCES [NIETNATUURLIJKPERSOON] ([NIETNATUURLIJKPERSOON_ID]);
--- OPGEPAKTDOOR (0..* to 1, Connector_ID: 1532)
+ALTER TABLE [vroegsignaal] ADD CONSTRAINT fk_vroegsignaal_betreft FOREIGN KEY ([betreft_client_id]) REFERENCES [client] ([client_id]);
+-- betreft (0..* to 1, Connector_ID: 11747)
 
-ALTER TABLE [VROEGSIGNAALZAAK] ADD CONSTRAINT FK_VROEGSIGNAALZAAK_RESULTAAT_ENUM_ID FOREIGN KEY ([RESULTAAT_ENUM_ID]) REFERENCES [ENUMEINDRESULTAAT_ENUM] ([ENUMEINDRESULTAAT_ENUM_ID]);
--- RESULTAAT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [vroegsignaal] ADD CONSTRAINT fk_vroegsignaal_opgepakt_in FOREIGN KEY ([opgepakt_in_vroegsignaalzaak_id]) REFERENCES [vroegsignaalzaak] ([vroegsignaalzaak_id]);
+-- opgepakt_in (1..* to 0..1, Connector_ID: 11748)
 
-ALTER TABLE [CONTACTPOGING] ADD CONSTRAINT FK_CONTACTPOGING_DAGDEEL_ENUM_ID FOREIGN KEY ([DAGDEEL_ENUM_ID]) REFERENCES [ENUMDAGDEEL_ENUM] ([ENUMDAGDEEL_ENUM_ID]);
--- DAGDEEL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [vroegsignaal] ADD CONSTRAINT fk_vroegsignaal_verzonden_door FOREIGN KEY ([verzonden_door_signaalpartner_id]) REFERENCES [signaalpartner] ([signaalpartner_id]);
+-- verzonden_door (0..* to 1, Connector_ID: 11749)
 
-ALTER TABLE [CONTACTPOGING] ADD CONSTRAINT FK_CONTACTPOGING_SOORT_ENUM_ID FOREIGN KEY ([SOORT_ENUM_ID]) REFERENCES [ENUMCONTACTSOORT_ENUM] ([ENUMCONTACTSOORT_ENUM_ID]);
--- SOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [contactpoging] ADD CONSTRAINT fk_contactpoging_heeft FOREIGN KEY ([heeft_vroegsignaalzaak_id]) REFERENCES [vroegsignaalzaak] ([vroegsignaalzaak_id]);
+-- heeft (1 to 0..*, Connector_ID: 11751)
 
-ALTER TABLE [SIGNAALPARTNER] ADD CONSTRAINT FK_SIGNAALPARTNER_TYPE_ENUM_ID FOREIGN KEY ([TYPE_ENUM_ID]) REFERENCES [ENUMSIGNAALPARTNER_ENUM] ([ENUMSIGNAALPARTNER_ENUM_ID]);
--- TYPE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [contactpoging] ADD CONSTRAINT fk_contactpoging_dagdeel_enum_id FOREIGN KEY ([dagdeel_enum_id]) REFERENCES [enum_dagdeel_enum] ([enum_dagdeel_enum_id]);
+-- dagdeel_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VROEGSIGNAAL] ADD CONSTRAINT FK_VROEGSIGNAAL_STATUS_ENUM_ID FOREIGN KEY ([STATUS_ENUM_ID]) REFERENCES [ENUMSIGNAALSTATUS_ENUM] ([ENUMSIGNAALSTATUS_ENUM_ID]);
--- STATUS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [contactpoging] ADD CONSTRAINT fk_contactpoging_soort_enum_id FOREIGN KEY ([soort_enum_id]) REFERENCES [enum_contactsoort_enum] ([enum_contactsoort_enum_id]);
+-- soort_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [signaalpartner] ADD CONSTRAINT fk_signaalpartner_type_enum_id FOREIGN KEY ([type_enum_id]) REFERENCES [enum_signaalpartner_enum] ([enum_signaalpartner_enum_id]);
+-- type_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [vroegsignaal] ADD CONSTRAINT fk_vroegsignaal_status_enum_id FOREIGN KEY ([status_enum_id]) REFERENCES [enum_signaalstatus_enum] ([enum_signaalstatus_enum_id]);
+-- status_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE [vroegsignaalzaak] ADD CONSTRAINT fk_vroegsignaalzaak_resultaat_enum_id FOREIGN KEY ([resultaat_enum_id]) REFERENCES [enum_eindresultaat_enum] ([enum_eindresultaat_enum_id]);
+-- resultaat_enum_id (1 to 1, Connector_ID: enum_ref)
 

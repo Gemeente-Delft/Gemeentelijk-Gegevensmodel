@@ -1,91 +1,92 @@
-CREATE TABLE KOSTENPLAATS (
-    KOSTENPLAATS_ID INTEGER PRIMARY KEY,
-    BTWCODE VARCHAR(255),
-    BTWOMSCHRIJVING VARCHAR(80),
-    KOSTENPLAATSSOORTCODE DECIMAL(10,2),
-    KOSTENPLAATSSOORTOMSCHRIJVING DECIMAL(10,2),
-    KOSTENPLAATSTYPECODE DECIMAL(10,2),
-    KOSTENPLAATSTYPEOMSCHRIJVING DECIMAL(10,2),
-    NAAM VARCHAR(80),
-    OMSCHRIJVING VARCHAR(200)
+CREATE TABLE kostenplaats (
+    kostenplaats_id INTEGER PRIMARY KEY,
+    btw_code VARCHAR(40),
+    btw_omschrijving VARCHAR(80),
+    indicatie_hulpkostenplaats BOOLEAN,
+    kostenplaatssoort_code VARCHAR(20),
+    kostenplaatssoort_omschrijving VARCHAR(80),
+    kostenplaatstype_code VARCHAR(20),
+    kostenplaatstype_omschrijving VARCHAR(80),
+    naam VARCHAR(80),
+    omschrijving VARCHAR(200)
 );
 
-CREATE TABLE BETAALMOMENT (
-    BETAALMOMENT_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    DATUM DATE,
-    VOORSCHOT BOOLEAN
+CREATE TABLE subsidieprogramma (
+    subsidieprogramma_id INTEGER PRIMARY KEY,
+    datum_einde DATE,
+    datum_start DATE,
+    naam VARCHAR(200),
+    omschrijving TEXT,
+    programmabegroting DECIMAL(10,2)
 );
 
-CREATE TABLE SUBSIDIE (
-    SUBSIDIE_ID INTEGER PRIMARY KEY,
-    ACCOUNTANTSCONTROLE BOOLEAN,
-    COFINANCIERING VARCHAR(255),
-    DATUMBEHANDELTERMIJN DATE,
-    DATUMBEWAARTERMIJN DATE,
-    DATUMEINDE DATE,
-    DATUMSTART DATE,
-    DATUMSUBSIDIEVASTSTELLING DATE,
-    DATUMVERZENDINGEINDEAFREKENING DATE,
-    DEADLINEINDIENING DATE,
-    DOELSTELLING VARCHAR(200),
-    GEREALISEERDEPROJECTKOSTEN DECIMAL(10,2),
-    HEEFT_KOSTENPLAATS_ID INTEGER,
-    HOOGTESUBSIDIE VARCHAR(255),
-    NIVEAU VARCHAR(255),
-    ONDERWERP VARCHAR(200),
-    ONTVANGENBEDRAG DECIMAL(10,2),
-    OPMERKINGEN TEXT,
-    OPMERKINGENVOORSCHOTTEN TEXT,
-    PRESTATIESUBSIDIE BOOLEAN,
-    SOCIALRETURNBEDRAG DECIMAL(10,2),
-    SOCIALRETURNNAGEKOMEN BOOLEAN,
-    SOCIALRETURNVERPLICHTING BOOLEAN,
-    STATUS VARCHAR(80),
-    SUBSIDIEBEDRAG DECIMAL(10,2),
-    SUBSIDIESOORT VARCHAR(80),
-    SUBSIDIEVASTSTELLINGBEDRAG DECIMAL(10,2),
-    UITGAANDESUBSIDIE BOOLEAN,
-    VERANTWOORDENOP DATE
+CREATE TABLE mutatie (
+    mutatie_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    datum DATE,
+    heeft_betrekking_op_kostenplaats_id INTEGER
 );
 
-CREATE TABLE MUTATIE (
-    MUTATIE_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    DATUM DATE,
-    HEEFT_BETREKKING_OP_KOSTENPLAATS_ID INTEGER
+CREATE TABLE subsidiecomponent (
+    subsidiecomponent_id INTEGER PRIMARY KEY,
+    gereserveerd_bedrag DECIMAL(10,2),
+    heeft_kostenplaats_id INTEGER,
+    toegekend_bedrag DECIMAL(10,2)
 );
 
-CREATE TABLE SUBSIDIECOMPONENT (
-    SUBSIDIECOMPONENT_ID INTEGER PRIMARY KEY,
-    GERESERVEERDBEDRAG DECIMAL(10,2),
-    HEEFT_BETAALMOMENT_ID INTEGER,
-    HEEFT_KOSTENPLAATS_ID INTEGER,
-    TOEGEKENDBEDRAG DECIMAL(10,2)
+CREATE TABLE subsidie (
+    subsidie_id INTEGER PRIMARY KEY,
+    accountantscontrole BOOLEAN,
+    co_financiering DECIMAL(10,2),
+    datum_behandeltermijn DATE,
+    datum_bewaartermijn DATE,
+    datum_einde DATE,
+    datum_start DATE,
+    datum_subsidievaststelling DATE,
+    datum_verzending_eindeafrekening DATE,
+    deadline_indiening DATE,
+    doelstelling VARCHAR(200),
+    gaat_over_subsidieprogramma_id INTEGER,
+    gerealiseerde_projectkosten DECIMAL(10,2),
+    heeft_kostenplaats_id INTEGER,
+    hoogte_subsidie DECIMAL(10,2),
+    niveau VARCHAR(255),
+    onderwerp VARCHAR(200),
+    ontvangen_bedrag DECIMAL(10,2),
+    opmerkingen TEXT,
+    opmerkingen_voorschotten TEXT,
+    prestatiesubsidie BOOLEAN,
+    social_return_bedrag DECIMAL(10,2),
+    social_return_nagekomen BOOLEAN,
+    social_return_verplichting BOOLEAN,
+    status VARCHAR(80),
+    subsidiebedrag DECIMAL(10,2),
+    subsidiesoort VARCHAR(80),
+    subsidievaststelling_bedrag DECIMAL(10,2),
+    uitgaande_subsidie BOOLEAN,
+    verantwoorden_op DATE
 );
 
-CREATE TABLE SUBSIDIEPROGRAMMA (
-    SUBSIDIEPROGRAMMA_ID INTEGER PRIMARY KEY,
-    DATUMEINDE DATE,
-    DATUMSTART DATE,
-    GAAT_OVER_SUBSIDIE_ID INTEGER,
-    NAAM VARCHAR(200),
-    OMSCHRIJVING TEXT,
-    PROGRAMMABEGROTING VARCHAR(255)
+CREATE TABLE betaalmoment (
+    betaalmoment_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    datum DATE,
+    heeft_subsidiecomponent_id INTEGER,
+    voorschot BOOLEAN
 );
 
-ALTER TABLE MUTATIE ADD CONSTRAINT FK_MUTATIE_HEEFT_BETREKKING_OP FOREIGN KEY (HEEFT_BETREKKING_OP_KOSTENPLAATS_ID) REFERENCES KOSTENPLAATS (KOSTENPLAATS_ID);
--- HEEFT_BETREKKING_OP (0..* to 1, Connector_ID: 483)
+ALTER TABLE mutatie ADD CONSTRAINT fk_mutatie_heeft_betrekking_op FOREIGN KEY (heeft_betrekking_op_kostenplaats_id) REFERENCES kostenplaats (kostenplaats_id);
+-- heeft_betrekking_op (0..* to 1, Connector_ID: 11271)
 
-ALTER TABLE SUBSIDIECOMPONENT ADD CONSTRAINT FK_SUBSIDIECOMPONENT_HEEFT FOREIGN KEY (HEEFT_KOSTENPLAATS_ID) REFERENCES KOSTENPLAATS (KOSTENPLAATS_ID);
--- HEEFT (0..* to 1, Connector_ID: 591)
+ALTER TABLE subsidiecomponent ADD CONSTRAINT fk_subsidiecomponent_heeft FOREIGN KEY (heeft_kostenplaats_id) REFERENCES kostenplaats (kostenplaats_id);
+-- heeft (0..* to 1, Connector_ID: 11379)
 
-ALTER TABLE SUBSIDIEPROGRAMMA ADD CONSTRAINT FK_SUBSIDIEPROGRAMMA_GAAT_OVER FOREIGN KEY (GAAT_OVER_SUBSIDIE_ID) REFERENCES SUBSIDIE (SUBSIDIE_ID);
--- GAAT_OVER (0..1 to 1..*, Connector_ID: 593)
+ALTER TABLE subsidie ADD CONSTRAINT fk_subsidie_gaat_over FOREIGN KEY (gaat_over_subsidieprogramma_id) REFERENCES subsidieprogramma (subsidieprogramma_id);
+-- gaat_over (0..1 to 1..*, Connector_ID: 11381)
 
-ALTER TABLE SUBSIDIE ADD CONSTRAINT FK_SUBSIDIE_HEEFT FOREIGN KEY (HEEFT_KOSTENPLAATS_ID) REFERENCES KOSTENPLAATS (KOSTENPLAATS_ID);
--- HEEFT (0..* to 0..1, Connector_ID: 600)
+ALTER TABLE subsidie ADD CONSTRAINT fk_subsidie_heeft FOREIGN KEY (heeft_kostenplaats_id) REFERENCES kostenplaats (kostenplaats_id);
+-- heeft (0..* to 0..1, Connector_ID: 11388)
 
-ALTER TABLE SUBSIDIECOMPONENT ADD CONSTRAINT FK_SUBSIDIECOMPONENT_HEEFT_2 FOREIGN KEY (HEEFT_BETAALMOMENT_ID) REFERENCES BETAALMOMENT (BETAALMOMENT_ID);
--- HEEFT (1 to 1..*, Connector_ID: 608)
+ALTER TABLE betaalmoment ADD CONSTRAINT fk_betaalmoment_heeft FOREIGN KEY (heeft_subsidiecomponent_id) REFERENCES subsidiecomponent (subsidiecomponent_id);
+-- heeft (1 to 1..*, Connector_ID: 11396)
 

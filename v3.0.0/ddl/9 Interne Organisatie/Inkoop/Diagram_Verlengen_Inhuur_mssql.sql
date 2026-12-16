@@ -1,198 +1,199 @@
-CREATE TABLE [KP_MDWRKR_ORGNSTRSCHNHD] (
-    [KP_MDWRKR_ORGNSTRSCHNHD_ID] INT PRIMARY KEY,
-    [MEDEWERKER_ID] INT,
-    [ORGANISATORISCHEEENHEID_ID] INT
+CREATE TABLE [document] (
+    [document_id] INT PRIMARY KEY,
+    [datum_creatie_document] DATE,
+    [datum_ontvangstdocument] DATE,
+    [datum_verzending_document] DATE,
+    [document_auteur] NVARCHAR(200),
+    [document_beschrijving] NVARCHAR(1000),
+    [document_identificatie] NVARCHAR(40),
+    [document_titel] NVARCHAR(200),
+    [vertrouwelijk_aanduiding] NVARCHAR(20)
 );
 
-CREATE TABLE [KOSTENPLAATS] (
-    [KOSTENPLAATS_ID] INT PRIMARY KEY,
-    [BTWCODE] VARCHAR(255),
-    [BTWOMSCHRIJVING] VARCHAR(80),
-    [KOSTENPLAATSSOORTCODE] DECIMAL(10,2),
-    [KOSTENPLAATSSOORTOMSCHRIJVING] DECIMAL(10,2),
-    [KOSTENPLAATSTYPECODE] DECIMAL(10,2),
-    [KOSTENPLAATSTYPEOMSCHRIJVING] DECIMAL(10,2),
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] VARCHAR(200)
+CREATE TABLE [kostenplaats] (
+    [kostenplaats_id] INT PRIMARY KEY,
+    [btw_code] NVARCHAR(40),
+    [btw_omschrijving] NVARCHAR(80),
+    [indicatie_hulpkostenplaats] BIT,
+    [kostenplaatssoort_code] NVARCHAR(20),
+    [kostenplaatssoort_omschrijving] NVARCHAR(80),
+    [kostenplaatstype_code] NVARCHAR(20),
+    [kostenplaatstype_omschrijving] NVARCHAR(80),
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(200)
 );
 
-CREATE TABLE [LEVERANCIER] (
-    [LEVERANCIER_ID] INT PRIMARY KEY,
-    [CONTRACTANT_CONTRACT_ID] INT,
-    [NAAM] VARCHAR(200),
-    [NUMMER] VARCHAR(255)
+CREATE TABLE [leverancier] (
+    [leverancier_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(200),
+    [nummer] NVARCHAR(40)
 );
 
-CREATE TABLE [MEDEWERKER] (
-    [MEDEWERKER_ID] INT PRIMARY KEY,
-    [ACHTERNAAM] VARCHAR(200),
-    [DATUMINDIENST] DATE,
-    [DATUMUITDIENST] DATE,
-    [EMAILADRES] VARCHAR(255),
-    [EXTERN] BIT,
-    [FUNCTIE] VARCHAR(50),
-    [GELEVERD_VIA_LEVERANCIER_ID] INT,
-    [GESLACHTSAANDUIDING] VARCHAR(255),
-    [IS_CONTACTPERSOON_VOOR_ORGANISATORISCHEEENHEID_ID] INT,
-    [IS_VERANTWOORDELIJK_VOOR_ORGANISATORISCHEEENHEID_ID] INT,
-    [MEDEWERKERIDENTIFICATIE] VARCHAR(255),
-    [MEDEWERKERTOELICHTING] VARCHAR(255),
-    [ROEPNAAM] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20),
-    [VOORLETTERS] VARCHAR(20),
-    [VOORVOEGSELACHTERNAAM] VARCHAR(255)
+CREATE TABLE [organisatorische_eenheid] (
+    [organisatorische_eenheid_id] INT PRIMARY KEY,
+    [datum_ontstaan] DATE,
+    [datum_opheffing] DATE,
+    [emailadres] NVARCHAR(254),
+    [faxnummer] NVARCHAR(20),
+    [formatie] NVARCHAR(255),
+    [heeft_kostenplaats_id] INT,
+    [is_deel_van_organisatorische_eenheid_id] INT,
+    [naam] NVARCHAR(50),
+    [naam_verkort] NVARCHAR(25),
+    [omschrijving] NVARCHAR(80),
+    [organisatie_identificatie] NVARCHAR(24),
+    [telefoonnummer] NVARCHAR(20),
+    [toelichting] NVARCHAR(1000)
 );
 
-CREATE TABLE [ORGANISATORISCHEEENHEID] (
-    [ORGANISATORISCHEEENHEID_ID] INT PRIMARY KEY,
-    [DATUMONTSTAAN] DATE,
-    [DATUMOPHEFFING] DATE,
-    [EMAILADRES] VARCHAR(255),
-    [FAXNUMMER] VARCHAR(20),
-    [FORMATIE] VARCHAR(255),
-    [HEEFT_KOSTENPLAATS_ID] INT,
-    [IS_DEEL_VAN_ORGANISATORISCHEEENHEID_ID] INT,
-    [NAAM] VARCHAR(50),
-    [NAAMVERKORT] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(80),
-    [ORGANISATIEIDENTIFICATIE] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20),
-    [TOELICHTING] VARCHAR(255)
+CREATE TABLE [contract] (
+    [contract_id] INT PRIMARY KEY,
+    [autorisatiegroep] NVARCHAR(200),
+    [beschrijving] NVARCHAR(MAX),
+    [bovenliggend_contract_id] INT,
+    [categorie] NVARCHAR(80),
+    [classificatie] NVARCHAR(80),
+    [contractant_leverancier_id] INT,
+    [contract_revisie] INT,
+    [datum_creatie] DATE,
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [groep] NVARCHAR(80),
+    [intern_contract_id] NVARCHAR(40),
+    [intern_contract_revisie] INT,
+    [opmerkingen] NVARCHAR(MAX),
+    [status] NVARCHAR(80),
+    [type] NVARCHAR(80),
+    [vastlegging_als_contract_document_id] INT,
+    [voorwaarde] NVARCHAR(80),
+    [zoekwoorden] NVARCHAR(300)
 );
 
-CREATE TABLE [KP_KSTNPLTS_INKPRDR] (
-    [KP_KSTNPLTS_INKPRDR_ID] INT PRIMARY KEY,
-    [KOSTENPLAATS_ID] INT,
-    [INKOOPORDER_ID] INT
+CREATE TABLE [medewerker] (
+    [medewerker_id] INT PRIMARY KEY,
+    [achternaam] NVARCHAR(200),
+    [datum_in_dienst] DATE,
+    [datum_uit_dienst] DATE,
+    [emailadres] NVARCHAR(254),
+    [extern] NVARCHAR(MAX),
+    [functie] NVARCHAR(50),
+    [geleverd_via_leverancier_id] INT,
+    [geslachtsaanduiding] NVARCHAR(1),
+    [is_contactpersoon_voor_organisatorische_eenheid_id] INT,
+    [is_verantwoordelijk_voor_organisatorische_eenheid_id] INT,
+    [medewerker_identificatie] NVARCHAR(24),
+    [medewerker_toelichting] NVARCHAR(1000),
+    [roepnaam] NVARCHAR(30),
+    [telefoonnummer] NVARCHAR(20),
+    [voorletters] NVARCHAR(20),
+    [voorvoegsel_achternaam] NVARCHAR(10)
 );
 
-CREATE TABLE [FORMULIERVERLENGINGINHUUR] (
-    [FORMULIERVERLENGINGINHUUR_ID] INT PRIMARY KEY,
-    [AANVRAGER_MEDEWERKER_ID] INT,
-    [BETREFT_INKOOPORDER_ID] INT,
-    [BETREFT_MEDEWERKER_ID] INT,
-    [DATUMEINDENIEUW] DATE,
-    [DOCUMENT_ID] INT,
-    [INDICATIEREDENINHUURGEWIJZIGD] BIT,
-    [INDICATIEVERHOGENINKOOPORDER] BIT,
-    [INGEHUURD_VIA_LEVERANCIER_ID] INT,
-    [TOELICHTING] NVARCHAR(MAX)
+CREATE TABLE [inkooporder] (
+    [inkooporder_id] INT PRIMARY KEY,
+    [artikelcode] NVARCHAR(80),
+    [betaling_meerdere_jaren] BIT,
+    [betreft] NVARCHAR(40),
+    [betreft_contract_id] INT,
+    [datum_einde] DATE,
+    [datum_ingediend] DATE,
+    [datum_start] DATE,
+    [gerelateerd_inkooporder_id] INT,
+    [goederencode] NVARCHAR(80),
+    [omschrijving] NVARCHAR(140),
+    [oorspronkelijk_inkooporder_id] INT,
+    [ordernummer] NVARCHAR(8),
+    [saldo] DECIMAL(10,2),
+    [totaal_netto_bedrag] DECIMAL(10,2),
+    [verplichting_aan_leverancier_id] INT,
+    [wijze_van_aanbesteden] NVARCHAR(40)
 );
 
-CREATE TABLE [CONTRACT] (
-    [CONTRACT_ID] INT PRIMARY KEY,
-    [AUTORISATIEGROEP] VARCHAR(200),
-    [BESCHRIJVING] NVARCHAR(MAX),
-    [BOVENLIGGEND_CONTRACT_ID] INT,
-    [CATEGORIE] VARCHAR(80),
-    [CLASSIFICATIE] VARCHAR(80),
-    [CONTRACTREVISIE] INT,
-    [DATUMCREATIE] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [GROEP] VARCHAR(80),
-    [INTERNCONTRACTID] VARCHAR(255),
-    [INTERNCONTRACTREVISIE] INT,
-    [OPMERKINGEN] NVARCHAR(MAX),
-    [STATUS] VARCHAR(80),
-    [TYPE] VARCHAR(80),
-    [VASTLEGGING_ALS_CONTRACT_DOCUMENT_ID] INT,
-    [VOORWAARDE] VARCHAR(80),
-    [ZOEKWOORDEN] VARCHAR(255)
+CREATE TABLE [kp_mdwrkr_orgnstrschnhd] (
+    [kp_mdwrkr_orgnstrschnhd_id] INT PRIMARY KEY,
+    [medewerker_id] INT,
+    [organisatorische_eenheid_id] INT
 );
 
-CREATE TABLE [INKOOPORDER] (
-    [INKOOPORDER_ID] INT PRIMARY KEY,
-    [ARTIKELCODE] VARCHAR(80),
-    [BETALINGMEERDEREJAREN] BIT,
-    [BETREFT] VARCHAR(255),
-    [BETREFT_CONTRACT_ID] INT,
-    [DATUMEINDE] DATE,
-    [DATUMINGEDIEND] DATE,
-    [DATUMSTART] DATE,
-    [GERELATEERD_INKOOPORDER_ID] INT,
-    [GOEDERENCODE] VARCHAR(80),
-    [OMSCHRIJVING] VARCHAR(255),
-    [OORSPRONKELIJK_INKOOPORDER_ID] INT,
-    [ORDERNUMMER] VARCHAR(255),
-    [SALDO] VARCHAR(255),
-    [TOTAALNETTOBEDRAG] DECIMAL(10,2),
-    [VERPLICHTING_AAN_LEVERANCIER_ID] INT,
-    [WIJZEVANAANBESTEDEN] VARCHAR(255)
+CREATE TABLE [formulier_verlenging_inhuur] (
+    [formulier_verlenging_inhuur_id] INT PRIMARY KEY,
+    [aanvrager_medewerker_id] INT,
+    [betreft_inkooporder_id] INT,
+    [betreft_medewerker_id] INT,
+    [datum_einde_nieuw] DATE,
+    [document_id] INT,
+    [indicatie_reden_inhuur_gewijzigd] BIT,
+    [indicatie_verhogen_inkooporder] BIT,
+    [ingehuurd_via_leverancier_id] INT,
+    [toelichting] NVARCHAR(MAX)
 );
 
-CREATE TABLE [DOCUMENT] (
-    [DOCUMENT_ID] INT PRIMARY KEY,
-    [COCUMENTBESCHRIJVING] VARCHAR(255),
-    [DATUMCREATIEDOCUMENT] DATE,
-    [DATUMONTVANGSTDOCUMENT] DATE,
-    [DATUMVERZENDINGDOCUMENT] DATE,
-    [DOCUMENTAUTEUR] VARCHAR(200),
-    [DOCUMENTIDENTIFICATIE] VARCHAR(255),
-    [DOCUMENTTITEL] VARCHAR(200),
-    [VERTROUWELIJKAANDUIDING] VARCHAR(20)
+CREATE TABLE [kp_kstnplts_inkprdr] (
+    [kp_kstnplts_inkprdr_id] INT PRIMARY KEY,
+    [kostenplaats_id] INT,
+    [inkooporder_id] INT
 );
 
-ALTER TABLE [KP_KSTNPLTS_INKPRDR] ADD CONSTRAINT FK_KP_KSTNPLTS_INKPRDR_1 FOREIGN KEY ([KOSTENPLAATS_ID]) REFERENCES [KOSTENPLAATS] ([KOSTENPLAATS_ID]);
--- KOSTENPLAATS (many-to-many junction, Connector_ID: 492)
+ALTER TABLE [kp_mdwrkr_orgnstrschnhd] ADD CONSTRAINT fk_kp_mdwrkr_orgnstrschnhd_1 FOREIGN KEY ([medewerker_id]) REFERENCES [medewerker] ([medewerker_id]);
+-- medewerker (many-to-many junction, Connector_ID: 11049)
 
-ALTER TABLE [KP_KSTNPLTS_INKPRDR] ADD CONSTRAINT FK_KP_KSTNPLTS_INKPRDR_2 FOREIGN KEY ([INKOOPORDER_ID]) REFERENCES [INKOOPORDER] ([INKOOPORDER_ID]);
--- INKOOPORDER (many-to-many junction, Connector_ID: 492)
+ALTER TABLE [kp_mdwrkr_orgnstrschnhd] ADD CONSTRAINT fk_kp_mdwrkr_orgnstrschnhd_2 FOREIGN KEY ([organisatorische_eenheid_id]) REFERENCES [organisatorische_eenheid] ([organisatorische_eenheid_id]);
+-- organisatorische_eenheid (many-to-many junction, Connector_ID: 11049)
 
-ALTER TABLE [KP_MDWRKR_ORGNSTRSCHNHD] ADD CONSTRAINT FK_KP_MDWRKR_ORGNSTRSCHNHD_1 FOREIGN KEY ([MEDEWERKER_ID]) REFERENCES [MEDEWERKER] ([MEDEWERKER_ID]);
--- MEDEWERKER (many-to-many junction, Connector_ID: 2175)
+ALTER TABLE [kp_kstnplts_inkprdr] ADD CONSTRAINT fk_kp_kstnplts_inkprdr_1 FOREIGN KEY ([kostenplaats_id]) REFERENCES [kostenplaats] ([kostenplaats_id]);
+-- kostenplaats (many-to-many junction, Connector_ID: 11280)
 
-ALTER TABLE [KP_MDWRKR_ORGNSTRSCHNHD] ADD CONSTRAINT FK_KP_MDWRKR_ORGNSTRSCHNHD_2 FOREIGN KEY ([ORGANISATORISCHEEENHEID_ID]) REFERENCES [ORGANISATORISCHEEENHEID] ([ORGANISATORISCHEEENHEID_ID]);
--- ORGANISATORISCHEEENHEID (many-to-many junction, Connector_ID: 2175)
+ALTER TABLE [kp_kstnplts_inkprdr] ADD CONSTRAINT fk_kp_kstnplts_inkprdr_2 FOREIGN KEY ([inkooporder_id]) REFERENCES [inkooporder] ([inkooporder_id]);
+-- inkooporder (many-to-many junction, Connector_ID: 11280)
 
-ALTER TABLE [FORMULIERVERLENGINGINHUUR] ADD CONSTRAINT FK_FORMULIERVERLENGINGINHUUR_DOCUMENT FOREIGN KEY ([DOCUMENT_ID]) REFERENCES [DOCUMENT] ([DOCUMENT_ID]);
--- unnamed (None to None, Connector_ID: 101)
+ALTER TABLE [formulier_verlenging_inhuur] ADD CONSTRAINT fk_formulier_verlenging_inhuur_document FOREIGN KEY ([document_id]) REFERENCES [document] ([document_id]);
+-- unnamed (None to None, Connector_ID: 10880)
 
-ALTER TABLE [CONTRACT] ADD CONSTRAINT FK_CONTRACT_VASTLEGGING_ALS_CONTRACT FOREIGN KEY ([VASTLEGGING_ALS_CONTRACT_DOCUMENT_ID]) REFERENCES [DOCUMENT] ([DOCUMENT_ID]);
--- VASTLEGGING_ALS_CONTRACT (None to None, Connector_ID: 103)
+ALTER TABLE [contract] ADD CONSTRAINT fk_contract_vastlegging_als_contract FOREIGN KEY ([vastlegging_als_contract_document_id]) REFERENCES [document] ([document_id]);
+-- vastlegging_als_contract (None to None, Connector_ID: 10882)
 
-ALTER TABLE [FORMULIERVERLENGINGINHUUR] ADD CONSTRAINT FK_FORMULIERVERLENGINGINHUUR_BETREFT FOREIGN KEY ([BETREFT_MEDEWERKER_ID]) REFERENCES [MEDEWERKER] ([MEDEWERKER_ID]);
--- BETREFT (0..* to 1, Connector_ID: 399)
+ALTER TABLE [organisatorische_eenheid] ADD CONSTRAINT fk_organisatorische_eenheid_is_deel_van FOREIGN KEY ([is_deel_van_organisatorische_eenheid_id]) REFERENCES [organisatorische_eenheid] ([organisatorische_eenheid_id]);
+-- is_deel_van (1 to 0..1, Connector_ID: 11027)
 
-ALTER TABLE [FORMULIERVERLENGINGINHUUR] ADD CONSTRAINT FK_FORMULIERVERLENGINGINHUUR_INGEHUURD_VIA FOREIGN KEY ([INGEHUURD_VIA_LEVERANCIER_ID]) REFERENCES [LEVERANCIER] ([LEVERANCIER_ID]);
--- INGEHUURD_VIA (0..* to 1, Connector_ID: 400)
+ALTER TABLE [medewerker] ADD CONSTRAINT fk_medewerker_is_verantwoordelijk_voor FOREIGN KEY ([is_verantwoordelijk_voor_organisatorische_eenheid_id]) REFERENCES [organisatorische_eenheid] ([organisatorische_eenheid_id]);
+-- is_verantwoordelijk_voor (0..1 to 0..1, Connector_ID: 11047)
 
-ALTER TABLE [FORMULIERVERLENGINGINHUUR] ADD CONSTRAINT FK_FORMULIERVERLENGINGINHUUR_AANVRAGER FOREIGN KEY ([AANVRAGER_MEDEWERKER_ID]) REFERENCES [MEDEWERKER] ([MEDEWERKER_ID]);
--- AANVRAGER (0..* to 1, Connector_ID: 401)
+ALTER TABLE [medewerker] ADD CONSTRAINT fk_medewerker_is_contactpersoon_voor FOREIGN KEY ([is_contactpersoon_voor_organisatorische_eenheid_id]) REFERENCES [organisatorische_eenheid] ([organisatorische_eenheid_id]);
+-- is_contactpersoon_voor (0..1 to 0..1, Connector_ID: 11050)
 
-ALTER TABLE [LEVERANCIER] ADD CONSTRAINT FK_LEVERANCIER_CONTRACTANT FOREIGN KEY ([CONTRACTANT_CONTRACT_ID]) REFERENCES [CONTRACT] ([CONTRACT_ID]);
--- CONTRACTANT (1 to 0..*, Connector_ID: 404)
+ALTER TABLE [medewerker] ADD CONSTRAINT fk_medewerker_geleverd_via FOREIGN KEY ([geleverd_via_leverancier_id]) REFERENCES [leverancier] ([leverancier_id]);
+-- geleverd_via (0..* to 0..1, Connector_ID: 11176)
 
-ALTER TABLE [CONTRACT] ADD CONSTRAINT FK_CONTRACT_BOVENLIGGEND FOREIGN KEY ([BOVENLIGGEND_CONTRACT_ID]) REFERENCES [CONTRACT] ([CONTRACT_ID]);
--- BOVENLIGGEND (0..* to 0..1, Connector_ID: 405)
+ALTER TABLE [formulier_verlenging_inhuur] ADD CONSTRAINT fk_formulier_verlenging_inhuur_betreft FOREIGN KEY ([betreft_medewerker_id]) REFERENCES [medewerker] ([medewerker_id]);
+-- betreft (0..* to 1, Connector_ID: 11187)
 
-ALTER TABLE [FORMULIERVERLENGINGINHUUR] ADD CONSTRAINT FK_FORMULIERVERLENGINGINHUUR_BETREFT_2 FOREIGN KEY ([BETREFT_INKOOPORDER_ID]) REFERENCES [INKOOPORDER] ([INKOOPORDER_ID]);
--- BETREFT (0..* to 1, Connector_ID: 491)
+ALTER TABLE [formulier_verlenging_inhuur] ADD CONSTRAINT fk_formulier_verlenging_inhuur_ingehuurd_via FOREIGN KEY ([ingehuurd_via_leverancier_id]) REFERENCES [leverancier] ([leverancier_id]);
+-- ingehuurd_via (0..* to 1, Connector_ID: 11188)
 
-ALTER TABLE [INKOOPORDER] ADD CONSTRAINT FK_INKOOPORDER_OORSPRONKELIJK FOREIGN KEY ([OORSPRONKELIJK_INKOOPORDER_ID]) REFERENCES [INKOOPORDER] ([INKOOPORDER_ID]);
--- OORSPRONKELIJK (0..1 to 0..1, Connector_ID: 493)
+ALTER TABLE [formulier_verlenging_inhuur] ADD CONSTRAINT fk_formulier_verlenging_inhuur_aanvrager FOREIGN KEY ([aanvrager_medewerker_id]) REFERENCES [medewerker] ([medewerker_id]);
+-- aanvrager (0..* to 1, Connector_ID: 11189)
 
-ALTER TABLE [INKOOPORDER] ADD CONSTRAINT FK_INKOOPORDER_GERELATEERD FOREIGN KEY ([GERELATEERD_INKOOPORDER_ID]) REFERENCES [INKOOPORDER] ([INKOOPORDER_ID]);
--- GERELATEERD (0..1 to 0..*, Connector_ID: 494)
+ALTER TABLE [contract] ADD CONSTRAINT fk_contract_contractant FOREIGN KEY ([contractant_leverancier_id]) REFERENCES [leverancier] ([leverancier_id]);
+-- contractant (1 to 0..*, Connector_ID: 11192)
 
-ALTER TABLE [INKOOPORDER] ADD CONSTRAINT FK_INKOOPORDER_BETREFT FOREIGN KEY ([BETREFT_CONTRACT_ID]) REFERENCES [CONTRACT] ([CONTRACT_ID]);
--- BETREFT (0..1 to 1, Connector_ID: 495)
+ALTER TABLE [contract] ADD CONSTRAINT fk_contract_bovenliggend FOREIGN KEY ([bovenliggend_contract_id]) REFERENCES [contract] ([contract_id]);
+-- bovenliggend (0..* to 0..1, Connector_ID: 11193)
 
-ALTER TABLE [INKOOPORDER] ADD CONSTRAINT FK_INKOOPORDER_VERPLICHTING_AAN FOREIGN KEY ([VERPLICHTING_AAN_LEVERANCIER_ID]) REFERENCES [LEVERANCIER] ([LEVERANCIER_ID]);
--- VERPLICHTING_AAN (0..* to 1, Connector_ID: 496)
+ALTER TABLE [organisatorische_eenheid] ADD CONSTRAINT fk_organisatorische_eenheid_heeft FOREIGN KEY ([heeft_kostenplaats_id]) REFERENCES [kostenplaats] ([kostenplaats_id]);
+-- heeft (0..1 to 1, Connector_ID: 11272)
 
-ALTER TABLE [ORGANISATORISCHEEENHEID] ADD CONSTRAINT FK_ORGANISATORISCHEEENHEID_IS_DEEL_VAN FOREIGN KEY ([IS_DEEL_VAN_ORGANISATORISCHEEENHEID_ID]) REFERENCES [ORGANISATORISCHEEENHEID] ([ORGANISATORISCHEEENHEID_ID]);
--- IS_DEEL_VAN (1 to 0..1, Connector_ID: 2059)
+ALTER TABLE [formulier_verlenging_inhuur] ADD CONSTRAINT fk_formulier_verlenging_inhuur_betreft_2 FOREIGN KEY ([betreft_inkooporder_id]) REFERENCES [inkooporder] ([inkooporder_id]);
+-- betreft (0..* to 1, Connector_ID: 11279)
 
-ALTER TABLE [ORGANISATORISCHEEENHEID] ADD CONSTRAINT FK_ORGANISATORISCHEEENHEID_HEEFT FOREIGN KEY ([HEEFT_KOSTENPLAATS_ID]) REFERENCES [KOSTENPLAATS] ([KOSTENPLAATS_ID]);
--- HEEFT (0..1 to 1, Connector_ID: 2063)
+ALTER TABLE [inkooporder] ADD CONSTRAINT fk_inkooporder_oorspronkelijk FOREIGN KEY ([oorspronkelijk_inkooporder_id]) REFERENCES [inkooporder] ([inkooporder_id]);
+-- oorspronkelijk (0..1 to 0..1, Connector_ID: 11281)
 
-ALTER TABLE [MEDEWERKER] ADD CONSTRAINT FK_MEDEWERKER_IS_VERANTWOORDELIJK_VOOR FOREIGN KEY ([IS_VERANTWOORDELIJK_VOOR_ORGANISATORISCHEEENHEID_ID]) REFERENCES [ORGANISATORISCHEEENHEID] ([ORGANISATORISCHEEENHEID_ID]);
--- IS_VERANTWOORDELIJK_VOOR (0..1 to 0..1, Connector_ID: 2166)
+ALTER TABLE [inkooporder] ADD CONSTRAINT fk_inkooporder_gerelateerd FOREIGN KEY ([gerelateerd_inkooporder_id]) REFERENCES [inkooporder] ([inkooporder_id]);
+-- gerelateerd (0..1 to 0..*, Connector_ID: 11282)
 
-ALTER TABLE [MEDEWERKER] ADD CONSTRAINT FK_MEDEWERKER_IS_CONTACTPERSOON_VOOR FOREIGN KEY ([IS_CONTACTPERSOON_VOOR_ORGANISATORISCHEEENHEID_ID]) REFERENCES [ORGANISATORISCHEEENHEID] ([ORGANISATORISCHEEENHEID_ID]);
--- IS_CONTACTPERSOON_VOOR (0..1 to 0..1, Connector_ID: 2185)
+ALTER TABLE [inkooporder] ADD CONSTRAINT fk_inkooporder_betreft FOREIGN KEY ([betreft_contract_id]) REFERENCES [contract] ([contract_id]);
+-- betreft (0..1 to 1, Connector_ID: 11283)
 
-ALTER TABLE [MEDEWERKER] ADD CONSTRAINT FK_MEDEWERKER_GELEVERD_VIA FOREIGN KEY ([GELEVERD_VIA_LEVERANCIER_ID]) REFERENCES [LEVERANCIER] ([LEVERANCIER_ID]);
--- GELEVERD_VIA (0..* to 0..1, Connector_ID: 2194)
+ALTER TABLE [inkooporder] ADD CONSTRAINT fk_inkooporder_verplichting_aan FOREIGN KEY ([verplichting_aan_leverancier_id]) REFERENCES [leverancier] ([leverancier_id]);
+-- verplichting_aan (0..* to 1, Connector_ID: 11284)
 

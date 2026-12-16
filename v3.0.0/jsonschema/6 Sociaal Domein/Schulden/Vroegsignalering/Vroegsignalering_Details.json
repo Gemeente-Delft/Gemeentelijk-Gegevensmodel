@@ -1,0 +1,302 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Vroegsignalering Details",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Vroegsignalering Details",
+  "$defs": {
+    "Contactpoging": {
+      "title": "Contactpoging",
+      "description": "Een Contactpoging is de actie die de gemeente onderneemt om in contact te treden met de inwoner naar aanleiding van een vroegsignaal. Een contactpoging maakt onderdeel uit van de vroegsignaalzaak en kan verschillende vormen aannemen, zoals een telefoongesprek, huisbezoek, brief of digitaal bericht. Van elke contactpoging wordt vastgelegd wanneer deze is gedaan, op welke wijze, met welk doel en wat het resultaat was (bijvoorbeeld: geen gehoor, gesprek gevoerd, brief retour ontvangen).",
+      "type": "object",
+      "properties": {
+        "bereikt": {
+          "type": "boolean",
+          "description": "Er is succesvol contact met de client gemaakt."
+        },
+        "datum": {
+          "type": "string",
+          "format": "date"
+        },
+        "dagdeel": {
+          "type": "string",
+          "enum": [
+            "Avond",
+            "Middag",
+            "Ochtend"
+          ],
+          "description": "Enumeratie: EnumDagdeel"
+        },
+        "soort": {
+          "type": "string",
+          "enum": [
+            "Administratief",
+            "Afspraak op locatie",
+            "Brief",
+            "Huisbezoek",
+            "Kaartje",
+            "Mail",
+            "SMS/Whatsapp",
+            "Telefoon"
+          ],
+          "description": "Enumeratie: EnumContactsoort"
+        }
+      }
+    },
+    "Signaalpartner": {
+      "title": "Signaalpartner",
+      "description": "Een signaalpartner is een organisatie die op grond van artikel 2.2.1 van de Wet gemeentelijke schuldhulpverlening (Wgs) bevoegd is om signalen van betalingsachterstanden door te geven aan de gemeente met het doel vroegtijdige hulpverlening bij schulden mogelijk te maken. Signaalpartners zijn dienstverleners met een maatschappelijk belang, zoals zorgverzekeraars, energieleveranciers, drinkwaterbedrijven en woningverhuurders.\n\nEen signaalpartner verstrekt een vroegsignaal aan de gemeente wanneer bij een klant of huurder sprake is van een betalingsachterstand die voldoet aan de wettelijke en/of contractuele criteria voor signalering.",
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "Belastingdienst",
+            "CAK Eigen bijdrage",
+            "CAK Zorgverzekeringen",
+            "DUO",
+            "Dienst Toeslagen",
+            "Energie",
+            "Huur",
+            "Hypotheek",
+            "Overige",
+            "Water",
+            "Zorg"
+          ],
+          "description": "Enumeratie: EnumSignaalpartner"
+        }
+      }
+    },
+    "Vroegsignaal": {
+      "title": "Vroegsignaal",
+      "description": "Een Vroegsignaal is een bericht dat door een signaalpartner (zoals een zorgverzekeraar, energieleverancier of verhuurder) aan de gemeente wordt verstrekt, met als doel de gemeente te informeren over een mogelijk beginnende schuldsituatie van een inwoner. Het vroegsignaal vormt het startpunt van het gemeentelijk proces van vroegsignalering van schulden.\n\nDe juridische grondslag voor het ontvangen en verwerken van vroegsignalen is vastgelegd in artikel 2.2.1 van de Wet gemeentelijke schuldhulpverlening (Wgs). Deze wet verplicht gemeenten om vroegtijdig signalen van betalingsachterstanden te ontvangen en op basis daarvan inwoners passende hulp aan te bieden.",
+      "type": "object",
+      "properties": {
+        "crisissignaal": {
+          "type": "boolean",
+          "description": "Betreft het een crisis?"
+        },
+        "warmeOverdracht": {
+          "type": "boolean",
+          "description": "Er is al contact met persoon. Betreft verzoek deze persoon op te pakken in het kader van vroegsignalering."
+        },
+        "bedrag": {
+          "type": "number"
+        },
+        "ontstaansdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "signaaldatum": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum waarop de signaalpartner het signaal heeft verstuurd."
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "Inwoner is overleden",
+            "Niet opgepakt: andere reden",
+            "Niet opgepakt: herhaalde melding",
+            "Niet opgepakt: onterecht signaal",
+            "Nog niet opgepakt",
+            "Persoon is geen inwoner (meer) in de gemeente"
+          ],
+          "description": "Enumeratie: EnumSignaalstatus"
+        }
+      }
+    },
+    "Vroegsignaalzaak": {
+      "title": "Vroegsignaalzaak",
+      "description": "Een Vroegsignaalzaak is procesmatige eenheid binnen de gemeentelijke organisatie waarin de behandeling van &#233;&#233;n of meerdere vroegsigna(a)len is/zijn ondergebracht. De vroegsignaalzaak omvat alle handelingen die de gemeente verricht naar aanleiding van het ontvangen vroegsignaal, zoals het vastleggen van het signaal, het uitvoeren van een eerste beoordeling, het leggen van contact met de inwoner, het registreren van contactpogingen en -resultaten, en het eventueel toeleiden naar schuldhulpverlening of andere passende ondersteuning.",
+      "type": "object",
+      "properties": {
+        "matchingsdatum": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de matching wordt uitgevoerd."
+        },
+        "startdatum_matchtingperiode": {
+          "type": "string",
+          "format": "date",
+          "description": "De matchingperiode is het tijdvak waarover de matching plaatsvindt. Hier de startdatum van de matching, die binnen de matchingsperiode valt."
+        },
+        "datum_opgepakt": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de gemeente de zaak heeft opgepakt."
+        },
+        "einddatum_matchingperiode": {
+          "type": "string",
+          "format": "date",
+          "description": "De matchingperiode is het tijdvak waarover de matching plaatsvindt. Hier de einddatum van de matching, die binnen de matchingsperiode valt."
+        },
+        "resultaat": {
+          "type": "string",
+          "enum": [
+            "(Budget)advies en/of quick fix",
+            "Definitief geen contact kunnen krijgen",
+            "Geen reactie na eerder contact",
+            "Inwoner al bekend bij schuldhulpverlening",
+            "Inwoner heeft al een ander lopend traject",
+            "Inwoner heeft zelf al betaald/betalingsregeling getroffen",
+            "Inwoner hoeft geen hulp vanuit vroegsignalering",
+            "Inwoner is overleden",
+            "Niet opgepakt: andere reden",
+            "Niet opgepakt: herhaalde melding",
+            "Niet opgepakt: onterecht signaal",
+            "Persoon is geen inwoner (meer) in de gemeente",
+            "Vervolghulp en/of verwijzing financieel",
+            "Vervolghulp en/of verwijzing niet financieel",
+            "Verwijzing zonder contact"
+          ],
+          "description": "Enumeratie: EnumEindresultaat"
+        }
+      }
+    },
+    "Client": {
+      "title": "Client",
+      "description": "Een ingeschreven persoon die gebruik maakt van producten en diensten van de gemeente.",
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "gezagsdragerGekend": {
+          "type": "boolean"
+        },
+        "juridischeStatus": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "wettelijkeVertegenwoordiging": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Gemeente": {
+      "title": "Gemeente",
+      "description": "Een gedeelte van het grondgebied van Nederland, ingesteld op basis van artikel 123 van de Grondwet.",
+      "type": "object",
+      "properties": {
+        "gemeentecode": {
+          "type": "string",
+          "maxLength": 4,
+          "description": "Een numerieke aanduiding waarmee een Nederlandse gemeente uniek wordt aangeduid"
+        },
+        "gemeentenaam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "De officiële door de gemeente vastgestelde gemeentenaam."
+        },
+        "gemeentenaamNEN": {
+          "type": "string",
+          "maxLength": 24,
+          "description": "De officieel vastgestelde en waar nodig ingekorte naam van de gemeente"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "De tweedimensionale geometrische representatie van de omtrekken van het grondgebied van een gemeente."
+        },
+        "beginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nBeginGeldigheid is de datum waarop een versie van een BAG-object geldig is in de werkelijkheid conform de ingangsdatum in het brondocument. Dit tijdstip wordt vastgelegd in de beginGeldigheid. Als er geen expliciete ingangsdatum van geldigheid is opgenomen, wordt de datum van het brondocument overgenomen.\nBeschrijving\nVanaf deze datum zijn gegevens in de BAG geldig. Bij elke verandering in de BAG zetten we een datum BeginGeldigheid . Wanneer er geen startdatum van geldigheid is, dan gebruiken we de datum van het brondocument als startdatum"
+        },
+        "eindGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Definitie\nEindGeldigheid is de datum waarop de periode van geldigheid van een versie van een BAG-object eindigt. Bijvoorbeeld als gevolg van de vaststelling van een nieuw brondocument. Wanneer er geen tijdstip is ingevuld, dan is de versie nog geldig. Dit tijdstip wordt vastgelegd in de eindGeldigheid.\nBeschrijving\nTot deze datum zijn gegevens in de BAG geldig. Iedere keer als een gegeven van een object verandert, zetten we bij de laatste gegevens van dat object een datum EindGeldigheid. Wanneer er geen tijdstip EindGeldigheid is ingevuld, is die versie van het object nog geldig."
+        },
+        "identificatie": {
+          "type": "string"
+        },
+        "datumIngang": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum waarop de object in de BAG formeel is ingetrokken."
+        },
+        "versie": {
+          "type": "integer"
+        },
+        "geconstateerd": {
+          "type": "boolean"
+        }
+      }
+    },
+    "NietNatuurlijkPersoon": {
+      "title": "NietNatuurlijkPersoon",
+      "description": "Een INGESCHREVEN NIET-NATUURLIJK PERSOON of een ANDER BUITENLANDS NIET-NATUURLIJK PERSOON",
+      "type": "object",
+      "properties": {
+        "NNPID": {
+          "type": "integer",
+          "description": "Een in het handelsregister over een NIET-NATUURLIJK PERSOON opgenomen, door de Kamer van Koophandel toegekend, uniek nummer. De attribuutsoort kent onder meer historie omdat het mogelijk is dat de NNP-ID van een ingeschreven niet-natuurlijk persoon wijzigt, met name vanwege &lsquo;ambtelijke&rsquo; correcties."
+        },
+        "statutaireNaam": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Naam van de niet-natuurlijke persoon zoals deze is vastgelegd in de statuten (rechtspersoon) of in de vennootschapsovereenkomst is overeengekomen (Vennootschap onder firma of Commanditaire vennootschap)."
+        },
+        "datumAanvang": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "rechtsvorm": {
+          "type": "string",
+          "description": "Aanduiding van de vorm die in rechte bekend is van de INGESCHREVEN NIET-NATUURLIJKE PERSOON"
+        },
+        "datumEinde": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "statutaireZetel": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "De plaats waar de INGESCHREVEN NIET-NATUURLIJKE PERSOON volgens haar statuten gevestigd is."
+        },
+        "datumVoortzetting": {
+          "type": "string",
+          "format": "date",
+          "description": "{nog niet in NHR uitgewerkt"
+        },
+        "faxnummer": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Faxnummer waaronder het subject in de regel bereikbaar is."
+        },
+        "KVKnummer": {
+          "type": "string",
+          "maxLength": 8,
+          "description": "Landelijk uniek identificerend administratienummer van een MAATSCHAPPELIJKE ACTIVITEIT behorend bij een SUBJECT zoals toegewezen door de Kamer van Koophandel (KvK)."
+        },
+        "ingeschreven": {
+          "type": "boolean"
+        },
+        "RSINNummer": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "datumUitschrijving": {
+          "type": "string",
+          "format": "date",
+          "description": "De datum dat de de Niet-Natuurlijk persoon is uitgeschreven."
+        },
+        "websiteURL": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Het label of etiket dat aan de specifieke informatiebron, zoals een webpagina, een bestand of een plaatje op internet is toegewezen waar het SUBJECT in de regel op het internet vindbaar is."
+        },
+        "inOprichting": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

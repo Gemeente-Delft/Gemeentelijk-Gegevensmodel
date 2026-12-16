@@ -1,0 +1,305 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Brede Handhaving",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Brede Handhaving",
+  "$defs": {
+    "BOA": {
+      "title": "BOA",
+      "description": "Een buitengewoon opsporingsambtenaar (boa) is een ambtenaar met een specifieke opsporingsbevoegdheid.",
+      "type": "object",
+      "properties": {}
+    },
+    "Combibon": {
+      "title": "Combibon",
+      "description": "Een Combibon is een modelformulier dat handhavende ambtenaren gebruiken om geconstateerde overtredingen en de gekozen afdoeningsmodaliteit (bijv. bekeuring of strafbeschikking) vast te leggen.",
+      "type": "object",
+      "properties": {
+        "sanctie": {
+          "type": "string",
+          "maxLength": 250
+        }
+      }
+    },
+    "Fietsregistratie": {
+      "title": "Fietsregistratie",
+      "description": "Adminstreren van fietsen",
+      "type": "object",
+      "properties": {
+        "verwijderd": {
+          "type": "boolean"
+        },
+        "gelabeld": {
+          "type": "boolean"
+        }
+      }
+    },
+    "VTHMelding": {
+      "title": "VTHMelding",
+      "description": "Melding met betrekking tot Vergunningen, Toezicht en Handhaving",
+      "type": "object",
+      "properties": {
+        "referentienummer": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "soortVTHMelding": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "locatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        },
+        "straatnaam": {
+          "type": "string",
+          "maxLength": 250
+        },
+        "geseponeerd": {
+          "type": "boolean"
+        },
+        "datumSeponering": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumtijdTot": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "organisatieonderdeel": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "taaktype": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "overtredingsgroep": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "resultaat": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "activiteit": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "zaaknummer": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "overtredingscode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "beoordeling": {
+          "type": "string",
+          "enum": [
+            "Niet Oke",
+            "Niet Relevant",
+            "Oke"
+          ],
+          "description": "Enumeratie: Beoordelingsoort"
+        }
+      }
+    },
+    "Waarneming": {
+      "title": "Waarneming",
+      "description": "Handhavende taak in het kader van VTH",
+      "type": "object",
+      "properties": {}
+    },
+    "AanvraagOfMelding": {
+      "title": "AanvraagOfMelding",
+      "description": "Komt overeen met een VJV\n\nBron: GEM_VJV (Distinct op REQ_ID)\nID: REQ_ID",
+      "type": "object",
+      "properties": {
+        "afgehandeld": {
+          "type": "boolean"
+        },
+        "kanaal": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "soort": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Sluit aan op soorten uit Suite4Omgevingsdiensten: aanvraag, melding...."
+        },
+        "datumAfhandeling": {
+          "type": "string",
+          "format": "date"
+        },
+        "categorie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "identificatie": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "onderwerp": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "status": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "subcategorie": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "datumAanmaak": {
+          "type": "string",
+          "format": "date"
+        },
+        "categoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumBeginStatus": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumEindeStatus": {
+          "type": "string",
+          "format": "date"
+        },
+        "hoofdcategorie": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "hoofdcategoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "onderwerpcode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "statuscode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "statusVolgorde": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "subcategoriecode": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumEersteReactie": {
+          "type": "string",
+          "format": "date-time",
+          "description": "De datum en tijd waarop een behandelaar een eerste reactie op de aanvraag of melding heeft gegeven."
+        },
+        "indicatieHogePrioriteit": {
+          "type": "boolean",
+          "description": "Indicatie of de aanvraag of melding met spoed opgepakt dient te worden."
+        },
+        "datumNormAfhandeling": {
+          "type": "string",
+          "format": "date-time",
+          "description": "De datum en tijd waarop volgens de geldende servicenorm redelijkerwijs verwacht mag worden dat de aanvraag of melding is behandeld (normtijd)."
+        },
+        "resultaat": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Het uiteindelijke resultaat van de aanvraag of melding, zoals opgelost of buiten behandeling gelaten."
+        }
+      }
+    },
+    "Foto": {
+      "title": "Foto",
+      "description": "Afbeelding op een plat vlak vervaardigd door middel van fotografie",
+      "type": "object",
+      "properties": {
+        "bestandsnaam": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "bestandstype": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "datumtijd": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "bestandsgrootte": {
+          "type": "integer",
+          "description": "Bestandsgrootte in bytes"
+        },
+        "pixelsX": {
+          "type": "integer"
+        },
+        "pixelsY": {
+          "type": "integer"
+        },
+        "locatie": {
+          "type": "string",
+          "description": "Geometrie (GM_Point) als WKT of GeoJSON"
+        }
+      }
+    },
+    "Object": {
+      "title": "Object",
+      "description": "Het OBJECT waarop een ZAAK betrekking kan hebben zijnde één of meer voorkomens van de in het RSGB en het RGBZ onderscheiden objecttypen.",
+      "type": "object",
+      "properties": {
+        "identificatie": {
+          "type": "string",
+          "maxLength": 50,
+          "description": "<font color=\"#610e6a\">De unieke identificatie van het OBJECT</font>"
+        },
+        "objecttype": {
+          "type": "string",
+          "maxLength": 3,
+          "description": "<font color=\"#610e6a\">Het onderscheid van een OBJECT naar haar specialisatiies.</font>\n<font color=\"#610e6a\">De code voor de Objecttypering gevolgd door de unieke aanduiding van de specialisatie (van OBJECT):</font>\n<font color=\"#610e6a\">ADRESSEERBAAR OBJECT AANDUIDING, BENOEMD OBJECT, BESLUIT, BUURT, ENKELVOUDIG INFORMATIEOBJECT, GEMEENTE, GEMEENTELIJKE OPENBARE RUIMTE, HUISHOUDEN, INRICHTINGSELEMENT, KADASTRALE ONROERENDE ZAAK, KUNSTWERKDEEL, MAATSSCHAPPELIJKE ACTIVITEIT, MEDEWERKER, OPENBARE RUIMTE, SAMENGESTELD INFORMATIEOBJECT, ORGANISATORISCHE EENHEID, PAND, SPOORBAANDEEL, STATUS, SUBJECT, TERREINDEEL, WATERDEEL, WEGDEEL, WIJK, WOONPLAATS, WOZ- DEELOBJECT, WOZ-OBJECT, WOZ-WAARDE of</font>\n<font color=\"#610e6a\">ZAKELIJK RECHT (of afleidbare identificatie).</font>"
+        },
+        "naam": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De benaming van het OBJECT indien dit een SUBJECT of specialisatie daarvan is.</font>"
+        },
+        "adresBinnenland": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De aanduiding van het adres van het OBJECT indien dit adres in Nederland gelegen is.</font>"
+        },
+        "adresBuitenland": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "<font color=\"#610e6a\">De aanduiding van het adres waar specialisaties van het OBJECT zijnde een SUBJECT dan wel een specialisatie daarvan, verblijft dan wel bereikbaar is in het buitenland.</font>"
+        },
+        "kadastraleAanduiding": {
+          "type": "string",
+          "maxLength": 30,
+          "description": "<font color=\"#610e6a\">De kadastrale aanduiding van het OBJECT</font>"
+        },
+        "geometrie": {
+          "type": "string",
+          "description": "<font color=\"#610e6a\">De minimaal tweedimensionale geometrische representatie van het OBJECT.</font>"
+        },
+        "toelichting": {
+          "type": "string"
+        },
+        "domein": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Het toepassingsgebied of de sector DOMEIN waarbinnen handhaving op het object plaatsvindt"
+        },
+        "indicatieRisico": {
+          "type": "boolean",
+          "description": "Indicatie van de risico's van (de uitvoering van activiteiten in) het handhavingsobject op gevolgen voor het handhavingsobject zelf, de daarin aanwezige personen, de omgeving van het handhavingsobject en/of de samenleving."
+        }
+      }
+    }
+  }
+}

@@ -1,110 +1,110 @@
-CREATE TABLE [RECHTSPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [ADRESBINNENLAND] VARCHAR(255),
-    [ADRESBUITENLAND] VARCHAR(255),
-    [ADRESCORRESPONDENTIE] VARCHAR(100),
-    [EMAILADRES] VARCHAR(80),
-    [FAXNUMMER] VARCHAR(20),
-    [IDENTIFICATIE] VARCHAR(255),
-    [KVKNUMMER] VARCHAR(20),
-    [NAAM] VARCHAR(200),
-    [RECHTSVORM] VARCHAR(100),
-    [REKENINGNUMMER] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20)
+CREATE TABLE [nummeraanduiding] (
+    [nummeraanduiding_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [einde_geldigheid] DATE,
+    [geconstateerd] BIT,
+    [geometrie] GEOMETRY,
+    [huisletter] NVARCHAR(1),
+    [huisnummer] INT,
+    [huisnummertoevoeging] NVARCHAR(4),
+    [identificatie] NVARCHAR(MAX),
+    [postcode] NVARCHAR(6),
+    [status] NVARCHAR(255),
+    [type_adresseerbaar_object] NVARCHAR(255),
+    [versie] INT
 );
 
-CREATE TABLE [NUMMERAANDUIDING] (
-    [NUMMERAANDUIDING_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDEGELDIGHEID] DATE,
-    [GECONSTATEERD] BIT,
-    [GEOMETRIE] GEOMETRY,
-    [HUISLETTER] VARCHAR(255),
-    [HUISNUMMER] VARCHAR(255),
-    [HUISNUMMERTOEVOEGING] VARCHAR(255),
-    [IDENTIFICATIE] VARCHAR(255),
-    [POSTCODE] VARCHAR(255),
-    [STATUS] VARCHAR(255),
-    [TYPEADRESSEERBAAROBJECT] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [rechtspersoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [adres_binnenland] NVARCHAR(255),
+    [adres_buitenland] NVARCHAR(149),
+    [adres_correspondentie] NVARCHAR(100),
+    [emailadres] NVARCHAR(80),
+    [faxnummer] NVARCHAR(20),
+    [identificatie] NVARCHAR(17),
+    [kvk_nummer] NVARCHAR(20),
+    [naam] NVARCHAR(200),
+    [rechtsvorm] NVARCHAR(100),
+    [rekeningnummer] NVARCHAR(34),
+    [telefoonnummer] NVARCHAR(20)
 );
 
-CREATE TABLE [NATUURLIJKPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [AANDUIDINGNAAMGEBRUIK] VARCHAR(50),
-    [AANHEFAANSCHRIJVING] VARCHAR(50),
-    [ACADEMISCHETITEL] VARCHAR(80),
-    [ACHTERNAAM] VARCHAR(100),
-    [ADELLIJKETITELOFPREDIKAAT] VARCHAR(255),
-    [ANUMMER] VARCHAR(20),
-    [BIJZONDERNEDERLANDERSCHAP] VARCHAR(50),
-    [BURGERSERVICENUMMER] VARCHAR(255),
-    [DATUMGEBOORTE] DATE,
-    [DATUMOVERLIJDEN] DATE,
-    [GEBOORTELAND] VARCHAR(255),
-    [GEBOORTEPLAATS] VARCHAR(200),
-    [GESLACHTSAANDUIDING] VARCHAR(255),
-    [GESLACHTSNAAM] VARCHAR(200),
-    [GESLACHTSNAAMAANSCHRIJVING] VARCHAR(200),
-    [HANDLICHTING] VARCHAR(50),
-    [INDICATIEAFSCHERMINGPERSOONSGEGEVENS] BIT,
-    [INDICATIEOVERLEDEN] BIT,
-    [LANDOVERLIJDEN] VARCHAR(255),
-    [NATIONALITEIT] VARCHAR(100),
-    [OVERLIJDENSPLAATS] VARCHAR(200),
-    [VOORLETTERSAANSCHRIJVING] VARCHAR(20),
-    [VOORNAMEN] VARCHAR(200),
-    [VOORNAMENAANSCHRIJVING] VARCHAR(200),
-    [VOORVOEGSELGESLACHTSNAAM] VARCHAR(80)
+CREATE TABLE [ingeschreven_persoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [adres_herkomst] NVARCHAR(1),
+    [anummer] NVARCHAR(20),
+    [beschrijving_locatie] NVARCHAR(200),
+    [buitenlands_reisdocument] NVARCHAR(80),
+    [burgerlijke_staat] INT,
+    [datum_begin_geldigheid_verblijfplaats] DATE,
+    [datum_einde_geldigheid_verblijfsplaats] DATE,
+    [datum_inschrijving_gemeente] DATE,
+    [datum_opschorting_bijhouding] DATE,
+    [datum_vertrek_uit_nederland] CHAR(8),
+    [datum_vestiging_nederland] CHAR(8),
+    [gemeente_van_inschrijving] NVARCHAR(80),
+    [gezinsrelatie] NVARCHAR(255),
+    [heeft_als_adres_nummeraanduiding_id] INT,
+    [indicatie_geheim] BIT,
+    [ingezetene] BIT,
+    [land_waarnaar_vertrokken] NVARCHAR(255),
+    [land_waarvandaan_ingeschreven] NVARCHAR(255),
+    [ouder1] NVARCHAR(40),
+    [ouder2] NVARCHAR(40),
+    [ouder_1_ingeschreven_persoon_id] INT,
+    [ouder_2_ingeschreven_persoon_id] INT,
+    [partner_id] NVARCHAR(40),
+    [reden_einde_bewoning] NVARCHAR(200),
+    [reden_opschorting_bijhouding] NVARCHAR(200),
+    [signalering_reisdocument] BIT,
+    [verblijfstitel] NVARCHAR(255)
 );
 
-CREATE TABLE [INGESCHREVENPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [ADRESHERKOMST] VARCHAR(255),
-    [ANUMMER] VARCHAR(20),
-    [BESCHRIJVINGLOCATIE] VARCHAR(200),
-    [BUITENLANDSREISDOCUMENT] VARCHAR(80),
-    [BURGERLIJKESTAAT] VARCHAR(255),
-    [DATUMBEGINGELDIGHEIDVERBLIJFPLAATS] DATE,
-    [DATUMEINDEGELDIGHEIDVERBLIJFSPLAATS] DATE,
-    [DATUMINSCHRIJVINGGEMEENTE] DATE,
-    [DATUMOPSCHORTINGBIJHOUDING] DATE,
-    [DATUMVERTREKUITNEDERLAND] DATE,
-    [DATUMVESTIGINGNEDERLAND] DATE,
-    [GEMEENTEVANINSCHRIJVING] VARCHAR(80),
-    [GEZINSRELATIE] VARCHAR(255),
-    [HEEFT_ALS_ADRES_NUMMERAANDUIDING_ID] INT,
-    [INDICATIEGEHEIM] BIT,
-    [INGEZETENE] BIT,
-    [LANDWAARNAARVERTROKKEN] VARCHAR(255),
-    [LANDWAARVANDAANINGESCHREVEN] VARCHAR(255),
-    [OUDER1] VARCHAR(255),
-    [OUDER2] VARCHAR(255),
-    [OUDER_1_INGESCHREVENPERSOON_ID] INT,
-    [OUDER_2_INGESCHREVENPERSOON_ID] INT,
-    [PARTNERID] VARCHAR(255),
-    [REDENEINDEBEWONING] DATE,
-    [REDENOPSCHORTINGBIJHOUDING] VARCHAR(200),
-    [SIGNALERINGREISDOCUMENT] BIT,
-    [VERBLIJFSTITEL] VARCHAR(255)
+CREATE TABLE [natuurlijk_persoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [aanduiding_naamgebruik] NVARCHAR(50),
+    [aanhef_aanschrijving] NVARCHAR(50),
+    [academische_titel] NVARCHAR(80),
+    [achternaam] NVARCHAR(100),
+    [adellijke_titel_of_predikaat] NVARCHAR(255),
+    [anummer] NVARCHAR(20),
+    [bijzonder_nederlanderschap] NVARCHAR(50),
+    [burgerservicenummer] NVARCHAR(9),
+    [datum_geboorte] CHAR(8),
+    [datum_overlijden] CHAR(8),
+    [geboorteland] NVARCHAR(255),
+    [geboorteplaats] NVARCHAR(200),
+    [geslachtsaanduiding] NVARCHAR(1),
+    [geslachtsnaam] NVARCHAR(200),
+    [geslachtsnaam_aanschrijving] NVARCHAR(200),
+    [handlichting] NVARCHAR(50),
+    [indicatie_afscherming_persoonsgegevens] BIT,
+    [indicatie_overleden] BIT,
+    [land_overlijden] NVARCHAR(255),
+    [nationaliteit] NVARCHAR(100),
+    [overlijdensplaats] NVARCHAR(200),
+    [voorletters_aanschrijving] NVARCHAR(20),
+    [voornamen] NVARCHAR(200),
+    [voornamen_aanschrijving] NVARCHAR(200),
+    [voorvoegsel_geslachtsnaam] NVARCHAR(80)
 );
 
-ALTER TABLE [NATUURLIJKPERSOON] ADD CONSTRAINT FK_NATUURLIJKPERSOON_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_gen_natuurlijk_persoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [natuurlijk_persoon] ([rechtspersoon_id]);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_GEN_NATUURLIJKPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [NATUURLIJKPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to NATUURLIJKPERSOON
+ALTER TABLE [natuurlijk_persoon] ADD CONSTRAINT fk_natuurlijk_persoon_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_1 FOREIGN KEY ([OUDER_1_INGESCHREVENPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- OUDER_1 (1 to 1, Connector_ID: 1871)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_ouder_1 FOREIGN KEY ([ouder_1_ingeschreven_persoon_id]) REFERENCES [ingeschreven_persoon] ([rechtspersoon_id]);
+-- ouder_1 (1 to 1, Connector_ID: 10948)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_2 FOREIGN KEY ([OUDER_2_INGESCHREVENPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- OUDER_2 (1 to 1, Connector_ID: 1873)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_ouder_2 FOREIGN KEY ([ouder_2_ingeschreven_persoon_id]) REFERENCES [ingeschreven_persoon] ([rechtspersoon_id]);
+-- ouder_2 (1 to 1, Connector_ID: 10949)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_HEEFT_ALS_ADRES FOREIGN KEY ([HEEFT_ALS_ADRES_NUMMERAANDUIDING_ID]) REFERENCES [NUMMERAANDUIDING] ([NUMMERAANDUIDING_ID]);
--- HEEFT_ALS_ADRES (0..* to 0..1, Connector_ID: 2273)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_heeft_als_adres FOREIGN KEY ([heeft_als_adres_nummeraanduiding_id]) REFERENCES [nummeraanduiding] ([nummeraanduiding_id]);
+-- heeft_als_adres (0..* to 0..1, Connector_ID: 11129)
 

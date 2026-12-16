@@ -1,117 +1,117 @@
-CREATE TABLE [DOCUMENT] (
-    [DOCUMENT_ID] INT PRIMARY KEY,
-    [COCUMENTBESCHRIJVING] VARCHAR(255),
-    [DATUMCREATIEDOCUMENT] DATE,
-    [DATUMONTVANGSTDOCUMENT] DATE,
-    [DATUMVERZENDINGDOCUMENT] DATE,
-    [DOCUMENTAUTEUR] VARCHAR(200),
-    [DOCUMENTIDENTIFICATIE] VARCHAR(255),
-    [DOCUMENTTITEL] VARCHAR(200),
-    [VERTROUWELIJKAANDUIDING] VARCHAR(20)
+CREATE TABLE [project] (
+    [project_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(200),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [PROJECTLOCATIE] (
-    [PROJECTLOCATIE_ID] INT PRIMARY KEY,
-    [ADRES] INT,
-    [KADASTRAALPERCEEL] VARCHAR(80),
-    [KADASTRALEGEMEENTE] VARCHAR(80),
-    [KADASTRALESECTIE] VARCHAR(80)
+CREATE TABLE [projectlocatie] (
+    [projectlocatie_id] INT PRIMARY KEY,
+    [adres] INT,
+    [heeft_project_id] INT,
+    [kadastraal_perceel] NVARCHAR(80),
+    [kadastrale_gemeente] NVARCHAR(80),
+    [kadastrale_sectie] NVARCHAR(80)
 );
 
-CREATE TABLE [PROJECTACTIVITEIT] (
-    [PROJECTACTIVITEIT_ID] INT PRIMARY KEY,
-    [HEEFT_BETREKKING_OP_DOCUMENT_ID] INT,
-    [UITGEVOERD_OP_PROJECTLOCATIE_ID] INT
+CREATE TABLE [verzoek] (
+    [verzoek_id] INT PRIMARY KEY,
+    [akkoordverklaring] BIT,
+    [ambtshalve] BIT,
+    [betreft_eerder_verzoek_verzoek_id] INT,
+    [betreft_project_id] INT,
+    [datum_indiening] DATE,
+    [doel] NVARCHAR(255),
+    [naam] NVARCHAR(200),
+    [referentie_aanvrager] NVARCHAR(200),
+    [toelichting_later_aan_te_leveren_informatie] NVARCHAR(MAX),
+    [toelichting_niet_aan_te_leveren_informatie] NVARCHAR(MAX),
+    [toelichting_verzoek] NVARCHAR(MAX),
+    [type] NVARCHAR(255),
+    [verzoeknummer] NVARCHAR(80),
+    [volgnummer] NVARCHAR(80)
 );
 
-CREATE TABLE [SPECIFICATIE] (
-    [SPECIFICATIE_ID] INT PRIMARY KEY,
-    [ANTWOORD] VARCHAR(200),
-    [GEDEFINIEERD_DOOR_PROJECTACTIVITEIT_ID] INT,
-    [GROEPERING] VARCHAR(200),
-    [PUBLICEERBAAR] BIT,
-    [VRAAGCLASSIFICATIE] VARCHAR(255),
-    [VRAAGID] VARCHAR(80),
-    [VRAAGREFERENTIE] VARCHAR(200),
-    [VRAAGTEKST] NVARCHAR(MAX)
+CREATE TABLE [document] (
+    [document_id] INT PRIMARY KEY,
+    [datum_creatie_document] DATE,
+    [datum_ontvangstdocument] DATE,
+    [datum_verzending_document] DATE,
+    [document_auteur] NVARCHAR(200),
+    [document_beschrijving] NVARCHAR(1000),
+    [document_identificatie] NVARCHAR(40),
+    [document_titel] NVARCHAR(200),
+    [heeft_bijlagen_verzoek_id] INT,
+    [vertrouwelijk_aanduiding] NVARCHAR(20)
 );
 
-CREATE TABLE [PROJECT] (
-    [PROJECT_ID] INT PRIMARY KEY,
-    [HEEFT_PROJECTACTIVITEIT_ID] INT,
-    [HEEFT_PROJECTLOCATIE_ID] INT,
-    [NAAM] VARCHAR(200),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [kp_vrzk_prjctlct] (
+    [kp_vrzk_prjctlct_id] INT PRIMARY KEY,
+    [verzoek_id] INT,
+    [projectlocatie_id] INT
 );
 
-CREATE TABLE [VERZOEK] (
-    [VERZOEK_ID] INT PRIMARY KEY,
-    [AKKOORDVERKLARING] BIT,
-    [AMBTSHALVE] BIT,
-    [BETREFT_EERDER_VERZOEK_VERZOEK_ID] INT,
-    [BETREFT_PROJECT_ID] INT,
-    [BEVAT_SPECIFICATIE_ID] INT,
-    [DATUMINDIENING] DATE,
-    [DOEL] VARCHAR(255),
-    [HEEFT_BIJLAGEN_DOCUMENT_ID] INT,
-    [NAAM] VARCHAR(200),
-    [REFERENTIEAANVRAGER] VARCHAR(200),
-    [TOELICHTINGLATERAANTELEVERENINFORMATIE] NVARCHAR(MAX),
-    [TOELICHTINGNIETAANTELEVERENINFORMATIE] NVARCHAR(MAX),
-    [TOELICHTINGVERZOEK] NVARCHAR(MAX),
-    [TYPE] VARCHAR(255),
-    [VERZOEKNUMMER] VARCHAR(80),
-    [VOLGNUMMER] VARCHAR(80)
+CREATE TABLE [projectactiviteit] (
+    [projectactiviteit_id] INT PRIMARY KEY,
+    [heeft_betrekking_op_document_id] INT,
+    [heeft_project_id] INT,
+    [uitgevoerd_op_projectlocatie_id] INT
 );
 
-CREATE TABLE [KP_VRZK_PRJCTLCT] (
-    [KP_VRZK_PRJCTLCT_ID] INT PRIMARY KEY,
-    [VERZOEK_ID] INT,
-    [PROJECTLOCATIE_ID] INT
+CREATE TABLE [kp_vrzk_prjctctvtt] (
+    [kp_vrzk_prjctctvtt_id] INT PRIMARY KEY,
+    [verzoek_id] INT,
+    [projectactiviteit_id] INT
 );
 
-CREATE TABLE [KP_VRZK_PRJCTCTVTT] (
-    [KP_VRZK_PRJCTCTVTT_ID] INT PRIMARY KEY,
-    [VERZOEK_ID] INT,
-    [PROJECTACTIVITEIT_ID] INT
+CREATE TABLE [specificatie] (
+    [specificatie_id] INT PRIMARY KEY,
+    [antwoord] NVARCHAR(200),
+    [bevat_verzoek_id] INT,
+    [gedefinieerd_door_projectactiviteit_id] INT,
+    [groepering] NVARCHAR(200),
+    [publiceerbaar] BIT,
+    [vraag_classificatie] NVARCHAR(255),
+    [vraag_id] NVARCHAR(80),
+    [vraagreferentie] NVARCHAR(200),
+    [vraagtekst] NVARCHAR(MAX)
 );
 
-ALTER TABLE [KP_VRZK_PRJCTLCT] ADD CONSTRAINT FK_KP_VRZK_PRJCTLCT_1 FOREIGN KEY ([VERZOEK_ID]) REFERENCES [VERZOEK] ([VERZOEK_ID]);
--- VERZOEK (many-to-many junction, Connector_ID: 112)
+ALTER TABLE [kp_vrzk_prjctlct] ADD CONSTRAINT fk_kp_vrzk_prjctlct_1 FOREIGN KEY ([verzoek_id]) REFERENCES [verzoek] ([verzoek_id]);
+-- verzoek (many-to-many junction, Connector_ID: 10890)
 
-ALTER TABLE [KP_VRZK_PRJCTLCT] ADD CONSTRAINT FK_KP_VRZK_PRJCTLCT_2 FOREIGN KEY ([PROJECTLOCATIE_ID]) REFERENCES [PROJECTLOCATIE] ([PROJECTLOCATIE_ID]);
--- PROJECTLOCATIE (many-to-many junction, Connector_ID: 112)
+ALTER TABLE [kp_vrzk_prjctlct] ADD CONSTRAINT fk_kp_vrzk_prjctlct_2 FOREIGN KEY ([projectlocatie_id]) REFERENCES [projectlocatie] ([projectlocatie_id]);
+-- projectlocatie (many-to-many junction, Connector_ID: 10890)
 
-ALTER TABLE [KP_VRZK_PRJCTCTVTT] ADD CONSTRAINT FK_KP_VRZK_PRJCTCTVTT_1 FOREIGN KEY ([VERZOEK_ID]) REFERENCES [VERZOEK] ([VERZOEK_ID]);
--- VERZOEK (many-to-many junction, Connector_ID: 698)
+ALTER TABLE [kp_vrzk_prjctctvtt] ADD CONSTRAINT fk_kp_vrzk_prjctctvtt_1 FOREIGN KEY ([verzoek_id]) REFERENCES [verzoek] ([verzoek_id]);
+-- verzoek (many-to-many junction, Connector_ID: 11486)
 
-ALTER TABLE [KP_VRZK_PRJCTCTVTT] ADD CONSTRAINT FK_KP_VRZK_PRJCTCTVTT_2 FOREIGN KEY ([PROJECTACTIVITEIT_ID]) REFERENCES [PROJECTACTIVITEIT] ([PROJECTACTIVITEIT_ID]);
--- PROJECTACTIVITEIT (many-to-many junction, Connector_ID: 698)
+ALTER TABLE [kp_vrzk_prjctctvtt] ADD CONSTRAINT fk_kp_vrzk_prjctctvtt_2 FOREIGN KEY ([projectactiviteit_id]) REFERENCES [projectactiviteit] ([projectactiviteit_id]);
+-- projectactiviteit (many-to-many junction, Connector_ID: 11486)
 
-ALTER TABLE [PROJECTACTIVITEIT] ADD CONSTRAINT FK_PROJECTACTIVITEIT_HEEFT_BETREKKING_OP FOREIGN KEY ([HEEFT_BETREKKING_OP_DOCUMENT_ID]) REFERENCES [DOCUMENT] ([DOCUMENT_ID]);
--- HEEFT_BETREKKING_OP (None to None, Connector_ID: 100)
+ALTER TABLE [projectactiviteit] ADD CONSTRAINT fk_projectactiviteit_heeft_betrekking_op FOREIGN KEY ([heeft_betrekking_op_document_id]) REFERENCES [document] ([document_id]);
+-- heeft_betrekking_op (None to None, Connector_ID: 10879)
 
-ALTER TABLE [VERZOEK] ADD CONSTRAINT FK_VERZOEK_HEEFT_BIJLAGEN FOREIGN KEY ([HEEFT_BIJLAGEN_DOCUMENT_ID]) REFERENCES [DOCUMENT] ([DOCUMENT_ID]);
--- HEEFT_BIJLAGEN (None to None, Connector_ID: 113)
+ALTER TABLE [document] ADD CONSTRAINT fk_document_heeft_bijlagen FOREIGN KEY ([heeft_bijlagen_verzoek_id]) REFERENCES [verzoek] ([verzoek_id]);
+-- heeft_bijlagen (0..1 to 0..*, Connector_ID: 10891)
 
-ALTER TABLE [VERZOEK] ADD CONSTRAINT FK_VERZOEK_BETREFT_EERDER_VERZOEK FOREIGN KEY ([BETREFT_EERDER_VERZOEK_VERZOEK_ID]) REFERENCES [VERZOEK] ([VERZOEK_ID]);
--- BETREFT_EERDER_VERZOEK (0..1 to 0..*, Connector_ID: 690)
+ALTER TABLE [verzoek] ADD CONSTRAINT fk_verzoek_betreft_eerder_verzoek FOREIGN KEY ([betreft_eerder_verzoek_verzoek_id]) REFERENCES [verzoek] ([verzoek_id]);
+-- betreft_eerder_verzoek (0..1 to 0..*, Connector_ID: 11478)
 
-ALTER TABLE [VERZOEK] ADD CONSTRAINT FK_VERZOEK_BEVAT FOREIGN KEY ([BEVAT_SPECIFICATIE_ID]) REFERENCES [SPECIFICATIE] ([SPECIFICATIE_ID]);
--- BEVAT (1 to 0..*, Connector_ID: 696)
+ALTER TABLE [specificatie] ADD CONSTRAINT fk_specificatie_bevat FOREIGN KEY ([bevat_verzoek_id]) REFERENCES [verzoek] ([verzoek_id]);
+-- bevat (1 to 0..*, Connector_ID: 11484)
 
-ALTER TABLE [SPECIFICATIE] ADD CONSTRAINT FK_SPECIFICATIE_GEDEFINIEERD_DOOR FOREIGN KEY ([GEDEFINIEERD_DOOR_PROJECTACTIVITEIT_ID]) REFERENCES [PROJECTACTIVITEIT] ([PROJECTACTIVITEIT_ID]);
--- GEDEFINIEERD_DOOR (1..* to 0..1, Connector_ID: 699)
+ALTER TABLE [specificatie] ADD CONSTRAINT fk_specificatie_gedefinieerd_door FOREIGN KEY ([gedefinieerd_door_projectactiviteit_id]) REFERENCES [projectactiviteit] ([projectactiviteit_id]);
+-- gedefinieerd_door (1..* to 0..1, Connector_ID: 11487)
 
-ALTER TABLE [PROJECTACTIVITEIT] ADD CONSTRAINT FK_PROJECTACTIVITEIT_UITGEVOERD_OP FOREIGN KEY ([UITGEVOERD_OP_PROJECTLOCATIE_ID]) REFERENCES [PROJECTLOCATIE] ([PROJECTLOCATIE_ID]);
--- UITGEVOERD_OP (1..* to 1, Connector_ID: 700)
+ALTER TABLE [projectactiviteit] ADD CONSTRAINT fk_projectactiviteit_uitgevoerd_op FOREIGN KEY ([uitgevoerd_op_projectlocatie_id]) REFERENCES [projectlocatie] ([projectlocatie_id]);
+-- uitgevoerd_op (1..* to 1, Connector_ID: 11488)
 
-ALTER TABLE [VERZOEK] ADD CONSTRAINT FK_VERZOEK_BETREFT FOREIGN KEY ([BETREFT_PROJECT_ID]) REFERENCES [PROJECT] ([PROJECT_ID]);
--- BETREFT (1..* to 1.., Connector_ID: 701)
+ALTER TABLE [verzoek] ADD CONSTRAINT fk_verzoek_betreft FOREIGN KEY ([betreft_project_id]) REFERENCES [project] ([project_id]);
+-- betreft (1..* to 1.., Connector_ID: 11489)
 
-ALTER TABLE [PROJECT] ADD CONSTRAINT FK_PROJECT_HEEFT FOREIGN KEY ([HEEFT_PROJECTACTIVITEIT_ID]) REFERENCES [PROJECTACTIVITEIT] ([PROJECTACTIVITEIT_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 703)
+ALTER TABLE [projectactiviteit] ADD CONSTRAINT fk_projectactiviteit_heeft FOREIGN KEY ([heeft_project_id]) REFERENCES [project] ([project_id]);
+-- heeft (1 to 0..*, Connector_ID: 11491)
 
-ALTER TABLE [PROJECT] ADD CONSTRAINT FK_PROJECT_HEEFT_2 FOREIGN KEY ([HEEFT_PROJECTLOCATIE_ID]) REFERENCES [PROJECTLOCATIE] ([PROJECTLOCATIE_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 704)
+ALTER TABLE [projectlocatie] ADD CONSTRAINT fk_projectlocatie_heeft FOREIGN KEY ([heeft_project_id]) REFERENCES [project] ([project_id]);
+-- heeft (1 to 0..*, Connector_ID: 11492)
 

@@ -1,347 +1,347 @@
-CREATE TABLE RENTEVORDERING (
-    VORDERING_ID INTEGER PRIMARY KEY,
-    RENTEVORDERING_IS_GERELATEERD_AAN_VORDERING_VORDERING_ID INTEGER
+CREATE TABLE aflossing (
+    aflossing_id INTEGER PRIMARY KEY,
+    aflossingskenmerk TEXT,
+    bedrag DECIMAL(10,2),
+    boekingsdatum DATE,
+    ontvangstdatum DATE
 );
 
-CREATE TABLE VERREKENING (
-    VORDERING_ID INTEGER PRIMARY KEY
+CREATE TABLE aflossingsafspraak (
+    aflossingsafspraak_id INTEGER PRIMARY KEY,
+    aflossingsafspraak_bevat_aflossing_aflossing_id INTEGER,
+    bedrag DECIMAL(10,2),
+    einddatum DATE,
+    indicatie_inclusief_vakantiegeld VARCHAR(255),
+    periodiek VARCHAR(255),
+    startdatum DATE
 );
 
-CREATE TABLE KREDIETHYPOTHEEKVORDERING (
-    VORDERING_ID INTEGER PRIMARY KEY
+CREATE TABLE aflossingsplan (
+    aflossingsplan_id INTEGER PRIMARY KEY,
+    aflossingskenmerk TEXT,
+    aflossingsplan_ondergaat_uitstel_aflossing_uitstel_aflossing_id INTEGER,
+    bevat_aflossingsafspraak_id INTEGER,
+    einddatum DATE,
+    is_gebaseerd_op_invorderingsbasis_id INTEGER,
+    startdatum DATE
 );
 
-CREATE TABLE AFLOSSINGSAFSPRAAK (
-    AFLOSSINGSAFSPRAAK_ID INTEGER PRIMARY KEY,
-    AFLOSSINGSAFSPRAAK_BETREFT_VORDERING_VORDERING_ID INTEGER,
-    AFLOSSINGSAFSPRAAK_BEVAT_AFLOSSING_AFLOSSING_ID INTEGER,
-    BEDRAG DECIMAL(10,2),
-    EINDDATUM DATE,
-    INDICATIE_INCLUSIEF_VAKANTIEGELD VARCHAR(255),
-    PERIODIEK VARCHAR(255),
-    STARTDATUM DATE
+CREATE TABLE afschrijving (
+    afschrijving_id INTEGER PRIMARY KEY,
+    aanmaakdatum DATE,
+    reden_afschrijving TEXT
 );
 
-CREATE TABLE LEENBIJSTANDVORDERING (
-    VORDERING_ID INTEGER PRIMARY KEY
+CREATE TABLE betaalcomponent (
+    betaalcomponent_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    boekingsdatum DATE
 );
 
-CREATE TABLE LOONBESLAGAFSPRAAK (
-    AFLOSSINGSAFSPRAAK_ID INTEGER PRIMARY KEY
+CREATE TABLE boetevordering (
+    vordering_id INTEGER PRIMARY KEY,
+    is_gerelateerd_aan_verwijtbare_vordering_id INTEGER
 );
 
-CREATE TABLE INVORDERINGSBASIS (
-    INVORDERINGSBASIS_ID INTEGER PRIMARY KEY,
-    AFLOSSINGSCAPACITEIT VARCHAR(255),
-    BESLAGVRIJE_VOET VARCHAR(255),
-    INVORDERINGSMOGELIJKHEID VARCHAR(255),
-    TYPE_INVORDERINGSMOGELIJKHEID VARCHAR(255),
-    VASTSTELDATUM_AFLOSSINGSCAPACITEIT DATE,
-    VASTSTELDATUM_BESLAGVRIJE_VOET DATE,
-    VASTSTELDATUM_INVORDERINGSMOGELIJKHEID DATE
+CREATE TABLE conservatoir_beslag (
+    conservatoir_beslag_id INTEGER PRIMARY KEY,
+    aanvraagdatum DATE,
+    toestemmingsdatum DATE
 );
 
-CREATE TABLE CONSERVATOIR_BESLAG (
-    CONSERVATOIR_BESLAG_ID INTEGER PRIMARY KEY,
-    AANVRAAGDATUM DATE,
-    TOESTEMMINGSDATUM DATE
+CREATE TABLE correctie (
+    correctie_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    boekingsdatum DATE,
+    reden VARCHAR(255)
 );
 
-CREATE TABLE DEBITEUR (
-    DEBITEUR_ID INTEGER PRIMARY KEY,
-    DEBITEUR_HEEFT_AANGEGAAN_LEENBIJSTAND_LEENBIJSTAND_ID INTEGER,
-    DEBITEUR_HEEFT_AFGESLOTEN_KREDIETHYPOTHEEK_KREDIETHYPOTHEEK_ID INTEGER,
-    DEBITEUR_HEEFT_INVORDERINGSBASIS_INVORDERINGSBASIS_ID INTEGER,
-    DEBITEUR_HEEFT_VORDERING_VORDERING_ID INTEGER,
-    EIGEN_KENMERK VARCHAR(255),
-    HEEFT_AFLOSSINGSPLAN_ID INTEGER,
-    OPVOERDATUM DATE,
-    SOORT_DEBITEUR VARCHAR(255)
+CREATE TABLE debiteur (
+    debiteur_id INTEGER PRIMARY KEY,
+    debiteur_heeft_aangegaan_leenbijstand_leenbijstand_id INTEGER,
+    debiteur_heeft_afgesloten_krediethypotheek_krediethypotheek_id INTEGER,
+    debiteur_heeft_invorderingsbasis_invorderingsbasis_id INTEGER,
+    debiteur_heeft_vordering_vordering_id INTEGER,
+    eigen_kenmerk TEXT,
+    heeft_aflossingsplan_id INTEGER,
+    opvoerdatum DATE,
+    soort_debiteur VARCHAR(255)
 );
 
-CREATE TABLE VERMINDERING_TERUGVORDERING (
-    VERMINDERING_TERUGVORDERING_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    BOEKINGSDATUM DATE,
-    MOTIVATIE_VERMINDERING VARCHAR(255),
-    VASTSTELDATUM DATE,
-    VERMINDERINGTYPE VARCHAR(255)
+CREATE TABLE incassokostenvordering (
+    vordering_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE AFLOSSINGSPLAN (
-    AFLOSSINGSPLAN_ID INTEGER PRIMARY KEY,
-    AFLOSSINGSKENMERK VARCHAR(255),
-    AFLOSSINGSPLAN_ONDERGAAT_UITSTEL_AFLOSSING_UITSTEL_AFLOSSING_ID INTEGER,
-    BEVAT_AFLOSSINGSAFSPRAAK_ID INTEGER,
-    EINDDATUM DATE,
-    IS_GEBASEERD_OP_INVORDERINGSBASIS_ID INTEGER,
-    STARTDATUM DATE
+CREATE TABLE interventie (
+    interventie_id INTEGER PRIMARY KEY,
+    beslisdatum DATE,
+    ingangsdatum DATE,
+    initieert_interventieverzoek_id INTEGER,
+    interventietype VARCHAR(255)
 );
 
-CREATE TABLE KREDIETHYPOTHEEK (
-    KREDIETHYPOTHEEK_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    IS_ORIGINE_VAN_KREDIETHYPOTHEEKVORDERING_ID INTEGER,
-    VESTIGINGSDATUM DATE
+CREATE TABLE interventieverzoek (
+    interventieverzoek_id INTEGER PRIMARY KEY,
+    verzoekdatum DATE
 );
 
-CREATE TABLE BETAALCOMPONENT (
-    BETAALCOMPONENT_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    BOEKINGSDATUM DATE
+CREATE TABLE invorderingsbasis (
+    invorderingsbasis_id INTEGER PRIMARY KEY,
+    aflossingscapaciteit DECIMAL(10,2),
+    beslagvrije_voet DECIMAL(10,2),
+    invorderingsmogelijkheid VARCHAR(255),
+    type_invorderingsmogelijkheid VARCHAR(255),
+    vaststeldatum_aflossingscapaciteit DATE,
+    vaststeldatum_beslagvrije_voet DATE,
+    vaststeldatum_invorderingsmogelijkheid DATE
 );
 
-CREATE TABLE LEENBIJSTAND (
-    LEENBIJSTAND_ID INTEGER PRIMARY KEY,
-    AFLOSSINGSKENMERK VARCHAR(255),
-    BEDRAG DECIMAL(10,2),
-    BOEKINGSDATUM DATE,
-    IS_ORIGINE_VAN_LEENBIJSTANDVORDERING_ID INTEGER,
-    ONTVANGSTDATUM DATE
+CREATE TABLE kp_intrvntvrzk_aflssngsfsprk (
+    kp_intrvntvrzk_aflssngsfsprk_id INTEGER PRIMARY KEY,
+    interventieverzoek_id INTEGER,
+    aflossingsafspraak_id INTEGER
 );
 
-CREATE TABLE UITSTEL_AFLOSSING (
-    UITSTEL_AFLOSSING_ID INTEGER PRIMARY KEY,
-    AANMAAKDATUM DATE,
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE,
-    REDEN_UITSTEL VARCHAR(255)
+CREATE TABLE krediethypotheek (
+    krediethypotheek_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    is_origine_van_krediethypotheekvordering_id INTEGER,
+    vestigingsdatum DATE
 );
 
-CREATE TABLE INCASSOKOSTENVORDERING (
-    VORDERING_ID INTEGER PRIMARY KEY,
-    INCASSOKOSTENVORDERING_IS_GERELATEERD_AAN_VORDERING_VORDERING_ID INTEGER
+CREATE TABLE krediethypotheekvordering (
+    vordering_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE RESTITUTIE (
-    RESTITUTIE_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    BETAALDATUM DATE,
-    BOEKINGSDATUM DATE
+CREATE TABLE kwijtschelding (
+    kwijtschelding_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    boekingsdatum DATE,
+    reden VARCHAR(255)
 );
 
-CREATE TABLE INTERVENTIEVERZOEK (
-    INTERVENTIEVERZOEK_ID INTEGER PRIMARY KEY,
-    INITIEERT_INTERVENTIE_ID INTEGER,
-    VERZOEKDATUM DATE
+CREATE TABLE leenbijstand (
+    leenbijstand_id INTEGER PRIMARY KEY,
+    aflossingskenmerk TEXT,
+    bedrag DECIMAL(10,2),
+    boekingsdatum DATE,
+    is_origine_van_leenbijstandvordering_id INTEGER,
+    ontvangstdatum DATE
 );
 
-CREATE TABLE INTERVENTIE (
-    INTERVENTIE_ID INTEGER PRIMARY KEY,
-    BESLISDATUM DATE,
-    INGANGSDATUM DATE,
-    INTERVENTIETYPE VARCHAR(255)
+CREATE TABLE leenbijstandvordering (
+    vordering_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE VERWIJTBARE_VORDERING (
-    VORDERING_ID INTEGER PRIMARY KEY
+CREATE TABLE loonbeslagafspraak (
+    aflossingsafspraak_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE RECHTMAAND (
-    RECHTMAAND_ID INTEGER PRIMARY KEY,
-    BOEKJAAR VARCHAR(255),
-    JAAR VARCHAR(255),
-    MAAND VARCHAR(255),
-    RECHTMAAND_BEVAT_BETAALCOMPONENT_BETAALCOMPONENT_ID INTEGER
+CREATE TABLE rechtmaand (
+    rechtmaand_id INTEGER PRIMARY KEY,
+    boekjaar INTEGER,
+    jaar INTEGER,
+    maand INTEGER,
+    rechtmaand_bevat_betaalcomponent_betaalcomponent_id INTEGER
 );
 
-CREATE TABLE BOETEVORDERING (
-    VORDERING_ID INTEGER PRIMARY KEY,
-    IS_GERELATEERD_AAN_VERWIJTBARE_VORDERING_ID INTEGER
+CREATE TABLE rentevordering (
+    vordering_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE CORRECTIE (
-    CORRECTIE_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    BOEKINGSDATUM DATE,
-    REDEN VARCHAR(255)
+CREATE TABLE restitutie (
+    restitutie_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    betaaldatum DATE,
+    boekingsdatum DATE
 );
 
-CREATE TABLE VORDERING (
-    VORDERING_ID INTEGER PRIMARY KEY,
-    CATEGORIE VARCHAR(255),
-    FISCAAL VARCHAR(255),
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE,
-    PRIOTYPE VARCHAR(255),
-    REGELING VARCHAR(255),
-    STUITINGSVOORTGANGSINDICATOR VARCHAR(255),
-    SUBCATEGORIE VARCHAR(255),
-    TITEL VARCHAR(255),
-    VASTSTELDATUM_TERUGVORDERING DATE,
-    VERJARINGSDATUM DATE,
-    VERWERKINGSSTATUS VARCHAR(255),
-    VORDERING_BEVAT_AFLOSSING_AFLOSSING_ID INTEGER,
-    VORDERING_BEVAT_AFSCHRIJVING_AFSCHRIJVING_ID INTEGER,
-    VORDERING_BEVAT_CORRECTIE_CORRECTIE_ID INTEGER,
-    VORDERING_BEVAT_KWIJTSCHELDING_KWIJTSCHELDING_ID INTEGER,
-    VORDERING_BEVAT_RESTITUTIE_RESTITUTIE_ID INTEGER,
-    VORDERING_BEVAT_VERMINDERING_TERUGVORDERING_VERMINDERING_TERUGVORDERING_ID INTEGER,
-    VORDERING_BEVAT_VORDERINGSCOMPONENT_VORDERINGSCOMPONENT_ID INTEGER,
-    VORDERING_IS_GERELATEERD_AAN_CONSERVATOIR_BESLAG_CONSERVATOIR_BESLAG_ID INTEGER
+CREATE TABLE terugvorderingsverzoek (
+    terugvorderingsverzoek_id INTEGER PRIMARY KEY,
+    aanmaakdatum DATE,
+    behandelstatus_verzoek VARCHAR(255),
+    categorie VARCHAR(255),
+    fiscaal VARCHAR(255),
+    leidt_tot_vordering_id INTEGER,
+    periode_einddatum DATE,
+    periode_startdatum DATE,
+    priotype TEXT,
+    regeling VARCHAR(255),
+    subcategorie VARCHAR(255),
+    terugvorderingsverzoek_bevat_rechtmaand_rechtmaand_id INTEGER
 );
 
-CREATE TABLE AFLOSSING (
-    AFLOSSING_ID INTEGER PRIMARY KEY,
-    AFLOSSINGSKENMERK VARCHAR(255),
-    BEDRAG DECIMAL(10,2),
-    BOEKINGSDATUM DATE,
-    ONTVANGSTDATUM DATE
+CREATE TABLE uitstel_aflossing (
+    uitstel_aflossing_id INTEGER PRIMARY KEY,
+    aanmaakdatum DATE,
+    periode_einddatum DATE,
+    periode_startdatum DATE,
+    reden_uitstel VARCHAR(255)
 );
 
-CREATE TABLE VORDERINGSCOMPONENT (
-    VORDERINGSCOMPONENT_ID INTEGER PRIMARY KEY,
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE,
-    PRIOTYPE DATE,
-    VORDERINGSCOMPONENT_BEVAT_RECHTMAAND_RECHTMAAND_ID INTEGER
+CREATE TABLE vermindering_terugvordering (
+    vermindering_terugvordering_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    boekingsdatum DATE,
+    motivatie_vermindering TEXT,
+    vaststeldatum DATE,
+    verminderingtype TEXT
 );
 
-CREATE TABLE KP_INTRVNTVRZK_AFLSSNGSFSPRK (
-    KP_INTRVNTVRZK_AFLSSNGSFSPRK_ID INTEGER PRIMARY KEY,
-    INTERVENTIEVERZOEK_ID INTEGER,
-    AFLOSSINGSAFSPRAAK_ID INTEGER
+CREATE TABLE verrekening (
+    vordering_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE TERUGVORDERINGSVERZOEK (
-    TERUGVORDERINGSVERZOEK_ID INTEGER PRIMARY KEY,
-    AANMAAKDATUM DATE,
-    BEHANDELSTATUS_VERZOEK VARCHAR(255),
-    CATEGORIE VARCHAR(255),
-    FISCAAL VARCHAR(255),
-    LEIDT_TOT_VORDERING_ID INTEGER,
-    PERIODE_EINDDATUM DATE,
-    PERIODE_STARTDATUM DATE,
-    PRIOTYPE DATE,
-    REGELING VARCHAR(255),
-    SUBCATEGORIE VARCHAR(255),
-    TERUGVORDERINGSVERZOEK_BEVAT_RECHTMAAND_RECHTMAAND_ID INTEGER
+CREATE TABLE verwijtbare_vordering (
+    vordering_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE KWIJTSCHELDING (
-    KWIJTSCHELDING_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    BOEKINGSDATUM DATE,
-    REDEN VARCHAR(255)
+CREATE TABLE vordering (
+    vordering_id INTEGER PRIMARY KEY,
+    aflossingsafspraak_betreft_vordering_aflossingsafspraak_id INTEGER,
+    categorie VARCHAR(255),
+    fiscaal VARCHAR(255),
+    incsskstnvrdrng_is_gerelateerd_aan_vordering_incsskstnvrdrng_id INTEGER,
+    periode_einddatum DATE,
+    periode_startdatum DATE,
+    priotype TEXT,
+    regeling VARCHAR(255),
+    rentevordering_is_gerelateerd_aan_vordering_rentevordering_id INTEGER,
+    stuitingsvoortgangsindicator TEXT,
+    subcategorie VARCHAR(255),
+    titel VARCHAR(255),
+    vaststeldatum_terugvordering DATE,
+    verjaringsdatum DATE,
+    verwerkingsstatus VARCHAR(255),
+    vordering_bevat_aflossing_aflossing_id INTEGER,
+    vordering_bevat_afschrijving_afschrijving_id INTEGER,
+    vordering_bevat_correctie_correctie_id INTEGER,
+    vordering_bevat_kwijtschelding_kwijtschelding_id INTEGER,
+    vordering_bevat_restitutie_restitutie_id INTEGER,
+    vordering_bevat_vrmndrng_trgvrdrng_vermindering_trgvrdrng_id INTEGER,
+    vordering_bevat_vorderingscomponent_vorderingscomponent_id INTEGER,
+    vordering_is_gerelateerd_aan_cnsrvtr_beslag_cnsrvtr_beslag_id INTEGER
 );
 
-CREATE TABLE AFSCHRIJVING (
-    AFSCHRIJVING_ID INTEGER PRIMARY KEY,
-    AANMAAKDATUM DATE,
-    REDEN_AFSCHRIJVING VARCHAR(255)
+CREATE TABLE vorderingscomponent (
+    vorderingscomponent_id INTEGER PRIMARY KEY,
+    periode_einddatum DATE,
+    periode_startdatum DATE,
+    priotype TEXT,
+    vorderingscomponent_bevat_rechtmaand_rechtmaand_id INTEGER
 );
 
-ALTER TABLE BOETEVORDERING ADD CONSTRAINT FK_BOETEVORDERING_GEN_VORDERING FOREIGN KEY (VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- Generalization to VORDERING
+ALTER TABLE boetevordering ADD CONSTRAINT fk_boetevordering_gen_vordering FOREIGN KEY (vordering_id) REFERENCES vordering (vordering_id);
+-- Generalization to vordering
 
-ALTER TABLE INCASSOKOSTENVORDERING ADD CONSTRAINT FK_INCASSOKOSTENVORDERING_GEN_VORDERING FOREIGN KEY (VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- Generalization to VORDERING
+ALTER TABLE incassokostenvordering ADD CONSTRAINT fk_incassokostenvordering_gen_vordering FOREIGN KEY (vordering_id) REFERENCES vordering (vordering_id);
+-- Generalization to vordering
 
-ALTER TABLE KREDIETHYPOTHEEKVORDERING ADD CONSTRAINT FK_KREDIETHYPOTHEEKVORDERING_GEN_VORDERING FOREIGN KEY (VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- Generalization to VORDERING
+ALTER TABLE krediethypotheekvordering ADD CONSTRAINT fk_krediethypotheekvordering_gen_vordering FOREIGN KEY (vordering_id) REFERENCES vordering (vordering_id);
+-- Generalization to vordering
 
-ALTER TABLE LEENBIJSTANDVORDERING ADD CONSTRAINT FK_LEENBIJSTANDVORDERING_GEN_VORDERING FOREIGN KEY (VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- Generalization to VORDERING
+ALTER TABLE leenbijstandvordering ADD CONSTRAINT fk_leenbijstandvordering_gen_vordering FOREIGN KEY (vordering_id) REFERENCES vordering (vordering_id);
+-- Generalization to vordering
 
-ALTER TABLE LOONBESLAGAFSPRAAK ADD CONSTRAINT FK_LOONBESLAGAFSPRAAK_GEN_AFLOSSINGSAFSPRAAK FOREIGN KEY (AFLOSSINGSAFSPRAAK_ID) REFERENCES AFLOSSINGSAFSPRAAK (AFLOSSINGSAFSPRAAK_ID);
--- Generalization to AFLOSSINGSAFSPRAAK
+ALTER TABLE loonbeslagafspraak ADD CONSTRAINT fk_loonbeslagafspraak_gen_aflossingsafspraak FOREIGN KEY (aflossingsafspraak_id) REFERENCES aflossingsafspraak (aflossingsafspraak_id);
+-- Generalization to aflossingsafspraak
 
-ALTER TABLE RENTEVORDERING ADD CONSTRAINT FK_RENTEVORDERING_GEN_VORDERING FOREIGN KEY (VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- Generalization to VORDERING
+ALTER TABLE rentevordering ADD CONSTRAINT fk_rentevordering_gen_vordering FOREIGN KEY (vordering_id) REFERENCES vordering (vordering_id);
+-- Generalization to vordering
 
-ALTER TABLE VERREKENING ADD CONSTRAINT FK_VERREKENING_GEN_VORDERING FOREIGN KEY (VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- Generalization to VORDERING
+ALTER TABLE verrekening ADD CONSTRAINT fk_verrekening_gen_vordering FOREIGN KEY (vordering_id) REFERENCES vordering (vordering_id);
+-- Generalization to vordering
 
-ALTER TABLE VERWIJTBARE_VORDERING ADD CONSTRAINT FK_VERWIJTBARE_VORDERING_GEN_VORDERING FOREIGN KEY (VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- Generalization to VORDERING
+ALTER TABLE verwijtbare_vordering ADD CONSTRAINT fk_verwijtbare_vordering_gen_vordering FOREIGN KEY (vordering_id) REFERENCES vordering (vordering_id);
+-- Generalization to vordering
 
-ALTER TABLE KP_INTRVNTVRZK_AFLSSNGSFSPRK ADD CONSTRAINT FK_KP_INTRVNTVRZK_AFLSSNGSFSPRK_1 FOREIGN KEY (INTERVENTIEVERZOEK_ID) REFERENCES INTERVENTIEVERZOEK (INTERVENTIEVERZOEK_ID);
--- INTERVENTIEVERZOEK (many-to-many junction, Connector_ID: 1667)
+ALTER TABLE kp_intrvntvrzk_aflssngsfsprk ADD CONSTRAINT fk_kp_intrvntvrzk_aflssngsfsprk_1 FOREIGN KEY (interventieverzoek_id) REFERENCES interventieverzoek (interventieverzoek_id);
+-- interventieverzoek (many-to-many junction, Connector_ID: 11840)
 
-ALTER TABLE KP_INTRVNTVRZK_AFLSSNGSFSPRK ADD CONSTRAINT FK_KP_INTRVNTVRZK_AFLSSNGSFSPRK_2 FOREIGN KEY (AFLOSSINGSAFSPRAAK_ID) REFERENCES AFLOSSINGSAFSPRAAK (AFLOSSINGSAFSPRAAK_ID);
--- AFLOSSINGSAFSPRAAK (many-to-many junction, Connector_ID: 1667)
+ALTER TABLE kp_intrvntvrzk_aflssngsfsprk ADD CONSTRAINT fk_kp_intrvntvrzk_aflssngsfsprk_2 FOREIGN KEY (aflossingsafspraak_id) REFERENCES aflossingsafspraak (aflossingsafspraak_id);
+-- aflossingsafspraak (many-to-many junction, Connector_ID: 11840)
 
-ALTER TABLE VORDERING ADD CONSTRAINT FK_VORDERING_VORDERING_BEVAT_VORDERINGSCOMPONENT FOREIGN KEY (VORDERING_BEVAT_VORDERINGSCOMPONENT_VORDERINGSCOMPONENT_ID) REFERENCES VORDERINGSCOMPONENT (VORDERINGSCOMPONENT_ID);
--- VORDERING_BEVAT_VORDERINGSCOMPONENT (0..* to 0..1, Connector_ID: 1632)
+ALTER TABLE vordering ADD CONSTRAINT fk_vordering_vordering_bevat_vorderingscomponent FOREIGN KEY (vordering_bevat_vorderingscomponent_vorderingscomponent_id) REFERENCES vorderingscomponent (vorderingscomponent_id);
+-- vordering_bevat_vorderingscomponent (0..* to 0..1, Connector_ID: 11805)
 
-ALTER TABLE VORDERING ADD CONSTRAINT FK_VORDERING_VORDERING_BEVAT_VERMINDERING_TERUGVORDERING FOREIGN KEY (VORDERING_BEVAT_VERMINDERING_TERUGVORDERING_VERMINDERING_TERUGVORDERING_ID) REFERENCES VERMINDERING_TERUGVORDERING (VERMINDERING_TERUGVORDERING_ID);
--- VORDERING_BEVAT_VERMINDERING_TERUGVORDERING (0..* to 1..1, Connector_ID: 1635)
+ALTER TABLE vordering ADD CONSTRAINT fk_vordering_vordering_bevat_vermindering_terugvordering FOREIGN KEY (vordering_bevat_vrmndrng_trgvrdrng_vermindering_trgvrdrng_id) REFERENCES vermindering_terugvordering (vermindering_terugvordering_id);
+-- vordering_bevat_vermindering_terugvordering (0..* to 1..1, Connector_ID: 11808)
 
-ALTER TABLE TERUGVORDERINGSVERZOEK ADD CONSTRAINT FK_TERUGVORDERINGSVERZOEK_LEIDT_TOT FOREIGN KEY (LEIDT_TOT_VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- LEIDT_TOT (0..1 to 1..1, Connector_ID: 1637)
+ALTER TABLE terugvorderingsverzoek ADD CONSTRAINT fk_terugvorderingsverzoek_leidt_tot FOREIGN KEY (leidt_tot_vordering_id) REFERENCES vordering (vordering_id);
+-- leidt_tot (0..1 to 1..1, Connector_ID: 11810)
 
-ALTER TABLE VORDERING ADD CONSTRAINT FK_VORDERING_VORDERING_BEVAT_RESTITUTIE FOREIGN KEY (VORDERING_BEVAT_RESTITUTIE_RESTITUTIE_ID) REFERENCES RESTITUTIE (RESTITUTIE_ID);
--- VORDERING_BEVAT_RESTITUTIE (0..* to 1..1, Connector_ID: 1638)
+ALTER TABLE vordering ADD CONSTRAINT fk_vordering_vordering_bevat_restitutie FOREIGN KEY (vordering_bevat_restitutie_restitutie_id) REFERENCES restitutie (restitutie_id);
+-- vordering_bevat_restitutie (0..* to 1..1, Connector_ID: 11811)
 
-ALTER TABLE RENTEVORDERING ADD CONSTRAINT FK_RENTEVORDERING_RENTEVORDERING_IS_GERELATEERD_AAN_VORDERING FOREIGN KEY (RENTEVORDERING_IS_GERELATEERD_AAN_VORDERING_VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- RENTEVORDERING_IS_GERELATEERD_AAN_VORDERING (1..1 to 0..*, Connector_ID: 1639)
+ALTER TABLE vordering ADD CONSTRAINT fk_vordering_rentevordering_is_gerelateerd_aan_vordering FOREIGN KEY (rentevordering_is_gerelateerd_aan_vordering_rentevordering_id) REFERENCES rentevordering (vordering_id);
+-- rentevordering_is_gerelateerd_aan_vordering (1..1 to 0..*, Connector_ID: 11812)
 
-ALTER TABLE VORDERINGSCOMPONENT ADD CONSTRAINT FK_VORDERINGSCOMPONENT_VORDERINGSCOMPONENT_BEVAT_RECHTMAAND FOREIGN KEY (VORDERINGSCOMPONENT_BEVAT_RECHTMAAND_RECHTMAAND_ID) REFERENCES RECHTMAAND (RECHTMAAND_ID);
--- VORDERINGSCOMPONENT_BEVAT_RECHTMAAND (0..* to 1..1, Connector_ID: 1641)
+ALTER TABLE vorderingscomponent ADD CONSTRAINT fk_vorderingscomponent_vorderingscomponent_bevat_rechtmaand FOREIGN KEY (vorderingscomponent_bevat_rechtmaand_rechtmaand_id) REFERENCES rechtmaand (rechtmaand_id);
+-- vorderingscomponent_bevat_rechtmaand (0..* to 1..1, Connector_ID: 11814)
 
-ALTER TABLE TERUGVORDERINGSVERZOEK ADD CONSTRAINT FK_TERUGVORDERINGSVERZOEK_TERUGVORDERINGSVERZOEK_BEVAT_RECHTMAAND FOREIGN KEY (TERUGVORDERINGSVERZOEK_BEVAT_RECHTMAAND_RECHTMAAND_ID) REFERENCES RECHTMAAND (RECHTMAAND_ID);
--- TERUGVORDERINGSVERZOEK_BEVAT_RECHTMAAND (0..* to 1..1, Connector_ID: 1642)
+ALTER TABLE terugvorderingsverzoek ADD CONSTRAINT fk_trgvrdrngsvrzk_terugvorderingsverzoek_bevat_rechtmaand FOREIGN KEY (terugvorderingsverzoek_bevat_rechtmaand_rechtmaand_id) REFERENCES rechtmaand (rechtmaand_id);
+-- terugvorderingsverzoek_bevat_rechtmaand (0..* to 1..1, Connector_ID: 11815)
 
-ALTER TABLE LEENBIJSTAND ADD CONSTRAINT FK_LEENBIJSTAND_IS_ORIGINE_VAN FOREIGN KEY (IS_ORIGINE_VAN_LEENBIJSTANDVORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- IS_ORIGINE_VAN (0..* to 1..1, Connector_ID: 1645)
+ALTER TABLE leenbijstand ADD CONSTRAINT fk_leenbijstand_is_origine_van FOREIGN KEY (is_origine_van_leenbijstandvordering_id) REFERENCES leenbijstandvordering (vordering_id);
+-- is_origine_van (0..* to 1..1, Connector_ID: 11818)
 
-ALTER TABLE VORDERING ADD CONSTRAINT FK_VORDERING_VORDERING_BEVAT_KWIJTSCHELDING FOREIGN KEY (VORDERING_BEVAT_KWIJTSCHELDING_KWIJTSCHELDING_ID) REFERENCES KWIJTSCHELDING (KWIJTSCHELDING_ID);
--- VORDERING_BEVAT_KWIJTSCHELDING (0..1 to 1..1, Connector_ID: 1646)
+ALTER TABLE vordering ADD CONSTRAINT fk_vordering_vordering_bevat_kwijtschelding FOREIGN KEY (vordering_bevat_kwijtschelding_kwijtschelding_id) REFERENCES kwijtschelding (kwijtschelding_id);
+-- vordering_bevat_kwijtschelding (0..1 to 1..1, Connector_ID: 11819)
 
-ALTER TABLE KREDIETHYPOTHEEK ADD CONSTRAINT FK_KREDIETHYPOTHEEK_IS_ORIGINE_VAN FOREIGN KEY (IS_ORIGINE_VAN_KREDIETHYPOTHEEKVORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- IS_ORIGINE_VAN (0..* to 1..1, Connector_ID: 1648)
+ALTER TABLE krediethypotheek ADD CONSTRAINT fk_krediethypotheek_is_origine_van FOREIGN KEY (is_origine_van_krediethypotheekvordering_id) REFERENCES krediethypotheekvordering (vordering_id);
+-- is_origine_van (0..* to 1..1, Connector_ID: 11821)
 
-ALTER TABLE INTERVENTIEVERZOEK ADD CONSTRAINT FK_INTERVENTIEVERZOEK_INITIEERT FOREIGN KEY (INITIEERT_INTERVENTIE_ID) REFERENCES INTERVENTIE (INTERVENTIE_ID);
--- INITIEERT (0..1 to 1..*, Connector_ID: 1650)
+ALTER TABLE interventie ADD CONSTRAINT fk_interventie_initieert FOREIGN KEY (initieert_interventieverzoek_id) REFERENCES interventieverzoek (interventieverzoek_id);
+-- initieert (0..1 to 1..*, Connector_ID: 11823)
 
-ALTER TABLE INCASSOKOSTENVORDERING ADD CONSTRAINT FK_INCASSOKOSTENVORDERING_INCASSOKOSTENVORDERING_IS_GERELATEERD_AAN_VORDERING FOREIGN KEY (INCASSOKOSTENVORDERING_IS_GERELATEERD_AAN_VORDERING_VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- INCASSOKOSTENVORDERING_IS_GERELATEERD_AAN_VORDERING (1..1 to 0..*, Connector_ID: 1651)
+ALTER TABLE vordering ADD CONSTRAINT fk_vordering_incsskstnvrdrng_is_gerelateerd_aan_vordering FOREIGN KEY (incsskstnvrdrng_is_gerelateerd_aan_vordering_incsskstnvrdrng_id) REFERENCES incassokostenvordering (vordering_id);
+-- incassokostenvordering_is_gerelateerd_aan_vordering (1..1 to 0..*, Connector_ID: 11824)
 
-ALTER TABLE DEBITEUR ADD CONSTRAINT FK_DEBITEUR_DEBITEUR_HEEFT_AANGEGAAN_LEENBIJSTAND FOREIGN KEY (DEBITEUR_HEEFT_AANGEGAAN_LEENBIJSTAND_LEENBIJSTAND_ID) REFERENCES LEENBIJSTAND (LEENBIJSTAND_ID);
--- DEBITEUR_HEEFT_AANGEGAAN_LEENBIJSTAND (0..* to 1..2, Connector_ID: 1653)
+ALTER TABLE debiteur ADD CONSTRAINT fk_debiteur_debiteur_heeft_aangegaan_leenbijstand FOREIGN KEY (debiteur_heeft_aangegaan_leenbijstand_leenbijstand_id) REFERENCES leenbijstand (leenbijstand_id);
+-- debiteur_heeft_aangegaan_leenbijstand (0..* to 1..2, Connector_ID: 11826)
 
-ALTER TABLE DEBITEUR ADD CONSTRAINT FK_DEBITEUR_DEBITEUR_HEEFT_AFGESLOTEN_KREDIETHYPOTHEEK FOREIGN KEY (DEBITEUR_HEEFT_AFGESLOTEN_KREDIETHYPOTHEEK_KREDIETHYPOTHEEK_ID) REFERENCES KREDIETHYPOTHEEK (KREDIETHYPOTHEEK_ID);
--- DEBITEUR_HEEFT_AFGESLOTEN_KREDIETHYPOTHEEK (0..1 to 1..2, Connector_ID: 1654)
+ALTER TABLE debiteur ADD CONSTRAINT fk_debiteur_debiteur_heeft_afgesloten_krediethypotheek FOREIGN KEY (debiteur_heeft_afgesloten_krediethypotheek_krediethypotheek_id) REFERENCES krediethypotheek (krediethypotheek_id);
+-- debiteur_heeft_afgesloten_krediethypotheek (0..1 to 1..2, Connector_ID: 11827)
 
-ALTER TABLE DEBITEUR ADD CONSTRAINT FK_DEBITEUR_DEBITEUR_HEEFT_VORDERING FOREIGN KEY (DEBITEUR_HEEFT_VORDERING_VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- DEBITEUR_HEEFT_VORDERING (1..* to 1..2, Connector_ID: 1656)
+ALTER TABLE debiteur ADD CONSTRAINT fk_debiteur_debiteur_heeft_vordering FOREIGN KEY (debiteur_heeft_vordering_vordering_id) REFERENCES vordering (vordering_id);
+-- debiteur_heeft_vordering (1..* to 1..2, Connector_ID: 11829)
 
-ALTER TABLE DEBITEUR ADD CONSTRAINT FK_DEBITEUR_DEBITEUR_HEEFT_INVORDERINGSBASIS FOREIGN KEY (DEBITEUR_HEEFT_INVORDERINGSBASIS_INVORDERINGSBASIS_ID) REFERENCES INVORDERINGSBASIS (INVORDERINGSBASIS_ID);
--- DEBITEUR_HEEFT_INVORDERINGSBASIS (1..1 to 1..1, Connector_ID: 1657)
+ALTER TABLE debiteur ADD CONSTRAINT fk_debiteur_debiteur_heeft_invorderingsbasis FOREIGN KEY (debiteur_heeft_invorderingsbasis_invorderingsbasis_id) REFERENCES invorderingsbasis (invorderingsbasis_id);
+-- debiteur_heeft_invorderingsbasis (1..1 to 1..1, Connector_ID: 11830)
 
-ALTER TABLE VORDERING ADD CONSTRAINT FK_VORDERING_VORDERING_BEVAT_CORRECTIE FOREIGN KEY (VORDERING_BEVAT_CORRECTIE_CORRECTIE_ID) REFERENCES CORRECTIE (CORRECTIE_ID);
--- VORDERING_BEVAT_CORRECTIE (0..* to 1..1, Connector_ID: 1658)
+ALTER TABLE vordering ADD CONSTRAINT fk_vordering_vordering_bevat_correctie FOREIGN KEY (vordering_bevat_correctie_correctie_id) REFERENCES correctie (correctie_id);
+-- vordering_bevat_correctie (0..* to 1..1, Connector_ID: 11831)
 
-ALTER TABLE VORDERING ADD CONSTRAINT FK_VORDERING_VORDERING_IS_GERELATEERD_AAN_CONSERVATOIR_BESLAG FOREIGN KEY (VORDERING_IS_GERELATEERD_AAN_CONSERVATOIR_BESLAG_CONSERVATOIR_BESLAG_ID) REFERENCES CONSERVATOIR_BESLAG (CONSERVATOIR_BESLAG_ID);
--- VORDERING_IS_GERELATEERD_AAN_CONSERVATOIR_BESLAG (0..1 to 1..1, Connector_ID: 1659)
+ALTER TABLE vordering ADD CONSTRAINT fk_vordering_vordering_is_gerelateerd_aan_conservatoir_beslag FOREIGN KEY (vordering_is_gerelateerd_aan_cnsrvtr_beslag_cnsrvtr_beslag_id) REFERENCES conservatoir_beslag (conservatoir_beslag_id);
+-- vordering_is_gerelateerd_aan_conservatoir_beslag (0..1 to 1..1, Connector_ID: 11832)
 
-ALTER TABLE BOETEVORDERING ADD CONSTRAINT FK_BOETEVORDERING_IS_GERELATEERD_AAN FOREIGN KEY (IS_GERELATEERD_AAN_VERWIJTBARE_VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- IS_GERELATEERD_AAN (0..1 to 0..1, Connector_ID: 1660)
+ALTER TABLE boetevordering ADD CONSTRAINT fk_boetevordering_is_gerelateerd_aan FOREIGN KEY (is_gerelateerd_aan_verwijtbare_vordering_id) REFERENCES verwijtbare_vordering (vordering_id);
+-- is_gerelateerd_aan (0..1 to 0..1, Connector_ID: 11833)
 
-ALTER TABLE RECHTMAAND ADD CONSTRAINT FK_RECHTMAAND_RECHTMAAND_BEVAT_BETAALCOMPONENT FOREIGN KEY (RECHTMAAND_BEVAT_BETAALCOMPONENT_BETAALCOMPONENT_ID) REFERENCES BETAALCOMPONENT (BETAALCOMPONENT_ID);
--- RECHTMAAND_BEVAT_BETAALCOMPONENT (1..* to 1..1, Connector_ID: 1662)
+ALTER TABLE rechtmaand ADD CONSTRAINT fk_rechtmaand_rechtmaand_bevat_betaalcomponent FOREIGN KEY (rechtmaand_bevat_betaalcomponent_betaalcomponent_id) REFERENCES betaalcomponent (betaalcomponent_id);
+-- rechtmaand_bevat_betaalcomponent (1..* to 1..1, Connector_ID: 11835)
 
-ALTER TABLE VORDERING ADD CONSTRAINT FK_VORDERING_VORDERING_BEVAT_AFSCHRIJVING FOREIGN KEY (VORDERING_BEVAT_AFSCHRIJVING_AFSCHRIJVING_ID) REFERENCES AFSCHRIJVING (AFSCHRIJVING_ID);
--- VORDERING_BEVAT_AFSCHRIJVING (0..1 to 1..1, Connector_ID: 1663)
+ALTER TABLE vordering ADD CONSTRAINT fk_vordering_vordering_bevat_afschrijving FOREIGN KEY (vordering_bevat_afschrijving_afschrijving_id) REFERENCES afschrijving (afschrijving_id);
+-- vordering_bevat_afschrijving (0..1 to 1..1, Connector_ID: 11836)
 
-ALTER TABLE DEBITEUR ADD CONSTRAINT FK_DEBITEUR_HEEFT FOREIGN KEY (HEEFT_AFLOSSINGSPLAN_ID) REFERENCES AFLOSSINGSPLAN (AFLOSSINGSPLAN_ID);
--- HEEFT (0..1 to 1..1, Connector_ID: 1664)
+ALTER TABLE debiteur ADD CONSTRAINT fk_debiteur_heeft FOREIGN KEY (heeft_aflossingsplan_id) REFERENCES aflossingsplan (aflossingsplan_id);
+-- heeft (0..1 to 1..1, Connector_ID: 11837)
 
-ALTER TABLE AFLOSSINGSPLAN ADD CONSTRAINT FK_AFLOSSINGSPLAN_IS_GEBASEERD_OP FOREIGN KEY (IS_GEBASEERD_OP_INVORDERINGSBASIS_ID) REFERENCES INVORDERINGSBASIS (INVORDERINGSBASIS_ID);
--- IS_GEBASEERD_OP (1..1 to 1..1, Connector_ID: 1665)
+ALTER TABLE aflossingsplan ADD CONSTRAINT fk_aflossingsplan_is_gebaseerd_op FOREIGN KEY (is_gebaseerd_op_invorderingsbasis_id) REFERENCES invorderingsbasis (invorderingsbasis_id);
+-- is_gebaseerd_op (1..1 to 1..1, Connector_ID: 11838)
 
-ALTER TABLE AFLOSSINGSPLAN ADD CONSTRAINT FK_AFLOSSINGSPLAN_AFLOSSINGSPLAN_ONDERGAAT_UITSTEL_AFLOSSING FOREIGN KEY (AFLOSSINGSPLAN_ONDERGAAT_UITSTEL_AFLOSSING_UITSTEL_AFLOSSING_ID) REFERENCES UITSTEL_AFLOSSING (UITSTEL_AFLOSSING_ID);
--- AFLOSSINGSPLAN_ONDERGAAT_UITSTEL_AFLOSSING (0..1 to 1..1, Connector_ID: 1666)
+ALTER TABLE aflossingsplan ADD CONSTRAINT fk_aflossingsplan_aflossingsplan_ondergaat_uitstel_aflossing FOREIGN KEY (aflossingsplan_ondergaat_uitstel_aflossing_uitstel_aflossing_id) REFERENCES uitstel_aflossing (uitstel_aflossing_id);
+-- aflossingsplan_ondergaat_uitstel_aflossing (0..1 to 1..1, Connector_ID: 11839)
 
-ALTER TABLE AFLOSSINGSPLAN ADD CONSTRAINT FK_AFLOSSINGSPLAN_BEVAT FOREIGN KEY (BEVAT_AFLOSSINGSAFSPRAAK_ID) REFERENCES AFLOSSINGSAFSPRAAK (AFLOSSINGSAFSPRAAK_ID);
--- BEVAT (1..* to 1..1, Connector_ID: 1668)
+ALTER TABLE aflossingsplan ADD CONSTRAINT fk_aflossingsplan_bevat FOREIGN KEY (bevat_aflossingsafspraak_id) REFERENCES aflossingsafspraak (aflossingsafspraak_id);
+-- bevat (1..* to 1..1, Connector_ID: 11841)
 
-ALTER TABLE AFLOSSINGSAFSPRAAK ADD CONSTRAINT FK_AFLOSSINGSAFSPRAAK_AFLOSSINGSAFSPRAAK_BETREFT_VORDERING FOREIGN KEY (AFLOSSINGSAFSPRAAK_BETREFT_VORDERING_VORDERING_ID) REFERENCES VORDERING (VORDERING_ID);
--- AFLOSSINGSAFSPRAAK_BETREFT_VORDERING (1..1 to 0..*, Connector_ID: 1669)
+ALTER TABLE vordering ADD CONSTRAINT fk_vordering_aflossingsafspraak_betreft_vordering FOREIGN KEY (aflossingsafspraak_betreft_vordering_aflossingsafspraak_id) REFERENCES aflossingsafspraak (aflossingsafspraak_id);
+-- aflossingsafspraak_betreft_vordering (1..1 to 0..*, Connector_ID: 11842)
 
-ALTER TABLE VORDERING ADD CONSTRAINT FK_VORDERING_VORDERING_BEVAT_AFLOSSING FOREIGN KEY (VORDERING_BEVAT_AFLOSSING_AFLOSSING_ID) REFERENCES AFLOSSING (AFLOSSING_ID);
--- VORDERING_BEVAT_AFLOSSING (0..* to 1..1, Connector_ID: 1670)
+ALTER TABLE vordering ADD CONSTRAINT fk_vordering_vordering_bevat_aflossing FOREIGN KEY (vordering_bevat_aflossing_aflossing_id) REFERENCES aflossing (aflossing_id);
+-- vordering_bevat_aflossing (0..* to 1..1, Connector_ID: 11843)
 
-ALTER TABLE AFLOSSINGSAFSPRAAK ADD CONSTRAINT FK_AFLOSSINGSAFSPRAAK_AFLOSSINGSAFSPRAAK_BEVAT_AFLOSSING FOREIGN KEY (AFLOSSINGSAFSPRAAK_BEVAT_AFLOSSING_AFLOSSING_ID) REFERENCES AFLOSSING (AFLOSSING_ID);
--- AFLOSSINGSAFSPRAAK_BEVAT_AFLOSSING (0..* to 1..1, Connector_ID: 1671)
+ALTER TABLE aflossingsafspraak ADD CONSTRAINT fk_aflossingsafspraak_aflossingsafspraak_bevat_aflossing FOREIGN KEY (aflossingsafspraak_bevat_aflossing_aflossing_id) REFERENCES aflossing (aflossing_id);
+-- aflossingsafspraak_bevat_aflossing (0..* to 1..1, Connector_ID: 11844)
 

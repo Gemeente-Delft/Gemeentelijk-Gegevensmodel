@@ -1,50 +1,9 @@
-CREATE TABLE KOPPELING (
-    KOPPELING_ID INTEGER PRIMARY KEY,
-    BESCHRIJVING VARCHAR(200),
-    DIRECT BOOLEAN,
-    LINK_NAAR_LINKBAAR_CMDB_ITEM_ID INTEGER,
-    TOELICHTING TEXT
+CREATE TABLE applicatiecategorie_enum (
+    applicatiecategorie_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE BEHEERSTATUS_ENUM (
-    BEHEERSTATUS_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO BEHEERSTATUS_ENUM (BEHEERSTATUS_ENUM_ID, VALUE) VALUES
-    (1, 'BESCHIKBAAR_STELLEN'),
-    (2, 'FUNCTIONEEL_ONDERSTEUNEN'),
-    (3, 'INTERN_ONTWIKKELD'),
-    (4, 'NIET_INGEDEELD'),
-    (5, 'TECHNISCH_ONDERSTEUNEN'),
-    (6, 'VOLLEDIG_BEHEER');
-
-CREATE TABLE LINKBAAR_CMDB_ITEM (
-    CMDB_ITEM__ID INTEGER PRIMARY KEY,
-    LINK_VAN_KOPPELING_ID INTEGER
-);
-
-CREATE TABLE PACKAGE (
-    PACKAGE_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(80),
-    PROCES VARCHAR(255),
-    PROJECT VARCHAR(255),
-    STATUS VARCHAR(255),
-    TOELICHTING TEXT
-);
-
-CREATE TABLE KP_APPLCT_MDWRKR (
-    KP_APPLCT_MDWRKR_ID INTEGER PRIMARY KEY,
-    APPLICATIE_ID INTEGER,
-    MEDEWERKER_ID INTEGER
-);
-
-CREATE TABLE APPLICATIECATEGORIE_ENUM (
-    APPLICATIECATEGORIE_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO APPLICATIECATEGORIE_ENUM (APPLICATIECATEGORIE_ENUM_ID, VALUE) VALUES
+INSERT INTO applicatiecategorie_enum (applicatiecategorie_enum_id, value) VALUES
     (1, 'BBA'),
     (2, 'BEHEER_EN_SYSTEEM'),
     (3, 'KA_BASIS'),
@@ -52,57 +11,61 @@ INSERT INTO APPLICATIECATEGORIE_ENUM (APPLICATIECATEGORIE_ENUM_ID, VALUE) VALUES
     (5, 'KERNAPPLICATIE'),
     (6, 'NIET_INGEDEELD');
 
-CREATE TABLE SERVERTYPES_ENUM (
-    SERVERTYPES_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE beheerstatus_enum (
+    beheerstatus_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-INSERT INTO SERVERTYPES_ENUM (SERVERTYPES_ENUM_ID, VALUE) VALUES
-    (1, 'NIET_VIRTUEEL'),
-    (2, 'VIRTUEEL');
+INSERT INTO beheerstatus_enum (beheerstatus_enum_id, value) VALUES
+    (1, 'BESCHIKBAAR_STELLEN'),
+    (2, 'FUNCTIONEEL_ONDERSTEUNEN'),
+    (3, 'INTERN_ONTWIKKELD'),
+    (4, 'NIET_INGEDEELD'),
+    (5, 'TECHNISCH_ONDERSTEUNEN'),
+    (6, 'VOLLEDIG_BEHEER');
 
-CREATE TABLE SERVER (
-    CMDB_ITEM__ID INTEGER PRIMARY KEY,
-    ACTIEF BOOLEAN,
-    HEEFT_LEVERANCIER_LEVERANCIER_ID INTEGER,
-    IPADRES VARCHAR(255),
-    LOCATIE VARCHAR(255),
-    ORGANISATIE VARCHAR(80),
-    SERIENUMMER VARCHAR(255),
-    SERVERTYPE_ENUM_ID INTEGER,
-    VLAN VARCHAR(255)
+CREATE TABLE cmdb_item (
+    cmdb_item_id INTEGER PRIMARY KEY,
+    beschrijving TEXT,
+    naam VARCHAR(255)
 );
 
-CREATE TABLE DOCUMENT (
-    DOCUMENT_ID INTEGER PRIMARY KEY,
-    COCUMENTBESCHRIJVING VARCHAR(255),
-    DATUMCREATIEDOCUMENT DATE,
-    DATUMONTVANGSTDOCUMENT DATE,
-    DATUMVERZENDINGDOCUMENT DATE,
-    DOCUMENTAUTEUR VARCHAR(200),
-    DOCUMENTIDENTIFICATIE VARCHAR(255),
-    DOCUMENTTITEL VARCHAR(200),
-    VERTROUWELIJKAANDUIDING VARCHAR(20)
+CREATE TABLE document (
+    document_id INTEGER PRIMARY KEY,
+    datum_creatie_document DATE,
+    datum_ontvangstdocument DATE,
+    datum_verzending_document DATE,
+    document_auteur VARCHAR(200),
+    document_beschrijving VARCHAR(1000),
+    document_identificatie VARCHAR(40),
+    document_titel VARCHAR(200),
+    vertrouwelijk_aanduiding VARCHAR(20)
 );
 
-CREATE TABLE GEBRUIKERROL_835 (
-    GEBRUIKERROL_835_ID INTEGER PRIMARY KEY,
-    ROL_ENUM_ID INTEGER
+CREATE TABLE enum_gebruikerrol_enum (
+    enum_gebruikerrol_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE CMDB_ITEM_ (
-    CMDB_ITEM__ID INTEGER PRIMARY KEY,
-    BESCHRIJVING TEXT,
-    HEEFT_CHANGELOG_LOG_ID INTEGER,
-    NAAM VARCHAR(255)
+INSERT INTO enum_gebruikerrol_enum (enum_gebruikerrol_enum_id, value) VALUES
+    (1, 'EIGENAAR'),
+    (2, 'FUNCTIONEEL_BEHEERDER'),
+    (3, 'GEBRUIKER'),
+    (4, 'GEGEVENSBEHEERDER'),
+    (5, 'SUPERUSER');
+
+CREATE TABLE leverancier (
+    leverancier_id INTEGER PRIMARY KEY,
+    naam VARCHAR(200),
+    nummer VARCHAR(40)
 );
 
-CREATE TABLE PACKAGINGSTATUS_ENUM (
-    PACKAGINGSTATUS_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE packagingstatus_enum (
+    packagingstatus_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-INSERT INTO PACKAGINGSTATUS_ENUM (PACKAGINGSTATUS_ENUM_ID, VALUE) VALUES
+INSERT INTO packagingstatus_enum (packagingstatus_enum_id, value) VALUES
     (1, 'ALLEEN_AANBIEDEN'),
     (2, 'API_MOGELIJK_'),
     (3, 'HANDMATIG_INSTALLEREN'),
@@ -110,163 +73,200 @@ INSERT INTO PACKAGINGSTATUS_ENUM (PACKAGINGSTATUS_ENUM_ID, VALUE) VALUES
     (5, 'NIET_INGEDEELD'),
     (6, 'PACKAGEN_EN_DISTRIBUEREN');
 
-CREATE TABLE LOG (
-    LOG_ID INTEGER PRIMARY KEY,
-    KORTEOMSCHRIJVING VARCHAR(80),
-    OMSCHRIJVING TEXT,
-    TIJD TIMESTAMP
+CREATE TABLE servertypes_enum (
+    servertypes_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE APPLICATIE (
-    CMDB_ITEM__ID INTEGER PRIMARY KEY,
-    APPLICATIEURL VARCHAR(255),
-    BEHEERSTATUS INTEGER,
-    BELEIDSDOMEIN VARCHAR(255),
-    CATEGORIE_ENUM_ID INTEGER,
-    GUID VARCHAR(255),
-    HEEFT_LEVERANCIER_LEVERANCIER_ID INTEGER,
-    HEEFT_NOTITIES_NOTITIE_ID INTEGER,
-    HEEFT_PACKAGES_PACKAGE_ID INTEGER,
-    HEEFT_VERSIES_VERSIE_ID INTEGER,
-    NAAM VARCHAR(255),
-    OMSCHRIJVING TEXT,
-    PACKAGINGSTATUS INTEGER
+INSERT INTO servertypes_enum (servertypes_enum_id, value) VALUES
+    (1, 'NIET_VIRTUEEL'),
+    (2, 'VIRTUEEL');
+
+CREATE TABLE koppeling (
+    koppeling_id INTEGER PRIMARY KEY,
+    beschrijving VARCHAR(200),
+    direct BOOLEAN,
+    link_naar_linkbaar_cmdb_item_id INTEGER,
+    link_van_linkbaar_cmdb_item_id INTEGER,
+    toelichting TEXT
 );
 
-CREATE TABLE LEVERANCIER (
-    LEVERANCIER_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(200),
-    NUMMER VARCHAR(255)
+CREATE TABLE linkbaar_cmdb_item (
+    cmdb_item_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE NOTITIE (
-    NOTITIE_ID INTEGER PRIMARY KEY,
-    AUTEUR_MEDEWERKER_ID INTEGER,
-    DATUM DATE,
-    INHOUD TEXT
+CREATE TABLE log (
+    log_id INTEGER PRIMARY KEY,
+    heeft_changelog_cmdb_item_id INTEGER,
+    korte_omschrijving VARCHAR(80),
+    omschrijving TEXT,
+    tijd TIMESTAMP
 );
 
-CREATE TABLE VERSIE (
-    VERSIE_ID INTEGER PRIMARY KEY,
-    AANTAL INTEGER,
-    DATUMEINDESUPPORT DATE,
-    KOSTEN DECIMAL(10,2),
-    LICENTIE VARCHAR(255),
-    STATUS VARCHAR(255),
-    VERSIENUMMER VARCHAR(255)
+CREATE TABLE gebruikerrol (
+    gebruikerrol_id INTEGER PRIMARY KEY,
+    rol_enum_id INTEGER
 );
 
-CREATE TABLE KP_APPLCT_DCMNT (
-    KP_APPLCT_DCMNT_ID INTEGER PRIMARY KEY,
-    APPLICATIE_ID INTEGER,
-    DOCUMENT_ID INTEGER
+CREATE TABLE applicatie (
+    cmdb_item_id INTEGER PRIMARY KEY,
+    applicatie_url VARCHAR(255),
+    beheerstatus INTEGER,
+    beleidsdomein VARCHAR(255),
+    categorie_enum_id INTEGER,
+    guid VARCHAR(36),
+    heeft_leverancier_leverancier_id INTEGER,
+    naam VARCHAR(255),
+    omschrijving TEXT,
+    packagingstatus INTEGER
 );
 
-CREATE TABLE MEDEWERKER (
-    MEDEWERKER_ID INTEGER PRIMARY KEY,
-    ACHTERNAAM VARCHAR(200),
-    DATUMINDIENST DATE,
-    DATUMUITDIENST DATE,
-    EMAILADRES VARCHAR(255),
-    EXTERN BOOLEAN,
-    FUNCTIE VARCHAR(50),
-    GELEVERD_VIA_LEVERANCIER_ID INTEGER,
-    GESLACHTSAANDUIDING VARCHAR(255),
-    MEDEWERKERIDENTIFICATIE VARCHAR(255),
-    MEDEWERKERTOELICHTING VARCHAR(255),
-    ROEPNAAM VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20),
-    VOORLETTERS VARCHAR(20),
-    VOORVOEGSELACHTERNAAM VARCHAR(255)
+CREATE TABLE medewerker (
+    medewerker_id INTEGER PRIMARY KEY,
+    achternaam VARCHAR(200),
+    datum_in_dienst DATE,
+    datum_uit_dienst DATE,
+    emailadres VARCHAR(254),
+    extern TEXT,
+    functie VARCHAR(50),
+    geleverd_via_leverancier_id INTEGER,
+    geslachtsaanduiding VARCHAR(1),
+    medewerker_identificatie VARCHAR(24),
+    medewerker_toelichting VARCHAR(1000),
+    roepnaam VARCHAR(30),
+    telefoonnummer VARCHAR(20),
+    voorletters VARCHAR(20),
+    voorvoegsel_achternaam VARCHAR(10)
 );
 
-CREATE TABLE GEBRUIKERROL_863_ENUM (
-    GEBRUIKERROL_863_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE server (
+    cmdb_item_id INTEGER PRIMARY KEY,
+    actief BOOLEAN,
+    heeft_leverancier_leverancier_id INTEGER,
+    ip_adres VARCHAR(40),
+    locatie VARCHAR(40),
+    organisatie VARCHAR(80),
+    serienummer VARCHAR(40),
+    servertype_enum_id INTEGER,
+    vlan VARCHAR(40)
 );
 
-INSERT INTO GEBRUIKERROL_863_ENUM (GEBRUIKERROL_863_ENUM_ID, VALUE) VALUES
-    (1, 'EIGENAAR'),
-    (2, 'FUNCTIONEEL_BEHEERDER'),
-    (3, 'GEBRUIKER'),
-    (4, 'GEGEVENSBEHEERDER'),
-    (5, 'SUPERUSER');
-
-CREATE TABLE DATABASE (
-    CMDB_ITEM__ID INTEGER PRIMARY KEY,
-    ARCHITECTUUR VARCHAR(255),
-    DATABASEINSTANTIE VARCHAR(255),
-    DATABASEVERSIE VARCHAR(255),
-    DBMS VARCHAR(255),
-    OMSCHRIJVING VARCHAR(80),
-    OTAP BOOLEAN,
-    SERVER_VAN_DATABASE_SERVER_ID INTEGER,
-    VLAN VARCHAR(255)
+CREATE TABLE kp_applct_dcmnt (
+    kp_applct_dcmnt_id INTEGER PRIMARY KEY,
+    applicatie_id INTEGER,
+    document_id INTEGER
 );
 
-ALTER TABLE APPLICATIE ADD CONSTRAINT FK_APPLICATIE_GEN_LINKBAAR_CMDB_ITEM FOREIGN KEY (CMDB_ITEM__ID) REFERENCES LINKBAAR_CMDB_ITEM (CMDB_ITEM__ID);
--- Generalization to LINKBAAR_CMDB_ITEM
+CREATE TABLE package (
+    package_id INTEGER PRIMARY KEY,
+    heeft_packages_applicatie_id INTEGER,
+    naam VARCHAR(80),
+    proces VARCHAR(40),
+    project VARCHAR(40),
+    status VARCHAR(40),
+    toelichting TEXT
+);
 
-ALTER TABLE DATABASE ADD CONSTRAINT FK_DATABASE_GEN_LINKBAAR_CMDB_ITEM FOREIGN KEY (CMDB_ITEM__ID) REFERENCES LINKBAAR_CMDB_ITEM (CMDB_ITEM__ID);
--- Generalization to LINKBAAR_CMDB_ITEM
+CREATE TABLE versie (
+    versie_id INTEGER PRIMARY KEY,
+    aantal INTEGER,
+    datum_einde_support DATE,
+    heeft_versies_applicatie_id INTEGER,
+    kosten DECIMAL(10,2),
+    licentie VARCHAR(40),
+    status VARCHAR(40),
+    versienummer VARCHAR(8)
+);
 
-ALTER TABLE LINKBAAR_CMDB_ITEM ADD CONSTRAINT FK_LINKBAAR_CMDB_ITEM_GEN_CMDB_ITEM_ FOREIGN KEY (CMDB_ITEM__ID) REFERENCES CMDB_ITEM_ (CMDB_ITEM__ID);
--- Generalization to CMDB_ITEM_
+CREATE TABLE kp_applct_mdwrkr (
+    kp_applct_mdwrkr_id INTEGER PRIMARY KEY,
+    applicatie_id INTEGER,
+    medewerker_id INTEGER
+);
 
-ALTER TABLE SERVER ADD CONSTRAINT FK_SERVER_GEN_LINKBAAR_CMDB_ITEM FOREIGN KEY (CMDB_ITEM__ID) REFERENCES LINKBAAR_CMDB_ITEM (CMDB_ITEM__ID);
--- Generalization to LINKBAAR_CMDB_ITEM
+CREATE TABLE notitie (
+    notitie_id INTEGER PRIMARY KEY,
+    auteur_medewerker_id INTEGER,
+    datum DATE,
+    heeft_notities_applicatie_id INTEGER,
+    inhoud TEXT
+);
 
-ALTER TABLE KP_APPLCT_MDWRKR ADD CONSTRAINT FK_KP_APPLCT_MDWRKR_1 FOREIGN KEY (APPLICATIE_ID) REFERENCES APPLICATIE (CMDB_ITEM__ID);
--- APPLICATIE (many-to-many junction, Connector_ID: 628)
+CREATE TABLE database (
+    cmdb_item_id INTEGER PRIMARY KEY,
+    architectuur VARCHAR(40),
+    database_instantie VARCHAR(40),
+    database_versie VARCHAR(40),
+    dbms VARCHAR(40),
+    omschrijving VARCHAR(80),
+    otap BOOLEAN,
+    server_van_database_server_id INTEGER,
+    vlan VARCHAR(40)
+);
 
-ALTER TABLE KP_APPLCT_MDWRKR ADD CONSTRAINT FK_KP_APPLCT_MDWRKR_2 FOREIGN KEY (MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- MEDEWERKER (many-to-many junction, Connector_ID: 628)
+ALTER TABLE applicatie ADD CONSTRAINT fk_applicatie_gen_linkbaar_cmdb_item FOREIGN KEY (cmdb_item_id) REFERENCES linkbaar_cmdb_item (cmdb_item_id);
+-- Generalization to linkbaar_cmdb_item
 
-ALTER TABLE KP_APPLCT_DCMNT ADD CONSTRAINT FK_KP_APPLCT_DCMNT_1 FOREIGN KEY (APPLICATIE_ID) REFERENCES APPLICATIE (CMDB_ITEM__ID);
--- APPLICATIE (many-to-many junction, Connector_ID: 646)
+ALTER TABLE database ADD CONSTRAINT fk_database_gen_linkbaar_cmdb_item FOREIGN KEY (cmdb_item_id) REFERENCES linkbaar_cmdb_item (cmdb_item_id);
+-- Generalization to linkbaar_cmdb_item
 
-ALTER TABLE KP_APPLCT_DCMNT ADD CONSTRAINT FK_KP_APPLCT_DCMNT_2 FOREIGN KEY (DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- DOCUMENT (many-to-many junction, Connector_ID: 646)
+ALTER TABLE linkbaar_cmdb_item ADD CONSTRAINT fk_linkbaar_cmdb_item_gen_cmdb_item FOREIGN KEY (cmdb_item_id) REFERENCES cmdb_item (cmdb_item_id);
+-- Generalization to cmdb_item
 
-ALTER TABLE SERVER ADD CONSTRAINT FK_SERVER_HEEFT_LEVERANCIER FOREIGN KEY (HEEFT_LEVERANCIER_LEVERANCIER_ID) REFERENCES LEVERANCIER (LEVERANCIER_ID);
--- HEEFT_LEVERANCIER (0..* to 0..1, Connector_ID: 612)
+ALTER TABLE server ADD CONSTRAINT fk_server_gen_linkbaar_cmdb_item FOREIGN KEY (cmdb_item_id) REFERENCES linkbaar_cmdb_item (cmdb_item_id);
+-- Generalization to linkbaar_cmdb_item
 
-ALTER TABLE NOTITIE ADD CONSTRAINT FK_NOTITIE_AUTEUR FOREIGN KEY (AUTEUR_MEDEWERKER_ID) REFERENCES MEDEWERKER (MEDEWERKER_ID);
--- AUTEUR (0..* to 1, Connector_ID: 618)
+ALTER TABLE kp_applct_mdwrkr ADD CONSTRAINT fk_kp_applct_mdwrkr_1 FOREIGN KEY (applicatie_id) REFERENCES applicatie (cmdb_item_id);
+-- applicatie (many-to-many junction, Connector_ID: 11416)
 
-ALTER TABLE LINKBAAR_CMDB_ITEM ADD CONSTRAINT FK_LINKBAAR_CMDB_ITEM_LINK_VAN FOREIGN KEY (LINK_VAN_KOPPELING_ID) REFERENCES KOPPELING (KOPPELING_ID);
--- LINK_VAN (1 to 0..*, Connector_ID: 622)
+ALTER TABLE kp_applct_mdwrkr ADD CONSTRAINT fk_kp_applct_mdwrkr_2 FOREIGN KEY (medewerker_id) REFERENCES medewerker (medewerker_id);
+-- medewerker (many-to-many junction, Connector_ID: 11416)
 
-ALTER TABLE KOPPELING ADD CONSTRAINT FK_KOPPELING_LINK_NAAR FOREIGN KEY (LINK_NAAR_LINKBAAR_CMDB_ITEM_ID) REFERENCES CMDB_ITEM_ (CMDB_ITEM__ID);
--- LINK_NAAR (0..* to 1, Connector_ID: 623)
+ALTER TABLE kp_applct_dcmnt ADD CONSTRAINT fk_kp_applct_dcmnt_1 FOREIGN KEY (applicatie_id) REFERENCES applicatie (cmdb_item_id);
+-- applicatie (many-to-many junction, Connector_ID: 11434)
 
-ALTER TABLE DATABASE ADD CONSTRAINT FK_DATABASE_SERVER_VAN_DATABASE FOREIGN KEY (SERVER_VAN_DATABASE_SERVER_ID) REFERENCES CMDB_ITEM_ (CMDB_ITEM__ID);
--- SERVER_VAN_DATABASE (0..* to 1, Connector_ID: 636)
+ALTER TABLE kp_applct_dcmnt ADD CONSTRAINT fk_kp_applct_dcmnt_2 FOREIGN KEY (document_id) REFERENCES document (document_id);
+-- document (many-to-many junction, Connector_ID: 11434)
 
-ALTER TABLE CMDB_ITEM_ ADD CONSTRAINT FK_CMDB_ITEM__HEEFT_CHANGELOG FOREIGN KEY (HEEFT_CHANGELOG_LOG_ID) REFERENCES LOG (LOG_ID);
--- HEEFT_CHANGELOG (1 to 0..*, Connector_ID: 638)
+ALTER TABLE medewerker ADD CONSTRAINT fk_medewerker_geleverd_via FOREIGN KEY (geleverd_via_leverancier_id) REFERENCES leverancier (leverancier_id);
+-- geleverd_via (0..* to 0..1, Connector_ID: 11176)
 
-ALTER TABLE APPLICATIE ADD CONSTRAINT FK_APPLICATIE_HEEFT_PACKAGES FOREIGN KEY (HEEFT_PACKAGES_PACKAGE_ID) REFERENCES PACKAGE (PACKAGE_ID);
--- HEEFT_PACKAGES (1 to 0..*, Connector_ID: 642)
+ALTER TABLE server ADD CONSTRAINT fk_server_heeft_leverancier FOREIGN KEY (heeft_leverancier_leverancier_id) REFERENCES leverancier (leverancier_id);
+-- heeft_leverancier (0..* to 0..1, Connector_ID: 11400)
 
-ALTER TABLE APPLICATIE ADD CONSTRAINT FK_APPLICATIE_HEEFT_NOTITIES FOREIGN KEY (HEEFT_NOTITIES_NOTITIE_ID) REFERENCES NOTITIE (NOTITIE_ID);
--- HEEFT_NOTITIES (1 to 0..*, Connector_ID: 643)
+ALTER TABLE notitie ADD CONSTRAINT fk_notitie_auteur FOREIGN KEY (auteur_medewerker_id) REFERENCES medewerker (medewerker_id);
+-- auteur (0..* to 1, Connector_ID: 11406)
 
-ALTER TABLE APPLICATIE ADD CONSTRAINT FK_APPLICATIE_HEEFT_LEVERANCIER FOREIGN KEY (HEEFT_LEVERANCIER_LEVERANCIER_ID) REFERENCES LEVERANCIER (LEVERANCIER_ID);
--- HEEFT_LEVERANCIER (0..* to 0..1, Connector_ID: 647)
+ALTER TABLE koppeling ADD CONSTRAINT fk_koppeling_link_van FOREIGN KEY (link_van_linkbaar_cmdb_item_id) REFERENCES linkbaar_cmdb_item (cmdb_item_id);
+-- link_van (1 to 0..*, Connector_ID: 11410)
 
-ALTER TABLE APPLICATIE ADD CONSTRAINT FK_APPLICATIE_HEEFT_VERSIES FOREIGN KEY (HEEFT_VERSIES_VERSIE_ID) REFERENCES VERSIE (VERSIE_ID);
--- HEEFT_VERSIES (1 to 1..*, Connector_ID: 648)
+ALTER TABLE koppeling ADD CONSTRAINT fk_koppeling_link_naar FOREIGN KEY (link_naar_linkbaar_cmdb_item_id) REFERENCES linkbaar_cmdb_item (cmdb_item_id);
+-- link_naar (0..* to 1, Connector_ID: 11411)
 
-ALTER TABLE MEDEWERKER ADD CONSTRAINT FK_MEDEWERKER_GELEVERD_VIA FOREIGN KEY (GELEVERD_VIA_LEVERANCIER_ID) REFERENCES LEVERANCIER (LEVERANCIER_ID);
--- GELEVERD_VIA (0..* to 0..1, Connector_ID: 2194)
+ALTER TABLE database ADD CONSTRAINT fk_database_server_van_database FOREIGN KEY (server_van_database_server_id) REFERENCES server (cmdb_item_id);
+-- server_van_database (0..* to 1, Connector_ID: 11424)
 
-ALTER TABLE APPLICATIE ADD CONSTRAINT FK_APPLICATIE_CATEGORIE_ENUM_ID FOREIGN KEY (CATEGORIE_ENUM_ID) REFERENCES APPLICATIECATEGORIE_ENUM (APPLICATIECATEGORIE_ENUM_ID);
--- CATEGORIE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE log ADD CONSTRAINT fk_log_heeft_changelog FOREIGN KEY (heeft_changelog_cmdb_item_id) REFERENCES cmdb_item (cmdb_item_id);
+-- heeft_changelog (1 to 0..*, Connector_ID: 11426)
 
-ALTER TABLE GEBRUIKERROL_835 ADD CONSTRAINT FK_GEBRUIKERROL_835_ROL_ENUM_ID FOREIGN KEY (ROL_ENUM_ID) REFERENCES GEBRUIKERROL_863_ENUM (GEBRUIKERROL_863_ENUM_ID);
--- ROL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE package ADD CONSTRAINT fk_package_heeft_packages FOREIGN KEY (heeft_packages_applicatie_id) REFERENCES applicatie (cmdb_item_id);
+-- heeft_packages (1 to 0..*, Connector_ID: 11430)
 
-ALTER TABLE SERVER ADD CONSTRAINT FK_SERVER_SERVERTYPE_ENUM_ID FOREIGN KEY (SERVERTYPE_ENUM_ID) REFERENCES SERVERTYPES_ENUM (SERVERTYPES_ENUM_ID);
--- SERVERTYPE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE notitie ADD CONSTRAINT fk_notitie_heeft_notities FOREIGN KEY (heeft_notities_applicatie_id) REFERENCES applicatie (cmdb_item_id);
+-- heeft_notities (1 to 0..*, Connector_ID: 11431)
+
+ALTER TABLE applicatie ADD CONSTRAINT fk_applicatie_heeft_leverancier FOREIGN KEY (heeft_leverancier_leverancier_id) REFERENCES leverancier (leverancier_id);
+-- heeft_leverancier (0..* to 0..1, Connector_ID: 11435)
+
+ALTER TABLE versie ADD CONSTRAINT fk_versie_heeft_versies FOREIGN KEY (heeft_versies_applicatie_id) REFERENCES applicatie (cmdb_item_id);
+-- heeft_versies (1 to 1..*, Connector_ID: 11436)
+
+ALTER TABLE applicatie ADD CONSTRAINT fk_applicatie_categorie_enum_id FOREIGN KEY (categorie_enum_id) REFERENCES applicatiecategorie_enum (applicatiecategorie_enum_id);
+-- categorie_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE gebruikerrol ADD CONSTRAINT fk_gebruikerrol_rol_enum_id FOREIGN KEY (rol_enum_id) REFERENCES enum_gebruikerrol_enum (enum_gebruikerrol_enum_id);
+-- rol_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE server ADD CONSTRAINT fk_server_servertype_enum_id FOREIGN KEY (servertype_enum_id) REFERENCES servertypes_enum (servertypes_enum_id);
+-- servertype_enum_id (1 to 1, Connector_ID: enum_ref)
 

@@ -1,164 +1,158 @@
-CREATE TABLE DATATYPE (
-    DATATYPE_ID INTEGER PRIMARY KEY,
-    DATUMOPNAME DATE,
-    DEFINITIE TEXT,
-    DOMEIN VARCHAR(255),
-    EA_GUID VARCHAR(255),
-    HERKOMST VARCHAR(255),
-    ID INTEGER,
-    KARDINALITEIT VARCHAR(255),
-    LENGTE VARCHAR(255),
-    NAAM VARCHAR(255),
-    PATROON VARCHAR(255),
-    TOELICHTING TEXT
+CREATE TABLE applicatie (
+    applicatie_id INTEGER PRIMARY KEY,
+    applicatie_url VARCHAR(255),
+    beheerstatus INTEGER,
+    beleidsdomein VARCHAR(255),
+    categorie VARCHAR(255),
+    guid VARCHAR(36),
+    naam VARCHAR(255),
+    omschrijving TEXT,
+    packagingstatus INTEGER
 );
 
-CREATE TABLE GEGEVEN (
-    GEGEVEN_ID INTEGER PRIMARY KEY,
-    ALIAS VARCHAR(255),
-    EA_GUID VARCHAR(255),
-    GEDEFINIEERD_DOOR_OBJECTTYPE_ID INTEGER,
-    ID INTEGER,
-    NAAM VARCHAR(255),
-    STEREOTYPE VARCHAR(255),
-    TOELICHTING TEXT
+CREATE TABLE classificatie (
+    classificatie_id INTEGER PRIMARY KEY,
+    bevat_persoonsgegevens BOOLEAN,
+    gerelateerd_persoonsgegevens VARCHAR(200)
 );
 
-CREATE TABLE EXTERNE_BRON (
-    EXTERNE_BRON_ID INTEGER PRIMARY KEY,
-    GUID VARCHAR(255),
-    LEVERT_GEGEVEN_ID INTEGER,
-    NAAM VARCHAR(255)
+CREATE TABLE datatype (
+    datatype_id INTEGER PRIMARY KEY,
+    datum_opname DATE,
+    definitie TEXT,
+    domein VARCHAR(255),
+    ea_guid VARCHAR(36),
+    herkomst VARCHAR(255),
+    kardinaliteit VARCHAR(40),
+    lengte VARCHAR(40),
+    naam VARCHAR(255),
+    patroon VARCHAR(40),
+    toelichting TEXT
 );
 
-CREATE TABLE RELATIESOORT (
-    RELATIESOORT_ID INTEGER PRIMARY KEY,
-    AUTHENTIEK BOOLEAN,
-    DATUMOPNAME DATE,
-    DEFINITIE TEXT,
-    EA_GUID VARCHAR(255),
-    GERELATEERDOBJECTTYPE_OBJECTTYPE_ID INTEGER,
-    HERKOMST VARCHAR(80),
-    HERKOMSTDEFINITIE VARCHAR(80),
-    ID INTEGER,
-    INDICATIEAFLEIDBAAR BOOLEAN,
-    INDICATIEMATERIELEHISTORIE BOOLEAN,
-    KARDINALITEIT VARCHAR(255),
-    MOGELIJKGEENWAARDE BOOLEAN,
-    NAAM VARCHAR(80),
-    TOELICHTING TEXT,
-    UNIDIRECTIONEEL VARCHAR(255)
+CREATE TABLE externe_bron (
+    externe_bron_id INTEGER PRIMARY KEY,
+    guid VARCHAR(36),
+    naam VARCHAR(255)
 );
 
-CREATE TABLE OBJECTTYPE (
-    OBJECTTYPE_ID INTEGER PRIMARY KEY,
-    BEZIT_ATTRIBUUTSOORT_ID INTEGER,
-    BEZIT_RELATIESOORT_ID INTEGER,
-    DATUMOPNAME DATE,
-    DEFINITIE TEXT,
-    EA_GUID VARCHAR(255),
-    GENERALISATIE_ID INTEGER,
-    HERKOMST VARCHAR(255),
-    HERKOMSTDEFINITIE VARCHAR(255),
-    ID INTEGER,
-    INDICATIEABSTRACT BOOLEAN,
-    KWALITEIT VARCHAR(255),
-    NAAM VARCHAR(255),
-    POPULATIE TEXT,
-    STEREOTYPE VARCHAR(255),
-    TOELICHTING TEXT,
-    UNIEKEAANDUIDING VARCHAR(255)
+CREATE TABLE generalisatie (
+    generalisatie_id INTEGER PRIMARY KEY,
+    datum_opname DATE,
+    definitie TEXT,
+    ea_guid VARCHAR(36),
+    herkomst VARCHAR(255),
+    herkomst_definitie VARCHAR(255),
+    indicatie_materiele_historie BOOLEAN,
+    naam VARCHAR(255),
+    toelichting TEXT
 );
 
-CREATE TABLE CLASSIFICATIE (
-    CLASSIFICATIE_ID INTEGER PRIMARY KEY,
-    BEVATPERSOONSGEGEVENS BOOLEAN,
-    GERELATEERDPERSOONSGEGEVENS VARCHAR(200)
+CREATE TABLE objecttype (
+    objecttype_id INTEGER PRIMARY KEY,
+    datum_opname DATE,
+    definitie TEXT,
+    ea_guid VARCHAR(36),
+    generalisatie_id INTEGER,
+    herkomst VARCHAR(255),
+    herkomst_definitie VARCHAR(255),
+    indicatie_abstract BOOLEAN,
+    kwaliteit VARCHAR(255),
+    naam VARCHAR(255),
+    populatie TEXT,
+    stereotype VARCHAR(255),
+    toelichting TEXT,
+    unieke_aanduiding VARCHAR(255)
 );
 
-CREATE TABLE ATTRIBUUTSOORT (
-    ATTRIBUUTSOORT_ID INTEGER PRIMARY KEY,
-    AUTHENTIEK BOOLEAN,
-    DATUMOPNAME DATE,
-    DEFINITIE TEXT,
-    DOMEIN VARCHAR(80),
-    EA_GUID VARCHAR(255),
-    HEEFT_DATATYPE_ID INTEGER,
-    HERKOMST VARCHAR(80),
-    HERKOMSTDEFINITIE VARCHAR(80),
-    ID INTEGER,
-    IDENTIFICEREND BOOLEAN,
-    INDICATIEAFLEIDBAAR BOOLEAN,
-    INDICATIEMATERIELEHISTORIE BOOLEAN,
-    KARDINALITEIT VARCHAR(255),
-    LENGTE VARCHAR(255),
-    MOGELIJKGEENWAARDE BOOLEAN,
-    NAAM VARCHAR(80),
-    PATROON VARCHAR(255),
-    PRECISIE INTEGER,
-    STEREOTYPE VARCHAR(255),
-    TOELICHTING TEXT
+CREATE TABLE attribuutsoort (
+    attribuutsoort_id INTEGER PRIMARY KEY,
+    authentiek BOOLEAN,
+    bezit_objecttype_id INTEGER,
+    datum_opname DATE,
+    definitie TEXT,
+    domein VARCHAR(80),
+    ea_guid VARCHAR(36),
+    heeft_datatype_id INTEGER,
+    herkomst VARCHAR(80),
+    herkomst_definitie VARCHAR(80),
+    identificerend BOOLEAN,
+    indicatie_afleidbaar BOOLEAN,
+    indicatie_materiele_historie BOOLEAN,
+    kardinaliteit VARCHAR(40),
+    lengte VARCHAR(40),
+    mogelijk_geen_waarde BOOLEAN,
+    naam VARCHAR(80),
+    patroon VARCHAR(40),
+    precisie INTEGER,
+    stereotype VARCHAR(40),
+    toelichting TEXT
 );
 
-CREATE TABLE APPLICATIE (
-    APPLICATIE_ID INTEGER PRIMARY KEY,
-    APPLICATIEURL VARCHAR(255),
-    BEHEERSTATUS INTEGER,
-    BELEIDSDOMEIN VARCHAR(255),
-    BEVAT_GEGEVEN_ID INTEGER,
-    CATEGORIE VARCHAR(255),
-    GUID VARCHAR(255),
-    NAAM VARCHAR(255),
-    OMSCHRIJVING TEXT,
-    PACKAGINGSTATUS INTEGER
+CREATE TABLE gegeven (
+    gegeven_id INTEGER PRIMARY KEY,
+    alias VARCHAR(255),
+    bevat_applicatie_id INTEGER,
+    ea_guid VARCHAR(36),
+    gedefinieerd_door_objecttype_id INTEGER,
+    levert_externe_bron_id INTEGER,
+    naam VARCHAR(255),
+    stereotype VARCHAR(255),
+    toelichting TEXT
 );
 
-CREATE TABLE KP_GGVN_CLSSFCT (
-    KP_GGVN_CLSSFCT_ID INTEGER PRIMARY KEY,
-    GEGEVEN_ID INTEGER,
-    CLASSIFICATIE_ID INTEGER
+CREATE TABLE relatiesoort (
+    relatiesoort_id INTEGER PRIMARY KEY,
+    authentiek BOOLEAN,
+    bezit_objecttype_id INTEGER,
+    datum_opname DATE,
+    definitie TEXT,
+    ea_guid VARCHAR(36),
+    gerelateerd_objecttype_objecttype_id INTEGER,
+    herkomst VARCHAR(80),
+    herkomst_definitie VARCHAR(80),
+    indicatie_afleidbaar BOOLEAN,
+    indicatie_materiele_historie BOOLEAN,
+    kardinaliteit VARCHAR(40),
+    mogelijk_geen_waarde BOOLEAN,
+    naam VARCHAR(80),
+    toelichting TEXT,
+    unidirectioneel VARCHAR(40)
 );
 
-CREATE TABLE GENERALISATIE (
-    GENERALISATIE_ID INTEGER PRIMARY KEY,
-    DATUMOPNAME DATE,
-    DEFINITIE TEXT,
-    EA_GUID VARCHAR(255),
-    HERKOMST VARCHAR(255),
-    HERKOMSTDEFINITIE VARCHAR(255),
-    ID INTEGER,
-    INDICATIEMATERIELEHISTORIE BOOLEAN,
-    NAAM VARCHAR(255),
-    TOELICHTING TEXT
+CREATE TABLE kp_ggvn_clssfct (
+    kp_ggvn_clssfct_id INTEGER PRIMARY KEY,
+    gegeven_id INTEGER,
+    classificatie_id INTEGER
 );
 
-ALTER TABLE KP_GGVN_CLSSFCT ADD CONSTRAINT FK_KP_GGVN_CLSSFCT_1 FOREIGN KEY (GEGEVEN_ID) REFERENCES GEGEVEN (GEGEVEN_ID);
--- GEGEVEN (many-to-many junction, Connector_ID: 639)
+ALTER TABLE kp_ggvn_clssfct ADD CONSTRAINT fk_kp_ggvn_clssfct_1 FOREIGN KEY (gegeven_id) REFERENCES gegeven (gegeven_id);
+-- gegeven (many-to-many junction, Connector_ID: 11427)
 
-ALTER TABLE KP_GGVN_CLSSFCT ADD CONSTRAINT FK_KP_GGVN_CLSSFCT_2 FOREIGN KEY (CLASSIFICATIE_ID) REFERENCES CLASSIFICATIE (CLASSIFICATIE_ID);
--- CLASSIFICATIE (many-to-many junction, Connector_ID: 639)
+ALTER TABLE kp_ggvn_clssfct ADD CONSTRAINT fk_kp_ggvn_clssfct_2 FOREIGN KEY (classificatie_id) REFERENCES classificatie (classificatie_id);
+-- classificatie (many-to-many junction, Connector_ID: 11427)
 
-ALTER TABLE RELATIESOORT ADD CONSTRAINT FK_RELATIESOORT_GERELATEERDOBJECTTYPE FOREIGN KEY (GERELATEERDOBJECTTYPE_OBJECTTYPE_ID) REFERENCES OBJECTTYPE (OBJECTTYPE_ID);
--- GERELATEERDOBJECTTYPE (0..* to 1, Connector_ID: 616)
+ALTER TABLE relatiesoort ADD CONSTRAINT fk_relatiesoort_gerelateerd_objecttype FOREIGN KEY (gerelateerd_objecttype_objecttype_id) REFERENCES objecttype (objecttype_id);
+-- gerelateerd_objecttype (0..* to 1, Connector_ID: 11404)
 
-ALTER TABLE OBJECTTYPE ADD CONSTRAINT FK_OBJECTTYPE_BEZIT FOREIGN KEY (BEZIT_RELATIESOORT_ID) REFERENCES RELATIESOORT (RELATIESOORT_ID);
--- BEZIT (1 to 0..*, Connector_ID: 617)
+ALTER TABLE relatiesoort ADD CONSTRAINT fk_relatiesoort_bezit FOREIGN KEY (bezit_objecttype_id) REFERENCES objecttype (objecttype_id);
+-- bezit (1 to 0..*, Connector_ID: 11405)
 
-ALTER TABLE OBJECTTYPE ADD CONSTRAINT FK_OBJECTTYPE_GENERALISATIE FOREIGN KEY (GENERALISATIE_ID) REFERENCES GENERALISATIE (GENERALISATIE_ID);
--- unnamed (1 to 0..1, Connector_ID: 626)
+ALTER TABLE objecttype ADD CONSTRAINT fk_objecttype_generalisatie FOREIGN KEY (generalisatie_id) REFERENCES generalisatie (generalisatie_id);
+-- unnamed (1 to 0..1, Connector_ID: 11414)
 
-ALTER TABLE GEGEVEN ADD CONSTRAINT FK_GEGEVEN_GEDEFINIEERD_DOOR FOREIGN KEY (GEDEFINIEERD_DOOR_OBJECTTYPE_ID) REFERENCES OBJECTTYPE (OBJECTTYPE_ID);
--- GEDEFINIEERD_DOOR (0..* to 0..1, Connector_ID: 627)
+ALTER TABLE gegeven ADD CONSTRAINT fk_gegeven_gedefinieerd_door FOREIGN KEY (gedefinieerd_door_objecttype_id) REFERENCES objecttype (objecttype_id);
+-- gedefinieerd_door (0..* to 0..1, Connector_ID: 11415)
 
-ALTER TABLE EXTERNE_BRON ADD CONSTRAINT FK_EXTERNE_BRON_LEVERT FOREIGN KEY (LEVERT_GEGEVEN_ID) REFERENCES GEGEVEN (GEGEVEN_ID);
--- LEVERT (0..1 to 0..*, Connector_ID: 629)
+ALTER TABLE gegeven ADD CONSTRAINT fk_gegeven_levert FOREIGN KEY (levert_externe_bron_id) REFERENCES externe_bron (externe_bron_id);
+-- levert (0..1 to 0..*, Connector_ID: 11417)
 
-ALTER TABLE OBJECTTYPE ADD CONSTRAINT FK_OBJECTTYPE_BEZIT_2 FOREIGN KEY (BEZIT_ATTRIBUUTSOORT_ID) REFERENCES ATTRIBUUTSOORT (ATTRIBUUTSOORT_ID);
--- BEZIT (0..1 to 0..*, Connector_ID: 640)
+ALTER TABLE attribuutsoort ADD CONSTRAINT fk_attribuutsoort_bezit FOREIGN KEY (bezit_objecttype_id) REFERENCES objecttype (objecttype_id);
+-- bezit (0..1 to 0..*, Connector_ID: 11428)
 
-ALTER TABLE ATTRIBUUTSOORT ADD CONSTRAINT FK_ATTRIBUUTSOORT_HEEFT FOREIGN KEY (HEEFT_DATATYPE_ID) REFERENCES DATATYPE (DATATYPE_ID);
--- HEEFT (0..* to 0..1, Connector_ID: 641)
+ALTER TABLE attribuutsoort ADD CONSTRAINT fk_attribuutsoort_heeft FOREIGN KEY (heeft_datatype_id) REFERENCES datatype (datatype_id);
+-- heeft (0..* to 0..1, Connector_ID: 11429)
 
-ALTER TABLE APPLICATIE ADD CONSTRAINT FK_APPLICATIE_BEVAT FOREIGN KEY (BEVAT_GEGEVEN_ID) REFERENCES GEGEVEN (GEGEVEN_ID);
--- BEVAT (0..1 to 0..*, Connector_ID: 645)
+ALTER TABLE gegeven ADD CONSTRAINT fk_gegeven_bevat FOREIGN KEY (bevat_applicatie_id) REFERENCES applicatie (applicatie_id);
+-- bevat (0..1 to 0..*, Connector_ID: 11433)
 

@@ -1,396 +1,17 @@
-CREATE TABLE [KP_GMNT_IS_OVRGGN_IN] (
-    [KP_GMNT_IS_OVRGGN_IN_ID] INT PRIMARY KEY,
-    [IS_OVERGEGAAN_IN_1_ID] INT,
-    [IS_OVERGEGAAN_IN_2_ID] INT
+CREATE TABLE [aard_zakelijk_recht] (
+    [aard_zakelijk_recht_id] INT PRIMARY KEY,
+    [code_aard_zakelijk_recht] INT,
+    [datum_begin_geldigheid_aard_zakelijk_recht] DATE,
+    [datum_einde_geldigheid_aard_zakelijk_recht] DATE,
+    [naam_aard_zakelijk_recht] NVARCHAR(255)
 );
 
-CREATE TABLE [VERBLIJFSOBJECT] (
-    [ADRESSEERBAAROBJECT_ID] INT PRIMARY KEY,
-    [AANTALKAMERS] VARCHAR(255),
-    [BEGINGELDIGHEID] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDGELDIGHEID] DATE,
-    [GEBRUIKSDOEL_ENUM_ID] INT,
-    [GECONSTATEERD_ENUM_ID] INT,
-    [GEOMETRIE] GEOMETRY,
-    [HEEFT_VASTGOEDOBJECT_ID] INT,
-    [HOOGSTEBOUWLAAG] VARCHAR(255),
-    [IDENTIFICATIE] VARCHAR(255),
-    [LAAGSTEBOUWLAAG] VARCHAR(255),
-    [ONTSLUITINGVERDIEPING_ENUM_ID] INT,
-    [OPPERVLAKTE] INT,
-    [SOORTWOONOBJECT_ENUM_ID] INT,
-    [STATUS_ENUM_ID] INT,
-    [TOEGANGBOUWLAAG] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [adelijke_titel_enum] (
+    [adelijke_titel_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [NUMMERAANDUIDING] (
-    [NUMMERAANDUIDING_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDEGELDIGHEID] DATE,
-    [GECONSTATEERD_ENUM_ID] INT,
-    [GEOMETRIE] GEOMETRY,
-    [HUISLETTER] VARCHAR(255),
-    [HUISNUMMER] VARCHAR(255),
-    [HUISNUMMERTOEVOEGING] VARCHAR(255),
-    [IDENTIFICATIE] VARCHAR(255),
-    [LIGT_AAN_OPENBARERUIMTE_ID] INT,
-    [LIGT_IN_BUURT_ID] INT,
-    [LIGT_IN_WOONPLAATS_ID] INT,
-    [POSTCODE] VARCHAR(255),
-    [STATUS_ENUM_ID] INT,
-    [TYPEADRESSEERBAAROBJECT_ENUM_ID] INT,
-    [VERSIE] INT
-);
-
-CREATE TABLE [VERHUURBAAR_EENHEID] (
-    [VERHUURBAAR_EENHEID_ID] INT PRIMARY KEY,
-    [ADRES] VARCHAR(255),
-    [AFMETING] INT,
-    [BETREFT_VASTGOEDCONTRACTREGEL_ID] INT,
-    [BEZETTING] INT,
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [DATUMWERKELIJKBEGIN] DATE,
-    [DATUMWERKELIJKEINDE] DATE,
-    [HUURPRIJS] DECIMAL(10,2),
-    [IDENTIFICATIE] VARCHAR(80),
-    [NAAM] VARCHAR(80),
-    [NETTOOMTREK] INT,
-    [NETTOOPPERVLAK] INT,
-    [OPMERKINGEN] NVARCHAR(MAX),
-    [TYPE] VARCHAR(80)
-);
-
-CREATE TABLE [STATUSNUMMERAANDUIDING_ENUM] (
-    [STATUSNUMMERAANDUIDING_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [STATUSNUMMERAANDUIDING_ENUM] ([STATUSNUMMERAANDUIDING_ENUM_ID], VALUE) VALUES
-    (1, 'LEEG'),
-    (2, 'NAAMGEVING_INGETROKKEN'),
-    (3, 'NAAMGEVING_UITGEGEVEN'),
-    (4, 'ONBEKEND');
-
-CREATE TABLE [KP_VSTGDBJCT_KDSTRLNRRNDZK] (
-    [KP_VSTGDBJCT_KDSTRLNRRNDZK_ID] INT PRIMARY KEY,
-    [VASTGOEDOBJECT_ID] INT,
-    [KADASTRALEONROERENDEZAAK_ID] INT
-);
-
-CREATE TABLE [KP_NTNTRLJKPRSN_NTRLJKPRSN] (
-    [KP_NTNTRLJKPRSN_NTRLJKPRSN_ID] INT PRIMARY KEY,
-    [NIETNATUURLIJKPERSOON_ID] INT,
-    [NATUURLIJKPERSOON_ID] INT
-);
-
-CREATE TABLE [KP_VRBLJFSBJCT_PND] (
-    [KP_VRBLJFSBJCT_PND_ID] INT PRIMARY KEY,
-    [VERBLIJFSOBJECT_ID] INT,
-    [PAND_ID] INT
-);
-
-CREATE TABLE [LOCATIEONROERENDEZAAK] (
-    [LOCATIEONROERENDEZAAK_ID] INT PRIMARY KEY,
-    [ADRESTYPE_ENUM_ID] INT,
-    [CULTUURCODEBEBOUWD] VARCHAR(255),
-    [DATUMBEGINGELDIGHEID] DATE,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [GEOMETRIE] GEOMETRY,
-    [HEEFT_ADRESSEERBAAR_OBJECT_ADRESSEERBAAROBJECT_ID] INT,
-    [HEEFT_ADRES_KADASTRALEONROERENDEZAAK_ID] INT,
-    [LOCATIEOMSCHRIJVING] VARCHAR(255)
-);
-
-CREATE TABLE [KPONSTAANUIT] (
-    [KPONSTAANUIT_ID] INT PRIMARY KEY,
-    [APPARTEMENTSRECHTSPLITSING_ID] INT,
-    [DATUMBEGINGELDIGHEID] DATE,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [IS_ONTSTAAN_UIT_ZAKELIJKRECHT_ID] INT
-);
-
-CREATE TABLE [STATLIGPLAATSSTANDPLAATS_ENUM] (
-    [STATLIGPLAATSSTANDPLAATS_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [STATLIGPLAATSSTANDPLAATS_ENUM] ([STATLIGPLAATSSTANDPLAATS_ENUM_ID], VALUE) VALUES
-    (1, 'LEEG'),
-    (2, 'ONBEKEND'),
-    (3, 'PLAATS_AANGEWEZEN'),
-    (4, 'PLAATS_INGETROKKEN');
-
-CREATE TABLE [RECHTSPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [ADRESBINNENLAND] VARCHAR(255),
-    [ADRESBUITENLAND] VARCHAR(255),
-    [ADRESCORRESPONDENTIE] VARCHAR(100),
-    [EMAILADRES] VARCHAR(80),
-    [FAXNUMMER] VARCHAR(20),
-    [HEEFT_TENAAMSTELLING_ID] INT,
-    [IDENTIFICATIE] VARCHAR(255),
-    [KVKNUMMER] VARCHAR(20),
-    [NAAM] VARCHAR(200),
-    [RECHTSVORM] VARCHAR(100),
-    [REKENINGNUMMER] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20)
-);
-
-CREATE TABLE [NADAANVULLINGBRP] (
-    [NUMMERAANDUIDING_ID] INT PRIMARY KEY,
-    [OPMERKINGEN] VARCHAR(100)
-);
-
-CREATE TABLE [NATUURLIJKPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [AANDUIDINGNAAMGEBRUIK] VARCHAR(50),
-    [AANHEFAANSCHRIJVING] VARCHAR(50),
-    [ACADEMISCHETITEL] VARCHAR(80),
-    [ACHTERNAAM] VARCHAR(100),
-    [ADELLIJKETITELOFPREDIKAAT_ENUM_ID] INT,
-    [ANUMMER] VARCHAR(20),
-    [BIJZONDERNEDERLANDERSCHAP] VARCHAR(50),
-    [BURGERSERVICENUMMER] VARCHAR(255),
-    [DATUMGEBOORTE] DATE,
-    [DATUMOVERLIJDEN] DATE,
-    [GEBOORTELAND] VARCHAR(255),
-    [GEBOORTEPLAATS] VARCHAR(200),
-    [GESLACHTSAANDUIDING] VARCHAR(255),
-    [GESLACHTSNAAM] VARCHAR(200),
-    [GESLACHTSNAAMAANSCHRIJVING] VARCHAR(200),
-    [HANDLICHTING] VARCHAR(50),
-    [INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID] INT,
-    [INDICATIEOVERLEDEN_ENUM_ID] INT,
-    [LANDOVERLIJDEN] VARCHAR(255),
-    [NATIONALITEIT] VARCHAR(100),
-    [OVERLIJDENSPLAATS] VARCHAR(200),
-    [VOORLETTERSAANSCHRIJVING] VARCHAR(20),
-    [VOORNAMEN] VARCHAR(200),
-    [VOORNAMENAANSCHRIJVING] VARCHAR(200),
-    [VOORVOEGSELGESLACHTSNAAM] VARCHAR(80)
-);
-
-CREATE TABLE [ZAKELIJKRECHT] (
-    [ZAKELIJKRECHT_ID] INT PRIMARY KEY,
-    [AARDZAKELIJKRECHT] VARCHAR(255),
-    [DATUMEINDERECHT] DATE,
-    [DATUMINGANGRECHT] DATE,
-    [IDENTIFICATIEZAKELIJKRECHT] VARCHAR(255),
-    [IS_BELAST_MET_ZAKELIJKRECHT_ID] INT,
-    [RUST_OP_KADASTRALEONROERENDEZAAK_ID] INT,
-    [TOELICHTINGBEWAARDER] VARCHAR(100)
-);
-
-CREATE TABLE [CULTUURCODEBEBOUWD] (
-    [CULTUURCODEBEBOUWD_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(255),
-    [DATUMBEGINGELDIGHEIDCULTUURCODEBEBOUWD] DATE,
-    [DATUMEINDEGELDIGHEIDCULTUURCODEBEBOUWD] DATE,
-    [NAAMCULTUURCODEBEBOUWD] VARCHAR(255)
-);
-
-CREATE TABLE [VASTGOED_CONTRACT] (
-    [VASTGOED_CONTRACT_ID] INT PRIMARY KEY,
-    [BESCHRIJVING] VARCHAR(200),
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [HEEFT_RECHTSPERSOON_ID] INT,
-    [IDENTIFICATIE] VARCHAR(80),
-    [MAANDBEDRAG] DECIMAL(10,2),
-    [OPZEGTERMIJN] VARCHAR(80),
-    [STATUS] VARCHAR(80),
-    [TYPE] VARCHAR(80)
-);
-
-CREATE TABLE [ONTSLUITINGSWIJZEVERDIEPING_ENUM] (
-    [ONTSLUITINGSWIJZEVERDIEPING_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [ONTSLUITINGSWIJZEVERDIEPING_ENUM] ([ONTSLUITINGSWIJZEVERDIEPING_ENUM_ID], VALUE) VALUES
-    (1, 'LEEG'),
-    (2, 'LIFT'),
-    (3, 'ONBEKEND'),
-    (4, 'ROLTRAP'),
-    (5, 'TRAP');
-
-CREATE TABLE [AARDZAKELIJKRECHT] (
-    [AARDZAKELIJKRECHT_ID] INT PRIMARY KEY,
-    [CODEAARDZAKELIJKRECHT] VARCHAR(255),
-    [DATUMBEGINGELDIGHEIDAARDZAKELIJKRECHT] DATE,
-    [DATUMEINDEGELDIGHEIDAARDZAKELIJKRECHT] DATE,
-    [NAAMAARDZAKELIJKRECHT] VARCHAR(255)
-);
-
-CREATE TABLE [NIETNATUURLIJKPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [DATUMAANVANG] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMUITSCHRIJVING] DATE,
-    [DATUMVOORTZETTING] DATE,
-    [FAXNUMMER] VARCHAR(20),
-    [INGESCHREVEN_ENUM_ID] INT,
-    [INOPRICHTING_ENUM_ID] INT,
-    [KVKNUMMER] VARCHAR(255),
-    [NNPID] VARCHAR(255),
-    [RECHTSVORM_ENUM_ID] INT,
-    [RSINNUMMER] VARCHAR(255),
-    [STATUTAIRENAAM] VARCHAR(255),
-    [STATUTAIREZETEL] VARCHAR(255),
-    [WEBSITEURL] VARCHAR(200)
-);
-
-CREATE TABLE [KPBETROKKENBIJ] (
-    [KPBETROKKENBIJ_ID] INT PRIMARY KEY,
-    [APPARTEMENTSRECHTSPLITSING_ID] INT,
-    [DATUMBEGINGELDIGHEID] DATE,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [IS_BETROKKEN_BIJ_ZAKELIJKRECHT_ID] INT
-);
-
-CREATE TABLE [STATUSVERBLIJFSOBJECT_ENUM] (
-    [STATUSVERBLIJFSOBJECT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [STATUSVERBLIJFSOBJECT_ENUM] ([STATUSVERBLIJFSOBJECT_ENUM_ID], VALUE) VALUES
-    (1, 'LEEG'),
-    (2, 'NIET_GEREALISEERD_VERBLIJFSOBJECT'),
-    (3, 'ONBEKEND'),
-    (4, 'VERBLIJFSOBJECT_BUITEN_GEBRUIK'),
-    (5, 'VERBLIJFSOBJECT_GEVORMD'),
-    (6, 'VERBLIJFSOBJECT_INGETROKKEN'),
-    (7, 'VERBLIJFSOBJECT_IN_GEBRUIK'),
-    (8, 'VERBLIJFSOBJECT_IN_GEBRUIK_NIET_INGEMETEN_');
-
-CREATE TABLE [ADRESSEERBAAROBJECT] (
-    [ADRESSEERBAAROBJECT_ID] INT PRIMARY KEY,
-    [HEEFT_ALS_HOOFDADRES_NUMMERAANDUIDING_ID] INT,
-    [HEEFT_ALS_NEVENADRES_NUMMERAANDUIDING_ID] INT,
-    [IDENTIFICATIE] VARCHAR(255),
-    [TYPEADRESSEERBAAROBJECT_ENUM_ID] INT,
-    [VERSIE] INT
-);
-
-CREATE TABLE [WOONPLAATS] (
-    [WOONPLAATS_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDGELDIGHEID] DATE,
-    [EINDREGISTRATIE] DATE,
-    [GECONSTATEERD_ENUM_ID] INT,
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [LIGT_IN_GEMEENTE_ID] INT,
-    [STATUS_ENUM_ID] INT,
-    [TIJDSTIPACTIEF] DATETIME2,
-    [TIJDSTIPREGISTRATIE] DATETIME2,
-    [VERSIE] INT,
-    [VOORKOMEN] DATE,
-    [WOONPLAATSNAAM] VARCHAR(80),
-    [WOONPLAATSNAAMNEN] VARCHAR(255)
-);
-
-CREATE TABLE [STATUSPAND_ENUM] (
-    [STATUSPAND_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [STATUSPAND_ENUM] ([STATUSPAND_ENUM_ID], VALUE) VALUES
-    (1, 'BOUWAANVRAAG_ONTVANGEN'),
-    (2, 'BOUWVERGUNNING_VERLEEND'),
-    (3, 'BOUW_GESTART'),
-    (4, 'LEEG'),
-    (5, 'NIET_GEREALISEERD_PAND'),
-    (6, 'ONBEKEND'),
-    (7, 'PAND_BUITEN_GEBRUIK'),
-    (8, 'PAND_GESLOOPT'),
-    (9, 'PAND_IN_GEBRUIK'),
-    (10, 'PAND_IN_GEBRUIK_NIET_INGEMETEN_'),
-    (11, 'PAND_TEN_ONRECHTE_OPGEVOERD'),
-    (12, 'SLOOPVERGUNNING_VERLEEND'),
-    (13, 'VERBOUWING_PAND');
-
-CREATE TABLE [TENAAMSTELLING] (
-    [TENAAMSTELLING_ID] INT PRIMARY KEY,
-    [AANDEELINRECHT] VARCHAR(255),
-    [BURGERLIJKESTAATTENTIJDEVANVERKRIJGING] DATETIME2,
-    [DATUMBEGINGELDIGHEID] DATE,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [EXPLOITANTCODE] VARCHAR(255),
-    [HEEFT_BETREKKING_OP_ZAKELIJKRECHT_ID] INT,
-    [IDENTIFICATIETENAAMSTELLING] VARCHAR(255),
-    [VERKLARINGINZAKEDERDENBESCHERMING] VARCHAR(100),
-    [VERKREGENNAMENSSAMENWERKINGSVERBAND_ENUM_ID] INT
-);
-
-CREATE TABLE [INGESCHREVENPERSOON] (
-    [RECHTSPERSOON_ID] INT PRIMARY KEY,
-    [ADRESHERKOMST] VARCHAR(255),
-    [ANUMMER] VARCHAR(20),
-    [BESCHRIJVINGLOCATIE] VARCHAR(200),
-    [BUITENLANDSREISDOCUMENT] VARCHAR(80),
-    [BURGERLIJKESTAAT] VARCHAR(255),
-    [DATUMBEGINGELDIGHEIDVERBLIJFPLAATS] DATE,
-    [DATUMEINDEGELDIGHEIDVERBLIJFSPLAATS] DATE,
-    [DATUMINSCHRIJVINGGEMEENTE] DATE,
-    [DATUMOPSCHORTINGBIJHOUDING] DATE,
-    [DATUMVERTREKUITNEDERLAND] DATE,
-    [DATUMVESTIGINGNEDERLAND] DATE,
-    [GEMEENTEVANINSCHRIJVING] VARCHAR(80),
-    [GEZINSRELATIE_ENUM_ID] INT,
-    [HEEFT_ALS_ADRES_NUMMERAANDUIDING_ID] INT,
-    [INDICATIEGEHEIM_ENUM_ID] INT,
-    [INGEZETENE_ENUM_ID] INT,
-    [LANDWAARNAARVERTROKKEN] VARCHAR(255),
-    [LANDWAARVANDAANINGESCHREVEN] VARCHAR(255),
-    [OUDER1] VARCHAR(255),
-    [OUDER2] VARCHAR(255),
-    [OUDER_1_INGESCHREVENPERSOON_ID] INT,
-    [OUDER_2_INGESCHREVENPERSOON_ID] INT,
-    [PARTNERID] VARCHAR(255),
-    [REDENEINDEBEWONING] DATE,
-    [REDENOPSCHORTINGBIJHOUDING] VARCHAR(200),
-    [SIGNALERINGREISDOCUMENT_ENUM_ID] INT,
-    [VERBLIJFSTITEL] VARCHAR(255)
-);
-
-CREATE TABLE [OVERIGBENOEMDTERREIN] (
-    [ADRESSEERBAAROBJECT_ID] INT PRIMARY KEY,
-    [GEBRUIKSDOELOVERIGBENOEMDTERREIN_ENUM_ID] INT,
-    [OVERIGBENOEMDTERREINIDENTIFICATIE] VARCHAR(255)
-);
-
-CREATE TABLE [GESLACHT_ENUM] (
-    [GESLACHT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [GESLACHT_ENUM] ([GESLACHT_ENUM_ID], VALUE) VALUES
-    (1, 'LEEG'),
-    (2, 'MAN'),
-    (3, 'ONBEKEND'),
-    (4, 'VROUW');
-
-CREATE TABLE [ADELIJKETITEL_ENUM] (
-    [ADELIJKETITEL_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [ADELIJKETITEL_ENUM] ([ADELIJKETITEL_ENUM_ID], VALUE) VALUES
+INSERT INTO [adelijke_titel_enum] ([adelijke_titel_enum_id], value) VALUES
     (1, 'BARON'),
     (2, 'BARONES'),
     (3, 'GRAAF'),
@@ -405,243 +26,88 @@ INSERT INTO [ADELIJKETITEL_ENUM] ([ADELIJKETITEL_ENUM_ID], VALUE) VALUES
     (12, 'PRINSES'),
     (13, 'RIDDER');
 
-CREATE TABLE [KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ] (
-    [KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_ID] INT PRIMARY KEY,
-    [IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_1_ID] INT,
-    [IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_2_ID] INT
+CREATE TABLE [adresseerbaar_object] (
+    [adresseerbaar_object_id] INT PRIMARY KEY,
+    [heeft_als_hoofdadres_nummeraanduiding_id] INT,
+    [identificatie] NVARCHAR(MAX),
+    [type_adresseerbaar_object_enum_id] INT,
+    [versie] INT
 );
 
-CREATE TABLE [KP_ZKLJKRCHT_TNMSTLLNG] (
-    [KP_ZKLJKRCHT_TNMSTLLNG_ID] INT PRIMARY KEY,
-    [ZAKELIJKRECHT_ID] INT,
-    [TENAAMSTELLING_ID] INT
+CREATE TABLE [appartementsrechtsplitsing] (
+    [appartementsrechtsplitsing_id] INT PRIMARY KEY,
+    [ddentificatie_appartementsrechtsplitsing] NVARCHAR(250),
+    [type_splitsing_enum_id] INT
 );
 
-CREATE TABLE [OPENBARERUIMTE] (
-    [OPENBARERUIMTE_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDGELDIGHEID] DATE,
-    [GECONSTATEERD_ENUM_ID] INT,
-    [GEOMETRIE] GEOMETRY,
-    [HUISNUMMERRANGE_EVEN_EN_ONEVEN_NUMMERS] VARCHAR(255),
-    [HUISNUMMERRANGE_EVEN_NUMMERS] VARCHAR(255),
-    [HUISNUMMERRANGE_ONEVEN_NUMMERS] VARCHAR(255),
-    [IDENTIFICATIE] VARCHAR(255),
-    [LABELNAAM] VARCHAR(80),
-    [LIGT_IN_BUURT_ID] INT,
-    [LIGT_IN_WOONPLAATS_ID] INT,
-    [NAAMOPENBARERUIMTE] VARCHAR(80),
-    [STATUS_ENUM_ID] INT,
-    [STRAATCODE] VARCHAR(80),
-    [STRAATNAAM] VARCHAR(255),
-    [TYPEOPENBARERUIMTE_ENUM_ID] INT,
-    [VERSIE] INT,
-    [WEGSEGMENT] VARCHAR(255)
+CREATE TABLE [boolean_enum] (
+    [boolean_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [KADASTRALEONROERENDEZAAK] (
-    [KADASTRALEONROERENDEZAAK_ID] INT PRIMARY KEY,
-    [APPARTEMENTSRECHTVOLGNUMMER] VARCHAR(255),
-    [BEGRENZING] VARCHAR(255),
-    [CULTUURCODEONBEBOUWD] VARCHAR(255),
-    [DATUMBEGINGELDIGHEID] DATE,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [GERELATEERD_KADASTRALEONROERENDEZAAK_ID] INT,
-    [IDENTIFICATIE] VARCHAR(255),
-    [KADASTRALEGEMEENTE] VARCHAR(20),
-    [KADASTRALEGEMEENTECODE] VARCHAR(20),
-    [KOOPJAAR] INT,
-    [KOOPSOM] VARCHAR(255),
-    [LANDINRICHTINGRENTEBEDRAG] DECIMAL(10,2),
-    [LANDINRICHTINGRENTEEINDEJAAR] DATE,
-    [LIGGING] VARCHAR(255),
-    [LOCATIEOMSCHRIJVING] VARCHAR(255),
-    [OPPERVLAKTE] INT,
-    [PERCEELNUMMER] VARCHAR(255),
-    [SECTIE] VARCHAR(255),
-    [VALUTACODE] VARCHAR(255)
-);
-
-CREATE TABLE [CULTUURCODEONBEBOUWD] (
-    [CULTUURCODEONBEBOUWD_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(255),
-    [DATUMBEGINGELDIGHEIDCULTUURCODEONBEBOUWD] DATE,
-    [DATUMEINDEGELDIGHEIDCULTUURCODEONBEBOUWD] DATE,
-    [NAAMCULTUURCODEONBEBOUWD] VARCHAR(255)
-);
-
-CREATE TABLE [STATUSOPENBARERUIMTE_ENUM] (
-    [STATUSOPENBARERUIMTE_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [STATUSOPENBARERUIMTE_ENUM] ([STATUSOPENBARERUIMTE_ENUM_ID], VALUE) VALUES
-    (1, 'LEEG'),
-    (2, 'NAAMGEVING_INGETROKKEN'),
-    (3, 'NAAMGEVING_UITGEGEVEN'),
+INSERT INTO [boolean_enum] ([boolean_enum_id], value) VALUES
+    (1, 'JA'),
+    (2, 'LEEG'),
+    (3, 'NEE'),
     (4, 'ONBEKEND');
 
-CREATE TABLE [GEZINSRELATIE_ENUM] (
-    [GEZINSRELATIE_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [buurt] (
+    [buurt_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [code] NVARCHAR(2),
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [eind_geldigheid] DATE,
+    [geconstateerd_enum_id] INT,
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(MAX),
+    [ligt_in_openbare_ruimte_id] INT,
+    [ligt_in_wijk_id] INT,
+    [naam] NVARCHAR(40),
+    [status_enum_id] INT,
+    [versie] INT
 );
 
-INSERT INTO [GEZINSRELATIE_ENUM] ([GEZINSRELATIE_ENUM_ID], VALUE) VALUES
-    (1, 'ALLEENSTAAND_SAMENWONEND'),
-    (2, 'ECHTGENOTE_BINNEN_GEZIN'),
-    (3, 'HOOFD_GEZIN_MET_KIND_EREN_'),
-    (4, 'HOOFD_GEZIN_ZONDER_KIND_EREN_'),
-    (5, 'HOOFD_HUWELIJK_GELIJK_GESLACHT'),
-    (6, 'HOOFD_PARTNERRELATIE'),
-    (7, 'KIND'),
-    (8, 'LEEG'),
-    (9, 'ONBEKEND'),
-    (10, 'OUDER_MET_KIND_EREN_');
-
-CREATE TABLE [BUURT] (
-    [BUURT_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [CODE] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [EINDGELDIGHEID] DATE,
-    [GECONSTATEERD_ENUM_ID] INT,
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [LIGT_IN_WIJK_ID] INT,
-    [NAAM] VARCHAR(255),
-    [STATUS_ENUM_ID] INT,
-    [VERSIE] INT
+CREATE TABLE [cultuurcode_bebouwd] (
+    [cultuurcode_bebouwd_id] INT PRIMARY KEY,
+    [code] INT,
+    [datum_begin_geldigheid_cultuurcode_bebouwd] DATE,
+    [datum_einde_geldigheid_cultuurcode_bebouwd] DATE,
+    [naam_cultuurcode_bebouwd] NVARCHAR(255)
 );
 
-CREATE TABLE [STANDPLAATS] (
-    [ADRESSEERBAAROBJECT_ID] INT PRIMARY KEY,
-    [DATUM_BEGIN_GELDIGHEID] DATE,
-    [DATUM_EINDE] DATE,
-    [DATUM_EINDE_GELDIGHEID] DATE,
-    [DATUM_INGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [GECONSTATEERD_ENUM_ID] INT,
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [STATUS] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [cultuurcode_onbebouwd] (
+    [cultuurcode_onbebouwd_id] INT PRIMARY KEY,
+    [code] INT,
+    [datum_begin_geldigheid_cultuurcode_onbebouwd] DATE,
+    [datum_einde_geldigheid_cultuurcode_onbebouwd] DATE,
+    [naam_cultuurcode_onbebouwd] NVARCHAR(255)
 );
 
-CREATE TABLE [VASTGOEDCONTRACTREGEL] (
-    [VASTGOEDCONTRACTREGEL_ID] INT PRIMARY KEY,
-    [BEDRAG] DECIMAL(10,2),
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [FREQUENTIE] VARCHAR(80),
-    [HEEFT_VASTGOED_CONTRACT_ID] INT,
-    [IDENTIFICATIE] VARCHAR(80),
-    [OMSCHRIJVING] VARCHAR(200),
-    [STATUS] VARCHAR(80),
-    [TYPE] VARCHAR(80)
+CREATE TABLE [energielabel_gebouwen_enum] (
+    [energielabel_gebouwen_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [TYPERINGAPPARTEMENTSRECHTSPLITSING_ENUM] (
-    [TYPERINGAPPARTEMENTSRECHTSPLITSING_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+INSERT INTO [energielabel_gebouwen_enum] ([energielabel_gebouwen_enum_id], value) VALUES
+    (1, 'A'),
+    (2, 'A_'),
+    (3, 'A_'),
+    (4, 'B'),
+    (5, 'C'),
+    (6, 'D'),
+    (7, 'E'),
+    (8, 'F'),
+    (9, 'G'),
+    (10, 'LEEG'),
+    (11, 'ONBEKEND');
+
+CREATE TABLE [gebruiksdoel_enum] (
+    [gebruiksdoel_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-INSERT INTO [TYPERINGAPPARTEMENTSRECHTSPLITSING_ENUM] ([TYPERINGAPPARTEMENTSRECHTSPLITSING_ENUM_ID], VALUE) VALUES
-    (1, 'HOOFDSPLITSING'),
-    (2, 'LEEG'),
-    (3, 'ONBEKEND'),
-    (4, 'ONDERSPLITSING'),
-    (5, 'SPLITSINGAFKOOPERFPACHT');
-
-CREATE TABLE [LIGPLAATS] (
-    [ADRESSEERBAAROBJECT_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] INT,
-    [EINDGELDIGHEID] DATE,
-    [GECONSTATEERD_ENUM_ID] INT,
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [STATUS] VARCHAR(255),
-    [VERSIE] VARCHAR(255)
-);
-
-CREATE TABLE [VASTGOEDOBJECT] (
-    [VASTGOEDOBJECT_ID] INT PRIMARY KEY,
-    [AANTALETAGES] INT,
-    [AANTALPARKEERPLAATSEN] INT,
-    [AANTALRIOLERINGEN] INT,
-    [ADRESAANDUIDING] VARCHAR(255),
-    [AFGEKOCHTEERFPACHT_ENUM_ID] INT,
-    [AFGESPROKENCONDITIESCORE_ENUM_ID] INT,
-    [AFKOOPWAARDE] VARCHAR(255),
-    [ASBESTRAPPORTAGEAANWEZIG_ENUM_ID] INT,
-    [BEDRAGAANKOOP] DECIMAL(10,2),
-    [BESTEMMINGSPLAN] VARCHAR(200),
-    [BOEKWAARDE] VARCHAR(255),
-    [BOUWJAAR] INT,
-    [BOUWWERK] VARCHAR(80),
-    [BOVENLIGGENDNIVEAU] VARCHAR(80),
-    [BOVENLIGGENDNIVEAUCODE] VARCHAR(20),
-    [BRUTOVLOEROPPERVLAKTE] INT,
-    [CO2UITSTOOT] INT,
-    [CONDITIESCORE_ENUM_ID] INT,
-    [DATUMAFSTOTEN] DATE,
-    [DATUMBEREKENINGOPPERVLAK] DATE,
-    [DATUMEIGENDOM] DATE,
-    [DATUMVERKOOP] DATE,
-    [DEELPORTEFEUILLE] VARCHAR(80),
-    [ENERGIEKOSTEN] DECIMAL(10,2),
-    [ENERGIELABEL_ENUM_ID] INT,
-    [ENERGIEVERBRUIK] INT,
-    [FISCALEWAARDE] VARCHAR(255),
-    [FOTO] VARCHAR(255),
-    [GEARCHIVEERD_ENUM_ID] INT,
-    [HEEFT_VASTGOEDCONTRACTREGEL_ID] INT,
-    [HEEFT_VERHUURBAAR_EENHEID_ID] INT,
-    [HERBOUWWAARDE] VARCHAR(255),
-    [HOOFDSTUK] VARCHAR(80),
-    [IDENTIFICATIE] VARCHAR(80),
-    [JAARLAATSTERENOVATIE] VARCHAR(255),
-    [KOSTENPLAATS] DECIMAL(10,2),
-    [LOCATIE] VARCHAR(255),
-    [MARKTWAARDE] VARCHAR(255),
-    [MONUMENT_ENUM_ID] INT,
-    [NAAM] VARCHAR(80),
-    [OBJECTSTATUS] VARCHAR(255),
-    [OBJECTSTATUSCODE] VARCHAR(255),
-    [OBJECTTYPE] VARCHAR(80),
-    [OBJECTTYPECODE] VARCHAR(255),
-    [OMSCHRIJVING] VARCHAR(80),
-    [ONDERHOUDSCATEGORIE] VARCHAR(80),
-    [OPPERVLAKTEKANTOOR] INT,
-    [PORTEFEUILLE] VARCHAR(80),
-    [PORTEFEUILLECODE] VARCHAR(255),
-    [PROVINCIE] VARCHAR(255),
-    [TOELICHTING] NVARCHAR(MAX),
-    [VERHUURBAARVLOEROPPERVLAK] INT,
-    [VERKOOPBAARHEID] VARCHAR(80),
-    [VERKOOPBEDRAG] DECIMAL(10,2),
-    [VERZEKERDEWAARDE] VARCHAR(255),
-    [WAARDEGROND] VARCHAR(255),
-    [WAARDEOPSTAL] VARCHAR(255),
-    [WIJK] VARCHAR(255),
-    [WOZWAARDE] VARCHAR(255)
-);
-
-CREATE TABLE [GEBRUIKSDOEL_ENUM] (
-    [GEBRUIKSDOEL_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [GEBRUIKSDOEL_ENUM] ([GEBRUIKSDOEL_ENUM_ID], VALUE) VALUES
+INSERT INTO [gebruiksdoel_enum] ([gebruiksdoel_enum_id], value) VALUES
     (1, 'BIJEENKOMSTFUNCTIE'),
     (2, 'CELFUNCTIE_'),
     (3, 'GEZONDHEIDSZORGFUNCTIE'),
@@ -656,23 +122,386 @@ INSERT INTO [GEBRUIKSDOEL_ENUM] ([GEBRUIKSDOEL_ENUM_ID], VALUE) VALUES
     (12, 'WINKELFUNCTIE_'),
     (13, 'WOONFUNCTIE_');
 
-CREATE TABLE [STATUSWOONPLAATS_ENUM] (
-    [STATUSWOONPLAATS_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [gemeente] (
+    [gemeente_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [eind_geldigheid] DATE,
+    [geconstateerd_enum_id] INT,
+    [gemeentecode] NVARCHAR(4),
+    [gemeentenaam] NVARCHAR(80),
+    [gemeentenaam_nen] NVARCHAR(24),
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(MAX),
+    [versie] INT
 );
 
-INSERT INTO [STATUSWOONPLAATS_ENUM] ([STATUSWOONPLAATS_ENUM_ID], VALUE) VALUES
+CREATE TABLE [geslacht_enum] (
+    [geslacht_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [geslacht_enum] ([geslacht_enum_id], value) VALUES
     (1, 'LEEG'),
-    (2, 'ONBEKEND'),
-    (3, 'WOONPLAATS_AANGEWEZEN'),
-    (4, 'WOONPLAATS_INGETROKKEN_');
+    (2, 'MAN'),
+    (3, 'ONBEKEND'),
+    (4, 'VROUW');
 
-CREATE TABLE [SOORTRECHTSVORM_ENUM] (
-    [SOORTRECHTSVORM_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [gezinsrelatie_enum] (
+    [gezinsrelatie_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-INSERT INTO [SOORTRECHTSVORM_ENUM] ([SOORTRECHTSVORM_ENUM_ID], VALUE) VALUES
+INSERT INTO [gezinsrelatie_enum] ([gezinsrelatie_enum_id], value) VALUES
+    (1, 'ALLEENSTAAND_SAMENWONEND'),
+    (2, 'ECHTGENOTE_BINNEN_GEZIN'),
+    (3, 'HOOFD_GEZIN_MET_KIND_EREN_'),
+    (4, 'HOOFD_GEZIN_ZONDER_KIND_EREN_'),
+    (5, 'HOOFD_HUWELIJK_GELIJK_GESLACHT'),
+    (6, 'HOOFD_PARTNERRELATIE'),
+    (7, 'KIND'),
+    (8, 'LEEG'),
+    (9, 'ONBEKEND'),
+    (10, 'OUDER_MET_KIND_EREN_');
+
+CREATE TABLE [ingeschreven_persoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [adres_herkomst] NVARCHAR(1),
+    [anummer] NVARCHAR(20),
+    [beschrijving_locatie] NVARCHAR(200),
+    [buitenlands_reisdocument] NVARCHAR(80),
+    [burgerlijke_staat] INT,
+    [datum_begin_geldigheid_verblijfplaats] DATE,
+    [datum_einde_geldigheid_verblijfsplaats] DATE,
+    [datum_inschrijving_gemeente] DATE,
+    [datum_opschorting_bijhouding] DATE,
+    [datum_vertrek_uit_nederland] CHAR(8),
+    [datum_vestiging_nederland] CHAR(8),
+    [gemeente_van_inschrijving] NVARCHAR(80),
+    [gezinsrelatie_enum_id] INT,
+    [heeft_als_adres_nummeraanduiding_id] INT,
+    [indicatie_geheim_enum_id] INT,
+    [ingezetene_enum_id] INT,
+    [land_waarnaar_vertrokken] NVARCHAR(255),
+    [land_waarvandaan_ingeschreven] NVARCHAR(255),
+    [ouder1] NVARCHAR(40),
+    [ouder2] NVARCHAR(40),
+    [ouder_1_ingeschreven_persoon_id] INT,
+    [ouder_2_ingeschreven_persoon_id] INT,
+    [partner_id] NVARCHAR(40),
+    [reden_einde_bewoning] NVARCHAR(200),
+    [reden_opschorting_bijhouding] NVARCHAR(200),
+    [signalering_reisdocument_enum_id] INT,
+    [verblijfstitel] NVARCHAR(255)
+);
+
+CREATE TABLE [kadastrale_onroerende_zaak] (
+    [kadastrale_onroerende_zaak_id] INT PRIMARY KEY,
+    [appartementsrechtvolgnummer] INT,
+    [begrenzing] GEOMETRY,
+    [cultuurcode_onbebouwd] NVARCHAR(255),
+    [datum_begin_geldigheid] DATE,
+    [datum_einde_geldigheid] DATE,
+    [gerelateerd_kadastrale_onroerende_zaak_id] INT,
+    [identificatie] NVARCHAR(250),
+    [kadastrale_gemeente] NVARCHAR(20),
+    [kadastrale_gemeentecode] NVARCHAR(20),
+    [koopjaar] INT,
+    [koopsom] DECIMAL(10,2),
+    [land_inrichting_rente_bedrag] DECIMAL(10,2),
+    [land_inrichting_rente_eindejaar] INT,
+    [ligging] GEOMETRY,
+    [locatie_omschrijving] NVARCHAR(1000),
+    [oppervlakte] INT,
+    [perceelnummer] INT,
+    [sectie] NVARCHAR(2),
+    [valutacode] NVARCHAR(255)
+);
+
+CREATE TABLE [kp_betrokken_bij] (
+    [kp_betrokken_bij_id] INT PRIMARY KEY,
+    [appartementsrechtsplitsing_id] INT,
+    [datum_begin_geldigheid] DATE,
+    [datum_einde_geldigheid] DATE,
+    [is_betrokken_bij_zakelijk_recht_id] INT
+);
+
+CREATE TABLE [kp_onstaan_uit] (
+    [kp_onstaan_uit_id] INT PRIMARY KEY,
+    [appartementsrechtsplitsing_id] INT,
+    [datum_begin_geldigheid] DATE,
+    [datum_einde_geldigheid] DATE,
+    [is_ontstaan_uit_zakelijk_recht_id] INT
+);
+
+CREATE TABLE [kp_gmnt_is_ovrggn_in] (
+    [kp_gmnt_is_ovrggn_in_id] INT PRIMARY KEY,
+    [is_overgegaan_in_1_id] INT,
+    [is_overgegaan_in_2_id] INT
+);
+
+CREATE TABLE [kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij] (
+    [kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_id] INT PRIMARY KEY,
+    [is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_1_id] INT,
+    [is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_2_id] INT
+);
+
+CREATE TABLE [kp_ntntrljkprsn_ntrljkprsn] (
+    [kp_ntntrljkprsn_ntrljkprsn_id] INT PRIMARY KEY,
+    [niet_natuurlijk_persoon_id] INT,
+    [natuurlijk_persoon_id] INT
+);
+
+CREATE TABLE [kp_vrbljfsbjct_pnd] (
+    [kp_vrbljfsbjct_pnd_id] INT PRIMARY KEY,
+    [verblijfsobject_id] INT,
+    [pand_id] INT
+);
+
+CREATE TABLE [kp_vstgdbjct_kdstrlnrrndzk] (
+    [kp_vstgdbjct_kdstrlnrrndzk_id] INT PRIMARY KEY,
+    [vastgoedobject_id] INT,
+    [kadastrale_onroerende_zaak_id] INT
+);
+
+CREATE TABLE [kp_zkljkrcht_tnmstllng] (
+    [kp_zkljkrcht_tnmstllng_id] INT PRIMARY KEY,
+    [zakelijk_recht_id] INT,
+    [tenaamstelling_id] INT
+);
+
+CREATE TABLE [ligplaats] (
+    [adresseerbaar_object_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [eind_geldigheid] DATE,
+    [geconstateerd_enum_id] INT,
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(MAX),
+    [status] NVARCHAR(255),
+    [versie] INT
+);
+
+CREATE TABLE [locatieonroerendezaak] (
+    [locatieonroerendezaak_id] INT PRIMARY KEY,
+    [adrestype_enum_id] INT,
+    [cultuurcode_bebouwd] NVARCHAR(255),
+    [datum_begin_geldigheid] DATE,
+    [datum_einde_geldigheid] DATE,
+    [geometrie] GEOMETRY,
+    [heeft_adresseerbaar_object_adresseerbaar_object_id] INT,
+    [heeft_adres_kadastrale_onroerende_zaak_id] INT,
+    [locatie_omschrijving] NVARCHAR(800)
+);
+
+CREATE TABLE [monumenttypering_enum] (
+    [monumenttypering_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [monumenttypering_enum] ([monumenttypering_enum_id], value) VALUES
+    (1, 'BESCHERMD_STADSGEZICHT'),
+    (2, 'DEELS_RIJKSMONUMENT'),
+    (3, 'GEEN_MONUMENT'),
+    (4, 'GEMEENTELIJK_MONUMENT'),
+    (5, 'JA'),
+    (6, 'LEEG'),
+    (7, 'NEE'),
+    (8, 'ONBEKEND'),
+    (9, 'RIJKSMONUMENT');
+
+CREATE TABLE [nad_aanvulling_brp] (
+    [nummeraanduiding_id] INT PRIMARY KEY,
+    [opmerkingen] NVARCHAR(100)
+);
+
+CREATE TABLE [natuurlijk_persoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [aanduiding_naamgebruik] NVARCHAR(50),
+    [aanhef_aanschrijving] NVARCHAR(50),
+    [academische_titel] NVARCHAR(80),
+    [achternaam] NVARCHAR(100),
+    [adellijke_titel_of_predikaat_enum_id] INT,
+    [anummer] NVARCHAR(20),
+    [bijzonder_nederlanderschap] NVARCHAR(50),
+    [burgerservicenummer] NVARCHAR(9),
+    [datum_geboorte] CHAR(8),
+    [datum_overlijden] CHAR(8),
+    [geboorteland] NVARCHAR(255),
+    [geboorteplaats] NVARCHAR(200),
+    [geslachtsaanduiding] NVARCHAR(1),
+    [geslachtsnaam] NVARCHAR(200),
+    [geslachtsnaam_aanschrijving] NVARCHAR(200),
+    [handlichting] NVARCHAR(50),
+    [indicatie_afscherming_persoonsgegevens_enum_id] INT,
+    [indicatie_overleden_enum_id] INT,
+    [land_overlijden] NVARCHAR(255),
+    [nationaliteit] NVARCHAR(100),
+    [overlijdensplaats] NVARCHAR(200),
+    [voorletters_aanschrijving] NVARCHAR(20),
+    [voornamen] NVARCHAR(200),
+    [voornamen_aanschrijving] NVARCHAR(200),
+    [voorvoegsel_geslachtsnaam] NVARCHAR(80)
+);
+
+CREATE TABLE [nen2767_conditiescore_enum] (
+    [nen2767_conditiescore_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [nen2767_conditiescore_enum] ([nen2767_conditiescore_enum_id], value) VALUES
+    (1, '1'),
+    (2, '2'),
+    (3, '3'),
+    (4, '4'),
+    (5, '5'),
+    (6, '6'),
+    (7, 'LEEG'),
+    (8, 'ONBEKEND');
+
+CREATE TABLE [niet_natuurlijk_persoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [datum_aanvang] DATE,
+    [datum_einde] DATE,
+    [datum_uitschrijving] DATE,
+    [datum_voortzetting] DATE,
+    [faxnummer] NVARCHAR(20),
+    [ingeschreven_enum_id] INT,
+    [in_oprichting_enum_id] INT,
+    [kvk_nummer] NVARCHAR(8),
+    [nnpid] INT,
+    [rechtsvorm_enum_id] INT,
+    [rsin_nummer] NVARCHAR(8),
+    [statutaire_naam] NVARCHAR(500),
+    [statutaire_zetel] NVARCHAR(40),
+    [website_url] NVARCHAR(200)
+);
+
+CREATE TABLE [nummeraanduiding] (
+    [nummeraanduiding_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [einde_geldigheid] DATE,
+    [geconstateerd_enum_id] INT,
+    [geometrie] GEOMETRY,
+    [heeft_als_nevenadres_adresseerbaar_object_id] INT,
+    [huisletter] NVARCHAR(1),
+    [huisnummer] INT,
+    [huisnummertoevoeging] NVARCHAR(4),
+    [identificatie] NVARCHAR(MAX),
+    [ligt_aan_openbare_ruimte_id] INT,
+    [ligt_in_buurt_id] INT,
+    [ligt_in_woonplaats_id] INT,
+    [postcode] NVARCHAR(6),
+    [status_enum_id] INT,
+    [type_adresseerbaar_object_enum_id] INT,
+    [versie] INT
+);
+
+CREATE TABLE [ontsluitingswijze_verdieping_enum] (
+    [ontsluitingswijze_verdieping_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [ontsluitingswijze_verdieping_enum] ([ontsluitingswijze_verdieping_enum_id], value) VALUES
+    (1, 'LEEG'),
+    (2, 'LIFT'),
+    (3, 'ONBEKEND'),
+    (4, 'ROLTRAP'),
+    (5, 'TRAP');
+
+CREATE TABLE [openbare_ruimte] (
+    [openbare_ruimte_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATETIME2,
+    [documentnummer] INT,
+    [eind_geldigheid] DATE,
+    [geconstateerd_enum_id] INT,
+    [geometrie] GEOMETRY,
+    [huisnummerrange_even_en_oneven_nummers] NVARCHAR(11),
+    [huisnummerrange_even_nummers] NVARCHAR(11),
+    [huisnummerrange_oneven_nummers] NVARCHAR(11),
+    [identificatie] NVARCHAR(MAX),
+    [label_naam] NVARCHAR(80),
+    [ligt_in_woonplaats_id] INT,
+    [naam_openbareruimte] NVARCHAR(80),
+    [status_enum_id] INT,
+    [straatcode] NVARCHAR(80),
+    [straatnaam] NVARCHAR(24),
+    [type_openbareruimte_enum_id] INT,
+    [versie] INT,
+    [wegsegment] GEOMETRY
+);
+
+CREATE TABLE [overig_benoemd_terrein] (
+    [adresseerbaar_object_id] INT PRIMARY KEY,
+    [gebruiksdoel_overig_benoemd_terrein_enum_id] INT,
+    [overig_benoemd_terrein_identificatie] NVARCHAR(255)
+);
+
+CREATE TABLE [overig_gebouwd_object] (
+    [adresseerbaar_object_id] INT PRIMARY KEY,
+    [bouwjaar] INT,
+    [indicatie_planobject_enum_id] INT,
+    [overig_gebouwd_object_identificatie] NVARCHAR(255)
+);
+
+CREATE TABLE [pand] (
+    [pand_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [bruto_inhoud_pand] INT,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATETIME2,
+    [documentnummer] NVARCHAR(MAX),
+    [eind_geldigheid] DATE,
+    [geconstateerd_enum_id] INT,
+    [geometrie_bovenaanzicht] GEOMETRY,
+    [geometrie_maaiveld] GEOMETRY,
+    [geometrie_punt] GEOMETRY,
+    [heeft_vastgoedobject_id] INT,
+    [hoogste_bouwlaag] INT,
+    [identificatie] NVARCHAR(MAX),
+    [laagste_bouwlaag] INT,
+    [oorspronkelijk_bouwjaar] INT,
+    [oppervlakte] INT,
+    [relatieve_hoogteligging] INT,
+    [status_voortgang_bouw_enum_id] INT,
+    [status_enum_id] INT,
+    [versie] INT,
+    [zonder_verblijfsobject_ligt_in_buurt_id] INT
+);
+
+CREATE TABLE [rechtspersoon] (
+    [rechtspersoon_id] INT PRIMARY KEY,
+    [adres_binnenland] NVARCHAR(255),
+    [adres_buitenland] NVARCHAR(149),
+    [adres_correspondentie] NVARCHAR(100),
+    [emailadres] NVARCHAR(80),
+    [faxnummer] NVARCHAR(20),
+    [identificatie] NVARCHAR(17),
+    [kvk_nummer] NVARCHAR(20),
+    [naam] NVARCHAR(200),
+    [rechtsvorm] NVARCHAR(100),
+    [rekeningnummer] NVARCHAR(34),
+    [telefoonnummer] NVARCHAR(20)
+);
+
+CREATE TABLE [soort_rechtsvorm_enum] (
+    [soort_rechtsvorm_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [soort_rechtsvorm_enum] ([soort_rechtsvorm_enum_id], value) VALUES
     (1, 'BESLOTEN_VENNOOTSCHAP'),
     (2, 'COMMANDITAIRE_VENNOOTSCHAP'),
     (3, 'COOPERATIE_EUROPEES_ECONOMISCHE_SAMENWERKING'),
@@ -695,56 +524,109 @@ INSERT INTO [SOORTRECHTSVORM_ENUM] ([SOORTRECHTSVORM_ENUM_ID], VALUE) VALUES
     (20, 'VERENIGING'),
     (21, 'VERENIGING_VAN_EIGENAARS');
 
-CREATE TABLE [GEMEENTE] (
-    [GEMEENTE_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [EINDGELDIGHEID] DATE,
-    [GECONSTATEERD_ENUM_ID] INT,
-    [GEMEENTECODE] VARCHAR(255),
-    [GEMEENTENAAM] VARCHAR(80),
-    [GEMEENTENAAM_NEN] VARCHAR(255),
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [VERSIE] INT
+CREATE TABLE [soort_woonobject_enum] (
+    [soort_woonobject_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [APPARTEMENTSRECHTSPLITSING] (
-    [APPARTEMENTSRECHTSPLITSING_ID] INT PRIMARY KEY,
-    [DDENTIFICATIEAPPARTEMENTSRECHTSPLITSING] VARCHAR(255),
-    [TYPESPLITSING_ENUM_ID] INT
+INSERT INTO [soort_woonobject_enum] ([soort_woonobject_enum_id], value) VALUES
+    (1, 'BIJZONDER_WOONGEBOUW'),
+    (2, 'LEEG'),
+    (3, 'ONBEKEND'),
+    (4, 'OVERIG_WOONVERBLIJF'),
+    (5, 'RECREATIEWONING'),
+    (6, 'WONING'),
+    (7, 'WOONEENHEID');
+
+CREATE TABLE [standplaats] (
+    [adresseerbaar_object_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [eind_geldigheid] DATE,
+    [geconstateerd_enum_id] INT,
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(MAX),
+    [status] NVARCHAR(255),
+    [versie] INT
 );
 
-CREATE TABLE [WIJK] (
-    [WIJK_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [EINDGELDIGHEID] DATE,
-    [GECONSTATEERD_ENUM_ID] INT,
-    [GEOMETRIE] GEOMETRY,
-    [IDENTIFICATIE] VARCHAR(255),
-    [LIGT_IN_WOONPLAATS_ID] INT,
-    [STATUS_ENUM_ID] INT,
-    [VERSIE] INT,
-    [WIJKCODE] VARCHAR(255),
-    [WIJKNAAM] VARCHAR(255)
+CREATE TABLE [stat_ligplaats_standplaats_enum] (
+    [stat_ligplaats_standplaats_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [OVERIGGEBOUWDOBJECT] (
-    [ADRESSEERBAAROBJECT_ID] INT PRIMARY KEY,
-    [BOUWJAAR] VARCHAR(255),
-    [INDICATIEPLANOBJECT_ENUM_ID] INT,
-    [OVERIGGEBOUWDOBJECTIDENTIFICATIE] VARCHAR(255)
+INSERT INTO [stat_ligplaats_standplaats_enum] ([stat_ligplaats_standplaats_enum_id], value) VALUES
+    (1, 'LEEG'),
+    (2, 'ONBEKEND'),
+    (3, 'PLAATS_AANGEWEZEN'),
+    (4, 'PLAATS_INGETROKKEN');
+
+CREATE TABLE [status_nummeraanduiding_enum] (
+    [status_nummeraanduiding_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [STATUSVOORTGANGBOUW_ENUM] (
-    [STATUSVOORTGANGBOUW_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+INSERT INTO [status_nummeraanduiding_enum] ([status_nummeraanduiding_enum_id], value) VALUES
+    (1, 'LEEG'),
+    (2, 'NAAMGEVING_INGETROKKEN'),
+    (3, 'NAAMGEVING_UITGEGEVEN'),
+    (4, 'ONBEKEND');
+
+CREATE TABLE [status_openbare_ruimte_enum] (
+    [status_openbare_ruimte_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-INSERT INTO [STATUSVOORTGANGBOUW_ENUM] ([STATUSVOORTGANGBOUW_ENUM_ID], VALUE) VALUES
+INSERT INTO [status_openbare_ruimte_enum] ([status_openbare_ruimte_enum_id], value) VALUES
+    (1, 'LEEG'),
+    (2, 'NAAMGEVING_INGETROKKEN'),
+    (3, 'NAAMGEVING_UITGEGEVEN'),
+    (4, 'ONBEKEND');
+
+CREATE TABLE [status_pand_enum] (
+    [status_pand_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [status_pand_enum] ([status_pand_enum_id], value) VALUES
+    (1, 'BOUWAANVRAAG_ONTVANGEN'),
+    (2, 'BOUWVERGUNNING_VERLEEND'),
+    (3, 'BOUW_GESTART'),
+    (4, 'LEEG'),
+    (5, 'NIET_GEREALISEERD_PAND'),
+    (6, 'ONBEKEND'),
+    (7, 'PAND_BUITEN_GEBRUIK'),
+    (8, 'PAND_GESLOOPT'),
+    (9, 'PAND_IN_GEBRUIK'),
+    (10, 'PAND_IN_GEBRUIK_NIET_INGEMETEN_'),
+    (11, 'PAND_TEN_ONRECHTE_OPGEVOERD'),
+    (12, 'SLOOPVERGUNNING_VERLEEND'),
+    (13, 'VERBOUWING_PAND');
+
+CREATE TABLE [status_verblijfsobject_enum] (
+    [status_verblijfsobject_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [status_verblijfsobject_enum] ([status_verblijfsobject_enum_id], value) VALUES
+    (1, 'LEEG'),
+    (2, 'NIET_GEREALISEERD_VERBLIJFSOBJECT'),
+    (3, 'ONBEKEND'),
+    (4, 'VERBLIJFSOBJECT_BUITEN_GEBRUIK'),
+    (5, 'VERBLIJFSOBJECT_GEVORMD'),
+    (6, 'VERBLIJFSOBJECT_INGETROKKEN'),
+    (7, 'VERBLIJFSOBJECT_IN_GEBRUIK'),
+    (8, 'VERBLIJFSOBJECT_IN_GEBRUIK_NIET_INGEMETEN_');
+
+CREATE TABLE [status_voortgang_bouw_enum] (
+    [status_voortgang_bouw_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [status_voortgang_bouw_enum] ([status_voortgang_bouw_enum_id], value) VALUES
     (1, 'LEEG'),
     (2, 'NIEUWBOUWVERGUNNING_INGETROKKEN'),
     (3, 'NIEUWBOUWVERGUNNING_VERLEEND'),
@@ -760,12 +642,62 @@ INSERT INTO [STATUSVOORTGANGBOUW_ENUM] ([STATUSVOORTGANGBOUW_ENUM_ID], VALUE) VA
     (13, 'VERBOUW_GEREED'),
     (14, 'VERBOUW_GESTART');
 
-CREATE TABLE [TYPERINGOPENBARERUIMTE_ENUM] (
-    [TYPERINGOPENBARERUIMTE_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [status_woonplaats_enum] (
+    [status_woonplaats_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-INSERT INTO [TYPERINGOPENBARERUIMTE_ENUM] ([TYPERINGOPENBARERUIMTE_ENUM_ID], VALUE) VALUES
+INSERT INTO [status_woonplaats_enum] ([status_woonplaats_enum_id], value) VALUES
+    (1, 'LEEG'),
+    (2, 'ONBEKEND'),
+    (3, 'WOONPLAATS_AANGEWEZEN'),
+    (4, 'WOONPLAATS_INGETROKKEN_');
+
+CREATE TABLE [tenaamstelling] (
+    [tenaamstelling_id] INT PRIMARY KEY,
+    [aandeel_in_recht] NVARCHAR(255),
+    [burgerlijke_staat_ten_tijde_van_verkrijging] NVARCHAR(255),
+    [datum_begin_geldigheid] DATE,
+    [datum_einde_geldigheid] DATE,
+    [exploitantcode] NVARCHAR(255),
+    [heeft_betrekking_op_zakelijk_recht_id] INT,
+    [heeft_rechtspersoon_id] INT,
+    [identificatie_tenaamstelling] NVARCHAR(255),
+    [verklaring_inzake_derden_bescherming] NVARCHAR(100),
+    [verkregen_namens_samenwerkingsverband_enum_id] INT
+);
+
+CREATE TABLE [type_adresseerbaar_object_enum] (
+    [type_adresseerbaar_object_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [type_adresseerbaar_object_enum] ([type_adresseerbaar_object_enum_id], value) VALUES
+    (1, 'KADBINNENLANDSADRES'),
+    (2, 'LEEG'),
+    (3, 'LIGPLAATS'),
+    (4, 'ONBEKEND'),
+    (5, 'STANDPLAATS'),
+    (6, 'VERBLIJFSOBJECT');
+
+CREATE TABLE [typering_appartementsrechtsplitsing_enum] (
+    [typering_appartementsrechtsplitsing_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [typering_appartementsrechtsplitsing_enum] ([typering_appartementsrechtsplitsing_enum_id], value) VALUES
+    (1, 'HOOFDSPLITSING'),
+    (2, 'LEEG'),
+    (3, 'ONBEKEND'),
+    (4, 'ONDERSPLITSING'),
+    (5, 'SPLITSINGAFKOOPERFPACHT');
+
+CREATE TABLE [typering_openbare_ruimte_enum] (
+    [typering_openbare_ruimte_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [typering_openbare_ruimte_enum] ([typering_openbare_ruimte_enum_id], value) VALUES
     (1, 'ADMINISTRATIEF_GEBIED'),
     (2, 'FUNCTIONEEL_GEBIED'),
     (3, 'KUNSTWERK'),
@@ -777,413 +709,481 @@ INSERT INTO [TYPERINGOPENBARERUIMTE_ENUM] ([TYPERINGOPENBARERUIMTE_ENUM_ID], VAL
     (9, 'WATER'),
     (10, 'WEG');
 
-CREATE TABLE [TYPEADRESSEERBAAROBJECT_ENUM] (
-    [TYPEADRESSEERBAAROBJECT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [vastgoedcontractregel] (
+    [vastgoedcontractregel_id] INT PRIMARY KEY,
+    [bedrag] DECIMAL(10,2),
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [frequentie] NVARCHAR(80),
+    [heeft_vastgoed_contract_id] INT,
+    [identificatie] NVARCHAR(80),
+    [omschrijving] NVARCHAR(200),
+    [status] NVARCHAR(80),
+    [type] NVARCHAR(80)
 );
 
-INSERT INTO [TYPEADRESSEERBAAROBJECT_ENUM] ([TYPEADRESSEERBAAROBJECT_ENUM_ID], VALUE) VALUES
-    (1, 'KADBINNENLANDSADRES'),
-    (2, 'LEEG'),
-    (3, 'LIGPLAATS'),
-    (4, 'ONBEKEND'),
-    (5, 'STANDPLAATS'),
-    (6, 'VERBLIJFSOBJECT');
-
-CREATE TABLE [ENERGIELABEL_GEBOUWEN_ENUM] (
-    [ENERGIELABEL_GEBOUWEN_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [vastgoedobject] (
+    [vastgoedobject_id] INT PRIMARY KEY,
+    [aantal_etages] INT,
+    [aantal_parkeerplaatsen] INT,
+    [aantal_rioleringen] INT,
+    [adresaanduiding] NVARCHAR(255),
+    [afgekochte_erfpacht_enum_id] INT,
+    [afgesproken_conditiescore_enum_id] INT,
+    [afkoopwaarde] DECIMAL(10,2),
+    [asbestrapportage_aanwezig_enum_id] INT,
+    [bedrag_aankoop] DECIMAL(10,2),
+    [bestemmingsplan] NVARCHAR(200),
+    [boekwaarde] DECIMAL(10,2),
+    [bouwjaar] INT,
+    [bouwwerk] NVARCHAR(80),
+    [bovenliggend_niveau] NVARCHAR(80),
+    [bovenliggend_niveaucode] NVARCHAR(20),
+    [bruto_vloeroppervlakte] INT,
+    [co2_uitstoot] INT,
+    [conditiescore_enum_id] INT,
+    [datum_afstoten] DATE,
+    [datum_berekening_oppervlak] DATE,
+    [datum_eigendom] DATE,
+    [datum_verkoop] DATE,
+    [deelportefeuille] NVARCHAR(80),
+    [energiekosten] DECIMAL(10,2),
+    [energielabel_enum_id] INT,
+    [energieverbruik] INT,
+    [fiscale_waarde] DECIMAL(10,2),
+    [foto] VARBINARY(MAX),
+    [gearchiveerd_enum_id] INT,
+    [heeft_vastgoedcontractregel_id] INT,
+    [herbouwwaarde] DECIMAL(10,2),
+    [hoofdstuk] NVARCHAR(80),
+    [identificatie] NVARCHAR(80),
+    [jaar_laatste_renovatie] INT,
+    [kostenplaats] NVARCHAR(80),
+    [locatie] GEOMETRY,
+    [marktwaarde] DECIMAL(10,2),
+    [monument_enum_id] INT,
+    [naam] NVARCHAR(80),
+    [objectstatus] NVARCHAR(40),
+    [objectstatuscode] NVARCHAR(40),
+    [objecttype] NVARCHAR(80),
+    [objecttypecode] NVARCHAR(40),
+    [omschrijving] NVARCHAR(80),
+    [onderhoudscategorie] NVARCHAR(80),
+    [oppervlakte_kantoor] INT,
+    [portefeuille] NVARCHAR(80),
+    [portefeuillecode] NVARCHAR(40),
+    [provincie] NVARCHAR(255),
+    [toelichting] NVARCHAR(MAX),
+    [verhuurbaar_vloeroppervlak] INT,
+    [verkoopbaarheid] NVARCHAR(80),
+    [verkoopbedrag] DECIMAL(10,2),
+    [verzekerde_waarde] DECIMAL(10,2),
+    [waarde_grond] DECIMAL(10,2),
+    [waarde_opstal] DECIMAL(10,2),
+    [wijk] NVARCHAR(255),
+    [woz_waarde] DECIMAL(10,2)
 );
 
-INSERT INTO [ENERGIELABEL_GEBOUWEN_ENUM] ([ENERGIELABEL_GEBOUWEN_ENUM_ID], VALUE) VALUES
-    (1, 'A'),
-    (2, 'A_'),
-    (3, 'A_'),
-    (4, 'B'),
-    (5, 'C'),
-    (6, 'D'),
-    (7, 'E'),
-    (8, 'F'),
-    (9, 'G'),
-    (10, 'LEEG'),
-    (11, 'ONBEKEND');
-
-CREATE TABLE [NEN2767_CONDITIESCORE_ENUM] (
-    [NEN2767_CONDITIESCORE_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [vastgoed_contract] (
+    [vastgoed_contract_id] INT PRIMARY KEY,
+    [beschrijving] NVARCHAR(200),
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [heeft_rechtspersoon_id] INT,
+    [identificatie] NVARCHAR(80),
+    [maandbedrag] DECIMAL(10,2),
+    [opzegtermijn] NVARCHAR(80),
+    [status] NVARCHAR(80),
+    [type] NVARCHAR(80)
 );
 
-INSERT INTO [NEN2767_CONDITIESCORE_ENUM] ([NEN2767_CONDITIESCORE_ENUM_ID], VALUE) VALUES
-    (1, '1'),
-    (2, '2'),
-    (3, '3'),
-    (4, '4'),
-    (5, '5'),
-    (6, '6'),
-    (7, 'LEEG'),
-    (8, 'ONBEKEND');
-
-CREATE TABLE [PAND] (
-    [PAND_ID] INT PRIMARY KEY,
-    [BEGINGELDIGHEID] VARCHAR(255),
-    [BRUTOINHOUDPAND] VARCHAR(255),
-    [DATUMEINDE] DATE,
-    [DATUMINGANG] DATE,
-    [DOCUMENTDATUM] DATE,
-    [DOCUMENTNUMMER] VARCHAR(255),
-    [EINDGELDIGHEID] DATE,
-    [GECONSTATEERD_ENUM_ID] INT,
-    [GEOMETRIEBOVENAANZICHT] GEOMETRY,
-    [GEOMETRIEMAAIVELD] GEOMETRY,
-    [GEOMETRIEPUNT] GEOMETRY,
-    [HEEFT_VASTGOEDOBJECT_ID] INT,
-    [HOOGSTEBOUWLAAG] VARCHAR(255),
-    [IDENTIFICATIE] VARCHAR(255),
-    [LAAGSTEBOUWLAAG] VARCHAR(255),
-    [OORSPRONKELIJKBOUWJAAR] VARCHAR(255),
-    [OPPERVLAKTE] VARCHAR(255),
-    [RELATIEVEHOOGTELIGGING] VARCHAR(255),
-    [STATUSVOORTGANGBOUW_ENUM_ID] INT,
-    [STATUS_ENUM_ID] INT,
-    [VERSIE] INT,
-    [ZONDER_VERBLIJFSOBJECT_LIGT_IN_BUURT_ID] INT
+CREATE TABLE [verblijfsobject] (
+    [adresseerbaar_object_id] INT PRIMARY KEY,
+    [aantal_kamers] INT,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [eind_geldigheid] DATE,
+    [gebruiksdoel_enum_id] INT,
+    [geconstateerd_enum_id] INT,
+    [geometrie] GEOMETRY,
+    [heeft_vastgoedobject_id] INT,
+    [hoogste_bouwlaag] INT,
+    [identificatie] NVARCHAR(MAX),
+    [laagste_bouwlaag] INT,
+    [ontsluiting_verdieping_enum_id] INT,
+    [oppervlakte] INT,
+    [soort_woonobject_enum_id] INT,
+    [status_enum_id] INT,
+    [toegang_bouwlaag] INT,
+    [versie] INT
 );
 
-CREATE TABLE [BOOLEAN_ENUM] (
-    [BOOLEAN_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [verhuurbaar_eenheid] (
+    [verhuurbaar_eenheid_id] INT PRIMARY KEY,
+    [adres] NVARCHAR(350),
+    [afmeting] INT,
+    [betreft_vastgoedcontractregel_id] INT,
+    [bezetting] INT,
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [datum_werkelijk_begin] DATE,
+    [datum_werkelijk_einde] DATE,
+    [heeft_vastgoedobject_id] INT,
+    [huurprijs] DECIMAL(10,2),
+    [identificatie] NVARCHAR(80),
+    [naam] NVARCHAR(80),
+    [netto_omtrek] INT,
+    [netto_oppervlak] INT,
+    [opmerkingen] NVARCHAR(MAX),
+    [type] NVARCHAR(80)
 );
 
-INSERT INTO [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID], VALUE) VALUES
-    (1, 'JA'),
-    (2, 'LEEG'),
-    (3, 'NEE'),
-    (4, 'ONBEKEND');
-
-CREATE TABLE [SOORTWOONOBJECT_ENUM] (
-    [SOORTWOONOBJECT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [wijk] (
+    [wijk_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [eind_geldigheid] DATE,
+    [geconstateerd_enum_id] INT,
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(MAX),
+    [ligt_in_woonplaats_id] INT,
+    [status_enum_id] INT,
+    [versie] INT,
+    [wijkcode] NVARCHAR(2),
+    [wijknaam] NVARCHAR(40)
 );
 
-INSERT INTO [SOORTWOONOBJECT_ENUM] ([SOORTWOONOBJECT_ENUM_ID], VALUE) VALUES
-    (1, 'BIJZONDER_WOONGEBOUW'),
-    (2, 'LEEG'),
-    (3, 'ONBEKEND'),
-    (4, 'OVERIG_WOONVERBLIJF'),
-    (5, 'RECREATIEWONING'),
-    (6, 'WONING'),
-    (7, 'WOONEENHEID');
-
-CREATE TABLE [MONUMENTTYPERING_ENUM] (
-    [MONUMENTTYPERING_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [woonplaats] (
+    [woonplaats_id] INT PRIMARY KEY,
+    [begin_geldigheid] DATE,
+    [datum_einde] DATE,
+    [datum_ingang] DATE,
+    [documentdatum] DATE,
+    [documentnummer] INT,
+    [eind_geldigheid] DATE,
+    [eind_registratie] DATETIME2,
+    [geconstateerd_enum_id] INT,
+    [geometrie] GEOMETRY,
+    [identificatie] NVARCHAR(MAX),
+    [ligt_in_gemeente_id] INT,
+    [status_enum_id] INT,
+    [tijdstip_actief] DATETIME2,
+    [tijdstip_registratie] DATETIME2,
+    [versie] INT,
+    [voorkomen] DATE,
+    [woonplaatsnaam] NVARCHAR(80),
+    [woonplaatsnaam_nen] NVARCHAR(24)
 );
 
-INSERT INTO [MONUMENTTYPERING_ENUM] ([MONUMENTTYPERING_ENUM_ID], VALUE) VALUES
-    (1, 'BESCHERMD_STADSGEZICHT'),
-    (2, 'DEELS_RIJKSMONUMENT'),
-    (3, 'GEEN_MONUMENT'),
-    (4, 'GEMEENTELIJK_MONUMENT'),
-    (5, 'JA'),
-    (6, 'LEEG'),
-    (7, 'NEE'),
-    (8, 'ONBEKEND'),
-    (9, 'RIJKSMONUMENT');
+CREATE TABLE [zakelijk_recht] (
+    [zakelijk_recht_id] INT PRIMARY KEY,
+    [aard_zakelijk_recht] NVARCHAR(255),
+    [datum_einde_recht] DATE,
+    [datum_ingang_recht] DATE,
+    [identificatie_zakelijk_recht] NVARCHAR(255),
+    [is_belast_met_zakelijk_recht_id] INT,
+    [rust_op_kadastrale_onroerende_zaak_id] INT,
+    [toelichting_bewaarder] NVARCHAR(100)
+);
 
-ALTER TABLE [NADAANVULLINGBRP] ADD CONSTRAINT FK_NADAANVULLINGBRP_GEN_NUMMERAANDUIDING FOREIGN KEY ([NUMMERAANDUIDING_ID]) REFERENCES [NUMMERAANDUIDING] ([NUMMERAANDUIDING_ID]);
--- Generalization to NUMMERAANDUIDING
+ALTER TABLE [nad_aanvulling_brp] ADD CONSTRAINT fk_nad_aanvulling_brp_gen_nummeraanduiding FOREIGN KEY ([nummeraanduiding_id]) REFERENCES [nummeraanduiding] ([nummeraanduiding_id]);
+-- Generalization to nummeraanduiding
 
-ALTER TABLE [VERBLIJFSOBJECT] ADD CONSTRAINT FK_VERBLIJFSOBJECT_GEN_ADRESSEERBAAROBJECT FOREIGN KEY ([ADRESSEERBAAROBJECT_ID]) REFERENCES [ADRESSEERBAAROBJECT] ([ADRESSEERBAAROBJECT_ID]);
--- Generalization to ADRESSEERBAAROBJECT
+ALTER TABLE [ligplaats] ADD CONSTRAINT fk_ligplaats_gen_adresseerbaar_object FOREIGN KEY ([adresseerbaar_object_id]) REFERENCES [adresseerbaar_object] ([adresseerbaar_object_id]);
+-- Generalization to adresseerbaar_object
 
-ALTER TABLE [LIGPLAATS] ADD CONSTRAINT FK_LIGPLAATS_GEN_ADRESSEERBAAROBJECT FOREIGN KEY ([ADRESSEERBAAROBJECT_ID]) REFERENCES [ADRESSEERBAAROBJECT] ([ADRESSEERBAAROBJECT_ID]);
--- Generalization to ADRESSEERBAAROBJECT
+ALTER TABLE [standplaats] ADD CONSTRAINT fk_standplaats_gen_adresseerbaar_object FOREIGN KEY ([adresseerbaar_object_id]) REFERENCES [adresseerbaar_object] ([adresseerbaar_object_id]);
+-- Generalization to adresseerbaar_object
 
-ALTER TABLE [STANDPLAATS] ADD CONSTRAINT FK_STANDPLAATS_GEN_ADRESSEERBAAROBJECT FOREIGN KEY ([ADRESSEERBAAROBJECT_ID]) REFERENCES [ADRESSEERBAAROBJECT] ([ADRESSEERBAAROBJECT_ID]);
--- Generalization to ADRESSEERBAAROBJECT
+ALTER TABLE [verblijfsobject] ADD CONSTRAINT fk_verblijfsobject_gen_adresseerbaar_object FOREIGN KEY ([adresseerbaar_object_id]) REFERENCES [adresseerbaar_object] ([adresseerbaar_object_id]);
+-- Generalization to adresseerbaar_object
 
-ALTER TABLE [NIETNATUURLIJKPERSOON] ADD CONSTRAINT FK_NIETNATUURLIJKPERSOON_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_gen_natuurlijk_persoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [natuurlijk_persoon] ([rechtspersoon_id]);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE [OVERIGGEBOUWDOBJECT] ADD CONSTRAINT FK_OVERIGGEBOUWDOBJECT_GEN_ADRESSEERBAAROBJECT FOREIGN KEY ([ADRESSEERBAAROBJECT_ID]) REFERENCES [ADRESSEERBAAROBJECT] ([ADRESSEERBAAROBJECT_ID]);
--- Generalization to ADRESSEERBAAROBJECT
+ALTER TABLE [overig_benoemd_terrein] ADD CONSTRAINT fk_overig_benoemd_terrein_gen_adresseerbaar_object FOREIGN KEY ([adresseerbaar_object_id]) REFERENCES [adresseerbaar_object] ([adresseerbaar_object_id]);
+-- Generalization to adresseerbaar_object
 
-ALTER TABLE [NATUURLIJKPERSOON] ADD CONSTRAINT FK_NATUURLIJKPERSOON_GEN_RECHTSPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to RECHTSPERSOON
+ALTER TABLE [natuurlijk_persoon] ADD CONSTRAINT fk_natuurlijk_persoon_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_GEN_NATUURLIJKPERSOON FOREIGN KEY ([RECHTSPERSOON_ID]) REFERENCES [NATUURLIJKPERSOON] ([RECHTSPERSOON_ID]);
--- Generalization to NATUURLIJKPERSOON
+ALTER TABLE [overig_gebouwd_object] ADD CONSTRAINT fk_overig_gebouwd_object_gen_adresseerbaar_object FOREIGN KEY ([adresseerbaar_object_id]) REFERENCES [adresseerbaar_object] ([adresseerbaar_object_id]);
+-- Generalization to adresseerbaar_object
 
-ALTER TABLE [OVERIGBENOEMDTERREIN] ADD CONSTRAINT FK_OVERIGBENOEMDTERREIN_GEN_ADRESSEERBAAROBJECT FOREIGN KEY ([ADRESSEERBAAROBJECT_ID]) REFERENCES [ADRESSEERBAAROBJECT] ([ADRESSEERBAAROBJECT_ID]);
--- Generalization to ADRESSEERBAAROBJECT
+ALTER TABLE [niet_natuurlijk_persoon] ADD CONSTRAINT fk_niet_natuurlijk_persoon_gen_rechtspersoon FOREIGN KEY ([rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- Generalization to rechtspersoon
 
-ALTER TABLE [KP_VSTGDBJCT_KDSTRLNRRNDZK] ADD CONSTRAINT FK_KP_VSTGDBJCT_KDSTRLNRRNDZK_1 FOREIGN KEY ([VASTGOEDOBJECT_ID]) REFERENCES [VASTGOEDOBJECT] ([VASTGOEDOBJECT_ID]);
--- VASTGOEDOBJECT (many-to-many junction, Connector_ID: 548)
+ALTER TABLE [kp_zkljkrcht_tnmstllng] ADD CONSTRAINT fk_kp_zkljkrcht_tnmstllng_1 FOREIGN KEY ([zakelijk_recht_id]) REFERENCES [zakelijk_recht] ([zakelijk_recht_id]);
+-- zakelijk_recht (many-to-many junction, Connector_ID: 10909)
 
-ALTER TABLE [KP_VSTGDBJCT_KDSTRLNRRNDZK] ADD CONSTRAINT FK_KP_VSTGDBJCT_KDSTRLNRRNDZK_2 FOREIGN KEY ([KADASTRALEONROERENDEZAAK_ID]) REFERENCES [KADASTRALEONROERENDEZAAK] ([KADASTRALEONROERENDEZAAK_ID]);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 548)
+ALTER TABLE [kp_zkljkrcht_tnmstllng] ADD CONSTRAINT fk_kp_zkljkrcht_tnmstllng_2 FOREIGN KEY ([tenaamstelling_id]) REFERENCES [tenaamstelling] ([tenaamstelling_id]);
+-- tenaamstelling (many-to-many junction, Connector_ID: 10909)
 
-ALTER TABLE [KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ] ADD CONSTRAINT FK_KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_1 FOREIGN KEY ([IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_1_ID]) REFERENCES [KADASTRALEONROERENDEZAAK] ([KADASTRALEONROERENDEZAAK_ID]);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 1933)
+ALTER TABLE [kp_ntntrljkprsn_ntrljkprsn] ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_1 FOREIGN KEY ([niet_natuurlijk_persoon_id]) REFERENCES [niet_natuurlijk_persoon] ([rechtspersoon_id]);
+-- niet_natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE [KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ] ADD CONSTRAINT FK_KP_KDSTRLNRRNDZK_IS_ONTSTN_UIT_ANDR_KDSTRL_ONRZ_ZK_BIJ_2 FOREIGN KEY ([IS_ONTSTAAN_UIT_ANDERE_KADASTRALE_ONROERENDE_ZAAK_BIJ_2_ID]) REFERENCES [KADASTRALEONROERENDEZAAK] ([KADASTRALEONROERENDEZAAK_ID]);
--- KADASTRALEONROERENDEZAAK (many-to-many junction, Connector_ID: 1933)
+ALTER TABLE [kp_ntntrljkprsn_ntrljkprsn] ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_2 FOREIGN KEY ([natuurlijk_persoon_id]) REFERENCES [natuurlijk_persoon] ([rechtspersoon_id]);
+-- natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE [KP_NTNTRLJKPRSN_NTRLJKPRSN] ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_1 FOREIGN KEY ([NIETNATUURLIJKPERSOON_ID]) REFERENCES [NIETNATUURLIJKPERSOON] ([RECHTSPERSOON_ID]);
--- NIETNATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE [kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij] ADD CONSTRAINT fk_kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_1 FOREIGN KEY ([is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_1_id]) REFERENCES [kadastrale_onroerende_zaak] ([kadastrale_onroerende_zaak_id]);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 10956)
 
-ALTER TABLE [KP_NTNTRLJKPRSN_NTRLJKPRSN] ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_2 FOREIGN KEY ([NATUURLIJKPERSOON_ID]) REFERENCES [NATUURLIJKPERSOON] ([RECHTSPERSOON_ID]);
--- NATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE [kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij] ADD CONSTRAINT fk_kp_kdstrlnrrndzk_is_ontstn_uit_andr_kdstrl_onrz_zk_bij_2 FOREIGN KEY ([is_ontstaan_uit_andere_kadastrale_onroerende_zaak_bij_2_id]) REFERENCES [kadastrale_onroerende_zaak] ([kadastrale_onroerende_zaak_id]);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 10956)
 
-ALTER TABLE [KP_ZKLJKRCHT_TNMSTLLNG] ADD CONSTRAINT FK_KP_ZKLJKRCHT_TNMSTLLNG_1 FOREIGN KEY ([ZAKELIJKRECHT_ID]) REFERENCES [ZAKELIJKRECHT] ([ZAKELIJKRECHT_ID]);
--- ZAKELIJKRECHT (many-to-many junction, Connector_ID: 1979)
+ALTER TABLE [kp_vrbljfsbjct_pnd] ADD CONSTRAINT fk_kp_vrbljfsbjct_pnd_1 FOREIGN KEY ([verblijfsobject_id]) REFERENCES [verblijfsobject] ([adresseerbaar_object_id]);
+-- verblijfsobject (many-to-many junction, Connector_ID: 11105)
 
-ALTER TABLE [KP_ZKLJKRCHT_TNMSTLLNG] ADD CONSTRAINT FK_KP_ZKLJKRCHT_TNMSTLLNG_2 FOREIGN KEY ([TENAAMSTELLING_ID]) REFERENCES [TENAAMSTELLING] ([TENAAMSTELLING_ID]);
--- TENAAMSTELLING (many-to-many junction, Connector_ID: 1979)
+ALTER TABLE [kp_vrbljfsbjct_pnd] ADD CONSTRAINT fk_kp_vrbljfsbjct_pnd_2 FOREIGN KEY ([pand_id]) REFERENCES [pand] ([pand_id]);
+-- pand (many-to-many junction, Connector_ID: 11105)
 
-ALTER TABLE [KP_GMNT_IS_OVRGGN_IN] ADD CONSTRAINT FK_KP_GMNT_IS_OVRGGN_IN_1 FOREIGN KEY ([IS_OVERGEGAAN_IN_1_ID]) REFERENCES [GEMEENTE] ([GEMEENTE_ID]);
--- GEMEENTE (many-to-many junction, Connector_ID: 2233)
+ALTER TABLE [kp_gmnt_is_ovrggn_in] ADD CONSTRAINT fk_kp_gmnt_is_ovrggn_in_1 FOREIGN KEY ([is_overgegaan_in_1_id]) REFERENCES [gemeente] ([gemeente_id]);
+-- gemeente (many-to-many junction, Connector_ID: 11121)
 
-ALTER TABLE [KP_GMNT_IS_OVRGGN_IN] ADD CONSTRAINT FK_KP_GMNT_IS_OVRGGN_IN_2 FOREIGN KEY ([IS_OVERGEGAAN_IN_2_ID]) REFERENCES [GEMEENTE] ([GEMEENTE_ID]);
--- GEMEENTE (many-to-many junction, Connector_ID: 2233)
+ALTER TABLE [kp_gmnt_is_ovrggn_in] ADD CONSTRAINT fk_kp_gmnt_is_ovrggn_in_2 FOREIGN KEY ([is_overgegaan_in_2_id]) REFERENCES [gemeente] ([gemeente_id]);
+-- gemeente (many-to-many junction, Connector_ID: 11121)
 
-ALTER TABLE [KP_VRBLJFSBJCT_PND] ADD CONSTRAINT FK_KP_VRBLJFSBJCT_PND_1 FOREIGN KEY ([VERBLIJFSOBJECT_ID]) REFERENCES [VERBLIJFSOBJECT] ([ADRESSEERBAAROBJECT_ID]);
--- VERBLIJFSOBJECT (many-to-many junction, Connector_ID: 2305)
+ALTER TABLE [kp_vstgdbjct_kdstrlnrrndzk] ADD CONSTRAINT fk_kp_vstgdbjct_kdstrlnrrndzk_1 FOREIGN KEY ([vastgoedobject_id]) REFERENCES [vastgoedobject] ([vastgoedobject_id]);
+-- vastgoedobject (many-to-many junction, Connector_ID: 11336)
 
-ALTER TABLE [KP_VRBLJFSBJCT_PND] ADD CONSTRAINT FK_KP_VRBLJFSBJCT_PND_2 FOREIGN KEY ([PAND_ID]) REFERENCES [PAND] ([PAND_ID]);
--- PAND (many-to-many junction, Connector_ID: 2305)
+ALTER TABLE [kp_vstgdbjct_kdstrlnrrndzk] ADD CONSTRAINT fk_kp_vstgdbjct_kdstrlnrrndzk_2 FOREIGN KEY ([kadastrale_onroerende_zaak_id]) REFERENCES [kadastrale_onroerende_zaak] ([kadastrale_onroerende_zaak_id]);
+-- kadastrale_onroerende_zaak (many-to-many junction, Connector_ID: 11336)
 
-ALTER TABLE [VASTGOEDOBJECT] ADD CONSTRAINT FK_VASTGOEDOBJECT_HEEFT FOREIGN KEY ([HEEFT_VERHUURBAAR_EENHEID_ID]) REFERENCES [VERHUURBAAR_EENHEID] ([VERHUURBAAR_EENHEID_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 547)
+ALTER TABLE [zakelijk_recht] ADD CONSTRAINT fk_zakelijk_recht_is_belast_met FOREIGN KEY ([is_belast_met_zakelijk_recht_id]) REFERENCES [zakelijk_recht] ([zakelijk_recht_id]);
+-- is_belast_met (0..1 to 0..*, Connector_ID: 10901)
 
-ALTER TABLE [VASTGOEDOBJECT] ADD CONSTRAINT FK_VASTGOEDOBJECT_HEEFT_2 FOREIGN KEY ([HEEFT_VASTGOEDCONTRACTREGEL_ID]) REFERENCES [VASTGOEDCONTRACTREGEL] ([VASTGOEDCONTRACTREGEL_ID]);
--- HEEFT (1.. to 0..1, Connector_ID: 549)
+ALTER TABLE [tenaamstelling] ADD CONSTRAINT fk_tenaamstelling_heeft_betrekking_op FOREIGN KEY ([heeft_betrekking_op_zakelijk_recht_id]) REFERENCES [zakelijk_recht] ([zakelijk_recht_id]);
+-- heeft_betrekking_op (0..* to 1, Connector_ID: 10911)
 
-ALTER TABLE [VERHUURBAAR_EENHEID] ADD CONSTRAINT FK_VERHUURBAAR_EENHEID_BETREFT FOREIGN KEY ([BETREFT_VASTGOEDCONTRACTREGEL_ID]) REFERENCES [VASTGOEDCONTRACTREGEL] ([VASTGOEDCONTRACTREGEL_ID]);
--- BETREFT (0..1 to 1, Connector_ID: 550)
+ALTER TABLE [tenaamstelling] ADD CONSTRAINT fk_tenaamstelling_heeft FOREIGN KEY ([heeft_rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- heeft (1 to 0..*, Connector_ID: 10912)
 
-ALTER TABLE [VASTGOEDCONTRACTREGEL] ADD CONSTRAINT FK_VASTGOEDCONTRACTREGEL_HEEFT FOREIGN KEY ([HEEFT_VASTGOED_CONTRACT_ID]) REFERENCES [VASTGOED_CONTRACT] ([VASTGOED_CONTRACT_ID]);
--- HEEFT (1..* to 1, Connector_ID: 551)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_ouder_1 FOREIGN KEY ([ouder_1_ingeschreven_persoon_id]) REFERENCES [ingeschreven_persoon] ([rechtspersoon_id]);
+-- ouder_1 (1 to 1, Connector_ID: 10948)
 
-ALTER TABLE [VASTGOED_CONTRACT] ADD CONSTRAINT FK_VASTGOED_CONTRACT_HEEFT FOREIGN KEY ([HEEFT_RECHTSPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- HEEFT (0..* to 1, Connector_ID: 552)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_ouder_2 FOREIGN KEY ([ouder_2_ingeschreven_persoon_id]) REFERENCES [ingeschreven_persoon] ([rechtspersoon_id]);
+-- ouder_2 (1 to 1, Connector_ID: 10949)
 
-ALTER TABLE [LOCATIEONROERENDEZAAK] ADD CONSTRAINT FK_LOCATIEONROERENDEZAAK_HEEFT_ADRES FOREIGN KEY ([HEEFT_ADRES_KADASTRALEONROERENDEZAAK_ID]) REFERENCES [KADASTRALEONROERENDEZAAK] ([KADASTRALEONROERENDEZAAK_ID]);
--- HEEFT_ADRES (0..* to 1, Connector_ID: 563)
+ALTER TABLE [zakelijk_recht] ADD CONSTRAINT fk_zakelijk_recht_rust_op FOREIGN KEY ([rust_op_kadastrale_onroerende_zaak_id]) REFERENCES [kadastrale_onroerende_zaak] ([kadastrale_onroerende_zaak_id]);
+-- rust_op (1..* to 0..1, Connector_ID: 10955)
 
-ALTER TABLE [LOCATIEONROERENDEZAAK] ADD CONSTRAINT FK_LOCATIEONROERENDEZAAK_HEEFT_ADRESSEERBAAR_OBJECT FOREIGN KEY ([HEEFT_ADRESSEERBAAR_OBJECT_ADRESSEERBAAROBJECT_ID]) REFERENCES [ADRESSEERBAAROBJECT] ([ADRESSEERBAAROBJECT_ID]);
--- HEEFT_ADRESSEERBAAR_OBJECT (0..* to 1, Connector_ID: 564)
+ALTER TABLE [kadastrale_onroerende_zaak] ADD CONSTRAINT fk_kadastrale_onroerende_zaak_gerelateerd FOREIGN KEY ([gerelateerd_kadastrale_onroerende_zaak_id]) REFERENCES [kadastrale_onroerende_zaak] ([kadastrale_onroerende_zaak_id]);
+-- gerelateerd (1 to 0..*, Connector_ID: 10959)
 
-ALTER TABLE [KPONSTAANUIT] ADD CONSTRAINT FK_KPONSTAANUIT_IS_ONTSTAAN_UIT FOREIGN KEY ([IS_ONTSTAAN_UIT_ZAKELIJKRECHT_ID]) REFERENCES [ZAKELIJKRECHT] ([ZAKELIJKRECHT_ID]);
--- IS_ONTSTAAN_UIT (0..* to 1, Connector_ID: 567)
+ALTER TABLE [wijk] ADD CONSTRAINT fk_wijk_ligt_in FOREIGN KEY ([ligt_in_woonplaats_id]) REFERENCES [woonplaats] ([woonplaats_id]);
+-- ligt_in (1..* to 1, Connector_ID: 11097)
 
-ALTER TABLE [KPONSTAANUIT] ADD CONSTRAINT FK_KPONSTAANUIT_APPARTEMENTSRECHTSPLITSING FOREIGN KEY ([APPARTEMENTSRECHTSPLITSING_ID]) REFERENCES [APPARTEMENTSRECHTSPLITSING] ([APPARTEMENTSRECHTSPLITSING_ID]);
--- unnamed (0..* to 1, Connector_ID: 568)
+ALTER TABLE [openbare_ruimte] ADD CONSTRAINT fk_openbare_ruimte_ligt_in FOREIGN KEY ([ligt_in_woonplaats_id]) REFERENCES [woonplaats] ([woonplaats_id]);
+-- ligt_in (1..* to 1, Connector_ID: 11111)
 
-ALTER TABLE [KPBETROKKENBIJ] ADD CONSTRAINT FK_KPBETROKKENBIJ_IS_BETROKKEN_BIJ FOREIGN KEY ([IS_BETROKKEN_BIJ_ZAKELIJKRECHT_ID]) REFERENCES [ZAKELIJKRECHT] ([ZAKELIJKRECHT_ID]);
--- IS_BETROKKEN_BIJ (0..* to 1, Connector_ID: 569)
+ALTER TABLE [woonplaats] ADD CONSTRAINT fk_woonplaats_ligt_in FOREIGN KEY ([ligt_in_gemeente_id]) REFERENCES [gemeente] ([gemeente_id]);
+-- ligt_in (1..* to 1.., Connector_ID: 11120)
 
-ALTER TABLE [KPBETROKKENBIJ] ADD CONSTRAINT FK_KPBETROKKENBIJ_APPARTEMENTSRECHTSPLITSING FOREIGN KEY ([APPARTEMENTSRECHTSPLITSING_ID]) REFERENCES [APPARTEMENTSRECHTSPLITSING] ([APPARTEMENTSRECHTSPLITSING_ID]);
--- unnamed (0..* to 1, Connector_ID: 570)
+ALTER TABLE [pand] ADD CONSTRAINT fk_pand_zonder_verblijfsobject_ligt_in FOREIGN KEY ([zonder_verblijfsobject_ligt_in_buurt_id]) REFERENCES [buurt] ([buurt_id]);
+-- zonder_verblijfsobject_ligt_in (0..* to 0..1, Connector_ID: 11122)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_1 FOREIGN KEY ([OUDER_1_INGESCHREVENPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- OUDER_1 (1 to 1, Connector_ID: 1871)
+ALTER TABLE [buurt] ADD CONSTRAINT fk_buurt_ligt_in FOREIGN KEY ([ligt_in_openbare_ruimte_id]) REFERENCES [openbare_ruimte] ([openbare_ruimte_id]);
+-- ligt_in (1 to 1..*, Connector_ID: 11123)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_OUDER_2 FOREIGN KEY ([OUDER_2_INGESCHREVENPERSOON_ID]) REFERENCES [RECHTSPERSOON] ([RECHTSPERSOON_ID]);
--- OUDER_2 (1 to 1, Connector_ID: 1873)
+ALTER TABLE [buurt] ADD CONSTRAINT fk_buurt_ligt_in_2 FOREIGN KEY ([ligt_in_wijk_id]) REFERENCES [wijk] ([wijk_id]);
+-- ligt_in (1..* to 1, Connector_ID: 11126)
 
-ALTER TABLE [KADASTRALEONROERENDEZAAK] ADD CONSTRAINT FK_KADASTRALEONROERENDEZAAK_GERELATEERD FOREIGN KEY ([GERELATEERD_KADASTRALEONROERENDEZAAK_ID]) REFERENCES [KADASTRALEONROERENDEZAAK] ([KADASTRALEONROERENDEZAAK_ID]);
--- GERELATEERD (1 to 0..*, Connector_ID: 1938)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_heeft_als_nevenadres FOREIGN KEY ([heeft_als_nevenadres_adresseerbaar_object_id]) REFERENCES [adresseerbaar_object] ([adresseerbaar_object_id]);
+-- heeft_als_nevenadres (1 to 0..*, Connector_ID: 11127)
 
-ALTER TABLE [ZAKELIJKRECHT] ADD CONSTRAINT FK_ZAKELIJKRECHT_IS_BELAST_MET FOREIGN KEY ([IS_BELAST_MET_ZAKELIJKRECHT_ID]) REFERENCES [ZAKELIJKRECHT] ([ZAKELIJKRECHT_ID]);
--- IS_BELAST_MET (0..1 to 0..*, Connector_ID: 1944)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_heeft_als_adres FOREIGN KEY ([heeft_als_adres_nummeraanduiding_id]) REFERENCES [nummeraanduiding] ([nummeraanduiding_id]);
+-- heeft_als_adres (0..* to 0..1, Connector_ID: 11129)
 
-ALTER TABLE [ZAKELIJKRECHT] ADD CONSTRAINT FK_ZAKELIJKRECHT_RUST_OP FOREIGN KEY ([RUST_OP_KADASTRALEONROERENDEZAAK_ID]) REFERENCES [KADASTRALEONROERENDEZAAK] ([KADASTRALEONROERENDEZAAK_ID]);
--- RUST_OP (1..* to 0..1, Connector_ID: 1947)
+ALTER TABLE [adresseerbaar_object] ADD CONSTRAINT fk_adresseerbaar_object_heeft_als_hoofdadres FOREIGN KEY ([heeft_als_hoofdadres_nummeraanduiding_id]) REFERENCES [nummeraanduiding] ([nummeraanduiding_id]);
+-- heeft_als_hoofdadres (1 to 1, Connector_ID: 11130)
 
-ALTER TABLE [RECHTSPERSOON] ADD CONSTRAINT FK_RECHTSPERSOON_HEEFT FOREIGN KEY ([HEEFT_TENAAMSTELLING_ID]) REFERENCES [TENAAMSTELLING] ([TENAAMSTELLING_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 1980)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_ligt_in FOREIGN KEY ([ligt_in_woonplaats_id]) REFERENCES [woonplaats] ([woonplaats_id]);
+-- ligt_in (0..* to 0..1, Connector_ID: 11132)
 
-ALTER TABLE [TENAAMSTELLING] ADD CONSTRAINT FK_TENAAMSTELLING_HEEFT_BETREKKING_OP FOREIGN KEY ([HEEFT_BETREKKING_OP_ZAKELIJKRECHT_ID]) REFERENCES [ZAKELIJKRECHT] ([ZAKELIJKRECHT_ID]);
--- HEEFT_BETREKKING_OP (0..* to 1, Connector_ID: 1982)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_ligt_in_2 FOREIGN KEY ([ligt_in_buurt_id]) REFERENCES [buurt] ([buurt_id]);
+-- ligt_in (1 to 1, Connector_ID: 11133)
 
-ALTER TABLE [VERBLIJFSOBJECT] ADD CONSTRAINT FK_VERBLIJFSOBJECT_HEEFT FOREIGN KEY ([HEEFT_VASTGOEDOBJECT_ID]) REFERENCES [VASTGOEDOBJECT] ([VASTGOEDOBJECT_ID]);
--- HEEFT (1 to 1, Connector_ID: 2261)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_ligt_aan FOREIGN KEY ([ligt_aan_openbare_ruimte_id]) REFERENCES [openbare_ruimte] ([openbare_ruimte_id]);
+-- ligt_aan (0..* to 1, Connector_ID: 11135)
 
-ALTER TABLE [OPENBARERUIMTE] ADD CONSTRAINT FK_OPENBARERUIMTE_LIGT_IN FOREIGN KEY ([LIGT_IN_BUURT_ID]) REFERENCES [BUURT] ([BUURT_ID]);
--- LIGT_IN (1 to 1..*, Connector_ID: 2264)
+ALTER TABLE [pand] ADD CONSTRAINT fk_pand_heeft FOREIGN KEY ([heeft_vastgoedobject_id]) REFERENCES [vastgoedobject] ([vastgoedobject_id]);
+-- heeft (1 to 1, Connector_ID: 11329)
 
-ALTER TABLE [ADRESSEERBAAROBJECT] ADD CONSTRAINT FK_ADRESSEERBAAROBJECT_HEEFT_ALS_NEVENADRES FOREIGN KEY ([HEEFT_ALS_NEVENADRES_NUMMERAANDUIDING_ID]) REFERENCES [NUMMERAANDUIDING] ([NUMMERAANDUIDING_ID]);
--- HEEFT_ALS_NEVENADRES (1 to 0..*, Connector_ID: 2268)
+ALTER TABLE [verblijfsobject] ADD CONSTRAINT fk_verblijfsobject_heeft FOREIGN KEY ([heeft_vastgoedobject_id]) REFERENCES [vastgoedobject] ([vastgoedobject_id]);
+-- heeft (1 to 1, Connector_ID: 11331)
 
-ALTER TABLE [NUMMERAANDUIDING] ADD CONSTRAINT FK_NUMMERAANDUIDING_LIGT_IN FOREIGN KEY ([LIGT_IN_BUURT_ID]) REFERENCES [BUURT] ([BUURT_ID]);
--- LIGT_IN (1 to 1, Connector_ID: 2272)
+ALTER TABLE [verhuurbaar_eenheid] ADD CONSTRAINT fk_verhuurbaar_eenheid_heeft FOREIGN KEY ([heeft_vastgoedobject_id]) REFERENCES [vastgoedobject] ([vastgoedobject_id]);
+-- heeft (1 to 0..*, Connector_ID: 11335)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_HEEFT_ALS_ADRES FOREIGN KEY ([HEEFT_ALS_ADRES_NUMMERAANDUIDING_ID]) REFERENCES [NUMMERAANDUIDING] ([NUMMERAANDUIDING_ID]);
--- HEEFT_ALS_ADRES (0..* to 0..1, Connector_ID: 2273)
+ALTER TABLE [vastgoedobject] ADD CONSTRAINT fk_vastgoedobject_heeft FOREIGN KEY ([heeft_vastgoedcontractregel_id]) REFERENCES [vastgoedcontractregel] ([vastgoedcontractregel_id]);
+-- heeft (1.. to 0..1, Connector_ID: 11337)
 
-ALTER TABLE [ADRESSEERBAAROBJECT] ADD CONSTRAINT FK_ADRESSEERBAAROBJECT_HEEFT_ALS_HOOFDADRES FOREIGN KEY ([HEEFT_ALS_HOOFDADRES_NUMMERAANDUIDING_ID]) REFERENCES [NUMMERAANDUIDING] ([NUMMERAANDUIDING_ID]);
--- HEEFT_ALS_HOOFDADRES (1 to 1, Connector_ID: 2274)
+ALTER TABLE [verhuurbaar_eenheid] ADD CONSTRAINT fk_verhuurbaar_eenheid_betreft FOREIGN KEY ([betreft_vastgoedcontractregel_id]) REFERENCES [vastgoedcontractregel] ([vastgoedcontractregel_id]);
+-- betreft (0..1 to 1, Connector_ID: 11338)
 
-ALTER TABLE [NUMMERAANDUIDING] ADD CONSTRAINT FK_NUMMERAANDUIDING_LIGT_AAN FOREIGN KEY ([LIGT_AAN_OPENBARERUIMTE_ID]) REFERENCES [OPENBARERUIMTE] ([OPENBARERUIMTE_ID]);
--- LIGT_AAN (0..* to 1, Connector_ID: 2281)
+ALTER TABLE [vastgoedcontractregel] ADD CONSTRAINT fk_vastgoedcontractregel_heeft FOREIGN KEY ([heeft_vastgoed_contract_id]) REFERENCES [vastgoed_contract] ([vastgoed_contract_id]);
+-- heeft (1..* to 1, Connector_ID: 11339)
 
-ALTER TABLE [NUMMERAANDUIDING] ADD CONSTRAINT FK_NUMMERAANDUIDING_LIGT_IN_2 FOREIGN KEY ([LIGT_IN_WOONPLAATS_ID]) REFERENCES [WOONPLAATS] ([WOONPLAATS_ID]);
--- LIGT_IN (0..* to 0..1, Connector_ID: 2283)
+ALTER TABLE [vastgoed_contract] ADD CONSTRAINT fk_vastgoed_contract_heeft FOREIGN KEY ([heeft_rechtspersoon_id]) REFERENCES [rechtspersoon] ([rechtspersoon_id]);
+-- heeft (0..* to 1, Connector_ID: 11340)
 
-ALTER TABLE [OPENBARERUIMTE] ADD CONSTRAINT FK_OPENBARERUIMTE_LIGT_IN_2 FOREIGN KEY ([LIGT_IN_WOONPLAATS_ID]) REFERENCES [WOONPLAATS] ([WOONPLAATS_ID]);
--- LIGT_IN (1..* to 1, Connector_ID: 2288)
+ALTER TABLE [locatieonroerendezaak] ADD CONSTRAINT fk_locatieonroerendezaak_heeft_adres FOREIGN KEY ([heeft_adres_kadastrale_onroerende_zaak_id]) REFERENCES [kadastrale_onroerende_zaak] ([kadastrale_onroerende_zaak_id]);
+-- heeft_adres (0..* to 1, Connector_ID: 11351)
 
-ALTER TABLE [WOONPLAATS] ADD CONSTRAINT FK_WOONPLAATS_LIGT_IN FOREIGN KEY ([LIGT_IN_GEMEENTE_ID]) REFERENCES [GEMEENTE] ([GEMEENTE_ID]);
--- LIGT_IN (1..* to 1.., Connector_ID: 2290)
+ALTER TABLE [locatieonroerendezaak] ADD CONSTRAINT fk_locatieonroerendezaak_heeft_adresseerbaar_object FOREIGN KEY ([heeft_adresseerbaar_object_adresseerbaar_object_id]) REFERENCES [adresseerbaar_object] ([adresseerbaar_object_id]);
+-- heeft_adresseerbaar_object (0..* to 1, Connector_ID: 11352)
 
-ALTER TABLE [WIJK] ADD CONSTRAINT FK_WIJK_LIGT_IN FOREIGN KEY ([LIGT_IN_WOONPLAATS_ID]) REFERENCES [WOONPLAATS] ([WOONPLAATS_ID]);
--- LIGT_IN (1..* to 1, Connector_ID: 2294)
+ALTER TABLE [kp_onstaan_uit] ADD CONSTRAINT fk_kp_onstaan_uit_is_ontstaan_uit FOREIGN KEY ([is_ontstaan_uit_zakelijk_recht_id]) REFERENCES [zakelijk_recht] ([zakelijk_recht_id]);
+-- is_ontstaan_uit (0..* to 1, Connector_ID: 11355)
 
-ALTER TABLE [BUURT] ADD CONSTRAINT FK_BUURT_LIGT_IN FOREIGN KEY ([LIGT_IN_WIJK_ID]) REFERENCES [WIJK] ([WIJK_ID]);
--- LIGT_IN (1..* to 1, Connector_ID: 2297)
+ALTER TABLE [kp_onstaan_uit] ADD CONSTRAINT fk_kp_onstaan_uit_appartementsrechtsplitsing FOREIGN KEY ([appartementsrechtsplitsing_id]) REFERENCES [appartementsrechtsplitsing] ([appartementsrechtsplitsing_id]);
+-- unnamed (0..* to 1, Connector_ID: 11356)
 
-ALTER TABLE [PAND] ADD CONSTRAINT FK_PAND_ZONDER_VERBLIJFSOBJECT_LIGT_IN FOREIGN KEY ([ZONDER_VERBLIJFSOBJECT_LIGT_IN_BUURT_ID]) REFERENCES [BUURT] ([BUURT_ID]);
--- ZONDER_VERBLIJFSOBJECT_LIGT_IN (0..* to 0..1, Connector_ID: 2300)
+ALTER TABLE [kp_betrokken_bij] ADD CONSTRAINT fk_kp_betrokken_bij_is_betrokken_bij FOREIGN KEY ([is_betrokken_bij_zakelijk_recht_id]) REFERENCES [zakelijk_recht] ([zakelijk_recht_id]);
+-- is_betrokken_bij (0..* to 1, Connector_ID: 11357)
 
-ALTER TABLE [PAND] ADD CONSTRAINT FK_PAND_HEEFT FOREIGN KEY ([HEEFT_VASTGOEDOBJECT_ID]) REFERENCES [VASTGOEDOBJECT] ([VASTGOEDOBJECT_ID]);
--- HEEFT (1 to 1, Connector_ID: 2301)
+ALTER TABLE [kp_betrokken_bij] ADD CONSTRAINT fk_kp_betrokken_bij_appartementsrechtsplitsing FOREIGN KEY ([appartementsrechtsplitsing_id]) REFERENCES [appartementsrechtsplitsing] ([appartementsrechtsplitsing_id]);
+-- unnamed (0..* to 1, Connector_ID: 11358)
 
-ALTER TABLE [LOCATIEONROERENDEZAAK] ADD CONSTRAINT FK_LOCATIEONROERENDEZAAK_ADRESTYPE_ENUM_ID FOREIGN KEY ([ADRESTYPE_ENUM_ID]) REFERENCES [TYPEADRESSEERBAAROBJECT_ENUM] ([TYPEADRESSEERBAAROBJECT_ENUM_ID]);
--- ADRESTYPE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [locatieonroerendezaak] ADD CONSTRAINT fk_locatieonroerendezaak_adrestype_enum_id FOREIGN KEY ([adrestype_enum_id]) REFERENCES [type_adresseerbaar_object_enum] ([type_adresseerbaar_object_enum_id]);
+-- adrestype_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VASTGOEDOBJECT] ADD CONSTRAINT FK_VASTGOEDOBJECT_AFGESPROKENCONDITIESCORE_ENUM_ID FOREIGN KEY ([AFGESPROKENCONDITIESCORE_ENUM_ID]) REFERENCES [NEN2767_CONDITIESCORE_ENUM] ([NEN2767_CONDITIESCORE_ENUM_ID]);
--- AFGESPROKENCONDITIESCORE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [vastgoedobject] ADD CONSTRAINT fk_vastgoedobject_afgekochte_erfpacht_enum_id FOREIGN KEY ([afgekochte_erfpacht_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- afgekochte_erfpacht_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VASTGOEDOBJECT] ADD CONSTRAINT FK_VASTGOEDOBJECT_MONUMENT_ENUM_ID FOREIGN KEY ([MONUMENT_ENUM_ID]) REFERENCES [MONUMENTTYPERING_ENUM] ([MONUMENTTYPERING_ENUM_ID]);
--- MONUMENT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [vastgoedobject] ADD CONSTRAINT fk_vastgoedobject_afgesproken_conditiescore_enum_id FOREIGN KEY ([afgesproken_conditiescore_enum_id]) REFERENCES [nen2767_conditiescore_enum] ([nen2767_conditiescore_enum_id]);
+-- afgesproken_conditiescore_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VASTGOEDOBJECT] ADD CONSTRAINT FK_VASTGOEDOBJECT_AFGEKOCHTEERFPACHT_ENUM_ID FOREIGN KEY ([AFGEKOCHTEERFPACHT_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- AFGEKOCHTEERFPACHT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [vastgoedobject] ADD CONSTRAINT fk_vastgoedobject_asbestrapportage_aanwezig_enum_id FOREIGN KEY ([asbestrapportage_aanwezig_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- asbestrapportage_aanwezig_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VASTGOEDOBJECT] ADD CONSTRAINT FK_VASTGOEDOBJECT_GEARCHIVEERD_ENUM_ID FOREIGN KEY ([GEARCHIVEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GEARCHIVEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [vastgoedobject] ADD CONSTRAINT fk_vastgoedobject_conditiescore_enum_id FOREIGN KEY ([conditiescore_enum_id]) REFERENCES [nen2767_conditiescore_enum] ([nen2767_conditiescore_enum_id]);
+-- conditiescore_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VASTGOEDOBJECT] ADD CONSTRAINT FK_VASTGOEDOBJECT_ASBESTRAPPORTAGEAANWEZIG_ENUM_ID FOREIGN KEY ([ASBESTRAPPORTAGEAANWEZIG_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- ASBESTRAPPORTAGEAANWEZIG_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [vastgoedobject] ADD CONSTRAINT fk_vastgoedobject_energielabel_enum_id FOREIGN KEY ([energielabel_enum_id]) REFERENCES [energielabel_gebouwen_enum] ([energielabel_gebouwen_enum_id]);
+-- energielabel_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VASTGOEDOBJECT] ADD CONSTRAINT FK_VASTGOEDOBJECT_CONDITIESCORE_ENUM_ID FOREIGN KEY ([CONDITIESCORE_ENUM_ID]) REFERENCES [NEN2767_CONDITIESCORE_ENUM] ([NEN2767_CONDITIESCORE_ENUM_ID]);
--- CONDITIESCORE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [vastgoedobject] ADD CONSTRAINT fk_vastgoedobject_gearchiveerd_enum_id FOREIGN KEY ([gearchiveerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- gearchiveerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VASTGOEDOBJECT] ADD CONSTRAINT FK_VASTGOEDOBJECT_ENERGIELABEL_ENUM_ID FOREIGN KEY ([ENERGIELABEL_ENUM_ID]) REFERENCES [ENERGIELABEL_GEBOUWEN_ENUM] ([ENERGIELABEL_GEBOUWEN_ENUM_ID]);
--- ENERGIELABEL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [vastgoedobject] ADD CONSTRAINT fk_vastgoedobject_monument_enum_id FOREIGN KEY ([monument_enum_id]) REFERENCES [monumenttypering_enum] ([monumenttypering_enum_id]);
+-- monument_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [PAND] ADD CONSTRAINT FK_PAND_STATUS_ENUM_ID FOREIGN KEY ([STATUS_ENUM_ID]) REFERENCES [STATUSPAND_ENUM] ([STATUSPAND_ENUM_ID]);
--- STATUS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_geconstateerd_enum_id FOREIGN KEY ([geconstateerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- geconstateerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [PAND] ADD CONSTRAINT FK_PAND_GECONSTATEERD_ENUM_ID FOREIGN KEY ([GECONSTATEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GECONSTATEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_status_enum_id FOREIGN KEY ([status_enum_id]) REFERENCES [status_nummeraanduiding_enum] ([status_nummeraanduiding_enum_id]);
+-- status_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [PAND] ADD CONSTRAINT FK_PAND_STATUSVOORTGANGBOUW_ENUM_ID FOREIGN KEY ([STATUSVOORTGANGBOUW_ENUM_ID]) REFERENCES [STATUSVOORTGANGBOUW_ENUM] ([STATUSVOORTGANGBOUW_ENUM_ID]);
--- STATUSVOORTGANGBOUW_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [nummeraanduiding] ADD CONSTRAINT fk_nummeraanduiding_type_adresseerbaar_object_enum_id FOREIGN KEY ([type_adresseerbaar_object_enum_id]) REFERENCES [type_adresseerbaar_object_enum] ([type_adresseerbaar_object_enum_id]);
+-- type_adresseerbaar_object_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [WIJK] ADD CONSTRAINT FK_WIJK_GECONSTATEERD_ENUM_ID FOREIGN KEY ([GECONSTATEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GECONSTATEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [buurt] ADD CONSTRAINT fk_buurt_geconstateerd_enum_id FOREIGN KEY ([geconstateerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- geconstateerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [WIJK] ADD CONSTRAINT FK_WIJK_STATUS_ENUM_ID FOREIGN KEY ([STATUS_ENUM_ID]) REFERENCES [STATUSOPENBARERUIMTE_ENUM] ([STATUSOPENBARERUIMTE_ENUM_ID]);
--- STATUS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [buurt] ADD CONSTRAINT fk_buurt_status_enum_id FOREIGN KEY ([status_enum_id]) REFERENCES [status_openbare_ruimte_enum] ([status_openbare_ruimte_enum_id]);
+-- status_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [WOONPLAATS] ADD CONSTRAINT FK_WOONPLAATS_STATUS_ENUM_ID FOREIGN KEY ([STATUS_ENUM_ID]) REFERENCES [STATUSWOONPLAATS_ENUM] ([STATUSWOONPLAATS_ENUM_ID]);
--- STATUS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [gemeente] ADD CONSTRAINT fk_gemeente_geconstateerd_enum_id FOREIGN KEY ([geconstateerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- geconstateerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [WOONPLAATS] ADD CONSTRAINT FK_WOONPLAATS_GECONSTATEERD_ENUM_ID FOREIGN KEY ([GECONSTATEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GECONSTATEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [ligplaats] ADD CONSTRAINT fk_ligplaats_geconstateerd_enum_id FOREIGN KEY ([geconstateerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- geconstateerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NUMMERAANDUIDING] ADD CONSTRAINT FK_NUMMERAANDUIDING_TYPEADRESSEERBAAROBJECT_ENUM_ID FOREIGN KEY ([TYPEADRESSEERBAAROBJECT_ENUM_ID]) REFERENCES [TYPEADRESSEERBAAROBJECT_ENUM] ([TYPEADRESSEERBAAROBJECT_ENUM_ID]);
--- TYPEADRESSEERBAAROBJECT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [adresseerbaar_object] ADD CONSTRAINT fk_adresseerbaar_object_type_adresseerbaar_object_enum_id FOREIGN KEY ([type_adresseerbaar_object_enum_id]) REFERENCES [type_adresseerbaar_object_enum] ([type_adresseerbaar_object_enum_id]);
+-- type_adresseerbaar_object_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NUMMERAANDUIDING] ADD CONSTRAINT FK_NUMMERAANDUIDING_STATUS_ENUM_ID FOREIGN KEY ([STATUS_ENUM_ID]) REFERENCES [STATUSNUMMERAANDUIDING_ENUM] ([STATUSNUMMERAANDUIDING_ENUM_ID]);
--- STATUS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [openbare_ruimte] ADD CONSTRAINT fk_openbare_ruimte_geconstateerd_enum_id FOREIGN KEY ([geconstateerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- geconstateerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NUMMERAANDUIDING] ADD CONSTRAINT FK_NUMMERAANDUIDING_GECONSTATEERD_ENUM_ID FOREIGN KEY ([GECONSTATEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GECONSTATEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [openbare_ruimte] ADD CONSTRAINT fk_openbare_ruimte_status_enum_id FOREIGN KEY ([status_enum_id]) REFERENCES [status_openbare_ruimte_enum] ([status_openbare_ruimte_enum_id]);
+-- status_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [BUURT] ADD CONSTRAINT FK_BUURT_GECONSTATEERD_ENUM_ID FOREIGN KEY ([GECONSTATEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GECONSTATEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [openbare_ruimte] ADD CONSTRAINT fk_openbare_ruimte_type_openbareruimte_enum_id FOREIGN KEY ([type_openbareruimte_enum_id]) REFERENCES [typering_openbare_ruimte_enum] ([typering_openbare_ruimte_enum_id]);
+-- type_openbareruimte_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [BUURT] ADD CONSTRAINT FK_BUURT_STATUS_ENUM_ID FOREIGN KEY ([STATUS_ENUM_ID]) REFERENCES [STATUSOPENBARERUIMTE_ENUM] ([STATUSOPENBARERUIMTE_ENUM_ID]);
--- STATUS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [pand] ADD CONSTRAINT fk_pand_geconstateerd_enum_id FOREIGN KEY ([geconstateerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- geconstateerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VERBLIJFSOBJECT] ADD CONSTRAINT FK_VERBLIJFSOBJECT_ONTSLUITINGVERDIEPING_ENUM_ID FOREIGN KEY ([ONTSLUITINGVERDIEPING_ENUM_ID]) REFERENCES [ONTSLUITINGSWIJZEVERDIEPING_ENUM] ([ONTSLUITINGSWIJZEVERDIEPING_ENUM_ID]);
--- ONTSLUITINGVERDIEPING_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [pand] ADD CONSTRAINT fk_pand_status_voortgang_bouw_enum_id FOREIGN KEY ([status_voortgang_bouw_enum_id]) REFERENCES [status_voortgang_bouw_enum] ([status_voortgang_bouw_enum_id]);
+-- status_voortgang_bouw_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VERBLIJFSOBJECT] ADD CONSTRAINT FK_VERBLIJFSOBJECT_GECONSTATEERD_ENUM_ID FOREIGN KEY ([GECONSTATEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GECONSTATEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [pand] ADD CONSTRAINT fk_pand_status_enum_id FOREIGN KEY ([status_enum_id]) REFERENCES [status_pand_enum] ([status_pand_enum_id]);
+-- status_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VERBLIJFSOBJECT] ADD CONSTRAINT FK_VERBLIJFSOBJECT_STATUS_ENUM_ID FOREIGN KEY ([STATUS_ENUM_ID]) REFERENCES [STATUSVERBLIJFSOBJECT_ENUM] ([STATUSVERBLIJFSOBJECT_ENUM_ID]);
--- STATUS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [standplaats] ADD CONSTRAINT fk_standplaats_geconstateerd_enum_id FOREIGN KEY ([geconstateerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- geconstateerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VERBLIJFSOBJECT] ADD CONSTRAINT FK_VERBLIJFSOBJECT_GEBRUIKSDOEL_ENUM_ID FOREIGN KEY ([GEBRUIKSDOEL_ENUM_ID]) REFERENCES [GEBRUIKSDOEL_ENUM] ([GEBRUIKSDOEL_ENUM_ID]);
--- GEBRUIKSDOEL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [verblijfsobject] ADD CONSTRAINT fk_verblijfsobject_gebruiksdoel_enum_id FOREIGN KEY ([gebruiksdoel_enum_id]) REFERENCES [gebruiksdoel_enum] ([gebruiksdoel_enum_id]);
+-- gebruiksdoel_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [VERBLIJFSOBJECT] ADD CONSTRAINT FK_VERBLIJFSOBJECT_SOORTWOONOBJECT_ENUM_ID FOREIGN KEY ([SOORTWOONOBJECT_ENUM_ID]) REFERENCES [SOORTWOONOBJECT_ENUM] ([SOORTWOONOBJECT_ENUM_ID]);
--- SOORTWOONOBJECT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [verblijfsobject] ADD CONSTRAINT fk_verblijfsobject_geconstateerd_enum_id FOREIGN KEY ([geconstateerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- geconstateerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [LIGPLAATS] ADD CONSTRAINT FK_LIGPLAATS_GECONSTATEERD_ENUM_ID FOREIGN KEY ([GECONSTATEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GECONSTATEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [verblijfsobject] ADD CONSTRAINT fk_verblijfsobject_ontsluiting_verdieping_enum_id FOREIGN KEY ([ontsluiting_verdieping_enum_id]) REFERENCES [ontsluitingswijze_verdieping_enum] ([ontsluitingswijze_verdieping_enum_id]);
+-- ontsluiting_verdieping_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [STANDPLAATS] ADD CONSTRAINT FK_STANDPLAATS_GECONSTATEERD_ENUM_ID FOREIGN KEY ([GECONSTATEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GECONSTATEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [verblijfsobject] ADD CONSTRAINT fk_verblijfsobject_soort_woonobject_enum_id FOREIGN KEY ([soort_woonobject_enum_id]) REFERENCES [soort_woonobject_enum] ([soort_woonobject_enum_id]);
+-- soort_woonobject_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [ADRESSEERBAAROBJECT] ADD CONSTRAINT FK_ADRESSEERBAAROBJECT_TYPEADRESSEERBAAROBJECT_ENUM_ID FOREIGN KEY ([TYPEADRESSEERBAAROBJECT_ENUM_ID]) REFERENCES [TYPEADRESSEERBAAROBJECT_ENUM] ([TYPEADRESSEERBAAROBJECT_ENUM_ID]);
--- TYPEADRESSEERBAAROBJECT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [verblijfsobject] ADD CONSTRAINT fk_verblijfsobject_status_enum_id FOREIGN KEY ([status_enum_id]) REFERENCES [status_verblijfsobject_enum] ([status_verblijfsobject_enum_id]);
+-- status_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [OPENBARERUIMTE] ADD CONSTRAINT FK_OPENBARERUIMTE_GECONSTATEERD_ENUM_ID FOREIGN KEY ([GECONSTATEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GECONSTATEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [wijk] ADD CONSTRAINT fk_wijk_geconstateerd_enum_id FOREIGN KEY ([geconstateerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- geconstateerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [OPENBARERUIMTE] ADD CONSTRAINT FK_OPENBARERUIMTE_TYPEOPENBARERUIMTE_ENUM_ID FOREIGN KEY ([TYPEOPENBARERUIMTE_ENUM_ID]) REFERENCES [TYPERINGOPENBARERUIMTE_ENUM] ([TYPERINGOPENBARERUIMTE_ENUM_ID]);
--- TYPEOPENBARERUIMTE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [wijk] ADD CONSTRAINT fk_wijk_status_enum_id FOREIGN KEY ([status_enum_id]) REFERENCES [status_openbare_ruimte_enum] ([status_openbare_ruimte_enum_id]);
+-- status_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [OPENBARERUIMTE] ADD CONSTRAINT FK_OPENBARERUIMTE_STATUS_ENUM_ID FOREIGN KEY ([STATUS_ENUM_ID]) REFERENCES [STATUSOPENBARERUIMTE_ENUM] ([STATUSOPENBARERUIMTE_ENUM_ID]);
--- STATUS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [woonplaats] ADD CONSTRAINT fk_woonplaats_geconstateerd_enum_id FOREIGN KEY ([geconstateerd_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- geconstateerd_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [GEMEENTE] ADD CONSTRAINT FK_GEMEENTE_GECONSTATEERD_ENUM_ID FOREIGN KEY ([GECONSTATEERD_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- GECONSTATEERD_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [woonplaats] ADD CONSTRAINT fk_woonplaats_status_enum_id FOREIGN KEY ([status_enum_id]) REFERENCES [status_woonplaats_enum] ([status_woonplaats_enum_id]);
+-- status_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [TENAAMSTELLING] ADD CONSTRAINT FK_TENAAMSTELLING_VERKREGENNAMENSSAMENWERKINGSVERBAND_ENUM_ID FOREIGN KEY ([VERKREGENNAMENSSAMENWERKINGSVERBAND_ENUM_ID]) REFERENCES [SOORTRECHTSVORM_ENUM] ([SOORTRECHTSVORM_ENUM_ID]);
--- VERKREGENNAMENSSAMENWERKINGSVERBAND_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [appartementsrechtsplitsing] ADD CONSTRAINT fk_appartementsrechtsplitsing_type_splitsing_enum_id FOREIGN KEY ([type_splitsing_enum_id]) REFERENCES [typering_appartementsrechtsplitsing_enum] ([typering_appartementsrechtsplitsing_enum_id]);
+-- type_splitsing_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NIETNATUURLIJKPERSOON] ADD CONSTRAINT FK_NIETNATUURLIJKPERSOON_INOPRICHTING_ENUM_ID FOREIGN KEY ([INOPRICHTING_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INOPRICHTING_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_gezinsrelatie_enum_id FOREIGN KEY ([gezinsrelatie_enum_id]) REFERENCES [gezinsrelatie_enum] ([gezinsrelatie_enum_id]);
+-- gezinsrelatie_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NIETNATUURLIJKPERSOON] ADD CONSTRAINT FK_NIETNATUURLIJKPERSOON_INGESCHREVEN_ENUM_ID FOREIGN KEY ([INGESCHREVEN_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INGESCHREVEN_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_indicatie_geheim_enum_id FOREIGN KEY ([indicatie_geheim_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- indicatie_geheim_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NIETNATUURLIJKPERSOON] ADD CONSTRAINT FK_NIETNATUURLIJKPERSOON_RECHTSVORM_ENUM_ID FOREIGN KEY ([RECHTSVORM_ENUM_ID]) REFERENCES [SOORTRECHTSVORM_ENUM] ([SOORTRECHTSVORM_ENUM_ID]);
--- RECHTSVORM_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_ingezetene_enum_id FOREIGN KEY ([ingezetene_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- ingezetene_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [OVERIGGEBOUWDOBJECT] ADD CONSTRAINT FK_OVERIGGEBOUWDOBJECT_INDICATIEPLANOBJECT_ENUM_ID FOREIGN KEY ([INDICATIEPLANOBJECT_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INDICATIEPLANOBJECT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [ingeschreven_persoon] ADD CONSTRAINT fk_ingeschreven_persoon_signalering_reisdocument_enum_id FOREIGN KEY ([signalering_reisdocument_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- signalering_reisdocument_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NATUURLIJKPERSOON] ADD CONSTRAINT FK_NATUURLIJKPERSOON_INDICATIEOVERLEDEN_ENUM_ID FOREIGN KEY ([INDICATIEOVERLEDEN_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INDICATIEOVERLEDEN_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [overig_benoemd_terrein] ADD CONSTRAINT fk_overig_benoemd_terrein_gebruiksdoel_overig_benoemd_terrein_enum_id FOREIGN KEY ([gebruiksdoel_overig_benoemd_terrein_enum_id]) REFERENCES [gebruiksdoel_enum] ([gebruiksdoel_enum_id]);
+-- gebruiksdoel_overig_benoemd_terrein_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NATUURLIJKPERSOON] ADD CONSTRAINT FK_NATUURLIJKPERSOON_ADELLIJKETITELOFPREDIKAAT_ENUM_ID FOREIGN KEY ([ADELLIJKETITELOFPREDIKAAT_ENUM_ID]) REFERENCES [ADELIJKETITEL_ENUM] ([ADELIJKETITEL_ENUM_ID]);
--- ADELLIJKETITELOFPREDIKAAT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [natuurlijk_persoon] ADD CONSTRAINT fk_natuurlijk_persoon_adellijke_titel_of_predikaat_enum_id FOREIGN KEY ([adellijke_titel_of_predikaat_enum_id]) REFERENCES [adelijke_titel_enum] ([adelijke_titel_enum_id]);
+-- adellijke_titel_of_predikaat_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [NATUURLIJKPERSOON] ADD CONSTRAINT FK_NATUURLIJKPERSOON_INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID FOREIGN KEY ([INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INDICATIEAFSCHERMINGPERSOONSGEGEVENS_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [natuurlijk_persoon] ADD CONSTRAINT fk_natuurlijk_persoon_indicatie_afscherming_persoonsgegevens_enum_id FOREIGN KEY ([indicatie_afscherming_persoonsgegevens_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- indicatie_afscherming_persoonsgegevens_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_INDICATIEGEHEIM_ENUM_ID FOREIGN KEY ([INDICATIEGEHEIM_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INDICATIEGEHEIM_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [natuurlijk_persoon] ADD CONSTRAINT fk_natuurlijk_persoon_indicatie_overleden_enum_id FOREIGN KEY ([indicatie_overleden_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- indicatie_overleden_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_GEZINSRELATIE_ENUM_ID FOREIGN KEY ([GEZINSRELATIE_ENUM_ID]) REFERENCES [GEZINSRELATIE_ENUM] ([GEZINSRELATIE_ENUM_ID]);
--- GEZINSRELATIE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [overig_gebouwd_object] ADD CONSTRAINT fk_overig_gebouwd_object_indicatie_planobject_enum_id FOREIGN KEY ([indicatie_planobject_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- indicatie_planobject_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_SIGNALERINGREISDOCUMENT_ENUM_ID FOREIGN KEY ([SIGNALERINGREISDOCUMENT_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- SIGNALERINGREISDOCUMENT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [niet_natuurlijk_persoon] ADD CONSTRAINT fk_niet_natuurlijk_persoon_ingeschreven_enum_id FOREIGN KEY ([ingeschreven_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- ingeschreven_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [INGESCHREVENPERSOON] ADD CONSTRAINT FK_INGESCHREVENPERSOON_INGEZETENE_ENUM_ID FOREIGN KEY ([INGEZETENE_ENUM_ID]) REFERENCES [BOOLEAN_ENUM] ([BOOLEAN_ENUM_ID]);
--- INGEZETENE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [niet_natuurlijk_persoon] ADD CONSTRAINT fk_niet_natuurlijk_persoon_in_oprichting_enum_id FOREIGN KEY ([in_oprichting_enum_id]) REFERENCES [boolean_enum] ([boolean_enum_id]);
+-- in_oprichting_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [APPARTEMENTSRECHTSPLITSING] ADD CONSTRAINT FK_APPARTEMENTSRECHTSPLITSING_TYPESPLITSING_ENUM_ID FOREIGN KEY ([TYPESPLITSING_ENUM_ID]) REFERENCES [TYPERINGAPPARTEMENTSRECHTSPLITSING_ENUM] ([TYPERINGAPPARTEMENTSRECHTSPLITSING_ENUM_ID]);
--- TYPESPLITSING_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [niet_natuurlijk_persoon] ADD CONSTRAINT fk_niet_natuurlijk_persoon_rechtsvorm_enum_id FOREIGN KEY ([rechtsvorm_enum_id]) REFERENCES [soort_rechtsvorm_enum] ([soort_rechtsvorm_enum_id]);
+-- rechtsvorm_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [OVERIGBENOEMDTERREIN] ADD CONSTRAINT FK_OVERIGBENOEMDTERREIN_GEBRUIKSDOELOVERIGBENOEMDTERREIN_ENUM_ID FOREIGN KEY ([GEBRUIKSDOELOVERIGBENOEMDTERREIN_ENUM_ID]) REFERENCES [GEBRUIKSDOEL_ENUM] ([GEBRUIKSDOEL_ENUM_ID]);
--- GEBRUIKSDOELOVERIGBENOEMDTERREIN_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [tenaamstelling] ADD CONSTRAINT fk_tenaamstelling_verkregen_namens_samenwerkingsverband_enum_id FOREIGN KEY ([verkregen_namens_samenwerkingsverband_enum_id]) REFERENCES [soort_rechtsvorm_enum] ([soort_rechtsvorm_enum_id]);
+-- verkregen_namens_samenwerkingsverband_enum_id (1 to 1, Connector_ID: enum_ref)
 

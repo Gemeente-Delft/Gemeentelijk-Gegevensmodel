@@ -1,0 +1,421 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reden aanvraag- overzicht",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Reden aanvraag- overzicht",
+  "$defs": {
+    "AndereRedenAfwijkendeStartdatum": {
+      "title": "AndereRedenAfwijkendeStartdatum",
+      "description": "*Andere reden afwijkende startdatum* is een omschrijving van een **reden waarom de startdatum van een dienst of uitkering afwijkt van de standaard startdatum**, voor zover deze reden niet onder de standaardcategorieën valt.",
+      "type": "object",
+      "properties": {
+        "omschrijvingBijzondereReden": {
+          "type": "string"
+        }
+      }
+    },
+    "AndereRedenVerzoek": {
+      "title": "AndereRedenVerzoek",
+      "description": "*Andere reden verzoek* is een categorie voor een **overige reden** waarom een aanvraag wordt gedaan die niet onder de standaard-redencategorieën valt binnen het *Reden aanvraag*-model.",
+      "type": "object",
+      "properties": {
+        "opgaveFinanciëleOndersteuning": {
+          "type": "string"
+        },
+        "specificatieGeldtekort": {
+          "type": "string"
+        }
+      }
+    },
+    "DienstenAanvraag": {
+      "title": "DienstenAanvraag",
+      "description": "Een aanvraag is een verzoek van een burger, bedrijf of organisatie aan een overheid om een specifieke dienst te verkrijgen of een besluit te ontvangen (bijv. vergunning, subsidie, paspoort of beschikkingsbesluit).",
+      "type": "object",
+      "properties": {}
+    },
+    "DienstenAanvraagLevensonderhoud": {
+      "title": "DienstenAanvraagLevensonderhoud",
+      "description": "Een aanvraag levensonderhoud is het formele verzoek van een persoon aan een gemeentelijke of overheidsinstantie om een uitkering of financiële ondersteuning te verkrijgen die het inkomen aanvult zodat in het basislevensonderhoud kan worden voorzien.",
+      "type": "object",
+      "properties": {}
+    },
+    "GestoptBetaaldWerk": {
+      "title": "GestoptBetaaldWerk",
+      "description": "*Gestopt betaald werk* is de situatie waarin iemand **zijn of haar betaalde arbeidsrelatie heeft beëindigd**, waardoor het reguliere inkomen uit werk is komen te vervallen en dit relevant is voor de beoordeling van een uitkeringsaanvraag of inkomenssituatie.",
+      "type": "object",
+      "properties": {
+        "afwijsredenWWAanvraag": {
+          "type": "string"
+        },
+        "bedrijfsadres": {
+          "type": "string"
+        },
+        "bedrijfstelefoonnummer": {
+          "type": "string",
+          "maxLength": 10,
+          "pattern": "^[0-9]{10}$"
+        },
+        "contractperiode": {
+          "type": "string"
+        },
+        "laatsteSalarisdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "minimaal26WekenVan36Gewerkt": {
+          "type": "string"
+        },
+        "naamBedrijf": {
+          "type": "string"
+        },
+        "ontslagbriefOntvangen": {
+          "type": "string"
+        },
+        "ontslagvergoedingOntvangen": {
+          "type": "string"
+        },
+        "redenEindeWerk": {
+          "type": "string"
+        },
+        "specificatieRedenEindeWerk": {
+          "type": "string"
+        },
+        "wettelijkeStappenGezet": {
+          "type": "string"
+        },
+        "WWUitkeringAangevraagd": {
+          "type": "string"
+        },
+        "ziektewetUitkeringAangevraagd": {
+          "type": "string"
+        }
+      }
+    },
+    "GestoptOfVerkochtEigenBedrijf": {
+      "title": "GestoptOfVerkochtEigenBedrijf",
+      "description": "*Gestopt of verkocht eigen bedrijf* is de situatie waarin een persoon zijn of haar **bedrijf volledig beëindigt of overdraagt/verkoopt**, waardoor de zelfstandige activiteit ophoudt en de reguliere inkomsten uit de onderneming verdwijnen.",
+      "type": "object",
+      "properties": {
+        "datumGestoptMetEigenBedrijf": {
+          "type": "string",
+          "format": "date"
+        },
+        "kvkInschrijfnummer": {
+          "type": "string",
+          "maxLength": 8
+        },
+        "redenEigenBedrijfsGestopt": {
+          "type": "string"
+        },
+        "uitgeschrevenBijKamerVanKoophandel": {
+          "type": "string"
+        },
+        "verkoopbedrag": {
+          "type": "number"
+        }
+      }
+    },
+    "GestopteBijstanduitkering": {
+      "title": "GestopteBijstanduitkering",
+      "description": "*Gestopte bijstandsuitkering* is een reden van aanvraag binnen de GBI-Ontologie die aanduidt dat een cliënt een inkomensdienst aanvraagt omdat **een eerder ontvangen bijstandsuitkering is beëindigd**.",
+      "type": "object",
+      "properties": {
+        "redenEindeBijstandsuitkering": {
+          "type": "string"
+        },
+        "situatieGewijzigd": {
+          "type": "string"
+        },
+        "specificatieRedenEindeBijstand": {
+          "type": "string"
+        },
+        "specificatieWijzigingSituatie": {
+          "type": "string"
+        }
+      }
+    },
+    "GestopteDetentie": {
+      "title": "GestopteDetentie",
+      "description": "*Gestopte detentie* is een reden van aanvraag binnen het GBI-model die aangeeft dat een persoon **vrij is gekomen uit detentie**, waardoor de detentie-periode is beëindigd en dit relevant is voor de beoordeling van een nieuwe aanvraag of wijziging in de ondersteuningsbehoefte.",
+      "type": "object",
+      "properties": {
+        "duurDetentie": {
+          "type": "string"
+        },
+        "einddatumDetentie": {
+          "type": "string",
+          "format": "date"
+        },
+        "soortUitkeringVoorDetentie": {
+          "type": "string"
+        },
+        "specificatieUitkeringVoorDetentie": {
+          "type": "string"
+        },
+        "uitkeringVoorDetentie": {
+          "type": "string"
+        }
+      }
+    },
+    "GestopteOfVerlaagdeAlimentatie": {
+      "title": "GestopteOfVerlaagdeAlimentatie",
+      "description": "*Gestopte of verlaagde alimentatie* is een reden van aanvraag binnen het GBI-Ontologiemodel die aangeeft dat een persoon een inkomensdienst aanvraagt omdat **alimentatiebetalingen zijn gestopt of verlaagd**, waardoor het reguliere ondersteuningsinkomen is verminderd.",
+      "type": "object",
+      "properties": {
+        "einddatumAlimentatie": {
+          "type": "string",
+          "format": "date"
+        },
+        "LBIOIngeschakeld": {
+          "type": "string"
+        },
+        "nabestaandeuitkeringAangevraagd": {
+          "type": "string"
+        },
+        "opgaveFinanciëleOndersteuning": {
+          "type": "string"
+        },
+        "redenEindeOfVerlaagdeAlimentatie": {
+          "type": "string"
+        }
+      }
+    },
+    "GestopteStudiefinanciering": {
+      "title": "GestopteStudiefinanciering",
+      "description": "*Gestopte studiefinanciering* is een reden van aanvraag binnen de GBI-Ontologie die aangeeft dat een persoon een inkomensdienst aanvraagt omdat **de studiefinanciering is beëindigd of gestopt**, waardoor het (studie)inkomen wegvalt en inkomensondersteuning nodig kan zijn.",
+      "type": "object",
+      "properties": {
+        "einddatumStudiefinanciering": {
+          "type": "string",
+          "format": "date"
+        },
+        "specificatieStudiefinanciering": {
+          "type": "string"
+        }
+      }
+    },
+    "GestopteUitkering": {
+      "title": "GestopteUitkering",
+      "description": "*Gestopte uitkering* is een subtype van **Reden aanvraag** binnen het GBI-Ontologiemodel dat aangeeft dat een cliënt een inkomensdienst aanvraagt omdat **een eerdere uitkering is beëindigd**, waardoor opnieuw inkomensondersteuning nodig is.",
+      "type": "object",
+      "properties": {
+        "einddatumUitkering": {
+          "type": "string",
+          "format": "date"
+        },
+        "eindeUitkeringInBezwaar": {
+          "type": "string"
+        },
+        "gedeeltelijkArbeidsongeschiktNa50e": {
+          "type": "string"
+        },
+        "ingangsdatumWGABinnenPeriode": {
+          "type": "string",
+          "format": "date"
+        },
+        "IOAWUitkeringOntvangen": {
+          "type": "string"
+        },
+        "minderDan35AO": {
+          "type": "string"
+        },
+        "redenEindeUitkering": {
+          "type": "string"
+        },
+        "specificatieAndereUitkering": {
+          "type": "string"
+        },
+        "specificatieRedenEindeUitkering": {
+          "type": "string"
+        },
+        "startdatumWWOfWGAUitkering": {
+          "type": "string",
+          "format": "date"
+        },
+        "uitkering": {
+          "type": "string"
+        },
+        "werkloosperiode": {
+          "type": "string"
+        }
+      }
+    },
+    "IngangBijstandsuitkering": {
+      "title": "IngangBijstandsuitkering",
+      "description": "In de meeste gevallen is de startdatum van een dienst gelijk aan de datum eerste melding (melddatum). Echter, er zijn redenen om hiervan af te wijken. In dat geval wijkt de startdatum af van de melddatum. Ingangsdatum uitkering bevat een Reden afwijkende startdatum om op te nemen met welke reden een afwijkende ingangsdatum gehanteerd wordt.\n\nIngang bijstandsuitkering kan, zoals de naam al doet vermoeden, alleen van toepassing zijn indien het een aanvraag betreft van het diensttype 'Aanvulling levensonderhoud' (ALO)'.",
+      "type": "object",
+      "properties": {
+        "afwijkendeIngangsdatum": {
+          "type": "string",
+          "format": "date"
+        },
+        "datumMeldingBijGemeente": {
+          "type": "string",
+          "format": "date"
+        },
+        "gewensteStartdatumUitkering": {
+          "type": "string",
+          "format": "date"
+        },
+        "naMeldingGemeenteDigitaalVerwezen": {
+          "type": "string"
+        }
+      }
+    },
+    "LevenssituatieLevenssituatie": {
+      "title": "LevenssituatieLevenssituatie",
+      "description": "De levenssituatie is de kwaliteit van de omgeving en omstandigheden waarin een persoon leeft en functioneert op een bepaald moment.",
+      "type": "object",
+      "properties": {}
+    },
+    "OpnameInstelling": {
+      "title": "OpnameInstelling",
+      "description": "*Opname instelling* is een reden van aanvraag binnen de GBI-Ontologie die aangeeft dat een persoon een inkomensdienst aanvraagt omdat hij of zij **(net) is opgenomen in of vrijgekomen uit een instelling**, wat financiële gevolgen heeft voor de inkomenssituatie.",
+      "type": "object",
+      "properties": {
+        "einddatumOpname": {
+          "type": "string",
+          "format": "date"
+        },
+        "startdatumOpname": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "OverledenPartner": {
+      "title": "OverledenPartner",
+      "description": "*Overleden partner* is een subtype van **Reden aanvraag** binnen het GBI-Ontologiemodel dat aangeeft dat een persoon een inkomensdienst aanvraagt omdat **de partner is overleden**, met als gevolg dat het huishoudinkomen is verminderd.",
+      "type": "object",
+      "properties": {
+        "meerDan45Arbeidsongeschikt": {
+          "type": "string"
+        },
+        "nabestaandeuitkeringAangevraagd": {
+          "type": "string"
+        },
+        "redenANWAfgewezen": {
+          "type": "string"
+        }
+      }
+    },
+    "RedenAanvraag": {
+      "title": "RedenAanvraag",
+      "description": "Reden waarom dienst wordt aanvraagd bij gemeente.",
+      "type": "object",
+      "properties": {
+        "diensttype": {
+          "type": "string"
+        },
+        "gewensteIngangsdatum": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "RedenAanvraagLevensonderhoud": {
+      "title": "RedenAanvraagLevensonderhoud",
+      "description": "*Reden aanvraag Levensonderhoud* is een categorie binnen het GBI-Ontologiemodel die aangeeft dat een cliënt een inkomensdienst aanvraagt vanwege een situatie waarin **middelen voor levensonderhoud ontbreken of zijn weggevallen**, en deze aanleiding geeft voor ondersteuning.",
+      "type": "object",
+      "properties": {
+        "onvoldoendeInkomen": {
+          "type": "string"
+        },
+        "reden": {
+          "type": "string"
+        },
+        "verblijfstatus": {
+          "type": "string"
+        },
+        "wijzigingGezin": {
+          "type": "string"
+        },
+        "zelfstandige": {
+          "type": "string"
+        }
+      }
+    },
+    "RedenAfwijkendeStartdatum": {
+      "title": "RedenAfwijkendeStartdatum",
+      "description": "*Reden afwijkende startdatum* is een categorie binnen het GBI-Ontologiemodel die aangeeft **waarom de ingangsdatum van een dienst of uitkering afwijkt van de standaard startdatum** (bijv. de datum van eerste melding).",
+      "type": "object",
+      "properties": {
+        "redenAfwijkingAanwezig": {
+          "type": "string"
+        },
+        "redenNietEerderAanvragen": {
+          "type": "string"
+        },
+        "redenAfwijkendeStartdatumType": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "VerbrokenRelatie": {
+      "title": "VerbrokenRelatie",
+      "description": "*Verbroken relatie* is een subtype van **Reden aanvraag** binnen het GBI-Ontologiemodel dat aangeeft dat een persoon een inkomensdienst aanvraagt doordat **de (huwelijkse/samenlevings)relatie is beëindigd**, met financiële gevolgen voor het levensonderhoud.",
+      "type": "object",
+      "properties": {
+        "afspraakOnderhoudsbijdrageGemaakt": {
+          "type": "string"
+        },
+        "datumRelatieVerbroken": {
+          "type": "string",
+          "format": "date"
+        },
+        "geregistreerdePartner": {
+          "type": "string"
+        },
+        "opgaveFinanciëleOndersteuning": {
+          "type": "string"
+        }
+      }
+    },
+    "VertrekUitAsielzoekerscentrum": {
+      "title": "VertrekUitAsielzoekerscentrum",
+      "description": "*Vertrek uit asielzoekerscentrum* is een subtype van **Reden aanvraag** in het GBI-Ontologiemodel dat aangeeft dat een persoon een inkomensdienst aanvraagt omdat hij of zij **recentelijk een asielzoekerscentrum heeft verlaten**, waardoor de financiële situatie is veranderd.",
+      "type": "object",
+      "properties": {
+        "bedragWeekgeldCOA": {
+          "type": "number"
+        },
+        "einddatumWeekgeldCOA": {
+          "type": "string",
+          "format": "date"
+        },
+        "ingangsdatumHuurcontract": {
+          "type": "string",
+          "format": "date"
+        },
+        "weekgeldCOA": {
+          "type": "string"
+        },
+        "weekgeldCOAStopt": {
+          "type": "string"
+        }
+      }
+    },
+    "WachtenBeslissingInstantie": {
+      "title": "WachtenBeslissingInstantie",
+      "description": "*Wachten beslissing instantie* is een subtype van **Reden aanvraag** binnen het GBI-Ontologiemodel dat aangeeft dat een persoon een inkomensdienst aanvraagt omdat hij of zij **moet wachten op een besluit van een externe instantie**, waardoor de startdatum van de dienst afwijkt van de standaardprocedure.",
+      "type": "object",
+      "properties": {
+        "ontvangstdatumBeslissingInstantie": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    },
+    "WachtenDigiD": {
+      "title": "WachtenDigiD",
+      "description": "*Wachten DigiD* is een subtype van **Reden afwijkende startdatum** binnen het GBI-Ontologiemodel dat aangeeft dat de ingangsdatum van een inkomensdienst **vertraging oploopt doordat een DigiD nog niet is aangevraagd, geactiveerd of bruikbaar is**.",
+      "type": "object",
+      "properties": {
+        "aanvraagdatumDigiD": {
+          "type": "string",
+          "format": "date"
+        }
+      }
+    }
+  }
+}

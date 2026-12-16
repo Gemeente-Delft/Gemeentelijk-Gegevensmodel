@@ -1,98 +1,98 @@
-CREATE TABLE `PRODUCTGROEP` (
-    `PRODUCTGROEP_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` TEXT
+CREATE TABLE `leverancier` (
+    `leverancier_id` INT PRIMARY KEY,
+    `naam` VARCHAR(200),
+    `nummer` VARCHAR(40)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `LEVERANCIER` (
-    `LEVERANCIER_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(200),
-    `NUMMER` VARCHAR(255)
+CREATE TABLE `omzetgroep` (
+    `omzetgroep_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80),
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `OMZETGROEP` (
-    `OMZETGROEP_ID` INT PRIMARY KEY,
-    `NAAM` VARCHAR(80),
-    `OMSCHRIJVING` TEXT
+CREATE TABLE `productgroep` (
+    `productgroep_id` INT PRIMARY KEY,
+    `naam` VARCHAR(80),
+    `omschrijving` TEXT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `PRODUCT` (
-    `PRODUCT_ID` INT PRIMARY KEY,
-    `CODEMUSEUMJAARKAART` VARCHAR(255),
-    `DATUMEINDEGELDIGHEID` DATE,
-    `DATUMSTART` DATE,
-    `ENTREEKAART` INT,
-    `LEVERANCIER_LEVERANCIER_ID` INT,
-    `OMSCHRIJVING` VARCHAR(80),
-    `PRIJS` DECIMAL(10,2)
+CREATE TABLE `product` (
+    `product_id` INT PRIMARY KEY,
+    `code_museumjaarkaart` VARCHAR(40),
+    `datum_einde_geldigheid` DATE,
+    `datum_start` DATE,
+    `entreekaart` INT,
+    `leverancier_leverancier_id` INT,
+    `omschrijving` VARCHAR(80),
+    `prijs` DECIMAL(10,2)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `WINKELVOORRAADITEM` (
-    `WINKELVOORRAADITEM_ID` INT PRIMARY KEY,
-    `AANTAL` INT,
-    `AANTALINBESTELLING` INT,
-    `BETREFT_PRODUCT_ID` INT,
-    `DATUMLEVERINGBESTELLING` DATE,
-    `LOCATIE` VARCHAR(80)
+CREATE TABLE `balieverkoop` (
+    `balieverkoop_id` INT PRIMARY KEY,
+    `aantal` INT,
+    `betreft_product_id` INT,
+    `kanaal` VARCHAR(80),
+    `verkooptijd` DATETIME
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_PRDCT_OMZTGRP` (
-    `KP_PRDCT_OMZTGRP_ID` INT PRIMARY KEY,
-    `PRODUCT_ID` INT,
-    `OMZETGROEP_ID` INT
+CREATE TABLE `entreekaart` (
+    `product_id` INT PRIMARY KEY,
+    `rondleiding` BOOLEAN
 ) ENGINE=InnoDB;
 
-CREATE TABLE `ENTREEKAART` (
-    `PRODUCT_ID` INT PRIMARY KEY,
-    `RONDLEIDING` BOOLEAN
+CREATE TABLE `kp_prdct_omztgrp` (
+    `kp_prdct_omztgrp_id` INT PRIMARY KEY,
+    `product_id` INT,
+    `omzetgroep_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BALIEVERKOOP` (
-    `BALIEVERKOOP_ID` INT PRIMARY KEY,
-    `AANTAL` INT,
-    `BETREFT_PRODUCT_ID` INT,
-    `KANAAL` VARCHAR(80),
-    `VERKOOPTIJD` DATETIME
+CREATE TABLE `kp_prdct_prdctgrp` (
+    `kp_prdct_prdctgrp_id` INT PRIMARY KEY,
+    `product_id` INT,
+    `productgroep_id` INT
 ) ENGINE=InnoDB;
 
-CREATE TABLE `KP_PRDCT_PRDCTGRP` (
-    `KP_PRDCT_PRDCTGRP_ID` INT PRIMARY KEY,
-    `PRODUCT_ID` INT,
-    `PRODUCTGROEP_ID` INT
+CREATE TABLE `winkelvoorraaditem` (
+    `winkelvoorraaditem_id` INT PRIMARY KEY,
+    `aantal` INT,
+    `aantal_in_bestelling` INT,
+    `betreft_product_id` INT,
+    `datum_levering_bestelling` DATE,
+    `locatie` VARCHAR(80)
 ) ENGINE=InnoDB;
 
-CREATE TABLE `BALIEVERKOOP_ENTREEKAART` (
-    `BALIEVERKOOP_ID` INT PRIMARY KEY,
-    `DATUMEINDEGELDIGHEID` DATE,
-    `DATUMSTART` DATE,
-    `GEBRUIKTOP` VARCHAR(255),
-    `RONDLEIDING` BOOLEAN
+CREATE TABLE `balieverkoop_entreekaart` (
+    `balieverkoop_id` INT PRIMARY KEY,
+    `datum_einde_geldigheid` DATETIME,
+    `datum_start` DATETIME,
+    `gebruikt_op` DATETIME,
+    `rondleiding` BOOLEAN
 ) ENGINE=InnoDB;
 
-ALTER TABLE `BALIEVERKOOP_ENTREEKAART` ADD CONSTRAINT FK_BALIEVERKOOP_ENTREEKAART_GEN_BALIEVERKOOP FOREIGN KEY (`BALIEVERKOOP_ID`) REFERENCES `BALIEVERKOOP` (`BALIEVERKOOP_ID`);
--- Generalization to BALIEVERKOOP
+ALTER TABLE `balieverkoop_entreekaart` ADD CONSTRAINT fk_balieverkoop_entreekaart_gen_balieverkoop FOREIGN KEY (`balieverkoop_id`) REFERENCES `balieverkoop` (`balieverkoop_id`);
+-- Generalization to balieverkoop
 
-ALTER TABLE `ENTREEKAART` ADD CONSTRAINT FK_ENTREEKAART_GEN_PRODUCT FOREIGN KEY (`PRODUCT_ID`) REFERENCES `PRODUCT` (`PRODUCT_ID`);
--- Generalization to PRODUCT
+ALTER TABLE `entreekaart` ADD CONSTRAINT fk_entreekaart_gen_product FOREIGN KEY (`product_id`) REFERENCES `product` (`product_id`);
+-- Generalization to product
 
-ALTER TABLE `KP_PRDCT_PRDCTGRP` ADD CONSTRAINT FK_KP_PRDCT_PRDCTGRP_1 FOREIGN KEY (`PRODUCT_ID`) REFERENCES `PRODUCT` (`PRODUCT_ID`);
--- PRODUCT (many-to-many junction, Connector_ID: 1112)
+ALTER TABLE `kp_prdct_prdctgrp` ADD CONSTRAINT fk_kp_prdct_prdctgrp_1 FOREIGN KEY (`product_id`) REFERENCES `product` (`product_id`);
+-- product (many-to-many junction, Connector_ID: 12044)
 
-ALTER TABLE `KP_PRDCT_PRDCTGRP` ADD CONSTRAINT FK_KP_PRDCT_PRDCTGRP_2 FOREIGN KEY (`PRODUCTGROEP_ID`) REFERENCES `PRODUCTGROEP` (`PRODUCTGROEP_ID`);
--- PRODUCTGROEP (many-to-many junction, Connector_ID: 1112)
+ALTER TABLE `kp_prdct_prdctgrp` ADD CONSTRAINT fk_kp_prdct_prdctgrp_2 FOREIGN KEY (`productgroep_id`) REFERENCES `productgroep` (`productgroep_id`);
+-- productgroep (many-to-many junction, Connector_ID: 12044)
 
-ALTER TABLE `KP_PRDCT_OMZTGRP` ADD CONSTRAINT FK_KP_PRDCT_OMZTGRP_1 FOREIGN KEY (`PRODUCT_ID`) REFERENCES `PRODUCT` (`PRODUCT_ID`);
--- PRODUCT (many-to-many junction, Connector_ID: 1114)
+ALTER TABLE `kp_prdct_omztgrp` ADD CONSTRAINT fk_kp_prdct_omztgrp_1 FOREIGN KEY (`product_id`) REFERENCES `product` (`product_id`);
+-- product (many-to-many junction, Connector_ID: 12046)
 
-ALTER TABLE `KP_PRDCT_OMZTGRP` ADD CONSTRAINT FK_KP_PRDCT_OMZTGRP_2 FOREIGN KEY (`OMZETGROEP_ID`) REFERENCES `OMZETGROEP` (`OMZETGROEP_ID`);
--- OMZETGROEP (many-to-many junction, Connector_ID: 1114)
+ALTER TABLE `kp_prdct_omztgrp` ADD CONSTRAINT fk_kp_prdct_omztgrp_2 FOREIGN KEY (`omzetgroep_id`) REFERENCES `omzetgroep` (`omzetgroep_id`);
+-- omzetgroep (many-to-many junction, Connector_ID: 12046)
 
-ALTER TABLE `WINKELVOORRAADITEM` ADD CONSTRAINT FK_WINKELVOORRAADITEM_BETREFT FOREIGN KEY (`BETREFT_PRODUCT_ID`) REFERENCES `PRODUCT` (`PRODUCT_ID`);
--- BETREFT (0..1 to 1, Connector_ID: 1110)
+ALTER TABLE `winkelvoorraaditem` ADD CONSTRAINT fk_winkelvoorraaditem_betreft FOREIGN KEY (`betreft_product_id`) REFERENCES `product` (`product_id`);
+-- betreft (0..1 to 1, Connector_ID: 12042)
 
-ALTER TABLE `PRODUCT` ADD CONSTRAINT FK_PRODUCT_LEVERANCIER FOREIGN KEY (`LEVERANCIER_LEVERANCIER_ID`) REFERENCES `LEVERANCIER` (`LEVERANCIER_ID`);
--- LEVERANCIER (0..* to 0..1, Connector_ID: 1111)
+ALTER TABLE `product` ADD CONSTRAINT fk_product_leverancier FOREIGN KEY (`leverancier_leverancier_id`) REFERENCES `leverancier` (`leverancier_id`);
+-- leverancier (0..* to 0..1, Connector_ID: 12043)
 
-ALTER TABLE `BALIEVERKOOP` ADD CONSTRAINT FK_BALIEVERKOOP_BETREFT FOREIGN KEY (`BETREFT_PRODUCT_ID`) REFERENCES `PRODUCT` (`PRODUCT_ID`);
--- BETREFT (0..* to 1, Connector_ID: 1133)
+ALTER TABLE `balieverkoop` ADD CONSTRAINT fk_balieverkoop_betreft FOREIGN KEY (`betreft_product_id`) REFERENCES `product` (`product_id`);
+-- betreft (0..* to 1, Connector_ID: 12065)
 

@@ -1,116 +1,116 @@
-CREATE TABLE [WERKNEMER] (
-    [MEDEWERKER_ID] INT PRIMARY KEY,
-    [GEBOORTEDATUM] DATE,
-    [IS_PARTNER_VAN_RELATIE_ID] INT,
-    [NAAM] VARCHAR(80),
-    [VOORNAAM] VARCHAR(255),
-    [WOONPLAATS] VARCHAR(50)
+CREATE TABLE [kp_ntntrljkprsn_ntrljkprsn] (
+    [kp_ntntrljkprsn_ntrljkprsn_id] INT PRIMARY KEY,
+    [niet_natuurlijk_persoon_id] INT,
+    [natuurlijk_persoon_id] INT
 );
 
-CREATE TABLE [SOLLICITANT] (
-    [NATUURLIJKPERSOON_ID] INT PRIMARY KEY
+CREATE TABLE [medewerker] (
+    [medewerker_id] INT PRIMARY KEY,
+    [achternaam] NVARCHAR(200),
+    [datum_in_dienst] DATE,
+    [datum_uit_dienst] DATE,
+    [emailadres] NVARCHAR(254),
+    [extern] NVARCHAR(MAX),
+    [functie] NVARCHAR(50),
+    [geslachtsaanduiding] NVARCHAR(1),
+    [medewerker_identificatie] NVARCHAR(24),
+    [medewerker_toelichting] NVARCHAR(1000),
+    [roepnaam] NVARCHAR(30),
+    [telefoonnummer] NVARCHAR(20),
+    [voorletters] NVARCHAR(20),
+    [voorvoegsel_achternaam] NVARCHAR(10)
 );
 
-CREATE TABLE [RELATIE] (
-    [NATUURLIJKPERSOON_ID] INT PRIMARY KEY,
-    [IS_KIND_VAN_WERKNEMER_ID] INT
+CREATE TABLE [natuurlijk_persoon] (
+    [natuurlijk_persoon_id] INT PRIMARY KEY,
+    [aanduiding_naamgebruik] NVARCHAR(50),
+    [aanhef_aanschrijving] NVARCHAR(50),
+    [academische_titel] NVARCHAR(80),
+    [achternaam] NVARCHAR(100),
+    [adellijke_titel_of_predikaat] NVARCHAR(255),
+    [anummer] NVARCHAR(20),
+    [bijzonder_nederlanderschap] NVARCHAR(50),
+    [burgerservicenummer] NVARCHAR(9),
+    [datum_geboorte] CHAR(8),
+    [datum_overlijden] CHAR(8),
+    [geboorteland] NVARCHAR(255),
+    [geboorteplaats] NVARCHAR(200),
+    [geslachtsaanduiding] NVARCHAR(1),
+    [geslachtsnaam] NVARCHAR(200),
+    [geslachtsnaam_aanschrijving] NVARCHAR(200),
+    [handlichting] NVARCHAR(50),
+    [indicatie_afscherming_persoonsgegevens] BIT,
+    [indicatie_overleden] BIT,
+    [land_overlijden] NVARCHAR(255),
+    [nationaliteit] NVARCHAR(100),
+    [overlijdensplaats] NVARCHAR(200),
+    [voorletters_aanschrijving] NVARCHAR(20),
+    [voornamen] NVARCHAR(200),
+    [voornamen_aanschrijving] NVARCHAR(200),
+    [voorvoegsel_geslachtsnaam] NVARCHAR(80)
 );
 
-CREATE TABLE [NATUURLIJKPERSOON] (
-    [NATUURLIJKPERSOON_ID] INT PRIMARY KEY,
-    [AANDUIDINGNAAMGEBRUIK] VARCHAR(50),
-    [AANHEFAANSCHRIJVING] VARCHAR(50),
-    [ACADEMISCHETITEL] VARCHAR(80),
-    [ACHTERNAAM] VARCHAR(100),
-    [ADELLIJKETITELOFPREDIKAAT] VARCHAR(255),
-    [ANUMMER] VARCHAR(20),
-    [BIJZONDERNEDERLANDERSCHAP] VARCHAR(50),
-    [BURGERSERVICENUMMER] VARCHAR(255),
-    [DATUMGEBOORTE] DATE,
-    [DATUMOVERLIJDEN] DATE,
-    [GEBOORTELAND] VARCHAR(255),
-    [GEBOORTEPLAATS] VARCHAR(200),
-    [GESLACHTSAANDUIDING] VARCHAR(255),
-    [GESLACHTSNAAM] VARCHAR(200),
-    [GESLACHTSNAAMAANSCHRIJVING] VARCHAR(200),
-    [HANDLICHTING] VARCHAR(50),
-    [INDICATIEAFSCHERMINGPERSOONSGEGEVENS] BIT,
-    [INDICATIEOVERLEDEN] BIT,
-    [LANDOVERLIJDEN] VARCHAR(255),
-    [NATIONALITEIT] VARCHAR(100),
-    [OVERLIJDENSPLAATS] VARCHAR(200),
-    [VOORLETTERSAANSCHRIJVING] VARCHAR(20),
-    [VOORNAMEN] VARCHAR(200),
-    [VOORNAMENAANSCHRIJVING] VARCHAR(200),
-    [VOORVOEGSELGESLACHTSNAAM] VARCHAR(80)
+CREATE TABLE [niet_natuurlijk_persoon] (
+    [niet_natuurlijk_persoon_id] INT PRIMARY KEY,
+    [datum_aanvang] DATE,
+    [datum_einde] DATE,
+    [datum_uitschrijving] DATE,
+    [datum_voortzetting] DATE,
+    [faxnummer] NVARCHAR(20),
+    [ingeschreven] BIT,
+    [in_oprichting] BIT,
+    [kvk_nummer] NVARCHAR(8),
+    [nnpid] INT,
+    [rechtsvorm] NVARCHAR(255),
+    [rsin_nummer] NVARCHAR(8),
+    [statutaire_naam] NVARCHAR(500),
+    [statutaire_zetel] NVARCHAR(40),
+    [website_url] NVARCHAR(200)
 );
 
-CREATE TABLE [MEDEWERKER] (
-    [MEDEWERKER_ID] INT PRIMARY KEY,
-    [ACHTERNAAM] VARCHAR(200),
-    [DATUMINDIENST] DATE,
-    [DATUMUITDIENST] DATE,
-    [EMAILADRES] VARCHAR(255),
-    [EXTERN] BIT,
-    [FUNCTIE] VARCHAR(50),
-    [GESLACHTSAANDUIDING] VARCHAR(255),
-    [MEDEWERKERIDENTIFICATIE] VARCHAR(255),
-    [MEDEWERKERTOELICHTING] VARCHAR(255),
-    [ROEPNAAM] VARCHAR(255),
-    [TELEFOONNUMMER] VARCHAR(20),
-    [VOORLETTERS] VARCHAR(20),
-    [VOORVOEGSELACHTERNAAM] VARCHAR(255)
+CREATE TABLE [onderwijsinstituut] (
+    [niet_natuurlijk_persoon_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [KP_NTNTRLJKPRSN_NTRLJKPRSN] (
-    [KP_NTNTRLJKPRSN_NTRLJKPRSN_ID] INT PRIMARY KEY,
-    [NIETNATUURLIJKPERSOON_ID] INT,
-    [NATUURLIJKPERSOON_ID] INT
+CREATE TABLE [relatie] (
+    [natuurlijk_persoon_id] INT PRIMARY KEY,
+    [is_kind_van_werknemer_id] INT
 );
 
-CREATE TABLE [ONDERWIJSINSTITUUT] (
-    [NIETNATUURLIJKPERSOON_ID] INT PRIMARY KEY
+CREATE TABLE [sollicitant] (
+    [natuurlijk_persoon_id] INT PRIMARY KEY
 );
 
-CREATE TABLE [NIETNATUURLIJKPERSOON] (
-    [NIETNATUURLIJKPERSOON_ID] INT PRIMARY KEY,
-    [DATUMAANVANG] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMUITSCHRIJVING] DATE,
-    [DATUMVOORTZETTING] DATE,
-    [FAXNUMMER] VARCHAR(20),
-    [INGESCHREVEN] BIT,
-    [INOPRICHTING] BIT,
-    [KVKNUMMER] VARCHAR(255),
-    [NNPID] VARCHAR(255),
-    [RECHTSVORM] VARCHAR(255),
-    [RSINNUMMER] VARCHAR(255),
-    [STATUTAIRENAAM] VARCHAR(255),
-    [STATUTAIREZETEL] VARCHAR(255),
-    [WEBSITEURL] VARCHAR(200)
+CREATE TABLE [werknemer] (
+    [medewerker_id] INT PRIMARY KEY,
+    [geboortedatum] DATE,
+    [is_partner_van_relatie_id] INT,
+    [naam] NVARCHAR(80),
+    [voornaam] NVARCHAR(40),
+    [woonplaats] NVARCHAR(50)
 );
 
-ALTER TABLE [ONDERWIJSINSTITUUT] ADD CONSTRAINT FK_ONDERWIJSINSTITUUT_GEN_NIETNATUURLIJKPERSOON FOREIGN KEY ([NIETNATUURLIJKPERSOON_ID]) REFERENCES [NIETNATUURLIJKPERSOON] ([NIETNATUURLIJKPERSOON_ID]);
--- Generalization to NIETNATUURLIJKPERSOON
+ALTER TABLE [onderwijsinstituut] ADD CONSTRAINT fk_onderwijsinstituut_gen_niet_natuurlijk_persoon FOREIGN KEY ([niet_natuurlijk_persoon_id]) REFERENCES [niet_natuurlijk_persoon] ([niet_natuurlijk_persoon_id]);
+-- Generalization to niet_natuurlijk_persoon
 
-ALTER TABLE [RELATIE] ADD CONSTRAINT FK_RELATIE_GEN_NATUURLIJKPERSOON FOREIGN KEY ([NATUURLIJKPERSOON_ID]) REFERENCES [NATUURLIJKPERSOON] ([NATUURLIJKPERSOON_ID]);
--- Generalization to NATUURLIJKPERSOON
+ALTER TABLE [relatie] ADD CONSTRAINT fk_relatie_gen_natuurlijk_persoon FOREIGN KEY ([natuurlijk_persoon_id]) REFERENCES [natuurlijk_persoon] ([natuurlijk_persoon_id]);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE [SOLLICITANT] ADD CONSTRAINT FK_SOLLICITANT_GEN_NATUURLIJKPERSOON FOREIGN KEY ([NATUURLIJKPERSOON_ID]) REFERENCES [NATUURLIJKPERSOON] ([NATUURLIJKPERSOON_ID]);
--- Generalization to NATUURLIJKPERSOON
+ALTER TABLE [sollicitant] ADD CONSTRAINT fk_sollicitant_gen_natuurlijk_persoon FOREIGN KEY ([natuurlijk_persoon_id]) REFERENCES [natuurlijk_persoon] ([natuurlijk_persoon_id]);
+-- Generalization to natuurlijk_persoon
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_GEN_MEDEWERKER FOREIGN KEY ([MEDEWERKER_ID]) REFERENCES [MEDEWERKER] ([MEDEWERKER_ID]);
--- Generalization to MEDEWERKER
+ALTER TABLE [werknemer] ADD CONSTRAINT fk_werknemer_gen_medewerker FOREIGN KEY ([medewerker_id]) REFERENCES [medewerker] ([medewerker_id]);
+-- Generalization to medewerker
 
-ALTER TABLE [KP_NTNTRLJKPRSN_NTRLJKPRSN] ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_1 FOREIGN KEY ([NIETNATUURLIJKPERSOON_ID]) REFERENCES [NIETNATUURLIJKPERSOON] ([NIETNATUURLIJKPERSOON_ID]);
--- NIETNATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE [kp_ntntrljkprsn_ntrljkprsn] ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_1 FOREIGN KEY ([niet_natuurlijk_persoon_id]) REFERENCES [niet_natuurlijk_persoon] ([niet_natuurlijk_persoon_id]);
+-- niet_natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE [KP_NTNTRLJKPRSN_NTRLJKPRSN] ADD CONSTRAINT FK_KP_NTNTRLJKPRSN_NTRLJKPRSN_2 FOREIGN KEY ([NATUURLIJKPERSOON_ID]) REFERENCES [NATUURLIJKPERSOON] ([NATUURLIJKPERSOON_ID]);
--- NATUURLIJKPERSOON (many-to-many junction, Connector_ID: 1970)
+ALTER TABLE [kp_ntntrljkprsn_ntrljkprsn] ADD CONSTRAINT fk_kp_ntntrljkprsn_ntrljkprsn_2 FOREIGN KEY ([natuurlijk_persoon_id]) REFERENCES [natuurlijk_persoon] ([natuurlijk_persoon_id]);
+-- natuurlijk_persoon (many-to-many junction, Connector_ID: 10930)
 
-ALTER TABLE [WERKNEMER] ADD CONSTRAINT FK_WERKNEMER_IS_PARTNER_VAN FOREIGN KEY ([IS_PARTNER_VAN_RELATIE_ID]) REFERENCES [NATUURLIJKPERSOON] ([NATUURLIJKPERSOON_ID]);
--- IS_PARTNER_VAN (1 to 0..1, Connector_ID: 444)
+ALTER TABLE [werknemer] ADD CONSTRAINT fk_werknemer_is_partner_van FOREIGN KEY ([is_partner_van_relatie_id]) REFERENCES [relatie] ([natuurlijk_persoon_id]);
+-- is_partner_van (1 to 0..1, Connector_ID: 11232)
 
-ALTER TABLE [RELATIE] ADD CONSTRAINT FK_RELATIE_IS_KIND_VAN FOREIGN KEY ([IS_KIND_VAN_WERKNEMER_ID]) REFERENCES [MEDEWERKER] ([MEDEWERKER_ID]);
--- IS_KIND_VAN (0..* to 1, Connector_ID: 445)
+ALTER TABLE [relatie] ADD CONSTRAINT fk_relatie_is_kind_van FOREIGN KEY ([is_kind_van_werknemer_id]) REFERENCES [werknemer] ([medewerker_id]);
+-- is_kind_van (0..* to 1, Connector_ID: 11233)
 

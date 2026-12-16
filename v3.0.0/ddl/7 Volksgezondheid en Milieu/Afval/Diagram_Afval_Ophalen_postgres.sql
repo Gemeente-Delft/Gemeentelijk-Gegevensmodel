@@ -1,151 +1,151 @@
-CREATE TABLE LOCATIE (
-    LOCATIE_ID INTEGER PRIMARY KEY,
-    ADRESAANDUIDING VARCHAR(255),
-    LOCATIECODE VARCHAR(255),
-    LOCATIEPUNT VARCHAR(255)
+CREATE TABLE containertype (
+    containertype_id INTEGER PRIMARY KEY,
+    naam VARCHAR(80),
+    omschrijving TEXT
 );
 
-CREATE TABLE VULGRAADMETING (
-    VULGRAADMETING_ID INTEGER PRIMARY KEY,
-    TIJDSTIP TIMESTAMP,
-    VULGRAAD INTEGER,
-    VULLINGGEWICHT INTEGER
+CREATE TABLE fractie (
+    fractie_id INTEGER PRIMARY KEY,
+    naam VARCHAR(80),
+    omschrijving TEXT
 );
 
-CREATE TABLE CONTAINERTYPE (
-    CONTAINERTYPE_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT
+CREATE TABLE prijsafspraak (
+    prijsafspraak_id INTEGER PRIMARY KEY,
+    datum_einde DATE,
+    datum_start DATE,
+    titel VARCHAR(200)
 );
 
-CREATE TABLE VUILNISWAGEN (
-    VUILNISWAGEN_ID INTEGER PRIMARY KEY,
-    CODE VARCHAR(255),
-    KENTEKEN VARCHAR(255),
-    TYPE VARCHAR(200)
+CREATE TABLE routesoort_enum (
+    routesoort_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE FRACTIE (
-    FRACTIE_ID INTEGER PRIMARY KEY,
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT
-);
-
-CREATE TABLE ROUTESOORT_ENUM (
-    ROUTESOORT_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO ROUTESOORT_ENUM (ROUTESOORT_ENUM_ID, VALUE) VALUES
+INSERT INTO routesoort_enum (routesoort_enum_id, value) VALUES
     (1, 'GROFVUIL'),
     (2, 'HOT_SPOT_LOCATIES'),
     (3, 'HUIS_AAN_HUIS'),
     (4, 'ILLEGALE_DUMPING'),
     (5, 'VANGNETREGELING');
 
-CREATE TABLE KP_VLNSWGN_CNTNRTYP (
-    KP_VLNSWGN_CNTNRTYP_ID INTEGER PRIMARY KEY,
-    VUILNISWAGEN_ID INTEGER,
-    CONTAINERTYPE_ID INTEGER
+CREATE TABLE vuilniswagen (
+    vuilniswagen_id INTEGER PRIMARY KEY,
+    code VARCHAR(40),
+    kenteken VARCHAR(8),
+    type VARCHAR(200)
 );
 
-CREATE TABLE PRIJSREGEL (
-    PRIJSREGEL_ID INTEGER PRIMARY KEY,
-    BEDRAG DECIMAL(10,2),
-    BETREFT_FRACTIE_ID INTEGER,
-    CREDIT BOOLEAN
+CREATE TABLE prijsregel (
+    prijsregel_id INTEGER PRIMARY KEY,
+    bedrag DECIMAL(10,2),
+    betreft_fractie_id INTEGER,
+    credit BOOLEAN,
+    heeft_prijsafspraak_id INTEGER
 );
 
-CREATE TABLE CONTAINER (
-    CONTAINER_ID INTEGER PRIMARY KEY,
-    CONTAINERCODE VARCHAR(255),
-    GESCHIKT_VOOR_FRACTIE_ID INTEGER,
-    HEEFT_LOCATIE_ID INTEGER,
-    HEEFT_VULGRAADMETING_ID INTEGER,
-    SENSORID VARCHAR(255),
-    SOORT_CONTAINERTYPE_ID INTEGER
+CREATE TABLE route (
+    route_id INTEGER PRIMARY KEY,
+    geometrie GEOMETRY,
+    ophalen_fractie_id INTEGER,
+    routecode VARCHAR(40),
+    routesoort_enum_id INTEGER
 );
 
-CREATE TABLE ROUTE (
-    ROUTE_ID INTEGER PRIMARY KEY,
-    GAAT_LANGS_LOCATIE_ID INTEGER,
-    GEOMETRIE GEOMETRY,
-    OPHALEN_FRACTIE_ID INTEGER,
-    ROUTECODE VARCHAR(255),
-    ROUTESOORT_ENUM_ID INTEGER
+CREATE TABLE kp_vlnswgn_cntnrtyp (
+    kp_vlnswgn_cntnrtyp_id INTEGER PRIMARY KEY,
+    vuilniswagen_id INTEGER,
+    containertype_id INTEGER
 );
 
-CREATE TABLE PRIJSAFSPRAAK (
-    PRIJSAFSPRAAK_ID INTEGER PRIMARY KEY,
-    DATUMEINDE DATE,
-    DATUMSTART DATE,
-    HEEFT_PRIJSREGEL_ID INTEGER,
-    TITEL VARCHAR(200)
+CREATE TABLE locatie (
+    locatie_id INTEGER PRIMARY KEY,
+    adresaanduiding VARCHAR(255),
+    gaat_langs_route_id INTEGER,
+    locatiecode VARCHAR(40),
+    locatie_punt GEOMETRY
 );
 
-CREATE TABLE OPHAALMOMENT (
-    OPHAALMOMENT_ID INTEGER PRIMARY KEY,
-    GELOST_CONTAINER_ID INTEGER,
-    GESTOPT_OP_LOCATIE_ID INTEGER,
-    GEWICHTSTOENAME INTEGER,
-    TIJDSTIP TIMESTAMP
+CREATE TABLE rit (
+    rit_id INTEGER PRIMARY KEY,
+    eindtijd TIMESTAMP,
+    ritcode VARCHAR(40),
+    starttijd TIMESTAMP,
+    uitgevoerd_met_vuilniswagen_id INTEGER,
+    volgens_route_id INTEGER
 );
 
-CREATE TABLE RIT (
-    RIT_ID INTEGER PRIMARY KEY,
-    EINDTIJD TIMESTAMP,
-    HEEFT_OPHAALMOMENT_ID INTEGER,
-    RITCODE VARCHAR(255),
-    STARTTIJD TIMESTAMP,
-    UITGEVOERD_MET_VUILNISWAGEN_ID INTEGER,
-    VOLGENS_ROUTE_ID INTEGER
+CREATE TABLE container (
+    container_id INTEGER PRIMARY KEY,
+    containercode VARCHAR(40),
+    geschikt_voor_fractie_id INTEGER,
+    heeft_locatie_id INTEGER,
+    sensor_id VARCHAR(40),
+    soort_containertype_id INTEGER
 );
 
-ALTER TABLE KP_VLNSWGN_CNTNRTYP ADD CONSTRAINT FK_KP_VLNSWGN_CNTNRTYP_1 FOREIGN KEY (VUILNISWAGEN_ID) REFERENCES VUILNISWAGEN (VUILNISWAGEN_ID);
--- VUILNISWAGEN (many-to-many junction, Connector_ID: 829)
+CREATE TABLE ophaalmoment (
+    ophaalmoment_id INTEGER PRIMARY KEY,
+    gelost_container_id INTEGER,
+    gestopt_op_locatie_id INTEGER,
+    gewichtstoename INTEGER,
+    heeft_rit_id INTEGER,
+    tijdstip TIMESTAMP
+);
 
-ALTER TABLE KP_VLNSWGN_CNTNRTYP ADD CONSTRAINT FK_KP_VLNSWGN_CNTNRTYP_2 FOREIGN KEY (CONTAINERTYPE_ID) REFERENCES CONTAINERTYPE (CONTAINERTYPE_ID);
--- CONTAINERTYPE (many-to-many junction, Connector_ID: 829)
+CREATE TABLE vulgraadmeting (
+    vulgraadmeting_id INTEGER PRIMARY KEY,
+    heeft_container_id INTEGER,
+    tijdstip TIMESTAMP,
+    vulgraad INTEGER,
+    vulling_gewicht INTEGER
+);
 
-ALTER TABLE RIT ADD CONSTRAINT FK_RIT_UITGEVOERD_MET FOREIGN KEY (UITGEVOERD_MET_VUILNISWAGEN_ID) REFERENCES VUILNISWAGEN (VUILNISWAGEN_ID);
--- UITGEVOERD_MET (0..* to 1, Connector_ID: 812)
+ALTER TABLE kp_vlnswgn_cntnrtyp ADD CONSTRAINT fk_kp_vlnswgn_cntnrtyp_1 FOREIGN KEY (vuilniswagen_id) REFERENCES vuilniswagen (vuilniswagen_id);
+-- vuilniswagen (many-to-many junction, Connector_ID: 11617)
 
-ALTER TABLE RIT ADD CONSTRAINT FK_RIT_VOLGENS FOREIGN KEY (VOLGENS_ROUTE_ID) REFERENCES ROUTE (ROUTE_ID);
--- VOLGENS (0..* to 0..1, Connector_ID: 813)
+ALTER TABLE kp_vlnswgn_cntnrtyp ADD CONSTRAINT fk_kp_vlnswgn_cntnrtyp_2 FOREIGN KEY (containertype_id) REFERENCES containertype (containertype_id);
+-- containertype (many-to-many junction, Connector_ID: 11617)
 
-ALTER TABLE PRIJSAFSPRAAK ADD CONSTRAINT FK_PRIJSAFSPRAAK_HEEFT FOREIGN KEY (HEEFT_PRIJSREGEL_ID) REFERENCES PRIJSREGEL (PRIJSREGEL_ID);
--- HEEFT (1 to 0..*, Connector_ID: 814)
+ALTER TABLE rit ADD CONSTRAINT fk_rit_uitgevoerd_met FOREIGN KEY (uitgevoerd_met_vuilniswagen_id) REFERENCES vuilniswagen (vuilniswagen_id);
+-- uitgevoerd_met (0..* to 1, Connector_ID: 11600)
 
-ALTER TABLE RIT ADD CONSTRAINT FK_RIT_HEEFT FOREIGN KEY (HEEFT_OPHAALMOMENT_ID) REFERENCES OPHAALMOMENT (OPHAALMOMENT_ID);
--- HEEFT (1 to 0..*, Connector_ID: 816)
+ALTER TABLE rit ADD CONSTRAINT fk_rit_volgens FOREIGN KEY (volgens_route_id) REFERENCES route (route_id);
+-- volgens (0..* to 0..1, Connector_ID: 11601)
 
-ALTER TABLE OPHAALMOMENT ADD CONSTRAINT FK_OPHAALMOMENT_GESTOPT_OP FOREIGN KEY (GESTOPT_OP_LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- GESTOPT_OP (0..* to 1, Connector_ID: 820)
+ALTER TABLE prijsregel ADD CONSTRAINT fk_prijsregel_heeft FOREIGN KEY (heeft_prijsafspraak_id) REFERENCES prijsafspraak (prijsafspraak_id);
+-- heeft (1 to 0..*, Connector_ID: 11602)
 
-ALTER TABLE ROUTE ADD CONSTRAINT FK_ROUTE_GAAT_LANGS FOREIGN KEY (GAAT_LANGS_LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- GAAT_LANGS (0..1 to 0..*, Connector_ID: 822)
+ALTER TABLE ophaalmoment ADD CONSTRAINT fk_ophaalmoment_heeft FOREIGN KEY (heeft_rit_id) REFERENCES rit (rit_id);
+-- heeft (1 to 0..*, Connector_ID: 11604)
 
-ALTER TABLE ROUTE ADD CONSTRAINT FK_ROUTE_OPHALEN FOREIGN KEY (OPHALEN_FRACTIE_ID) REFERENCES FRACTIE (FRACTIE_ID);
--- OPHALEN (0..* to 1, Connector_ID: 823)
+ALTER TABLE ophaalmoment ADD CONSTRAINT fk_ophaalmoment_gestopt_op FOREIGN KEY (gestopt_op_locatie_id) REFERENCES locatie (locatie_id);
+-- gestopt_op (0..* to 1, Connector_ID: 11608)
 
-ALTER TABLE PRIJSREGEL ADD CONSTRAINT FK_PRIJSREGEL_BETREFT FOREIGN KEY (BETREFT_FRACTIE_ID) REFERENCES FRACTIE (FRACTIE_ID);
--- BETREFT (1..* to 1, Connector_ID: 826)
+ALTER TABLE locatie ADD CONSTRAINT fk_locatie_gaat_langs FOREIGN KEY (gaat_langs_route_id) REFERENCES route (route_id);
+-- gaat_langs (0..1 to 0..*, Connector_ID: 11610)
 
-ALTER TABLE OPHAALMOMENT ADD CONSTRAINT FK_OPHAALMOMENT_GELOST FOREIGN KEY (GELOST_CONTAINER_ID) REFERENCES CONTAINER (CONTAINER_ID);
--- GELOST (0..* to 0..1, Connector_ID: 830)
+ALTER TABLE route ADD CONSTRAINT fk_route_ophalen FOREIGN KEY (ophalen_fractie_id) REFERENCES fractie (fractie_id);
+-- ophalen (0..* to 1, Connector_ID: 11611)
 
-ALTER TABLE CONTAINER ADD CONSTRAINT FK_CONTAINER_HEEFT FOREIGN KEY (HEEFT_VULGRAADMETING_ID) REFERENCES VULGRAADMETING (VULGRAADMETING_ID);
--- HEEFT (1 to 0..*, Connector_ID: 831)
+ALTER TABLE prijsregel ADD CONSTRAINT fk_prijsregel_betreft FOREIGN KEY (betreft_fractie_id) REFERENCES fractie (fractie_id);
+-- betreft (1..* to 1, Connector_ID: 11614)
 
-ALTER TABLE CONTAINER ADD CONSTRAINT FK_CONTAINER_HEEFT_2 FOREIGN KEY (HEEFT_LOCATIE_ID) REFERENCES LOCATIE (LOCATIE_ID);
--- HEEFT (0..* to 1, Connector_ID: 832)
+ALTER TABLE ophaalmoment ADD CONSTRAINT fk_ophaalmoment_gelost FOREIGN KEY (gelost_container_id) REFERENCES container (container_id);
+-- gelost (0..* to 0..1, Connector_ID: 11618)
 
-ALTER TABLE CONTAINER ADD CONSTRAINT FK_CONTAINER_SOORT FOREIGN KEY (SOORT_CONTAINERTYPE_ID) REFERENCES CONTAINERTYPE (CONTAINERTYPE_ID);
--- SOORT (0..* to 0..1, Connector_ID: 833)
+ALTER TABLE vulgraadmeting ADD CONSTRAINT fk_vulgraadmeting_heeft FOREIGN KEY (heeft_container_id) REFERENCES container (container_id);
+-- heeft (1 to 0..*, Connector_ID: 11619)
 
-ALTER TABLE CONTAINER ADD CONSTRAINT FK_CONTAINER_GESCHIKT_VOOR FOREIGN KEY (GESCHIKT_VOOR_FRACTIE_ID) REFERENCES FRACTIE (FRACTIE_ID);
--- GESCHIKT_VOOR (0..* to 1, Connector_ID: 834)
+ALTER TABLE container ADD CONSTRAINT fk_container_heeft FOREIGN KEY (heeft_locatie_id) REFERENCES locatie (locatie_id);
+-- heeft (0..* to 1, Connector_ID: 11620)
 
-ALTER TABLE ROUTE ADD CONSTRAINT FK_ROUTE_ROUTESOORT_ENUM_ID FOREIGN KEY (ROUTESOORT_ENUM_ID) REFERENCES ROUTESOORT_ENUM (ROUTESOORT_ENUM_ID);
--- ROUTESOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE container ADD CONSTRAINT fk_container_soort FOREIGN KEY (soort_containertype_id) REFERENCES containertype (containertype_id);
+-- soort (0..* to 0..1, Connector_ID: 11621)
+
+ALTER TABLE container ADD CONSTRAINT fk_container_geschikt_voor FOREIGN KEY (geschikt_voor_fractie_id) REFERENCES fractie (fractie_id);
+-- geschikt_voor (0..* to 1, Connector_ID: 11622)
+
+ALTER TABLE route ADD CONSTRAINT fk_route_routesoort_enum_id FOREIGN KEY (routesoort_enum_id) REFERENCES routesoort_enum (routesoort_enum_id);
+-- routesoort_enum_id (1 to 1, Connector_ID: enum_ref)
 

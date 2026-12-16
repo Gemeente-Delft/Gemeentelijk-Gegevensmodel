@@ -1,208 +1,208 @@
-CREATE TABLE [BEHANDELSOORT] (
-    [BEHANDELSOORT_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [behandelsoort] (
+    [behandelsoort_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [CASEAANMELDING] (
-    [CASEAANMELDING_ID] INT PRIMARY KEY,
-    [DATUM] DATE
+CREATE TABLE [bijzonderheidsoort] (
+    [bijzonderheidsoort_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [DOELSTELLINGSOORT] (
-    [DOELSTELLINGSOORT_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [caseaanmelding] (
+    [caseaanmelding_id] INT PRIMARY KEY,
+    [datum] DATE
 );
 
-CREATE TABLE [LEEFGEBIED] (
-    [LEEFGEBIED_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80)
+CREATE TABLE [client] (
+    [client_id] INT PRIMARY KEY,
+    [code] NVARCHAR(80),
+    [gezagsdrager_gekend] BIT,
+    [juridische_status] NVARCHAR(80),
+    [wettelijke_vertegenwoordiging] NVARCHAR(80)
 );
 
-CREATE TABLE [SOCIAALTEAMDOSSIERSOORT] (
-    [SOCIAALTEAMDOSSIERSOORT_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [clientbegeleider] (
+    [clientbegeleider_id] INT PRIMARY KEY,
+    [begeleiderscode] NVARCHAR(20)
 );
 
-CREATE TABLE [BIJZONDERHEIDSOORT] (
-    [BIJZONDERHEIDSOORT_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [doelstellingsoort] (
+    [doelstellingsoort_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [RELATIE] (
-    [RELATIE_ID] INT PRIMARY KEY,
-    [RELATIESOORT] INT
+CREATE TABLE [leefgebied] (
+    [leefgebied_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80)
 );
 
-CREATE TABLE [ZELFREDZAAMHEIDMATRIX] (
-    [ZELFREDZAAMHEIDMATRIX_ID] INT PRIMARY KEY,
-    [DATUMEINDEGELDIGHEID] DATE,
-    [DATUMSTARTGELDIGHEID] DATE,
-    [NAAM] VARCHAR(80),
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [relatie] (
+    [relatie_id] INT PRIMARY KEY,
+    [relatiesoort] INT
 );
 
-CREATE TABLE [SCORESOORT] (
-    [SCORESOORT_ID] INT PRIMARY KEY,
-    [NIVEAU] VARCHAR(255)
+CREATE TABLE [scoresoort] (
+    [scoresoort_id] INT PRIMARY KEY,
+    [niveau] INT
 );
 
-CREATE TABLE [BEHANDELING] (
-    [BEHANDELING_ID] INT PRIMARY KEY,
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [IS_VAN_SOORT_BEHANDELSOORT_ID] INT,
-    [TOELICHTING] NVARCHAR(MAX)
+CREATE TABLE [sociaalteam_dossiersoort] (
+    [sociaalteam_dossiersoort_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [DOELSTELLING] (
-    [DOELSTELLING_ID] INT PRIMARY KEY,
-    [IS_VAN_SOORT_DOELSTELLINGSOORT_ID] INT,
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [zelfredzaamheidmatrix] (
+    [zelfredzaamheidmatrix_id] INT PRIMARY KEY,
+    [datum_einde_geldigheid] DATE,
+    [datum_start_geldigheid] DATE,
+    [naam] NVARCHAR(80),
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [BIJZONDERHEID] (
-    [BIJZONDERHEID_ID] INT PRIMARY KEY,
-    [IS_VAN_SOORT_BIJZONDERHEIDSOORT_ID] INT,
-    [OMSCHRIJVING] NVARCHAR(MAX)
+CREATE TABLE [kp_clntbgldr_clnt] (
+    [kp_clntbgldr_clnt_id] INT PRIMARY KEY,
+    [clientbegeleider_id] INT,
+    [client_id] INT
 );
 
-CREATE TABLE [KP_ZLFRDZMHDMTRX_LFGBD] (
-    [KP_ZLFRDZMHDMTRX_LFGBD_ID] INT PRIMARY KEY,
-    [ZELFREDZAAMHEIDMATRIX_ID] INT,
-    [LEEFGEBIED_ID] INT
+CREATE TABLE [kp_clnt_rlt] (
+    [kp_clnt_rlt_id] INT PRIMARY KEY,
+    [client_id] INT,
+    [relatie_id] INT
 );
 
-CREATE TABLE [KP_ZLFRDZMHDMTRX_SCRSRT] (
-    [KP_ZLFRDZMHDMTRX_SCRSRT_ID] INT PRIMARY KEY,
-    [ZELFREDZAAMHEIDMATRIX_ID] INT,
-    [SCORESOORT_ID] INT
+CREATE TABLE [score] (
+    [score_id] INT PRIMARY KEY,
+    [datum] DATE,
+    [heeft_client_id] INT,
+    [hoogte_score_scoresoort_id] INT,
+    [score_bij_leeggebied_leefgebied_id] INT
 );
 
-CREATE TABLE [SCORE] (
-    [SCORE_ID] INT PRIMARY KEY,
-    [DATUM] DATE,
-    [HOOGTE_SCORE_SCORESOORT_ID] INT,
-    [SCORE_BIJ_LEEGGEBIED_LEEFGEBIED_ID] INT
+CREATE TABLE [sociaal_team_dossier] (
+    [sociaal_team_dossier_id] INT PRIMARY KEY,
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [datum_vaststelling] DATE,
+    [heeft_aanmelding_caseaanmelding_id] INT,
+    [heeft_clientbegeleider_id] INT,
+    [heeft_client_id] INT,
+    [heeft_soort_sociaalteam_dossiersoort_id] INT,
+    [omschrijving] NVARCHAR(MAX),
+    [status] NVARCHAR(20)
 );
 
-CREATE TABLE [SOCIAALTEAMDOSSIER] (
-    [SOCIAALTEAMDOSSIER_ID] INT PRIMARY KEY,
-    [DATUMEINDE] DATE,
-    [DATUMSTART] DATE,
-    [DATUMVASTSTELLING] DATE,
-    [HEEFT_AANMELDING_CASEAANMELDING_ID] INT,
-    [HEEFT_BEHANDELING_BEHANDELING_ID] INT,
-    [HEEFT_BIJZONDERHEID_BIJZONDERHEID_ID] INT,
-    [HEEFT_DOELSTELLING_DOELSTELLING_ID] INT,
-    [HEEFT_SOORT_SOCIAALTEAMDOSSIERSOORT_ID] INT,
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [STATUS] VARCHAR(20)
+CREATE TABLE [kp_zlfrdzmhdmtrx_lfgbd] (
+    [kp_zlfrdzmhdmtrx_lfgbd_id] INT PRIMARY KEY,
+    [zelfredzaamheidmatrix_id] INT,
+    [leefgebied_id] INT
 );
 
-CREATE TABLE [KP_SCLTMDSSR_RLT] (
-    [KP_SCLTMDSSR_RLT_ID] INT PRIMARY KEY,
-    [SOCIAALTEAMDOSSIER_ID] INT,
-    [RELATIE_ID] INT
+CREATE TABLE [kp_zlfrdzmhdmtrx_scrsrt] (
+    [kp_zlfrdzmhdmtrx_scrsrt_id] INT PRIMARY KEY,
+    [zelfredzaamheidmatrix_id] INT,
+    [scoresoort_id] INT
 );
 
-CREATE TABLE [CLIENT] (
-    [CLIENT_ID] INT PRIMARY KEY,
-    [CODE] VARCHAR(80),
-    [GEZAGSDRAGERGEKEND] BIT,
-    [HEEFT_SCORE_ID] INT,
-    [HEEFT_SOCIAALTEAMDOSSIER_ID] INT,
-    [JURIDISCHESTATUS] VARCHAR(80),
-    [WETTELIJKEVERTEGENWOORDIGING] VARCHAR(80)
+CREATE TABLE [behandeling] (
+    [behandeling_id] INT PRIMARY KEY,
+    [datum_einde] DATE,
+    [datum_start] DATE,
+    [heeft_behandeling_sociaal_team_dossier_id] INT,
+    [is_van_soort_behandelsoort_id] INT,
+    [toelichting] NVARCHAR(MAX)
 );
 
-CREATE TABLE [CLIENTBEGELEIDER] (
-    [CLIENTBEGELEIDER_ID] INT PRIMARY KEY,
-    [BEGELEIDERSCODE] VARCHAR(20),
-    [HEEFT_SOCIAALTEAMDOSSIER_ID] INT
+CREATE TABLE [bijzonderheid] (
+    [bijzonderheid_id] INT PRIMARY KEY,
+    [heeft_bijzonderheid_sociaal_team_dossier_id] INT,
+    [is_van_soort_bijzonderheidsoort_id] INT,
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [KP_CLNT_RLT] (
-    [KP_CLNT_RLT_ID] INT PRIMARY KEY,
-    [CLIENT_ID] INT,
-    [RELATIE_ID] INT
+CREATE TABLE [doelstelling] (
+    [doelstelling_id] INT PRIMARY KEY,
+    [heeft_doelstelling_sociaal_team_dossier_id] INT,
+    [is_van_soort_doelstellingsoort_id] INT,
+    [omschrijving] NVARCHAR(MAX)
 );
 
-CREATE TABLE [KP_CLNTBGLDR_CLNT] (
-    [KP_CLNTBGLDR_CLNT_ID] INT PRIMARY KEY,
-    [CLIENTBEGELEIDER_ID] INT,
-    [CLIENT_ID] INT
+CREATE TABLE [kp_scltmdssr_rlt] (
+    [kp_scltmdssr_rlt_id] INT PRIMARY KEY,
+    [sociaal_team_dossier_id] INT,
+    [relatie_id] INT
 );
 
-ALTER TABLE [KP_SCLTMDSSR_RLT] ADD CONSTRAINT FK_KP_SCLTMDSSR_RLT_1 FOREIGN KEY ([SOCIAALTEAMDOSSIER_ID]) REFERENCES [SOCIAALTEAMDOSSIER] ([SOCIAALTEAMDOSSIER_ID]);
--- SOCIAALTEAMDOSSIER (many-to-many junction, Connector_ID: 921)
+ALTER TABLE [kp_scltmdssr_rlt] ADD CONSTRAINT fk_kp_scltmdssr_rlt_1 FOREIGN KEY ([sociaal_team_dossier_id]) REFERENCES [sociaal_team_dossier] ([sociaal_team_dossier_id]);
+-- sociaal_team_dossier (many-to-many junction, Connector_ID: 11719)
 
-ALTER TABLE [KP_SCLTMDSSR_RLT] ADD CONSTRAINT FK_KP_SCLTMDSSR_RLT_2 FOREIGN KEY ([RELATIE_ID]) REFERENCES [RELATIE] ([RELATIE_ID]);
--- RELATIE (many-to-many junction, Connector_ID: 921)
+ALTER TABLE [kp_scltmdssr_rlt] ADD CONSTRAINT fk_kp_scltmdssr_rlt_2 FOREIGN KEY ([relatie_id]) REFERENCES [relatie] ([relatie_id]);
+-- relatie (many-to-many junction, Connector_ID: 11719)
 
-ALTER TABLE [KP_CLNTBGLDR_CLNT] ADD CONSTRAINT FK_KP_CLNTBGLDR_CLNT_1 FOREIGN KEY ([CLIENTBEGELEIDER_ID]) REFERENCES [CLIENTBEGELEIDER] ([CLIENTBEGELEIDER_ID]);
--- CLIENTBEGELEIDER (many-to-many junction, Connector_ID: 941)
+ALTER TABLE [kp_clntbgldr_clnt] ADD CONSTRAINT fk_kp_clntbgldr_clnt_1 FOREIGN KEY ([clientbegeleider_id]) REFERENCES [clientbegeleider] ([clientbegeleider_id]);
+-- clientbegeleider (many-to-many junction, Connector_ID: 11736)
 
-ALTER TABLE [KP_CLNTBGLDR_CLNT] ADD CONSTRAINT FK_KP_CLNTBGLDR_CLNT_2 FOREIGN KEY ([CLIENT_ID]) REFERENCES [CLIENT] ([CLIENT_ID]);
--- CLIENT (many-to-many junction, Connector_ID: 941)
+ALTER TABLE [kp_clntbgldr_clnt] ADD CONSTRAINT fk_kp_clntbgldr_clnt_2 FOREIGN KEY ([client_id]) REFERENCES [client] ([client_id]);
+-- client (many-to-many junction, Connector_ID: 11736)
 
-ALTER TABLE [KP_CLNT_RLT] ADD CONSTRAINT FK_KP_CLNT_RLT_1 FOREIGN KEY ([CLIENT_ID]) REFERENCES [CLIENT] ([CLIENT_ID]);
--- CLIENT (many-to-many junction, Connector_ID: 954)
+ALTER TABLE [kp_clnt_rlt] ADD CONSTRAINT fk_kp_clnt_rlt_1 FOREIGN KEY ([client_id]) REFERENCES [client] ([client_id]);
+-- client (many-to-many junction, Connector_ID: 11741)
 
-ALTER TABLE [KP_CLNT_RLT] ADD CONSTRAINT FK_KP_CLNT_RLT_2 FOREIGN KEY ([RELATIE_ID]) REFERENCES [RELATIE] ([RELATIE_ID]);
--- RELATIE (many-to-many junction, Connector_ID: 954)
+ALTER TABLE [kp_clnt_rlt] ADD CONSTRAINT fk_kp_clnt_rlt_2 FOREIGN KEY ([relatie_id]) REFERENCES [relatie] ([relatie_id]);
+-- relatie (many-to-many junction, Connector_ID: 11741)
 
-ALTER TABLE [KP_ZLFRDZMHDMTRX_SCRSRT] ADD CONSTRAINT FK_KP_ZLFRDZMHDMTRX_SCRSRT_1 FOREIGN KEY ([ZELFREDZAAMHEIDMATRIX_ID]) REFERENCES [ZELFREDZAAMHEIDMATRIX] ([ZELFREDZAAMHEIDMATRIX_ID]);
--- ZELFREDZAAMHEIDMATRIX (many-to-many junction, Connector_ID: 1043)
+ALTER TABLE [kp_zlfrdzmhdmtrx_scrsrt] ADD CONSTRAINT fk_kp_zlfrdzmhdmtrx_scrsrt_1 FOREIGN KEY ([zelfredzaamheidmatrix_id]) REFERENCES [zelfredzaamheidmatrix] ([zelfredzaamheidmatrix_id]);
+-- zelfredzaamheidmatrix (many-to-many junction, Connector_ID: 11974)
 
-ALTER TABLE [KP_ZLFRDZMHDMTRX_SCRSRT] ADD CONSTRAINT FK_KP_ZLFRDZMHDMTRX_SCRSRT_2 FOREIGN KEY ([SCORESOORT_ID]) REFERENCES [SCORESOORT] ([SCORESOORT_ID]);
--- SCORESOORT (many-to-many junction, Connector_ID: 1043)
+ALTER TABLE [kp_zlfrdzmhdmtrx_scrsrt] ADD CONSTRAINT fk_kp_zlfrdzmhdmtrx_scrsrt_2 FOREIGN KEY ([scoresoort_id]) REFERENCES [scoresoort] ([scoresoort_id]);
+-- scoresoort (many-to-many junction, Connector_ID: 11974)
 
-ALTER TABLE [KP_ZLFRDZMHDMTRX_LFGBD] ADD CONSTRAINT FK_KP_ZLFRDZMHDMTRX_LFGBD_1 FOREIGN KEY ([ZELFREDZAAMHEIDMATRIX_ID]) REFERENCES [ZELFREDZAAMHEIDMATRIX] ([ZELFREDZAAMHEIDMATRIX_ID]);
--- ZELFREDZAAMHEIDMATRIX (many-to-many junction, Connector_ID: 1050)
+ALTER TABLE [kp_zlfrdzmhdmtrx_lfgbd] ADD CONSTRAINT fk_kp_zlfrdzmhdmtrx_lfgbd_1 FOREIGN KEY ([zelfredzaamheidmatrix_id]) REFERENCES [zelfredzaamheidmatrix] ([zelfredzaamheidmatrix_id]);
+-- zelfredzaamheidmatrix (many-to-many junction, Connector_ID: 11981)
 
-ALTER TABLE [KP_ZLFRDZMHDMTRX_LFGBD] ADD CONSTRAINT FK_KP_ZLFRDZMHDMTRX_LFGBD_2 FOREIGN KEY ([LEEFGEBIED_ID]) REFERENCES [LEEFGEBIED] ([LEEFGEBIED_ID]);
--- LEEFGEBIED (many-to-many junction, Connector_ID: 1050)
+ALTER TABLE [kp_zlfrdzmhdmtrx_lfgbd] ADD CONSTRAINT fk_kp_zlfrdzmhdmtrx_lfgbd_2 FOREIGN KEY ([leefgebied_id]) REFERENCES [leefgebied] ([leefgebied_id]);
+-- leefgebied (many-to-many junction, Connector_ID: 11981)
 
-ALTER TABLE [SOCIAALTEAMDOSSIER] ADD CONSTRAINT FK_SOCIAALTEAMDOSSIER_HEEFT_SOORT FOREIGN KEY ([HEEFT_SOORT_SOCIAALTEAMDOSSIERSOORT_ID]) REFERENCES [SOCIAALTEAMDOSSIERSOORT] ([SOCIAALTEAMDOSSIERSOORT_ID]);
--- HEEFT_SOORT (0..* to 1, Connector_ID: 858)
+ALTER TABLE [sociaal_team_dossier] ADD CONSTRAINT fk_sociaal_team_dossier_heeft_soort FOREIGN KEY ([heeft_soort_sociaalteam_dossiersoort_id]) REFERENCES [sociaalteam_dossiersoort] ([sociaalteam_dossiersoort_id]);
+-- heeft_soort (0..* to 1, Connector_ID: 11656)
 
-ALTER TABLE [SOCIAALTEAMDOSSIER] ADD CONSTRAINT FK_SOCIAALTEAMDOSSIER_HEEFT_DOELSTELLING FOREIGN KEY ([HEEFT_DOELSTELLING_DOELSTELLING_ID]) REFERENCES [DOELSTELLING] ([DOELSTELLING_ID]);
--- HEEFT_DOELSTELLING (1 to 0..*, Connector_ID: 859)
+ALTER TABLE [doelstelling] ADD CONSTRAINT fk_doelstelling_heeft_doelstelling FOREIGN KEY ([heeft_doelstelling_sociaal_team_dossier_id]) REFERENCES [sociaal_team_dossier] ([sociaal_team_dossier_id]);
+-- heeft_doelstelling (1 to 0..*, Connector_ID: 11657)
 
-ALTER TABLE [DOELSTELLING] ADD CONSTRAINT FK_DOELSTELLING_IS_VAN_SOORT FOREIGN KEY ([IS_VAN_SOORT_DOELSTELLINGSOORT_ID]) REFERENCES [DOELSTELLINGSOORT] ([DOELSTELLINGSOORT_ID]);
--- IS_VAN_SOORT (0..* to 1, Connector_ID: 860)
+ALTER TABLE [doelstelling] ADD CONSTRAINT fk_doelstelling_is_van_soort FOREIGN KEY ([is_van_soort_doelstellingsoort_id]) REFERENCES [doelstellingsoort] ([doelstellingsoort_id]);
+-- is_van_soort (0..* to 1, Connector_ID: 11658)
 
-ALTER TABLE [SOCIAALTEAMDOSSIER] ADD CONSTRAINT FK_SOCIAALTEAMDOSSIER_HEEFT_AANMELDING FOREIGN KEY ([HEEFT_AANMELDING_CASEAANMELDING_ID]) REFERENCES [CASEAANMELDING] ([CASEAANMELDING_ID]);
--- HEEFT_AANMELDING (0..1 to 0..1, Connector_ID: 861)
+ALTER TABLE [sociaal_team_dossier] ADD CONSTRAINT fk_sociaal_team_dossier_heeft_aanmelding FOREIGN KEY ([heeft_aanmelding_caseaanmelding_id]) REFERENCES [caseaanmelding] ([caseaanmelding_id]);
+-- heeft_aanmelding (0..1 to 0..1, Connector_ID: 11659)
 
-ALTER TABLE [SOCIAALTEAMDOSSIER] ADD CONSTRAINT FK_SOCIAALTEAMDOSSIER_HEEFT_BIJZONDERHEID FOREIGN KEY ([HEEFT_BIJZONDERHEID_BIJZONDERHEID_ID]) REFERENCES [BIJZONDERHEID] ([BIJZONDERHEID_ID]);
--- HEEFT_BIJZONDERHEID (1 to 0..*, Connector_ID: 862)
+ALTER TABLE [bijzonderheid] ADD CONSTRAINT fk_bijzonderheid_heeft_bijzonderheid FOREIGN KEY ([heeft_bijzonderheid_sociaal_team_dossier_id]) REFERENCES [sociaal_team_dossier] ([sociaal_team_dossier_id]);
+-- heeft_bijzonderheid (1 to 0..*, Connector_ID: 11660)
 
-ALTER TABLE [BIJZONDERHEID] ADD CONSTRAINT FK_BIJZONDERHEID_IS_VAN_SOORT FOREIGN KEY ([IS_VAN_SOORT_BIJZONDERHEIDSOORT_ID]) REFERENCES [BIJZONDERHEIDSOORT] ([BIJZONDERHEIDSOORT_ID]);
--- IS_VAN_SOORT (0..* to 1, Connector_ID: 863)
+ALTER TABLE [bijzonderheid] ADD CONSTRAINT fk_bijzonderheid_is_van_soort FOREIGN KEY ([is_van_soort_bijzonderheidsoort_id]) REFERENCES [bijzonderheidsoort] ([bijzonderheidsoort_id]);
+-- is_van_soort (0..* to 1, Connector_ID: 11661)
 
-ALTER TABLE [SOCIAALTEAMDOSSIER] ADD CONSTRAINT FK_SOCIAALTEAMDOSSIER_HEEFT_BEHANDELING FOREIGN KEY ([HEEFT_BEHANDELING_BEHANDELING_ID]) REFERENCES [BEHANDELING] ([BEHANDELING_ID]);
--- HEEFT_BEHANDELING (1 to 0..*, Connector_ID: 864)
+ALTER TABLE [behandeling] ADD CONSTRAINT fk_behandeling_heeft_behandeling FOREIGN KEY ([heeft_behandeling_sociaal_team_dossier_id]) REFERENCES [sociaal_team_dossier] ([sociaal_team_dossier_id]);
+-- heeft_behandeling (1 to 0..*, Connector_ID: 11662)
 
-ALTER TABLE [BEHANDELING] ADD CONSTRAINT FK_BEHANDELING_IS_VAN_SOORT FOREIGN KEY ([IS_VAN_SOORT_BEHANDELSOORT_ID]) REFERENCES [BEHANDELSOORT] ([BEHANDELSOORT_ID]);
--- IS_VAN_SOORT (0..* to 1, Connector_ID: 865)
+ALTER TABLE [behandeling] ADD CONSTRAINT fk_behandeling_is_van_soort FOREIGN KEY ([is_van_soort_behandelsoort_id]) REFERENCES [behandelsoort] ([behandelsoort_id]);
+-- is_van_soort (0..* to 1, Connector_ID: 11663)
 
-ALTER TABLE [CLIENTBEGELEIDER] ADD CONSTRAINT FK_CLIENTBEGELEIDER_HEEFT FOREIGN KEY ([HEEFT_SOCIAALTEAMDOSSIER_ID]) REFERENCES [SOCIAALTEAMDOSSIER] ([SOCIAALTEAMDOSSIER_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 938)
+ALTER TABLE [sociaal_team_dossier] ADD CONSTRAINT fk_sociaal_team_dossier_heeft FOREIGN KEY ([heeft_clientbegeleider_id]) REFERENCES [clientbegeleider] ([clientbegeleider_id]);
+-- heeft (1 to 0..*, Connector_ID: 11734)
 
-ALTER TABLE [CLIENT] ADD CONSTRAINT FK_CLIENT_HEEFT FOREIGN KEY ([HEEFT_SOCIAALTEAMDOSSIER_ID]) REFERENCES [SOCIAALTEAMDOSSIER] ([SOCIAALTEAMDOSSIER_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 943)
+ALTER TABLE [sociaal_team_dossier] ADD CONSTRAINT fk_sociaal_team_dossier_heeft_2 FOREIGN KEY ([heeft_client_id]) REFERENCES [client] ([client_id]);
+-- heeft (1 to 0..*, Connector_ID: 11737)
 
-ALTER TABLE [CLIENT] ADD CONSTRAINT FK_CLIENT_HEEFT_2 FOREIGN KEY ([HEEFT_SCORE_ID]) REFERENCES [SCORE] ([SCORE_ID]);
--- HEEFT (1 to 0..*, Connector_ID: 1044)
+ALTER TABLE [score] ADD CONSTRAINT fk_score_heeft FOREIGN KEY ([heeft_client_id]) REFERENCES [client] ([client_id]);
+-- heeft (1 to 0..*, Connector_ID: 11975)
 
-ALTER TABLE [SCORE] ADD CONSTRAINT FK_SCORE_HOOGTE_SCORE FOREIGN KEY ([HOOGTE_SCORE_SCORESOORT_ID]) REFERENCES [SCORESOORT] ([SCORESOORT_ID]);
--- HOOGTE_SCORE (0..* to 1, Connector_ID: 1045)
+ALTER TABLE [score] ADD CONSTRAINT fk_score_hoogte_score FOREIGN KEY ([hoogte_score_scoresoort_id]) REFERENCES [scoresoort] ([scoresoort_id]);
+-- hoogte_score (0..* to 1, Connector_ID: 11976)
 
-ALTER TABLE [SCORE] ADD CONSTRAINT FK_SCORE_SCORE_BIJ_LEEGGEBIED FOREIGN KEY ([SCORE_BIJ_LEEGGEBIED_LEEFGEBIED_ID]) REFERENCES [LEEFGEBIED] ([LEEFGEBIED_ID]);
--- SCORE_BIJ_LEEGGEBIED (0..* to 1, Connector_ID: 1051)
+ALTER TABLE [score] ADD CONSTRAINT fk_score_score_bij_leeggebied FOREIGN KEY ([score_bij_leeggebied_leefgebied_id]) REFERENCES [leefgebied] ([leefgebied_id]);
+-- score_bij_leeggebied (0..* to 1, Connector_ID: 11982)
 

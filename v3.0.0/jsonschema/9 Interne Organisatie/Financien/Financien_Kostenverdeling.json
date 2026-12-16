@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Financien Kostenverdeling",
+  "description": "JSON Schema gegenereerd vanuit het Gemeentelijk Gegevensmodel voor diagram: Financien Kostenverdeling",
+  "$defs": {
+    "Kostenplaats": {
+      "title": "Kostenplaats",
+      "description": "Rekening waaraan boekingen in een financiële administratie samen worden toegeschreven.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "omschrijving": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "kostenplaatssoortCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kostenplaatssoortOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "kostenplaatstypeCode": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "kostenplaatstypeOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "BTWCode": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "BTWOmschrijving": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "indicatieHulpkostenplaats": {
+          "type": "boolean",
+          "description": "Indicatie of de kostenplaats een hulpkostenplaats is waarvan de kosten via een verdeelregel over andere kostenplaatsen worden verdeeld."
+        }
+      }
+    },
+    "Verdeelsleutel": {
+      "title": "Verdeelsleutel",
+      "description": "Maatstaf waarmee de kosten van een hulpkostenplaats over andere kostenplaatsen worden verdeeld, zoals vierkante meters, fte of leerlingaantal.",
+      "type": "object",
+      "properties": {
+        "naam": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "Naam van de verdeelsleutel, zoals m2, FTE of leerlingaantal."
+        },
+        "omschrijving": {
+          "type": "string",
+          "description": "Omschrijving van de verdeelsleutel."
+        },
+        "eenheid": {
+          "type": "string",
+          "maxLength": 20,
+          "description": "Eenheid waarin de waarden van de verdeelsleutel worden uitgedrukt."
+        }
+      }
+    },
+    "Verdeelkenmerk": {
+      "title": "Verdeelkenmerk",
+      "description": "Waarde van een verdeelsleutel voor een kostenplaats in een periode, zoals 1.200 m2 voor een basisschool in een multifunctionele accommodatie.",
+      "type": "object",
+      "properties": {
+        "waarde": {
+          "type": "number",
+          "description": "Kwantitatieve waarde van de verdeelsleutel voor de kostenplaats."
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum vanaf wanneer de waarde geldt."
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum tot wanneer de waarde geldt."
+        }
+      }
+    },
+    "Verdeelregel": {
+      "title": "Verdeelregel",
+      "description": "Regel die bepaalt dat de kosten van een hulpkostenplaats volgens een verdeelsleutel worden verdeeld over de kostenplaatsen die een verdeelkenmerk voor die sleutel hebben; bijvoorbeeld de energiekosten van een multifunctionele accommodatie naar rato van vierkante meters over de huurders.",
+      "type": "object",
+      "properties": {
+        "omschrijving": {
+          "type": "string",
+          "description": "Omschrijving van de verdeelregel."
+        },
+        "datumBeginGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum vanaf wanneer de regel geldt."
+        },
+        "datumEindeGeldigheid": {
+          "type": "string",
+          "format": "date",
+          "description": "Datum tot wanneer de regel geldt."
+        }
+      }
+    }
+  }
+}

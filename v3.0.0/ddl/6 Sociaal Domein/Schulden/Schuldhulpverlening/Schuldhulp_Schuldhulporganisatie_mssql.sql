@@ -1,179 +1,179 @@
-CREATE TABLE [ENUMBEGELEIDINGSSOORT_ENUM] (
-    [ENUMBEGELEIDINGSSOORT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [contactpersoon] (
+    [contactpersoon_id] INT PRIMARY KEY,
+    [email] NVARCHAR(MAX),
+    [functietitel] NVARCHAR(200),
+    [naam] NVARCHAR(200),
+    [telefoonnummer] NVARCHAR(200)
 );
 
-INSERT INTO [ENUMBEGELEIDINGSSOORT_ENUM] ([ENUMBEGELEIDINGSSOORT_ENUM_ID], VALUE) VALUES
+CREATE TABLE [enum_begeleidingssoort_enum] (
+    [enum_begeleidingssoort_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
+);
+
+INSERT INTO [enum_begeleidingssoort_enum] ([enum_begeleidingssoort_enum_id], value) VALUES
     (1, 'BESCHERMINGSBEWIND'),
     (2, 'BUDGETBEGELEIDING'),
     (3, 'BUDGETBEHEER'),
     (4, 'BUDGETCOACHING'),
     (5, 'LANGE_TERMIJN_BEGELEIDING_DFD_');
 
-CREATE TABLE [ENUMOPLOSSINGSSOORT_ENUM] (
-    [ENUMOPLOSSINGSSOORT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
+CREATE TABLE [enum_oplossingssoort_enum] (
+    [enum_oplossingssoort_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-INSERT INTO [ENUMOPLOSSINGSSOORT_ENUM] ([ENUMOPLOSSINGSSOORT_ENUM_ID], VALUE) VALUES
+INSERT INTO [enum_oplossingssoort_enum] ([enum_oplossingssoort_enum_id], value) VALUES
     (1, '0_AANBOD'),
     (2, 'BETALINGSREGELING'),
     (3, 'HERFINANCIERING'),
     (4, 'SANERINGSKREDIET'),
     (5, 'SCHULDBEMIDDELING');
 
-CREATE TABLE [CONTACTPERSOON] (
-    [CONTACTPERSOON_ID] INT PRIMARY KEY,
-    [EMAIL] VARCHAR(255),
-    [FUNCTIETITEL] VARCHAR(200),
-    [NAAM] VARCHAR(200),
-    [TELEFOONNUMMER] VARCHAR(200)
+CREATE TABLE [enum_schuldensoort_enum] (
+    [enum_schuldensoort_enum_id] INT PRIMARY KEY,
+    value NVARCHAR(255)
 );
 
-CREATE TABLE [ENUMSCHULDENSOORT_ENUM] (
-    [ENUMSCHULDENSOORT_ENUM_ID] INT PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO [ENUMSCHULDENSOORT_ENUM] ([ENUMSCHULDENSOORT_ENUM_ID], VALUE) VALUES
+INSERT INTO [enum_schuldensoort_enum] ([enum_schuldensoort_enum_id], value) VALUES
     (1, 'NUTS'),
     (2, 'OVERIG'),
     (3, 'PUBLIEK'),
     (4, 'ZORG');
 
-CREATE TABLE [NIETNATUURLIJKPERSOON] (
-    [NIETNATUURLIJKPERSOON_ID] INT PRIMARY KEY,
-    [DATUMAANVANG] DATE,
-    [DATUMEINDE] DATE,
-    [DATUMUITSCHRIJVING] DATE,
-    [DATUMVOORTZETTING] DATE,
-    [FAXNUMMER] VARCHAR(20),
-    [INGESCHREVEN] BIT,
-    [INOPRICHTING] BIT,
-    [KVKNUMMER] VARCHAR(255),
-    [NNPID] VARCHAR(255),
-    [RECHTSVORM] VARCHAR(255),
-    [RSINNUMMER] VARCHAR(255),
-    [STATUTAIRENAAM] VARCHAR(255),
-    [STATUTAIREZETEL] VARCHAR(255),
-    [WEBSITEURL] VARCHAR(200)
+CREATE TABLE [niet_natuurlijk_persoon] (
+    [niet_natuurlijk_persoon_id] INT PRIMARY KEY,
+    [datum_aanvang] DATE,
+    [datum_einde] DATE,
+    [datum_uitschrijving] DATE,
+    [datum_voortzetting] DATE,
+    [faxnummer] NVARCHAR(20),
+    [ingeschreven] BIT,
+    [in_oprichting] BIT,
+    [kvk_nummer] NVARCHAR(8),
+    [nnpid] INT,
+    [rechtsvorm] NVARCHAR(255),
+    [rsin_nummer] NVARCHAR(8),
+    [statutaire_naam] NVARCHAR(500),
+    [statutaire_zetel] NVARCHAR(40),
+    [website_url] NVARCHAR(200)
 );
 
-CREATE TABLE [BEGELEIDINGSSOORT] (
-    [BEGELEIDINGSSOORT_ID] INT PRIMARY KEY,
-    [SOORT_ENUM_ID] INT
+CREATE TABLE [begeleidingssoort] (
+    [begeleidingssoort_id] INT PRIMARY KEY,
+    [soort_enum_id] INT
 );
 
-CREATE TABLE [OPLOSSINGSSOORT] (
-    [OPLOSSINGSSOORT_ID] INT PRIMARY KEY,
-    [SOORT_ENUM_ID] INT
+CREATE TABLE [oplossingssoort] (
+    [oplossingssoort_id] INT PRIMARY KEY,
+    [soort_enum_id] INT
 );
 
-CREATE TABLE [SCHULDHULPORGANISATIE] (
-    [NIETNATUURLIJKPERSOON_ID] INT PRIMARY KEY,
-    [NAAM] VARCHAR(200)
+CREATE TABLE [schuldhulporganisatie] (
+    [niet_natuurlijk_persoon_id] INT PRIMARY KEY,
+    [naam] NVARCHAR(200)
 );
 
-CREATE TABLE [BEGELEIDING] (
-    [BEGELEIDING_ID] INT PRIMARY KEY,
-    [EINDDATUM] DATE,
-    [SOORT_BEGELEIDINGSSOORT_ID] INT,
-    [SOORT_ENUM_ID] INT,
-    [STARTDATUM] DATE
+CREATE TABLE [oplossing] (
+    [oplossing_id] INT PRIMARY KEY,
+    [einddatum] DATE,
+    [soort_enum_id] INT,
+    [soort_oplossingssoort_id] INT,
+    [startdatum] DATE,
+    [vtlb] DECIMAL(10,2)
 );
 
-CREATE TABLE [OPLOSSING] (
-    [OPLOSSING_ID] INT PRIMARY KEY,
-    [EINDDATUM] DATE,
-    [SOORT_ENUM_ID] INT,
-    [SOORT_OPLOSSINGSSOORT_ID] INT,
-    [STARTDATUM] DATE,
-    [VTLB] VARCHAR(255)
+CREATE TABLE [kp_schldhlprgnst_bgldngssrt] (
+    [kp_schldhlprgnst_bgldngssrt_id] INT PRIMARY KEY,
+    [schuldhulporganisatie_id] INT,
+    [begeleidingssoort_id] INT
 );
 
-CREATE TABLE [KP_SCHLDHLPRGNST_BGLDNGSSRT] (
-    [KP_SCHLDHLPRGNST_BGLDNGSSRT_ID] INT PRIMARY KEY,
-    [SCHULDHULPORGANISATIE_ID] INT,
-    [BEGELEIDINGSSOORT_ID] INT
+CREATE TABLE [kp_schldhlprgnst_cntctprsn] (
+    [kp_schldhlprgnst_cntctprsn_id] INT PRIMARY KEY,
+    [schuldhulporganisatie_id] INT,
+    [contactpersoon_id] INT
 );
 
-CREATE TABLE [KP_SCHLDHLPRGNST_OPLSSNGSSRT] (
-    [KP_SCHLDHLPRGNST_OPLSSNGSSRT_ID] INT PRIMARY KEY,
-    [SCHULDHULPORGANISATIE_ID] INT,
-    [OPLOSSINGSSOORT_ID] INT
+CREATE TABLE [kp_schldhlprgnst_oplssngssrt] (
+    [kp_schldhlprgnst_oplssngssrt_id] INT PRIMARY KEY,
+    [schuldhulporganisatie_id] INT,
+    [oplossingssoort_id] INT
 );
 
-CREATE TABLE [KP_SCHLDHLPRGNST_CNTCTPRSN] (
-    [KP_SCHLDHLPRGNST_CNTCTPRSN_ID] INT PRIMARY KEY,
-    [SCHULDHULPORGANISATIE_ID] INT,
-    [CONTACTPERSOON_ID] INT
+CREATE TABLE [schuldhulptraject] (
+    [schuldhulptraject_id] INT PRIMARY KEY,
+    [bevat_oplossing_id] INT,
+    [einddatum] DATE,
+    [omschrijving] NVARCHAR(MAX),
+    [startdatum] DATE,
+    [toekenningsdatum] DATE,
+    [totaal_schuldbedrag_bij_aanvang_schuld] DECIMAL(10,2)
 );
 
-CREATE TABLE [SCHULDHULPTRAJECT] (
-    [SCHULDHULPTRAJECT_ID] INT PRIMARY KEY,
-    [BEVAT_BEGELEIDING_ID] INT,
-    [BEVAT_OPLOSSING_ID] INT,
-    [EINDDATUM] DATE,
-    [OMSCHRIJVING] NVARCHAR(MAX),
-    [STARTDATUM] DATE,
-    [TOEKENNINGSDATUM] DATE,
-    [TOTAALSCHULDBEDRAGBIJAANVANGSCHULD] DECIMAL(10,2)
+CREATE TABLE [begeleiding] (
+    [begeleiding_id] INT PRIMARY KEY,
+    [bevat_schuldhulptraject_id] INT,
+    [einddatum] DATE,
+    [soort_begeleidingssoort_id] INT,
+    [soort_enum_id] INT,
+    [startdatum] DATE
 );
 
-CREATE TABLE [KP_SCHLDHLPRGNST_SCHLDHLPTRJCT] (
-    [KP_SCHLDHLPRGNST_SCHLDHLPTRJCT_ID] INT PRIMARY KEY,
-    [SCHULDHULPORGANISATIE_ID] INT,
-    [SCHULDHULPTRAJECT_ID] INT
+CREATE TABLE [kp_schldhlprgnst_schldhlptrjct] (
+    [kp_schldhlprgnst_schldhlptrjct_id] INT PRIMARY KEY,
+    [schuldhulporganisatie_id] INT,
+    [schuldhulptraject_id] INT
 );
 
-ALTER TABLE [SCHULDHULPORGANISATIE] ADD CONSTRAINT FK_SCHULDHULPORGANISATIE_GEN_NIETNATUURLIJKPERSOON FOREIGN KEY ([NIETNATUURLIJKPERSOON_ID]) REFERENCES [NIETNATUURLIJKPERSOON] ([NIETNATUURLIJKPERSOON_ID]);
--- Generalization to NIETNATUURLIJKPERSOON
+ALTER TABLE [schuldhulporganisatie] ADD CONSTRAINT fk_schuldhulporganisatie_gen_niet_natuurlijk_persoon FOREIGN KEY ([niet_natuurlijk_persoon_id]) REFERENCES [niet_natuurlijk_persoon] ([niet_natuurlijk_persoon_id]);
+-- Generalization to niet_natuurlijk_persoon
 
-ALTER TABLE [KP_SCHLDHLPRGNST_SCHLDHLPTRJCT] ADD CONSTRAINT FK_KP_SCHLDHLPRGNST_SCHLDHLPTRJCT_1 FOREIGN KEY ([SCHULDHULPORGANISATIE_ID]) REFERENCES [SCHULDHULPORGANISATIE] ([NIETNATUURLIJKPERSOON_ID]);
--- SCHULDHULPORGANISATIE (many-to-many junction, Connector_ID: 967)
+ALTER TABLE [kp_schldhlprgnst_schldhlptrjct] ADD CONSTRAINT fk_kp_schldhlprgnst_schldhlptrjct_1 FOREIGN KEY ([schuldhulporganisatie_id]) REFERENCES [schuldhulporganisatie] ([niet_natuurlijk_persoon_id]);
+-- schuldhulporganisatie (many-to-many junction, Connector_ID: 11761)
 
-ALTER TABLE [KP_SCHLDHLPRGNST_SCHLDHLPTRJCT] ADD CONSTRAINT FK_KP_SCHLDHLPRGNST_SCHLDHLPTRJCT_2 FOREIGN KEY ([SCHULDHULPTRAJECT_ID]) REFERENCES [SCHULDHULPTRAJECT] ([SCHULDHULPTRAJECT_ID]);
--- SCHULDHULPTRAJECT (many-to-many junction, Connector_ID: 967)
+ALTER TABLE [kp_schldhlprgnst_schldhlptrjct] ADD CONSTRAINT fk_kp_schldhlprgnst_schldhlptrjct_2 FOREIGN KEY ([schuldhulptraject_id]) REFERENCES [schuldhulptraject] ([schuldhulptraject_id]);
+-- schuldhulptraject (many-to-many junction, Connector_ID: 11761)
 
-ALTER TABLE [KP_SCHLDHLPRGNST_OPLSSNGSSRT] ADD CONSTRAINT FK_KP_SCHLDHLPRGNST_OPLSSNGSSRT_1 FOREIGN KEY ([SCHULDHULPORGANISATIE_ID]) REFERENCES [SCHULDHULPORGANISATIE] ([NIETNATUURLIJKPERSOON_ID]);
--- SCHULDHULPORGANISATIE (many-to-many junction, Connector_ID: 974)
+ALTER TABLE [kp_schldhlprgnst_oplssngssrt] ADD CONSTRAINT fk_kp_schldhlprgnst_oplssngssrt_1 FOREIGN KEY ([schuldhulporganisatie_id]) REFERENCES [schuldhulporganisatie] ([niet_natuurlijk_persoon_id]);
+-- schuldhulporganisatie (many-to-many junction, Connector_ID: 11768)
 
-ALTER TABLE [KP_SCHLDHLPRGNST_OPLSSNGSSRT] ADD CONSTRAINT FK_KP_SCHLDHLPRGNST_OPLSSNGSSRT_2 FOREIGN KEY ([OPLOSSINGSSOORT_ID]) REFERENCES [OPLOSSINGSSOORT] ([OPLOSSINGSSOORT_ID]);
--- OPLOSSINGSSOORT (many-to-many junction, Connector_ID: 974)
+ALTER TABLE [kp_schldhlprgnst_oplssngssrt] ADD CONSTRAINT fk_kp_schldhlprgnst_oplssngssrt_2 FOREIGN KEY ([oplossingssoort_id]) REFERENCES [oplossingssoort] ([oplossingssoort_id]);
+-- oplossingssoort (many-to-many junction, Connector_ID: 11768)
 
-ALTER TABLE [KP_SCHLDHLPRGNST_CNTCTPRSN] ADD CONSTRAINT FK_KP_SCHLDHLPRGNST_CNTCTPRSN_1 FOREIGN KEY ([SCHULDHULPORGANISATIE_ID]) REFERENCES [SCHULDHULPORGANISATIE] ([NIETNATUURLIJKPERSOON_ID]);
--- SCHULDHULPORGANISATIE (many-to-many junction, Connector_ID: 992)
+ALTER TABLE [kp_schldhlprgnst_cntctprsn] ADD CONSTRAINT fk_kp_schldhlprgnst_cntctprsn_1 FOREIGN KEY ([schuldhulporganisatie_id]) REFERENCES [schuldhulporganisatie] ([niet_natuurlijk_persoon_id]);
+-- schuldhulporganisatie (many-to-many junction, Connector_ID: 11786)
 
-ALTER TABLE [KP_SCHLDHLPRGNST_CNTCTPRSN] ADD CONSTRAINT FK_KP_SCHLDHLPRGNST_CNTCTPRSN_2 FOREIGN KEY ([CONTACTPERSOON_ID]) REFERENCES [CONTACTPERSOON] ([CONTACTPERSOON_ID]);
--- CONTACTPERSOON (many-to-many junction, Connector_ID: 992)
+ALTER TABLE [kp_schldhlprgnst_cntctprsn] ADD CONSTRAINT fk_kp_schldhlprgnst_cntctprsn_2 FOREIGN KEY ([contactpersoon_id]) REFERENCES [contactpersoon] ([contactpersoon_id]);
+-- contactpersoon (many-to-many junction, Connector_ID: 11786)
 
-ALTER TABLE [KP_SCHLDHLPRGNST_BGLDNGSSRT] ADD CONSTRAINT FK_KP_SCHLDHLPRGNST_BGLDNGSSRT_1 FOREIGN KEY ([SCHULDHULPORGANISATIE_ID]) REFERENCES [SCHULDHULPORGANISATIE] ([NIETNATUURLIJKPERSOON_ID]);
--- SCHULDHULPORGANISATIE (many-to-many junction, Connector_ID: 993)
+ALTER TABLE [kp_schldhlprgnst_bgldngssrt] ADD CONSTRAINT fk_kp_schldhlprgnst_bgldngssrt_1 FOREIGN KEY ([schuldhulporganisatie_id]) REFERENCES [schuldhulporganisatie] ([niet_natuurlijk_persoon_id]);
+-- schuldhulporganisatie (many-to-many junction, Connector_ID: 11787)
 
-ALTER TABLE [KP_SCHLDHLPRGNST_BGLDNGSSRT] ADD CONSTRAINT FK_KP_SCHLDHLPRGNST_BGLDNGSSRT_2 FOREIGN KEY ([BEGELEIDINGSSOORT_ID]) REFERENCES [BEGELEIDINGSSOORT] ([BEGELEIDINGSSOORT_ID]);
--- BEGELEIDINGSSOORT (many-to-many junction, Connector_ID: 993)
+ALTER TABLE [kp_schldhlprgnst_bgldngssrt] ADD CONSTRAINT fk_kp_schldhlprgnst_bgldngssrt_2 FOREIGN KEY ([begeleidingssoort_id]) REFERENCES [begeleidingssoort] ([begeleidingssoort_id]);
+-- begeleidingssoort (many-to-many junction, Connector_ID: 11787)
 
-ALTER TABLE [SCHULDHULPTRAJECT] ADD CONSTRAINT FK_SCHULDHULPTRAJECT_BEVAT FOREIGN KEY ([BEVAT_OPLOSSING_ID]) REFERENCES [OPLOSSING] ([OPLOSSING_ID]);
--- BEVAT (1 to 0..1, Connector_ID: 976)
+ALTER TABLE [schuldhulptraject] ADD CONSTRAINT fk_schuldhulptraject_bevat FOREIGN KEY ([bevat_oplossing_id]) REFERENCES [oplossing] ([oplossing_id]);
+-- bevat (1 to 0..1, Connector_ID: 11770)
 
-ALTER TABLE [OPLOSSING] ADD CONSTRAINT FK_OPLOSSING_SOORT FOREIGN KEY ([SOORT_OPLOSSINGSSOORT_ID]) REFERENCES [OPLOSSINGSSOORT] ([OPLOSSINGSSOORT_ID]);
--- SOORT (0..* to 1, Connector_ID: 977)
+ALTER TABLE [oplossing] ADD CONSTRAINT fk_oplossing_soort FOREIGN KEY ([soort_oplossingssoort_id]) REFERENCES [oplossingssoort] ([oplossingssoort_id]);
+-- soort (0..* to 1, Connector_ID: 11771)
 
-ALTER TABLE [SCHULDHULPTRAJECT] ADD CONSTRAINT FK_SCHULDHULPTRAJECT_BEVAT_2 FOREIGN KEY ([BEVAT_BEGELEIDING_ID]) REFERENCES [BEGELEIDING] ([BEGELEIDING_ID]);
--- BEVAT (1 to 0..*, Connector_ID: 996)
+ALTER TABLE [begeleiding] ADD CONSTRAINT fk_begeleiding_bevat FOREIGN KEY ([bevat_schuldhulptraject_id]) REFERENCES [schuldhulptraject] ([schuldhulptraject_id]);
+-- bevat (1 to 0..*, Connector_ID: 11790)
 
-ALTER TABLE [BEGELEIDING] ADD CONSTRAINT FK_BEGELEIDING_SOORT FOREIGN KEY ([SOORT_BEGELEIDINGSSOORT_ID]) REFERENCES [BEGELEIDINGSSOORT] ([BEGELEIDINGSSOORT_ID]);
--- SOORT (0..* to 1, Connector_ID: 999)
+ALTER TABLE [begeleiding] ADD CONSTRAINT fk_begeleiding_soort FOREIGN KEY ([soort_begeleidingssoort_id]) REFERENCES [begeleidingssoort] ([begeleidingssoort_id]);
+-- soort (0..* to 1, Connector_ID: 11793)
 
-ALTER TABLE [BEGELEIDING] ADD CONSTRAINT FK_BEGELEIDING_SOORT_ENUM_ID FOREIGN KEY ([SOORT_ENUM_ID]) REFERENCES [ENUMBEGELEIDINGSSOORT_ENUM] ([ENUMBEGELEIDINGSSOORT_ENUM_ID]);
--- SOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [begeleiding] ADD CONSTRAINT fk_begeleiding_soort_enum_id FOREIGN KEY ([soort_enum_id]) REFERENCES [enum_begeleidingssoort_enum] ([enum_begeleidingssoort_enum_id]);
+-- soort_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [BEGELEIDINGSSOORT] ADD CONSTRAINT FK_BEGELEIDINGSSOORT_SOORT_ENUM_ID FOREIGN KEY ([SOORT_ENUM_ID]) REFERENCES [ENUMBEGELEIDINGSSOORT_ENUM] ([ENUMBEGELEIDINGSSOORT_ENUM_ID]);
--- SOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [begeleidingssoort] ADD CONSTRAINT fk_begeleidingssoort_soort_enum_id FOREIGN KEY ([soort_enum_id]) REFERENCES [enum_begeleidingssoort_enum] ([enum_begeleidingssoort_enum_id]);
+-- soort_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [OPLOSSING] ADD CONSTRAINT FK_OPLOSSING_SOORT_ENUM_ID FOREIGN KEY ([SOORT_ENUM_ID]) REFERENCES [ENUMOPLOSSINGSSOORT_ENUM] ([ENUMOPLOSSINGSSOORT_ENUM_ID]);
--- SOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [oplossing] ADD CONSTRAINT fk_oplossing_soort_enum_id FOREIGN KEY ([soort_enum_id]) REFERENCES [enum_oplossingssoort_enum] ([enum_oplossingssoort_enum_id]);
+-- soort_enum_id (1 to 1, Connector_ID: enum_ref)
 
-ALTER TABLE [OPLOSSINGSSOORT] ADD CONSTRAINT FK_OPLOSSINGSSOORT_SOORT_ENUM_ID FOREIGN KEY ([SOORT_ENUM_ID]) REFERENCES [ENUMSCHULDENSOORT_ENUM] ([ENUMSCHULDENSOORT_ENUM_ID]);
--- SOORT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE [oplossingssoort] ADD CONSTRAINT fk_oplossingssoort_soort_enum_id FOREIGN KEY ([soort_enum_id]) REFERENCES [enum_oplossingssoort_enum] ([enum_oplossingssoort_enum_id]);
+-- soort_enum_id (1 to 1, Connector_ID: enum_ref)
 

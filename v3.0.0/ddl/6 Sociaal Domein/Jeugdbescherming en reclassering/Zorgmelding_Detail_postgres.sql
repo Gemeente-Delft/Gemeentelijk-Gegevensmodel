@@ -1,59 +1,63 @@
-CREATE TABLE INCIDENT (
-    INCIDENT_ID INTEGER PRIMARY KEY,
-    DATUMTIJDTOT TIMESTAMP,
-    DATUMTIJDVANAF TIMESTAMP,
-    LOCATIE VARCHAR(255),
-    OMSCHRIJVING TEXT,
-    SOORT VARCHAR(255),
-    TOELICHTING TEXT
+CREATE TABLE aanvraag_of_melding (
+    aanvraag_of_melding_id INTEGER PRIMARY KEY,
+    afgehandeld BOOLEAN,
+    categorie VARCHAR(200),
+    categoriecode VARCHAR(80),
+    datum_aanmaak DATE,
+    datum_afhandeling DATE,
+    datum_begin_status DATE,
+    datum_eerste_reactie TIMESTAMP,
+    datum_einde_status DATE,
+    datum_norm_afhandeling TIMESTAMP,
+    hoofdcategorie VARCHAR(80),
+    hoofdcategoriecode VARCHAR(80),
+    identificatie VARCHAR(40),
+    indicatie_hoge_prioriteit BOOLEAN,
+    kanaal VARCHAR(80),
+    onderwerp VARCHAR(200),
+    onderwerpcode VARCHAR(80),
+    resultaat VARCHAR(80),
+    soort VARCHAR(80),
+    status VARCHAR(80),
+    statuscode VARCHAR(80),
+    status_volgorde VARCHAR(80),
+    subcategorie VARCHAR(200),
+    subcategoriecode VARCHAR(80)
 );
 
-CREATE TABLE AANVRAAGOFMELDING (
-    AANVRAAGOFMELDING_ID INTEGER PRIMARY KEY,
-    AFGEHANDELD BOOLEAN,
-    CATEGORIE VARCHAR(200),
-    CATEGORIECODE VARCHAR(80),
-    DATUMAANMAAK DATE,
-    DATUMAFHANDELING DATE,
-    DATUMBEGINSTATUS DATE,
-    DATUMEINDESTATUS DATE,
-    HOOFDCATEGORIE VARCHAR(80),
-    HOOFDCATEGORIECODE VARCHAR(80),
-    IDENTIFICATIE VARCHAR(255),
-    KANAAL VARCHAR(80),
-    ONDERWERP VARCHAR(200),
-    ONDERWERPCODE VARCHAR(80),
-    SOORT VARCHAR(80),
-    STATUS VARCHAR(80),
-    STATUSCODE VARCHAR(80),
-    STATUSVOLGORDE VARCHAR(80),
-    SUBCATEGORIE VARCHAR(200),
-    SUBCATEGORIECODE VARCHAR(80)
+CREATE TABLE zorgmelding (
+    aanvraag_of_melding_id INTEGER PRIMARY KEY,
+    nadere_omschrijving TEXT,
+    omschrijving TEXT,
+    terugkoppeling_gewenst BOOLEAN,
+    verzoek VARCHAR(255),
+    zorgmeldingsoort INTEGER
 );
 
-CREATE TABLE ZORGELIJKE_SITUATIE (
-    ZORGELIJKE_SITUATIE_ID INTEGER PRIMARY KEY,
-    BERUST_OP_INCIDENT_ID INTEGER,
-    NADEREOMSCHRIJVING TEXT,
-    SITIUATIESCHETS TEXT
+CREATE TABLE zorgelijke_situatie (
+    zorgelijke_situatie_id INTEGER PRIMARY KEY,
+    naar_aanleiding_van_zorgmelding_id INTEGER,
+    nadere_omschrijving TEXT,
+    sitiuatieschets TEXT
 );
 
-CREATE TABLE ZORGMELDING (
-    AANVRAAGOFMELDING_ID INTEGER PRIMARY KEY,
-    NAAR_AANLEIDING_VAN_ZORGELIJKE_SITUATIE_ID INTEGER,
-    NADEREOMSCHRIJVING TEXT,
-    OMSCHRIJVING TEXT,
-    TERUGKOPPELINGGEWENST BOOLEAN,
-    VERZOEK VARCHAR(255),
-    ZORGMELDINGSOORT INTEGER
+CREATE TABLE incident (
+    incident_id INTEGER PRIMARY KEY,
+    berust_op_zorgelijke_situatie_id INTEGER,
+    datum_tijd_tot TIMESTAMP,
+    datumtijd_vanaf TIMESTAMP,
+    locatie GEOMETRY,
+    omschrijving TEXT,
+    soort VARCHAR(255),
+    toelichting TEXT
 );
 
-ALTER TABLE ZORGMELDING ADD CONSTRAINT FK_ZORGMELDING_GEN_AANVRAAGOFMELDING FOREIGN KEY (AANVRAAGOFMELDING_ID) REFERENCES AANVRAAGOFMELDING (AANVRAAGOFMELDING_ID);
--- Generalization to AANVRAAGOFMELDING
+ALTER TABLE zorgmelding ADD CONSTRAINT fk_zorgmelding_gen_aanvraag_of_melding FOREIGN KEY (aanvraag_of_melding_id) REFERENCES aanvraag_of_melding (aanvraag_of_melding_id);
+-- Generalization to aanvraag_of_melding
 
-ALTER TABLE ZORGMELDING ADD CONSTRAINT FK_ZORGMELDING_NAAR_AANLEIDING_VAN FOREIGN KEY (NAAR_AANLEIDING_VAN_ZORGELIJKE_SITUATIE_ID) REFERENCES ZORGELIJKE_SITUATIE (ZORGELIJKE_SITUATIE_ID);
--- NAAR_AANLEIDING_VAN (1 to 1..*, Connector_ID: 1006)
+ALTER TABLE zorgelijke_situatie ADD CONSTRAINT fk_zorgelijke_situatie_naar_aanleiding_van FOREIGN KEY (naar_aanleiding_van_zorgmelding_id) REFERENCES zorgmelding (aanvraag_of_melding_id);
+-- naar_aanleiding_van (1 to 1..*, Connector_ID: 11800)
 
-ALTER TABLE ZORGELIJKE_SITUATIE ADD CONSTRAINT FK_ZORGELIJKE_SITUATIE_BERUST_OP FOREIGN KEY (BERUST_OP_INCIDENT_ID) REFERENCES INCIDENT (INCIDENT_ID);
--- BERUST_OP (1 to 0..*, Connector_ID: 1007)
+ALTER TABLE incident ADD CONSTRAINT fk_incident_berust_op FOREIGN KEY (berust_op_zorgelijke_situatie_id) REFERENCES zorgelijke_situatie (zorgelijke_situatie_id);
+-- berust_op (1 to 0..*, Connector_ID: 11801)
 

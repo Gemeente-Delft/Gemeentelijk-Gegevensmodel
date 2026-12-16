@@ -1,69 +1,9 @@
-CREATE TABLE AGENDAPUNT (
-    AGENDAPUNT_ID INTEGER PRIMARY KEY,
-    NUMMER INTEGER,
-    OMSCHRIJVING TEXT,
-    TITEL VARCHAR(255)
+CREATE TABLE deelnemersrol_enum (
+    deelnemersrol_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE DOCUMENT (
-    DOCUMENT_ID INTEGER PRIMARY KEY,
-    COCUMENTBESCHRIJVING VARCHAR(255),
-    DATUMCREATIEDOCUMENT DATE,
-    DATUMONTVANGSTDOCUMENT DATE,
-    DATUMVERZENDINGDOCUMENT DATE,
-    DOCUMENTAUTEUR VARCHAR(200),
-    DOCUMENTIDENTIFICATIE VARCHAR(255),
-    DOCUMENTTITEL VARCHAR(200),
-    VERTROUWELIJKAANDUIDING VARCHAR(20)
-);
-
-CREATE TABLE STEMMINGSRESULTAATTYPE_ENUM (
-    STEMMINGSRESULTAATTYPE_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO STEMMINGSRESULTAATTYPE_ENUM (STEMMINGSRESULTAATTYPE_ENUM_ID, VALUE) VALUES
-    (1, 'GELIJK'),
-    (2, 'TEGEN'),
-    (3, 'VOOR');
-
-CREATE TABLE STEMMINGSTYPE_ENUM (
-    STEMMINGSTYPE_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO STEMMINGSTYPE_ENUM (STEMMINGSTYPE_ENUM_ID, VALUE) VALUES
-    (1, 'HOOFDELIJK'),
-    (2, 'REGULIER'),
-    (3, 'SCHRIFTELIJK');
-
-CREATE TABLE INGEZETENE (
-    INGEZETENE_ID INTEGER PRIMARY KEY,
-    AANDUIDINGEUROPEESKIESRECHT BOOLEAN,
-    AANDUIDINGUITGESLOTENKIESRECHT BOOLEAN,
-    DATUMVERKRIJGINGVERBLIJFSTITEL DATE,
-    DATUMVERLIESVERBLIJFSTITEL DATE,
-    INDICATIEBLOKKERING VARCHAR(255),
-    INDICATIECURATELEREGISTER VARCHAR(255),
-    INDICATIEGEZAGMINDERJARIGE VARCHAR(255)
-);
-
-CREATE TABLE RAADSSTUK (
-    RAADSSTUK_ID INTEGER PRIMARY KEY,
-    BESLOTEN BOOLEAN,
-    DATUMEXPIRATIE DATE,
-    DATUMPUBLICATIE DATE,
-    DATUMREGISTRATIE DATE,
-    DOCUMENT_ID INTEGER,
-    TYPERAADSSTUK VARCHAR(80)
-);
-
-CREATE TABLE DEELNEMERSROL_ENUM (
-    DEELNEMERSROL_ENUM_ID INTEGER PRIMARY KEY,
-    VALUE VARCHAR(255)
-);
-
-INSERT INTO DEELNEMERSROL_ENUM (DEELNEMERSROL_ENUM_ID, VALUE) VALUES
+INSERT INTO deelnemersrol_enum (deelnemersrol_enum_id, value) VALUES
     (1, 'INSPREKER'),
     (2, 'OVERIG'),
     (3, 'PORTEFEUILLEHOUDER'),
@@ -72,235 +12,295 @@ INSERT INTO DEELNEMERSROL_ENUM (DEELNEMERSROL_ENUM_ID, VALUE) VALUES
     (6, 'VICE_VOORZITTER'),
     (7, 'VOORZITTER');
 
-CREATE TABLE RECHTSPERSOON (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    ADRESBINNENLAND VARCHAR(255),
-    ADRESBUITENLAND VARCHAR(255),
-    ADRESCORRESPONDENTIE VARCHAR(100),
-    EMAILADRES VARCHAR(80),
-    FAXNUMMER VARCHAR(20),
-    IDENTIFICATIE VARCHAR(255),
-    KVKNUMMER VARCHAR(20),
-    NAAM VARCHAR(200),
-    RECHTSVORM VARCHAR(100),
-    REKENINGNUMMER VARCHAR(255),
-    TELEFOONNUMMER VARCHAR(20)
+CREATE TABLE document (
+    document_id INTEGER PRIMARY KEY,
+    datum_creatie_document DATE,
+    datum_ontvangstdocument DATE,
+    datum_verzending_document DATE,
+    document_auteur VARCHAR(200),
+    document_beschrijving VARCHAR(1000),
+    document_identificatie VARCHAR(40),
+    document_titel VARCHAR(200),
+    vertrouwelijk_aanduiding VARCHAR(20)
 );
 
-CREATE TABLE VIDEO_OPNAME (
-    VIDEO_OPNAME_ID INTEGER PRIMARY KEY,
-    BESTANDSGROOTTE INTEGER,
-    BETREFT_AGENDAPUNT_ID INTEGER,
-    DATUMTIJD TIMESTAMP,
-    LENGTE INTEGER,
-    VIDEOFORMAAT VARCHAR(80)
+CREATE TABLE ingezetene (
+    ingezetene_id INTEGER PRIMARY KEY,
+    aanduiding_europees_kiesrecht BOOLEAN,
+    aanduiding_uitgesloten_kiesrecht BOOLEAN,
+    datum_verkrijging_verblijfstitel DATE,
+    datum_verlies_verblijfstitel DATE,
+    indicatie_blokkering VARCHAR(1),
+    indicatie_curateleregister VARCHAR(1),
+    indicatie_gezag_minderjarige VARCHAR(1)
 );
 
-CREATE TABLE COLLEGELID (
-    INGEZETENE_ID INTEGER PRIMARY KEY,
-    ACHTERNAAM VARCHAR(255),
-    DATUMAANSTELLING DATE,
-    DATUMUITTREDING DATE,
-    FRACTIE VARCHAR(255),
-    PORTEFEUILLE VARCHAR(200),
-    TITEL VARCHAR(80),
-    VOORNAAM VARCHAR(255)
+CREATE TABLE raadscommissie (
+    raadscommissie_id INTEGER PRIMARY KEY,
+    naam VARCHAR(250)
 );
 
-CREATE TABLE STEMMING (
-    STEMMING_ID INTEGER PRIMARY KEY,
-    BETREFT_RAADSSTUK_ID INTEGER,
-    HOORT_BIJ_AGENDAPUNT_ID INTEGER,
-    RESULTAAT_ENUM_ID INTEGER,
-    STEMMINGSTYPE_ENUM_ID INTEGER
+CREATE TABLE raadsstuk (
+    raadsstuk_id INTEGER PRIMARY KEY,
+    besloten BOOLEAN,
+    datum_expiratie TIMESTAMP,
+    datum_publicatie TIMESTAMP,
+    datum_registratie TIMESTAMP,
+    document_id INTEGER,
+    type_raadsstuk VARCHAR(80)
 );
 
-CREATE TABLE KP_RDSSTK_AGNDPNT (
-    KP_RDSSTK_AGNDPNT_ID INTEGER PRIMARY KEY,
-    RAADSSTUK_ID INTEGER,
-    AGENDAPUNT_ID INTEGER
+CREATE TABLE rechtspersoon (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    adres_binnenland VARCHAR(255),
+    adres_buitenland VARCHAR(149),
+    adres_correspondentie VARCHAR(100),
+    emailadres VARCHAR(80),
+    faxnummer VARCHAR(20),
+    identificatie VARCHAR(17),
+    kvk_nummer VARCHAR(20),
+    naam VARCHAR(200),
+    rechtsvorm VARCHAR(100),
+    rekeningnummer VARCHAR(34),
+    telefoonnummer VARCHAR(20)
 );
 
-CREATE TABLE NATUURLIJKPERSOON (
-    RECHTSPERSOON_ID INTEGER PRIMARY KEY,
-    AANDUIDINGNAAMGEBRUIK VARCHAR(50),
-    AANHEFAANSCHRIJVING VARCHAR(50),
-    ACADEMISCHETITEL VARCHAR(80),
-    ACHTERNAAM VARCHAR(100),
-    ADELLIJKETITELOFPREDIKAAT VARCHAR(255),
-    ANUMMER VARCHAR(20),
-    BIJZONDERNEDERLANDERSCHAP VARCHAR(50),
-    BURGERSERVICENUMMER VARCHAR(255),
-    DATUMGEBOORTE DATE,
-    DATUMOVERLIJDEN DATE,
-    GEBOORTELAND VARCHAR(255),
-    GEBOORTEPLAATS VARCHAR(200),
-    GESLACHTSAANDUIDING VARCHAR(255),
-    GESLACHTSNAAM VARCHAR(200),
-    GESLACHTSNAAMAANSCHRIJVING VARCHAR(200),
-    HANDLICHTING VARCHAR(50),
-    INDICATIEAFSCHERMINGPERSOONSGEGEVENS BOOLEAN,
-    INDICATIEOVERLEDEN BOOLEAN,
-    LANDOVERLIJDEN VARCHAR(255),
-    NATIONALITEIT VARCHAR(100),
-    OVERLIJDENSPLAATS VARCHAR(200),
-    VOORLETTERSAANSCHRIJVING VARCHAR(20),
-    VOORNAMEN VARCHAR(200),
-    VOORNAMENAANSCHRIJVING VARCHAR(200),
-    VOORVOEGSELGESLACHTSNAAM VARCHAR(80)
+CREATE TABLE stemmingsresultaattype_enum (
+    stemmingsresultaattype_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE VERGADERING (
-    VERGADERING_ID INTEGER PRIMARY KEY,
-    AANWEZIGE_DEELNEMER_ID INTEGER,
-    BETREFT_VIDEO_OPNAME_ID INTEGER,
-    EINDTIJD TIMESTAMP,
-    HEEFT_AGENDAPUNT_ID INTEGER,
-    HEEFT_VERSLAG_RAADSSTUK_ID INTEGER,
-    LOCATIE VARCHAR(255),
-    STARTTIJD TIMESTAMP,
-    TITEL VARCHAR(255)
+INSERT INTO stemmingsresultaattype_enum (stemmingsresultaattype_enum_id, value) VALUES
+    (1, 'GELIJK'),
+    (2, 'TEGEN'),
+    (3, 'VOOR');
+
+CREATE TABLE stemmingstype_enum (
+    stemmingstype_enum_id INTEGER PRIMARY KEY,
+    value VARCHAR(255)
 );
 
-CREATE TABLE AANWEZIGE_DEELNEMER (
-    AANWEZIGE_DEELNEMER_ID INTEGER PRIMARY KEY,
-    AANVANGAANWEZIGHEID VARCHAR(255),
-    EINDEAANWEZIGHEID DATE,
-    IS_COLLEGELID_ID INTEGER,
-    IS_NATUURLIJKPERSOON_ID INTEGER,
-    NAAM VARCHAR(255),
-    ROL_ENUM_ID INTEGER,
-    VERTEGENWOORDIGTORGANISATIE VARCHAR(255)
+INSERT INTO stemmingstype_enum (stemmingstype_enum_id, value) VALUES
+    (1, 'HOOFDELIJK'),
+    (2, 'REGULIER'),
+    (3, 'SCHRIFTELIJK');
+
+CREATE TABLE collegelid (
+    ingezetene_id INTEGER PRIMARY KEY,
+    achternaam VARCHAR(250),
+    datum_aanstelling DATE,
+    datum_uittreding DATE,
+    fractie VARCHAR(250),
+    portefeuille VARCHAR(200),
+    titel VARCHAR(80),
+    voornaam VARCHAR(250)
 );
 
-CREATE TABLE RAADSCOMMISSIE (
-    RAADSCOMMISSIE_ID INTEGER PRIMARY KEY,
-    HEEFT_VERGADERING_ID INTEGER,
-    NAAM VARCHAR(255)
+CREATE TABLE vergadering (
+    vergadering_id INTEGER PRIMARY KEY,
+    eindtijd TIMESTAMP,
+    heeft_raadscommissie_id INTEGER,
+    heeft_verslag_raadsstuk_id INTEGER,
+    locatie VARCHAR(250),
+    starttijd TIMESTAMP,
+    titel VARCHAR(250)
 );
 
-CREATE TABLE KP_RDSSTK_VRGDRNG (
-    KP_RDSSTK_VRGDRNG_ID INTEGER PRIMARY KEY,
-    RAADSSTUK_ID INTEGER,
-    VERGADERING_ID INTEGER
+CREATE TABLE natuurlijk_persoon (
+    rechtspersoon_id INTEGER PRIMARY KEY,
+    aanduiding_naamgebruik VARCHAR(50),
+    aanhef_aanschrijving VARCHAR(50),
+    academische_titel VARCHAR(80),
+    achternaam VARCHAR(100),
+    adellijke_titel_of_predikaat VARCHAR(255),
+    anummer VARCHAR(20),
+    bijzonder_nederlanderschap VARCHAR(50),
+    burgerservicenummer VARCHAR(9),
+    datum_geboorte CHAR(8),
+    datum_overlijden CHAR(8),
+    geboorteland VARCHAR(255),
+    geboorteplaats VARCHAR(200),
+    geslachtsaanduiding VARCHAR(1),
+    geslachtsnaam VARCHAR(200),
+    geslachtsnaam_aanschrijving VARCHAR(200),
+    handlichting VARCHAR(50),
+    indicatie_afscherming_persoonsgegevens BOOLEAN,
+    indicatie_overleden BOOLEAN,
+    land_overlijden VARCHAR(255),
+    nationaliteit VARCHAR(100),
+    overlijdensplaats VARCHAR(200),
+    voorletters_aanschrijving VARCHAR(20),
+    voornamen VARCHAR(200),
+    voornamen_aanschrijving VARCHAR(200),
+    voorvoegsel_geslachtsnaam VARCHAR(80)
 );
 
-CREATE TABLE RAADSLID (
-    INGEZETENE_ID INTEGER PRIMARY KEY,
-    ACHTERNAAM VARCHAR(255),
-    DATUMAANSTELLING DATE,
-    DATUMUITTREDING DATE,
-    FRACTIE VARCHAR(255),
-    IS_AANWEZIGE_DEELNEMER_ID INTEGER,
-    TITEL VARCHAR(80),
-    VOORNAAM VARCHAR(255)
+CREATE TABLE kp_rdsstk_vrgdrng (
+    kp_rdsstk_vrgdrng_id INTEGER PRIMARY KEY,
+    raadsstuk_id INTEGER,
+    vergadering_id INTEGER
 );
 
-CREATE TABLE KP_RDSLD_RDSCMMSS (
-    KP_RDSLD_RDSCMMSS_ID INTEGER PRIMARY KEY,
-    RAADSLID_ID INTEGER,
-    RAADSCOMMISSIE_ID INTEGER
+CREATE TABLE video_opname (
+    video_opname_id INTEGER PRIMARY KEY,
+    bestandsgrootte INTEGER,
+    betreft_vergadering_id INTEGER,
+    datumtijd TIMESTAMP,
+    lengte INTEGER,
+    videoformaat VARCHAR(80)
 );
 
-CREATE TABLE INDIENER (
-    INDIENER_ID INTEGER PRIMARY KEY,
-    IS_COLLEGELID_ID INTEGER,
-    IS_RAADSLID_ID INTEGER,
-    IS_RECHTSPERSOON_ID INTEGER,
-    NAAM VARCHAR(255),
-    OMSCHRIJVING TEXT
+CREATE TABLE aanwezige_deelnemer (
+    aanwezige_deelnemer_id INTEGER PRIMARY KEY,
+    aanvang_aanwezigheid TIMESTAMP,
+    einde_aanwezigheid TIMESTAMP,
+    is_collegelid_id INTEGER,
+    is_natuurlijk_persoon_id INTEGER,
+    naam VARCHAR(250),
+    rol_enum_id INTEGER,
+    vergadering_id INTEGER,
+    vertegenwoordigt_organisatie VARCHAR(250)
 );
 
-CREATE TABLE KP_INDNR_RDSSTK (
-    KP_INDNR_RDSSTK_ID INTEGER PRIMARY KEY,
-    INDIENER_ID INTEGER,
-    RAADSSTUK_ID INTEGER
+CREATE TABLE agendapunt (
+    agendapunt_id INTEGER PRIMARY KEY,
+    betreft_video_opname_id INTEGER,
+    heeft_vergadering_id INTEGER,
+    nummer INTEGER,
+    omschrijving TEXT,
+    titel VARCHAR(250)
 );
 
-ALTER TABLE COLLEGELID ADD CONSTRAINT FK_COLLEGELID_GEN_INGEZETENE FOREIGN KEY (INGEZETENE_ID) REFERENCES INGEZETENE (INGEZETENE_ID);
--- Generalization to INGEZETENE
+CREATE TABLE raadslid (
+    ingezetene_id INTEGER PRIMARY KEY,
+    achternaam VARCHAR(250),
+    datum_aanstelling DATE,
+    datum_uittreding DATE,
+    fractie VARCHAR(250),
+    is_aanwezige_deelnemer_id INTEGER,
+    titel VARCHAR(80),
+    voornaam VARCHAR(250)
+);
 
-ALTER TABLE RAADSLID ADD CONSTRAINT FK_RAADSLID_GEN_INGEZETENE FOREIGN KEY (INGEZETENE_ID) REFERENCES INGEZETENE (INGEZETENE_ID);
--- Generalization to INGEZETENE
+CREATE TABLE kp_rdsstk_agndpnt (
+    kp_rdsstk_agndpnt_id INTEGER PRIMARY KEY,
+    raadsstuk_id INTEGER,
+    agendapunt_id INTEGER
+);
 
-ALTER TABLE NATUURLIJKPERSOON ADD CONSTRAINT FK_NATUURLIJKPERSOON_GEN_RECHTSPERSOON FOREIGN KEY (RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- Generalization to RECHTSPERSOON
+CREATE TABLE stemming (
+    stemming_id INTEGER PRIMARY KEY,
+    betreft_raadsstuk_id INTEGER,
+    hoort_bij_agendapunt_id INTEGER,
+    resultaat_enum_id INTEGER,
+    stemmingstype_enum_id INTEGER
+);
 
-ALTER TABLE KP_RDSSTK_VRGDRNG ADD CONSTRAINT FK_KP_RDSSTK_VRGDRNG_1 FOREIGN KEY (RAADSSTUK_ID) REFERENCES RAADSSTUK (RAADSSTUK_ID);
--- RAADSSTUK (many-to-many junction, Connector_ID: 1336)
+CREATE TABLE indiener (
+    indiener_id INTEGER PRIMARY KEY,
+    is_collegelid_id INTEGER,
+    is_raadslid_id INTEGER,
+    is_rechtspersoon_id INTEGER,
+    naam VARCHAR(250),
+    omschrijving TEXT
+);
 
-ALTER TABLE KP_RDSSTK_VRGDRNG ADD CONSTRAINT FK_KP_RDSSTK_VRGDRNG_2 FOREIGN KEY (VERGADERING_ID) REFERENCES VERGADERING (VERGADERING_ID);
--- VERGADERING (many-to-many junction, Connector_ID: 1336)
+CREATE TABLE kp_rdsld_rdscmmss (
+    kp_rdsld_rdscmmss_id INTEGER PRIMARY KEY,
+    raadslid_id INTEGER,
+    raadscommissie_id INTEGER
+);
 
-ALTER TABLE KP_RDSLD_RDSCMMSS ADD CONSTRAINT FK_KP_RDSLD_RDSCMMSS_1 FOREIGN KEY (RAADSLID_ID) REFERENCES RAADSLID (INGEZETENE_ID);
--- RAADSLID (many-to-many junction, Connector_ID: 1339)
+CREATE TABLE kp_indnr_rdsstk (
+    kp_indnr_rdsstk_id INTEGER PRIMARY KEY,
+    indiener_id INTEGER,
+    raadsstuk_id INTEGER
+);
 
-ALTER TABLE KP_RDSLD_RDSCMMSS ADD CONSTRAINT FK_KP_RDSLD_RDSCMMSS_2 FOREIGN KEY (RAADSCOMMISSIE_ID) REFERENCES RAADSCOMMISSIE (RAADSCOMMISSIE_ID);
--- RAADSCOMMISSIE (many-to-many junction, Connector_ID: 1339)
+ALTER TABLE collegelid ADD CONSTRAINT fk_collegelid_gen_ingezetene FOREIGN KEY (ingezetene_id) REFERENCES ingezetene (ingezetene_id);
+-- Generalization to ingezetene
 
-ALTER TABLE KP_INDNR_RDSSTK ADD CONSTRAINT FK_KP_INDNR_RDSSTK_1 FOREIGN KEY (INDIENER_ID) REFERENCES INDIENER (INDIENER_ID);
--- INDIENER (many-to-many junction, Connector_ID: 1343)
+ALTER TABLE raadslid ADD CONSTRAINT fk_raadslid_gen_ingezetene FOREIGN KEY (ingezetene_id) REFERENCES ingezetene (ingezetene_id);
+-- Generalization to ingezetene
 
-ALTER TABLE KP_INDNR_RDSSTK ADD CONSTRAINT FK_KP_INDNR_RDSSTK_2 FOREIGN KEY (RAADSSTUK_ID) REFERENCES RAADSSTUK (RAADSSTUK_ID);
--- RAADSSTUK (many-to-many junction, Connector_ID: 1343)
+ALTER TABLE natuurlijk_persoon ADD CONSTRAINT fk_natuurlijk_persoon_gen_rechtspersoon FOREIGN KEY (rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- Generalization to rechtspersoon
 
-ALTER TABLE KP_RDSSTK_AGNDPNT ADD CONSTRAINT FK_KP_RDSSTK_AGNDPNT_1 FOREIGN KEY (RAADSSTUK_ID) REFERENCES RAADSSTUK (RAADSSTUK_ID);
--- RAADSSTUK (many-to-many junction, Connector_ID: 1350)
+ALTER TABLE kp_rdsstk_vrgdrng ADD CONSTRAINT fk_kp_rdsstk_vrgdrng_1 FOREIGN KEY (raadsstuk_id) REFERENCES raadsstuk (raadsstuk_id);
+-- raadsstuk (many-to-many junction, Connector_ID: 12270)
 
-ALTER TABLE KP_RDSSTK_AGNDPNT ADD CONSTRAINT FK_KP_RDSSTK_AGNDPNT_2 FOREIGN KEY (AGENDAPUNT_ID) REFERENCES AGENDAPUNT (AGENDAPUNT_ID);
--- AGENDAPUNT (many-to-many junction, Connector_ID: 1350)
+ALTER TABLE kp_rdsstk_vrgdrng ADD CONSTRAINT fk_kp_rdsstk_vrgdrng_2 FOREIGN KEY (vergadering_id) REFERENCES vergadering (vergadering_id);
+-- vergadering (many-to-many junction, Connector_ID: 12270)
 
-ALTER TABLE VERGADERING ADD CONSTRAINT FK_VERGADERING_BETREFT FOREIGN KEY (BETREFT_VIDEO_OPNAME_ID) REFERENCES VIDEO_OPNAME (VIDEO_OPNAME_ID);
--- BETREFT (1 to 0..*, Connector_ID: 1332)
+ALTER TABLE kp_rdsld_rdscmmss ADD CONSTRAINT fk_kp_rdsld_rdscmmss_1 FOREIGN KEY (raadslid_id) REFERENCES raadslid (ingezetene_id);
+-- raadslid (many-to-many junction, Connector_ID: 12273)
 
-ALTER TABLE STEMMING ADD CONSTRAINT FK_STEMMING_BETREFT FOREIGN KEY (BETREFT_RAADSSTUK_ID) REFERENCES RAADSSTUK (RAADSSTUK_ID);
--- BETREFT (0..1 to 1, Connector_ID: 1333)
+ALTER TABLE kp_rdsld_rdscmmss ADD CONSTRAINT fk_kp_rdsld_rdscmmss_2 FOREIGN KEY (raadscommissie_id) REFERENCES raadscommissie (raadscommissie_id);
+-- raadscommissie (many-to-many junction, Connector_ID: 12273)
 
-ALTER TABLE VERGADERING ADD CONSTRAINT FK_VERGADERING_HEEFT_VERSLAG FOREIGN KEY (HEEFT_VERSLAG_RAADSSTUK_ID) REFERENCES RAADSSTUK (RAADSSTUK_ID);
--- HEEFT_VERSLAG (0..1 to 0..1, Connector_ID: 1334)
+ALTER TABLE kp_indnr_rdsstk ADD CONSTRAINT fk_kp_indnr_rdsstk_1 FOREIGN KEY (indiener_id) REFERENCES indiener (indiener_id);
+-- indiener (many-to-many junction, Connector_ID: 12277)
 
-ALTER TABLE RAADSSTUK ADD CONSTRAINT FK_RAADSSTUK_DOCUMENT FOREIGN KEY (DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- unnamed (None to None, Connector_ID: 1337)
+ALTER TABLE kp_indnr_rdsstk ADD CONSTRAINT fk_kp_indnr_rdsstk_2 FOREIGN KEY (raadsstuk_id) REFERENCES raadsstuk (raadsstuk_id);
+-- raadsstuk (many-to-many junction, Connector_ID: 12277)
 
-ALTER TABLE RAADSCOMMISSIE ADD CONSTRAINT FK_RAADSCOMMISSIE_HEEFT FOREIGN KEY (HEEFT_VERGADERING_ID) REFERENCES VERGADERING (VERGADERING_ID);
--- HEEFT (0..1 to 0..*, Connector_ID: 1340)
+ALTER TABLE kp_rdsstk_agndpnt ADD CONSTRAINT fk_kp_rdsstk_agndpnt_1 FOREIGN KEY (raadsstuk_id) REFERENCES raadsstuk (raadsstuk_id);
+-- raadsstuk (many-to-many junction, Connector_ID: 12284)
 
-ALTER TABLE INDIENER ADD CONSTRAINT FK_INDIENER_IS FOREIGN KEY (IS_RECHTSPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- IS (0..1 to 0..1, Connector_ID: 1342)
+ALTER TABLE kp_rdsstk_agndpnt ADD CONSTRAINT fk_kp_rdsstk_agndpnt_2 FOREIGN KEY (agendapunt_id) REFERENCES agendapunt (agendapunt_id);
+-- agendapunt (many-to-many junction, Connector_ID: 12284)
 
-ALTER TABLE INDIENER ADD CONSTRAINT FK_INDIENER_IS_2 FOREIGN KEY (IS_RAADSLID_ID) REFERENCES INGEZETENE (INGEZETENE_ID);
--- IS (0..1 to 0..1, Connector_ID: 1344)
+ALTER TABLE video_opname ADD CONSTRAINT fk_video_opname_betreft FOREIGN KEY (betreft_vergadering_id) REFERENCES vergadering (vergadering_id);
+-- betreft (1 to 0..*, Connector_ID: 12266)
 
-ALTER TABLE INDIENER ADD CONSTRAINT FK_INDIENER_IS_3 FOREIGN KEY (IS_RAADSLID_ID) REFERENCES INGEZETENE (INGEZETENE_ID);
--- IS (0..1 to 0..1, Connector_ID: 1346)
+ALTER TABLE stemming ADD CONSTRAINT fk_stemming_betreft FOREIGN KEY (betreft_raadsstuk_id) REFERENCES raadsstuk (raadsstuk_id);
+-- betreft (0..1 to 1, Connector_ID: 12267)
 
-ALTER TABLE VERGADERING ADD CONSTRAINT FK_VERGADERING_HEEFT FOREIGN KEY (HEEFT_AGENDAPUNT_ID) REFERENCES AGENDAPUNT (AGENDAPUNT_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1351)
+ALTER TABLE vergadering ADD CONSTRAINT fk_vergadering_heeft_verslag FOREIGN KEY (heeft_verslag_raadsstuk_id) REFERENCES raadsstuk (raadsstuk_id);
+-- heeft_verslag (0..1 to 0..1, Connector_ID: 12268)
 
-ALTER TABLE STEMMING ADD CONSTRAINT FK_STEMMING_HOORT_BIJ FOREIGN KEY (HOORT_BIJ_AGENDAPUNT_ID) REFERENCES AGENDAPUNT (AGENDAPUNT_ID);
--- HOORT_BIJ (0..* to 0..1, Connector_ID: 1352)
+ALTER TABLE raadsstuk ADD CONSTRAINT fk_raadsstuk_document FOREIGN KEY (document_id) REFERENCES document (document_id);
+-- unnamed (None to None, Connector_ID: 12271)
 
-ALTER TABLE RAADSLID ADD CONSTRAINT FK_RAADSLID_IS FOREIGN KEY (IS_AANWEZIGE_DEELNEMER_ID) REFERENCES AANWEZIGE_DEELNEMER (AANWEZIGE_DEELNEMER_ID);
--- IS (0..1 to 0..1, Connector_ID: 1353)
+ALTER TABLE vergadering ADD CONSTRAINT fk_vergadering_heeft FOREIGN KEY (heeft_raadscommissie_id) REFERENCES raadscommissie (raadscommissie_id);
+-- heeft (0..1 to 0..*, Connector_ID: 12274)
 
-ALTER TABLE VERGADERING ADD CONSTRAINT FK_VERGADERING_AANWEZIGE_DEELNEMER FOREIGN KEY (AANWEZIGE_DEELNEMER_ID) REFERENCES AANWEZIGE_DEELNEMER (AANWEZIGE_DEELNEMER_ID);
--- unnamed (1 to 0..*, Connector_ID: 1354)
+ALTER TABLE indiener ADD CONSTRAINT fk_indiener_is FOREIGN KEY (is_rechtspersoon_id) REFERENCES rechtspersoon (rechtspersoon_id);
+-- IS (0..1 to 0..1, Connector_ID: 12276)
 
-ALTER TABLE AANWEZIGE_DEELNEMER ADD CONSTRAINT FK_AANWEZIGE_DEELNEMER_IS FOREIGN KEY (IS_NATUURLIJKPERSOON_ID) REFERENCES RECHTSPERSOON (RECHTSPERSOON_ID);
--- IS (0..1 to 0..1, Connector_ID: 1355)
+ALTER TABLE indiener ADD CONSTRAINT fk_indiener_is_2 FOREIGN KEY (is_raadslid_id) REFERENCES raadslid (ingezetene_id);
+-- IS (0..1 to 0..1, Connector_ID: 12278)
 
-ALTER TABLE AANWEZIGE_DEELNEMER ADD CONSTRAINT FK_AANWEZIGE_DEELNEMER_IS_2 FOREIGN KEY (IS_COLLEGELID_ID) REFERENCES INGEZETENE (INGEZETENE_ID);
--- IS (0..1 to 0..1, Connector_ID: 1356)
+ALTER TABLE indiener ADD CONSTRAINT fk_indiener_is_3 FOREIGN KEY (is_collegelid_id) REFERENCES collegelid (ingezetene_id);
+-- IS (0..1 to 0..1, Connector_ID: 12280)
 
-ALTER TABLE VIDEO_OPNAME ADD CONSTRAINT FK_VIDEO_OPNAME_BETREFT FOREIGN KEY (BETREFT_AGENDAPUNT_ID) REFERENCES AGENDAPUNT (AGENDAPUNT_ID);
--- BETREFT (0..1 to 0..*, Connector_ID: 2221)
+ALTER TABLE agendapunt ADD CONSTRAINT fk_agendapunt_betreft FOREIGN KEY (betreft_video_opname_id) REFERENCES video_opname (video_opname_id);
+-- betreft (0..1 to 0..*, Connector_ID: 12283)
 
-ALTER TABLE AANWEZIGE_DEELNEMER ADD CONSTRAINT FK_AANWEZIGE_DEELNEMER_ROL_ENUM_ID FOREIGN KEY (ROL_ENUM_ID) REFERENCES DEELNEMERSROL_ENUM (DEELNEMERSROL_ENUM_ID);
--- ROL_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE agendapunt ADD CONSTRAINT fk_agendapunt_heeft FOREIGN KEY (heeft_vergadering_id) REFERENCES vergadering (vergadering_id);
+-- heeft (1 to 0..*, Connector_ID: 12285)
 
-ALTER TABLE STEMMING ADD CONSTRAINT FK_STEMMING_STEMMINGSTYPE_ENUM_ID FOREIGN KEY (STEMMINGSTYPE_ENUM_ID) REFERENCES STEMMINGSTYPE_ENUM (STEMMINGSTYPE_ENUM_ID);
--- STEMMINGSTYPE_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE stemming ADD CONSTRAINT fk_stemming_hoort_bij FOREIGN KEY (hoort_bij_agendapunt_id) REFERENCES agendapunt (agendapunt_id);
+-- hoort_bij (0..* to 0..1, Connector_ID: 12286)
 
-ALTER TABLE STEMMING ADD CONSTRAINT FK_STEMMING_RESULTAAT_ENUM_ID FOREIGN KEY (RESULTAAT_ENUM_ID) REFERENCES STEMMINGSRESULTAATTYPE_ENUM (STEMMINGSRESULTAATTYPE_ENUM_ID);
--- RESULTAAT_ENUM_ID (1 to 1, Connector_ID: enum_ref)
+ALTER TABLE raadslid ADD CONSTRAINT fk_raadslid_is FOREIGN KEY (is_aanwezige_deelnemer_id) REFERENCES aanwezige_deelnemer (aanwezige_deelnemer_id);
+-- IS (0..1 to 0..1, Connector_ID: 12287)
+
+ALTER TABLE aanwezige_deelnemer ADD CONSTRAINT fk_aanwezige_deelnemer_vergadering FOREIGN KEY (vergadering_id) REFERENCES vergadering (vergadering_id);
+-- unnamed (1 to 0..*, Connector_ID: 12288)
+
+ALTER TABLE aanwezige_deelnemer ADD CONSTRAINT fk_aanwezige_deelnemer_is FOREIGN KEY (is_natuurlijk_persoon_id) REFERENCES natuurlijk_persoon (rechtspersoon_id);
+-- IS (0..1 to 0..1, Connector_ID: 12289)
+
+ALTER TABLE aanwezige_deelnemer ADD CONSTRAINT fk_aanwezige_deelnemer_is_2 FOREIGN KEY (is_collegelid_id) REFERENCES collegelid (ingezetene_id);
+-- IS (0..1 to 0..1, Connector_ID: 12290)
+
+ALTER TABLE aanwezige_deelnemer ADD CONSTRAINT fk_aanwezige_deelnemer_rol_enum_id FOREIGN KEY (rol_enum_id) REFERENCES deelnemersrol_enum (deelnemersrol_enum_id);
+-- rol_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE stemming ADD CONSTRAINT fk_stemming_resultaat_enum_id FOREIGN KEY (resultaat_enum_id) REFERENCES stemmingsresultaattype_enum (stemmingsresultaattype_enum_id);
+-- resultaat_enum_id (1 to 1, Connector_ID: enum_ref)
+
+ALTER TABLE stemming ADD CONSTRAINT fk_stemming_stemmingstype_enum_id FOREIGN KEY (stemmingstype_enum_id) REFERENCES stemmingstype_enum (stemmingstype_enum_id);
+-- stemmingstype_enum_id (1 to 1, Connector_ID: enum_ref)
 

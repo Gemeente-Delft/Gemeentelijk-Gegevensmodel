@@ -1,102 +1,102 @@
-CREATE TABLE UITGEVER (
-    UITGEVER_ID INTEGER PRIMARY KEY
+CREATE TABLE depot (
+    depot_id INTEGER PRIMARY KEY,
+    naam VARCHAR(80),
+    omschrijving TEXT
 );
 
-CREATE TABLE DOCUMENT (
-    DOCUMENT_ID INTEGER PRIMARY KEY,
-    COCUMENTBESCHRIJVING VARCHAR(255),
-    DATUMCREATIEDOCUMENT DATE,
-    DATUMONTVANGSTDOCUMENT DATE,
-    DATUMVERZENDINGDOCUMENT DATE,
-    DOCUMENTAUTEUR VARCHAR(200),
-    DOCUMENTIDENTIFICATIE VARCHAR(255),
-    DOCUMENTTITEL VARCHAR(200),
-    VERTROUWELIJKAANDUIDING VARCHAR(20)
+CREATE TABLE document (
+    document_id INTEGER PRIMARY KEY,
+    datum_creatie_document DATE,
+    datum_ontvangstdocument DATE,
+    datum_verzending_document DATE,
+    document_auteur VARCHAR(200),
+    document_beschrijving VARCHAR(1000),
+    document_identificatie VARCHAR(40),
+    document_titel VARCHAR(200),
+    vertrouwelijk_aanduiding VARCHAR(20)
 );
 
-CREATE TABLE PLANK (
-    PLANK_ID INTEGER PRIMARY KEY,
-    PLANKNUMMER VARCHAR(20)
+CREATE TABLE uitgever (
+    uitgever_id INTEGER PRIMARY KEY
 );
 
-CREATE TABLE DIGITAALBESTAND (
-    DIGITAALBESTAND_ID INTEGER PRIMARY KEY,
-    BLOB VARCHAR(255),
-    MIMETYPE VARCHAR(20),
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT
+CREATE TABLE stelling (
+    stelling_id INTEGER PRIMARY KEY,
+    heeft_depot_id INTEGER,
+    stellingnummer VARCHAR(20)
 );
 
-CREATE TABLE KAST (
-    KAST_ID INTEGER PRIMARY KEY,
-    HEEFT_PLANK_ID INTEGER,
-    KASTNUMMER VARCHAR(20)
+CREATE TABLE kast (
+    kast_id INTEGER PRIMARY KEY,
+    heeft_stelling_id INTEGER,
+    kastnummer VARCHAR(20)
 );
 
-CREATE TABLE STELLING (
-    STELLING_ID INTEGER PRIMARY KEY,
-    HEEFT_KAST_ID INTEGER,
-    STELLINGNUMMER VARCHAR(20)
+CREATE TABLE plank (
+    plank_id INTEGER PRIMARY KEY,
+    heeft_kast_id INTEGER,
+    planknummer VARCHAR(20)
 );
 
-CREATE TABLE DEPOT (
-    DEPOT_ID INTEGER PRIMARY KEY,
-    HEEFT_STELLING_ID INTEGER,
-    NAAM VARCHAR(80),
-    OMSCHRIJVING TEXT
+CREATE TABLE vindplaats (
+    vindplaats_id INTEGER PRIMARY KEY,
+    is_te_vinden_in_depot_id INTEGER,
+    is_te_vinden_in_kast_id INTEGER,
+    is_te_vinden_in_plank_id INTEGER,
+    is_te_vinden_in_stelling_id INTEGER
 );
 
-CREATE TABLE VINDPLAATS (
-    VINDPLAATS_ID INTEGER PRIMARY KEY,
-    IS_TE_VINDEN_IN_DEPOT_ID INTEGER,
-    IS_TE_VINDEN_IN_KAST_ID INTEGER,
-    IS_TE_VINDEN_IN_PLANK_ID INTEGER,
-    IS_TE_VINDEN_IN_STELLING_ID INTEGER
+CREATE TABLE archiefstuk (
+    document_id INTEGER PRIMARY KEY,
+    beschrijving TEXT,
+    heeft_uitgever_id INTEGER,
+    heeft_vindplaats_id INTEGER,
+    inventarisnummer VARCHAR(20),
+    omvang VARCHAR(40),
+    openbaarheidsbeperking BOOLEAN,
+    trefwoorden VARCHAR(200),
+    uiterlijke_vorm VARCHAR(40)
 );
 
-CREATE TABLE ARCHIEFSTUK (
-    DOCUMENT_ID INTEGER PRIMARY KEY,
-    BESCHRIJVING TEXT,
-    HEEFT_DIGITAALBESTAND_ID INTEGER,
-    HEEFT_UITGEVER_ID INTEGER,
-    HEEFT_VINDPLAATS_ID INTEGER,
-    INVENTARISNUMMER VARCHAR(20),
-    OMVANG VARCHAR(255),
-    OPENBAARHEIDSBEPERKING BOOLEAN,
-    TREFWOORDEN VARCHAR(200),
-    UITERLIJKEVORM VARCHAR(255)
+CREATE TABLE digitaal_bestand (
+    digitaal_bestand_id INTEGER PRIMARY KEY,
+    BLOB BYTEA,
+    heeft_archiefstuk_id INTEGER,
+    mimetype VARCHAR(20),
+    naam VARCHAR(80),
+    omschrijving TEXT
 );
 
-ALTER TABLE ARCHIEFSTUK ADD CONSTRAINT FK_ARCHIEFSTUK_GEN_DOCUMENT FOREIGN KEY (DOCUMENT_ID) REFERENCES DOCUMENT (DOCUMENT_ID);
--- Generalization to DOCUMENT
+ALTER TABLE archiefstuk ADD CONSTRAINT fk_archiefstuk_gen_document FOREIGN KEY (document_id) REFERENCES document (document_id);
+-- Generalization to document
 
-ALTER TABLE VINDPLAATS ADD CONSTRAINT FK_VINDPLAATS_IS_TE_VINDEN_IN FOREIGN KEY (IS_TE_VINDEN_IN_STELLING_ID) REFERENCES STELLING (STELLING_ID);
--- IS_TE_VINDEN_IN (0..* to 0..1, Connector_ID: 1158)
+ALTER TABLE vindplaats ADD CONSTRAINT fk_vindplaats_is_te_vinden_in FOREIGN KEY (is_te_vinden_in_stelling_id) REFERENCES stelling (stelling_id);
+-- is_te_vinden_in (0..* to 0..1, Connector_ID: 12090)
 
-ALTER TABLE VINDPLAATS ADD CONSTRAINT FK_VINDPLAATS_IS_TE_VINDEN_IN_2 FOREIGN KEY (IS_TE_VINDEN_IN_PLANK_ID) REFERENCES PLANK (PLANK_ID);
--- IS_TE_VINDEN_IN (0..* to 1, Connector_ID: 1160)
+ALTER TABLE vindplaats ADD CONSTRAINT fk_vindplaats_is_te_vinden_in_2 FOREIGN KEY (is_te_vinden_in_plank_id) REFERENCES plank (plank_id);
+-- is_te_vinden_in (0..* to 1, Connector_ID: 12092)
 
-ALTER TABLE STELLING ADD CONSTRAINT FK_STELLING_HEEFT FOREIGN KEY (HEEFT_KAST_ID) REFERENCES KAST (KAST_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1161)
+ALTER TABLE kast ADD CONSTRAINT fk_kast_heeft FOREIGN KEY (heeft_stelling_id) REFERENCES stelling (stelling_id);
+-- heeft (1 to 0..*, Connector_ID: 12093)
 
-ALTER TABLE VINDPLAATS ADD CONSTRAINT FK_VINDPLAATS_IS_TE_VINDEN_IN_3 FOREIGN KEY (IS_TE_VINDEN_IN_KAST_ID) REFERENCES KAST (KAST_ID);
--- IS_TE_VINDEN_IN (0..* to 1, Connector_ID: 1162)
+ALTER TABLE vindplaats ADD CONSTRAINT fk_vindplaats_is_te_vinden_in_3 FOREIGN KEY (is_te_vinden_in_kast_id) REFERENCES kast (kast_id);
+-- is_te_vinden_in (0..* to 1, Connector_ID: 12094)
 
-ALTER TABLE KAST ADD CONSTRAINT FK_KAST_HEEFT FOREIGN KEY (HEEFT_PLANK_ID) REFERENCES PLANK (PLANK_ID);
--- HEEFT (0..1 to 0..*, Connector_ID: 1163)
+ALTER TABLE plank ADD CONSTRAINT fk_plank_heeft FOREIGN KEY (heeft_kast_id) REFERENCES kast (kast_id);
+-- heeft (0..1 to 0..*, Connector_ID: 12095)
 
-ALTER TABLE VINDPLAATS ADD CONSTRAINT FK_VINDPLAATS_IS_TE_VINDEN_IN_4 FOREIGN KEY (IS_TE_VINDEN_IN_DEPOT_ID) REFERENCES DEPOT (DEPOT_ID);
--- IS_TE_VINDEN_IN (0..* to 1, Connector_ID: 1166)
+ALTER TABLE vindplaats ADD CONSTRAINT fk_vindplaats_is_te_vinden_in_4 FOREIGN KEY (is_te_vinden_in_depot_id) REFERENCES depot (depot_id);
+-- is_te_vinden_in (0..* to 1, Connector_ID: 12098)
 
-ALTER TABLE DEPOT ADD CONSTRAINT FK_DEPOT_HEEFT FOREIGN KEY (HEEFT_STELLING_ID) REFERENCES STELLING (STELLING_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1167)
+ALTER TABLE stelling ADD CONSTRAINT fk_stelling_heeft FOREIGN KEY (heeft_depot_id) REFERENCES depot (depot_id);
+-- heeft (1 to 0..*, Connector_ID: 12099)
 
-ALTER TABLE ARCHIEFSTUK ADD CONSTRAINT FK_ARCHIEFSTUK_HEEFT FOREIGN KEY (HEEFT_VINDPLAATS_ID) REFERENCES VINDPLAATS (VINDPLAATS_ID);
--- HEEFT (0..* to 1, Connector_ID: 1174)
+ALTER TABLE archiefstuk ADD CONSTRAINT fk_archiefstuk_heeft FOREIGN KEY (heeft_vindplaats_id) REFERENCES vindplaats (vindplaats_id);
+-- heeft (0..* to 1, Connector_ID: 12106)
 
-ALTER TABLE ARCHIEFSTUK ADD CONSTRAINT FK_ARCHIEFSTUK_HEEFT_2 FOREIGN KEY (HEEFT_UITGEVER_ID) REFERENCES UITGEVER (UITGEVER_ID);
--- HEEFT (0..* to 0..1, Connector_ID: 1175)
+ALTER TABLE archiefstuk ADD CONSTRAINT fk_archiefstuk_heeft_2 FOREIGN KEY (heeft_uitgever_id) REFERENCES uitgever (uitgever_id);
+-- heeft (0..* to 0..1, Connector_ID: 12107)
 
-ALTER TABLE ARCHIEFSTUK ADD CONSTRAINT FK_ARCHIEFSTUK_HEEFT_3 FOREIGN KEY (HEEFT_DIGITAALBESTAND_ID) REFERENCES DIGITAALBESTAND (DIGITAALBESTAND_ID);
--- HEEFT (1 to 0..*, Connector_ID: 1176)
+ALTER TABLE digitaal_bestand ADD CONSTRAINT fk_digitaal_bestand_heeft FOREIGN KEY (heeft_archiefstuk_id) REFERENCES archiefstuk (document_id);
+-- heeft (1 to 0..*, Connector_ID: 12108)
 
