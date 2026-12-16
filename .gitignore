@@ -22,3 +22,6 @@ cspell.json
 .venv
 tools/.venv-gemma
 *.qea.bak
+
+# Claude Code: lokale instellingen en startconfiguraties, privé
+.claude/
