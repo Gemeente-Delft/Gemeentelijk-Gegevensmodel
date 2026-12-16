@@ -402,7 +402,6 @@ Het model 'Model IMBOR' kent de volgende objecttypen:
 * **Reliëfzone**: Geografische ruimte die een hoogteverschil in het landschap aanduidt.
 * **Reparatie**: Het fysieke resultaat van repareren.
 * **Reservoir**: Constructies met een specifieke functie binnen het rioolstelsel. Een natuurlijk of kunstmatig gebied dat gebruikt wordt om water op te slaan.
-* **Reëel object**: Geo-object dat zich geheel materieel manifesteert.
 * **ReëelObject**: Fysiek object (vormvast of niet-vormvast) dat in de werkelijkheid tastbaar en zichtbaar is (of kan zijn), door de mens gemaakt of natuurlijk ontstaan.
 * **Rietland**: Terreindeel overwegend begroeid met rietvegetatie. (Bron: definities.geostandaarden.nl)
 * **Rijbaan**: RVV1990: elk voor rijdende voertuigen bestemd weggedeelte met uitzondering van de fietspaden en de fiets/bromfietspaden; Rijloper: Dat deel van een in een niveau aangebrachte verharding, waarvan het rijdende verkeer gebruik dient te maken.
@@ -1817,7 +1816,7 @@ Attributen van objecttype Kolk
     | gemma_naam | Kunstwerk |
     | gemma_type | business-object |
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0e1bf1cd-7cce-4904-8470-40cb9d6a5bb6](https://gemmaonline.nl/index.php/GEMMA/id-0e1bf1cd-7cce-4904-8470-40cb9d6a5bb6) |
-    | gemma_definitie | Civiel-technisch werk voor de infrastructuur van wegen, water, spoorbanen, waterkeringen en/of leidingen en niet bedoeld voor permanent menselijk verblijf. https://definities.geostandaarden.nl |
+    | gemma_definitie | Civiel-technisch werk voor de infrastructuur van wegen, water, spoorbanen, waterkeringen en/of leidingen en niet bedoeld voor permanent menselijk verblijf. https://definities.geostandaarden.nl/nl/ |
     | gemma_toelichting |  |
     
 
@@ -15307,41 +15306,6 @@ Attributen van objecttype Reservoir
 | :--- | :--- | :--- |
 | bergend oppervlak | Integer | Het oppervlak waarover het water op straat uitstroomt. |
 | soort reservoir | enum_ReservoirSoort | Nadere typering van Reservoir conform de IMBOR-objecttypen. |
-
-
-
-### Reëel object
-> **Definitie Reëel object:** 
->
-> Geo-object dat zich geheel materieel manifesteert.
-
-??? info "Kenmerken Model Reëel object"
-
-    | Eigenschap | Waarde |
-    | :--- | :------ |
-    | name | Reëel object |
-    | toelichting | Omvat eigen personeel (arbeidsovereenkomst) en externen (inhuurovereenkomst). Specialisatie van Medewerker uit het RGBZ; de identificatie, de geslachtsaanduiding en de data van in- en uitdiensttreding worden daarvan geërfd. De huidige definitie luidt: de contractuele wederpartij van de werkgever bij de arbeidsovereenkomst. |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | Arjen Brienen |
-    | version | 1.12.0 |
-    | created | 2026-12-03 08:21:29 |
-    | modified | 2026-12-03 08:21:29 |
-    | id | EAID\_BB883F71\_EA99\_41c0\_AB9E\_8CD2A43D88E1 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-Attributen van objecttype Reëel object
-
-| Attribute | Datatype | Description |
-| :--- | :--- | :--- |
 
 
 

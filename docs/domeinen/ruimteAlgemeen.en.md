@@ -24,13 +24,13 @@ Where applicable to Delft, these standards are used as much as possible. Some ob
 Geo-objects are object types containing information about objects in space and how they can be rendered. IMGeo and the RSGB include geo-object types. RSGB 3.0 contains little to no information about managing public-space objects — that is in IMBOR.
 The GGM builds on the RSGB and supplements it with other standards when not covered by the RSGB. Where no standard is available, the GGM is extended with new object types. To stay aligned with the other spatial standards, GML and NEN 3610 are applied.
 
-RSGB version 3.0 (still in concept) was chosen because it incorporates IMGeo and IMBAG. A generic new object type, *Geo-Object*, has been added that is not in RSGB 3.0. The required RSGB 3.0 parts were added to the *Core* model.
+RSGB version 3.0 (still in concept) was chosen because it incorporates IMGeo and IMBAG. A generic new object type, *IMGeo-object* (called *Geo-Object* before v3.0.0), has been added that is not in RSGB 3.0. The required RSGB 3.0 parts were added to the *Core* model.
 
 ![Geo-objects from RSGB][geoObjectenUitRSGB]
 
-<em>Diagram (in Dutch): how geo-objects from RSGB derive from Geo-Object, and link to Management Object from IMBOR.</em>
+<em>Diagram (in Dutch): how geo-objects from RSGB derive from IMGeo-object, and link to Management Object from IMBOR.</em>
 
-The figure shows how all geo-objects from the RSGB derive from the object type *Geo-Object*, and how it links to the object type *Management Object* from IMBOR. The shown object types are all adopted from IMGeo, establishing the connection with the BGT.
+The figure shows how all geo-objects from the RSGB derive from the object type *IMGeo-object*, and how it links to the object type *Management Object* from IMBOR. The shown object types are all adopted from IMGeo, establishing the connection with the BGT.
 
 In RSGB 3.0, the following object types are not adopted from IMGeo: Bak, Bord, Bouwwerk, Installatie, Kast, Mast, OverigeConstructie, Paal, Put, RegistratiefGebied, Sensor, Straatmeubilair, Waterinrichtingselement, Weginrichtingselement. The designers and reviewers of RSGB 3.0 chose this because these did not merit a full representation. Instead, the generic object type *Inrichtingselement* (furnishing element) was added to the RSGB. All of the above object types are to be seen as *Inrichtingselement*.
 

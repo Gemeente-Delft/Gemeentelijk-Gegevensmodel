@@ -24,12 +24,12 @@ Telling over het hele EA-bestand.
 
 | | v2.5.1 | v3.0.0 |
 |---|---:|---:|
-| Objecttypen (klassen) | 1.000 | 1.511 |
+| Objecttypen (klassen) | 1.000 | 1.506 |
 | Attributen | 4.618 | 5.833 |
 | Enumeraties | 389 | 838 |
 | Enumeratiewaarden | 4.235 | 9.714 |
-| Relaties (associaties) | 1.027 | 1.467 |
-| Generalisaties | 305 | 884 |
+| Relaties (associaties) | 1.027 | 1.466 |
+| Generalisaties | 305 | 882 |
 | Diagrammen | 254 | 249 |
 | Attributen zonder GUID | 787 | 0 |
 
@@ -90,6 +90,13 @@ staan alle 1.862 relaties uit IMBOR 2025, elk met de plek waar je hem in het GGM
 beheergebied, onderhoudsplichtige, type beheerder, type eigenaar en de garantieperiode. IMBOR 2025 kent die klasse
 niet. Het GGM houdt haar, omdat ze de beheerobjecten verbindt met de objecten uit IMGeo: zie het diagram
 *Hoofdobjecten IMGeo en Beheerobjecten*.
+
+**Bewuste afwijking: Reëel object.** IMBOR 2025 kent twee klassen met bijna dezelfde naam: *ReëelObject*
+(NEN 2660) en *Reëel object* (NEN 3610:2022). Het GGM houdt alleen *ReëelObject*. De relatie *Virtuele ruimte
+bevat Reëel object* staat in het GGM als *Virtuele ruimte bevat ReëelObject*.
+
+**IMGeo-object.** Het bestaande *Geo-Object* in Model Beheer Openbare Ruimte, de basis van onder meer *Pand*,
+*Wegdeel* en *Waterdeel*, heet nu *IMGeo-object*. Zo is het niet te verwarren met *Geo-object* uit IMBOR 2025.
 
 De beperkingen staan hieronder bij *Bekende beperkingen*.
 
@@ -194,6 +201,8 @@ volgen nu ook MIM.
 
 - **GUID's.** 2.108 GUID's hadden een teken te weinig, en 787 attributen hadden geen GUID. Dat gaf problemen bij
   het inlezen van de XMI, bijvoorbeeld in BiZZdesign. De GUID's zijn hersteld en elk attribuut heeft er nu een.
+- **Lege klassen.** *Kwaliteitskenmerken*, *Onderhoud*, *Taak* en *Verkeerslicht* in Model Beheer Openbare Ruimte
+  hadden geen attributen, relaties of diagrammen. Ze zijn vervallen.
 - **Enumeraties.** 40 dubbele waarden in zes enumeraties zijn samengevoegd.
 - **Tekens.** 154 teksten met verkeerd gecodeerde tekens (zoals Ã© in plaats van é) zijn hersteld.
 - **Tagged values.** In 1.960 tagged values stonden resten van eerdere exports (*#NOTES#*) en tot dertien keer

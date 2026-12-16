@@ -29,25 +29,21 @@ Het model 'Model Beheer Openbare Ruimte' kent de volgende objecttypen:
 * **Actie**: Kleinst mogelijke eenheid van werk die zinvol onderscheiden kan worden, uitgevoerd door een persoon of machine op 1 plek op 1 moment.
 * **Areaal**: Het verspreidingsgebied van een een soort, een levensgemeenschap of een biotooptype.
 * **CROW-Melding**: BOR-MELD is een CROW-standaard voor het vastleggen van meldingen.
-* **Geo-Object**: Abstractie van een fenomeen in de werkelijkheid, dat direct of indirect is geassocieerd met een locatie relatief ten opzichte van de aarde. [NEN 3610:2011]
+* **IMGeo-object**: Abstractie van een fenomeen in de werkelijkheid, dat direct of indirect is geassocieerd met een locatie relatief ten opzichte van de aarde. [NEN 3610:2011]
 * **Grondbeheerder**: Beheerder van grondgrondbeheer., oplossing voor duurzaam landbeheer en voedselproductie
 * **Inspectie**: het inwinnen, verwerken en interpreteren van informatie met het doel om de momentane toestand van de boezemkade vast te stellen.
 * **KadastraleMutatie**: Wijziging in de kadatrale registratie
 * **Kwaliteitscatalogus Openbare Ruimte**: Catalogus van CROW met landelijke standaard kwaliteitsniveaus voor het beheer en onderhoud van de openbare ruimte, vastgelegd in beeldmeetlatten met foto's, beschrijvingen en prestatie-eisen. Zie https://www.crow.nl/kennisproducten/kwaliteitscatalogus-openbare-ruimte-2023/
-* **Kwaliteitskenmerken**: Aanduiding van de hoedanigheid van uitvoering, bewerking en representativiteit van een meting, volgens een overeengekomen waarderingsschaal.
 * **Logboek**: Registratie waarin gebeurtenissen worden bijgehouden.
 * **Melding**: De betekenisvolle formulering van een waargenomen feit, waaraan een waarde kan worden toegekend
 * **MeldingOngeval**: Aangifte vna een ongeval
 * **MOOR-melding**: Meldingsproces rondom werkzaamheden aan kabels en leidingen.
 * **Omgevingsvergunning**: Vergunning als bedoeld in afdeling 5.1 van de Omgevingswet
-* **Onderhoud**: Maatregelen om de functionele kwaliteit in stand te houden of te herstellen en dus de levensduur van een (object)onderdeel te realiseren c.q. te verlengen.
 * **Opbreking**: Vorm van wegwerkzaamheid
 * **Proces-verbaal-MOOR-melding**: Officieel op papier gesteld verslag met betrekking tot heen MOOR-melding
 * **Schouwronde**: Activiteit om te controleren of de opdrachtnemer aan de afspraken voldoet.
 * **Storing**: Verlies van de mogelijkheid om volgens een specificatie te werken of om het vereiste resultaat te leveren.
-* **Taak**: Een samenhangende set activiteiten.
 * **Uitvoerder Graafwerkzaamheden**: Degene die op de bouwlocatie van een project de leiding heeft met betrekking tot de graafwerkzaamheden
-* **Verkeerslicht**: Lichten die aangeven dat je moet stoppen, dat je mag doorrijden, of die je waarschuwen voor gevaar.
 
 
 ## Objecttypen Model Beheer Openbare Ruimte
@@ -160,16 +156,16 @@ Attributen van objecttype CROW-Melding
 
 
 
-### Geo-Object
-> **Definitie Geo-Object:** 
+### IMGeo-object
+> **Definitie IMGeo-object:** 
 >
 > Abstractie van een fenomeen in de werkelijkheid, dat direct of indirect is geassocieerd met een locatie relatief ten opzichte van de aarde. [NEN 3610:2011]
 
-??? info "Kenmerken Model Geo-Object"
+??? info "Kenmerken Model IMGeo-object"
 
     | Eigenschap | Waarde |
     | :--- | :------ |
-    | name | Geo-Object |
+    | name | IMGeo-object |
     | toelichting | Bevat een aantal basisgegevens die in alle geo-objecten terugkomen. |
     | synoniemen |  |
     | uri |  |
@@ -177,18 +173,18 @@ Attributen van objecttype CROW-Melding
     | author | Arjen Brienen |
     | version | 1.12.0 |
     | created | 2018-09-19 11:50:45 |
-    | modified | 2026-11-04 16:26:10 |
+    | modified | 2026-12-16 14:23:19 |
     | id | EAID\_05B355EF\_39EA\_4bfb\_B1F3\_AB31841C986E |
     | domein_iv3 |  |
     | domein_dcat |  |
-    | gemma_naam | Geo-Object |
+    | gemma_naam | GEOObject |
     | gemma_type | business-object |
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-f5de1e41-5207-4d9e-a4f8-7889b5c1e2b1](https://gemmaonline.nl/index.php/GEMMA/id-f5de1e41-5207-4d9e-a4f8-7889b5c1e2b1) |
     | gemma_definitie | Abstractie van een fenomeen in de werkelijkheid, dat direct of indirect is geassocieerd met een locatie relatief ten opzichte van de aarde. [NEN 3610:2011] |
     | gemma_toelichting | Bevat een aantal basisgegevens die in alle geo-objecten terugkomen. |
     
 
-Attributen van objecttype Geo-Object
+Attributen van objecttype IMGeo-object
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
@@ -290,7 +286,7 @@ Attributen van objecttype Inspectie
     | id | EAID\_5DC6EA71\_272C\_4392\_BA5E\_5C97DC3CA9D9 |
     | domein_iv3 |  |
     | domein_dcat |  |
-    | gemma_naam | KadastraleMutatie |
+    | gemma_naam | Kadastralemutatie |
     | gemma_type | business-object |
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4c80e4c9-5e35-43d8-8438-2860c18949f0](https://gemmaonline.nl/index.php/GEMMA/id-4c80e4c9-5e35-43d8-8438-2860c18949f0) |
     | gemma_definitie | Wijziging in de kadatrale registratie |
@@ -325,7 +321,7 @@ Attributen van objecttype KadastraleMutatie
     | id | EAID\_2C6C809D\_28B0\_4037\_BBFA\_3E438A2DF81D |
     | domein_iv3 |  |
     | domein_dcat |  |
-    | gemma_naam | Kwaliteitscatalogus Openbare Ruimte |
+    | gemma_naam | KwaliteitscatalogusOpenbareRuimte |
     | gemma_type | business-object |
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-d9f93ca7-e915-4c2d-93b8-821e8e2bcae2](https://gemmaonline.nl/index.php/GEMMA/id-d9f93ca7-e915-4c2d-93b8-821e8e2bcae2) |
     | gemma_definitie | zie https://www.raw.nl/zoeken?tag=kwaliteitscatalogus%20openbare%20ruimte |
@@ -333,41 +329,6 @@ Attributen van objecttype KadastraleMutatie
     
 
 Attributen van objecttype Kwaliteitscatalogus Openbare Ruimte
-
-| Attribute | Datatype | Description |
-| :--- | :--- | :--- |
-
-
-
-### Kwaliteitskenmerken
-> **Definitie Kwaliteitskenmerken:** 
->
-> Aanduiding van de hoedanigheid van uitvoering, bewerking en representativiteit van een meting, volgens een overeengekomen waarderingsschaal.
-
-??? info "Kenmerken Model Kwaliteitskenmerken"
-
-    | Eigenschap | Waarde |
-    | :--- | :------ |
-    | name | Kwaliteitskenmerken |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | Arjen Brienen |
-    | version | 1.12.0 |
-    | created | 2018-09-19 11:58:59 |
-    | modified | 2025-12-22 15:26:56 |
-    | id | EAID\_0754CC1D\_48C7\_4275\_B909\_BFB747BCFCD8 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam | Kwaliteitskenmerken |
-    | gemma_type | business-object |
-    | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-0b0d8f74-8a70-4fb9-adbd-77233740ddc3](https://gemmaonline.nl/index.php/GEMMA/id-0b0d8f74-8a70-4fb9-adbd-77233740ddc3) |
-    | gemma_definitie | Aanduiding van de hoedanigheid van uitvoering, bewerking en representativiteit van een meting, volgens een overeengekomen waarderingsschaal. |
-    | gemma_toelichting |  |
-    
-
-Attributen van objecttype Kwaliteitskenmerken
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
@@ -511,7 +472,7 @@ Attributen van objecttype MeldingOngeval
     | id | EAID\_30D5F6E6\_DE8D\_46b6\_AC8A\_6CA1391ADFF7 |
     | domein_iv3 |  |
     | domein_dcat |  |
-    | gemma_naam | MOOR-melding |
+    | gemma_naam | MOORMelding |
     | gemma_type | business-object |
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-4e149a77-4fcc-4f4a-ac18-b6655848b5c1](https://gemmaonline.nl/index.php/GEMMA/id-4e149a77-4fcc-4f4a-ac18-b6655848b5c1) |
     | gemma_definitie | Meldingsproces rondom werkzaamheden aan kabels en leidingen. |
@@ -564,41 +525,6 @@ Attributen van objecttype MOOR-melding
     
 
 Attributen van objecttype Omgevingsvergunning
-
-| Attribute | Datatype | Description |
-| :--- | :--- | :--- |
-
-
-
-### Onderhoud
-> **Definitie Onderhoud:** 
->
-> Maatregelen om de functionele kwaliteit in stand te houden of te herstellen en dus de levensduur van een (object)onderdeel te realiseren c.q. te verlengen.
-
-??? info "Kenmerken Model Onderhoud"
-
-    | Eigenschap | Waarde |
-    | :--- | :------ |
-    | name | Onderhoud |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | Arjen Brienen |
-    | version | 1.12.0 |
-    | created | 2018-12-05 14:33:05 |
-    | modified | 2025-12-22 15:26:56 |
-    | id | EAID\_960BB2E0\_C17F\_4c89\_90DD\_3006CC5F0F75 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam | Onderhoud |
-    | gemma_type | business-object |
-    | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-c25777ae-ed48-4285-b244-66715cd2e299](https://gemmaonline.nl/index.php/GEMMA/id-c25777ae-ed48-4285-b244-66715cd2e299) |
-    | gemma_definitie | Maatregelen om de functionele kwaliteit in stand te houden of te herstellen en dus de levensduur van een (object)onderdeel te realiseren c.q. te verlengen. |
-    | gemma_toelichting |  |
-    
-
-Attributen van objecttype Onderhoud
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
@@ -661,7 +587,7 @@ Attributen van objecttype Opbreking
     | id | EAID\_2587938E\_CF7F\_499b\_BB21\_9CB8BBCC1DD2 |
     | domein_iv3 |  |
     | domein_dcat |  |
-    | gemma_naam | Proces-verbaal-MOOR-melding |
+    | gemma_naam | ProcesVerbaalMoorMelding |
     | gemma_type | business-object |
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-48bc7e60-2a17-4909-b475-b18938e79048](https://gemmaonline.nl/index.php/GEMMA/id-48bc7e60-2a17-4909-b475-b18938e79048) |
     | gemma_definitie | Officieel op papier gesteld verslag met betrekking tot heen MOOR-melding |
@@ -748,41 +674,6 @@ Attributen van objecttype Storing
 
 
 
-### Taak
-> **Definitie Taak:** 
->
-> Een samenhangende set activiteiten.
-
-??? info "Kenmerken Model Taak"
-
-    | Eigenschap | Waarde |
-    | :--- | :------ |
-    | name | Taak |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | Arjen Brienen |
-    | version | 1.12.0 |
-    | created | 2018-11-07 09:52:55 |
-    | modified | 2025-12-22 15:26:56 |
-    | id | EAID\_0621D6BE\_A680\_4aad\_890D\_78684F2266B0 |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-Attributen van objecttype Taak
-
-| Attribute | Datatype | Description |
-| :--- | :--- | :--- |
-
-
-
 ### Uitvoerder Graafwerkzaamheden
 > **Definitie Uitvoerder Graafwerkzaamheden:** 
 >
@@ -804,7 +695,7 @@ Attributen van objecttype Taak
     | id | EAID\_BBE1DC54\_1482\_4650\_BB7F\_930DDB823E09 |
     | domein_iv3 |  |
     | domein_dcat |  |
-    | gemma_naam | Uitvoerder Graafwerkzaamheden |
+    | gemma_naam | UitvoerderGraafwerkzaamheden |
     | gemma_type | business-object |
     | gemma_url | [https://gemmaonline.nl/index.php/GEMMA/id-6f57464b-d011-4a75-afe8-a69b543c042b](https://gemmaonline.nl/index.php/GEMMA/id-6f57464b-d011-4a75-afe8-a69b543c042b) |
     | gemma_definitie | Degene die op de bouwlocatie van een project de leiding heeft met betrekking tot de graafwerkzaamheden |
@@ -812,41 +703,6 @@ Attributen van objecttype Taak
     
 
 Attributen van objecttype Uitvoerder Graafwerkzaamheden
-
-| Attribute | Datatype | Description |
-| :--- | :--- | :--- |
-
-
-
-### Verkeerslicht
-> **Definitie Verkeerslicht:** 
->
-> Lichten die aangeven dat je moet stoppen, dat je mag doorrijden, of die je waarschuwen voor gevaar.
-
-??? info "Kenmerken Model Verkeerslicht"
-
-    | Eigenschap | Waarde |
-    | :--- | :------ |
-    | name | Verkeerslicht |
-    | toelichting |  |
-    | synoniemen |  |
-    | uri |  |
-    | bron |  |
-    | author | Arjen Brienen |
-    | version | 1.12.0 |
-    | created | 2018-12-05 16:01:25 |
-    | modified | 2025-12-22 15:26:56 |
-    | id | EAID\_620FF102\_974C\_43a6\_A6A0\_79BB71E8580D |
-    | domein_iv3 |  |
-    | domein_dcat |  |
-    | gemma_naam |  |
-    | gemma_type |  |
-    | gemma_url |  |
-    | gemma_definitie |  |
-    | gemma_toelichting |  |
-    
-
-Attributen van objecttype Verkeerslicht
 
 | Attribute | Datatype | Description |
 | :--- | :--- | :--- |
