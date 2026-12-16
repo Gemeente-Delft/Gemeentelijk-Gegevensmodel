@@ -8,8 +8,9 @@ linkchecker.log
 .task
 .npm
 
-# Secrets: nooit committen. Gebruik .env.example als sjabloon.
-.env
+# Secrets: nooit committen. .env staat wel in git (alleen instellingen); wachtwoorden en
+# tokens horen in .env-secret.
+.env-secret
 eurovoc_in_skos_core_concepts.rdf
 tools/.venv-crunch
 tools/termbanken/IATE_export.tbx
