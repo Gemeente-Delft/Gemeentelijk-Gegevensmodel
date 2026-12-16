@@ -520,18 +520,18 @@ tasks:
     desc: "Execute the entire deployment process, inclusief i18n-hervertaling via Ollama."
     cmds:
       - task: generate:excel
-      - |
-        echo ""
-        echo "=== Vertalingen genereren via lokale Ollama ==="
-        echo "Hele vertaling opnieuw uitvoeren, of bestaande vertaling hergebruiken?"
-        read -p "Bestaande vertaling hergebruiken (alleen ontbrekende aanvullen)? [Y/n]: " ANS
-        if [[ "$ANS" =~ ^[Nn]$ ]]; then
-          echo ">> Volledige hervertaling..."
-          task util:generate-i18n UPDATE_I18N=False
-        else
-          echo ">> Bestaande vertaling hergebruiken; alleen ontbrekende waarden worden aangevuld..."
-          task util:generate-i18n UPDATE_I18N=True
-        fi
+      #- |
+      #  echo ""
+      #  echo "=== Vertalingen genereren via lokale Ollama ==="
+      #  echo "Hele vertaling opnieuw uitvoeren, of bestaande vertaling hergebruiken?"
+      #  read -p "Bestaande vertaling hergebruiken (alleen ontbrekende aanvullen)? [Y/n]: " ANS
+      #  if [[ "$ANS" =~ ^[Nn]$ ]]; then
+      #    echo ">> Volledige hervertaling..."
+      #    task util:generate-i18n UPDATE_I18N=False
+      #  else
+      #    echo ">> Bestaande vertaling hergebruiken; alleen ontbrekende waarden worden aangevuld..."
+      #    task util:generate-i18n UPDATE_I18N=True
+      #  fi
       - task: generate:translations
       - task: publish:local
       - task: generate:lod
